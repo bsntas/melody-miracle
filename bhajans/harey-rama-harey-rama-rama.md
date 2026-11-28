@@ -33,8 +33,8 @@ Nirmohatwey Nischala Thatwam Nischala Thatwey Jeevan Mukthi
 
 हरे राम हरे राम राम राम हरे हरे
 हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे
-सत्संगत्वे नितसंगत्वं नितसंगत्वे निर्मोहत्वं
-निर्मोहत्वे निश्चल तत्वम निश्चल तत्वीय जीवन मुक्ति
+सत्संगत्वे निस्संगत्वम् निस्संगत्वे निर्मोहत्वं
+निर्मोहत्वे निश्चल तत्त्वम् निश्चल तत्त्वे जीवन मुक्ति
 ## Meaning
 
 Chant incessantly the holy names of Lord Hari, Lord Rama and Lord Krishna. Good company leads to blissful solitude, which further leads to freedom from infatuation, mental equanimity and finally to liberation even as one is alive. This is how an aspirant progresses by chanting the Lord's name with sincere devotion.

@@ -21,7 +21,7 @@ Vittala Bhajo Mana Vittala Bhajore
 साई राम भजो मन साई राम भजोरे
 राधे कृष्ण भजो मन राधे कृष्ण भजोरे [ साई राम ... ]
 सीता राम भजो मन सीता राम भजोरे
-विट्टल भजो मन विट्टल भजोरे
+विट्ठल भजो मन विट्ठल भजोरे
 ## Meaning
 
 Chant the names of Lord Sai Ra, of Krishna (Lord of Radha), of Rama (Lord of Sita), of Vittala (Vishnu)

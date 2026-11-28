@@ -36,12 +36,12 @@ Radha Ramana Hari Govinda Jai Jai Gopala Jai Jai Govinda Jai Jai (3)
 ## Lyrics (Devanagari)
 
 राधे श्याम राधे श्याम राधे श्याम राधे श्याम
-राधा रमन श्री रंग मुकुंद राधा रमन श्री रंग
+राधा रमण श्री रंग मुकुंद राधा रमण श्री रंग
 जय यदु नंदन परम निरंजन
-राधा रमन श्री रंग मुकुंद
-राधा रमन श्री रंग मुकुंद राधा रमन श्री रंग
+राधा रमण श्री रंग मुकुंद
+राधा रमण श्री रंग मुकुंद राधा रमण श्री रंग
 
-राधा रमन हरि गोविंद जय जय गोपाल जय जय गोविंद जय जय (3)
+राधा रमण हरि गोविंद जय जय गोपाल जय जय गोविंद जय जय (3)
 ## Meaning
 
 Chant the name of dark-hued Lord Krishna, the Lord of Radha. Victory to the Supreme Lord and Leader of the Yadu Dynasty, Lord Govinda. Victory to the Son of Yadava sect, pure and sublime. Glory to the Lord Govinda, Mukunda - the one who grants liberation.

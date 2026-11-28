@@ -33,7 +33,7 @@ Natya Priyakara Nataneshwara (2)
 साम्ब सदाशिव साईश्वर
 गंगाधर हर गौरी शिव [ साम्ब ... ]
 नर्तन सुंदर नटन मनोहर
-नाट्य प्रियकर नातनेश्वर (2)
+नाट्य प्रियकर नटनेश्वर (2)
 ## Meaning
 
 Oh Lord Sayeeshwara you are none other than Lord Shiva also called by other names like Gangadhara, Gowri Shiva and Nataneshwara who performs the beautiful Cosmic dance.

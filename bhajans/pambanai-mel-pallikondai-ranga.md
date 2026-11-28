@@ -37,7 +37,7 @@ Achyutha Anantha Mukunda Govinda (2)
 மூவடியால் உலகளந்த ரங்க ரங்க
 ஆதி முதல் அனா சாய் ரங்க ரங்க
 மரகத வண்ண (சாய்) மதுசூதன்
-அச்சித்த அனந்த முகுந்த கோவிந்த (2)
+அச்யுத அனந்த முகுந்த கோவிந்த (2)
 ## Meaning
 
 Lord Ranga, reclining on the bed of snake has now incarnated at Parthi as Lord Sai. He is the same as the one who scaled the Universe in three steps (during the incarnation as Lord Vamana), and the dark-hued Krishna. Glory to the one who is the source of everything.

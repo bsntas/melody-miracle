@@ -33,12 +33,12 @@ Sharanam Sharanam Ayyappa Swami Sharanam Ayyappa (2)
 
 ## Lyrics (Devanagari)
 
-सबरी गिरीश एंगल नायग, शरणम अय्यप्प स्वामी शरणम अय्यप्प
+सबरी गिरीश एंगल नायग, शरणम अय्यप्पा स्वामी शरणम अय्यप्पा
 मोहन रूप मोहिनी बाल
-शरणम शरणम भगवान शरणम अय्यप्प
-पर्ती पुरीश सद्गुरु देव, शरणम अय्यप्प स्वामी शरणम अय्यप्प
+शरणम शरणम भगवान शरणम अय्यप्पा
+पर्ती पुरीश सद्गुरु देव, शरणम अय्यप्पा स्वामी शरणम अय्यप्पा
 ज्योति स्वरूप पाप विनाश [ शरणम शरणम ... ]
-शरणम शरणम अय्यप्प स्वामी शरणम अय्यप्प (2)
+शरणम शरणम अय्यप्पा स्वामी शरणम अय्यप्पा (2)
 ## Meaning
 
 We surrender to Ayyappa, the Lord of Mount Sabari. He is the son of Mohini, a captivating form of Vishnu. He is the none other than Lord Sai, Lord of Parthi, the very embodiment of divine light who destroys our sins.

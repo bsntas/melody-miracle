@@ -33,9 +33,9 @@ Shirdeesha Partheesha (Sayeesha) Rama Rama Ram
 ## Lyrics (Devanagari)
 
 रघुवीर रणधीर राम राम राम
-राकुमायी विट्टल श्याम श्याम श्याम [ रघुवीर ... ]
+राकुमायी विट्ठल श्याम श्याम श्याम [ रघुवीर ... ]
 सुकुमार सुंदर राम राम राम
-शिरडीश पार्थीश (साईश) राम राम राम
+शिरडीश पर्तीश (साईश) राम राम राम
 ## Meaning
 
 Let us sing the glories of Lord Rama, the champion of Raghu dynasty, the one who is mighty and valorous. Chant the name of Lord Vittala, the dark hued one and His consort Rakumayi. Victory to the good, young and handsome Rama, who is verily Sai, the Lord of Shirdi and Parthi.

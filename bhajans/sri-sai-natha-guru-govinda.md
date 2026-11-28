@@ -33,7 +33,7 @@ Sri Guru Jaya Guru Vittala Govinda
 श्री साई नाथ गुरु गोविंद
 पर्ती पुरीश्वर जय गोविंद
 प्रशांति निलय राधे गोविंद
-श्री गुरु जय गुरु विट्टल गोविंद
+श्री गुरु जय गुरु विट्ठल गोविंद
 ## Meaning
 
 Sing the name of Lord Sai who is our Guru, the Lord Govinda who resides in Parthi/Prashanthi Nilayam, the Lord of Radha and also known by the name of Vittala.

@@ -33,7 +33,7 @@ Parthi Puri Sai Nath Ki Jai (2)
 पावन सुत हनुमान की जय
 सीता पति (सियावर) रामचंद्र की जय [ पावन सुत ... ]
 पराक्रम आंजनेय की जय (2)
-पर्ती पूरी साई नाथ की जय (2)
+पर्ती पुरी साई नाथ की जय (2)
 ## Meaning
 
 Victory to Hanuman, the son of the wind God, victory to the chosen Lord of Sita, Lord Ram, victory to the mighty son of Anjana Devi, victory to the Lord of Parthi, Sai Nath.

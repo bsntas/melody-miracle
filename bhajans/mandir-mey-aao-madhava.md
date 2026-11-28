@@ -40,11 +40,11 @@ Vittala Vittala Parthi Ranga Vittala
 माधव केशव [ मंदिर मे ... ]
 आदि नारायण अनंत साई
 आओ आओ हृदय निवासी
-राधा लोल राकुमायी विट्टल
-रंग पांडुरंग विट्टल
+राधा लोल राकुमायी विट्ठल
+रंग पांडुरंग विट्ठल
 
-विट्टल विट्टल पांडुरंग विट्टल
-विट्टल विट्टल पर्ती रंग विट्टल
+विट्ठल विट्ठल पांडुरंग विट्ठल
+विट्ठल विट्ठल पर्ती रंग विट्ठल
 ## Meaning
 
 I invite You in the temple of my heart, O Madhava, Keshava (names of Lord Krishna), You are the primordial, infinite Sai, the indweller of my heart. You are the same as Lord Vitthala, the beloved of Radha and Rakumayi.

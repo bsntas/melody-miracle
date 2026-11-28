@@ -34,11 +34,11 @@ Mangala Nayanabhi Ram
 ## Lyrics (Devanagari)
 
 श्री साई नाथ दीन नाथ
-पर्ती पूरी भगवान
+पर्ती पुरी भगवान
 शांत स्वरूप प्रेमावतार
 करुणा स्वरूप भगवान
 राजीव लोचन आनंद राम
-मंगल नयनभी राम
+मंगल नयनाभि राम
 ## Meaning
 
 Salutations to the Lord of Parthi, the compassionate Lord of the needy and downtrodden, the personification of Peace, Mercy, the one with lotus eyes, which bestow auspiciousness.

@@ -28,10 +28,10 @@ Dhiyo Yonah Prachodayaat
 
 ## Lyrics (Devanagari)
 
-ॐ भर भुवः सुवह
+ॐ भर भुवः सुवः
 तत् सवितुर वरेण्यम
 भर्गो देवस्य धीमहि
-धियो योनः प्रचोदयात
+धियो यो नः प्रचोदयात्
 ## Meaning
 
 That which Permeates the three worlds – Body, Mind and Soul. We Meditate on this Most Venerable Self Effulgence. And Pray for the Enlightenment of our Intellect.

@@ -32,7 +32,7 @@ Chandrashekara Shambho (2) [ Neelakanta Sadashiva ]
 
 ## Lyrics (Devanagari)
 
-जय जगदीश जय परमेष
+जय जगदीश जय परमेश
 नीलकंठ सदाशिव
 ॐ हरि ॐ
 हरि ॐ साई ॐ

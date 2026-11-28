@@ -23,7 +23,7 @@ Sai Satchidananda Sri Mukharavinda [ Krishna Mukunda ... ]
 कृष्ण मुकुंद हरे राधे गोविंद
 बृन्दावन चंदा राधे गोविंद
 प्रभु परमानंद राधे गोविंद
-साई सत्चिदानंद श्री मुखारविंद [ कृष्ण मुकुंद ... ]
+साई सच्चिदानंद श्री मुखारविंद [ कृष्ण मुकुंद ... ]
 ## Meaning
 
 Chant the names of Krishna, Radha's Lord and resident of Brindavan. Chant the name of the blissful Lord Sai who is truth, knowledge and bliss.

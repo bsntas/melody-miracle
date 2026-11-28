@@ -29,7 +29,7 @@ Krishna Rama Govinda Hari Hari (3)
 
 ## Lyrics (Devanagari)
 
-विष्णु सत्चिदानंद वेणु गोपाल बाल
+विष्णु सच्चिदानंद वेणु गोपाल बाल
 कृष्ण राम गोविंद हरि हरि (3)
 ## Meaning
 

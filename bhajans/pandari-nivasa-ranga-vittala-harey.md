@@ -30,12 +30,12 @@ Vittala Harey Sai Vittala Harey
 
 ## Lyrics (Devanagari)
 
-पंढरी निवास रंग विट्टल हरे
-पांडुरंग दीन नाथ विट्टल हरे [ पंढरी निवास ... ]
-हृदयंत रंग साई विट्टल हरे
-गोविंद गोपाल साई विट्टल हरे
-पुट्टपर्ती रंग साई विट्टल हरे
-विट्टल हरे साई विट्टल हरे
+पंढरी निवास रंग विट्ठल हरे
+पांडुरंग दीन नाथ विट्ठल हरे [ पंढरी निवास ... ]
+हृदयंत रंग साई विट्ठल हरे
+गोविंद गोपाल साई विट्ठल हरे
+पुट्टपर्ती रंग साई विट्ठल हरे
+विट्ठल हरे साई विट्ठल हरे
 ## Meaning
 
 O Lord Panduranga (Krishna), residing at Pandharpur, You are the one who protects the weak. Hey Sai, the Director of the play of life, You are the one who resides in the devotee's heart. Hey Sai of Parthi, You are the one who protects us. You are verily Vittala and Krishna.

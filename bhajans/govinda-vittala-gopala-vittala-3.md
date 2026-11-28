@@ -29,10 +29,10 @@ Sri Ranga Shirdi Ranga Parthi Ranga Vittala (2)
 
 ## Lyrics (Devanagari)
 
-गोविंद विट्टल गोपाल विट्टल (3)
-श्री साई विट्टल शिरडी साई विट्टल
-पांडुरंग विट्टल पर्ती रंग विट्टल
-श्री रंग शिरडी रंग पर्ती रंग विट्टल (2)
+गोविंद विट्ठल गोपाल विट्ठल (3)
+श्री साई विट्ठल शिरडी साई विट्ठल
+पांडुरंग विट्ठल पर्ती रंग विट्ठल
+श्री रंग शिरडी रंग पर्ती रंग विट्ठल (2)
 ## Meaning
 
 Chant the glorious names, of Govinda, Vittala, Gopala (names of Lord Vishnu) who protects cowherds and all beings. He is the Lord of Shirdi, Parthi and Pandharpur.

@@ -30,10 +30,10 @@ Bhajarey Rama Rasam Rasane Pibare Rama Rasam
 
 ## Lyrics (Devanagari)
 
-पीबारे राम रसम रसने पीबारे राम रसम
+पिबरे राम रसम रसने पिबरे राम रसम
 जनन मरण भय शोक विदुरम
 सकल शास्त्र निगमागम सरम(2)
-भजरे राम रसम रसने पीबारे राम रसम
+भजरे राम रसम रसने पिबरे राम रसम
 ## Meaning
 
 Drinking in the nectar of Lord Rama's name by chanting His name helps us escape from the sorrowful cycle of birth and death. His name is the essence of all religious texts.

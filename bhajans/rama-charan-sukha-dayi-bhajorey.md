@@ -36,7 +36,7 @@ Jeevan Saphal Banaorey
 राम नाम के दो अक्षर मे
 सब सुख शांति समयरे
 साई नाथ के चरणों मे आकर
-जीवन सफल बनावे
+जीवन सफल बनाओ रे
 ## Meaning
 
 Worshipping the Lotus Feet of Lord Ram endows one with happiness. Reciting only the two letters Ra and Ma, confers everlasting peace and happiness. Finish the mission of human birth by surrendering to the Lotus Feet of Lord Sai (by merging in Lord Sai) who is none other than Lord Rama.

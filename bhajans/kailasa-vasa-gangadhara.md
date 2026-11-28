@@ -38,9 +38,9 @@ Neela Lochana Natana Natesha [ Ananda Tandava ... ]
 आनंद तांडव सदाशिव
 हिमगिरि वास साम्ब शिव [ कैलास वास ... ]
 गणपति सेवित हे जगदीश
-शरवण सेवित हे परमेष
+शरवण सेवित हे परमेश
 शैल गिरीश्वर उमा महेश्वर
-नील लोचन नटन नट्सः [ आनंद तांडव ... ]
+नील लोचन नटन नटेश [ आनंद तांडव ... ]
 ## Meaning
 
 Glory to Lord Shiva who holds the holy river Ganges and who dwells in Kailasa in the Himalayan ranges, whose consort is Amba (Parvathi) and who performs the celestial dance of Bliss. The Lord of Universe is served by His sons Ganapathi and Sharavana. The blue-eyed Lord Shiva is the consort of Uma, resides in the Shaila Mountains and is the Lord of dance.

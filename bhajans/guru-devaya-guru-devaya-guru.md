@@ -35,7 +35,7 @@ Door Na Jaana Paas Hi Rehna Sai Guru Deva
 मम गुरु देव साई देव
 सदा सखा तुम साई गुरु देव
 सत्य प्रकाश साई गुरु देव
-दूर न जान पास ही रहन साई गुरु देव
+दूर न जाना पास ही रहना साई गुरु देव
 ## Meaning
 
 Praise be to the Guru who is the Supreme Lord. Lord Sai is my own Guru. O Lord, always be my constant companion. You are the light of eternal Truth. Please never go away from me, and always be by my side.

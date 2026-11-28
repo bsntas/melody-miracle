@@ -29,7 +29,7 @@ Jaya Jaya Hey Abhaya Daata Parthi Ganesha
 ## Lyrics (Devanagari)
 
 जय जय गणनाथ देव शम्भो कुमार
-जय जय पार्थीश प्रभो साई गणेश
+जय जय पर्तीश प्रभो साई गणेश
 जय जय हे आदि देव दीन शरण्य
 जय जय हे अभय दाता पर्ती गणेश
 ## Meaning

@@ -29,7 +29,7 @@ Manmata Shata Guna Dhama Rama
 
 दाशरथे राम जय जय जय जय (2)
 पावन नाम मेघ श्याम
-मंमत शत गुण धाम राम
+मन्मथ शत गुण धाम राम
 ## Meaning
 
 Victory unto You Oh Rama the son of Dasharatha. You liberate the sufferings of Your devotees and Your complexion is blue like the clouds. You are verily beautiful with a reserve of abundant virtues.

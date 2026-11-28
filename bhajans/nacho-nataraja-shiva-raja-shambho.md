@@ -32,12 +32,12 @@ Nacho Nataraja Nacho Shiva Raja (3)
 
 ## Lyrics (Devanagari)
 
-नाचो नटराज शिव राज शम्भो
-नाचो नटराज नाचो शिव राज
+नाचो नटराज शिव राजा शम्भो
+नाचो नटराज नाचो शिव राजा
 दम दम डमरू नाचे शंकर
 नाचो हे नटराज [ नाचो नटराज ... ]
 
-नाचो नटराज नाचो शिव राज (3)
+नाचो नटराज नाचो शिव राजा (3)
 ## Meaning
 
 Dance, O Lord Shiva, You are the king of all. Your drum resounds as You dance.

@@ -34,7 +34,7 @@ Sharanagatha Paripalini Mata
 जगदीश्वरी जय माता भवानी
 कारुण्य लावण्य अखिलन्देश्वरि [ जगदीश्वरी जय ... ]
 हे शिव शंकरी त्रिलोक पालिनी
-शरणागतः परिपालिनी माता
+शरणागत परिपालिनी माता
 ## Meaning
 
 Mother Bhavani is the Goddess of the entire universe. She sustains the three worlds, compassionate and beautiful. She is the consort of Lord Shiva and takes complete care of all who surrender to Her.

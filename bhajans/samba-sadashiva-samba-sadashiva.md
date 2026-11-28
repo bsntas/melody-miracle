@@ -32,10 +32,10 @@ Parvatha Raja Kumari Ramana
 
 साम्ब सदाशिव साम्ब सदाशिव
 साम्ब सदाशिव साई शिव
-पर्ती पुरीश हे परमेष
+पर्ती पुरीश हे परमेश
 पतित जनावन पावन चरित
-पार्वती रमन परम दयाल
-पर्वथ राज कुमारी रमन
+पार्वती रमण परम दयाल
+पर्वत राजा कुमारी रमण
 ## Meaning
 
 Salutations to you Lord Samba Sadashiva, who is also the Lord of Parthi, the protector of the weak and downtrodden, the consort of Goddess Parvathi and the most merciful one.

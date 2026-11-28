@@ -31,12 +31,12 @@ Sayeeshwari Maheshwari (Sathya)
 
 ## Lyrics (Devanagari)
 
-कल रूपिणी कादंबरी
+कला रूपिणी कादंबरी
 नाद रूपिणी नारायणी
 सत्य धर्म रूपिणी साईश्वरी
-मंगल रूपिणी माहेश्वरी (सर्व)
+मंगल रूपिणी महेश्वरी (सर्व)
 कादंबरी नारायणी (अम्बा)
-साईश्वरी माहेश्वरी (सत्य)
+साईश्वरी महेश्वरी (सत्य)
 ## Meaning
 
 Kadambari is the personification of Fine arts, Narayani is the personification of Sound, Sayeeshwari is the embodiment of Truth and righteousness, Maheshwari is the embodiment of Auspiciousness.

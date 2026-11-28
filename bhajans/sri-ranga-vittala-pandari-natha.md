@@ -28,10 +28,10 @@ Dwarakamayi Vittala Purandara Vittala [ Sri Ranga Panduranga ... ]
 
 ## Lyrics (Devanagari)
 
-श्री रंग विट्टल पंढरी नाथ विट्टल ( जय )
-श्री रंग पांडुरंग साई रंग विट्टल [ श्री रंग विट्टल ... ]
-राकुमायी विट्टल राधे श्याम विट्टल
-द्वारकामाई विट्टल पुरंदर विट्टल [ श्री रंग पांडुरंग ... ]
+श्री रंग विट्ठल पंढरी नाथ विट्ठल ( जय )
+श्री रंग पांडुरंग साई रंग विट्ठल [ श्री रंग विट्ठल ... ]
+राकुमायी विट्ठल राधे श्याम विट्ठल
+द्वारकामाई विट्ठल पुरंदर विट्ठल [ श्री रंग पांडुरंग ... ]
 ## Meaning
 
 Salutations to Lord Vittala of Pandari, the consort of Rakumayi and the beloved of Radha. He is also the Vittala of Dwarakamayi (Shirdi Sai).

@@ -31,9 +31,9 @@ Murahara Shourie Panduranga
 ## Lyrics (Devanagari)
 
 गोविंद मुरारी गोपाल मुरारी
-विट्टल श्री हरि पांडुरंग
+विट्ठल श्री हरि पांडुरंग
 ह्रदय विहारी हे गिरिधारी
-मुरहर शौरी पांडुरंग
+मुरहर शौरि पांडुरंग
 ## Meaning
 
 Glory be to Lord Govinda, the protector of cows (Veda, senses), who slayed the demon Mura. Glory to Lord Vittala who stands on a brick (or the idol of knowledge) in the city of Pandharpur and to Lord Giridhari, who lifted the mountain and who resides in our hearts.

@@ -32,7 +32,7 @@ Manava Roopini Mata Jaya Jaya
 शक्तीश्वरी जय साईश्वरी जय
 कादंबरी जय कामेश्वरी जय [ शक्तीश्वरी जय ... ]
 पर्तीश्वरी परिपालिनी जय जय (2)
-मनव रूपिणी माता जय जय
+मानव रूपिणी माता जय जय
 ## Meaning
 
 Victory to Mother Sai who is the embodiment of Shakthi, also known by other names such as Kadambari and Kameshwari, the one who is the Lord of Parthi and who protects the Universe.

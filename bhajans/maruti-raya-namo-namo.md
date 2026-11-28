@@ -33,7 +33,7 @@ Sai Rama Sai Rama Sai Rama Namo Namo
 
 ## Lyrics (Devanagari)
 
-मारुती राया नमो नमो
+मारुति राया नमो नमो
 वायु कुमार नमो नमो
 बलभीम बलभीम बलभीम नमो नमो
 रावण मर्दन नमो नमो

@@ -33,7 +33,7 @@ Pranava Swaroopa Partheesha
 अम्बा भवानी शिव शम्भू कुमार
 श्री गणनाथ शांतकार
 पुराण पुरुष सत्य साई नाथ
-प्रणव स्वरूप पार्थीश
+प्रणव स्वरूप पर्तीश
 ## Meaning
 
 O Lord Ganesha, beloved son of Shiva and Mother Parvathi, You are the embodiment of peace. O Lord Sathya Sai, You are the one adored in ancient Holy scriptures and You are the very form of the primordial sound Om.

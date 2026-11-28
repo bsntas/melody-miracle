@@ -38,7 +38,7 @@ Jaya Shiva Shankara Hey Paramesha
 मृत्युंजय हिम शैल गिरीश
 मोहनकर मन मोह विनाश
 ज्योति प्रकाश सत्य साईश
-जय शिव शंकर हे परमेष
+जय शिव शंकर हे परमेश
 ## Meaning
 
 Glory to Thee, Lord Sai, Lord of Puttaparthi, You destroy the cycle of birth and death. Glory to Lord Shiva, the Lord of the Universe. You are the conqueror of Death and You reside on the snow-clad mountain. O enchanting one, You are the remover of the mind's attachment. O Sathya Sai, You are full of effulgence and luster.

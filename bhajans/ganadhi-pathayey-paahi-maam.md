@@ -30,7 +30,7 @@ Girija Tava Sutha Raksha Maam (2)
 
 ## Lyrics (Devanagari)
 
-गणाधी पठाये पाहि माम्
+गणाधि पठाये पाहि माम्
 गिरिजा तव सुत रक्षा माम् (2)
 (शुभ) मंगल मूरत पालय माम्
 ## Meaning

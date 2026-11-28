@@ -32,9 +32,9 @@ Trishoola Dhari Trinetra Dhari Gangadhari Daya Karo
 ## Lyrics (Devanagari)
 
 दया करो भगवान शंकर दया करो भगवान
-पार्वती रमन पन्नग भूषण नीलकंठ दया करो [ दया करो ]
+पार्वती रमण पन्नग भूषण नीलकंठ दया करो [ दया करो ]
 चंद्रशेखर चंद्रकला धर विभूति सुंदर दया करो [ दया करो ... ]
-त्रिशूल धरी त्रिनेत्र धरी गंगाधरी दया करो
+त्रिशूल धारी त्रिनेत्र धारी गंगाधरी दया करो
 ## Meaning
 
 Show us Your compassion, O Lord Shankara, the blue-throated one who adorns the snake and who is the consort of Goddess Parvathi. You are beautiful with Vibhuthi (holy ash) besmeared all over Your body and the moon adorned on Your head. Be merciful towards us O Lord, who has the third eye, possesses the trident and holds the river Ganga in Your matted hair.

@@ -30,9 +30,9 @@ Parthi Vasa Sai Deva Vittala Bhajo
 
 ## Lyrics (Devanagari)
 
-विट्टल भजो साई विट्टल भजो (2)
-पंढरी नाथ पांडुरंग विट्टल भजो
-पर्ती वास साई देव विट्टल भजो
+विट्ठल भजो साई विट्ठल भजो (2)
+पंढरी नाथ पांडुरंग विट्ठल भजो
+पर्ती वास साई देव विट्ठल भजो
 ## Meaning
 
 Sing the glory of the Lord Vittala, also known as Panduranga, the Lord of Pandharpur and who is none other than Lord Sai residing in Parthi.

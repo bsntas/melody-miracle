@@ -34,11 +34,11 @@ Vittala Murari Ranga Vittala Murari
 ## Lyrics (Devanagari)
 
 मन मोहन कृष्ण कुंज विहारी
-यादव माधव रंग विट्टल मुरारी [ मन मोहन ... ]
+यादव माधव रंग विट्ठल मुरारी [ मन मोहन ... ]
 घन श्याम सुंदर हे गिरिधारी
-यादव माधव रंग विट्टल मुरारी
+यादव माधव रंग विट्ठल मुरारी
 
-विट्टल मुरारी रंग विट्टल मुरारी
+विट्ठल मुरारी रंग विट्ठल मुरारी
 ## Meaning
 
 O Lord Krishna, You are the charmer of our hearts, You reside in a garden (Kunja means creepers and vine, and here, it is a reference to Brindavan), You held aloft the Govardhana hill and You destroyed the demon Mura. O Madhava, You were born in the Yadava clan, and is verily Lord Vittala and Ranga and the one who has the beautiful complexion of dark rain bearing clouds.

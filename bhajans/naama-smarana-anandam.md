@@ -28,8 +28,8 @@ Sarva Dharma Priya Sai Naamam [ Sai Naamam ... ]
 துர்கா லட்சுமி சரஸ்வதி நாமம்
 ராம நாமம் கிருஷ்ண நாமம்
 அல்லாஹ் யேசு நானக் நாமம்
-புத்த ஸ்ஓராஷ்ட்ர மகாவீர் நாமம்
-சர்வ தர்மம் பிரியா சாய் நாமம் [ சாய் நாமம் ... ]
+புத்த ஜொராஷ்ட்ர மகாவீர் நாமம்
+சர்வ தர்ம பிரியா சாய் நாமம் [ சாய் நாமம் ... ]
 ## Meaning
 
 Chanting the various names of God gives bliss. The name of Lord Sai, the patron of all religions, provides supreme bliss.

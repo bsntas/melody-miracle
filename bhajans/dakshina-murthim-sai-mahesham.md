@@ -32,7 +32,7 @@ Sanakaadi Yogi Jana Vanditha Sri Gurum [ Sathyam ... Sundaram ]
 
 ## Lyrics (Devanagari)
 
-दक्षिण मुरतहिं साई महेशं
+दक्षिण मूर्तिम् साई महेशं
 सत्यम शिवम् सुंदरम
 सुंदरम सुंदरम
 चिन्मय मुद्रम चिदानंद रूपम

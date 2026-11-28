@@ -20,8 +20,8 @@ Partisha Svayam Prakasha Lingam
 
 साई लिंगम स्मरामि सततं
 नाम रूप प्रपंचातीतम
-अगाम सार आत्मा लिंगम
-पार्टीश स्वयं प्रकाश लिंगम
+आगम सार आत्मा लिंगम
+पर्तीश स्वयं प्रकाश लिंगम
 ## Meaning
 
 Let me always meditate on Sai Lingam. His name and form transcend the phenomenal Universe. The self-effulgent Lingam is the essence of creation and life.

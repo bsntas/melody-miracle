@@ -32,10 +32,10 @@ Anantham Brahma
 
 ## Lyrics (Devanagari)
 
-सत्यम गणनाम अनंथम ब्रह्म (3)
+सत्यम ज्ञानम् अनंतम् ब्रह्म (3)
 सत्यम ब्रह्म
-गणनाम ब्रह्म
-अनंथम ब्रह्म
+ज्ञानम् ब्रह्म
+अनंतम् ब्रह्म
 ## Meaning
 
 Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Eternal Truth, Wisdom and who is Infinite.

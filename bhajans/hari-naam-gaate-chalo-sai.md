@@ -33,8 +33,8 @@ Jaya Parthi Vittala Jaya Sai Vittala (2) [ Madhava Govinda ... ]
 
 हरि नाम गाते चलो साई नाम गाते चलो
 माधव गोविंद गोविंद माधव नाम गाते चलो [ हरि नाम ... ]
-गोविंद विट्टल गोपाल विट्टल
-जय पर्ती विट्टल जय साई विट्टल (2) [ माधव गोविंद ... ]
+गोविंद विट्ठल गोपाल विट्ठल
+जय पर्ती विट्ठल जय साई विट्ठल (2) [ माधव गोविंद ... ]
 ## Meaning
 
 Let every moment be spent in singing and contemplating on the Lord's name Hari, Madhava, Govinda, Gopala, Vittala and Sai who dwells in Parthi.

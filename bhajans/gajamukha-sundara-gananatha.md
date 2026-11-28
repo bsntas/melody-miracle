@@ -36,13 +36,13 @@ Sarva Guni Ho Gananatha
 ## Lyrics (Devanagari)
 
 गजमुख सुंदर गणनाथ
-एक डांट शुभ गणनाथ
+एक दंत शुभ गणनाथ
 हे मोदक प्रिय गणनाथ
 पार्वती नंदन गणनाथ
 बुद्धि प्रदायक गणनाथ
 सिद्धि विनायक गणनाथ
 प्रथम तुम ही हो गणनाथ
-सर्व गुनी हो गणनाथ
+सर्व गुणी हो गणनाथ
 ## Meaning
 
 Glory to the beautiful elephant-faced Lord Ganesha. The lover of the sweet Modak and bearer of the single tusk, His presence is auspicious. Lord Ganesha is the son of Goddess Parvathi and bestows intellect and ability to His devotees. We worship Lord Ganesha first among all deities so that He can remove our obstacles, as He is verily the embodiment of all divine qualities.

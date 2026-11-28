@@ -82,7 +82,7 @@ Vimuktasarvapāpebhyo śivalokaṃ sa gacchati | |
 गणाष्टकं इदं पुण्यं भक्त्या यः पठेन्नरः
 विमुक्तसर्वपापेभ्यो शिवलोकं स गच्छेति ॥
 
---------- गणेश स्तोत्रम / गानाष्टकम ---------
+--------- गणेश स्तोत्रम / गणाष्टकम् ---------
 ## Meaning
 
 1. I salute the Lord of Ganas, who is one-tusked, having a huge body resplendent like molten gold, who has a huge belly, and big beautiful eyes. 

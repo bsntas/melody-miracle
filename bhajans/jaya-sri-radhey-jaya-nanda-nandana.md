@@ -36,10 +36,10 @@ Vittala Vittala Vittala Pandhari Natha Vittala
 
 जय श्री राधे जय नंद नंदन
 जय श्री राधे जय यदु नंदन
-विट्टल हरि विट्टल पांडुरंग विट्टल
-विट्टल हरि विट्टल पंढरी नाथ विट्टल
-विट्टल विट्टल विट्टल पांडुरंग विट्टल
-विट्टल विट्टल विट्टल पंढरी नाथ विट्टल
+विट्ठल हरि विट्ठल पांडुरंग विट्ठल
+विट्ठल हरि विट्ठल पंढरी नाथ विट्ठल
+विट्ठल विट्ठल विट्ठल पांडुरंग विट्ठल
+विट्ठल विट्ठल विट्ठल पंढरी नाथ विट्ठल
 ## Meaning
 
 Victory to Lord Krishna, the Lord of Radha and the son of Nanda of the Yadu clan. Victory to the Lord Panduranga (Vittala) of Pandharpur.

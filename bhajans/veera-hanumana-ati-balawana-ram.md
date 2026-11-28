@@ -32,12 +32,12 @@ Raghupathi Raghava Raja Ram Patitha Pavana Sita Ram (2) [ Veera Hanumana ... ]
 
 ## Lyrics (Devanagari)
 
-वीर हनुमान अति बलवान राम नाम रसियारी
-हे प्रभु मन (हो तपोवन) बसियारी [ वीर हनुमान ... ]
+वीर हनुमान अति बलवान राम नाम रसिया रे
+हे प्रभु मन (हो तपोवन) बसिया रे [ वीर हनुमान ... ]
 
 राम लक्ष्मण जानकी जय बोलो हनुमान की (2)  [ वीर हनुमान ... ]
 सीता राम जय सीता राम राधे श्याम जय राधे श्याम (2) [ वीर हनुमान ... ]
-रघुपति राघव राज राम पतित पावन सीता राम (2) [ वीर हनुमान ... ]
+रघुपति राघव राजा राम पतित पावन सीता राम (2) [ वीर हनुमान ... ]
 ## Meaning
 
 Glory to the valorous Hanuman, the one endowed with supreme strength, the one who incessantly chants the Holy name of Lord Rama and who has installed himself in the heart of the Lord. Victory to Lord Rama, His consort Sita and to His brother Lakshmana. Victory to Hanuman. Victory to Lord Krishna, the Lord of Radha. Glory to the King of Raghu clan, Lord Rama, the redeemer of the downtrodden.

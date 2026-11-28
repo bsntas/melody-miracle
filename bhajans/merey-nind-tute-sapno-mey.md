@@ -19,7 +19,7 @@ Anantha Sai Tum Ho Krupala [ Adhi Rath ... ]
 ## Lyrics (Devanagari)
 
 मेरे नींद टूटे सपनो मे
-आधी रथ प्रभु ए
+आधी रथ प्रभु आए
 रूप ज्योतिर्मय परम दयाल
 अनंत साई तुम हो कृपाल [ आधी रथ ... ]
 ## Meaning

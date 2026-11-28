@@ -19,7 +19,7 @@ Uma Maheshwara Tava Sharanam
 ## Lyrics (Devanagari)
 
 ॐ शिव ॐ शिव परात्पर शिव
-ओमकार आत्मक तव शरणम
+ओंकार आत्मक तव शरणम
 नमामि शंकर भवानी शंकर
 उमा महेश्वर तव शरणम
 ## Meaning

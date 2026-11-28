@@ -37,7 +37,7 @@ Parthi Puri Raghava Jai Jai Sai Ram
 रघु नंदन भाव भंजन जय जय श्री राम
 राजीव दल लोचन जय जय श्री राम
 रघुवीर रणधीर जय जय श्री राम
-पर्ती पूरी राघव जय जय साई राम
+पर्ती पुरी राघव जय जय साई राम
 ## Meaning
 
 Victory to Lord Rama who has Lotus eyes, the one who has the complexion of thick blue clouds, the one who belongs to the Raghu clan and destroys the miseries of devotees. Lord Rama is valiant warrior on the battlefield, is verily Sai Ram residing at Parthi.

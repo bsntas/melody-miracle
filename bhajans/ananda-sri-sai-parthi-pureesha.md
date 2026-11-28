@@ -32,7 +32,7 @@ Sundara Roopa Sri Satchidananda [ Sadananda Madhava ... ]
 आनंद श्री साई पर्ती पुरीश
 सदानंद माधव प्रशांति वास
 मंदार धर गोविंद मुकुंद
-सुंदर रूप श्री सत्चिदानंद [ सदानंद माधव ... ]
+सुंदर रूप श्री सच्चिदानंद [ सदानंद माधव ... ]
 ## Meaning
 
 O Lord Sai, dweller of Prashanthi Nilayam of Parthi, You are eternally blissful, beauty personified. You are embodiment of existence, awareness and bliss. You are Govinda (Krishna), the one who carried the Mandara mountain, who bestows Mukti (liberation) to devotees.

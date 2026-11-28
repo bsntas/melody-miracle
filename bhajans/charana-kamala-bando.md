@@ -30,8 +30,8 @@ Jo Trishavanto Piyo Charanamrutha Jeevan Mey Paavey Anando [ Charana Kamala ... 
 
 ## Lyrics (Bengali)
 
-চারানা কমলা ব্যান্ড সাি নাথ কে চারানা কমলা ব্যান্ড (2)
-যে ত্রিসাভান্ত পিয়ো চারণামৃতহে জীবন মেয়ে পাভেল আনন্দ [ চারানা কমলা ... ]
+চরণ কমলা বন্দো সাই নাথ কে চরণ কমলা বন্দো (2)
+যে ত্রিসাভান্ত পিয়ো চরণামৃত জীবন মে পাবে আনন্দ [ চরণ কমলা ... ]
 ## Meaning
 
 Offer salutations at the Lotus Feet of Lord Sai. Whoever pines for His nectar-like Feet will be filled with bliss throughout his lifetime.

@@ -29,7 +29,7 @@ Narayana Hari ( Sai ) Narayana
 ## Lyrics (Devanagari)
 
 श्री हरि जय हरि नंद मुकुंद हरि
-राधा रमन हरि नारायण
+राधा रमण हरि नारायण
 नारायण हरि ( साई ) नारायण
 ## Meaning
 

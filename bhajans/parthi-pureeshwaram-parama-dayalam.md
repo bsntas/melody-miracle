@@ -32,11 +32,11 @@ Shirdi (Parthi) Pureeshwaram Pranamamyaham
 
 ## Lyrics (Devanagari)
 
-पर्ती पूरीश्वरम परम दयालं
+पर्ती पुरीश्वरम् परम दयालं
 सद्गुरु देवम प्रणमाम्यहम
 (प्र) शांति निवासम जय साई नाथम
 नमामि नित्यं सत्य साई नाथम
-शिरडी (पर्ती) पूरीश्वरम प्रणमाम्यहम
+शिरडी (पर्ती) पुरीश्वरम् प्रणमाम्यहम
 ## Meaning
 
 We bow to the Guru of Gurus, Lord Sai of Parthi, the supremely compassionate resident of Prashanthi Nilayam. Victory to our Sai. We incessantly chant the name of Sathya Sai. He is the Lord of Parthi and Shirdi, we bow to Him.

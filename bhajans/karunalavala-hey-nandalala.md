@@ -23,7 +23,7 @@ Madhusudhana Hey Sai Gopala [ Ravela Ravela ... ]
 రావేలా రావేలా రావే గోపాల
 బృందావన బాల హే గోపి లోల
 మన మోహన హే శ్యామ గోపాల
-మధుసూధనా హే సాయి గోపాల [ రావేలా రావేలా ... ]
+మధుసూదన హే సాయి గోపాల [ రావేలా రావేలా ... ]
 ## Meaning
 
 O Compassionate son of Nanda, Gopala (Krishna), residing in Brindavan, the enchanter of Gopis and the destroyer of demon Madhu, please come. O Lord Sai, please come, You are none other than Gopala.

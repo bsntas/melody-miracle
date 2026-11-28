@@ -32,7 +32,7 @@ Parthi Pureeshwara Sai Paramesha
 संभव शिव शम्भो शम्भो
 नर्तन नटराज नटराज [ संभव शिव ... ]
 मृत्युंजय महेश महेश
-पर्ती पुरीश्वर साई परमेष
+पर्ती पुरीश्वर साई परमेश
 ## Meaning
 
 Chant the name of Lord Shiva who is the Cosmic dancer Nataraja, also known as Mruthyunjaya (Conqueror of death). He is none other than Lord Sai residing in Parthi.

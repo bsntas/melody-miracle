@@ -19,11 +19,11 @@ Parthi Purandara Sai Ranga Vittala
 
 ## Lyrics (Devanagari)
 
-श्री पुरंदर साई विट्टल
-श्री हरि माधव गोविंद विट्टल [ श्री पुरंदर ... ]
-पंढरी नाथ पांडुरंग विट्टल
-भक्त संरक्षक श्री कृष्ण विट्टल
-पर्ती पुरंदर साई रंग विट्टल
+श्री पुरंदर साई विट्ठल
+श्री हरि माधव गोविंद विट्ठल [ श्री पुरंदर ... ]
+पंढरी नाथ पांडुरंग विट्ठल
+भक्त संरक्षक श्री कृष्ण विट्ठल
+पर्ती पुरंदर साई रंग विट्ठल
 ## Meaning
 
 Chant the name of Vittala of Pandari (Lord Krishna). He is Lord Sai, the savior of His devotees and the resident of Puttaparthi.

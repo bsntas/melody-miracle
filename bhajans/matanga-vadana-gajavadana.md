@@ -36,7 +36,7 @@ Partheesha (Sayeesha) Sharanam Gajavadana
 विघ्न विनाशक पार्वती नंदन
 मंगल कारी गजवदन
 गजानन हे शुभानन
-पार्थीश (साईश) शरणम गजवदन
+पर्तीश (साईश) शरणम गजवदन
 ## Meaning
 
 We seek Your shelter oh the elephant-faced Lord Ganesha, we surrender to You. You are the remover of obstacles. Oh the son of Parvathi, You bestow auspiciousness and well being. You are the Lord of Parthi, we surrender to You.

@@ -38,7 +38,7 @@ Partheesha Narayana
 हरि गोपाल नारायण
 हरि हरि नारायण
 हृषिकेश नारायण
-पार्थीश नारायण
+पर्तीश नारायण
 ## Meaning
 
 Worship Lord Narayana who is none other than Hari, Govinda, Gopala, the master of senses and who has incarnated in Parthi as Lord Sai.

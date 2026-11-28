@@ -28,8 +28,8 @@ Pavana Charana Karuna Bharana
 ## Lyrics (Devanagari)
 
 गिरिधारी गिरिधारी मुरली श्याम मुरारी
-राधा रमन वेद भरन
-पावन चरण करुणा भरन
+राधा रमण वेद भरण
+पावन चरण करुणा भरण
 ## Meaning
 
 We chant your name Giridhari the enchanting flute player having dark blue complexion, beloved of Radha, embodiment of Vedas and kindness having divine lotus feet.

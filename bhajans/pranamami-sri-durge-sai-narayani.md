@@ -33,7 +33,7 @@ Mahamaya Dukha Haarini
 प्रणमामि श्री दुर्गे साई नारायणी
 जय जगदम्बे देवी भवानी [ प्रणमामि श्री ... ]
 जय महिषासुर संहारिणी
-महामाय दुख हारिणी
+महामाया दुख हारिणी
 ## Meaning
 
 We offer our obeisance to You, Mother Durga (Sister of Vishnu), Jagad Ambe (the Mother of the Universe) and Devi Bhavani, the destroyer of the cycle of birth and death, the destroyer of the demon Mahishasura (ego) and the remover of miseries and the vast illusion or Maya (ignorance).

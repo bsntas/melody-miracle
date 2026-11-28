@@ -36,7 +36,7 @@ Janani Durge Varadey Mata
 जगन्माते शक्ति दुर्गे (2) [ जगदम्बे ... ]
 कुमार गणनाथाम्ब कल्याणी श्यामलाम्ब
 जननी दुर्गे वरदे माता
-(अम्बा) उमा माहेश्वरी कलावती [ जगन्माते ... ]
+(अम्बा) उमा महेश्वरी कलावती [ जगन्माते ... ]
 ## Meaning
 
 Bhavani or Durga is the Goddess and Mother of the entire Universe. Chant the various names of Mother Goddess, Janani, Uma Maheshwari, Sharada, Kalyani, Shyamala, Durga and Kalavathi who confer boons to the devotees.

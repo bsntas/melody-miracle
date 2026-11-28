@@ -35,9 +35,9 @@ Partheeshwaraya Sai Ganesha
 
 गजवदन गणेश्वर
 सुरमुनि सेवित विघ्न विनाश [ गजवदन … ]
-श्वेताम्भर धर प्रणव स्वरूप
+श्वेताम्बर धर प्रणव स्वरूप
 मंगल दायक पाप विनाशक
-पार्थेष्वरय साई गणेश
+पर्तीश्वराय साई गणेश
 ## Meaning
 
 Glory to the Lord of the Ganas, Lord Ganesha, the elephant-faced one, the destroyer of obstacles and who is worshipped by the sages and noble people. Glory to one clad in white, the very embodiment of Om, who bestows auspiciousness and destroys our sins. Salutations to the Lord of Parthi who is verily Lord Ganesha.

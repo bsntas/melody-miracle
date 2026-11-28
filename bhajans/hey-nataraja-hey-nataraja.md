@@ -33,9 +33,9 @@ Sai Manohara Shiva Raja
 हे नटराज हे नटराज
 नट शिव शंकर नटराज
 अम्बुज लोचन नटराज
-आनंद तांडव शिव राज
+आनंद तांडव शिव राजा
 शक्ति महेश नटराज
-साई मनोहर शिव राज
+साई मनोहर शिव राजा
 ## Meaning
 
 Hail the Lord of Dance, Lotus eyed, Lord of Mother Shakthi, who performs the celestial dance who has now come down as Lord Sai.

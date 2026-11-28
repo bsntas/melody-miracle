@@ -34,7 +34,7 @@ Palita Bhuvana Aashritha Phalada
 जय जय गौरी वर शंकर [ जय जय गंगाधर ... ]
 अर्ध शरीर अलंकृत गिरिजा
 पर्ती पुरीश्वर पावन चरित
-पलीत भुवन आश्रित फलद
+पालित भुवन आश्रित फलद
 ## Meaning
 
 Sing the Glory of the one who holds Mother Ganges on His head, Lord Shiva, the beloved of Mother Gowri. Lord Sai, the Lord of Parthi is verily Lord Shiva whose half body is adorned by Mother Girija and who nourishes the world, grants welfare and has a sacred history.

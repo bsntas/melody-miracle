@@ -36,7 +36,7 @@ Gopi Vallabha Nanda Kishoram
 रामम वन्दे दशरथ तनयम्
 सीता वल्लभ रघुकुल तिलकम
 मुरलीधर सुकुमार शरणम
-गोपी वल्लभ नंद किशोराम
+गोपी वल्लभ नंद किशोरम्
 ## Meaning
 
 I bow to the little Krishna, the son of Nanda, consort of Radha, the one who stole butter, who plays the flute and had a tender body, was the beloved guardian of Gopikas. I bow to Rama, the son of Dasharatha, consort of Sita and the crown of the Raghu dynasty.

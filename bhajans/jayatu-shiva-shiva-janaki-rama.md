@@ -36,7 +36,7 @@ Tapatraya Samharanam
 त्याग करो अभिमान
 ध्यान करो हरि नाम [ जयतु शिव ... ]
 तारक नाम स्मरणम
-तापत्रय सम्हारनाम
+तापत्रय संहरणम्
 ## Meaning
 
 Chant the Glory of Lord Shiva, Janaki Rama, Raghu Nandana, Radhey Shyam. Shed your Ego and Chant Hari's Name, which destroys our Sin and helps us to cross the cycle of Births.

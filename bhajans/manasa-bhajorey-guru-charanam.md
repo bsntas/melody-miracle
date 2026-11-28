@@ -41,7 +41,7 @@ Omkaram Baba Omkaram Baba Omkaram Baba Om Namo Baba
 साई नाथ सद्गुरु जय जय
 ॐ नमः शिवाय ॐ नमः शिवाय ॐ नमः शिवाय शिवाय नमः ॐ
 अरुणाचल शिव अरुणाचल शिव अरुणाचल शिव अरुण शिवोम
-ओमकाराम बाबा ओमकाराम बाबा ओमकाराम बाबा ॐ नमो बाबा
+ओंकारम् बाबा ओंकारम् बाबा ओंकारम् बाबा ॐ नमो बाबा
 ## Meaning
 
 O mind, adhere to the feet of the Guru by singing His glory and take refuge under His feet, which enables us to cross the unconquerable ocean of life. Glory be to the venerable Guru Sainath. Chant repeatedly 'Om Nama Shivaya', 'Arunachala Shiva'. Prostrations to Baba who is the embodiment of Om.

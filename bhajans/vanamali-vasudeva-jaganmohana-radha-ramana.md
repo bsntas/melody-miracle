@@ -30,10 +30,10 @@ Radha Ramana Radha Ramana (4)
 
 ## Lyrics (Devanagari)
 
-वनमाली वासुदेव जगन्मोहन राधा रमन
-जगन्मोहन राधा रमन (2)
-शशि वदन सरसिज नयन जगन्मोहन राधा रमन (3)
-राधा रमन राधा रमन (4)
+वनमाली वासुदेव जगन्मोहन राधा रमण
+जगन्मोहन राधा रमण (2)
+शशि वदन सरसिज नयन जगन्मोहन राधा रमण (3)
+राधा रमण राधा रमण (4)
 ## Meaning
 
 Oh Lord Krishna, adorning the garland made of forest flowers, You attract all minds and the whole world. Your charming bright face which is like a shining moon and Your lotus eyes are admired by Radha.

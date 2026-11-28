@@ -33,7 +33,7 @@ Parvathi Ramana Sadashiva [ Hara Hara ]
 अम्बा सहित साम्ब सदाशिव
 हर हर हर हर महादेव
 हर हर हर हर महादेव शम्भो
-पार्वती रमन सदाशिव [ हर हर ]
+पार्वती रमण सदाशिव [ हर हर ]
 ## Meaning
 
 We Pray to Shiva, who is accompanied by Mother Parvathi. We chant the names of Mahadeva, the divine consort of Parvathi.

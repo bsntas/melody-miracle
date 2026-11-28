@@ -25,7 +25,7 @@ Parthipurisha Pavana Purusha
 गोपाल साई नारायण [ माधव जय ... ]
 कलिमल हरि साई मुरारी
 जय बाबा जय नारायण
-पारथीपुरीष पावन पुरुष
+पर्तीपुरीश पावन पुरुष
 ## Meaning
 
 Victory to Sai Narayana, the incarnation of Madhava and Gopala. Glory to Sai, the Lord of Parthi and the Supreme being, the destroyer of evil and of the demon Mura.

@@ -36,9 +36,9 @@ Chandrakaladhara Parvathi Ramana
 शिव शिव शम्भो महेश गिरीश
 हर हर साई महादेव [ शिव शिव ... ]
 नंदी वाहन नाग भूषण
-फाल लोचन त्रिपुर सम्हारि
-परम पुरुष शिव गंगा धरी
-चंद्रकलाधर पार्वती रमन
+फाल लोचन त्रिपुर संहारी
+परम पुरुष शिव गंगा धारी
+चंद्रकलाधर पार्वती रमण
 ## Meaning
 
 Salutations to Lord Sai who is none other than Lord Shiva, the consort of Parvathi. Salutations to the one who resides on Mount Kailasa, who moves around on Nandi, the celestial Bull, who wears the serpent as an ornament around His neck, has a third eye on the forehead, holds the sacred river Ganga and crescent moon on His head and who slayed the demon Tripura.

@@ -31,10 +31,10 @@ Murahara Ranga Harey Vittala
 
 ## Lyrics (Devanagari)
 
-पुरंदर रंग हरे विट्टल
-पंढरी रंग हरे विट्टल [ पुरंदर रंग ... ]
-नरहरि रंग हरे विट्टल
-मुरहर रंग हरे विट्टल
+पुरंदर रंग हरे विट्ठल
+पंढरी रंग हरे विट्ठल [ पुरंदर रंग ... ]
+नरहरि रंग हरे विट्ठल
+मुरहर रंग हरे विट्ठल
 ## Meaning
 
 Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the Lord of Pandharpur, Murahara Ranga, the glorious one who slayed the demon Mura. Chant the name of Lord Hari, who has taken human form.

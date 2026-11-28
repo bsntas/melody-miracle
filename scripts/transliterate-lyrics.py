@@ -119,7 +119,8 @@ his her him its which what when where how love lord god heart divine truth peace
 speed low high repeat chorus times line verse slow fast once twice a chant each after
 before end start both group leader second first third tempo then again praise glory
 mother father children called born like towards english version
-translation meaning'''.split())
+translation meaning bestows strength bliss liberation wears golden orange colored robe
+performs astonishing unprecedented deeds good health removes calamities grants faster'''.split())
 
 
 def is_english(text):

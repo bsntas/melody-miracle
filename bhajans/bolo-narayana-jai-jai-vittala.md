@@ -32,11 +32,11 @@ Sri Ranga Vittala Sai Ranga Vittala
 
 ## Lyrics (Devanagari)
 
-बोलो नारायण जय जय विट्टल
-साई नारायण रंग रंग विट्टल [ बोलो नारायण ... ]
-गोविंद विट्टल राकुमायी विट्टल
-गोपाल विट्टल पांडुरंग विट्टल
-श्री रंग विट्टल साई रंग विट्टल
+बोलो नारायण जय जय विट्ठल
+साई नारायण रंग रंग विट्ठल [ बोलो नारायण ... ]
+गोविंद विट्ठल राकुमायी विट्ठल
+गोपाल विट्ठल पांडुरंग विट्ठल
+श्री रंग विट्ठल साई रंग विट्ठल
 ## Meaning
 
 Let us chant the many names of the Lord: Narayana, Vittala, Govinda, Gopala, Panduranga and Sai who is verily Lord Narayana.

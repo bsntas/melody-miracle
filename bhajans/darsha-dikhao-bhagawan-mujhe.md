@@ -38,7 +38,7 @@ Pooran Karo Merey Man Ki Kamna
 तुम जानत सब अंतर्यामी
 दीजो मेरे प्रभु अमृत वाणी
 तुम हो मेरे आत्मा राम बाबा
-पूर्ण करो मेरे मन की कामन
+पूर्ण करो मेरे मन की कामना
 ## Meaning
 
 Show me Your Divine Form, O Lord Sai, You are omniscient, You are the in-dweller. Give me Your nectarine message, O my Lord. You are my Atma Ram (in-dweller). Please fulfill my heart's desire, O Lord.

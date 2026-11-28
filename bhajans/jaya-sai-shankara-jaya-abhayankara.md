@@ -34,7 +34,7 @@ Vyagrambara Dhara Shiva Hara Hey Shiva Hara Hey Shiva Hara Hey
 जय साई शंकर जय अभयंकर
 साम्ब सदाशिव शिव हर हे शिव हर हे शिव हर हे [ जय साई ... ]
 जय गंगाधर जय बिम्बाधर
-व्यग्रमबार धर शिव हर हे शिव हर हे शिव हर हे
+व्याघ्राम्बर धर शिव हर हे शिव हर हे शिव हर हे
 ## Meaning
 
 Glory to Lord Sai who is verily Lord Shankara (Shiva) who bestows freedom from fear, the one whose other half is 'Amba' (Parvathi). He is also known as Hara, He holds the river Ganga and crescent moon on His head and sits on tiger skin.

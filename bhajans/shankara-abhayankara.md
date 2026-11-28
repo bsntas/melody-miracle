@@ -38,7 +38,7 @@ Sabha Pathey (Krupa Nidhey) Manohara
 साम गान प्रियकर
 साई जग वंदन
 परमेश्वर महेश्वर
-सभ पते (कृपा निधे) मनोहर
+सभा पते (कृपा निधे) मनोहर
 ## Meaning
 
 Glory to Lord Shankara who dispels all fears, the one who is the ocean of mercy, the one who is most beautiful and the one who loves music. We offer our salutations to the Lord of the Universe, Lord Sai.

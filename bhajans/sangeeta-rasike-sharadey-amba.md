@@ -30,8 +30,8 @@ Bhaktha Kalpalatikey Vidya Pathey
 
 संगीत रसिके शारदे (अम्बा)
 सदानंद रूपिणी सरस्वती [ संगीत रसिके ... ]
-भाव राग लय गान विलोलेय
-भक्त कल्पलतिकेय विद्या पते
+भाव राग लय गान विलोले
+भक्त कल्पलतिके विद्या पते
 ## Meaning
 
 Salutations to You, Oh Mother Saraswathi, You are passionate about music, You are eternally in bliss, You are the indomitable support for all Your devotees and You bestow knowledge to all.

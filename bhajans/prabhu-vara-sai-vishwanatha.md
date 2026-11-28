@@ -25,7 +25,7 @@ Daasa Tumharo Deena Natha
 तुम हो माता तुम हो पिता
 तुम हो सर्व सम्बुद्ध विधाता
 तव पद शरणम अनाथ नाथ
-दास तुम्हरो दीन नाथ
+दास तुम्हारो दीन नाथ
 ## Meaning
 
 Have mercy, O Lord Sai, the Lord of the Universe, our mother, father and bestower of knowledge. We take refuge at Your feet, which protect the helpless and the forsaken.

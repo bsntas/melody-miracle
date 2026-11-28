@@ -33,11 +33,11 @@ Sindhura Vadana Pankaja Charana Ganapathi Bappa Moriya
 ## Lyrics (Devanagari)
 
 जय गणराय श्री गणराय
-जय गणराय श्री गणराय मंगल मूर्ति मोरिय
+जय गणराय श्री गणराय मंगल मूर्ति मोरया
 सिद्धि विनायक मंगल दाता
-अष्ट विनायक मंगल दायक मंगल मूर्ति मोरिय
+अष्ट विनायक मंगल दायक मंगल मूर्ति मोरया
 सिंदूर वदन पंकज चरण
-सिंदूर वदन पंकज चरण गणपति बाप्प मोरिय
+सिंदूर वदन पंकज चरण गणपति बाप्पा मोरया
 ## Meaning
 
 Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and is also the personification of auspiciousness. Salutations at Thy lotus feet, O elephant-faced Lord.

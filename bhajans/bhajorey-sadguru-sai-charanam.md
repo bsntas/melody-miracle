@@ -32,7 +32,7 @@ Paapa Vinashaka Partheesha Charanam
 भजो रे सद्गुरु साई चरणम
 पावन चरणम पद्मदल चरणम [ भजो रे सद्गुरु ... ]
 मुक्ति दायक मोहन चरणम
-पाप विनाशक पार्थीश चरणम
+पाप विनाशक पर्तीश चरणम
 ## Meaning
 
 O Mind, worship the Lotus Feet of Divine Preceptor Sai, the sacred and beautiful Feet of Lord Sai, which takes you to liberation and destroys all sins.

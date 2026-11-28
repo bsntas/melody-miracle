@@ -29,8 +29,8 @@ Jaya Vittala Panduranga (3)
 
 ## Lyrics (Devanagari)
 
-जय विट्टल विट्टल विट्टल जय विट्टल पांडुरंग
-जय विट्टल पांडुरंग (3)
+जय विट्ठल विट्ठल विट्ठल जय विट्ठल पांडुरंग
+जय विट्ठल पांडुरंग (3)
 ## Meaning
 
 Chant incessantly the name of Vittala. Victory to Lord Panduranga, the one standing on a brick.

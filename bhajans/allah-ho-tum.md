@@ -31,9 +31,9 @@ Satchidananda Sai Tera Brindavana Shubh Dham
 ## Lyrics (Devanagari)
 
 अल्लाह हो तुम ईश्वर भी तुम महावीर नानक राम
-पार्थीश साई शंकर तुम ही हो मेरे प्राण [ अल्लाह हो ... ]
+पर्तीश साई शंकर तुम ही हो मेरे प्राण [ अल्लाह हो ... ]
 ज़ोहराष्ट्र येसु बुद्ध तुम हो सब के पालनहार
-सत्चिदानंद साई तेरा बृन्दावन शुभ धाम
+सच्चिदानंद साई तेरा बृन्दावन शुभ धाम
 ## Meaning
 
 O Sai who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahavira, Nanak, Ram. O Sai Shankara of Parthi, You are our very life, our protector and the embodiment of existence, knowledge and bliss.

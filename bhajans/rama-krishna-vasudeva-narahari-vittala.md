@@ -35,17 +35,17 @@ Vittala Vittala Parthi Ranga Vittala
 
 ## Lyrics (Devanagari)
 
-राम कृष्ण वासुदेव नरहरि विट्टल
-हरे राम विट्टल हरे कृष्ण विट्टल
-पांडुरंग पुरंदर पंढरी विट्टल
-शिरडी साई विट्टल पर्ती साई विट्टल [ पांडुरंग ... ]
-सत्य साई विट्टल पर्ती (प्रेम) साई विट्टल
-सत्य धर्म विट्टल शांति प्रेम विट्टल
-साई विट्टल सर्वं विट्टल
-विट्टल विट्टल पांडुरंग विट्टल
-विट्टल विट्टल पर्ती रंग विट्टल
-विट्टल विट्टल साई रंग विट्टल
-विट्टल विट्टल पर्ती रंग विट्टल
+राम कृष्ण वासुदेव नरहरि विट्ठल
+हरे राम विट्ठल हरे कृष्ण विट्ठल
+पांडुरंग पुरंदर पंढरी विट्ठल
+शिरडी साई विट्ठल पर्ती साई विट्ठल [ पांडुरंग ... ]
+सत्य साई विट्ठल पर्ती (प्रेम) साई विट्ठल
+सत्य धर्म विट्ठल शांति प्रेम विट्ठल
+साई विट्ठल सर्वं विट्ठल
+विट्ठल विट्ठल पांडुरंग विट्ठल
+विट्ठल विट्ठल पर्ती रंग विट्ठल
+विट्ठल विट्ठल साई रंग विट्ठल
+विट्ठल विट्ठल पर्ती रंग विट्ठल
 ## Meaning
 
 Chant the names of Lord Rama, Krishna, Vasudeva, Hari who have incarnated in human form. Glory to Lord Vittala, who is Rama and Krishna. Lord Panduranga, the indweller of the heart, is verily Lord Sai of Shirdi and Parthi. He who preaches Truth, Righteousness, Peace is Sai, who encompasses all. Sing the glory of Panduranga Vittala.

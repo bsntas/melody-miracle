@@ -35,7 +35,7 @@ Shirdi (Parthi) Puri Ke Sai Bhagawan
 पर्तीपुरी के साई भगवान [ भजो रे मानस ... ]
 ईश्वर अल्लाह तेरे नाम
 येसु बुद्ध भी तेरे नाम
-शिरडी (पर्ती) पूरी के साई भगवान
+शिरडी (पर्ती) पुरी के साई भगवान
 ## Meaning
 
 O mind, worship and chant the name of Sai, the Lord of Parthi and Shirdi. Eshwar, Allah, Yesu, Buddha are all His names.

@@ -32,7 +32,7 @@ Sai Murari Satchidananda
 नटवर नागर नंद मुकुंद
 बृन्दावन घन श्याम गोविंद
 राधा माधव आनंद चंद
-साई मुरारी सत्चिदानंद
+साई मुरारी सच्चिदानंद
 ## Meaning
 
 Krishna the embodiment of dance, is the darling son of Nanda, who grants liberation. The dark cloud hued protector of all beings, who lived in Brindavan. He shared the divine happiness with Radha. He is our Sai, bestowing truth, awareness and bliss and destroys any evil in us just as he annihilated Mura, the demon.

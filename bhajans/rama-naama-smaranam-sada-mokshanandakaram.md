@@ -29,11 +29,11 @@ Sri Sai Naama Smaranam Sada Sarva Anandakaram
 
 ## Lyrics (Devanagari)
 
-राम नाम स्मरणम सदा मोक्षानंदकराम
+राम नाम स्मरणम सदा मोक्षानंदकरम्
 श्री कृष्ण नाम स्मरणम सदा हृदय कुतूहलम
-श्री गोविंद नाम स्मरणम सदा लक्ष्मी कृपाकर्म
-श्री आंजनेय स्मरणम सदा धैर्यानंदकराम
-श्री साई नाम स्मरणम सदा सर्व आनंदकराम
+श्री गोविंद नाम स्मरणम सदा लक्ष्मी कृपाकरम्
+श्री आंजनेय स्मरणम सदा धैर्यानंदकरम्
+श्री साई नाम स्मरणम सदा सर्व आनंदकरम्
 ## Meaning
 
 Chanting Rama's name continuously confers liberation. Chanting Krishna's name repeatedly confers enthusiasm in the Heart. Chanting Govinda's name repeatedly confers prosperity. Chanting the Name of Anjaneya (Hanuman) continuously confers courage or fearlessness. Chanting the Name of Sai always confers bliss for all.

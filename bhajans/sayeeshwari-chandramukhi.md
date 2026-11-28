@@ -31,7 +31,7 @@ Sharanam Sharanam Jaganmayi
 ## Lyrics (Devanagari)
 
 साईश्वरी चंद्रमुखी
-शरणागतः परिपालिनी
+शरणागत परिपालिनी
 शाश्वत आनंद दायिनी
 शरणम शरणम जगन्मयी
 ## Meaning

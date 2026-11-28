@@ -38,9 +38,9 @@ Om Namah Sivaya Namah Shivaya (3)
 पार्वती पते पशुपते [ कैलास पते ... ]
 शम्भो शंकर शिरडी (पर्ती) पते
 गंगा जटाधर गौरी पते
-सत्य साई परमेष पते (श्री)
+सत्य साई परमेश पते (श्री)
 
-ॐ नमः सिवाय नमः शिवाय (3)
+ॐ नमः शिवाय नमः शिवाय (3)
 ## Meaning
 
 Chant the name of Lord Shiva, the Lord of Kailasa who is the ocean of compassion. He is the consort of Mother Parvathi and is the Lord of Animals. Lord Sai of Shirdi and Parthi is verily Lord Shiva, the one who has Ganges on His head and is the consort of Gowri. Lord Sathya Sai is the Supreme Lord of the Universe.
