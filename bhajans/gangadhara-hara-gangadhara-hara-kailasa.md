@@ -30,7 +30,7 @@ Sathya Sai Shiva Shankara
 ## Lyrics (Devanagari)
 
 गंगाधर हर गंगाधर हर कैलास नाथ प्रभु शंकर
-भाव नाश भाव बंध विमोचन
+भव नाश भव बंध विमोचन
 सत्य साई शिव शंकर
 ## Meaning
 

@@ -29,7 +29,7 @@ Narayan Narayan Narayan Sriman Narayan (2)
 
 ## Lyrics (Devanagari)
 
-अलख निरंजन भाव भय भंजन नारायण नारायण
+अलख निरंजन भव भय भंजन नारायण नारायण
 नारायण नारायण नारायण श्रीमान नारायण (2)
 ## Meaning
 

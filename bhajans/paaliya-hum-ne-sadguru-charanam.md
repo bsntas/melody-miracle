@@ -31,7 +31,7 @@ Sri Sai Charanam Sab Dukha Haranam [ Sadguru Charanam ]
 ## Lyrics (Devanagari)
 
 पालिय हम ने सद्गुरु चरणम
-सद्गुरु चरणम भाव भय हरणम् [ पालिय हम ... ]
+सद्गुरु चरणम भव भय हरणम् [ पालिय हम ... ]
 श्री साई चरणम सब दुख हरणम् [ सद्गुरु चरणम ]
 ## Meaning
 

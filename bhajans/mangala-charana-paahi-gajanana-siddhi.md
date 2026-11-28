@@ -35,7 +35,7 @@ Bhava Bhaya Haari Sathya Sanathana [ Parvathi Tanaya ... ]
 मंगल चरण पाहि गजानन सिद्धि विनायक देव
 पार्वती तनय सिंदूर वदन सिद्धि विनायक देव
 मूषिक वाहन शम्भो नंदन
-भाव भय हारी सत्य सनातन [ पार्वती तनय ... ]
+भव भय हारी सत्य सनातन [ पार्वती तनय ... ]
 ## Meaning
 
 Praise be to Lord Ganesha, the granter of auspiciousness. His vehicle is the mouse. He removes the fears of the world. He is the son of Mother Parvathi. He grants spiritual prowess.

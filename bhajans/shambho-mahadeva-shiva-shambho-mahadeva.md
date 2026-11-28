@@ -31,7 +31,7 @@ Om Namah Shivaya Om Om Namah Shivaya Om
 ## Lyrics (Devanagari)
 
 शम्भो महादेव शिव शम्भो महादेव
-हर हराय भाव भवाय शिव शिवाय नमः ॐ
+हर हराय भव भवाय शिव शिवाय नमः ॐ
 ॐ नमः शिवाय ॐ ॐ नमः शिवाय ॐ
 ## Meaning
 

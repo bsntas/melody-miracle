@@ -33,12 +33,12 @@ Niranjana Vijayee Bhava (Bolo) (2)
 
 ## Lyrics (Devanagari)
 
-जय विजयी भाव जय विजयी भाव
-भाव भय नाश हनुमंत
+जय विजयी भव जय विजयी भव
+भव भय नाश हनुमंत
 पावन कुमार पावन वीर
 अति बलवंत हनुमंत
 अंजनी पुत्र वीरांजनेय
-निरंजन विजयी भाव (बोलो) (2)
+निरंजन विजयी भव (बोलो) (2)
 ## Meaning
 
 Victory to the Lord Hanuman, the one who removes the fear of repetitive Births. The son of Pavana and Anjana is blemishless and is of extraordinary strength.

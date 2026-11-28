@@ -29,9 +29,9 @@ Sharavana Bhava Guha Sai Muruga
 ## Lyrics (Tamil)
 
 ஓம் முருக ஜய முருக
-வ முருக வடிவேல் அழகா
+வா முருக வடிவேல் அழகா
 ஷக்தி வடிவேலா சாய் முருக
-சரவண பாவ குஹா சாய் முருக
+சரவண பவ குஹா சாய் முருக
 ## Meaning
 
 We offer our prayers to Karthikeya, son of Shiva and Parvathi who is also knows as Subrahmanya and Muruga. He is powerful as He is the Commander in chief of the army of Deities. He who holds the powerful spear of liberation (vadivela), is offered prayers to grant peace and protect us from mortal worries. We surrender to the worshipful Sai Muruga, who dwells in the cave (Guha) of our heart.

@@ -34,7 +34,7 @@ Sri Sai Ranga Bhava Bhaya Haari
 नाचे त्रिभंग कृष्ण मुरारी
 बाजे मृदंग मंजुल भेरी [ नाचे ... ]
 करुणांत रंग युग अवतारी
-श्री साई रंग भाव भय हारी
+श्री साई रंग भव भय हारी
 ## Meaning
 
 Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let the percussion instrument Mrudanga and the temple drums beat. O Lord of Compassion, the Avatar of this age, O Sai, salutations to Thee, who removes the fear of this worldly existence.

@@ -34,7 +34,7 @@ Deenan Ke Tum Bhava Bhaya Haari (2)
 मधुवन मुरली श्याम मुरारी
 साँवरिया मोरे रास विहारी
 गोकुल नंदन हे गिरिधारी
-दीनन के तुम भाव भय हारी (2)
+दीनन के तुम भव भय हारी (2)
 ## Meaning
 
 O dear Lord Krishna who danced the Raasa leela (celestial dance), O dear child of Gokula who lifted the Govardhan mountain and the one who removes the fear of birth and death, salutations to Thee.

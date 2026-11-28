@@ -33,11 +33,11 @@ Bhavaya Bhava Bhava Haraya Hara Hara [ Om Namah ]
 
 ## Lyrics (Devanagari)
 
-शिवाय शिव शिव भवाय भाव भाव
+शिवाय शिव शिव भवाय भव भव
 ॐ नमः शिवाय नमः शिवाय
-शिवाय शिव शिव भवाय भाव भाव
+शिवाय शिव शिव भवाय भव भव
 ॐ नमः शिवाय नमः शिवाय
-भवाय भाव भाव हराय हर हर [ ॐ नमः ]
+भवाय भव भव हराय हर हर [ ॐ नमः ]
 ## Meaning
 
 Chant the name of Shiva with the mantra "Om Namah Shivaya" which dispels one's worldly miseries.

@@ -4,7 +4,9 @@
 Transliteration is word by word through a reviewed dictionary per script
 (scripts/translit/<code>.tsv: "roman<TAB>native", one word per line). Words
 missing from the dictionary are looked up with Google Input Tools and added,
-so the dictionary only ever grows and stays hand-editable.
+so the dictionary only ever grows and stays hand-editable. An entry whose roman
+side has several words ("bhava raga<TAB>भाव राग") is a phrase: it wins over the
+single-word entries, for words whose spelling depends on context.
 
     python scripts/transliterate-lyrics.py           # fetch missing words + write
     python scripts/transliterate-lyrics.py --offline # write using the dictionary only
@@ -174,6 +176,12 @@ def iast(text):
 
 def convert(text, d, code):
     def words(chunk):
+        # Phrases first, longest first; their output has no roman letters left
+        # for the word pass below to touch
+        for roman in sorted((r for r in d if ' ' in r), key=len, reverse=True):
+            pattern = r"(?<![A-Za-z'])" + r'\s+'.join(map(re.escape, roman.split())) + r"(?![A-Za-z'])"
+            chunk = re.sub(pattern, lambda m: d[roman], chunk, flags=re.I)
+
         def sub(m):
             w = m.group(0)
             s, e = m.span()

@@ -32,7 +32,7 @@ Bhava Bhaya Nashaka Vinayakam
 भजो रे मानस गणनाथम्
 विघ्न विनाशक विनायकम् [ भजो रे मानस ... ]
 बुद्धि प्रदायक गजाननं
-भाव भय नाशक विनायकम्
+भव भय नाशक विनायकम्
 ## Meaning
 
 O mind! adore Ganapathi (elephant headed god) who is leaderless, who bestows intellect, destroys the fear of worldly miseries.

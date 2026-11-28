@@ -34,7 +34,7 @@ Bhava Dukha Bhanjana Om Namah Om
 गौरी सुताय ॐ नमः ॐ
 लम्बोदराय ॐ नमः ॐ [ गौरी सुताय ... ]
 विघ्नेश्वराय ॐ नमः ॐ
-भाव दुख भंजन ॐ नमः ॐ
+भव दुख भंजन ॐ नमः ॐ
 ## Meaning
 
 We bow to Lord Ganesha, son of Mother Gowri, remover of obstacles and destroyer of sorrows.

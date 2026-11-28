@@ -34,13 +34,13 @@ Sai Va Va Va
 
 ## Lyrics (Tamil)
 
-சிவ குமரனே ஷக்தி பாலனே வ வ வ
-சரவண பாவ குஹா ஷண்முக வேல வ வ வ
-ஓம்கார தத்துவமே நீ வ வ வ
-பர்த்திபுரீசா சாய் நாத வ வ வ
-கந்தா வ வ வ
-வேல வ வ வ
-சாய் வ வ வ
+சிவ குமரனே ஷக்தி பாலனே வா வா வா
+சரவண பவ குஹா ஷண்முக வேல வா வா வா
+ஓம்கார தத்துவமே நீ வா வா வா
+பர்த்திபுரீசா சாய் நாத வா வா வா
+கந்தா வா வா வா
+வேல வா வா வா
+சாய் வா வா வா
 ## Meaning
 
 Grace us with Your presence, O Lord Shanmukha, son of Shiva and Shakthi (Parvathi). You are the inner meaning of Omkara. Please come, O Lord Sai, residing in Parthi.

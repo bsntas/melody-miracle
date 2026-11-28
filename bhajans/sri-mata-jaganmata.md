@@ -31,7 +31,7 @@ Jagadharani Mata Bhava Haarini Mata
 श्री माता जगन्माता
 साई माता शशि गौरी माता
 धरणी माता परिपूरणी माता
-जगाधरी माता भाव हारिणी माता
+जगाधरी माता भव हारिणी माता
 ## Meaning
 
 O Mother Sai, the mother of the Universe, the mother of auspiciousness, the one who fulfills all our wishes and liberate us from this materialistic world, who is none other than the Mother Earth, our salutations to You.

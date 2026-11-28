@@ -31,13 +31,13 @@ Vijayee Bhava
 
 ## Lyrics (Devanagari)
 
-जय जय जय विजयी भाव
+जय जय जय विजयी भव
 जय जय जय पर्तीश्वर
 जय जय शिव शक्तीश्वर
 जय जय जय विधीश्वर
 जय जय हालाहल धर
-जय जय जय विजयी भाव (3)
-विजयी भाव
+जय जय जय विजयी भव (3)
+विजयी भव
 ## Meaning
 
 Victory to Lord Sathya Sai, the Lord of Parthi, the embodiment of Shiva and Shakthi. Victory to the One who holds poison in His throat (symbol of sacrifice) and who is also known as Vaidheeswara.
