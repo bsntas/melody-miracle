@@ -2579,38 +2579,72 @@ class App {
       srcEl.style.display = 'none';
     }
 
-    const fmtPitch = (indian, western) => {
-      if (!indian && !western) return '';
-      if (indian && western) return `${indian} · ${western}`;
-      return indian || western;
+    // Pitch is what a singer needs first, so it leads; the rest is supporting detail.
+    const pitchTile = (who, indian, western, combined) => {
+      const main = indian || western || combined;
+      if (!main) return '';
+      const sub = [indian ? western : '', b.scale].filter(Boolean).join(' · ');
+      return `
+        <div class="bd-pitch pitch-${who.toLowerCase()}">
+          <span class="bd-pitch-label">${who}</span>
+          <span class="bd-pitch-main">${escHtml(main)}</span>
+          ${sub ? `<span class="bd-pitch-sub">${escHtml(sub)}</span>` : ''}
+        </div>`;
     };
-    const metaFields = [
-      ['Type', b.type && b.type !== 'bhajan' ? SONG_TYPES[b.type] : ''],
-      ['Deity', b.deity], ['Language', b.language], ['Raga', b.raga],
-      ['Scale', b.scale],
-      ['Beat', b.beat], ['Tempo', b.tempo], ['Level', b.level],
-      ['Gents Pitch', [fmtPitch(b.gents_pitch_indian, b.gents_pitch_western) || b.gents_pitch, b.scale].filter(Boolean).join(' · ')],
-      ['Ladies Pitch', [fmtPitch(b.ladies_pitch_indian, b.ladies_pitch_western) || b.ladies_pitch, b.scale].filter(Boolean).join(' · ')],
+    const pitchHTML = pitchTile('Gents', b.gents_pitch_indian, b.gents_pitch_western, b.gents_pitch)
+                    + pitchTile('Ladies', b.ladies_pitch_indian, b.ladies_pitch_western, b.ladies_pitch);
+
+    const typeLabel = b.type && b.type !== 'bhajan' ? SONG_TYPES[b.type] : '';
+    const deityPills = (b.deity || '').split(',').map(d => d.trim()).filter(Boolean)
+      .map(d => `<span class="deity-pill deity-${this._deitySlug(d)}">${escHtml(d)}</span>`).join('');
+    // Beat and tempo matter to the accompanists as much as pitch does to the singer
+    const tempoClass = b.tempo
+      ? 'bhajan-tag-tempo-' + (b.tempo.toLowerCase().includes('fast') ? 'fast' : b.tempo.toLowerCase().includes('slow') ? 'slow' : 'medium')
+      : '';
+    const rhythmHTML = [
+      b.beat ? `<span class="bhajan-tag">${escHtml(b.beat)}</span>` : '',
+      b.tempo ? `<span class="bhajan-tag ${tempoClass}">${escHtml(b.tempo)}</span>` : '',
+    ].join('');
+    const facts = [
+      ['Raga', b.raga], ['Level', b.level],
+      ['Language', b.language],
+      // Scale rides along with the pitch when there is one
+      ['Scale', pitchHTML ? '' : b.scale],
       ['Tags', (b.tags || []).join(', ')],
     ].filter(([, v]) => v);
 
     const history = this.sessions.bhajanHistory(b.id);
+    // Order: tags + pitch → lyrics/meaning → listen → details → history
+    const audio = this._audioTracksHTML(b);
 
     document.getElementById('mbhajan-body').innerHTML = `
-      <div class="bhajan-detail-meta">
-        ${metaFields.map(([k, v]) => `
-          <div class="detail-field">
-            <div class="detail-label">${escHtml(k)}</div>
-            <div class="detail-value">${escHtml(v)}</div>
-          </div>`).join('')}
-      </div>
-      ${this._audioTracksHTML(b)}
-      ${b.lyrics ? `
-        <div class="bhajan-section-title">Lyrics</div>
-        <div class="bhajan-lyrics">${escHtml(b.lyrics)}</div>` : ''}
-      ${b.meaning ? `
-        <div class="bhajan-section-title">Meaning</div>
-        <div class="bhajan-meaning">${escHtml(b.meaning)}</div>` : ''}
+      ${deityPills || typeLabel || rhythmHTML ? `
+        <div class="bd-tags">
+          ${deityPills}
+          ${typeLabel ? `<span class="bd-type-pill">${escHtml(typeLabel)}</span>` : ''}
+          ${rhythmHTML}
+        </div>` : ''}
+      ${pitchHTML ? `<div class="bd-pitch-grid">${pitchHTML}</div>` : ''}
+      ${b.lyrics || b.meaning ? `
+        <section class="bd-text-card">
+          ${b.lyrics ? `
+            <div class="bd-card-label">Lyrics</div>
+            <div class="bhajan-lyrics">${escHtml(b.lyrics)}</div>` : ''}
+          ${b.meaning ? `
+            <details class="bd-meaning">
+              <summary>Meaning</summary>
+              <div class="bhajan-meaning">${escHtml(b.meaning)}</div>
+            </details>` : ''}
+        </section>` : ''}
+      ${audio}
+      ${facts.length ? `
+        <dl class="bd-facts">
+          ${facts.map(([k, v]) => `
+            <div class="bd-fact">
+              <dt>${escHtml(k)}</dt>
+              <dd>${escHtml(v)}</dd>
+            </div>`).join('')}
+        </dl>` : ''}
       <div class="bhajan-section-title">Session History${history.length ? ` (${history.length})` : ''}</div>
       ${history.length ? `
         <div class="bhajan-history">
@@ -2628,6 +2662,7 @@ class App {
         `<p class="text-muted text-small">Not recorded in any session yet</p>`}
     `;
 
+    this._bindAudioPlayers(document.getElementById('mbhajan-body'), b);
     this._updateFavButton(id);
     this._openModal('modal-bhajan');
   }
@@ -2646,36 +2681,223 @@ class App {
     });
   }
 
-  // Every recording on the bhajan, labelled by kind (Sai Rhythms' audio rows).
+  // Every recording on the bhajan (Sai Rhythms' audio rows) in one player.
+  // Regular recordings sit behind a track picker (main selected first); Swami's
+  // own voice gets a quick-pick switch beside them rather than a dropdown entry.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
-    const KIND = {
-      main: 'Listen', golden: "Swami's Voice", instrumental: 'Instrumental',
-      tutorial: 'Tutorial', karaoke: 'Karaoke',
-    };
     const tracks = b.audio_tracks?.length ? b.audio_tracks
       : b.audio_url ? [{ type: 'main', label: '', url: b.audio_url }] : [];
     if (!tracks.length) return '';
-    // Uncaptioned tracks of the same kind are numbered, e.g. two recordings → "1 of 2", "2 of 2"
-    const perKind = {};
-    tracks.forEach(t => { perKind[t.type] = (perKind[t.type] || 0) + 1; });
-    const seen = {};
+    const KIND = {
+      main: 'Main recording', golden: 'Recording', instrumental: 'Instrumental',
+      tutorial: 'Tutorial', karaoke: 'Karaoke',
+    };
+    const ORDER = ['main', 'karaoke', 'tutorial', 'instrumental'];
+    const rank = t => { const i = ORDER.indexOf(t.type); return i < 0 ? ORDER.length : i; };
+    // Uncaptioned tracks of the same kind are numbered, e.g. two recordings → "Main recording 2"
+    const named = list => {
+      const perKind = {}, seen = {};
+      list.forEach(t => { perKind[t.type] = (perKind[t.type] || 0) + 1; });
+      return list.map(t => {
+        seen[t.type] = (seen[t.type] || 0) + 1;
+        const kind = KIND[t.type] || 'Audio';
+        return { url: t.url, kind, label: t.label || '', name: t.label || (perKind[t.type] > 1 ? `${kind} ${seen[t.type]}` : kind) };
+      });
+    };
+    const regular = named(tracks.filter(t => t.type !== 'golden')
+      .map((t, i) => ({ t, i })).sort((x, y) => rank(x.t) - rank(y.t) || x.i - y.i).map(x => x.t));
+    const golden = named(tracks.filter(t => t.type === 'golden'));
+    const sets = { regular, golden };
+    const start = regular.length ? 'regular' : 'golden';
+
+    const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+    const header = regular.length && golden.length
+      ? `<div class="bd-source" role="group" aria-label="Recording source">
+          <button type="button" class="bd-source-btn" data-set="regular" aria-pressed="true">${ICONS.music}Recordings</button>
+          <button type="button" class="bd-source-btn bd-source-golden" data-set="golden" aria-pressed="false">${ICONS.star}Swami's Voice</button>
+        </div>`
+      : `<span class="bd-player-title">${golden.length && !regular.length ? `${ICONS.star}Swami's Voice` : `${ICONS.music}Listen`}</span>`;
     return `
-      <div class="audio-tracks">
-        ${tracks.map(t => {
-          seen[t.type] = (seen[t.type] || 0) + 1;
-          const kind = KIND[t.type] || 'Audio';
-          const caption = t.label || (perKind[t.type] > 1 ? `${seen[t.type]} of ${perKind[t.type]}` : '');
-          return `
-          <div class="audio-player audio-track audio-track-${escHtml(t.type)}">
-            <div class="audio-track-label">
-              <span class="audio-track-kind">${escHtml(kind)}</span>
-              ${caption ? `<span class="audio-track-caption">${escHtml(caption)}</span>` : ''}
-            </div>
-            <audio controls preload="none" src="${escHtml(t.url)}"></audio>
-          </div>`;
-        }).join('')}
-      </div>`;
+      <section class="bd-player${start === 'golden' ? ' bd-player-golden' : ''}${regular.length && golden.length ? ' has-source' : ''}"
+               data-sets="${escHtml(JSON.stringify(sets))}" data-set="${start}">
+        <div class="bd-player-head">
+          ${header}
+          <div class="bd-track-slot"></div>
+        </div>
+        <div class="bd-seek-row">
+          <input type="range" class="bd-seek" min="0" max="100" step="1" value="0" aria-label="Seek">
+          <div class="bd-times"><span class="bd-time-cur">0:00</span><span class="bd-time-dur">–:––</span></div>
+        </div>
+        <div class="bd-controls">
+          <span class="bd-controls-side"></span>
+          <div class="bd-controls-main">
+            <button type="button" class="bd-skip" data-skip="-10" aria-label="Back 10 seconds">
+              ${icon('<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><polyline points="3 3 3 8 8 8"/>', 26)}<span>10</span>
+            </button>
+            <button type="button" class="bd-play" aria-label="Play">
+              <span class="bd-icon-play">${icon('<polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/>', 24)}</span>
+              <span class="bd-icon-pause">${icon('<rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/>', 24)}</span>
+            </button>
+            <button type="button" class="bd-skip" data-skip="10" aria-label="Forward 10 seconds">
+              ${icon('<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><polyline points="21 3 21 8 16 8"/>', 26)}<span>10</span>
+            </button>
+          </div>
+          <span class="bd-controls-side bd-controls-end">
+            <button type="button" class="bd-speed" aria-label="Playback speed 1×">1×</button>
+          </span>
+        </div>
+        <div class="bd-player-error" hidden>Couldn't load this recording.</div>
+        <audio preload="none" src="${escHtml(sets[start][0].url)}"></audio>
+      </section>`;
+  }
+
+  _bindAudioPlayers(root, bhajan) {
+    const players = [...root.querySelectorAll('.bd-player')];
+    const fmt = s => {
+      if (!isFinite(s)) return '–:––';
+      s = Math.max(0, Math.floor(s));
+      return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    };
+    // Slower first — learners mostly want to slow down; then back up past normal
+    const SPEEDS = [1, 0.9, 0.75, 1.25];
+
+    players.forEach(el => {
+      const sets = JSON.parse(el.dataset.sets);
+      const trackIdx = { regular: 0, golden: 0 }; // remembered per source
+      let set = el.dataset.set;
+      const current = () => sets[set][trackIdx[set]];
+      const audio = el.querySelector('audio');
+      const seek = el.querySelector('.bd-seek');
+      const cur = el.querySelector('.bd-time-cur');
+      const dur = el.querySelector('.bd-time-dur');
+      const playBtn = el.querySelector('.bd-play');
+      const speedBtn = el.querySelector('.bd-speed');
+      const slot = el.querySelector('.bd-track-slot');
+      const errEl = el.querySelector('.bd-player-error');
+      let dragging = false;
+      let pendingFrac = null; // seek requested before the duration was known
+      let speedIdx = 0;
+
+      const paint = t => {
+        const max = +seek.max || 1;
+        seek.style.setProperty('--pct', `${Math.min(100, (t / max) * 100)}%`);
+        cur.textContent = fmt(t);
+        seek.setAttribute('aria-valuetext', isFinite(audio.duration) ? `${fmt(t)} of ${fmt(audio.duration)}` : fmt(t));
+      };
+      const reset = () => {
+        seek.max = 100; seek.value = 0; paint(0);
+        dur.textContent = '–:––';
+        errEl.hidden = true;
+        el.classList.remove('is-loading');
+      };
+      const play = () => {
+        // One recording at a time across the whole modal
+        players.forEach(p => { if (p !== el) p.querySelector('audio').pause(); });
+        audio.play().catch(() => {});
+      };
+
+      playBtn.addEventListener('click', () => audio.paused ? play() : audio.pause());
+      el.querySelectorAll('.bd-skip').forEach(btn => btn.addEventListener('click', () => {
+        if (!isFinite(audio.duration)) return;
+        audio.currentTime = Math.min(audio.duration, Math.max(0, audio.currentTime + +btn.dataset.skip));
+      }));
+      speedBtn.addEventListener('click', () => {
+        speedIdx = (speedIdx + 1) % SPEEDS.length;
+        audio.playbackRate = SPEEDS[speedIdx];
+        speedBtn.textContent = `${SPEEDS[speedIdx]}×`;
+        speedBtn.setAttribute('aria-label', `Playback speed ${SPEEDS[speedIdx]}×`);
+        speedBtn.classList.toggle('is-active', SPEEDS[speedIdx] !== 1);
+      });
+
+      seek.addEventListener('input', () => { dragging = true; paint(+seek.value); });
+      seek.addEventListener('change', () => {
+        dragging = false;
+        if (isFinite(audio.duration)) {
+          audio.currentTime = +seek.value;
+        } else {
+          pendingFrac = +seek.value / (+seek.max || 100);
+          audio.preload = 'metadata';
+          audio.load();
+        }
+      });
+
+      // Picker for the current source: a dropdown when it has several tracks,
+      // the caption when it has one labelled track, nothing otherwise.
+      const renderPicker = () => {
+        const items = sets[set];
+        if (items.length < 2) {
+          slot.innerHTML = items[0].label ? `<span class="bd-track-name">${escHtml(items[0].label)}</span>` : '';
+          return;
+        }
+        const kinds = [...new Set(items.map(t => t.kind))];
+        const option = (t, i) => `<option value="${i}"${i === trackIdx[set] ? ' selected' : ''}>${escHtml(t.name)}</option>`;
+        slot.innerHTML = `
+          <label class="bd-track-picker">
+            <span class="sr-only">Choose recording</span>
+            <select class="bd-track-select">
+              ${kinds.length < 2 ? items.map(option).join('') : kinds.map(k => `
+                <optgroup label="${escHtml(k)}">
+                  ${items.map((t, i) => t.kind === k ? option(t, i) : '').join('')}
+                </optgroup>`).join('')}
+            </select>
+          </label>`;
+        slot.querySelector('select').addEventListener('change', e => {
+          trackIdx[set] = +e.target.value;
+          load();
+        });
+      };
+      const load = () => {
+        const wasPlaying = !audio.paused;
+        audio.pause();
+        audio.src = current().url;
+        reset();
+        if (wasPlaying) play();
+      };
+      renderPicker();
+
+      el.querySelectorAll('.bd-source-btn').forEach(btn => btn.addEventListener('click', () => {
+        if (btn.dataset.set === set) return;
+        set = el.dataset.set = btn.dataset.set;
+        el.classList.toggle('bd-player-golden', set === 'golden');
+        el.querySelectorAll('.bd-source-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        renderPicker();
+        load();
+      }));
+
+      audio.addEventListener('loadedmetadata', () => {
+        seek.max = Math.floor(audio.duration) || 100;
+        dur.textContent = fmt(audio.duration);
+        audio.playbackRate = SPEEDS[speedIdx];
+        if (pendingFrac != null) { audio.currentTime = pendingFrac * audio.duration; pendingFrac = null; }
+        paint(audio.currentTime);
+      });
+      audio.addEventListener('timeupdate', () => {
+        if (dragging) return;
+        seek.value = audio.currentTime;
+        paint(audio.currentTime);
+      });
+      audio.addEventListener('play', () => {
+        el.classList.add('is-playing');
+        playBtn.setAttribute('aria-label', 'Pause');
+        if ('mediaSession' in navigator && window.MediaMetadata) {
+          navigator.mediaSession.metadata = new MediaMetadata({ title: bhajan.title, artist: set === 'golden' ? `Swami's Voice — ${current().name}` : current().name });
+        }
+      });
+      audio.addEventListener('pause', () => {
+        el.classList.remove('is-playing', 'is-loading');
+        playBtn.setAttribute('aria-label', 'Play');
+      });
+      audio.addEventListener('ended', () => { seek.value = 0; paint(0); });
+      audio.addEventListener('waiting', () => el.classList.add('is-loading'));
+      audio.addEventListener('playing', () => el.classList.remove('is-loading'));
+      audio.addEventListener('canplay', () => el.classList.remove('is-loading'));
+      audio.addEventListener('error', () => {
+        if (!audio.getAttribute('src')) return; // _stopBhajanAudio() clears src on close
+        el.classList.remove('is-playing', 'is-loading');
+        errEl.hidden = false;
+      });
+    });
   }
 
   // ─── Session View ─────────────────────────────────────────────────────────
