@@ -31,6 +31,14 @@ Sri Guru Charanam Prabhu Paada Charanam
 Sai Charana Namo
 Sadguru Charanam Pavana Charanam [ Sai Charana Namo ... ]
 
+## Lyrics (Devanagari)
+
+मनुवा बोलो गुरु चरणम मानस भजरे साई चरणम
+श्री गुरु चरणम सद्गुरु चरणम
+साई चरण नमो [ मनुवा बोलो ... ]
+श्री गुरु चरणम प्रभु पाद चरणम
+साई चरण नमो
+सद्गुरु चरणम पावन चरणम [ साई चरण नमो ... ]
 ## Meaning
 
 Meditate upon the divine feet of the preceptor, Lord Sai, that liberates us from worldly existence.

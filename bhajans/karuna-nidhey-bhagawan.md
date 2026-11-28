@@ -32,6 +32,15 @@ Parama Dayala Sai Krupala
 Parthi Puri Bhagawan [ Mana Mohana ... ]
 Karuna Nidhey Bhagawan (3)
 
+## Lyrics (Devanagari)
+
+करुणा निधे भगवान
+गोपाल बृन्दावन साई भगवान
+मन मोहन माधव साई भगवान [ करुणा निधे ... ]
+मीरा के प्रभु गिरिधर बाल
+परम दयाल साई कृपाल
+पर्ती पूरी भगवान [ मन मोहन ... ]
+करुणा निधे भगवान (3)
 ## Meaning
 
 Glory to the enchanting Lord Gopala (Krishna), the Lord of Meera. He moves about in Brindavan and is extremely compassionate. Lord Sai who is verily Krishna, is an ocean of Mercy and His abode is at Puttaparthi.

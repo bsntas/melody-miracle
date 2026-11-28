@@ -33,6 +33,16 @@ Padam Panindom Sri Ganesha
 
 Padam Panindom Sri Ganesha (3)
 
+## Lyrics (Tamil)
+
+ஆணை முகனே ஸ்ரீ கணேச
+ஆதி முதல்வனே ஸ்ரீ கணேச
+அருள் நீ புரிவாய் ஸ்ரீ கணேச
+அறிவை கொடுப்பாய் ஸ்ரீ கணேச
+பக்தரை காப்பாய் ஸ்ரீ கணேச
+பாதம் பணிந்தோம் ஸ்ரீ கணேச
+
+பாதம் பணிந்தோம் ஸ்ரீ கணேச (3)
 ## Meaning
 
 O elephant-faced Lord Ganesha, the source of all sources, bless us and enlighten our intellect. Protect us devotees; We surrender at Your feet.

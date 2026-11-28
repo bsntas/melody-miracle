@@ -29,6 +29,12 @@ Baajey Mrudanga Manjula Bheri [ Nachey ... ]
 Karunanta Ranga Yuga Avatari
 Sri Sai Ranga Bhava Bhaya Haari
 
+## Lyrics (Devanagari)
+
+नाचे त्रिभंग कृष्ण मुरारी
+बाजे मृदंग मंजुल भेरी [ नाचे ... ]
+करुणांत रंग युग अवतारी
+श्री साई रंग भाव भय हारी
 ## Meaning
 
 Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let the percussion instrument Mrudanga and the temple drums beat. O Lord of Compassion, the Avatar of this age, O Sai, salutations to Thee, who removes the fear of this worldly existence.

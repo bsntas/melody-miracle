@@ -30,6 +30,14 @@ Deena Dayalu Parama Krupalu
 Raksha Karo Bhagawan
 Sai Krupa Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+भगवान भगवान पतित पावन राम
+दया करो दया करो दया करो भगवान
+पतित पावन राम ( साई )
+दीन दयालु परम कृपालु
+रक्षा करो भगवान
+साई कृपा करो भगवान
 ## Meaning
 
 O Lord Sai, chanting Your name purifies the downtrodden. O the ever merciful and compassionate Lord, please shower Your grace and protect us.

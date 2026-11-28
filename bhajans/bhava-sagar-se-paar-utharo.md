@@ -29,6 +29,13 @@ Allah Yesu Buddha Mahavira
 Sab Naamon Ki Ek Hai Mahima
 Sarva Dharma Ke Palanhaarey [ Sai Nath Bhagawan ]
 
+## Lyrics (Devanagari)
+
+भाव सागर से पार उतारो
+साई नाथ भगवान [ भाव सागर ... ]
+अल्लाह येसु बुद्ध महावीर
+सब नामों की एक है महिमा
+सर्व धर्म के पालनहारे [ साई नाथ भगवान ]
 ## Meaning
 
 Oh Sainath Bhagawan! Help me to cross the ocean of continuous passage of life and death. You are Allah, Yesu, Buddha, Mahavira - all these names have the same magnitude of power. You are the sustainer of all the different faiths.

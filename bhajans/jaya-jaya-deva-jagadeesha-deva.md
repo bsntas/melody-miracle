@@ -29,6 +29,13 @@ Neeraja Nayana Ksheerabdhi Shayana
 Neela Megha Shyama
 Saama Gaana Priya Sarva Dharma Priya Sathya Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+जय जय देव जगदीश देव
+दया सागर साई देव [ जय जय देव ... ]
+नीरज नयन क्षीराब्धि शयन
+नील मेघ श्याम
+साम गान प्रिय सर्व धर्म प्रिय सत्य साई महादेव
 ## Meaning
 
 Oh Lord Sai, You are the ocean of compassion. You are verily the lotus-eyed Narayana whose abode is that of the ocean of milk, and Krishna whose complexion is deep blue. Oh Sai Mahadeva, You are the lover of the music of Veda and the one who loves all religions equally.

@@ -37,6 +37,20 @@ Jaya Jaya Ma Jaya Ma
 Mata Rani Devi Jaya Ma (Jaya Jaya Ma) (4)
 Jai Jai Jai Jai Jai Jai Ma
 
+## Lyrics (Devanagari)
+
+माता रानी जय जगदम्बे भवानी
+अम्बे भवानी शक्तिमयी
+माँ जय माँ (जय जय)
+जय जय माँ जय माँ
+भुवनेश्वरी राज राजेश्वरी
+हृदयेश्वरी माता विश्वेश्वरि
+(माता) दुर्गति नाशिनी ज्योतिर्मयी
+माँ जय माँ (जय जय)
+जय जय माँ जय माँ
+
+माता रानी देवी जय माँ (जय जय माँ) (4)
+जय जय जय जय जय जय माँ
 ## Meaning
 
 Glory to the Divine Mother who embodies the Supreme power and who is the source of creation, preservation, and destruction. She is Bhuvaneshwari, the Queen of the Universe, shining with divine light and dispelling darkness. Hail Durga, the protector and destroyer of evil. Victory to Divine Mother Sai, the compassionate energy that nurtures and blesses all.

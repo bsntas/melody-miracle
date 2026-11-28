@@ -30,6 +30,14 @@ Bhava Sagaroddhara Bhuvanavana
 Sharanagatha Thrana Narayana [ Daya Karo ... ]
 Sri Sai Narayana ( Sai )
 
+## Lyrics (Devanagari)
+
+पर्तीश्वर सत्य साईश्वर
+दया करो हरि नारायण
+श्री साई नारायण ( साई )
+भाव सगरोदधार भुवनवन
+शरणागतः ठरन नारायण [ दया करो ... ]
+श्री साई नारायण ( साई )
 ## Meaning
 
 Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. You are the One who can help us cross the ocean of wordly existence. Hey Sai Narayana, we surrender to Thee. Please have compassion, Sai Narayana.

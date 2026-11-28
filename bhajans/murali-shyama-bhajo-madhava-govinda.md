@@ -27,6 +27,12 @@ Radhey Shyama Bhajo Gopi Gopala Bhajo
 Giridhara Bala Bhajo Sundara Gopala Bhajo
 Shirdi Sai Bhajo Sathya Sai Baba Bhajo
 
+## Lyrics (Devanagari)
+
+मुरली श्याम भजो माधव गोविंद भजो
+राधे श्याम भजो गोपी गोपाल भजो
+गिरिधर बाल भजो सुंदर गोपाल भजो
+शिरडी साई भजो सत्य साई बाबा भजो
 ## Meaning
 
 Chant the various names of Lord Krishna such as Murali Shyama, Madhava, Govinda, Radhey Shyama, Gopi Gopala, Giridhara Bala, Shirdi Sai and Sathya Sai.

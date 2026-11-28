@@ -26,6 +26,12 @@ Keshava Madhava Sai Rama
 Janaki Jeevana Sita Rama
 Sri Rama Jaya Rama Jaya Jaya Rama
 
+## Lyrics (Devanagari)
+
+गोविंद राम गोपाल राम
+केशव माधव साई राम
+जानकी जीवन सीता राम
+श्री राम जय राम जय जय राम
 ## Meaning
 
 Sing the glory of Lord Rama the consort of Sita. Chant the Holy names of Lord Krishna - Gopala, Keshava, Madhava and Lord Sathya Sai.

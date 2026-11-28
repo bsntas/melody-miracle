@@ -29,6 +29,12 @@ Murahara Keshava Yadava Madhava [ Krishna Krishna ... ]
 Murali Manohara Krishna Murari
 Krishna Murari Shyama Murari [ Murahara Keshava ... ]
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण यदुवर कृष्ण
+मुरहर केशव यादव माधव [ कृष्ण कृष्ण ... ]
+मुरली मनोहर कृष्ण मुरारी
+कृष्ण मुरारी श्याम मुरारी [ मुरहर केशव ... ]
 ## Meaning
 
 Glory to Lord Krishna, born of Yadava clan, the dark complexioned one, the slayer of demons Madhu and Mura. He has an enchanting form with the flute.

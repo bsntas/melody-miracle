@@ -29,6 +29,12 @@ Sai Ram Bhajo Mana Harey Harey [ Ram Ram ... ]
 Raghupathi Raja Rama Ram
 Patitha Pavana Sita Ram [ Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+राम राम भजो मन हरे हरे
+साई राम भजो मन हरे हरे [ राम राम ... ]
+रघुपति राज राम राम
+पतित पावन सीता राम [ साई राम ... ]
 ## Meaning
 
 O mind, worship Lord Rama of the Raghu Dynasty. The Lord of Sita, Lord Rama, destroys sins and evil, uplifts and liberates the penitent. Chant the name of Lord Sai who is verily Lord Rama.

@@ -31,6 +31,14 @@ Payal Baajey Gopi Krishna
 Bansi Bajaavey Radha Krishna
 Aao Aao Krishna Krishna
 
+## Lyrics (Devanagari)
+
+माधव मोहन हरे हरे
+साई कृष्ण हरे हरे [ माधव मोहन ... ]
+रहमा झूमा रहमा झूमा नाचे कृष्ण
+पायल बाजे गोपी कृष्ण
+बंसी बजावे राधा कृष्ण
+आओ आओ कृष्ण कृष्ण
 ## Meaning
 
 Praise be to the sweet, bewitching Lord Sai Krishna. He dances with the sounds of His anklets. His flute enchants all.

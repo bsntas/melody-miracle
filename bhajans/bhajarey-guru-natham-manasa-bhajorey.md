@@ -26,6 +26,11 @@ Bhajarey Guru Natham Manasa Bhajorey Sai Natham
 Bhajo Sayeesham Parthi Nivasam
 Bhajo Brindavana Gokula Baalam
 
+## Lyrics (Devanagari)
+
+भजरे गुरु नाथम मानस भजो रे साई नाथम
+भजो साईशम् पर्ती निवासम
+भजो बृन्दावन गोकुल बालम
 ## Meaning
 
 Oh Mind worship Guru Natham who is also Sai Natham the supreme Lord of Parthi. Chant the name of Gokulabala of Brindavan.

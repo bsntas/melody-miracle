@@ -30,6 +30,14 @@ Radha Lola Ananda Nanda Gopala [ Radhey Radhey ... ]
 
 Radhey Radhey Radhey Radhey (2) [ Radha Lola ... ]
 
+## Lyrics (Devanagari)
+
+यदु नंद आनंद नंद गोपाल
+राधे राधे गोविंद राधे गोपाल
+हरि आनंदमय साई गोपाल (2)
+राधा लोल आनंद नंद गोपाल [ राधे राधे ... ]
+
+राधे राधे राधे राधे (2) [ राधा लोल ... ]
 ## Meaning
 
 Glory to Lord Krishna, the blissful child of the Yadu dynasty, the beloved of Radha. Glory to Lord Sai who is the embodiment of bliss and is verily Krishna, the incarnation of Hari (Vishnu).

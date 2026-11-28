@@ -33,6 +33,16 @@ Trishoola Dharini Ma Jagat Janani Sai [ Jaya Ma ... ]
 Jaya Ma Jaya Ma Jaya Ma Sai Ma (3)
 Jaya Ma Jaya Ma Jaya Ma Jagat Janani
 
+## Lyrics (Devanagari)
+
+जय दुर्गा देवी भवानी
+जय माँ जय माँ जय माँ जगत जननी [ जय दुर्गा ... ]
+तुम ही दुर्गा लक्ष्मी सरस्वती और काली
+आदि पराशक्ति साई जगत जननी
+त्रिशूल धारिणी माँ जगत जननी साई [ जय माँ ... ]
+
+जय माँ जय माँ जय माँ साई माँ (3)
+जय माँ जय माँ जय माँ जगत जननी
 ## Meaning
 
 Victory to You, the Universal Goddess! You take the forms of Durga, Lakshmi, Saraswati and Kaali. You are the Supreme power who bears the trident. You are none other than our Mother Sai.

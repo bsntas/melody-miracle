@@ -17,6 +17,13 @@ Dukh Bhanjana Mera Saath Na Chodo
 Dedo Darshana Asha Na Todo
 Sunalo Vinati Hamari
 
+## Lyrics (Devanagari)
+
+बाबा मेरे पर्ती विहारी
+हम सब आये हैं शरण तुम्हारी [ बाबा मेरे ... ]
+दुख भंजन मेरा साथ न छोड़ो
+देदो दर्शन आशा न तोड़ो
+सुनलो विनती हमारी
 ## Meaning
 
 Baba, Lord of Parthi, please listen to our prayers. We all have taken refuge in You. Please destroy our sorrows, do not leave us or take away our hopes to Your darshan.

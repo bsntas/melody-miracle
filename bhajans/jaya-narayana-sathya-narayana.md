@@ -29,6 +29,12 @@ Keshava Madhava Hari Narayana [ Jaya Narayana ... ]
 Sri Krishna Govinda Sai Narayana
 Mukunda Madhava Sathya Narayana
 
+## Lyrics (Devanagari)
+
+जय नारायण सत्य नारायण
+केशव माधव हरि नारायण [ जय नारायण ... ]
+श्री कृष्ण गोविंद साई नारायण
+मुकुंद माधव सत्य नारायण
 ## Meaning
 
 Victory to Lord Krishna also known as Keshava, Madhava, Govinda, Mukunda. Glory to Lord Krishna who is Lord Narayana. Lord Sathya Sai is none other than Lord Krishna.

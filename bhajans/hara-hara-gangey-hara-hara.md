@@ -29,6 +29,13 @@ Parthi Pureeshwara Jaya Gangadhara
 Hara (4) Gangey [ Hara Hara ... ]
 Shankara Shiva Shankara Shiva Shankara Shankara Sai (2)
 
+## Lyrics (Devanagari)
+
+हर हर गंगे हर हर गंगे
+हे नटराज हे शिव राज हर हर हर हर गंगे [ हर हर ... ]
+पर्ती पुरीश्वर जय गंगाधर
+हर (4) गंगे [ हर हर ... ]
+शंकर शिव शंकर शिव शंकर शंकर साई (2)
 ## Meaning
 
 Let us chant the glorious name of Shiva who adorns the Ganges in His matted hair. Oh Shankara, You are the master of the divine dance and none other than Lord Sai, the resident of Parthi, who bestows auspiciousness.

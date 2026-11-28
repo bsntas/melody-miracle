@@ -28,6 +28,11 @@ Shivaya Namah Shiva Shivaya Namah Shiva Shivaya Namah Om Namah Shivaya
 Shivaya Namah Shiva Shivaya Namah Shiva
 Shivaya Namah Om Namah Shivaya
 
+## Lyrics (Devanagari)
+
+शिवाय नमः शिव शिवाय नमः शिव शिवाय नमः ॐ नमः शिवाय
+शिवाय नमः शिव शिवाय नमः शिव
+शिवाय नमः ॐ नमः शिवाय
 ## Meaning
 
 Chant "Shivaya Namah Shiva" every moment of your life. Salutations to Lord Shiva.

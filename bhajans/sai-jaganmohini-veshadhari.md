@@ -26,6 +26,12 @@ Sai Jagannataka Sutradhari
 Jagadodharaka Sai ( Sai )
 Jaya Jaya Sai Murari ( Sai )
 
+## Lyrics (Devanagari)
+
+साई जगन्मोहिनी वेषधारी
+साई जगन्नाटक सूत्रधारी
+जगदोद्धारक साई ( साई )
+जय जय साई मुरारी ( साई )
 ## Meaning
 
 Glory to Mother Sai Jaganmohini (enchanter of the worlds), with a delusive form, the one who controls us like the puppets in her hand, the one who is the liberator of all the worlds, Victory to You Oh Sai Murari.

@@ -28,6 +28,14 @@ Naada Swaroopa Namah Shivaya
 Om Namah Shivaya Shivaya Namah Om (2)
 Om Namah Shivaya Shivaya Namah Om (2)
 
+## Lyrics (Devanagari)
+
+नागभरण हे नटराज
+नाग लिंग साई शम्भो शंकर [ नागभरण ... ]
+नंदी वाहन नमः शिवाय
+नाद स्वरूप नमः शिवाय
+ॐ नमः शिवाय शिवाय नमः ॐ (2)
+ॐ नमः शिवाय शिवाय नमः ॐ (2)
 ## Meaning
 
 Oh Lord Shiva adorning the snake as an ornament! Oh Sai Shiva in the form of a Linga beneath a snake. Oh Shiva! Who has the Nandi or the divine bull as your vehicle, Oh Shiva! Who is the form of Divine music. Oh Shiva! We worship you.

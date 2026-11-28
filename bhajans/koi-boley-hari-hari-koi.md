@@ -30,6 +30,14 @@ Koi Boley Nanak Buddha Mahavira
 Sadhu Sant Fakira Jaane Sab Hai Tero Naam
 Bol Man Allah Malik Bol Man Sai Ram
 
+## Lyrics (Devanagari)
+
+कोई बोले हरि हरि कोई बोले राम राम
+कोई बोले दुर्गा काली कोई बोले साई माँ
+कोई बोले नारायण अल्लाह बिस्मिल्लाह
+कोई बोले नानक बुद्ध महावीर
+साधु संत फकीर जाने सब है तेरो नाम
+बोल मन अल्लाह मालिक बोल मन साई राम
 ## Meaning
 
 Some may call God as Hari while some others may call Ram. Some may say Durga Kaali but some others Sai Ma. If Hindus call Him Narayana, Muslims call Allah Bismillah and yet some others Nanak, Buddha and Mahavir. Saints, Sages and Fakirs (Muslim Saints) know that the One God is known by different names.

@@ -31,6 +31,14 @@ Mohana Murali Mukunda Madhava
 Pavana Parthi Pura Hari Madhava
 Jaya Jaya Jaya Hey Jaya Hari Madhava
 
+## Lyrics (Devanagari)
+
+माधव माधव
+मधुसूदन हरि माधव
+मथुराधिपते केशव [ माधव ... ]
+मोहन मुरली मुकुंद माधव
+पावन पर्ती पुर हरि माधव
+जय जय जय हे जय हरि माधव
 ## Meaning
 
 Victory to Lord Krishna, the slayer of demon Madhu. Victory to the Lord of Mathura who is attractive to behold and who plays the flute. Victory to Lord Sai, the resident of the sacred land of Parthi who is verily Lord Madhava (Krishna).

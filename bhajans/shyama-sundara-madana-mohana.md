@@ -28,6 +28,11 @@ Shyama Sundara Madana Mohana
 Mora Makuta Dhari
 Madhava Hari Madhava Hari Madhava Giridhari
 
+## Lyrics (Devanagari)
+
+श्याम सुंदर मदन मोहन
+मोर मकुट धरी
+माधव हरि माधव हरि माधव गिरिधारी
 ## Meaning
 
 Chant the various names of Lord Krishna, the dark-hued one who is beautiful and enchanting with a peacock feather in His crown. He is the one who lifted the Govardhana mountain to protect His devotees.

@@ -31,6 +31,14 @@ Radha Ramana Hari Govinda Gopala
 Meera Ke Prabhu Giridhara Bala
 Brindavana Ghana Madana Gopala
 
+## Lyrics (Devanagari)
+
+दीन दयाल हरि परम दयाल
+राधा रमन हरि गोविंद गोपाल
+मधुर मनोहर कृष्ण गोपाल
+राधा रमन हरि गोविंद गोपाल
+मीरा के प्रभु गिरिधर बाल
+बृन्दावन घन मदन गोपाल
 ## Meaning
 
 Chant the many names of the supremely merciful, sweet and beautiful Lord Krishna - Hari, Govinda, Gopala. He is the one who liftted the Govardhana mountain and is the Lord of Meera.

@@ -29,6 +29,13 @@ Karunamaya Jagat Kaarana
 Shaileshwara Bhuvaneshwara
 Kailasa Natha Maheshwara
 
+## Lyrics (Devanagari)
+
+साईश्वर जगदीश्वर
+परमेश्वर पर्तीश्वर [ साईश्वर ... ]
+करुणामय जगत कारण
+शैलेश्वर भुवनेश्वर
+कैलास नाथ महेश्वर
 ## Meaning
 
 Glory to Lord Shiva who is none other than Lord Sai residing in Puttaparthi. He is the Supreme Lord of the entire universe, the most compassionate one and the cause of all creation. He is the Lord of the mountains and this world. His abode is the mount Kailasa.

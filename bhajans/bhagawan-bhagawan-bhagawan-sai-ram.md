@@ -31,6 +31,14 @@ Araj Suno Merey Sai Bhagawan
 Bhagawan Bhagawan Bhagawan Sai Ram
 Deena Dayala Parama Krupala Bhakthoddhara Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+भगवान भगवान भगवान साई राम
+साई राम साई राम साई राम भगवान [ भगवान भगवान ... ]
+अपराध क्षमा करो साई भगवान
+अरज सुनो मेरे साई भगवान
+भगवान भगवान भगवान साई राम
+दीन दयाल परम कृपाल भक्तोद्धार साई भगवान
 ## Meaning
 
 We chant Your name Lord Sai, the most gracious and compassionate one who uplifts His devotees. Kindly listen to our earnest prayer and pardon us for our misdeeds.

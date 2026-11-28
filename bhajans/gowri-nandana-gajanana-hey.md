@@ -28,6 +28,12 @@ Girija Nandana Niranjana [ Gowri Nandana ... ]
 Parvathi Nandana Shubhanana
 Paahi Prabho Maam Paahi Prasanna
 
+## Lyrics (Devanagari)
+
+गौरी नंदन गजानन (हे)
+गिरिजा नंदन निरंजन [ गौरी नंदन ... ]
+पार्वती नंदन शुभानन
+पाहि प्रभो माम् पाहि प्रसन्न
 ## Meaning
 
 Oh Lord Ganesh, son of Mother Gowri, You are blemishless and Your countenance is most auspicious. O Lord, protect us.

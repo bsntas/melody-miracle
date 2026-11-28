@@ -29,6 +29,15 @@ Bhasma Vibhushitha Sanathanaya
 Natana Manohara Namah Shivaya
 Om Namah Shivaya Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+नाद स्वरूप नमः शिवाय
+नागभरण नमः शिवाय [ नाद स्वरूप ]
+चंद्रकलाधर शशि शेकराय
+गंगा जटाधर त्रिलोचनाय
+भस्म विभूषित सनातनाय
+नटन मनोहर नमः शिवाय
+ॐ नमः शिवाय शिवाय नमः ॐ (4)
 ## Meaning
 
 Lord Shiva! I bow to Thee! You are the form of divine music! The One who adorns the snake as an ornament! One who has the moon's crescent on His head! One whose hair locks bear the flowing river Ganga! One Who is three-eyed! One Who has the holy ash smeared His body! One Who is Eternal! One Who enchants with His cosmic dance! I bow down to that Shiva!

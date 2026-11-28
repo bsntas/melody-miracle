@@ -30,6 +30,16 @@ Vittala Vittala Panduranga Vittala
 Vittala Vittala Pandari Natha Vittala
 Vittala Vittala Sai Hari Vittala
 
+## Lyrics (Devanagari)
+
+तीर्थ विट्टल क्षेत्र विट्टल
+देव विट्टल पूज विट्टल [ तीर्थ विट्टल ... ]
+साई विट्टल बाबा विट्टल
+बंधू विट्टल गुरवे विट्टल
+विट्टल विट्टल श्री हरि विट्टल
+विट्टल विट्टल पांडुरंग विट्टल
+विट्टल विट्टल पंढरी नाथ विट्टल
+विट्टल विट्टल साई हरि विट्टल
 ## Meaning
 
 Chant the name of the Lord Panduranga Vittala, the Lord who resides in all holy places. He is the Supreme Lord, preceptor, kith and kin. He is none other than Lord Sai of Parthi.

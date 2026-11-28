@@ -32,6 +32,15 @@ Radhey Radhey Radhey Mana Mohana
 Radhey Radhey Radhey Sai Keshava
 Gopala Radhey Krishna Sai Madhava
 
+## Lyrics (Devanagari)
+
+गोपाल राधे कृष्ण मधुसूदन
+गोपाल राधे कृष्ण मन मोहन
+गोपाल राधे कृष्ण साई माधव
+राधे राधे राधे मधुसूदन
+राधे राधे राधे मन मोहन
+राधे राधे राधे साई केशव
+गोपाल राधे कृष्ण साई माधव
 ## Meaning
 
 Lord Krishna is the protector of cows, the beloved of Radha and the destroyer of all evil entities. He enchants the minds of all. Glory be to Lord Krishna who is verily our Lord Sathya Sai who dons beautiful hair and is beloved by all.

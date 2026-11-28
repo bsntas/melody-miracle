@@ -30,6 +30,14 @@ Hrudaya Vihara Hey Chitha Chora
 Hey Chitha Chora Hey Chitha Chora
 Bhakthon Ke Pyaarey Krishna Pyaarey Bala Sai Krishna
 
+## Lyrics (Devanagari)
+
+जय साई गोपाल जय नंदलाल
+मधुसूदन कृष्ण जय मन मोहन
+श्यामल कोमल जय पर्ती कृष्ण [ जय साई ... ]
+हृदय विहार हे चित्त चोर
+हे चित्त चोर हे चित्त चोर
+भक्तों के प्यारे कृष्ण प्यारे बाल साई कृष्ण
 ## Meaning
 
 This song extols the virtues of Lord Sai Krishna as the one who enchants and steals the hearts of devotees who love Him.

@@ -27,6 +27,13 @@ Antaranga Vittaley Ananda Ranga Vittaley
 Pundarika Varada Hey Purandara Vittaley
 Panduranga Vittaley Panduranga Vittaley
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्ठले पांडुरंग विट्ठले
+पंढरीश पांडुरंग श्री रंग विट्ठले
+अन्तरंग विट्ठले आनंद रंग विट्ठले
+पुण्डरीक वरद हे पुरंदर विट्ठले
+पांडुरंग विट्ठले पांडुरंग विट्ठले
 ## Meaning
 
 Chant the name of Lord Panduranga Vittala of Pandharpur. He is also the Lord Ranga. He is the indweller, the bestower of Bliss. He is the liberator of Pundarika, the devotee.

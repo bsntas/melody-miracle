@@ -28,6 +28,14 @@ Bhajo Murali Madhura Murali
 Mana Mohana Krishna Madhusudhana Krishna
 Yadu Nandana Krishna Gopi Chandana Krishna
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण मुकुंद मुरारी
+हरे कृष्ण साई कृष्ण [ हरे कृष्ण ... ]
+भजो कृष्ण सुनाद मुरली
+भजो मुरली मधुर मुरली
+मन मोहन कृष्ण मधुसूदन कृष्ण
+यदु नंदन कृष्ण गोपी चंदन कृष्ण
 ## Meaning
 
 Praise be to Thee, O Lord Krishna, also known as Mukunda and Murari. Glory be to the enchanting one, the slayer of demon Madhu. Glory to the one of Yadava lineage and the darling of Gopis who plays sweet divine music on the flute.

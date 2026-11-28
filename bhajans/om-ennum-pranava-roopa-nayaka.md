@@ -33,6 +33,16 @@ Vendum Varam Thandhidum Vinayaka
 Monathin Muzhu Porule Nayaka
 Mukkannan Maindhane Vinayaka
 
+## Lyrics (Tamil)
+
+ஓம் என்னும் பிரணவ ரூப நாயக
+உமையவள் பாலனே விநாயக
+தேவர் மூவர் போற்றும் வேத நாயக
+தேவாதி தேவனே விநாயக
+வல்வினைகள் நீக்கும் பர்த்தி நாயக
+வேண்டும் வரம் தந்திடும் விநாயக
+மோனத்தின் முழு பொருளே நாயக
+முக்கண்ணன் மைந்தனே விநாயக
 ## Meaning
 
 Lord Vinayaka, You are the embodiment of Om. O son of Uma and Shiva, praised by the trinity of gods, You are the Lord of Lords and  the author of the Vedas. O Lord of Parthi, Lord Sai, You remove all our sins. O Lord Vinayaka, You grant all boons and You are the true meaning of all meditation.

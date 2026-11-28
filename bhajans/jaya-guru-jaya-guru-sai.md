@@ -30,6 +30,13 @@ Brahma Vishnu Shiva Sai Ram
 Parabrahma Roopa Sai Ram
 Mata Pitha Guru Sai Ram [ Jagat Guru ... ]
 
+## Lyrics (Devanagari)
+
+जय गुरु जय गुरु साई राम
+जगत गुरु सत्य साई राम [ जय गुरु ... ]
+ब्रह्म विष्णु शिव साई राम
+परब्रह्म रूप साई राम
+माता पिता गुरु साई राम [ जगत गुरु ... ]
 ## Meaning
 
 Prostrations to Lord Sathya Sai Rama, the Divine Preceptor of the Universe. He is the Mother, Father, Preceptor as well as Creator (Brahma), Sustainer (Vishnu), Destroyer (Shiva) and is the very embodiment of the Supreme One.

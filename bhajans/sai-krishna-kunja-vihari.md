@@ -30,6 +30,14 @@ Karuna Sagara Krishna Murari
 Krishna Murari Keshava Murari
 Madhava Murari Madhusudhana Murari
 
+## Lyrics (Devanagari)
+
+साई कृष्ण कुंज विहारी
+मुरलीधर गोवर्धन धरी [ साई कृष्ण ... ]
+शंख चक्र पीताम्बर धरी
+करुणा सागर कृष्ण मुरारी
+कृष्ण मुरारी केशव मुरारी
+माधव मुरारी मधुसूदन मुरारी
 ## Meaning
 
 Chant the name of Lord Krishna, the beloved of Radha, who walked the gardens (Brindavan). He is described here as the one who plays the flute, wears saffron robes, an ocean of mercy, who held the mountain (Govardhan) aloft to protect His devotees, who carries a Conch and a Discus and who slayed the demons Madhu and Mura.

@@ -32,6 +32,14 @@ Nanda Nanda Yadu Nanda Kishora
 Ranga Ranga Hey Chitta Chora
 Radha Radha Raasa Vilola [ Mohana Mohana ... ]
 
+## Lyrics (Devanagari)
+
+देव देव वासुदेव कुमार
+मोहन मोहन हरि नंदलाल
+मेघ मेघ श्याम (घन) घन मेघ मेघ श्याम गोपाल [ मोहन मोहन ... ]
+नंद नंद यदु नंद किशोर
+रंग रंग हे चिट्ट चोर
+राधा राधा रास विलोल [ मोहन मोहन ... ]
 ## Meaning
 
 Glory to Lord Krishna, who is the son of Vasudeva and Nanda. He is beautiful and dark-complexioned like rainclouds. He is the stealer of hearts who performed the Divine dance 'Raasa Leela' with Radha and the Gopikas.

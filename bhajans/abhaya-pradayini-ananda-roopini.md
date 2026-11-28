@@ -28,6 +28,12 @@ Rajeeva Lochani Raja Rajeshwari
 Parthi Pureeshwari Paapa Vimochani
 Hrudaya Viharini Sai Janani (2)
 
+## Lyrics (Devanagari)
+
+अभय प्रदायिनी आनंद रूपिणी
+राजीव लोचनि राज राजेश्वरी
+पर्ती पुरीश्वरी पाप विमोचनी
+हृदय विहारिणी साई जननी (2)
 ## Meaning
 
 Oh Mother, you are the one who bestows protection from fear, you are bliss personified having eyes resembling the lotus petal. Oh goddess, of Parthi you are the remover of sins and the one who revels in our hearts.

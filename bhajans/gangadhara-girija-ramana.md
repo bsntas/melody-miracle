@@ -26,6 +26,12 @@ Shambho Shankara Samba Sadashiva [ Gangadhara ... ]
 Hara Hara Shiva Shiva Sai Shankara
 Shiva Shiva Shiva Shiva Shirdi Pureeshwara
 
+## Lyrics (Devanagari)
+
+गंगाधर गिरिजा रमन
+शम्भो शंकर साम्ब सदाशिव [ गंगाधर ... ]
+हर हर शिव शिव साई शंकर
+शिव शिव शिव शिव शिरडी पुरीश्वर
 ## Meaning
 
 Chant the holy name of Shiva who adorns the Ganges in his matted flock of hair, who is the beloved of Girija. Chant the holy names Shambho, Shankara, Samba Sadashiva (one who bestows auspiciousness and happiness) who is also the Lord of Shirdi and Parthi.

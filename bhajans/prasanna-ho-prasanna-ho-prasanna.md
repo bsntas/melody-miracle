@@ -27,6 +27,11 @@ Prasanna Ho Prasanna Ho Prasanna Ho Sathya Sai Ram
 Krupa Karo Prabhu Krupa Karo Prabhu Krupa Karo Sathya Sai Ram
 Daya Karo Prabhu Daya Karo Prabhu Daya Karo Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+प्रसन्न हो प्रसन्न हो प्रसन्न हो सत्य साई राम
+कृपा करो प्रभु कृपा करो प्रभु कृपा करो सत्य साई राम
+दया करो प्रभु दया करो प्रभु दया करो सत्य साई राम
 ## Meaning
 
 O Lord Sathya Sai Rama! Be pleased with us and shower Your grace and mercy on us.

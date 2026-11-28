@@ -30,6 +30,14 @@ Shyama Sundara Sai Gokula Bala
 Surdas Prabhu Hey Giridhari
 Natavara Shyama Gopala Sai [ Maakhan Chora ... ]
 
+## Lyrics (Devanagari)
+
+गोकुल नंदन श्याम मुरारी
+माखन चोर गोपाल साई
+मथुरा नाथ मदन मुरारी
+श्याम सुंदर साई गोकुल बाल
+सूरदास प्रभु हे गिरिधारी
+नटवर श्याम गोपाल साई [ माखन चोर ... ]
 ## Meaning
 
 O Lord Shyama (Krishna), the dark complexioned one who plays the flute, You are the beloved of Gokula who is the stealer of butter. You are the Lord of Mathura, the most beautiful one, the Lord of Surdas. You are the one who held the mountain to protect Your devotees. You are the delightful dancer who has incarnated as Lord Sai of Parthi.

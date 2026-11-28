@@ -30,6 +30,12 @@ Krishna Krishna Krishna Krishna Jaya Radha Krishna
 Govinda Govinda Bhajo Radhey Govinda Gopala Gopala Bhajo Krishna Mukunda
 Om Hari Om Hari Om Sai Om
 
+## Lyrics (Devanagari)
+
+हरि ॐ तत् सत् हरि ॐ तत् सत् हरि ॐ तत् सत् हरि ॐ
+कृष्ण कृष्ण कृष्ण कृष्ण जय राधा कृष्ण
+गोविंद गोविंद भजो राधे गोविंद गोपाल गोपाल भजो कृष्ण मुकुंद
+ॐ हरि ॐ हरि ॐ साई ॐ
 ## Meaning
 
 Understand O Mind, the Primordial Sound Om is that Effulgent pure Consciousness. Chant the names of Lord Krishna, Govinda who are also embodiments of that Supreme Consciousness.

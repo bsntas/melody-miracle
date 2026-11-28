@@ -27,6 +27,12 @@ Hey Shiva Nandana Bhava Bhaya Bhanjana [ Girija ... ]
 Gaana Vilolana Danava Mardhana
 Palita Deenavana Gajanana
 
+## Lyrics (Devanagari)
+
+गिरिजा नंदन (हे)
+हे शिव नंदन भाव भय भंजन [ गिरिजा ... ]
+गान विलोलन दानव मर्दन
+पलीत दीनावन गजानन
 ## Meaning
 
 O Lord Gajanana (the elephant headed god), the beloved son of Mother Girija (Parvathi) and Lord Shiva, You are the one who protects us from fear and liberates one from the cycle of birth and death. You are the lover of music and destroyer of demons and protector of weak and meek.

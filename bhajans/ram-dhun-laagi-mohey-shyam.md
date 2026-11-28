@@ -31,6 +31,14 @@ Bharey Premanand Se Bolo Sai Harey Ram
 Harey Ram Harey Ram Bolo Harey Ram (2)
 Ram Ram Ram Radhey Shyam Dhun Laagi
 
+## Lyrics (Devanagari)
+
+राम धुन लागि मोहे श्याम धुन लागि
+लागिरी लागि मोहे राम धुन लागि [ राम धुन ... ]
+हरे राम हरे राम बोलो हरे राम
+भरे प्रेमानंद से बोलो साई हरे राम
+हरे राम हरे राम बोलो हरे राम (2)
+राम राम राम राधे श्याम धुन लागि
 ## Meaning
 
 The repetition of the names of Lord Ram and Krishna has captured my heart. Sing the name of Lord Sai Ram suffused with Love and Bliss.

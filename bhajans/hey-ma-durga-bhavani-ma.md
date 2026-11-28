@@ -30,6 +30,15 @@ Jaya Sai Ma Jaya Jaya Ma
 Jaya Jaya Ma Jaya Sai Ma
 Parthi Pureeshwari Sai Ma
 
+## Lyrics (Devanagari)
+
+हे माँ दुर्गा भवानी माँ
+हे माँ दुर्गति नाशिनी माँ
+जगदोद्धारिणी जय साई माँ
+जय परमेश्वरी साई माँ
+जय साई माँ जय जय माँ
+जय जय माँ जय साई माँ
+पर्ती पुरीश्वरी साई माँ
 ## Meaning
 
 Victory be to Mother Durga who removes the distress of Her devotees, who is the redeemer of the world, the consort of Lord Shiva. Mother Durga is verily Mother Sai who dwells in Parthi.

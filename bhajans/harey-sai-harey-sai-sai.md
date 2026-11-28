@@ -31,6 +31,14 @@ Krishna Damodaram Vasudevam Bhajey
 Sridharam Madhavam Gopika Vallabham
 Sadguru Nayakam Sai Ramam Bhajey
 
+## Lyrics (Devanagari)
+
+हरे साई हरे साई साई साई हरे हरे
+हरे बाबा हरे बाबा बाल बाबा हरे हरे [ हरे साई ... ]
+अच्युतम केशवम् राम नारायणं
+कृष्ण दामोदरं वासुदेवं भजे
+श्रीधरम माधवं गोपिका वल्लभं
+सद्गुरु नायकम साई रामम भजे
 ## Meaning
 
 Chant various names of the Lord Krishna - Achyutha, Keshava, Rama, Narayana, Damodara, Vasudeva, Sridhara and Madhava. Glory to the Lord of the Gopis who has incarnated as our sacred preceptor, Lord Sathya Sai.

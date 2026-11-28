@@ -30,6 +30,14 @@ Radha Manohara Raasa Rachaiya
 Giridhara Naagara Shyama Kanhaiya
 Sri Madhusudhana Sai Kanhaiya
 
+## Lyrics (Devanagari)
+
+कृष्ण कन्हैया कृष्ण कन्हैया
+नटवर नंद कुमार कन्हैया
+बृन्दावन के बंसी ाधारिय
+राधा मनोहर रास रचैय
+गिरिधर नागर श्याम कन्हैया
+श्री मधुसूदन साई कन्हैया
 ## Meaning
 
 Glory to Lord Krishna who holds the flute, is the supreme actor, the beloved son of Nanda. He is the one who enacted the Raasa leela (Celestial dance) with Radha and Gopikas in Brindavan and the one who held the mountain high and slayed the demon Madhu. Lord Sai is none other than Lord Krishna.

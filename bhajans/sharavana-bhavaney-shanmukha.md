@@ -31,6 +31,15 @@ Mayura Vahana Muruga Natha
 Sharanam Sharanam Parthi (Sai) Natha
 Sharanam Sharanam Muruga (Sai) Natha (5)
 
+## Lyrics (Tamil)
+
+சரவண பவனே ஷண்முக
+வேலாயுத வேல் முருக [ சரவண பவனே ... ]
+வள்ளி நாத கார்த்திகேய
+கருணை சாகர குமார குருவாரா
+மயூர வாகன முருக நாத
+சரணம் சரணம் பர்த்தி (சாய்) நாத
+சரணம் சரணம் முருக (சாய்) நாத (5)
 ## Meaning
 
 This song is in praise of Lord Shanmukha (also called Muruga, Kumara), the son of Lord Shiva and Parvathi. He is extolled as the one who is armed with divine Spear and accompanied by His consort Valli. We seek the blessings of the compassionate Lord Muruga riding on the peacock. Our salutations to Lord Sai Natha who is none other than Shanmukha.

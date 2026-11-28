@@ -29,6 +29,12 @@ Gajavadana Shubhanana [ Mangala Charana ... ]
 Vidya Dayaka Buddhi Pradayaka
 Gowri Tanaya Gajanana
 
+## Lyrics (Devanagari)
+
+मंगल चरण गजानन
+गजवदन शुभानन [ मंगल चरण ... ]
+विद्या दायक बुद्धि प्रदायक
+गौरी तनय गजानन
 ## Meaning
 
 Salutations to the Lotus Feet of the benevolent and goodness bestowing elephant-faced Lord Ganesha. He is the provider of knowledge and intelligence, the son of Gowri (Parvathi).

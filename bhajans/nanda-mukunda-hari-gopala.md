@@ -28,6 +28,12 @@ Gopi Jana Priya Goparipala [ Nanda Mukunda ... ]
 Bhaktha Samrakshaka Sai Gopala
 Nanda Nanda Mukunda Gopala
 
+## Lyrics (Devanagari)
+
+नंद मुकुंद हरि गोपाल
+गोपी जन प्रिय गोपरिपाल [ नंद मुकुंद ... ]
+भक्त संरक्षक साई गोपाल
+नंद नंद मुकुंद गोपाल
 ## Meaning
 
 Oh Krishna! You are the cowherd boy, the one who grants liberation. You are the favorite of the cowherds and the protector of cows (all noble souls). Oh Sai Krishna you are the one who protects His devotees. You are the one who gives happiness to Nanda too.

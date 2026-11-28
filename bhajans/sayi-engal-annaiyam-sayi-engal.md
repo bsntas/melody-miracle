@@ -18,6 +18,14 @@ Buddha Zohrashtranum Sayi Avataranama
 Brahma Vishnu Maheshanum Sathya Sayi Roopamam
 Sarva Loka Nayakanam Sathya Sayi Devanam
 
+## Lyrics (Tamil)
+
+சாயி எங்கள் ஆணையம் சாயி எங்கள் தந்தையாம்
+சாயி எங்கள் சத்குரு (சாயி எங்கள் தெய்வமாம்) (2) [ சாயி எங்கள் ]
+அல்லாஹ் யேசு மஹாவிரும் சத்ய சாயி ராமனும்
+புத்த ஸ்ஓராஷ்ட்ரனும் சாயி அவதாரணம
+பிரம்ம விஷ்ணு மஹிஷனும் சத்ய சாயி ரூபமும்
+சர்வ லோக நாயகனும் சத்ய சாயி தீவனம்
 ## Meaning
 
 Sai is our mother, father, Sadguru, and God. Sai is all of the divine incarnations: Allah, Jesus, Mahavir, Buddha, and Zoroaster.

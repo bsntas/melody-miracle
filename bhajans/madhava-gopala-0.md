@@ -29,6 +29,13 @@ Mukunda Madhava Parthi Vihara
 Muralidhara Hari Sundara
 Muralidhara Hari Sundara (2)
 
+## Lyrics (Devanagari)
+
+माधव गोपाल
+मधुसूदन हरि गिरिधर
+मुकुंद माधव पर्ती विहार
+मुरलीधर हरि सुंदर
+मुरलीधर हरि सुंदर (2)
 ## Meaning
 
 Glory be to Lord Krishna, known by many names - Madhava, Gopala, Madhusudhana, Hari, Giridhara, Mukunda, Muralidhara, Sundara who has incarnated again as Lord Sai in Parthi.

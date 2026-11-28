@@ -27,6 +27,13 @@ Himagiri Nandini Durga Bhavani
 Bhagawathi Bharati Brahma Sanathani
 Tripura Sundari Ananda Roopini
 
+## Lyrics (Devanagari)
+
+नाग भूषणी साई नारायणी
+शाम्भवी शंकरी परम शिवानी [ नाग भूषणी ... ]
+हिमगिरि नंदिनी दुर्गा भवानी
+भगवती भारती ब्रह्म सनातनी
+त्रिपुर सुंदरी आनंद रूपिणी
 ## Meaning
 
 O Mother Sai, You are verily Mother Parvathi who has the snake as an ornament. You are a form of Shakthi who has names such as Sambhavi, the consort of Shiva, Shankari and Shivan. You are the daughter of the king of Himalayas, You are Durga, You are Bhavani, You are the Divine Goddess called Bhagawathi, You are Saraswathi, the Goddess of learning, You are Eternal form of the Absolute, You are the embodiment of beauty and bliss.

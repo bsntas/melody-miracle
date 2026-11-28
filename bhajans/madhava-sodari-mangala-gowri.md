@@ -17,6 +17,13 @@ Pashupathi Ranjani Parvathi Gowri
 Tribhuvana Palini Devi Bhavani
 Shiva Shakthi Roopini Sai Narayani
 
+## Lyrics (Devanagari)
+
+माधव सोदरी मंगल गौरी
+सुंदर वदनी मीण लोचनि [ माधव सोदरी ... ]
+पशुपति रंजनी पार्वती गौरी
+त्रिभुवन पालिनी देवी भवानी
+शिव शक्ति रूपिणी साई नारायणी
 ## Meaning
 
 Glory to the auspicious, radiant faced Mother Gowri (Parvathi), Vishnu's sister. She is the consort of Lord Shiva and protects all three worlds. Lord Sai is the embodiment of Shiva and Shakti.

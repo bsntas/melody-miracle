@@ -29,6 +29,12 @@ Vaijayanti Mala Dhari [ Vaikuntapathey Sai ... ]
 Hari Govinda Hari Gopala (3)
 Vara Godavari (Chithravathi) Teera Vihari
 
+## Lyrics (Devanagari)
+
+वैकुंठपते साई हरे
+वैजयंती माला धरी [ वैकुंठपते साई ... ]
+हरि गोविंद हरि गोपाल (3)
+वर गोदावरी (चित्रावती) तीर विहारी
 ## Meaning
 
 Glory to Lord Sai who is verily Lord Narayana of Vaikunta, who wears the Vaijayanti garland (a necklace worn by Lord Narayana as a sign of victory). He is Lord Hari and Govinda who resides on the banks of river Godavari and on the banks of the river Chithravathi as Lord Sai.

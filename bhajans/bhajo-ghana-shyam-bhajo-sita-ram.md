@@ -30,6 +30,13 @@ Murali Manohara Sai Ghana Shyam
 Mata Pitha Guru Deva Brahma Vishnu Mahadeva
 Mata Pitha Guru Deva Sathya Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+भजो घन श्याम भजो सीता राम भजो सत्य साई राम
+भजो घन श्याम भजो राधे राधे श्याम भजो
+मुरली मनोहर साई घन श्याम
+माता पिता गुरु देव ब्रह्म विष्णु महादेव
+माता पिता गुरु देव सत्य साई महादेव
 ## Meaning
 
 Worship Lord Krishna, Lord Sai, Lord Ram, the Lord of Sita. O Lord Sai, O the enchanting Flutist, You are father, mother, preceptor, Brahma, Vishnu and Shiva (Lord of Lords).

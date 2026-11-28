@@ -29,6 +29,12 @@ Vaikunta Vasaya Namah Om
 Parthi Pureeshaya Namah Om
 Sri Sai Devaya Namah Om
 
+## Lyrics (Devanagari)
+
+कैलास नाथाय नमः ॐ
+वैकुंठ वासाय नमः ॐ
+पर्ती पुरीषय नमः ॐ
+श्री साई देवाय नमः ॐ
 ## Meaning
 
 Salutations to Lord Sai, Lord of Puttaparthi, who is verily Lord Shiva, the Lord of Kailasa and Lord Narayana, the resident of Vaikunta.

@@ -26,6 +26,10 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 Hari Om Namah Shivaya
 Shiva Shiva Shankara Hara Parameshwara Sayeeshwaraya Namah Om (2)
 
+## Lyrics (Devanagari)
+
+हरि ॐ नमः शिवाय
+शिव शिव शंकर हर परमेश्वर साईश्वराय नमः ॐ (2)
 ## Meaning
 
 Chant the mantra "Hari Om Namah Shivaya". Let us offer our obeisance to Lord Shiva who bestows auspiciousness and is the Lord of the Lords. He has presently incarnated as Lord Sathya Sai.

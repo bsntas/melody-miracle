@@ -30,6 +30,12 @@ Veera Hanuman Ki Jai Jai Bolo [ Sita Ramachandra … ]
 Gnana Guna Sagar Ki Jai Jai Bolo
 Maruthi Bhagawan Ki Jai Jai Bolo
 
+## Lyrics (Devanagari)
+
+सीता रामचंद्र की जय जय बोलो
+वीर हनुमान की जय जय बोलो [ सीता रामचंद्र … ]
+ज्ञान गुण सागर की जय जय बोलो
+मारुति भगवान की जय जय बोलो
 ## Meaning
 
 Chant victory to Lord Rama, the consort of Mother Sita. Victory to the valorous Lord Hanuman, the ocean of wisdom and supremely good qualities. Victory to the son of wind-god.

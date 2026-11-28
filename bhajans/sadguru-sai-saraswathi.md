@@ -31,6 +31,14 @@ Veena Vadini Kalavathi
 Hamsa Vahini Vidya Daayini
 Veda Mata Sri Sai Bhagawathi
 
+## Lyrics (Devanagari)
+
+सद्गुरु साई सरस्वती
+ब्रह्म देव सटी भारती
+मंगल मंजुल वाग्विलासिनी
+वीणा वादिनी कलावती
+हंस वाहिनी विद्या दायिनी
+वेद माता श्री साई भगवती
 ## Meaning
 
 Worship the Supreme Teacher, Lord Sai who is verily Goddess Saraswathi, the consort of Lord Brahma (the Creator). Mother Saraswathi is the auspicious one, the embodiment of all learning and wisdom,  the one who is adept in the art of producing sweet melodies on the Veena (string instrument) and the bestower of all knowledge and who has the celestial swan as Her vehicle.

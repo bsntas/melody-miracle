@@ -27,6 +27,13 @@ Chandrakaladhara Samba Shiva
 Kailasa Vasa Gangadhari
 Sayeeshwara Sarveshwara Hey Jagadeeshwara
 
+## Lyrics (Devanagari)
+
+शिव शिव हर हर शंकर
+त्रिशूल धरी त्रिनेत्र धरी [ शिव शिव ... ]
+चंद्रकलाधर साम्ब शिव
+कैलास वास गंगाधरी
+साईश्वर सर्वेश्वर हे जगदीश्वर
 ## Meaning
 
 Salutations to Lord Sai who is the embodiment of Lord Shiva, who is armed with Trident, has a third eye on His forehead, the Crescent moon on the head, who lives in Mount Kailasa, supports the sacred river Ganga on His head. He is the Lord of the Universe.

@@ -29,6 +29,12 @@ Vishweshwari Ma Vani Ma [ Vaishnavi Ma ... ]
 Shakthi Swaroopini Sai Ma
 Shanthi Pradayini Santoshi Ma (Pra)
 
+## Lyrics (Devanagari)
+
+वैष्णवी माँ वाराही माँ
+विश्वेश्वरि माँ वाणी माँ [ वैष्णवी माँ ... ]
+शक्ति स्वरूपिणी साई माँ
+शांति प्रदायिनी संतोषी माँ (प्र)
 ## Meaning
 
 Salutations to the Mother Vaishnavi also known as Santoshi, the mother of the world, the personification of Shakthi and the giver of peace.

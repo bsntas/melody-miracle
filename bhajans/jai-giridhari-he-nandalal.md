@@ -16,6 +16,12 @@ Yashoda Nanda He Nandalal
 Radha Pyaara He Nandalal
 Nandalal Nandalal
 
+## Lyrics (Devanagari)
+
+जय गिरिधारी हे नंदलाल
+यशोदा नंद हे नंदलाल
+राधा प्यारा हे नंदलाल
+नंदलाल नंदलाल
 ## Meaning
 
 Victory to Lord Krishna, Radha's love and the darling son of Nanda and Yasoda.

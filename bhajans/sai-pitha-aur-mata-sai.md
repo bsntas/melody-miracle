@@ -29,6 +29,13 @@ Sai Guru Sai Sakha Sahodara
 Sai Sathya Shiva Sai Sundara
 Veda Upanishada Geeta Sai [ Deena Dayala ... ]
 
+## Lyrics (Devanagari)
+
+साई पिता और माता साई
+दीन दयाल दाता साई [ साई पिता ... ]
+साई गुरु साई सखा सहोदर
+साई सत्य शिव साई सुंदर
+वेद उपनिषद गीता साई [ दीन दयाल ... ]
 ## Meaning
 
 Chant the Holy name of Sai who is our father and mother and who is the protector of the weak and downtrodden. He is the preceptor, friend and sibling. He is verily Truth, Goodness and Beauty. He is the embodiment of Vedas, the Upanishads and the Bhagawad Geeta.

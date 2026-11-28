@@ -33,6 +33,17 @@ Hara Hara Hara Hara Mahadeva (3)
 Shiva Shiva Shiva Shiva Sadashiva
 Mahadeva Sadashiva [ Sadashiva Mahadeva ]
 
+## Lyrics (Devanagari)
+
+नमः पार्वती पठाये हर हर
+हर हर शंकर महादेव
+हर हर हर हर महादेव
+शिव शिव शिव शिव सदाशिव
+महादेव सदाशिव
+सदाशिव महादेव
+हर हर हर हर महादेव (3)
+शिव शिव शिव शिव सदाशिव
+महादेव सदाशिव [ सदाशिव महादेव ]
 ## Meaning
 
 Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or doer of good, you are the greatest Lord (Mahadeva), You are the Eternal Lord (Sadashiva).

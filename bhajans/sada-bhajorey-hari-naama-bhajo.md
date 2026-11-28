@@ -26,6 +26,12 @@ Madhura Sudha Rasa Hari Naama Bhajo [ Sada Bhajo ... ]
 Sri Raghu Rama Hey Ghana Shyama
 Gowri Shankara Naama Bhajo Bhajo
 
+## Lyrics (Devanagari)
+
+सदा भजो रे हरि नाम भजो
+मधुर सुधा रस हरि नाम भजो [ सदा भजो ... ]
+श्री रघु राम हे घन श्याम
+गौरी शंकर नाम भजो भजो
 ## Meaning
 
 Constantly sing the name of Hari, the name that confers the sweet nectar of immortality. Chant the names of Rama and Krishna. Chant the names of Parvathi and Shankara (Shiva).

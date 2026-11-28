@@ -29,6 +29,12 @@ Mata Parvathi Pitha Mahadeva (2) [ Jai Jai ... ]
 Gajanana Gajanana
 Gajanana Hey Ganapathi Deva
 
+## Lyrics (Devanagari)
+
+जय जय जय जय गणपति देव (3)
+माता पार्वती पिता महादेव (2) [ जय जय ... ]
+गजानन गजानन
+गजानन हे गणपति देव
 ## Meaning
 
 Glory to the elephant-faced Lord of Ganaas (Shiva's tribe) whose Mother is Parvathi and Father Mahadeva (Lord Shiva).

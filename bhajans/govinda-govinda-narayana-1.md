@@ -31,6 +31,17 @@ Govinda Govinda Narayana
 Govinda Narayana
 Govinda Govinda Narayana [ Govinda Narayana Hari Hari ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद नारायण
+गोविंद नारायण
+गोविंद माधव गोपाल केशव
+गोविंद नारायण हरि हरि
+गोविंद गोविंद नारायण
+गोविंद नारायण
+गोविंद गोविंद नारायण
+गोविंद नारायण
+गोविंद गोविंद नारायण [ गोविंद नारायण हरि हरि ... ]
 ## Meaning
 
 Chant the divine names of Govinda, Narayana, Madhava, Keshava, Gopala and Hari who protects us from all troubles and miseries.

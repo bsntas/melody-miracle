@@ -28,6 +28,13 @@ Rama Rama Jaya Rama Rama Jaya Rama ( Sai ) Rama Jaya Ram
 Jai Jai Ram Sai Ram Sathya Sai Ram Ram
 Raghava Sundara Rajeeva Lochana Paramananda Ram
 
+## Lyrics (Devanagari)
+
+सीता पते श्री राम
+दशरथ राम दयाभी राम [ सीता पते ... ]
+राम राम जय राम राम जय राम ( साई ) राम जय राम
+जय जय राम साई राम सत्य साई राम राम
+राघव सुंदर राजीव लोचन परमानंद राम
 ## Meaning
 
 Victory to You O Lord Rama, the consort of Mother Sita. Victory to the one who is the son of King Dasharatha and the most merciful one, the one with Lotus shaped eyes, the most beautiful one from Raghu Dynasty and who bestows eternal bliss.

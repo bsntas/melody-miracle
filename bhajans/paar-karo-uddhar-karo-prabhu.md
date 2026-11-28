@@ -28,6 +28,12 @@ Harey Ram Ram Ram Ghana Shyam Shyam Shyam Hey Sai Natha Bhagawan
 Deena Dayakara Karuna Murthy Kali Yuga Avatar Sai Bhagawan
 Allah Sai Buddha Zohrashtra Yesu Christhu Bhagawan
 
+## Lyrics (Devanagari)
+
+पार करो उद्धार करो प्रभु पर्ती पूरी भगवान
+हरे राम राम राम घन श्याम श्याम श्याम हे साई नाथ भगवान
+दीन दयाकर करुणा मूर्ति काली युग अवतार साई भगवान
+अल्लाह साई बुद्ध ज़ोहराष्ट्र येसु क्रिस्तु भगवान
 ## Meaning
 
 O Lord Sai, Lord of Parthi, please save us and liberate us from the cycle of birth and death. O the most compassionate and merciful Lord, You are the Incarnation of this Kali Age. Chant the name of the Lord Ram, Ghana Shyam (deep blue hued Lord Krishna), Allah, Buddha, Zohrashtra, Jesus Christ.

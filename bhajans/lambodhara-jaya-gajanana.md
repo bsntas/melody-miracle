@@ -30,6 +30,13 @@ Bandha Vimochana Bhava Bhaya Bhanjana
 Pranava Swaroopa Hey Shiva Nandana
 Paahi Prabho Maam Paahi Gajanana
 
+## Lyrics (Devanagari)
+
+लम्बोदर जय गजानन
+पार्वती नंदन परम दया घन [ लम्बोदर ... ]
+बंध विमोचन भाव भय भंजन
+प्रणव स्वरूप हे शिव नंदन
+पाहि प्रभो माम् पाहि गजानन
 ## Meaning
 
 Victory to the elephant-headed and the big-bellied Lord Ganesha, the beloved son of Mother Parvathi. O Lord, You are the most compassionate one who removes the bondage and fear of birth and death.  You are the very embodiment of the sacred Om. Please protect us, O Lord Ganesha.

@@ -29,6 +29,12 @@ Gopi Gopala Bhajo Sai Ghana Shyam [ Subah Aur ... ]
 Chalo Man Chalo Chaley Baba Ke Dham
 Shirdi Ke Dhaam Sathya Sai Ke Dham
 
+## Lyrics (Devanagari)
+
+सुबह और श्याम बोल हरि नाम
+गोपी गोपाल भजो साई घन श्याम [ सुबह और ... ]
+चलो मन चलो चले बाबा के धाम
+शिरडी के धाम सत्य साई के धाम
 ## Meaning
 
 Chant the name of Lord Hari day in and day out. Chant Gopi, Gopala, Ghana Shyam (various names of Lord Krishna) and Sai who is verily Krishna. O Mind, let us proceed with our journey to the abodes of Shirdi Sai Baba and Sathya Sai Baba.

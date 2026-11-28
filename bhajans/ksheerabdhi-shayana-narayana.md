@@ -33,6 +33,16 @@ Vaidehi Mohana Narayana
 Narayana Hari Narayana
 Natajana Paripala Narayana
 
+## Lyrics (Devanagari)
+
+क्षीराब्धि शयन नारायण
+श्री लक्ष्मी रमन नारायण
+नारायण हरि नारायण
+नरहरि रूप नारायण
+वैकुंठ वास नारायण
+वैदेही मोहन नारायण
+नारायण हरि नारायण
+नतजन परिपाल नारायण
 ## Meaning
 
 Chant the Name Lord Narayana who reclines on the Ocean of Milk, consort of Sri Lakshmi and who Incarnated as Narasimha (half Man half Lion). Narayana who has Vaikunta as His Abode, is the charmer of Vaidehi, the One who takes complete care of those who have surrendered to Him.

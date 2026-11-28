@@ -30,6 +30,13 @@ Hey Mayurasana Smitha Vadana
 Sindhura Vadana Shubha Charana
 Shanmukha Natha Subrahmanya (Sathya Sai) Deva
 
+## Lyrics (Devanagari)
+
+शिव प्रिय नंदन भाव भय भंजन
+गौरी प्रिय सुत ॐ षडानन [ शिव प्रिय ... ]
+हे मयूरासन स्मित वदन
+सिंदूर वदन शुभ चरण
+षण्मुख नाथ सुब्रह्मण्य (सत्य साई) देव
 ## Meaning
 
 We pray to Lord Shanmukha who is the son of Lord Shiva and Mother Gowri and the one who removes all fears of the materialistic world, the one who sits on a peacock and whose face is charming, the one whose face is of reddish-brown color and whose Holy Feet is worshipped by all. He is none other than Lord Sathya Sai.

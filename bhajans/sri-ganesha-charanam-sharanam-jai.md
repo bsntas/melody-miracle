@@ -30,6 +30,14 @@ Hey Shiva Nandana Jaya Jagadeesha
 Buddhi Pradayaka Hey Shubha Dayaka
 Parthi Gajanana Pavana Charana
 
+## Lyrics (Devanagari)
+
+श्री गणेश चरणम शरणम जय गणेश चरणम
+पर्ती पुरीश पाप विनाशक [ श्री गणेश चरणम ... ]
+अभय प्रदायक आत्मा स्वरूप
+हे शिव नंदन जय जगदीश
+बुद्धि प्रदायक हे शुभ दायक
+पर्ती गजानन पावन चरण
 ## Meaning
 
 Let us surrender to the Lotus Feet of Lord Ganesha who is verily Lord Sai, Lord of Parthi, who destroys our sins. Salutations to the very embodiment of the Supreme Soul who grants us protection. Victory to the beloved son of Lord Shiva who bestows wisdom and auspiciousness. Salutations at the Holy Feet of Lord Ganesha at Parthi.

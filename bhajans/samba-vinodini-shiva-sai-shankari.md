@@ -29,6 +29,12 @@ Mangala Gowri Mata Maheshwari
 Akhilandeshwari Raja Rajeshwari
 Daya Sagari Parama Krupakari
 
+## Lyrics (Devanagari)
+
+साम्ब विनोदिनी शिव साई शंकरी
+मंगल गौरी माता माहेश्वरी
+अखिलन्देश्वरि राज राजेश्वरी
+दया सागरी परम कृपाकरी
 ## Meaning
 
 Salutations to Mother Parvathi, the Goddess of the whole Universe and the consort of Lord Shiva. She is the supremely compassionate Mother who bestows auspiciousness.

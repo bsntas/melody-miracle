@@ -28,6 +28,13 @@ Esha Jagadeesha Paramesha Sayeesha [ Niranjana Nara ... ]
 Nirguna Gunamaya Sayeesha
 Natha Jagannatha Deena Natha Sai Natha
 
+## Lyrics (Devanagari)
+
+निरंजन नर रूप धर
+निर्गुण गुणमय साईश
+ईश जगदीश परमेष साईश [ निरंजन नर ... ]
+निर्गुण गुणमय साईश
+नाथ जगन्नाथ दीन नाथ साई नाथ
 ## Meaning
 
 O Lord Sai, You are the blemishless Lord in human form. O Lord Sai, You are beyond attributes, as well as the source of all attributes. You are the master of the entire universe and beyond the universe. You are the refuge of downtrodden and the entire creation. We bow to Thee O Lord Sai.

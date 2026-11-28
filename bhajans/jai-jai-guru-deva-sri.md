@@ -27,6 +27,11 @@ Jai Jai Guru Deva Sri Sai Mahadeva (3)
 Brahma Vishnu Maheshwara Sai Mahadeva
 Mata Pitha Guru Deva Sri Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+जय जय गुरु देव श्री साई महादेव (3)
+ब्रह्म विष्णु महेश्वर साई महादेव
+माता पिता गुरु देव श्री साई महादेव
 ## Meaning
 
 Glory to the revered preceptor Mahadeva, who is the embodiment of Mother, Father, Preceptor and the Trinity Brahma, Vishnu and Maheshwara.

@@ -32,6 +32,14 @@ Sakala Vighna Hara Sai Gajanana
 Eshwari Nandana Parthi Gajanana
 Jai Jai Ganesha Jai Sri Ganesha (4)
 
+## Lyrics (Devanagari)
+
+सुंदर सुंदर विनायक
+शुभ मंगल दायक विनायक
+विघ्न कोटि हर विमल गजानन
+सकल विघ्न हर साई गजानन
+ईश्वरी नंदन पर्ती गजानन
+जय जय गणेश जय श्री गणेश (4)
 ## Meaning
 
 Victory to Lord Ganesha who is very beautiful, who bestows everything good and auspicious. He is the remover of millions of obstacles that come in our way. He is the elephant-faced son of Parvathi and is verily Lord Sai who resides in Parthi.

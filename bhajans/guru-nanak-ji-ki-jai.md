@@ -32,6 +32,14 @@ Salaam Salaam Lakhon (Mera) Salaam
 Yesu Pitha Prabhu Sai Ram
 Buddha Zohrashtra Mahavira Naam [ Salaam Salaam ... ]
 
+## Lyrics (Devanagari)
+
+गुरु नानक जी की जय जय कार
+जो बोले सो होये निहाल
+अल्लाह (मौला) साई लेलो सलाम
+सलाम सलाम लाखों (मेरा) सलाम
+येसु पिता प्रभु साई राम
+बुद्ध ज़ोहराष्ट्र महावीर नाम [ सलाम सलाम ... ]
 ## Meaning
 
 Glory to Guru Nanak; whoever sings thus, that person becomes liberated. Accept my salutations, O Lord Sai, You are Allah; Accept these ten million salutations of mine; O Sai, You are Father Jesus, our Lord and You are Buddha, Zohrashtra and Mahavira.

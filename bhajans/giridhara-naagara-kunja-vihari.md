@@ -29,6 +29,13 @@ Shyamala Sundara Mayura Mukutadhara
 Pankaja Lochana Madhava Mohana
 Madhuvana Sanchari Parthi Vihari (2)
 
+## Lyrics (Devanagari)
+
+गिरिधर नागर कुंज विहारी
+मधुवन संचारी पर्ती विहारी [ गिरिधर नागर ... ]
+श्यामल सुंदर मयूर मुकुटधर
+पंकज लोचन माधव मोहन
+मधुवन संचारी पर्ती विहारी (2)
 ## Meaning
 
 Chant the name of the Lord Giridhara who roams in the garden and in the forest of Madhu. He is very beautiful with the peacock feather as His crown and lotus eyes. He is none other than our Sai who resides in Parthi.

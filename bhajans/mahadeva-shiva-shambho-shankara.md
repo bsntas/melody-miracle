@@ -30,6 +30,13 @@ Mouleeshwara Shiva Shambho Shankara
 Madanaantaka Shiva Shambho Shankara
 Mruthyunjaya Shiva Shambho Shankara
 
+## Lyrics (Devanagari)
+
+महादेव शिव शम्भो शंकर
+महेश्वर शिव शम्भो शंकर [ महादेव ... ]
+मौलीश्वर शिव शम्भो शंकर
+मदनांतक शिव शम्भो शंकर
+मृत्युंजय शिव शम्भो शंकर
 ## Meaning
 
 Glory to Lord Shiva, the Lord of Lords, Sovereign Lord, with braided Hair on His Head, the destroyer of Ego and the conqueror of Death and the one who confers all that is Auspicious.

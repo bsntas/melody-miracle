@@ -31,6 +31,14 @@ Kamala Nayana Prabhu Gopala Bolo
 Radha Ramana Hari Govinda Bolo
 Govinda Bolo Gopala Bolo (3)
 
+## Lyrics (Devanagari)
+
+श्याम सुंदर हरि गोविंद बोलो
+गोविंद बोलो हरि गोपाल बोलो [ श्याम सुंदर ... ]
+मदन मोहन हरि गोविंद बोलो
+कमल नयन प्रभु गोपाल बोलो
+राधा रमन हरि गोविंद बोलो
+गोविंद बोलो गोपाल बोलो (3)
 ## Meaning
 
 Chant the various names of Lord Krishna - Hari and Govinda. Glory to the beautiful, dark-hued, enchanting Lord with lotus petal eyes and who is dear to Radha.

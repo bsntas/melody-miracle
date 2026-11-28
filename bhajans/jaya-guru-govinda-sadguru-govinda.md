@@ -26,6 +26,12 @@ Madhava Govinda Paahi Maam
 Deena Dayala Baba Deena Natha
 Parama Dayala Hari Prashanthi Vasa
 
+## Lyrics (Devanagari)
+
+जय गुरु गोविंद सद्गुरु गोविंद
+माधव गोविंद पाहि माम्
+दीन दयाल बाबा दीन नाथ
+परम दयाल हरि प्रशांति वास
 ## Meaning
 
 Protect us O Sacred Preceptor Sai, You are verily Madhava and Govinda (names of Krishna). You are the refuge of the forlorn, the extremely merciful Lord who dwells at Prashanthi Nilayam.

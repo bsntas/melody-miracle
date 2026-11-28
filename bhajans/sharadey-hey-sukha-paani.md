@@ -16,6 +16,12 @@ Bharati Janani Bhagya Vidayini [ Sharadey Hey ... ]
 Mangala Dayini Madhura Vani
 Geeta Vinodini Sai Janani
 
+## Lyrics (Devanagari)
+
+शारदे हे सुख पानी
+भारती जननी भाग्य विदायिनी [ शारदे हे ... ]
+मंगल दायिनी मधुर वाणी
+गीता विनोदिनी साई जननी
 ## Meaning
 
 Sing the praises of Mother Saraswati, the Goddess of knowledge, whose speech is sweet, auspicious, who bestows fortune and who is the creator of enchanting music. Mother Sai is none other than Goddess Saraswati.

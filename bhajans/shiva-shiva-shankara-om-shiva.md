@@ -31,6 +31,14 @@ Uma Maheshwara Om Shiva Om
 Shiva (Om) Shiva Shakthi Om Shiva Om
 Neelakanta Sai Om Shiva Om
 
+## Lyrics (Devanagari)
+
+शिव शिव शंकर ॐ शिव ॐ
+हर हर शंकर ॐ शिव ॐ [ शिव शिव ... ]
+गौरी शंकर ॐ शिव ॐ
+उमा महेश्वर ॐ शिव ॐ
+शिव (ॐ) शिव शक्ति ॐ शिव ॐ
+नीलकंठ साई ॐ शिव ॐ
 ## Meaning
 
 Chant the name of Lord Shiva who is accompanied by Divine Mother Gowri (Parvathi) also known as Uma and Shakthi. Chant the name of Neelakanta (another name for Shiva as His throat looks blue after swallowing poison for the sake of Gods during their fight for nectar with demons) who is verily Lord Sai.

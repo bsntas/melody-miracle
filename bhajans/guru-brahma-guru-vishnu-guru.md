@@ -29,6 +29,13 @@ Guru Sai Maheshwara [ Guru Brahma ... ]
 Guru Padukaa Sai Charanam
 Sai Charanam Maheshwara
 
+## Lyrics (Devanagari)
+
+गुरु ब्रह्म गुरु विष्णु गुरु देवो महेश्वर
+गुरु साई गुरु बाबा
+गुरु साई महेश्वर [ गुरु ब्रह्म ... ]
+गुरु पादुका साई चरणम
+साई चरणम महेश्वर
 ## Meaning
 
 Worship the Divine Preceptor Sai, who is Brahma (creator), Vishnu (sustainer) and Maheshwara (destroyer). Adore His lotus feet, which redeems all from miseries.

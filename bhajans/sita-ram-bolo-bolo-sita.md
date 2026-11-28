@@ -27,6 +27,10 @@ Lowest Note: n2 / B (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 Sita Ram Bolo Bolo Sita Ram Radhey Shyam Bolo Bolo Radhey Shyam
 Sai Ram Bolo Bolo Sai Ram (4)
 
+## Lyrics (Devanagari)
+
+सीता राम बोलो बोलो सीता राम राधे श्याम बोलो बोलो राधे श्याम
+साई राम बोलो बोलो साई राम (4)
 ## Meaning
 
 Sing the names of Lord Rama, the consort of Mother Sita. Chant the names of Lord Krishna and Lord Sai.

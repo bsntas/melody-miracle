@@ -35,6 +35,17 @@ Daya Dharma Bina Sath Karma Nahin
 Bhagawan Bina Koi Apna Nahin
 Hari Naam Bina Paramatma Nahin
 
+## Lyrics (Devanagari)
+
+हरि भजन बिना सुख शांति नहीं
+हरि नाम बिना आनंद नहीं
+प्रेम भक्ति बिना उद्धार नहीं
+गुरु सेवा बिना निर्वाण नहीं [ हरि भजन ... ]
+जप ध्यान बिना सम योग नहीं
+प्रभु दर्श बिना प्रज्ञान नहीं
+दया धर्म बिना सत् कर्म नहीं
+भगवान बिना कोई अपना नहीं
+हरि नाम बिना परमात्मा नहीं
 ## Meaning
 
 O Mind, understand that there is no peace without chanting the glory of the Lord Hari, which itself is Bliss. There is no progress without loving devotion to the Lord and no liberation without service to the feet of the Guru. There is no equanimity of mind without remembering the Lord's name and meditation. There is no integrated awareness without the Lord's vision. No deed or action can be deemed good if performed bereft of righteousness and compassion. Only the Lord is one's own, and no one else. There is no realization of the Supreme Consciousness without chanting the Lord's name.

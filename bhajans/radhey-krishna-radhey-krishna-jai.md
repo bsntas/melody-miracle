@@ -30,6 +30,14 @@ Shirdi Krishna Parthi Krishna Sai Krishna Radhey Radhey
 Radhey Krishna Radhey Krishna Jai Sri Krishna Radhey Radhey
 Radhey Krishna Radhey Radhey [ Jai Sri ... ]
 
+## Lyrics (Devanagari)
+
+राधे कृष्ण राधे कृष्ण जय श्री कृष्ण राधे राधे (2)
+राधे कृष्ण राधे राधे
+जय श्री कृष्ण राधे राधे
+शिरडी कृष्ण पर्ती कृष्ण साई कृष्ण राधे राधे
+राधे कृष्ण राधे कृष्ण जय श्री कृष्ण राधे राधे
+राधे कृष्ण राधे राधे [ जय श्री ... ]
 ## Meaning
 
 Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victory be to Sai Krishna.

@@ -28,6 +28,14 @@ Yesu Mohammad Buddha Mahavira
 Nanak Sai Zohrashtra Shankara
 Sathya Dharma Shanthi Prema Dayi
 
+## Lyrics (Devanagari)
+
+सर्व धर्म प्रिय साई देव
+सर्वोत्तुंग सनातन [ सर्व धर्म ... ]
+सर्व धर्म प्रिय साई देव
+येसु मोहम्मद बुद्ध महावीर
+नानक साई ज़ोहराष्ट्र शंकर
+सत्य धर्म शांति प्रेम दायी
 ## Meaning
 
 Glory to you Oh Lord Sai who protects and nourishes all faiths and religions. Glory to the Eternal one who is the embodiment of Christ, Mohammad, Buddha and Mahavira Nanak, Zohrashtra and Shankara. Glory to you Oh Lord Sai who bestows and sustains Truth, Peace and Love.

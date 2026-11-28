@@ -29,6 +29,13 @@ Yadu Nanda Gopal Bhajorey
 Mukunda Gopal Bhajorey
 Bhaja Govindam Bhaja Govindam Bhaja Govindam Bhajorey (2)
 
+## Lyrics (Devanagari)
+
+भज मन कृष्ण गोपाल
+भज कृष्ण गोपाल भजो मनरे [ भज मन ... ]
+यदु नंद गोपाल भजो रे
+मुकुंद गोपाल भजो रे
+भज गोविंदम् भज गोविंदम् भज गोविंदम् भजो रे (2)
 ## Meaning
 
 O Mind, worship the name of Lord Krishna and Gopala. The son of Yadu dynasty bestows liberation to devotees. Chant the name Govinda.

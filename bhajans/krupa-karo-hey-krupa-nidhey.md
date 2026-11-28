@@ -27,6 +27,12 @@ Daya Karo Hey Daya Nidhey
 Paapa Mitao Parthi Pathey
 Raksha Karo Dharma Kshetra Pathey
 
+## Lyrics (Devanagari)
+
+कृपा करो हे कृपा निधे
+दया करो हे दया निधे
+पाप मिटाओ पर्ती पते
+रक्षा करो धर्म क्षेत्र पते
 ## Meaning
 
 Show mercy on us, Oh the ocean of compassion and the Lord of Parthi. Protect us by removing the sins committed by us, Oh the Lord of Dharmakshetra.

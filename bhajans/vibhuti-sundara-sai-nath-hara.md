@@ -31,6 +31,14 @@ Vyagrambaradhara Sai Sundara
 Hara Hara Mahadeva
 Shiva Shiva Sadashiva
 
+## Lyrics (Devanagari)
+
+विभूति सुंदर साई नाथ हर हर महादेव
+बिल्व दल प्रिय चंद्रकलाधर
+हर हर महादेव
+व्याग्राम्बरधर साई सुंदर
+हर हर महादेव
+शिव शिव सदाशिव
 ## Meaning
 
 Glory to Lord Shiva, the Lord of Lords, the eternally blissful one who is besmeared with sacred ash. Glory to the one who is worshipped with the Bilva leaf (Leaf of wood apple tree or Bel tree) which He likes. Glory to Lord Shiva who bears the Crescent moon on His head and who wears the Tiger skin.

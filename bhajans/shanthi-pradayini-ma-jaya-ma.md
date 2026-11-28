@@ -31,6 +31,14 @@ Ma Bhuvaneshwari Janani
 (Jaya) Ma Hrudayeshwari Janani
 Jaya Ma Janani (2)
 
+## Lyrics (Devanagari)
+
+शांति प्रदायिनी माँ जय माँ जननी
+सुंदर रूपिणी माँ जय माँ जननी [ शांति प्रदायिनी माँ ... ]
+संताप हारिणी सम्प्राप्य दायिनी
+माँ भुवनेश्वरी जननी
+(जय) माँ हृदयेश्वरी जननी
+जय माँ जननी (2)
 ## Meaning
 
 Glory to the Divine Mother, who is the bestower of ultimate, Divine peace. She removes all difficulties and gives prosperity to Her devotees. She is the eternal resident of the entire universe, and of our hearts.

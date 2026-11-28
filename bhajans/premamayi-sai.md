@@ -29,6 +29,15 @@ Niramayi Sai
 Characharamayi Sai
 Mayamayi Sai (Ati)
 
+## Lyrics (Devanagari)
+
+प्रेममयी साई
+परब्रह्ममयी साई
+आनंदमयी साई
+परातत्वमयी साई
+निरमयी साई
+चराचरमायी साई
+मायामयी साई (अति)
 ## Meaning
 
 Lord Sai, Love personified, Sai, the Cosmic consciousness, Sai, who endows one with bliss, Sai, who preaches the ultimate and the highest Truth, Sai, who is blemishless, Sai, Present in moving and non - moving objects and creator of illusion (Maya) of this world.

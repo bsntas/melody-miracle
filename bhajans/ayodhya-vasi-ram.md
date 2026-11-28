@@ -27,6 +27,13 @@ Aranya Vasi Ram Aranya Vasi Ram [ Dasharatha Nandana ... ]
 Ahalya Uddhara Ram Ahalya Uddhara Ram [ Dasharatha Nandana ... ]
 Bhaktha Vatsala Ram Bhaktha Vatsala Ram [ Dasharatha Nandana ... ]
 
+## Lyrics (Devanagari)
+
+अयोध्या वासी राम अयोध्या वासी राम
+दशरथ नंदन राम जय जय जानकी जीवन राम
+अरण्य वासी राम अरण्य वासी राम [ दशरथ नंदन ... ]
+अहल्य उद्धार राम अहल्य उद्धार राम [ दशरथ नंदन ... ]
+भक्त वत्सल राम भक्त वत्सल राम [ दशरथ नंदन ... ]
 ## Meaning
 
 Victory to Lord Rama, son of Dasharatha, the resident of Ayodhya, the consort of Janaki (Sita), the redeemer of Ahalya and the beloved of all devotees.

@@ -29,6 +29,12 @@ Mohana Moorat Sai Gopala [ Jaya Nandalala ... ]
 Jaya Brindavana Madana Gopala
 Jaya Partheeshwara Sai Nandalala [ Mohana Moorat ... ]
 
+## Lyrics (Devanagari)
+
+जय नंदलाल जय जय गोपाल
+मोहन मूरत साई गोपाल [ जय नंदलाल ... ]
+जय बृन्दावन मदन गोपाल
+जय पर्तीश्वर साई नंदलाल [ मोहन मूरत ... ]
 ## Meaning
 
 Praise be to Lord Gopala (Krishna), the son of Nanda and the most charming one who moves about in Brindavan. Lord Sai, the Lord of Parthi has a captivating form and is verily Lord Krishna.

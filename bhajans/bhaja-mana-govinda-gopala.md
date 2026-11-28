@@ -30,6 +30,12 @@ Govinda Gopala Gopala [ Bhaja Mana Govinda ... ]
 Govinda Bolo Hari Gopala Bolo (2)
 Govinda Gopala Gopala
 
+## Lyrics (Devanagari)
+
+भज मन गोविंद गोपाल
+गोविंद गोपाल गोपाल [ भज मन गोविंद ... ]
+गोविंद बोलो हरि गोपाल बोलो (2)
+गोविंद गोपाल गोपाल
 ## Meaning
 
 O Mind, worship and chant the name of Govinda and Gopala (names of Lord Krishna).

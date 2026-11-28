@@ -30,6 +30,14 @@ Tum Ho Merey Bandhu Sakha
 Tum Ho Merey Sab Kuch Sai
 Deejo Hum Ko Charana Tumharey
 
+## Lyrics (Devanagari)
+
+साई तेरे चरणों मे कोटि प्रणाम
+शरण मे लेलो साई प्रभो [ साई तेरे ... ]
+तुम हो मेरे माता पिता साई
+तुम हो मेरे बंधू सखा
+तुम हो मेरे सब कुछ साई
+दीजो हम को चरण तुम्हारे
 ## Meaning
 
 O Lord Sai, I offer a million salutations at Thy Lotus feet, please take me in Your fold. You are my mother, father, kith and kin. You are my every thing O Sai, I offer myself at Your feet.

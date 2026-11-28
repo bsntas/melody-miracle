@@ -32,6 +32,16 @@ Bhaagavatha Priya Sai Rama
 Naada Swaroopa Sai Rama
 Natya Kalaapa Sai Rama
 
+## Lyrics (Devanagari)
+
+ओमकार प्रिय साई राम
+मुनिजन सेवित साई राम
+शांतकार साई राम
+साक्षातकार साई राम
+भाव राग प्रिय साई राम
+भागवत प्रिय साई राम
+नाद स्वरूप साई राम
+नाट्य कलाप साई राम
 ## Meaning
 
 We pray to Sai Rama, who loves the Omkar (Primordial sound), who is always worshipped by pious souls, who is the embodiment of peace, who could grant self realization, the one who loves devotees who are immersed in the divine consciousness. He is the embodiment of divine music and dance.

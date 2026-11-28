@@ -27,6 +27,12 @@ Govindam Bhajarey Manasa
 Patitha Pavana Naama Partheesha Rama
 Satatam Bhaja Bhajarey Manasa
 
+## Lyrics (Devanagari)
+
+भज गोविंदम् भज गोविंदम्
+गोविंदम् भजरे मानस
+पतित पावन नाम पार्थीश राम
+सततं भज भजरे मानस
 ## Meaning
 
 Oh mind! Chant the divine name of Govinda, Partheesha Rama incessantly, which redeems the down trodden.

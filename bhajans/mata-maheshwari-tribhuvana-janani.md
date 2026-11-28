@@ -29,6 +29,13 @@ Shiva Mana Mohini Paapa Vinashini
 Veda Kalamayi Kalyana Dayini
 Jagadodharini Parthi Narayani [ Premamayi ]
 
+## Lyrics (Devanagari)
+
+माता माहेश्वरी त्रिभुवन जननी
+प्रेममयी सत्य साई जननी
+शिव मन मोहिनी पाप विनाशिनी
+वेद कलामयी कल्याण दायिनी
+जगदोद्धारिणी पर्ती नारायणी [ प्रेममयी ]
 ## Meaning
 
 The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) who is none other than Lord Sathya Sai is the personification of Love, is the enchanter of Lord Shiva. She is the destroyer of sins, the embodiment of Vedas and the one who bestows auspiciousness. The goddess Narayani of Parthi is the uplifter of the Universe.

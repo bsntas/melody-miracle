@@ -16,6 +16,12 @@ Hey Mahimatmayi Tejomayi [ Sai Durga ... ]
 Manda Hasita Mayi Prana Vahini
 Atma Jyothi Anandamayi (2)
 
+## Lyrics (Devanagari)
+
+साई दुर्गा लक्ष्मी सरस्वती
+हे महिमातमयी तेजोमयी [ साई दुर्गा ... ]
+मंद हसित मयी प्राण वाहिनी
+आत्मा ज्योति आनंदमयी (2)
 ## Meaning
 
 Mother Sai, the life-force in all, is Durga, Lakshmi and Saraswathi. She is the indwelling soul, with a gentle smile, engulfed in divine effulgence and full of bliss.

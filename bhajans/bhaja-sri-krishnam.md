@@ -28,6 +28,14 @@ Naga Alankruta Yamuna Salilam
 Gaana Vilolam Yadu Kula Balam
 Govardhanadhara Tulasi Malam
 
+## Lyrics (Devanagari)
+
+भज श्री कृष्णम भज श्री कृष्णम
+श्री कृष्णम भज परमोधर्म
+वासुदेव सुतं देवकी विनतम
+नाग अलंकृत यमुना सलिलं
+गान विलोलम यदु कुल बालम
+गोवर्धनधर तुलसी मलम
 ## Meaning
 
 Chant the name of Sai Krishna, the supreme redeemer, the son of Devaki and Vasudeva. He danced on the head of Kalinga serpent at Yamuna river playing the enchanting flute. He is the star of Yadu dynasty who lifted the Govardhana mountain and who is adorned with the garland of Tulasi.

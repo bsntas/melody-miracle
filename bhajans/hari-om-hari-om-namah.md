@@ -29,6 +29,13 @@ Dama Dama Damaru Bola Shankara
 Dhimi Thaka Dhimi Thaka Nachey Shankara
 Hari Om Hari Om Namah Shivaya
 
+## Lyrics (Devanagari)
+
+हरि ॐ हरि ॐ नमः शिवाय
+साई ॐ साई ॐ नमः शिवाय [ हरि ॐ ... ]
+दम दम डमरू बोलै शंकर
+धिमि थक धिमि थक नाचे शंकर
+हरि ॐ हरि ॐ नमः शिवाय
 ## Meaning
 
 Praise be to Lord Shiva, the embodiment of the primordial sound Om. His drum resounds in all glory. He dances, destroying all the negativities in the world.

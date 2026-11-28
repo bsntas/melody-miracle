@@ -26,6 +26,9 @@ S R1 G2 M2 P D1 N2 SS N2 D1 P M2 G2 R1 SIn the Key of C:C C# E F# G G# B C C B G
 
 Shivaya Namah Om Namah Shivaya (4)
 
+## Lyrics (Devanagari)
+
+शिवाय नमः ॐ नमः शिवाय (4)
 ## Meaning
 
 Worship Shiva and chant His name.

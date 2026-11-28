@@ -30,6 +30,14 @@ Mruthyunjaya Sutha Veera Gajanana
 Jaya Jaya Jaya Hey Gowri Nandana (2)
 Jaya Partheeshwara Sai Gajanana
 
+## Lyrics (Devanagari)
+
+सिंदूर वदन गजानन
+सिद्धि विनायक साई गजानन [ सिंदूर वदन ... ]
+पार्वती नंदन बाल गजानन
+मृत्युंजय सुत वीर गजानन
+जय जय जय हे गौरी नंदन (2)
+जय पर्तीश्वर साई गजानन
 ## Meaning
 
 Worship the elephant-faced Lord Gajanana, the destroyer of obstacles and bestower of spiritual wisdom. Glory to the valorous son of Mother Parvathi (Gowri) and Lord Shiva. Glory to Lord Sai of Parthi who is verily Lord Ganesha.

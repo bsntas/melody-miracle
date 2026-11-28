@@ -28,6 +28,12 @@ Harey Krishna Harey Krishna
 Krishna Krishna Gopala
 Sai Krishna Gopala
 
+## Lyrics (Devanagari)
+
+जनार्धन नंदलाल गोविंद गोपाल
+हरे कृष्ण हरे कृष्ण
+कृष्ण कृष्ण गोपाल
+साई कृष्ण गोपाल
 ## Meaning
 
 Chant the names of Lord Govinda, Gopala, Krishna and Sai. O Lord Krishna, You are the son of Nanda and the one who induces people to do good actions.

@@ -28,6 +28,11 @@ Jaya Ma Jaya Ma Jaya Jaya Jaya Ma
 Prema Sai Ma Ananda Sai Ma
 Krupa Sai Ma Tum Hi Daya Sai Ma
 
+## Lyrics (Devanagari)
+
+जय माँ जय माँ जय जय जय माँ
+प्रेम साई माँ आनंद साई माँ
+कृपा साई माँ तुम ही दया साई माँ
 ## Meaning
 
 Praises be to Mother Sai who is the very personification of Supreme Love and Bliss, the One of Compassion and Mercy.

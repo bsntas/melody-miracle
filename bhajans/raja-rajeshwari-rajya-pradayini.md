@@ -26,6 +26,12 @@ Raakshasa Nashini Palaya Maam
 Sri Bhuvaneshwari Tripura Sundari
 Shiva Shakthi Roopini Palaya Maam
 
+## Lyrics (Devanagari)
+
+राज राजेश्वरी राज्य प्रदायिनी
+राक्षस नाशिनी पालय माम्
+श्री भुवनेश्वरी त्रिपुर सुंदरी
+शिव शक्ति रूपिणी पालय माम्
 ## Meaning
 
 Save us, O Mother, the Goddess of emperors, donor of kingdoms, destroyer of the demon race, the Goddess of the entire world, the most beautiful of all the three worlds. Protect us, the one who is the embodiment of Shiva, the male aspect and the Shakthi, the female aspect of God.

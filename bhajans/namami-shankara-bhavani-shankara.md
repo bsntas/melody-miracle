@@ -32,6 +32,15 @@ Namo Namo Nataraja Namo
 Hara Jata Jootadhara Hara Shambho
 Namo Namo Shiva (Sai) Raja Namo
 
+## Lyrics (Devanagari)
+
+नमामि शंकर भवानी शंकर
+उमा महेश्वर तव शरणम
+ॐ शिव ॐ शिव परात्पर शिव
+ओंकारेश्वर तव शरणम
+नमो नमो नटराज नमो
+हर जटा जूटधर हर शम्भो
+नमो नमो शिव (साई) राज नमो
 ## Meaning
 
 Salutations to Lord Shankara (Shiva), the consort of Mother Uma (Parvathi). Surrender to the Supreme Lord who is the very embodiment of "Om". Salutations to Lord Nataraja, the Cosmic Dancer and the one with matted hair. Salutations to Lord Sai who is verily Lord Shiva.

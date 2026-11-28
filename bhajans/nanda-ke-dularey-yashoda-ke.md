@@ -29,6 +29,12 @@ Govinda Murarey Deenon Ke Saharey [ Nanda Ke ... ]
 Karuna Sagara Giridhara Naagara
 Murali Manohara Shyama (Sai) Murarey
 
+## Lyrics (Devanagari)
+
+नंद के दुलारे यशोदा के प्यारे
+गोविंद मुरारे दीनों के सहारे [ नंद के ... ]
+करुणा सागर गिरिधर नागर
+मुरली मनोहर श्याम (साई) मुरारे
 ## Meaning
 
 O Lord Krishna, the beloved child of Nanda and Yashoda, O the protector of cows, the supporter of the downtrodden, You are the ocean of compassion who lifted the mountain Govardhana, You are the one who enchants with the sweet music of the flute, the one with a dark complexion like the rain cloud and the one who killed the demon Mura.

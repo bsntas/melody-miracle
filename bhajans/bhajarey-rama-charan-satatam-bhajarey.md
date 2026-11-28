@@ -30,6 +30,13 @@ Bhajarey Ramam Bhadrachala Ramam
 Bhajarey Pavana Taraka Naamam
 Bhajarey Sri Rama Ramethi Ramam
 
+## Lyrics (Devanagari)
+
+भजरे राम चरण सततं भजरे राम चरण
+भजरे जानकी जीवन रामम
+भजरे रामम भद्राचल रामम
+भजरे पावन तारक नामं
+भजरे श्री राम रामेति रामम
 ## Meaning
 
 Constantly chant and pray to the Lotus feet of Lord Rama. Pray to the Lord of Janaki, Lord Rama, the resident of Bhadrachala. Chant the sacred and pious name of Lord Rama.

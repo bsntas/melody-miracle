@@ -29,6 +29,13 @@ Dwapara Yugamuna Radha Loludai
 Geetanu Drapina Taraka Naamudai
 Yuga Yuga Manduna Kaguroopa Dariyai
 
+## Lyrics (Telugu)
+
+మురళి గాన లోల నంద గోపా బాల రావో రావో రాధ లోల రాధ లోల
+త్రేతా యుగమున సీత రాముడై
+ద్వాపర యుగమున రాధ లోలుడై
+గీతను డ్రాపైన తారక నాముడై
+యుగ యుగ మందున కాగురూప దారియై
 ## Meaning
 
 Welcome O Lord Krishna, Nanda's Son, the beloved of Radha. In the Age of Treta, You incarnated as Rama. In the Age of Dwapara, You enchanted Radha and taught the Sacred Hymn of Bhagavad Geetha. You are the liberator of humanity and in every Age You are the most beautiful one to look at.

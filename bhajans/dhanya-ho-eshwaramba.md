@@ -33,6 +33,16 @@ Jagadodhara Sai Narayana
 Dhanya Ho Dhanya Ho
 Dhanya Ho Eshwaramba (2)
 
+## Lyrics (Devanagari)
+
+धन्य हो ईश्वराम्बा
+जग को दीजो लाल बाबा
+धन्य हो धन्य हो
+काली युग मे अवतार लिए
+सकल चराचर के भगवान
+जगदोद्धार साई नारायण
+धन्य हो धन्य हो
+धन्य हो ईश्वराम्बा (2)
 ## Meaning
 
 Glory to Thee, O auspicious Mother Eshwaramba, You have gifted Lord Sai to the world in the present Kali age. Lord Sai is verily Lord Narayana who is omnipresent and has come for the deliverance of mankind.

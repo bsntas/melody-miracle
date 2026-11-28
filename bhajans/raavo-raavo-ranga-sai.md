@@ -27,6 +27,12 @@ Radha Lola Ramaneeya Roopa [ Raavo Raavo ... ]
 Venu Vilola Vijaya Gopala
 Vedodharana Vara Sai Rama
 
+## Lyrics (Telugu)
+
+రావో రావో రంగ సాయి
+రాధ లోల రమణీయ రూప [ రావో రావో ... ]
+వేణు విలోల విజయ గోపాల
+వేదోద్ధరణ వార సాయి రామ
 ## Meaning
 
 Come and give us your Darshan Oh Ranga Sai (Krishna - Sai). One who has a lovely form, dear to Radha. One who revels in playing on the Flute, the victorious protector of all beings, You are none other than Sai Rama, who has taken the vow to redeem the Vedas (spiritual way of life).

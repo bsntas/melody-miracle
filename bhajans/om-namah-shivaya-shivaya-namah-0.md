@@ -30,6 +30,13 @@ Hara Hara Mahadeva Hara Hara Mahadeva [ Om Namah ... ]
 Dama Dama Dama Dama Damaru Baajey
 Dhimithaka Dhimithaka Mrudanga Baajey [ Hara Hara ... ]
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय शिवाय नमः ॐ ॐ नमः शिवाय शिवाय नमः ॐ
+शिव शिव हर हर हराय नमः ॐ हर हर शिव शिव शिवाय नमः ॐ
+हर हर महादेव हर हर महादेव [ ॐ नमः ... ]
+दम दम दम दम डमरू बाजे
+धिमिथक धिमिथक मृदंग बाजे [ हर हर ... ]
 ## Meaning
 
 Chant the mantra "Om Namah Shivaya". I bow down to Lord Shiva, who confers auspiciousness, who is also Hara, who destroys the evil. He is the Great God - Mahadeva, the destroyer of evil, who plays the hand-held drum, Damaru, while the percussion instrument, Mrudanga, keeps the beat, as He dances the cosmic dance.

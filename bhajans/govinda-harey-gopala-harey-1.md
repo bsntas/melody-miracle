@@ -30,6 +30,14 @@ Dwapara Mey Radhey Shyama Baney
 Kali Yug Mey Sai Naam Liye
 Sai Naam Liye Sarva Naam Liye
 
+## Lyrics (Devanagari)
+
+गोविंद हरे गोपाल हरे
+गोविंद हरे अवतार हरे [ गोविंद ... ]
+त्रेता मे सीता राम बने
+द्वापर मे राधे श्याम बने
+काली युग मे साई नाम लिए
+साई नाम लिए सर्व नाम लिए
 ## Meaning
 
 Glory to Govinda, Gopala, the one who plays the flute and the one is dark complexioned. The One who was Rama in Treta yuga, and the one who was Lord Shyama the consort of Radha. In the Kali Yuga, We chant the name of Sai and Surrender to His Lotus Feet.

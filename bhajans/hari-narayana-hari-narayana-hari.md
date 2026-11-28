@@ -28,6 +28,11 @@ Hari Narayana Hari Narayana Hari Narayana Narayana (Om) (2)
 Achyutha Keshava Madhava Govinda Hari Narayana Narayana (Om)
 Hari Narayana Hari Narayana Hari Narayana Narayana (Om)
 
+## Lyrics (Devanagari)
+
+हरि नारायण हरि नारायण हरि नारायण नारायण (ॐ) (2)
+अच्युत केशव माधव गोविंद हरि नारायण नारायण (ॐ)
+हरि नारायण हरि नारायण हरि नारायण नारायण (ॐ)
 ## Meaning
 
 Praise be to Lord Narayana whose other names are Achyutha, Keshava, Madhava and Govinda. Glory to the originator of the primordial sound Om.

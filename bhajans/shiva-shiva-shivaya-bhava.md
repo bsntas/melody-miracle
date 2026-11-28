@@ -33,6 +33,15 @@ Pranavakaara Shambho
 Gangadhara Hara Gowri Shankara
 (Hara) Samba Sadashiva Shambho (2)
 
+## Lyrics (Devanagari)
+
+शिव शिव शिवाय भाव भाव भवाय हर हर हर हर शम्भो
+त्रिभुवन पालक हालाहल धर शम्भो
+ॐ हर हर हर हर शम्भो
+हे भाव भय भंजन अलख निरंजन
+प्रणवाकार शम्भो
+गंगाधर हर गौरी शंकर
+(हर) साम्ब सदाशिव शम्भो (2)
 ## Meaning
 
 Glory to Lord Shiva, the one who is auspiciousness personified and the one who destroys the fear of this materialistic world. He is the sustainer of the three worlds, the one who swallowed the 'haalaahala' poison for the sake of His devotees. He is supremely pure and is the very embodiment of Om (Pranava). Glory to the consort of Gowri and the one who holds the Holy river Ganga in His matted locks. Glory to the eternally blissful Lord.

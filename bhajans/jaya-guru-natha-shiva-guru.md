@@ -29,6 +29,12 @@ Parthi Pureesha Harey Paramesha [ Jaya Guru Natha ... ]
 Parama Dayala Paahi Mahesha
 Jaya Jaya Sathya Sayeesha
 
+## Lyrics (Devanagari)
+
+जय गुरु नाथ शिव गुरु नाथ
+पर्ती पुरीश हरे परमेष [ जय गुरु नाथ ... ]
+परम दयाल पाहि महेश
+जय जय सत्य साईश
 ## Meaning
 
 Salutations to the venerable Preceptor Sathya Sai, who is the Sovereign Lord, the one who is extremely compassionate and the one who dwells in Parthi.

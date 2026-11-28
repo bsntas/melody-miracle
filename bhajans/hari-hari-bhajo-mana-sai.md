@@ -29,6 +29,12 @@ Sai Ram Bhajo Mana Sai Krishna Bhajorey [ Hari Hari ... ]
 Mukunda Madhava Vittala Bhajorey
 Govinda Govinda Madhava Bhajorey
 
+## Lyrics (Devanagari)
+
+हरि हरि भजो मन साई राम भजो रे
+साई राम भजो मन साई कृष्ण भजो रे [ हरि हरि ... ]
+मुकुंद माधव विट्टल भजो रे
+गोविंद गोविंद माधव भजो रे
 ## Meaning
 
 O Mind, sing the glory of Lord Hari who incarnated as Lord Rama, Krishna, Vittala and Lord Sai.

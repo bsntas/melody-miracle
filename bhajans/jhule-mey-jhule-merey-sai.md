@@ -29,6 +29,12 @@ Sathya Sai Ram Merey Bhagawan [ Jhule Mey ... ]
 Eshwaramba Nandana Jaya Jaya Ram
 Man Mandir Mey Jhule Sai Ram [ Sathya Sai ... ]
 
+## Lyrics (Devanagari)
+
+झूले मे झूले मेरे साई राम
+सत्य साई राम मेरे भगवान [ झूले मे ... ]
+ईश्वराम्बा नंदन जय जय राम
+मन मंदिर मे झूले साई राम [ सत्य साई ... ]
 ## Meaning
 
 Rock the swing of our heart to the tune of this song, O Lord Sathya Sai, the son of Eshwaramba. May Lord Sai be in our minds and in our hearts. Victory to Sai Ram.

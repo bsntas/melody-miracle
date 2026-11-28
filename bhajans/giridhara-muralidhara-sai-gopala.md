@@ -29,6 +29,13 @@ Maakhan Chora Nanda Kishora
 Madhusudhana Sai Mohana Krishna
 Karunapaara Sai Avatara
 
+## Lyrics (Devanagari)
+
+गिरिधर मुरलीधर साई गोपाल
+राधा माधव गोपी लोल [ गिरिधर मुरलीधर ... ]
+माखन चोर नंद किशोर
+मधुसूदन साई मोहन कृष्ण
+करुणापार साई अवतार
 ## Meaning
 
 O Lord Sai, You are the little Krishna who lifted the mountain, the enchanting flute player, the beloved of Gopis and Lord of Radha. You are the stealer of butter, the beloved of Nanda and the destroyer of demon Madhu. You have descended in the form of Sai, the most compassionate one.

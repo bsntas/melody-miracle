@@ -26,6 +26,12 @@ Dayamaya Maheshwara Sai Shankara
 Hara Hara Hara Hara Shambho Mahadeva Gangadhara Shankara
 Shiva Shiva Shiva Shiva Shambho Mahadeva Sayeeshwara Shankara
 
+## Lyrics (Devanagari)
+
+हे शिव शंकर शम्भो हे त्रिपुरारी
+दयामय महेश्वर साई शंकर
+हर हर हर हर शम्भो महादेव गंगाधर शंकर
+शिव शिव शिव शिव शम्भो महादेव साईश्वर शंकर
 ## Meaning
 
 Sing the Glory of Lord Shiva, the bestower of auspiciousness and who burnt down three cities built by the demons. Shiva is the Lord of the Lords, one of Supreme compassion and the one holding Mother Ganges in His matted locks.

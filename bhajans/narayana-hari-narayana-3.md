@@ -28,6 +28,13 @@ Narayana Hari Divya Swaroopa
 Narayana Hari Jyothi Swaroopa
 Sayeeshwara Hari Om [ Narayana Hari Om ]
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण
+नारायण हरि ॐ
+नारायण हरि दिव्य स्वरूप
+नारायण हरि ज्योति स्वरूप
+साईश्वर हरि ॐ [ नारायण हरि ॐ ]
 ## Meaning
 
 O Lord Narayana, You are the resting place of all beings. O Lord Hari, You are the form of the primordial sound Om. You are the one with a divinely beautiful form. You are the form of divine light. You have now incarnated as Lord Sathya Sai. Salutations to You.

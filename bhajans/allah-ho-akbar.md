@@ -34,6 +34,17 @@ Allah Ho Akbar Tum Ho ( Sai )
 (only in 2nd speed)
 La Ilaha Il Allah, Mohammadur Rasool Allah
 
+## Lyrics (Devanagari)
+
+अल्लाह हो अकबर, अल्लाह हो अकबर, अल्लाह हो अकबर
+येसु पिता प्रभु अल्लाह हो अकबर, शिरडी साई पर्ती साई तुम हो
+गुरु नानक भी तुम हो
+ज़ोहराष्ट्र महावीर तुम हो
+येसु पिता प्रभु तुम हो
+अल्लाह हो अकबर तुम हो ( साई )
+
+(only in 2nd speed)
+ल इलाह िल अल्लाह, मोहम्मदुर रसूल अल्लाह
 ## Meaning
 
 Allah is the Supreme. He is also Jesus Christ, Shirdi Sai, Parthi Sai, Guru Nanak, Zohrashtra and Mahavir. Chant their glorious names.

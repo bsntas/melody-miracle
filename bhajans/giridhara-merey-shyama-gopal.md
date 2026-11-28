@@ -31,6 +31,15 @@ Shyama Gopal Sai Gopal [ Giridhara Merey ... ]
 Mukunda Murahara Mohana Gopal
 Murali Manohara Madhava Gopal [ Shyama Gopal ]
 
+## Lyrics (Devanagari)
+
+गिरिधर मेरे श्याम गोपाल
+श्याम गोपाल साई गोपाल [ गिरिधर मेरे ... ]
+गोविंद गोविंद गोपी गोपाल
+गोवर्धनधारी गोकुल गोपाल
+श्याम गोपाल साई गोपाल [ गिरिधर मेरे ... ]
+मुकुंद मुरहर मोहन गोपाल
+मुरली मनोहर माधव गोपाल [ श्याम गोपाल ]
 ## Meaning
 
 Chant the various names of My Lord Gopal, the Giridhara, The one who lifted Govardhana mountain, the cowherd of Gokula The enchanting Lord Mukunda, Madhava, with the flute, the slayer of Mura, the Lord Sai Gopal.

@@ -34,6 +34,17 @@ Jai Ambe Sri Ambe Amba Bhavani
 
 Sheravali Ambe Maiya Jyotavali Ambe Maiya
 
+## Lyrics (Devanagari)
+
+अम्बे जगदम्बे काली अम्बे जगदम्बे
+भाव प्रिये राग प्रिये
+गान प्रिये भाव प्रिये
+गान प्रिये भाव प्रिये अम्बा भवानी [ अम्बे जगदम्बे ... ]
+महालक्ष्मी अम्बे गौरी महालक्ष्मी अम्बे
+महिषासुर मर्दिनी भवानी महालक्ष्मी अम्बे
+जय अम्बे श्री अम्बे अम्बा भवानी
+
+शेरावाली अम्बे मैया जोतावाली अम्बे मैया
 ## Meaning
 
 Victory to the Mother of the universe, Mother Kali, who enjoys music that is rendered with deep yearning and devotion. She is Goddess Mahalakshmi and the destroyer of demon Mahishasura. She is the effulgent one riding on a lion.

@@ -29,6 +29,13 @@ Nadiya Sagar Tum Ne Banayey (2) [ Brahmanda ... ]
 Ayodhya Nagari Tum Ne Banayi Dwaraka Nagari Tum Ne Basayi
 Shirdi Parthi Tum Ne Banayi
 
+## Lyrics (Devanagari)
+
+ब्रह्मांड नायक बाबा पर्ती पुरीश्वर बाबा
+चाँद और सूरज तुम ने बनाये
+नदिय सागर तुम ने बनाये (2) [ ब्रह्मांड ... ]
+अयोध्या नगरी तुम ने बनायीं द्वारका नगरी तुम ने बसाई
+शिरडी पर्ती तुम ने बनायीं
 ## Meaning
 
 Oh Baba, Creator of the entire Universe! You reside in Parthi (Prashanthi Nilayam). You created the sun and the moon, You made the rivers and oceans, You made the city of Ayodhya and established the city of Dwaraka. You created the holy cities of Shirdi and Parthi.

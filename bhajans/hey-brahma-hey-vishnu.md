@@ -29,6 +29,13 @@ Sathya Sai Parameshwara [ Hey Brahma ... ]
 Maha Shakthi Shiva Sai Shankara
 Poorna Teja Sai Avatara
 
+## Lyrics (Devanagari)
+
+हे ब्रह्म हे विष्णु
+दयामय हे महेश्वर
+सत्य साई परमेश्वर [ हे ब्रह्म ... ]
+महा शक्ति शिव साई शंकर
+पूर्ण तेज साई अवतार
 ## Meaning
 
 Glory to Lord Sathya Sai who is the Creator, Sustainer and Destroyer and the Supreme Sovereign Lord who is full of compassion. Lord Sathya Sai is the Total Incarnation of the Supreme Energy.

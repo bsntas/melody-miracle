@@ -32,6 +32,14 @@ Shiva Gangadhara Sai Murari
 Bhola Nath Bhola Nath
 Sai Nath Sai Nath
 
+## Lyrics (Devanagari)
+
+भोला नाथ हरे जगदीश
+शैलेश्वर हर उमा महेश [ भोला नाथ हरे ... ]
+भाव भय हारी हे त्रिपुरारी
+शिव गंगाधर साई मुरारी
+भोला नाथ भोला नाथ
+साई नाथ साई नाथ
 ## Meaning
 
 Chant the name of the easy-to-please Lord of the Universe, Lord Shiva, who grants all that is asked for without any question, the Lord who resides on the mountain, the Lord of Mother Uma, the one who destroys the cycle of birth and death. The Lord of the three worlds who has the Holy river Ganga in His matted hair is verily Lord Sainath.

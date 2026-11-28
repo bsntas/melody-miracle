@@ -31,6 +31,14 @@ Shirdi Pureeshwara Baba Namo
 Parthi Pureeshwara Sai Namo
 Sai Namo Sai Namo Sai Namo Sathya Sai Namo
 
+## Lyrics (Devanagari)
+
+राम नमो राम नमो राम नमो साई राम नमो
+दशरथ नंदन राम नमो
+वासुदेव नंदन कृष्ण नमो [ राम नमो … ]
+शिरडी पुरीश्वर बाबा नमो
+पर्ती पुरीश्वर साई नमो
+साई नमो साई नमो साई नमो सत्य साई नमो
 ## Meaning
 
 Salutations to Lord Rama, son of Dasharatha and to Lord Krishna, son of Vasudeva. Salutations to Lord Sai of Shirdi and Parthi who is verily Lord Rama and Krishna.

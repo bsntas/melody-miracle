@@ -26,6 +26,12 @@ Pavana Putra Paavana Charitha
 Anjani Putra Anjaneya
 Ati Balavanta Jaya Hanumantha
 
+## Lyrics (Devanagari)
+
+मारुती राया मंगल नाम
+पावन पुत्र पावन चरित
+अंजनी पुत्र आंजनेय
+अति बलवंत जय हनुमंत
 ## Meaning
 
 Chant the auspicious name of Lord Maruti (Hanuman), the Son of Wind God, the one with blemishless character. Salutations to the Son of Anjani, the mighty Hanumantha.

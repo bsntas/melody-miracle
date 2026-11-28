@@ -28,6 +28,11 @@ Sai Ram Radhey Shyam Jai Jai Sai Ram (3)
 Ram Tu Hi Rehman Tu Hi Sab Ka Hai Bhagawan
 Sai Ram Radhey Shyam Jai Jai Sai Ram
 
+## Lyrics (Devanagari)
+
+साई राम राधे श्याम जय जय साई राम (3)
+राम तू ही रेहमान तू ही सब का है भगवान
+साई राम राधे श्याम जय जय साई राम
 ## Meaning
 
 Victory to Lord Sai who is verily Lord Shyam (Krishna). O Lord, You are Lord Rama and Lord Rehman, the most compassionate one. You are the Lord of all, O Sai, victory to Thee.

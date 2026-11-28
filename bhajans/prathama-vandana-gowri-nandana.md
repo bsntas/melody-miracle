@@ -29,6 +29,13 @@ Eka Dantha Gunavanta Vinayaka
 Vighna Harana Shubha Mangala Charana
 Pranava Swaroopa Paahi ( Sai ) Gajanana
 
+## Lyrics (Devanagari)
+
+प्रथम वंदन गौरी नंदन
+हे शिव नंदन पाहि गजानन [ प्रथम वंदन ... ]
+एक दंत गुणवंत विनायक
+विघ्न हरण शुभ मंगल चरण
+प्रणव स्वरूप पाहि ( साई ) गजानन
 ## Meaning
 
 Foremost obeisance to Lord Ganesh, the beloved Prince of Lord Shiva and Mother Gowri. Oh Lord Sai Gajanana, the single-tusked One of noble character, You are the remover of obstacles, the bestower of auspiciousness. We bow to You, the embodiment of Pranava (Omkar).

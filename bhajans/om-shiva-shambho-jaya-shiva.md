@@ -29,6 +29,13 @@ Hey Girija Pathi Gangadhari
 Hara Hara Shambho Hey Shiva Shambho
 Samba Sadashiva Sai Maheshwara
 
+## Lyrics (Devanagari)
+
+ॐ शिव शम्भो जय शिव शम्भो
+भाव भय हरि हे त्रिपुरारी [ ॐ शिव ... ]
+हे गिरिजा पति गंगाधरी
+हर हर शम्भो हे शिव शम्भो
+साम्ब सदाशिव साई महेश्वर
 ## Meaning
 
 Victory to Lord Shiva who is known by many names: Shambho, Tripurari (destroyer of three cities), Girija pathi (the Lord of Girija), Ganga Dhari (bearer of the holy Ganges), Samba Sada Shiva and Maheshwara (the supreme Lord). He is verily Lord Sai.

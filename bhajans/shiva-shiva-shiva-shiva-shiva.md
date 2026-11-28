@@ -30,6 +30,14 @@ Haalaahala Dhara Hara Shankara
 Yugadhara Phanidhara Shashi Shekara
 Jatadhara Sai Bhaktha Shankara
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिव शंकर
+गंगाधर हर गौरीश्वर [ शिव शिव ... ]
+चंद्रकलाधर परमेश्वर
+हालाहल धर हर शंकर
+युगधार फणीधर शशि शेखर
+जटाधर साई भक्त शंकर
 ## Meaning
 
 Worship Lord Shiva who is called by many names such as, Shankara, Gangadhara (the one who supports the sacred river Ganga on His head), Hara, Gowreeshwara (Consort of Mother Gowri), Chandrakaladhara (having crescent moon on the head), Haalaa-hala dhara (the one who swallowed the poison to save Gods), Yugadhara (the one who upholds all eons), Jatadhara (the one with matted hair). Glory to Lord Sai, Lord of Parthi who is none other than the Lord Shiva who adorns the serpent around His neck.

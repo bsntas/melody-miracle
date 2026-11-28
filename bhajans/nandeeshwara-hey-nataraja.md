@@ -29,6 +29,13 @@ Narayana Hari ( Sai ) Narayana
 Nagabharana Namah Shivaya
 Naada Swaroopa Namo Namo [ Narayana Hari ( Sai ) ... ]
 
+## Lyrics (Devanagari)
+
+नंदीश्वर हे नटराज
+नन्दात्मज हरि नारायण
+नारायण हरि ( साई ) नारायण
+नागभरण नमः शिवाय
+नाद स्वरूप नमो नमो [ नारायण हरि ( साई ) ... ]
 ## Meaning
 
 Oh Lord of Nandi, the divine bull, You are the Lord of cosmic dance, Shiva. You are also the son of Nanda, Lord Vishnu, the ultimate refuge of all beings. Oh Sai Narayana, You are Shiva, who is adorned with the snake! You are the one who embodies divine music!

@@ -37,6 +37,19 @@ Parthipuri Se Aao Sathya Sai
 Prema Shanthi Sabko Deejo Merey Sai
 Aao Merey Sai Aao Merey Sai
 
+## Lyrics (Devanagari)
+
+शिरडी मंदिर से आओ मेरे साई
+हृदय मंदिर मे बस रह्जाओ साई
+तुम हो मेरे माता पिता दीन रक्षक
+तुम हो मेरे बंधू सखा प्राण नायक
+तुम हो मेरे जीवन का आधार बाबा
+दया करो कृपा करो पर्ती निवास
+
+शिरडी मंदिर से आओ मेरे साई
+पर्तीपुरी से आओ सत्य साई
+प्रेम शांति सबको दीजो मेरे साई
+आओ मेरे साई आओ मेरे साई
 ## Meaning
 
 Please come from Your abode at Shirdi, O my Lord Sai, and install Thyself in the temple of our hearts. O Protector of the forlorn, You are our mother, father, kin and friend. You are the Master of the vital forces and the very basis of our lives. Please bestow Your compassion on us, O resident of Parthi.

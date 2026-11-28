@@ -31,6 +31,14 @@ Allah Eshwar Terey Naam
 Nanak Yesu Terey Naam
 Parthi Pureeshwara Deena Dayaghana [ Dukha Bhanjana ... ]
 
+## Lyrics (Devanagari)
+
+करुणा सागर प्रेम स्वरूप
+पाप विमोचन राम
+दुख भंजन श्री राम
+अल्लाह ईश्वर तेरे नाम
+नानक येसु तेरे नाम
+पर्ती पुरीश्वर दीन दयाघन [ दुख भंजन ... ]
 ## Meaning
 
 Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and destroys sorrow. Allah, Eshwar, Nanak and Jesus are all His names. He is highly compassionate towards the distressed and is the Lord of Parthi.

@@ -30,6 +30,14 @@ Yesu Pitha Prabhu Sai Tum Ho
 Bhajorey Manuva Ram Rahim
 Ram Rahim Sai Krishna Karim
 
+## Lyrics (Devanagari)
+
+रहिमन रहिमन राम रहीम
+साई राम साई राम कृष्ण करीम
+बुद्ध ज़ोहराष्ट्र नानक साई
+येसु पिता प्रभु साई तुम हो
+भजो रे मनुवा राम रहीम
+राम रहीम साई कृष्ण करीम
 ## Meaning
 
 Oh Mind! Chant the various names of the same Lord Ram, Rahim the gracious One, Krishna, Karim (the compassionate), Sai Ram. Oh Lord Sai! You are Buddha, Zohrashtra, Nanak and You are the one who sent Jesus You are the embodiment of all that has come as One.

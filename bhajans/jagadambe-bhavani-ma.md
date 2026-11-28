@@ -30,6 +30,13 @@ Hey Karuna Sagari Ma Jai Ma Jai Ma Jai Ma
 Hey Kali Kapalini Ma Jai Ma Jai Ma Jai Ma
 Hey Karuna Sagari Ma Jai Ma Jai Ma Jai Ma
 
+## Lyrics (Devanagari)
+
+जगदम्बे भवानी माँ जय माँ जय माँ जय माँ
+हे त्रिभुवन पालिनी माँ जय माँ जय माँ जय माँ
+हे करुणा सागरी माँ जय माँ जय माँ जय माँ
+हे काली कपालिनी माँ जय माँ जय माँ जय माँ
+हे करुणा सागरी माँ जय माँ जय माँ जय माँ
 ## Meaning
 
 Victory to the Divine Mother Bhavani, the Goddess and protector of the three worlds. Glory to the most compassionate Mother also known as Mother Kali.

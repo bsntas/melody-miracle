@@ -33,6 +33,16 @@ Aashritha Deena Janavana Ranga
 Jagadodhara Hari Vittala [ Panduranga Vittala ... ]
 Panduranga Vittala Pandari Natha Vittala (4)
 
+## Lyrics (Devanagari)
+
+जय पांडुरंग प्रभो विट्टल
+जगदोद्धार हरि विट्टल
+पांडुरंग विट्टल पंढरी नाथ विट्टल
+श्री रमणी हृदयंत रंग
+मंगल कर करुणांत रंग
+आश्रित दीन जनावन रंग
+जगदोद्धार हरि विट्टल [ पांडुरंग विट्टल ... ]
+पांडुरंग विट्टल पंढरी नाथ विट्टल (4)
 ## Meaning
 
 Victory to Lord Panduranga Vittala, the Lord of Pandharpur, the liberator of the world. Lord Ranga dwells in the heart of His consort, Mother Lakshmi. He is auspiousness personified and is the most compassionate one. He bestows benevolence and compassion on the destitute. Chant the name of Panduranga Vittala.

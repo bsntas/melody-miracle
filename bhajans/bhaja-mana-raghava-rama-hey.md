@@ -31,6 +31,14 @@ Hey Krishna Hey Krishna Bhaja Mana Sai Shyam
 Bhaja Mana Sundara Baba Hey Bhaja Mana Sundara Baba (Baba)
 Hey Baba Hey Baba Bhaja Mana Sai Naam
 
+## Lyrics (Devanagari)
+
+भज मन राघव राम हे भज मन राघव राम (राम)
+हे राम हे राम भज मन साई राम
+भज मन माधव कृष्ण हे भज मन माधव कृष्ण (कृष्ण)
+हे कृष्ण हे कृष्ण भज मन साई श्याम
+भज मन सुंदर बाबा हे भज मन सुंदर बाबा (बाबा)
+हे बाबा हे बाबा भज मन साई नाम
 ## Meaning
 
 O mind, chant the names of Rama, Krishna, and our beautiful Lord, Sai Baba.

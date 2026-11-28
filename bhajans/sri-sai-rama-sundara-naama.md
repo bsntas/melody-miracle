@@ -31,6 +31,15 @@ Rama Harey Rama Harey
 Parthi Pureesha Mangala Dhama
 Pavana Charana Prashanthi Rama
 
+## Lyrics (Devanagari)
+
+श्री साई राम सुंदर नाम
+पावन चरण प्रशांति राम
+जगदाश्रय भाव बंध विमोचन
+अहल्योद्धारक राम हरे
+राम हरे राम हरे
+पर्ती पुरीश मंगल धाम
+पावन चरण प्रशांति राम
 ## Meaning
 
 O Lord Sai Rama of Prashanthi, from whom the entire world seeks solace and liberation, You are none other than the Lord Rama who liberated Ahalya. O Lord of Parthi, we offer our salutations at Your sacred feet.

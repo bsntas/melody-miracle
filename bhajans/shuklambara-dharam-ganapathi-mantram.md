@@ -29,6 +29,12 @@ Nithyam Nithyam Bhajo Bhajo
 Vighna Vinashaka Vishwam Vyapaka
 Veera Ganapathi Bhajo Bhajo
 
+## Lyrics (Devanagari)
+
+शुक्लाम्बर धरम गणपति मंत्रम
+नित्यं नित्यं भजो भजो
+विघ्न विनाशक विश्वम व्यापक
+वीर गणपति भजो भजो
 ## Meaning
 
 Chant daily the Mantra of Lord Ganapathi (Ganesha), the one who wears a white cloth, the remover of all obstacles, the bestower of knowledge and the one who is very courageous.

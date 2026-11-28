@@ -31,6 +31,14 @@ Parthi Pureesha Sai Ganesha Gajamukha Natha Vinayaka
 
 Gajamukha Natha Vinayaka (4)
 
+## Lyrics (Devanagari)
+
+गजमुख हे गजमुख हे गजमुख नाथ विनायक
+गौरी पुत्र मोदक हस्त गजमुख नाथ विनायक
+शांतकार विघ्न विनाश गजमुख नाथ विनायक
+पर्ती पुरीश साई गणेश गजमुख नाथ विनायक
+
+गजमुख नाथ विनायक (4)
 ## Meaning
 
 Glory to the elephant-faced Lord Vinayaka (Ganesha) who is the master, the son of Mother Gowri and the one who has Modaka (a ball shaped sweet produced out of coconut, jaggery and rice) in His hand, the one who has a serene appearance and who destroys hurdles. He is verily Sai, the Supreme Lord residing at Puttaparthi.

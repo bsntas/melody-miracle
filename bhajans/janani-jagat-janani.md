@@ -27,6 +27,12 @@ Jaya Matangi Jagat Janani
 Jaya Jaya Vani Veena Paani
 Jaya Sayeeshwari Jagadeeshwari
 
+## Lyrics (Devanagari)
+
+जननी जगत जननी
+जय मातंगी जगत जननी
+जय जय वाणी वीणा पानी
+जय साईश्वरी जगदीश्वरी
 ## Meaning
 
 The Mother of Lord who has the face as that of an Elephant, is the Mother of the Universe too. She is Vani who holds the Veena (stringed instrument) and Sayeeshwari.

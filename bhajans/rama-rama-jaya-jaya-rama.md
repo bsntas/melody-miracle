@@ -27,6 +27,12 @@ Raghuveeram Ranadheeram [ Rama Rama ... ]
 Atma Ramam Akhanda Ramam
 Ananda Sada Adbhuta Ramam
 
+## Lyrics (Devanagari)
+
+राम राम जय जय राम
+रघुवीराम रनधीराम [ राम राम ... ]
+आत्मा रामम अखण्ड रामम
+आनंद सदा अद्भुत रामम
 ## Meaning
 
 Victory to Lord Rama, the hero of the Raghu dynasty, the illustrious warrior. He is the indwelling Atma, the unique one. He is the wonderful Rama who bestows eternal bliss.

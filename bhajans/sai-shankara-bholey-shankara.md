@@ -29,6 +29,13 @@ Damaru Boley Dama Dama Dam
 Dhimi Dhimi Dhimi Dhimi Boley Mrudangam
 Veena Boley Narayanam [ Sathya Narayana ... ]
 
+## Lyrics (Devanagari)
+
+साई शंकर भोले शंकर
+सत्य नारायण नारायणं
+डमरू बोले दम दम डम
+धिमि धिमि धिमि धिमि बोले मृदंगम
+वीणा बोले नारायणं [ सत्य नारायण ... ]
 ## Meaning
 
 Lord Sai Shankara, Sathya Narayana, You are none other than Lord Shiva whose Damaru (miniature hand-held drum) emanates the "Dama Dama" sound, the Mrudangam (a percussion instrument) makes the "Dhimi Dhimi" sound and the Veena chants the name of Narayana.

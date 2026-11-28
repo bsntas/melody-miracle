@@ -28,6 +28,12 @@ Raghukula Bhooshana Raja Rama [ Daasharathey ... ]
 Sita Vallabha Sundara Rama
 Sri Rama Jaya Rama Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+दाशरथे राम जय जय राम
+रघुकुल भूषण राज राम [ दाशरथे ... ]
+सीता वल्लभ सुंदर राम
+श्री राम जय राम सत्य साई राम
 ## Meaning
 
 Victory to Lord Rama, the Prince of King Dasharatha. Lord Rama is the Jewel of the Raghu Dynasty. Chant the name of Lord Rama, the beloved of Mother Sita. Chant the name of Lord Rama, who is verily Lord Sathya Sai.

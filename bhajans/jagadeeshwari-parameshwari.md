@@ -32,6 +32,15 @@ Lalita Gayathri Kamakshi Ma
 Annapoorneshwari Sai Lokeshwari
 Bhakthoddharini Sayeeshwari
 
+## Lyrics (Devanagari)
+
+जगदीश्वरी परमेश्वरी पर्तीश्वरी साई माँ
+अन्नपूर्णेश्वरी साई लोकेश्वरी
+भक्तोद्धारिणी साईश्वरी [ जगदीश्वरी परमेश्वरी ... ]
+दुर्गा लक्ष्मी सरस्वती माँ
+ललिता गायत्री कामाक्षी माँ
+अन्नपूर्णेश्वरी साई लोकेश्वरी
+भक्तोद्धारिणी साईश्वरी
 ## Meaning
 
 Sing the glory to Mother Sai who is the Supreme Mother residing at Puttaparthi. She is none other than Mother Annapoorna and the Mother of the Universe who uplifts Her devotees. She is verily Mothers Parvathi, Lakshmi, Saraswathi, Lalita, Gayathri and Kamakshi (Parvathi).

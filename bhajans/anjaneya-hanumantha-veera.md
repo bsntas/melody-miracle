@@ -27,6 +27,13 @@ Sita Mata Shoka Vinasha
 Sri Rama Dootha Namo Namasthey
 Sri Rama Dootha Namo Namasthey (4)
 
+## Lyrics (Devanagari)
+
+आंजनेय हनुमंत वीर
+अंजन सुत वायु कुमार
+सीता माता शोक विनाश
+श्री राम दूत नमो नमस्ते
+श्री राम दूत नमो नमस्ते (4)
 ## Meaning
 
 O valorous Hanumantha, You are the son of Anjana and Vayu. Salutations to Thee, who is the ambassador of Sri Rama and the remover of Mother Sita's distress.

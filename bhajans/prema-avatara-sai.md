@@ -25,6 +25,11 @@ Prema Avatara Sai
 Mahima Avatara Sai
 Kali Yuga Avatara Sai
 
+## Lyrics (Devanagari)
+
+प्रेम अवतार साई
+महिमा अवतार साई
+काली युग अवतार साई
 ## Meaning
 
 Pray to Sai, the incarnation of Love, Pray to Sai, the miraculous One Pray to Sai, the incarnation of the present Kali age.

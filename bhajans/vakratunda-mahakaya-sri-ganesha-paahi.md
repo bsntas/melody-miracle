@@ -26,6 +26,11 @@ Vakratunda Mahakaya Sri Ganesha Paahi Maam
 Vighna Raja Vighna Nasha Vighneshwara Paahi Maam [ Vakratunda Mahakaya ... ]
 Paahi Maam Karunakara Paahi Maam Jagadeeshwara [ Vighna Raja ]
 
+## Lyrics (Devanagari)
+
+वक्रतुण्ड महाकाय श्री गणेश पाहि माम्
+विघ्न राज विघ्न नाश विघ्नेश्वर पाहि माम् [ वक्रतुण्ड महाकाय ... ]
+पाहि माम् करुणाकर पाहि माम् जगदीश्वर [ विघ्न राज ]
 ## Meaning
 
 Protect us Oh compassionate Lord Ganesha, Lord of the world, with your contorted body you destroy the obstacles in life.

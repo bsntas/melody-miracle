@@ -26,6 +26,12 @@ Dasharatha Nandana Danava Bhanjana Dasha Mukha Mardhana Ram [ Kausalya ... ]
 Karuna Samudra Ram Rama Ram
 Krupa Sagara Ram Rama Ram [ Dasharatha Nandana ... ]
 
+## Lyrics (Devanagari)
+
+कौसल्या सुत राम राम राम
+दशरथ नंदन दानव भंजन दश मुख मर्दन राम [ कौसल्या ... ]
+करुणा समुद्र राम राम राम
+कृपा सागर राम राम राम [ दशरथ नंदन ... ]
 ## Meaning
 
 We adore You, Lord Rama, the son of Kausalya and Dasharatha. You are the annihilator of demons and the ten-headed demon Ravana. You are the ocean of compassion and kindness.

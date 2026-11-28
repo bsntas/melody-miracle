@@ -31,6 +31,14 @@ Prema Swaroopa Sai Bhagawan
 Hey Bhagawan Hey Bhagawan
 Hey Bhagawan Hey Bhagawan Hey Bhagawan Sathya Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+सत्य स्वरूप साई भगवान
+धर्म बोधक साई भगवान
+शांति स्वरूप साई भगवान [ सत्य स्वरूप ... ]
+प्रेम स्वरूप साई भगवान
+हे भगवान हे भगवान
+हे भगवान हे भगवान हे भगवान सत्य साई भगवान
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -27,6 +27,12 @@ Jaya Jagadambe Janani Ma [ Veena Vadini ... ]
 Ambe Bhavani Sai Ma
 Jaya Jagadeeshwari Rakshaya Ma
 
+## Lyrics (Devanagari)
+
+वीणा वादिनी सरस्वती माँ
+जय जगदम्बे जननी माँ [ वीणा वादिनी ... ]
+अम्बे भवानी साई माँ
+जय जगदीश्वरी रक्षय माँ
 ## Meaning
 
 Please protect me Oh Universal Mother Sai, you are none other than Goddess Saraswathi playing celestial music with her Veena.

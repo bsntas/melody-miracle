@@ -28,6 +28,14 @@ Naamam Madhuram Smaranam Madhuram
 Paadam Madhuram Dhyanam Madhuram
 Sai Madhuram Darshana Madhuram (2)
 
+## Lyrics (Devanagari)
+
+मधुरं साई मधुरं मधुरं
+मधुरं साई सर्वं मधुरं [ मधुरं ... ]
+गीतम मधुरं श्रवणम मधुरं
+नामं मधुरं स्मरणम मधुरं
+पादम् मधुरं ध्यानम मधुरं
+साई मधुरं दर्शन मधुरं (2)
 ## Meaning
 
 Sai is Sweetness personified. His songs, discourses, name, meditation, chanting, gift of vision, touching His feet are all sweet.

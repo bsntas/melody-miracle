@@ -29,6 +29,13 @@ Hey Shiva Nandana Gowri Gajanana
 Suramuni Sevitha Sumukha Gajanana
 Jaya Jaya Vanditha Sai Gajanana
 
+## Lyrics (Devanagari)
+
+गजमुख गजमुख बाल गजानन
+सिद्धि विनायक पाहि गजानन [ गजमुख ... ]
+हे शिव नंदन गौरी गजानन
+सुरमुनि सेवित सुमुख गजानन
+जय जय वन्दित साई गजानन
 ## Meaning
 
 Sing the glory of the elephant-faced Lord Ganesha, the young child who is the bestower of auspiciousness. Protect us, O beloved son of Lord Shiva and Mother Parvathi. You are the pleasant-faced one worshipped by the sages. We bow to Thee, O Lord Sai, You are verily Lord Ganesha.

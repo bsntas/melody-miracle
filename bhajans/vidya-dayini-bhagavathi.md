@@ -27,6 +27,11 @@ Vidya Dayini Bhagavathi
 Namo Namo Namo Sai Narayani [ Vidya Dayini ... ]
 Chinmaya Roopini Naada Swaroopini [ Namo Namo ... ]
 
+## Lyrics (Devanagari)
+
+विद्या दायिनी भगवती
+नमो नमो नमो साई नारायणी [ विद्या दायिनी ... ]
+चिन्मय रूपिणी नाद स्वरूपिणी [ नमो नमो ... ]
 ## Meaning
 
 Obeisance to the Goddess who bestows Knowledge and who plays musical instruments (Goddess Saraswathi), the embodiment of sound, energy and Cosmic consciousness.

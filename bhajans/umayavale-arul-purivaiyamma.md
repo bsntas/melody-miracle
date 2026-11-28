@@ -30,6 +30,13 @@ Adiyargal Vinai Tirkkum Adi Parasakti [ Umayavale Arul ... ]
 Nan Seida Pizhaigalellam Poruppai Amma
 Jagadambige Shivaranjani
 
+## Lyrics (Tamil)
+
+உமையவளே அருள் புரிவாய் அம்மா
+ஓம்கார ரூபிணி அகிலாண்ட நாயகி
+அடியார்கள் வினை தீர்க்கும் ஆதி பராசக்தி [ உமையவளே அருள் ... ]
+நன் செய்டா பிழைகளெல்லாம் பொறுப்பை அம்மா
+ஜெகதாம்பிகே சிவரஞ்சனி
 ## Meaning
 
 Grace us O Goddess Uma! Ruler of the Universe! You are the personification of Aum; You are the divine energy, and the destroyer of sins. Forgive us, all our past errors, O Mother of the Universe, consort of Shiva.

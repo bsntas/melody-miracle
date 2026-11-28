@@ -28,6 +28,13 @@ Tu Hi Riddhi Siddhi Daata
 Tera Poojan Prathama Hamesha
 Jai Ganesha Jai Ganesha
 
+## Lyrics (Devanagari)
+
+जय गणेश जय गणेश
+तू ही सब का भाग्य विधाता
+तू ही रिद्धि सिद्धि दाता
+तेरा पूजन प्रथम हमेश
+जय गणेश जय गणेश
 ## Meaning
 
 Victory to Lord Ganesha, who confers prosperity to all and who bestows intelligence. Victory to Lord Ganesha, who is always worshipped first.

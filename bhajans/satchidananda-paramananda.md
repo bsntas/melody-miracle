@@ -28,6 +28,13 @@ Anatha Natha Deena Natha
 Prashanthi Vasa Shanthi Pradatha
 Sai Ananda Mukunda Radhey Govinda
 
+## Lyrics (Devanagari)
+
+सत्चिदानंद परमानंद
+देवकी नंद मुकुंद राधे गोविंद (वसु)
+अनाथ नाथ दीन नाथ
+प्रशांति वास शांति प्रदाता
+साई आनंद मुकुंद राधे गोविंद
 ## Meaning
 
 Salutations to Lord Sai, the very embodiment of Truth, Consiousness and Bliss, who resides in Prashanthi Nilayam. He is none other than Lord Krishna, the son of Devaki and the beloved of Radha. Glory to Lord Sai, the saviour of needy and downtrodden and the bestower of peace.

@@ -28,6 +28,12 @@ Rama Sri Rama Jaya Rama [ Kalyana Rama ... ]
 Avatara Sai Avatara Rama
 Poorna Avatara Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+कल्याण राम आनंद राम
+राम श्री राम जय राम [ कल्याण राम ... ]
+अवतार साई अवतार राम
+पूर्ण अवतार सत्य साई राम
 ## Meaning
 
 Salutations to Lord Rama, who confers bliss and causes the welfare of the world. Salutations to Lord Rama the incarnation and Sathya Sai Rama who has come down with all the facets of an incarnation.

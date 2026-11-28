@@ -31,6 +31,15 @@ Sharanam Sharanam Vishnu Charanam
 Sharanam Sharanam Shiva Charanam
 Om Namah Shivaya Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+गुरुदेव गुरुदेव
+सत्य साई नाथ सद्गुरु देव
+शरणम शरणम गुरु चरणम
+शरणम शरणम ब्रह्म चरणम
+शरणम शरणम विष्णु चरणम
+शरणम शरणम शिव चरणम
+ॐ नमः शिवाय शिवाय नमः ॐ (4)
 ## Meaning
 
 We chant and worship the divine preceptor Sathya Sai, who is Brahma, Vishnu and Maheshwara. We bow to Thy lotus feet and our obeisance to Lord Shiva who is the embodiment of primordial sound.

@@ -30,6 +30,14 @@ Bhaktha (Deena) Sakha Bhagawan
 Bhagawan Bhagawan (2)
 Prana Sakha Bhagawan (O Sai Merey)
 
+## Lyrics (Devanagari)
+
+तुम हो अनाथ नाथ भगवान
+ओ साई मेरे प्राण सखा भगवान
+माता पिता गुरु बंधू तुम हो
+भक्त (दीन) सखा भगवान
+भगवान भगवान (2)
+प्राण सखा भगवान (ओ साई मेरे)
 ## Meaning
 
 Oh Sai Bhagawan, You are the Lord of the forlorn, closest friend for your devotees. You are everything, the Mother, Father, preceptor and even the kith and kin.

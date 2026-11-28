@@ -28,6 +28,14 @@ Paramananda Swaroopa Smaranam
 Jagadodharana Shanthi Sadanam
 Sai Charanam Paapa Haranam [ Pavana Charanam ... ]
 
+## Lyrics (Devanagari)
+
+वन्दे साई सद्गुरु चरणम
+पावन चरणम पंकज चरणम [ वन्दे साई ... ]
+ब्रह्मानंद स्वरूप मनोहरम
+परमानंद स्वरूप स्मरणम
+जगदोद्धारण शांति सदनम
+साई चरणम पाप हरणम् [ पावन चरणम ... ]
 ## Meaning
 
 Let us offer our obeisance at the sacred Lotus Feet of the benevolent Guru, Sai, the very embodiment of supreme and highest bliss and uplifter of the downtrodden.

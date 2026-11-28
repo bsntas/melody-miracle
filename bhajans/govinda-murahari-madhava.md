@@ -29,6 +29,13 @@ Janardhana Sai Parthi Vihari
 Govardhanodhari Madhava
 Madhava Keshava Hari Narayana
 
+## Lyrics (Devanagari)
+
+गोविंद मुरहरि माधव
+गोविंद गोपाल केशव [ गोविंद मुरहरि ... ]
+जनार्धन साई पर्ती विहारी
+गोवर्धनधारी माधव
+माधव केशव हरि नारायण
 ## Meaning
 
 Glory to Lord Narayana who is known by many names - Govinda, Gopala, Madhava, Keshava, Janardhana and Hari. Glory to the one who slayed demon Mura and who lifted the Govardhana mountain. Glory to Lord Sai who resides at Parthi and who is none other than Lord Narayana.

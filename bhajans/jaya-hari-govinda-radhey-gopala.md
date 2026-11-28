@@ -28,6 +28,13 @@ Brinda Vihari Krishna Murari
 Meera Ke Prabhu Hey Giridhari
 Radha Madhava Damodara
 
+## Lyrics (Devanagari)
+
+जय हरि गोविंद राधे गोपाल
+मधुर मधुर मुरलीधर [ जय हरि ... ]
+बृंद विहारी कृष्ण मुरारी
+मीरा के प्रभु हे गिरिधारी
+राधा माधव दामोदर
 ## Meaning
 
 Sing the glory of Lord Krishna known by many names - Govinda, Gopala, Madhava and Damodara. Glory to the one playing lilting tunes on His Flute, who moved about in Brindavan and who is the dearest Lord of Radha and Meera.

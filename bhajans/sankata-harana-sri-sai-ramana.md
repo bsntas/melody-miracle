@@ -30,6 +30,13 @@ Vedodharana Venkata Ramana
 Lakshmi (Sai) Narayana Namo Namo
 Namo Namo Namo Namo [ Pankaja Charana ... ]
 
+## Lyrics (Devanagari)
+
+संकट हरण श्री साई रमन
+पंकज चरण नमो नमो
+वेदोद्धारण वेंकट रमन
+लक्ष्मी (साई) नारायण नमो नमो
+नमो नमो नमो नमो [ पंकज चरण ... ]
 ## Meaning
 
 Salutations to Lord Sai (who is also the Lord Srinivasa of Tirupati), the one with feet soft like Lotus, the one who is the upholder of Vedas and who is the Consort of Lakshmi.

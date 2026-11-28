@@ -28,6 +28,12 @@ Bandha Vimochana Rajeeva Lochana
 Abhaya Karambhuja Rama Jaya Jaya
 Jai Jai Ram Sita Ram (4)
 
+## Lyrics (Devanagari)
+
+गुरु पद रंजन राम जय जय
+बंध विमोचन राजीव लोचन
+अभय करामभुज राम जय जय
+जय जय राम सीता राम (4)
 ## Meaning
 
 Victory to pleasing Noble Teacher - Lotus-Eyed Lord Rama, who unties the knots and tangles of life - thereby leading to liberation. Victory to charming Supreme Guide - Lord Rama, worship of whose Lotus Feet removes fear. Victory to Lord of Sita - Lord Rama and Lord Sai Ram.

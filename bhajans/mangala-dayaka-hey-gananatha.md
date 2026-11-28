@@ -28,6 +28,12 @@ Pranava Swaroopa Vighna Vinasha
 Hey Shiva Nandana Paahi Dayala
 Parthi Pureeshwara Jagat Paripala [ Pranava Swaroopa ... ]
 
+## Lyrics (Devanagari)
+
+मंगल दायक हे गणनाथ
+प्रणव स्वरूप विघ्न विनाश
+हे शिव नंदन पाहि दयाल
+पर्ती पुरीश्वर जगत परिपाल [ प्रणव स्वरूप ... ]
 ## Meaning
 
 Glory to Lord Ganesha, the bestower of auspiciousness, Lord of the Ganaas, the very embodiment of Pranava (Omkar) and destroyer of obstacles. O the merciful, loving son of Lord Shiva, You are none other than the Lord of Parthi, Sai, the protector of the Universe.

@@ -28,6 +28,12 @@ Natanagara Jaya Madhava Hey Keshava Krishna Krishna Krishna [ Muralidhara ...  ]
 Bansidhara Dukha Bhanjana Yadu Nandana Krishna
 Radhey Govinda Sai Mukunda Gopi Jana Priya Krishna
 
+## Lyrics (Devanagari)
+
+मुरलीधर मन मोहन मधुसूदन कृष्ण
+नटनागर जय माधव हे केशव कृष्ण कृष्ण कृष्ण [ मुरलीधर ...  ]
+बंसीधर दुख भंजन यदु नंदन कृष्ण
+राधे गोविंद साई मुकुंद गोपी जन प्रिय कृष्ण
 ## Meaning
 
 O Lord Sai Krishna, son of Yadu Dynasty, the one holding the Flute, You are also known as Madhusudhana, Keshava and adored by Your devotees, whose sorrows were driven away by You.

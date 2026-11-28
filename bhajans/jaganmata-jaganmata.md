@@ -27,6 +27,13 @@ Mata Maheshwari Girija Mata
 Parthi Pureeshwari Parama Dayakari
 Devi Bhavani Jai Sai Mata
 
+## Lyrics (Devanagari)
+
+जगन्माता जगन्माता
+देवी भवानी हे साई माता [ जगन्माता जगन्माता ]
+माता माहेश्वरी गिरिजा माता
+पर्ती पुरीश्वरी परम दयाकरी
+देवी भवानी जय साई माता
 ## Meaning
 
 The Universal Mother is known by several names as Devi Bhavani, Maheshwari and Girija. She is the extremely compassionate Mother Sai who dwells at Parthi.

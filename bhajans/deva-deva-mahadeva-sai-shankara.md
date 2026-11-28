@@ -31,6 +31,14 @@ Swarna Varna Tejonmaya Jagadeeshwara
 Sarva Mantra Swaroopa Sayeeshwara
 Vamadeva Virupaksha Vishweshwara
 
+## Lyrics (Devanagari)
+
+देव देव महादेव साई शंकर
+साई शंकर शिरडीश्वर
+भस्मोध्भवाकार पर्तीश्वर
+स्वर्ण वर्ण तेजोमय जगदीश्वर
+सर्व मंत्र स्वरूप साईश्वर
+वामदेव विरुपाक्ष विश्वेश्वर
 ## Meaning
 
 God of gods O Mahadeva, You are Sai Shankara, the resident of Shirdi. You are Partheeshwara, who creates the sacred and divine ash. You are the effulgent God of the universe. You are Sayeeshwara, Vama Deva, Virupaksha and Vishveshwara who are the embodiment of all mantras.

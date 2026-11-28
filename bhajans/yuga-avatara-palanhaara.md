@@ -28,6 +28,13 @@ Karuna Sagara Prem Ke Sindhu
 Deena Bandhu Deena Nath Bhagawan
 Alakh Niranjana Prashanthi Vasa Hrudayeshwara Sai Ram
 
+## Lyrics (Devanagari)
+
+युग अवतार पालनहार
+कैवल्य दायक राम ओ साई [ युग अवतार ... ]
+करुणा सागर प्रेम के सिंधु
+दीन बंधू दीन नाथ भगवान
+अलख निरंजन प्रशांति वास हृदयेश्वर साई राम
 ## Meaning
 
 Oh Baba! You have incarnated in this age, you are the one who grants liberation, you are the ocean of love and compassion, friend and Lord of the oppressed, ever pure and resident of Prashanthi Nilayam.

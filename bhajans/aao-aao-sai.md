@@ -18,6 +18,14 @@ Sharanagatha Ke Bhava Bhaya Mochaka
 Prema Swaroopa Aao
 Sathya Swaroopa Aao Sai
 
+## Lyrics (Devanagari)
+
+आओ आओ साई
+ह्रदय मंदिर में आओ साई [ आओ आओ ... ]
+दर्शन दे प्रभु पाप विनाशक
+शरणागतः के भाव भय मोचक
+प्रेम स्वरूप आओ
+सत्य स्वरूप आओ साई
 ## Meaning
 
 Sai, please come into the temple of our hearts and give us Your darshan. Destroy our sins and liberate us from this worldly existence. You are the personification of love and truth.

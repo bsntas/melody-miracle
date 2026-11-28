@@ -31,6 +31,13 @@ Krishna Keshava Harey Madhava Govinda Jaya Govinda
 Harey Murarey Sai Murarey Govinda Jaya Govinda
 Govinda Jaya Govinda Govinda Jaya Govinda (2)
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद भज मन राधे गोविंद
+राधा लोल गोविंद रास विलोल गोपाल
+कृष्ण केशव हरे माधव गोविंद जय गोविंद
+हरे मुरारे साई मुरारे गोविंद जय गोविंद
+गोविंद जय गोविंद गोविंद जय गोविंद (2)
 ## Meaning
 
 Let us chant the divine name of Lord Govinda (Krishna) reverberating in the mind of Radha, whose beloved is Lord Krishna who is engrossed in the divine sports with the Gopikas. O Lord, You are the destroyer of demon Keshi. Victory to You O Sai who is none other than Govinda.

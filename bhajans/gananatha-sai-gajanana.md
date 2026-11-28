@@ -29,6 +29,13 @@ Kailasa Pathey Shiva Nandana Deena Natha Harey Hey Niranjana
 Siddhi Pradatha Shubhanana Jagadeeshwara Shanthi Niketana
 Jagadeeshwara Shanthi Niketana
 
+## Lyrics (Devanagari)
+
+गणनाथ साई गजानन
+पर्तीश्वर दुख भंजन [ गणनाथ ... ]
+कैलास पते शिव नंदन दीन नाथ हरे हे निरंजन
+सिद्धि प्रदाता शुभानन जगदीश्वर शांति निकेतन
+जगदीश्वर शांति निकेतन
 ## Meaning
 
 O Lord Ganesha, the Lord of all Ganaas (Demigods), O Lord of Parthi, You relieve us of all anxieties and sadness. O the Son of Shiva (the Lord of Kailasa), who is the embodiment of purity and the Lord of the destitute, O bestower of all the siddhis and prowess, the one whose face radiates goodness, O sustainer of the whole world and the abode of all peace, glory be to Thee.

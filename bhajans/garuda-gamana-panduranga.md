@@ -31,6 +31,14 @@ Vittala Ranga Jaya Sai Ranga [ Garuda Gamana ... ]
 Maya Lola Panduranga (3) [ Vittala Ranga ... ]
 Vittala Ranga Jaya Sai Ranga
 
+## Lyrics (Devanagari)
+
+गरुड गमन पांडुरंग
+कमल वदन पांडुरंग
+विट्टल रंग पांडुरंग
+विट्टल रंग जय साई रंग [ गरुड गमन ... ]
+माया लोल पांडुरंग (3) [ विट्टल रंग ... ]
+विट्टल रंग जय साई रंग
 ## Meaning
 
 Victory to the lotus-faced Lord Panduranga (Vittala), who rides on the Garuda, who likes to play illusive tricks. He is none other than Lord Sai.

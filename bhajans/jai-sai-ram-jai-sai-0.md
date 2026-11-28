@@ -32,6 +32,15 @@ Yuga Avatara Sai Bhagawan
 Sarvavatara Sathya Sai Ram
 Poornavatara Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+जय साई राम जय साई राम
+प्रेमावतार साई अवतार [ जय साई राम ... ]
+रामावतार साई रघु राम
+कृष्णावतार साई घन श्याम
+युग अवतार साई भगवान
+सर्वावतार सत्य साई राम
+पूर्णावतार सत्य साई राम
 ## Meaning
 
 Victory to Lord Sathya Sai, the incarnation of Supreme Love and the complete manifestation of everything. He is the incarnation of this Kali Age who had earlier incarnated as Lord Rama, descendant of Raghu dynasty and as the dark complexioned Lord Krishna.

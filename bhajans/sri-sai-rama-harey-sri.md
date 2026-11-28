@@ -25,6 +25,11 @@ Sri Sai Rama Harey Sri Sai Rama Harey
 Sri Rama Chandra Prabhu Rama Chandra
 Sai (Sri) Rama Chandra Harey (3)
 
+## Lyrics (Devanagari)
+
+श्री साई राम हरे श्री साई राम हरे
+श्री राम चंद्र प्रभु राम चंद्र
+साई (श्री) राम चंद्र हरे (3)
 ## Meaning
 
 Worship Sai Rama who is also the Lord Rama.

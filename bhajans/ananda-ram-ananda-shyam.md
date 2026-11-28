@@ -31,6 +31,14 @@ Prema Swaroopa Brahmananda
 Satchidananda Hari Narayana
 Narayana Hari Narayana [ Narayana Sai ... ]
 
+## Lyrics (Devanagari)
+
+आनंद राम आनंद श्याम
+नारायण हरि नारायण
+नारायण साई नारायण
+प्रेम स्वरूप ब्रह्मानंद
+सत्चिदानंद हरि नारायण
+नारायण हरि नारायण [ नारायण साई ... ]
 ## Meaning
 
 O blissful Lord Ram and Shyam (Krishna), we chant Your name Narayana, Hari and Sai. O Lord, You are the embodiment of Divine Love, truth, awareness and bliss.

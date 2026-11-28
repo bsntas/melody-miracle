@@ -29,6 +29,13 @@ Karunamayi Anandamayi
 Bhagyamayi Ma Bhavamayi
 Gnanamayi Ma Gaanamayi
 
+## Lyrics (Devanagari)
+
+रागमयी अनुरागमयी
+प्रेममयी माँ प्राणमयी [ रागमयी ... ]
+करुणामयी आनंदमयी
+भाग्यमयी माँ भावमयी
+ज्ञानमयी माँ गानमयी
 ## Meaning
 
 Salutations to the Divine Mother, full of compassion and bliss. She is Love personified, the life force of all beings, the one who confers fortunes and relishes the good feeling in our actions. She is wisdom personified and embodiment of good music.

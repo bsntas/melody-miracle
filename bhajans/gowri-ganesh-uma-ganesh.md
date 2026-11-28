@@ -30,6 +30,12 @@ Parvathi Nandana Sri Ganesh
 Sharanam Ganesh Sharanam Ganesh
 Shiva Nandana Ganapathi Ganesh
 
+## Lyrics (Devanagari)
+
+गौरी गणेश उमा गणेश
+पार्वती नंदन श्री गणेश
+शरणम गणेश शरणम गणेश
+शिव नंदन गणपति गणेश
 ## Meaning
 
 Chant the name of Lord Ganesh, the beloved son of Mother Gowri. I surrender to Thee, O Lord of all Demigods, beloved child of Lord Shiva and Goddess Parvathi.

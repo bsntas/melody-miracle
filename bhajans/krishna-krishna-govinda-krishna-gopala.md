@@ -29,6 +29,12 @@ Nanda Nandana Bhaktha Chandhana Gaana Lola Krishna
 Sundara Vadana Saroja Nayana Radha Priya Krishna
 Yadava Krishna Yashoda Krishna Sathya Sai Krishna
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण गोविंद कृष्ण गोपाल बाल कृष्ण
+नंद नंदन भक्त चढ़ान गान लोल कृष्ण
+सुंदर वदन सरोज नयन राधा प्रिय कृष्ण
+यादव कृष्ण यशोदा कृष्ण सत्य साई कृष्ण
 ## Meaning
 
 Glory to Lord Krishna, the son of Nanda and the one who is dear to His devotees and delights in music. He is Lotus eyed, with a charming countenance and is dear to Radha. He belongs to the Yadava clan, and is the son of Yashoda who has presently incarnated as Sathya Sai Krishna.

@@ -30,6 +30,13 @@ Sri Tulasi Dala Vanamala Dhara [ Madhava Mohana ... (2) ]
 Kali Yuga Varada Kali Avatara
 Karuna Sagara Sai (2)
 
+## Lyrics (Devanagari)
+
+श्रीवत्सांकित श्री कौस्तुभ धर
+माधव मोहन कृष्ण (2)
+श्री तुलसी दल वनमाला धर [ माधव मोहन ... (2) ]
+काली युग वरद काली अवतार
+करुणा सागर साई (2)
 ## Meaning
 
 Glory to Lord Sai, the compassionate one who is the incarnation of Lord Vishnu in Kali age, who is depicted to be bearing the sign of "Srivatsa" (it symbolizes Vishnu's yogic powers) and the splendorous jewel "Kaustubha" (it represents the consciousness of all living things). He is none other than Lord Krishna wearing the garland of Sacred Tulasi leaves (Basil Leaves).

@@ -28,6 +28,12 @@ Bhanu Kiranam Sada Smaranam
 Malinya Haranam Jyothi Bharanam
 Aditya Madhuram Shanthi Sadanam
 
+## Lyrics (Devanagari)
+
+प्रातः स्मरणम सूर्य चरणम
+भानु किरणाम सदा स्मरणम
+मालिन्य हरणम् ज्योति भरणं
+आदित्य मधुरं शांति सदनम
 ## Meaning
 
 In the early morning, remember and worship the feet of Surya, the Sun God, who shines upon us His brilliant rays. He swiftly removes the blanket of darkness and sweetly provides light that illuminates our world, creating an abode of Divine Peace.

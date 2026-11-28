@@ -28,6 +28,13 @@ Chandramouli Charmambaradhari
 Paahi Maam Dehi Maam
 Shambho Shankara Parthi Vihari
 
+## Lyrics (Devanagari)
+
+जगदीश्वर पाहि परमेश्वर शिव गंगाधरी
+नीलकंठ शिव शम्भो मुरारी
+चंद्रमौलि चर्माम्बरधारी
+पाहि माम् देहि माम्
+शम्भो शंकर पर्ती विहारी
 ## Meaning
 
 Protect us O Lord Shiva, the Sovereign Lord of the Universe. You hold the river Ganges in Your matted locks and are blue-throated. You wear the Crescent moon on Your head and the skin of the tiger round your body (which indicates the sublimation of animal qualities). You are verily Lord Sai who dwells in Parthi.

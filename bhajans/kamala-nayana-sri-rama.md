@@ -29,6 +29,13 @@ Kalimala Bhanjana Rama Rama
 Rama Rama (2) [ Kalimala ]
 Karunya Lavanya Kodanda Rama
 
+## Lyrics (Devanagari)
+
+कमल नयन श्री राम
+करुणा सिन्धो सीता राम [ कमल नयन ... ]
+कलिमल भंजन राम राम
+राम राम (2) [ कलिमल ]
+कारुण्य लावण्य कोदंड राम
 ## Meaning
 
 Our salutations to Lord Rama the lotus eyed one, destroyer of the evil effects of Kali age, the compassionate who has a compelling form, who wields the bow.

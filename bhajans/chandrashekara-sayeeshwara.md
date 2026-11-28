@@ -31,6 +31,13 @@ Prema Pradayaka Parameshwara
 Parameshwara Sayeeshwara Sathya Sayeeshwara [ Prema Pradayaka ... ]
 Prashanthi Nilaya Hara Shankara
 
+## Lyrics (Devanagari)
+
+चंद्रशेखर साईश्वर
+चंद्रकला धर हृदयेश्वर [ चंद्रशेखर ... ]
+प्रेम प्रदायक परमेश्वर
+परमेश्वर साईश्वर सत्य साईश्वर [ प्रेम प्रदायक ... ]
+प्रशांति निलय हर शंकर
 ## Meaning
 
 Glory to Lord Sai who is none other than Lord Shiva who wears the crescent moon on His head. He is also the Lord who resides in the Heart. He is Parameshwara, the greatest Lord who grants love to all. He is our Lord Sathya Sai whose abode is Prashanthi Nilayam.

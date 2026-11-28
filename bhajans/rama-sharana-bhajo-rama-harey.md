@@ -29,6 +29,14 @@ Dasharatha Nandana Rama Harey
 Sai Jagavandana Rama Harey
 Rama Harey Sai Rama Harey (2)
 
+## Lyrics (Devanagari)
+
+राम शरण भजो राम हरे (3)
+अहल्योद्धारक राम हरे
+अलख निरंजन राम हरे
+दशरथ नंदन राम हरे
+साई जगवन्दन राम हरे
+राम हरे साई राम हरे (2)
 ## Meaning
 
 Sing of glorious surrender to Lord Ram, the one who liberated the chaste devotee - Ahalya. He is the one who is beyond attributes, the spotlessly pure Rama. Glory to the son of Dasharatha. He is none other than Sai, adored by the whole world. Glory to Sai Rama.

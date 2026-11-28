@@ -27,6 +27,13 @@ Vidya Buddhi Aur Siddhi Pradatha
 Shiva Shivani Sutha Kumara Bhrata
 Partheesha Paramesha Namo Namo (Om) [ (Om) Sri Sathya ... ]
 
+## Lyrics (Devanagari)
+
+ॐ गणेश विघ्नेश नमो नमो
+श्री सत्य साईश नमो नमो (ॐ) [ ॐ गणेश ... ]
+विद्या बुद्धि और सिद्धि प्रदाता
+शिव शिवानी सुत कुमार भ्रात
+पार्थीश परमेष नमो नमो (ॐ) [ (ॐ) श्री सत्य ... ]
 ## Meaning
 
 Salutations to Lord Ganesha, who removes all obstacles. We pray to Lord Sathya Sai who upholds human values to grants welfare to humanity. Lord Ganesha is the bestower of education, intelligence and success. He is the son of Lord Shiva and Mother Parvathi and is the brother of Lord Subrahmanya. Our salutations to the greatest Lord Sai, the Lord of Parthi.

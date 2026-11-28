@@ -28,6 +28,12 @@ Karunya Rama Kamaneeya Rama [ Ananda Rama ... ]
 Sitabhi Rama Sundara Rama
 Saketa Rama Sayeesha Rama
 
+## Lyrics (Devanagari)
+
+आनंद राम अयोध्या राम
+कारुण्य राम कमनीय राम [ आनंद राम ... ]
+सीताभी राम सुंदर राम
+साकेत राम साईश राम
 ## Meaning
 
 Lord Rama, You are bliss personified who resides in Ayodhya. You are compassionate and beloved of devotees. You are the adorable consort of Sita. You are the star of Ayodhya, who has taken the form of Lord Sai.

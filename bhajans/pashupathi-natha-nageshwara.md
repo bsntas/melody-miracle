@@ -28,6 +28,13 @@ Parvathi Pathey Maheshwara
 Lingodhbhavakara Lingeshwara
 Partheeshwara Sai Parameshwara
 
+## Lyrics (Devanagari)
+
+पशुपति नाथ नागेश्वर
+हर हर भं भं शिव शंकर
+पार्वती पते महेश्वर
+लिंगोद्भवकर लिंगेश्वर
+पर्तीश्वर साई परमेश्वर
 ## Meaning
 
 Chant the names of Lord of all beings, Lord Shiva, the one who drapes the cobra around his neck. Glory to Lord Shankara, bestower of auspiciousness, who is the Supreme Lord of Parvathi. He is the Supreme Lord Sai of Parthi, the one who brings out the Linga.

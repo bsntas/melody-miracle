@@ -16,6 +16,12 @@ Parthi Pureeshwara Gopala
 Govinda Govinda Gopala Sai Gopala [ Gopala Sai ... ]
 Rhuma Jhuma Rhuma Jhuma Nacho Gopala [ Govinda Govinda ... ]
 
+## Lyrics (Devanagari)
+
+गोपाल साई गोपाल
+पर्ती पुरीश्वर गोपाल
+गोविंद गोविंद गोपाल साई गोपाल [ गोपाल साई ... ]
+रहमा झूमा रहमा झूमा नाचो गोपाल [ गोविंद गोविंद ... ]
 ## Meaning
 
 Lord Sai is a protector of cows (Gopala), the Lord who lives in Puttaparthi, O protector of cows, Lord Govinda, please dance to the tune of rhuma jhuma like little Lord Gopala.

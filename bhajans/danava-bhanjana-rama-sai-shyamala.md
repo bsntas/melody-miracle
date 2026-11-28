@@ -29,6 +29,12 @@ Hey Rama Rama Jaya Rama Sai Rama Rama Ram [ Danava Bhanjana ... ]
 Dasharatha Nandana Rama Sai Daya Sagara Ram
 Deenon Ke Prabhu Rama Sai Rama Rama Ram
 
+## Lyrics (Devanagari)
+
+दानव भंजन राम साई श्यामल कोमल राम
+हे राम राम जय राम साई राम राम राम [ दानव भंजन ... ]
+दशरथ नंदन राम साई दया सागर राम
+दीनों के प्रभु राम साई राम राम राम
 ## Meaning
 
 O charming and sweet Lord Rama, You annihilated the demons (Danavas). Victory to You, Lord Rama, son of Dasharatha. You are an ocean of compassion, the refuge to the destitute. O Rama, You are verily our Lord Sai Rama.

@@ -30,6 +30,14 @@ Shantha Swaroopini Shivaranjani
 Sathya Swaroopini Sai Mata
 Shashwata Ananda Dayini Mata
 
+## Lyrics (Devanagari)
+
+अम्बे जननी अभिरामि
+अभय प्रदायिनी शिवकामी [ अम्बे जननी ]
+शाम्भवी शंकरी सर्वेश्वरी
+शांत स्वरूपिणी शिवरंजनी
+सत्य स्वरूपिणी साई माता
+शाश्वत आनंद दायिनी माता
 ## Meaning
 
 Oh pleasing divine mother, the consort of Shiva known also as Abhirami Sambhavi, Shankari the one who grants fearlessness and is omnipresent. We chant your glorious names. You are Sai Mata the embodiment of truth and peace who grants us with eternal peace.

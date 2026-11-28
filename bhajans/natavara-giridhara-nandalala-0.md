@@ -29,6 +29,14 @@ Govinda Govinda Gopala
 Gopala Sai Gopala
 Nandalala Sai Nandalala
 
+## Lyrics (Devanagari)
+
+नटवर गिरिधर नंदलाल
+गोपाल गोपाल [ नटवर ... ]
+गोविंद गोविंद गोपाल गोपाल
+गोविंद गोविंद गोपाल
+गोपाल साई गोपाल
+नंदलाल साई नंदलाल
 ## Meaning
 
 The Lord of dance, the one who raised the mountain to protect his devotees, The darling son of Nanda, He is the protector of all beings, Gopala, also known as Govinda. Sing praises of the darling son of Nanda, who is none other than our beloved Sai.

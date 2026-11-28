@@ -26,6 +26,12 @@ Alakh Niranjan Abhaya Karambhuja Sai Mahadeva [ Sai Mahadeva ... ]
 Nithya Niranjana Vibhuti Sundara Sai Mahadeva (2)
 Hara Hara Shankara Shiva Shiva Shankara (2)
 
+## Lyrics (Devanagari)
+
+साई महादेव सत्य साई महादेव (2)
+अलख निरंजन अभय करामभुज साई महादेव [ साई महादेव ... ]
+नित्य निरंजन विभूति सुंदर साई महादेव (2)
+हर हर शंकर शिव शिव शंकर (2)
 ## Meaning
 
 Glory to You, Oh Lord Sai Mahadeva To the One who is spotless in His virtues and who is the protector of all beings To the One who is beautifully adorned with the Vibhuti (Sacred Ash) We offer our prayers to you O Lord Sai Mahadeva.

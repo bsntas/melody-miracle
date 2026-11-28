@@ -29,6 +29,14 @@ Aise Yadu Kula Nandana Ko Hamara Pranam Hai
 Sai Jis Ka Naam Hai Jagadodharana Kaam Hai
 Aise Parthi Nandana Ko Hamara Pranam Hai
 
+## Lyrics (Devanagari)
+
+राम जिस का नाम है शांति स्थापन काम है
+ऐसे रघुकुल नंदन को हमारा प्रणाम है
+केशव जिस का नाम है धर्म स्थापन काम है
+ऐसे यदु कुल नंदन को हमारा प्रणाम है
+साई जिस का नाम है जगदोद्धारण काम है
+ऐसे पर्ती नंदन को हमारा प्रणाम है
 ## Meaning
 
 We bow down to the scion of Raghu lineage, whose name is Ram and whose work is to establish Peace. We bow down to the scion of Yadu lineage, whose name is Keshava (Krishna) and whose work is to establish righteousness on Earth. We bow down to the scion of Parthi, whose name is Sai and whose work is to redeem the world.

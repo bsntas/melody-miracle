@@ -29,6 +29,12 @@ Sri Gananatha Gnana Roopa [ Gana Natha ... ]
 Siddhi Vinayaka Heramba
 Sri Gananatha Gnana Roopa
 
+## Lyrics (Devanagari)
+
+गण नाथ ओमकार रूप
+श्री गणनाथ ज्ञान रूप [ गण नाथ ... ]
+सिद्धि विनायक हेरम्ब
+श्री गणनाथ ज्ञान रूप
 ## Meaning
 
 Glory to Lord Ganesha, the lord of the Ganaas, the one who has the form of Om. He is the bestower of accomplishments. He is the five-headed form of Ganesha and the embodiment of wisdom.

@@ -33,6 +33,16 @@ Sathya Sanathana Tum Ho
 Deena Natha Hey Prabhu Parameshwara
 Karuna Sagara Tum Ho
 
+## Lyrics (Devanagari)
+
+पन्नग शयन काली अवतार
+नारायण हरि ॐ
+परम निरंजन नीरज नयन
+साईश्वराय हरि ॐ
+बुद्धि प्रदायक पाप विनाशक
+सत्य सनातन तुम हो
+दीन नाथ हे प्रभु परमेश्वर
+करुणा सागर तुम हो
 ## Meaning
 
 Salutations to Lord Narayana who rests on the multi-headed cobra. O Lord Sai, You are the incarnation of the Kali Age. You are the supremely pure, lotus-eyed one. You are the granter of liberating wisdom, the destroyer of sins. You are the eternal reality and the savior of the dejected and destitute. You are the ocean of mercy.

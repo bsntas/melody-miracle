@@ -27,6 +27,13 @@ Anjana Sutha Abhaya Pradayaka
 Vayu Putra Vara Pradayaka
 Sri Rama Daasa (Dootha) Namo Namo (2)
 
+## Lyrics (Devanagari)
+
+राम भक्त हनुमंत
+राम दास हनुमंत
+अंजन सुत अभय प्रदायक
+वायु पुत्र वर प्रदायक
+श्री राम दास (दूत) नमो नमो (2)
 ## Meaning
 
 Hanumantha, the dear devotee and servant of Lord Rama. He whose Mother is Anjana and grants freedom from fear to His devotees. He is the son of the Wind god, bestower of boons. Let us offer our obeisance to the servant and messenger of Sri Rama.

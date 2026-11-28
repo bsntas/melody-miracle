@@ -28,6 +28,12 @@ Kaala Vinashini Kaali Jaya Jaya [ Durgati Nashini ... ]
 Uma Rama Brahmani Jaya Jaya (2)
 Sita Radha Rukmini Jaya Jaya
 
+## Lyrics (Devanagari)
+
+दुर्गति नाशिनी दुर्गे जय जय
+काल विनाशिनी काली जय जय [ दुर्गति नाशिनी ... ]
+उमा राम ब्राह्मणी जय जय (2)
+सीता राधा रुक्मिणी जय जय
 ## Meaning
 
 Victory to Goddess Durga, who destroys misfortunes and distress. Victory to Goddess Kali, who is the destroyer of demonic qualities. Victory to Goddess Uma, Sita, Radha and Rukmini. Victory to Lord Sai, who is affectionate, tender and loving towards us.

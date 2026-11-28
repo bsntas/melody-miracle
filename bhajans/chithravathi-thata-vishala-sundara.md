@@ -30,6 +30,13 @@ Merey Baba Sai, Merey Baba Sai [ Chithravathi Thata ... ]
 Shirdi Baba Sai Parthi Baba Sai
 Yamuna Teera Sri Krishna Kanhaiya Sai [ Avadhootha Chintana ... ]
 
+## Lyrics (Devanagari)
+
+चित्रावती तत विशाल सुंदर साई
+अवधूत चिंतन गुरु देव सत्य साई
+मेरे बाबा साई, मेरे बाबा साई [ चित्रावती तत ... ]
+शिरडी बाबा साई पर्ती बाबा साई
+यमुना तीर श्री कृष्ण कन्हैया साई [ अवधूत चिंतन ... ]
 ## Meaning
 
 Glory be to the Divine Preceptor, Lord Sathya Sai, the beautiful one who resides on the banks of river Chithravathi, the one who is contemplated on by the Saints of highest order. He is the Lord of Shirdi and Parthi and is verily Lord Krishna who resides on the banks of river Yamuna.

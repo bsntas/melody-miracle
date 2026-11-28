@@ -26,6 +26,9 @@ S R2 M1 P N1 SS N1 P M1 R2 SIn the Key of C:C D F G B♭ C C B♭ G F D C
 
 Om Bhagawan Sri Sathya Sai Babaya Namah (7)
 
+## Lyrics (Devanagari)
+
+ॐ भगवान श्री सत्य साई बाबाय नमः (7)
 ## Meaning
 
 Let us bow and chant the glory of Lord Sathya Sai Baba in all aspects. Chant the mantra - Om, which is the primordial sound, Bhagawan - the one who possesses the sixteen attributes in full splendor (only Lord Krishna in Dwapara Age was supposed to have had all sixteen), Shri, which represents prosperity, Sathya the embodiment of truth, Sai and Baba - divine Mother and Father.

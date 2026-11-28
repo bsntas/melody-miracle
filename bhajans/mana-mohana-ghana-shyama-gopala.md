@@ -26,6 +26,12 @@ Mathura Natha Venu Gopala [ Mana Mohana Ghana ... ]
 Nanda Kishora Navaneetha Chora
 Parthi Vihara Sai Gopala (2) [ Mathura Natha ]
 
+## Lyrics (Devanagari)
+
+मन मोहन घन श्याम गोपाल
+मथुरा नाथ वेणु गोपाल [ मन मोहन घन ... ]
+नंद किशोर नवनीत चोर
+पर्ती विहार साई गोपाल (2) [ मथुरा नाथ ]
 ## Meaning
 
 Oh the Lord of Mathura, Gopala you lure the minds of human beings, the son of Nanda, you steal the butter of devotion from everybody's heart, Oh Sai Gopala the one dwelling at Parthi.

@@ -31,6 +31,15 @@ Harey Krishna Harey Ram Sai Ram Sai Ram (3)
 Sai Ram Sai Ram (3)
 Harey Krishna Harey Ram Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+प्रेम से गाओ मंगल नाम
+गोविंद गोपाल बोलो हरि नाम
+प्रेम के सिन्धो दीन के बन्धो
+करुणामय साई नयनभी राम [ गोविंद गोपाल ... ]
+हरे कृष्ण हरे राम साई राम साई राम (3)
+साई राम साई राम (3)
+हरे कृष्ण हरे राम साई राम साई राम
 ## Meaning
 
 With love and devotion chant the auspicious name of the merciful and loving Lord Sai, who is an ocean of love and companion of the meek. Chant the names Govinda, Gopala and Hari. Chant the name of the most compassionate Lord Sai. Hail to Krishna, Ram and Sai Ram.

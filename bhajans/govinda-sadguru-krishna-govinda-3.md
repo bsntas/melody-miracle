@@ -16,6 +16,12 @@ Vahey Guru Sathya Naam Sai Govinda
 Sai Govinda (2) [ Vahey Guru ... ]
 Krishna Krishna Harey Harey Radhey Govinda (4)
 
+## Lyrics (Devanagari)
+
+गोविंद सद्गुरु कृष्ण गोविंद (3)
+वाहे गुरु सत्य नाम साई गोविंद
+साई गोविंद (2) [ वाहे गुरु ... ]
+कृष्ण कृष्ण हरे हरे राधे गोविंद (4)
 ## Meaning
 
 Glory to the Divine Preceptor Sai, You are verily Lord Krishna, the protector of the cows (Govinda). You are Vahey Guru and verily the Truth. Sing the names of Krishna, Hari and Govinda.

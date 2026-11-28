@@ -27,6 +27,13 @@ Aganita Guna Gana Akhileshwara
 Sakala Jana Priya Sarveshwara
 Shambho Mahadeva Shiva Shankara
 
+## Lyrics (Devanagari)
+
+साई राम जगदीश्वर
+सर्व भौम सर्वेश्वर [ साई राम ... ]
+अगनित गुण गण अखिलेश्वर
+सकल जन प्रिय सर्वेश्वर
+शम्भो महादेव शिव शंकर
 ## Meaning
 
 O Lord Sai Rama, You are the greatest of the Emperors and the Lord of the Universe, full of virtues, adored by the entire humanity. O Lord You are none other than the Lord Shankara (Shiva).

@@ -28,6 +28,12 @@ Sharanam Sharanam Sayeeshwara [ Karthikeya ... ]
 Gowri Nandana Bhava Bhaya Bhanjana
 Pashupathi Ranjana Parathpara
 
+## Lyrics (Devanagari)
+
+कार्तिकेय करुणाकर
+शरणम शरणम साईश्वर [ कार्तिकेय ... ]
+गौरी नंदन भाव भय भंजन
+पशुपति रंजन परात्पर
 ## Meaning
 
 I surrender to You O Lord Karthikeya, the compassionate one, the son of Mother Gowri. You are the one who destroys the cycle of Birth and death and is a source of delight for Pashupathi (Lord Shiva).

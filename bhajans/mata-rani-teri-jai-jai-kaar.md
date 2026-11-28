@@ -33,6 +33,17 @@ Sab Mil Bolo (Jai Matadi)
 Baar Se Bolo (Jai Matadi)
 Mata Rani Jai Jai Kaar Ambe Rani Jai Jai Kaar
 
+## Lyrics (Devanagari)
+
+माता रानी तेरी जय जय कार अम्बे रानी तेरी जय जय कार
+माता रानी तेरी जय जय कार अम्बे रानी तेरी जय जय कार
+माँ शेरावाली माँ जोतावाली
+पहाड़ावाली माँ लट्ठावली
+प्रेम से बोलो (जय मातादि)
+सरे बोलो (जय मातादि)
+सब मिल बोलो (जय मातादि)
+बार से बोलो (जय मातादि)
+माता रानी जय जय कार अम्बे रानी जय जय कार
 ## Meaning
 
 Victory be to the divine mother, who rides majestically on a lion, who is effulgent, and who resides in mountainous terrain. Chant with love and jointly with everyone, victory be to the divine mother.

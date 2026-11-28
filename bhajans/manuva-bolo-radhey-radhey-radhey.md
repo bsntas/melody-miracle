@@ -31,6 +31,14 @@ Parthi Vasa Sai Deva Panduranga Baba Naam
 Tukaram Namdeva Bhaktha Sakha Baba Naam
 Panduranga Panduranga Panduranga Baba Naam
 
+## Lyrics (Devanagari)
+
+मनुवा बोलो राधे राधे राधे राधे श्याम नाम
+राम राम राम बोलो राम सीता राम नाम [ मनुवा बोलो ... ]
+रंग रंग रंग बोलो पांडुरंग बाबा नाम
+पर्ती वास साई देव पांडुरंग बाबा नाम
+तुकाराम नामदेव भक्त सखा बाबा नाम
+पांडुरंग पांडुरंग पांडुरंग बाबा नाम
 ## Meaning
 
 Meditate on the various names of the Lord such as Shyam (Krishna), Ram and Panduranga, who is none other than our Sai, Lord of Parthi. The very same Lord was the friend of Saints like Tukaram and Namdev.

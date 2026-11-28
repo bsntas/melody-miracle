@@ -29,6 +29,12 @@ Janani Janaki Rama
 Janana Marana Bhaya Klesha Vinashaka
 Raghupathi Sita Rama Rama Ramethi Rama
 
+## Lyrics (Devanagari)
+
+जयतु जयतु राम
+जननी जानकी राम
+जनन मरण भय क्लेश विनाशक
+रघुपति सीता राम राम रामेति राम
 ## Meaning
 
 Victory to Lord Rama, consort of Mother Janaki, the one who destroys the fear of birth and death, the Emperor of the Raghu dynasty.

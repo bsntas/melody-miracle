@@ -32,6 +32,15 @@ Janardhana Jagat Palana
 Deenavana Dukha Bhanjana
 Aravinda Lochana Ananda Naam [ Sri Vasudeva ... ]
 
+## Lyrics (Devanagari)
+
+मधुसूदन हरे माधव
+श्री वासुदेव (साई देव) जनार्धन
+हरि केशव नारायण
+श्री हरि गोविंद मन मोहन
+जनार्धन जगत पालन
+दीनावन दुख भंजन
+अरविंद लोचन आनंद नाम [ श्री वासुदेव ... ]
 ## Meaning
 
 Chant the names of Lord Krishna - Madhusudhana, Madhava, Vasudeva, Janardhana, Hari, Keshava, Narayana and Govinda. Chant the names of the one who charms the Mind, the motivator of people, the sustainer of the Universe, the destroyer of sorrows, the one who is lotus-eyed and whose name itself is Bliss.

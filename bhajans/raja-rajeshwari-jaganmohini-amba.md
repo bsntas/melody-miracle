@@ -28,6 +28,12 @@ Jagadambe Mangala Kaarini [ (Amba) Raja Rajeshwari ... ]
 Jagadodharini Vighna Vinashini
 Sthira Sukha Dayini Sai Janani
 
+## Lyrics (Devanagari)
+
+राज राजेश्वरी जगन्मोहिनी (अम्बा)
+जगदम्बे मंगल कारिणी [ (अम्बा) राज राजेश्वरी ... ]
+जगदोद्धारिणी विघ्न विनाशिनी
+स्थिर सुख दायिनी साई जननी
 ## Meaning
 
 Effulgent and beautiful Goddess Amba enchants the world and bestows auspiciousness. She destroys obstacles and saves the world. Mother Sai grants ever-lasting happiness.

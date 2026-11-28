@@ -34,6 +34,17 @@ Treta Yug Mey Rama Prabhu Tu
 Dwapara Yug Mey Krishna Prabhu Tu
 Kali Yug Mey Sai Prabhu Tu [ Sarva Dhama ... ]
 
+## Lyrics (Devanagari)
+
+अल्लाह ईश्वर तू
+येसु बुद्ध प्रभु तू
+ज़ोहराष्ट्र महावीर तू
+साई राम तू साई कृष्ण तू
+सर्व धर्म (सत्य साई) प्रभु तू
+सत्य साई प्रभु तू
+त्रेता युग मे राम प्रभु तू
+द्वापर युग मे कृष्ण प्रभु तू
+काली युग मे साई प्रभु तू [ सर्व धाम ... ]
 ## Meaning
 
 O Lord Sai, You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavir, Rama, Krishna. In the Treta Age, You incarnated as Lord Rama; in the Dwapara Age as Lord Krishna and in the Kali Age as Lord Sathya Sai who fosters the unity of all religions.

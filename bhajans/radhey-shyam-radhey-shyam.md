@@ -30,6 +30,14 @@ Anadi Purusha Megha Shyam
 Anatha Rakshaka Radhey Shyam
 Puttapartheeshwara Sai Shyam
 
+## Lyrics (Devanagari)
+
+राधे श्याम राधे श्याम
+राधा माधव राधे श्याम
+आदि नारायण राधे श्याम
+अनादि पुरुष मेघ श्याम
+अनाथ रक्षक राधे श्याम
+पुट्टपर्तीश्वर साई श्याम
 ## Meaning
 
 Oh dark blue complexioned Krishna! Beloved of Radha! You are the Lord of Lakshmi, You are the primordial soul. The ageless one. Oh Lord Govinda! You are the Protector and friend of the meek and humble. Victory you come as Lord Sai, who is the one residing in Puttaparthi.

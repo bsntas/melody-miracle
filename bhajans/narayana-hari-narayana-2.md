@@ -28,6 +28,14 @@ Pankaja Nayana Parthi Narayana
 Narayana Lakshmi Narayana
 Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण
+नरहरि रूप साई नारायण [ नारायण हरि ... ]
+अनंत शयन आदि नारायण
+पंकज नयन पर्ती नारायण
+नारायण लक्ष्मी नारायण
+नारायण साई नारायण
 ## Meaning
 
 Oh Narayana, you are the resting place of all creation! Oh Hari you are the lion-faced Lord Narahari. Oh Lord! You are the one reclining on the serpent Adi Sesha. You are the primeval Lord Vishnu. You are The lotus eyed Lord! The Lord of Goddess Lakshmi and the Lord of Puttaparthi! You are the Lord Sai, Who is the incarnation of Narayana.

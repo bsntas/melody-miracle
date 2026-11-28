@@ -31,6 +31,14 @@ Jai Jai Jai Jai Jai Mata Ambe
 Vaishnavi Mata Mata Ambe
 Mata Ambe (3)
 
+## Lyrics (Devanagari)
+
+जय जगत जननी जगदम्बे
+माता भवानी माता अम्बे (2) [ जय जगत ... ]
+जय जय जय जय जय जगदम्बे
+जय जय जय जय जय माता अम्बे
+वैष्णवी माता माता अम्बे
+माता अम्बे (3)
 ## Meaning
 
 Salutations to the Mother of the Universe, Mother Bhavani, the divine consort of Lord Shiva, and to Mother Vaishnavi.

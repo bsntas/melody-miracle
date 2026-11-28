@@ -32,6 +32,16 @@ Jeevan Daata Jeevan Taaro Ab To Jeevan Haarey [ Sai Baba Sai Baba ... ]
 
 Sai Baba Darsha Dikhao (5)
 
+## Lyrics (Devanagari)
+
+भक्तों ने है आज पुकारा आना होग तुम्हे
+साई बाबा साई बाबा दर्श दिखाओ हमे
+माता पिता तुम साई हमारे
+बंधू सखा तुम साई हमारे
+भाव सागर से पार उतारो जीवन के रखवाले
+जीवन दाता जीवन तारो अब तो जीवन हारे [ साई बाबा साई बाबा ... ]
+
+साई बाबा दर्श दिखाओ (5)
 ## Meaning
 
 O Lord Sai, the devotees have called out to You. You must come to us. O Lord, please show us Your beautiful form. You are our mother, father, and nearest friend. Take us across the ocean of life. You are the giver of life.

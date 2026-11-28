@@ -29,6 +29,12 @@ Sadguru Sai Mera Jeevan Aadhaar
 Nayanon Mey Prem Dhaar Vachanon Mey Amrutha Dhaar
 Sadguru Sai Mera Jeevan Aadhaar (2)
 
+## Lyrics (Devanagari)
+
+नयनों मे प्रेम धार वचनों मे अमृत धार
+सद्गुरु साई मेरा जीवन आधार
+नयनों मे प्रेम धार वचनों मे अमृत धार
+सद्गुरु साई मेरा जीवन आधार (2)
 ## Meaning
 
 Glory to Lord Sai, the embodiment of eternal and divine love, who fills our hearts with the nectarine wisdom (Amrut), who showers compassionate love through merciful eyes and sweet and soothing words of wisdom. Guru of gurus Sai, You are the true support and the eternal guide of my life.

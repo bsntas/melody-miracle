@@ -27,6 +27,12 @@ Hari Bol Hari Bol
 Hari Charan Ke Dhyan Karo
 Kamal Nayana Ke Smarana Karo [ Hari Bol ... ]
 
+## Lyrics (Devanagari)
+
+हरि हरि बोल हे मनुवा
+हरि बोल हरि बोल
+हरि चरण के ध्यान करो
+कमल नयन के स्मरण करो [ हरि बोल ... ]
 ## Meaning
 
 O Mind, chant the name of Lord Hari and meditate on the feet of Lord Hari while visualizing His Lotus eyes.

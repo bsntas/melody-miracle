@@ -30,6 +30,12 @@ Tum Ho Jagat Vidhata (2)
 Tum Hi Ho Brahma Tum Hi Ho Vishnu
 Tum Hi Ho Shankara Roopa (2)
 
+## Lyrics (Devanagari)
+
+आओ साई नारायण दर्शन दीजो
+तुम हो जगत विधाता (2)
+तुम ही हो ब्रह्म तुम ही हो विष्णु
+तुम ही हो शंकर रूप (2)
 ## Meaning
 
 Welcome Sai Narayana grant us Your Darshan. You are Brahma, Vishnu, Shiva, Rama, Krishna and You are the one who creates and organizes the universe.

@@ -31,6 +31,13 @@ Kamala Kamini Hari Narayani Bhagawathi
 Veda Mata Vidya Dayini Bharati
 Hamsa Vahini Veena Paani Saraswathi
 
+## Lyrics (Devanagari)
+
+जय देवी दुर्गा गौरी शंकरी पार्वती
+भुवन मोहिनी ललिता लक्ष्मी कलावती [ जय देवी ... ]
+कमल कामिनी हरि नारायणी भगवती
+वेद माता विद्या दायिनी भारती
+हंस वाहिनी वीणा पानी सरस्वती
 ## Meaning
 
 Voctory to Mother Durga who is also known as Gowri, Shankari, Parvathi and Bhagawathi. She is also Lakshmi, the Goddess of wealth, known as Kamala and Narayani. She is also Mother Saraswathi, the Goddess of Knowledge and the Mother of Vedas. She holds the Veena, has the Swan as her vehicle, and is also known as Bharati.

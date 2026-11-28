@@ -30,6 +30,15 @@ Sab Dharmon Ke Sai Tum Ho
 Jai Sai Ram Bolo Jai Sai Ram (2)
 Jai Sai Ram Bolo Jai Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+तुम हो मेरे भगवान ओ साई
+तुम हो मेरे आत्मा राम [ तुम हो ]
+अल्लाह तुम हो ईश्वर तुम हो
+नानक साई येसु तुम हो
+सब धर्मों के साई तुम हो
+जय साई राम बोलो जय साई राम (2)
+जय साई राम बोलो जय साई राम (2)
 ## Meaning
 
 Salutations to Sai Ram who is the Rama residing in our Atma (Higher Conscience or Higher Self). He is Allah, Eshwar, Nanak, Yesu and belongs to all faiths.

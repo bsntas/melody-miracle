@@ -30,6 +30,14 @@ Shankara Shiva Nataraja [ Nataraja Nataraja ... ]
 Namah Parvathi Pathayey Hara (Om)
 Hara Hara Hara Hara Mahadeva
 
+## Lyrics (Devanagari)
+
+नटराज नटराज नटन शेखर राज
+शिव राज शिव राज नटन शेखर राज
+शिव शिव नमो हर हर नमो
+शंकर शिव नटराज [ नटराज नटराज ... ]
+नमः पार्वती पठाये हर (ॐ)
+हर हर हर हर महादेव
 ## Meaning
 
 Glory to Shiva, the ultimate dancer, who mesmerizes one and all with his cosmic dance. Lord Shiva, who has no parallel to his dance and his dancing style. When his devotees sing his glory incessantly, he is enchanted. We bow to Shiva, the Lord of Parvathi, Hara Hara to bestow eternal bliss on his devotees.

@@ -33,6 +33,17 @@ Bol Tu Sai Ram
 Rom Rom Mey Sai Basaaye
 Shwas Shwas Mey Ram [ Jai Bolo ... ]
 
+## Lyrics (Devanagari)
+
+राधे गोविंद बोल तू मुख से
+बोल तू साई राम (2)
+जय बोलो साई राम
+पल पल जीवन बीथो जाए
+बोल हरि का नाम [ जय बोलो ... ]
+राधे गोविंद बोल तू मुख से
+बोल तू साई राम
+रोम रोम मे साई बसाये
+श्वास श्वास मे राम [ जय बोलो ... ]
 ## Meaning
 
 Repeat the names of Lord Govinda and Sai Ram with your tongue. Our life span ebbs away with every passing second. Hence, chant the name of Hari and Sai before it is too late. Let every hair on our body vibrate with the name of Sai and our breath with the name of Ram.

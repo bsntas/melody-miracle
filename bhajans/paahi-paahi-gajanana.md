@@ -32,6 +32,14 @@ Modaka Hasta Gajanana
 Chamara Karna Gajanana
 Vilambita Sutra Gajanana
 
+## Lyrics (Devanagari)
+
+पाहि पाहि गजानन
+पार्वती तनय गजानन
+मूषिक वाहन गजानन
+मोदक हस्त गजानन
+चामर कर्ण गजानन
+विलम्बित सूत्र गजानन
 ## Meaning
 
 O Lord Ganesha, son of Parvathi, we seek refuge in You, please protect us. You ride on the mouse, holding sweet (modaka) in Your Hand, You have large fan-like ears, You wear a chain around Your waist and are of short stature. Dear son of Lord Shiva, You help us overcome our obstacles. O Ganesha, we prostrate at Your Feet.

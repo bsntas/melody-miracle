@@ -26,6 +26,10 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 Panduranga Vittaley Hari Narayana Hari Narayana Govinda (3)
 Bhajo ( Sai ) Narayana Govinda (2)
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्ठले हरि नारायण हरि नारायण गोविंद (3)
+भजो ( साई ) नारायण गोविंद (2)
 ## Meaning
 
 Sing the glory of Panduranga Vittala, the incarnation of Lord Narayana, the protector and indweller of all beings.

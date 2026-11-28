@@ -28,6 +28,12 @@ Sri Hari Bol Jaya Hari Bol [ Hari Hari ... ]
 Harey Rama Harey Krishna Prashanthi Raja Ram
 Sai Ram Sai Ram Sai Ram Bolo
 
+## Lyrics (Devanagari)
+
+हरि हरि गोविंद नारायण
+श्री हरि बोल जय हरि बोल [ हरि हरि ... ]
+हरे राम हरे कृष्ण प्रशांति राज राम
+साई राम साई राम साई राम बोलो
 ## Meaning
 
 Sing the Glory of the Lord Hari who is also known by different names Govinda, Narayana, Rama, Krishna. Sing the praises of Sai Ram who is the Divine Master of Prashanthi Nilayam.

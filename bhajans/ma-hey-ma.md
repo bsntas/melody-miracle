@@ -29,6 +29,13 @@ Veena Vadini Saraswathi Mata
 Jagat Palini Lakshmi Mata
 Ambe Bhavani Gowri Mata [ Sai Mata ... ]
 
+## Lyrics (Devanagari)
+
+माँ हे माँ (2)
+साई माता जगत जननी [ माँ हे माँ ... ]
+वीणा वादिनी सरस्वती माता
+जगत पालिनी लक्ष्मी माता
+अम्बे भवानी गौरी माता [ साई माता ... ]
 ## Meaning
 
 Sing the glory of Mother Sai, Mother of the Universe. She is the embodiment of Mother Saraswathi who plays on the Veena (a stringed instrument), Mother Lakshmi who sustains the world and Mother Parvathi, the Universal Mother.

@@ -27,6 +27,10 @@ S R2 G2 M2 P D2 N2 SS N2 D2 P M2 G2 R2 SIn the Key of C:C D E F# G A B C C B A G
 (Jaya) Rama Raghava Rama Raghava Rama Raghava Paahi Maam (2)
 (Jaya) Krishna Keshava Krishna Keshava Krishna Keshava Raksha Maam (2)
 
+## Lyrics (Devanagari)
+
+(जय) राम राघव राम राघव राम राघव पाहि माम् (2)
+(जय) कृष्ण केशव कृष्ण केशव कृष्ण केशव रक्षा माम् (2)
 ## Meaning
 
 Glory to Lord Krishna, and to Lord Rama of the Raghu dynasty. Please protect and save us.

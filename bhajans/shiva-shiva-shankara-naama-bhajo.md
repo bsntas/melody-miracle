@@ -30,6 +30,14 @@ Narthana Sundara Tripurari
 Vibhuti Sundara Avatari
 Jaya Jaya Shankara Hara Sai
 
+## Lyrics (Devanagari)
+
+शिव शिव शंकर नाम भजो
+हर हर शंकर नाम भजो
+शंकर अभयंकर प्रलयंकर शंकर नाम भजो [ शिव शिव ... , हर हर ... ]
+नर्तन सुंदर त्रिपुरारी
+विभूति सुंदर अवतारी
+जय जय शंकर हर साई
 ## Meaning
 
 Worship Lord Shiva and sing His name. Praise be unto the name of Lord Shiva. He grants fearlessness and destroys all evil. His dance enchants all. He is beyond the three worlds. The Lord of Vibhuti (sacred ash) has incarnated. Victory to Lord Shiva, who has come to this world as Lord Sathya Sai.

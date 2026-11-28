@@ -27,6 +27,13 @@ Devaki Nandana Gokula Balana
 Natavara Mohana Krishna Krishna
 Krishna Krishna Sai Krishna Krishna
 
+## Lyrics (Devanagari)
+
+आनंद नंदन हे भक्त चंदन
+हे यदु नंदन कृष्ण कृष्ण
+देवकी नंदन गोकुल बलान
+नटवर मोहन कृष्ण कृष्ण
+कृष्ण कृष्ण साई कृष्ण कृष्ण
 ## Meaning
 
 Hey Krishna, Sai Krishna, You are bliss personified and the beloved of devotees, the star of Yadu dynasty, son of Devaki, the one who was brought up in Gokula and the elegant dancer who is captivating.

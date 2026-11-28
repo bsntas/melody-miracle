@@ -30,6 +30,13 @@ Tum Ho Bhakthon Ke Yuga Avatar
 Tum Ho Ananda Nanda Ke Lal
 Parthi Puri Ke Sai Gopal [ Hey Deena Natha ... ]
 
+## Lyrics (Devanagari)
+
+कोटि प्रणाम शत कोटि प्रणाम
+हे दीन नाथ साई राम (3)
+तुम हो भक्तों के युग अवतार
+तुम हो आनंद नंद के लाल
+पर्ती पूरी के साई गोपाल [ हे दीन नाथ ... ]
 ## Meaning
 
 Many repeated salutations to You Lord Sai, the refuge of the forlorn. You were born as the son of Nanda and presently the incarnation of our age, Sai Gopala residing at Parthi.

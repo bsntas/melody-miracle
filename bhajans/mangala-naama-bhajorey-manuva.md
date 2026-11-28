@@ -30,6 +30,14 @@ Maruti Sevitha Manasa Ram
 Mahima Avatara Sai Ram
 Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+मंगल नाम भजो रे मनुवा
+संकट हर श्री साई राम
+साई राम साई राम साई राम साई राम
+मारुती सेवित मानस राम
+महिमा अवतार साई राम
+साई राम साई राम
 ## Meaning
 
 Oh Mind, Chant the auspicious name of the Lord Sai Ram, the Lord who was served by the mighty Hanuman and the Lord who was the glorious incarnation of this Age. Chant the name, which removes obstacles in life.

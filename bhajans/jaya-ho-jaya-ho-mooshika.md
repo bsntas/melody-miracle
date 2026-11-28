@@ -28,6 +28,12 @@ Hey Shiva Nandana Prathama Vandana
 Parvathi Tanaya Siddhi Vinayaka
 Sharanam Sharanam Vighna Haranam [ Hey Shiva Nandana ]
 
+## Lyrics (Devanagari)
+
+जय हो जय हो मूषिक वाहन
+हे शिव नंदन प्रथम वंदन
+पार्वती तनय सिद्धि विनायक
+शरणम शरणम विघ्न हरणम् [ हे शिव नंदन ]
 ## Meaning
 
 Victory to the son of Shiva and Parvathi who moves on a mouse and the one who is offered the first prayers. Let us surrender to the one who removes obstacles and grants us spiritual powers.

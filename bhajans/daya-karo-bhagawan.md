@@ -18,6 +18,14 @@ Man Ki Asha Paoon
 Jo Bhi Dhyaye Tujhe Ko Paayey
 Parthipuri Bhagawan Sai Krupa Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+दया करो भगवान साई कृपा करो भगवान
+तेरे द्वारे झोल पहिलाये कृपा करो भगवान [ दया करो ... ]
+दया करो हे साई बाबा गान तुम्हारे गाऊं
+मन की आशा पाऊं
+जो भी ध्याये तुझे को पाये
+पर्तीपुरी भगवान साई कृपा करो भगवान
 ## Meaning
 
 O Lord Sai, please bestow mercy on those of us at Your doorstep, with outstretched arms, singing Your glory. Please appear in our meditation and prayers to fulfill our desire to see You, O Lord Sai of Parthi.

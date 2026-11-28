@@ -30,6 +30,13 @@ Radha Ramana Sri Hari
 Keshava Madhava Sadhu Samrakshaka
 Sai Krishna Murari
 
+## Lyrics (Devanagari)
+
+श्री मधुसूदन कृष्ण गिरिधर श्याम मुरारी
+भक्त वत्सल प्रभु हे गिरिधारी
+राधा रमन श्री हरि
+केशव माधव साधु संरक्षक
+साई कृष्ण मुरारी
 ## Meaning
 
 O Lord Krishna, You are adored by Your devotees as well as Your beloved Radha. O Lord who lifted the Govardhana hill, You are saviour of the holy men and ascetics.

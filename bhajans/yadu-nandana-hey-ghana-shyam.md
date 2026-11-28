@@ -28,6 +28,14 @@ Bansi Mohana Shyam
 Maakhan Chora Yashoda Ke Natkat
 Devaki Nandana Shyam (2)
 
+## Lyrics (Devanagari)
+
+यदु नंदन हे घन श्याम
+बृन्दावन संचारी श्याम [ यदु नंदन ... ]
+मोर मुकुट पीताम्बर धरी
+बंसी मोहन श्याम
+माखन चोर यशोदा के नटकट
+देवकी नंदन श्याम (2)
 ## Meaning
 
 Salutations to Lord Krishna, the dark-hued son of Yadu dynasty who strolls in Brindavan, wearing peacock feathers in His crown, dressed in yellow silk, who is fond of playing the Flute, who steals butter from the house of Gopikas and the darling son of mother Yashoda and Devaki.

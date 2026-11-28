@@ -27,6 +27,13 @@ Bolo Ram Sai Ram
 Bolo Shyam Sai Shyam
 Bolo Ram Ram Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+बोलो राम साई राम
+बोलो श्याम साई श्याम [ बोलो राम ... ]
+बोलो राम साई राम
+बोलो श्याम साई श्याम
+बोलो राम राम राम साई राम
 ## Meaning
 
 Chant the name of Sairam, Chant the name of Sai Shyam Sai, The one who is mother and father. Shyam, The one with a dark blue complexion, Lord Krishna.

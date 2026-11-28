@@ -31,6 +31,14 @@ Sai Gopala Hey Ghana Shyama
 Prema Bhagawan Sai Bhagawan
 Sai Ram Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+बोलो जय जय कार बोलो जय जय कार
+बोलो जय जय कार साई बाबा की
+पतित पावन हे घन श्याम
+साई गोपाल हे घन श्याम
+प्रेम भगवान साई भगवान
+साई राम साई राम (2)
 ## Meaning
 
 Chant victory to Lord Sai Baba who is also Lord Ghana Shyama (Krishna), the saviour of afflicted and the Lord whose very form is Love.

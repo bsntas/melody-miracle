@@ -32,6 +32,15 @@ Ravana Mardhana Ranadheera Ram
 Ayodhya Vasi Raja Ram
 Anjana Priya Sutha Atmabhi Ram
 
+## Lyrics (Devanagari)
+
+राम साई राम साई राम साई राम (2)
+कौसल्या नंदन दशरथ राम
+जानकी वल्लभ जय जय राम
+लक्ष्मण सेवित लावण्य राम
+रावण मर्दन रणधीर राम
+अयोध्या वासी राज राम
+अंजन प्रिय सुत आत्माभि राम
 ## Meaning
 
 Chant the name of Lord Rama, who has incarnated in this Kali Age as Lord Sai Ram. O Lord Rama, the darling son of Kausalya and Dasharatha, victory to Thee, the beloved of Sita. Glory to the gentle Lord who was served by brother Lakshmana. Glory to the illustrious warrior who destroyed the demon Ravana. Glory to the resident King of Ayodhya, who is the indwelling Lord of Hanuman, the dear son of Anjana.

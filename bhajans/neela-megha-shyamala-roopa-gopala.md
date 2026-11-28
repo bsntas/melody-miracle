@@ -27,6 +27,11 @@ Neela Megha Shyamala Roopa Gopala
 Nithyananda Swaroopa Sai Gopala
 Eshwaramba Nandana Sai Gopala [ Nithyananda Swaroopa ... ]
 
+## Lyrics (Devanagari)
+
+नील मेघ श्यामल रूप गोपाल
+नित्यानंद स्वरूप साई गोपाल
+ईश्वराम्बा नंदन साई गोपाल [ नित्यानंद स्वरूप ... ]
 ## Meaning
 
 Sing the glory of Lord Gopala (Krishna), the dark complexioned one. Glory to Lord Sai, the ever blissful one, the beloved son of Mother Eshwaramba. Lord Sai is verily Lord Krishna.

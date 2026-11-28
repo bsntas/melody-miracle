@@ -30,6 +30,14 @@ Parathparamayi Sai Janani
 Shiva Shakthimayi Sai Janani
 Nithyanandamayi Sai Janani
 
+## Lyrics (Devanagari)
+
+हे चिन्मयी साई जननी
+माता जगन्मयी साई जननी
+शब्दः ब्रह्ममयी साई जननी
+परथपरमयी साई जननी
+शिव शक्तिमयी साई जननी
+नित्यानन्दमयी साई जननी
 ## Meaning
 
 Oh Mother Sai! You are that Pure Consciousness, Mother of the entire universe and the originator of the Primordial sound 'Om' from which this Universe has come into being. Oh Mother! You are superior even to the best, the embodiment of Matter and Energy principle and the ever-blissful.

@@ -24,6 +24,9 @@ S R1 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R1 SIn the Key of C:C C# E♭ F G G# B♭ C 
 
 Jai Ma Jai Ma Jai Ma Sai Ma [ Jai Jai Ma ... ]
 
+## Lyrics (Devanagari)
+
+जय माँ जय माँ जय माँ साई माँ [ जय जय माँ ... ]
 ## Meaning
 
 Glory be to Mother Vaishnov Devi and Victory be to Her, the One of dazzling Light, who has Lion as Her Vehicle. Victory to Her who dwells among the mountain ranges and who is the Mother of the Entire Universe.

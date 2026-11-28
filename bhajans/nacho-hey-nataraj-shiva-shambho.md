@@ -29,6 +29,13 @@ Shiva Shambho Shiva Shambho
 Dama Dama Dama Dama Damaru Bajey
 Hara Bholey Nath (Sai Nath) Shiva Shambho
 
+## Lyrics (Devanagari)
+
+नाचो हे नटराज शिव शम्भो
+हर भोले नाथ शिव शम्भो
+शिव शम्भो शिव शम्भो
+दम दम दम दम डमरू बजे
+हर भोले नाथ (साई नाथ) शिव शम्भो
 ## Meaning
 
 Sing the glory of Lord Shiva who performs the Celestial dance while His drum "Damaru" beats.

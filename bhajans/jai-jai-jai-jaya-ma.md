@@ -28,6 +28,12 @@ Parthi Pureeshwari Ma Sai Maheswari Ma [ Jai Jai ... ]
 Trishoola Dharini Ma Triloka Palini Ma
 Sai Ma Sai Ma Sai Ma
 
+## Lyrics (Devanagari)
+
+जय जय जय जय माँ सत्य साई भवानी माँ
+पर्ती पुरीश्वरी माँ साई माहेश्वरी माँ [ जय जय ... ]
+त्रिशूल धारिणी माँ त्रिलोक पालिनी माँ
+साई माँ साई माँ साई माँ
 ## Meaning
 
 Victory to Mother Sathya Sai, the Goddess of Puttaparthi, who destroys fears of birth and death. She holds Trident and is the sustainer of the three worlds.

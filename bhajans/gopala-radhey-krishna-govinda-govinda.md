@@ -31,6 +31,13 @@ Govinda Govinda Gopala Radhey Krishna
 Govinda Govinda Gopala Sai Krishna
 Govinda Govinda Gopal
 
+## Lyrics (Devanagari)
+
+गोपाल राधे कृष्ण गोविंद गोविंद गोपाल
+गोपाल गोपाल गोपाल [ गोपाल राधे ... ]
+गोविंद गोविंद गोपाल राधे कृष्ण
+गोविंद गोविंद गोपाल साई कृष्ण
+गोविंद गोविंद गोपाल
 ## Meaning
 
 Chant the different names of Lord Krishna - Gopala, Radha Krishna and Govinda. Lord Krishna is verily Lord Sai.

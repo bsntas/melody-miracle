@@ -31,6 +31,14 @@ Guru Mahadeva Sai Bhagawan
 Satchidananda Sri Sai Bhagawan
 Ananda Ananda Ananda Guru (2)
 
+## Lyrics (Devanagari)
+
+साई सत्चिदानंद गुरु
+आनंद आनंद आनंद गुरु [ साई सत्चिदानंद ... ]
+गुरु परमेष साई भगवान
+गुरु महादेव साई भगवान
+सत्चिदानंद श्री साई भगवान
+आनंद आनंद आनंद गुरु (2)
 ## Meaning
 
 Sing the praises of our divine Preceptor, Sai Baba, who is verily truth, consciousness, and bliss. He is great and is the Lord of Lords.

@@ -31,6 +31,14 @@ Sundara Naamam Sumadhura Naamam
 Tana Mana Ranjana Bhava Bhaya Bhanjana
 Sathya Dharma Shanthi Prema Dayaka Naamam
 
+## Lyrics (Devanagari)
+
+सत्य साई नामं पावन नामं
+मुनिजन सेवित मोहन नामं [ सत्य साई ... ]
+परम पुनीतं मंगल नामं
+सुंदर नामं सुमधुर नामं
+तन मन रंजन भाव भय भंजन
+सत्य धर्म शांति प्रेम दायक नामं
 ## Meaning
 
 The name of Lord Sathya Sai is Holy, the beautiful name which the sages worshipped, the most auspicious and nectarine name, the name that exhilarates the body and mind, the name which destroys the fears of the materialistic world and the name which bestows Truth, Righteousness, Peace and Love.

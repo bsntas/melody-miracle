@@ -25,6 +25,9 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 Govinda Krishna Vittaley Gopala Krishna Vittaley (2)
 
+## Lyrics (Devanagari)
+
+गोविंद कृष्ण विट्ठले गोपाल कृष्ण विट्ठले (2)
 ## Meaning
 
 Chant the Holy names of Govinda, Gopala, Krishna and Vittala.

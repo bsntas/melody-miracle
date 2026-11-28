@@ -26,6 +26,10 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 Hari Om Namah Shivaya (2)
 Hari Om Hari Om Hari Om Namah Shivaya (2)
 
+## Lyrics (Devanagari)
+
+हरि ॐ नमः शिवाय (2)
+हरि ॐ हरि ॐ हरि ॐ नमः शिवाय (2)
 ## Meaning
 
 Chant "Hari Om Namah Shivaya". Lord Shiva is the embodiment of auspiciousness and the origin of the primordial sound Om.

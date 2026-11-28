@@ -30,6 +30,13 @@ Narayana Hari Narayana [ Hari Hari ... ]
 Prema Swaroopa Premananda (2) [ Hari Hari ... ]
 Narayana Sai Narayana [ Hari Hari ... ]
 
+## Lyrics (Devanagari)
+
+नित्यानन्दम सत्चिदानन्दम
+हरि हरि हरि ॐ नारायण
+नारायण हरि नारायण [ हरि हरि ... ]
+प्रेम स्वरूप प्रेमानंद (2) [ हरि हरि ... ]
+नारायण साई नारायण [ हरि हरि ... ]
 ## Meaning
 
 Glory to the ever blissful Lord Narayana, the embodiment of Truth, Awareness and Bliss. He is the embodiment of pure Love who grants Bliss.

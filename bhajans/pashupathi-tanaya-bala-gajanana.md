@@ -31,6 +31,14 @@ Vidya Buddhi Pradatha
 Mangala Kara Hey Mangala Kara Hey
 Sundara Sai Ganesha Ganesha
 
+## Lyrics (Devanagari)
+
+पशुपति तनय बाल गजानन
+तुम हो विघ्न विनाश गणेश
+हे शिव नंदन बाल गजानन
+विद्या बुद्धि प्रदाता
+मंगल कर हे मंगल कर हे
+सुंदर साई गणेश गणेश
 ## Meaning
 
 Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced Lord Ganesha, the destroyer of obstacles. O Son of Lord Shiva, You are the bestower of wisdom (spiritual and intellectual). Chant the name of the charming Lord Sai Ganesha, who grants auspiciousness.

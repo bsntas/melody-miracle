@@ -28,6 +28,12 @@ Sri Ram Jaya Ram Jaya Jaya Ram (3)
 Raghupathi Raghava Raja Ram
 Patitha Pavana Sita Ram [ Sri Ram Jaya Ram ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम राम राम यदु नंदन हे घन श्याम
+श्री राम जय राम जय जय राम (3)
+रघुपति राघव राज राम
+पतित पावन सीता राम [ श्री राम जय राम ... ]
 ## Meaning
 
 Sing the name of Rama, who is beloved of Sita and son of Dasharatha and star of Raghu clan. Fill the mind with the glory of Rama, who sanctifies the sinners. Repeat the name of Sai Ram.

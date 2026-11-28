@@ -27,6 +27,13 @@ Gopi Lola Gokula Bala
 Bhakthon Ke Sathya Sai Mukunda
 Sai Mukunda Sai Mukunda
 
+## Lyrics (Devanagari)
+
+राधे गोविंद गोपाल ( जय )
+मन मोहन हे नंद मुकुंद [ राधे गोविंद ... ]
+गोपी लोल गोकुल बाल
+भक्तों के सत्य साई मुकुंद
+साई मुकुंद साई मुकुंद
 ## Meaning
 
 Chant the divine names of Radhey Govinda and Gopala. He is the one who attracts the mind and is the darling of Nanda. He is the one who is attractive to all the cowherd girls and is the darling of Gokula. Chant his name who has come down as Sai Mukunda to all his devotees, to help them cross the ocean of life and death.

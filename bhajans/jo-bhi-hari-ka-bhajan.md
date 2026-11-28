@@ -27,6 +27,12 @@ Woh Hi Brahma Hari Pad Paavey
 Sai Nath Jo Bhajana Karey
 Bhava Sagar Se Paar Karey
 
+## Lyrics (Devanagari)
+
+जो भी हरि का भजन करे
+वह ही ब्रह्म हरि पद पावे
+साई नाथ जो भजन करे
+भाव सागर से पार करे
 ## Meaning
 
 Those who chant the name of Hari alone reach the position of Brahman (Lord of Universe). Those who chant the name of Sai is sure to cross the cycle of birth and death.

@@ -32,6 +32,15 @@ Govinda Govinda Srinivasa Govinda
 Govinda Govinda Shirdi Vasa Govinda
 Govinda Govinda Parthi Vasa Govinda
 
+## Lyrics (Devanagari)
+
+श्रीनिवास वेंकटेश
+श्रित जन परिपाल साईश [ श्रीनिवास ... ]
+तिरुमल गिरि वास गोविंद
+गरुड वाहन गोविंद गोविंद
+गोविंद गोविंद श्रीनिवास गोविंद
+गोविंद गोविंद शिरडी वास गोविंद
+गोविंद गोविंद पर्ती वास गोविंद
 ## Meaning
 
 Sing the names of Lord Srinivasa, Venkatesha (names of Lord Vishnu) and Lord Sayeesha who protects all those who have surrendered to Him. Glory to Lord Govinda who resides in the Tirumala hills and the one who rides on Garuda.

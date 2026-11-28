@@ -29,6 +29,12 @@ Samba Shiva Hara Sai Shiva
 Hey Tripurari Bhava Bhaya Haari
 Parthi Pureeshwara Shiva Shambho [ Samba Shiva ... ]
 
+## Lyrics (Devanagari)
+
+जगदीश हरे शिव शम्भो
+साम्ब शिव हर साई शिव
+हे त्रिपुरारी भाव भय हारी
+पर्ती पुरीश्वर शिव शम्भो [ साम्ब शिव ... ]
 ## Meaning
 
 Glory to Lord Shiva, the Lord of the Universe whose consort is Amba. He removes the fear of the cycle of Birth and Death. Lord Shiva is the one who destroyed the three cities created by the demons. He has incarnated on this earth as Lord Sai, the Lord of Parthi.

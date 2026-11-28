@@ -29,6 +29,14 @@ Pavana Naam Sai Naam
 Sai Ram Sai Ram Sai Ram Sai Ram [ Pavana Naam ... ]
 Shirdi Parthi Shiva Naam Hari Naam
 
+## Lyrics (Devanagari)
+
+भजो रे मनुवा साई राम
+भक्त जनों के भगवान भगवान [ भजो रे मनुवा ... ]
+पाप विनाशक साई नाम
+पावन नाम साई नाम
+साई राम साई राम साई राम साई राम [ पावन नाम ... ]
+शिरडी पर्ती शिव नाम हरि नाम
 ## Meaning
 
 Oh mind! Chant the name Sai Ram the Supreme God dear to His devotees. The sacred name Sai Ram destroys sins of devotees and elevates them to divinity. Sai is verily Shiva and Hari of Shirdi and Parthi.

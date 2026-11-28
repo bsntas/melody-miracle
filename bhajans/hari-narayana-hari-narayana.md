@@ -30,6 +30,12 @@ Hari Narayana Sai Narayana
 Hari Narayana Hari Narayana
 Jaya Hari (Sai) Narayana Narayana
 
+## Lyrics (Devanagari)
+
+हरि नारायण हरि नारायण
+हरि नारायण साई नारायण
+हरि नारायण हरि नारायण
+जय हरि (साई) नारायण नारायण
 ## Meaning
 
 Sing the glory of Lord Narayana and Hari (names of Lord Vishnu). Victory to Lord Sai who is verily Lord Narayana.

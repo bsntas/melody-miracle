@@ -40,6 +40,23 @@ Sai Bhajan Se Bhava Sagar Mey Taaran Bhi Sikhladiya
 Patithodhari Parthi Vihari Hey Giridhari Narayan
 Patithodhari Parthi Vihari Sai Murari Narayan [ Narayana Bhaja ... ]
 
+## Lyrics (Devanagari)
+
+नारायण भज नारायण नारायण भज नारायण नारायण
+तन मन रंजन भाव भय भंजन असुर निखंडन नारायण [ नारायण भज ... ]
+
+जब जब पीड़ पड़े भक्त पर बार बार अवतार किया
+पाप मिटाकर धीर दिखाकर मानव को उद्धार किया
+कुंज विहारी कृष्ण मुरारी हे गिरिधारी नारायण [ नारायण भज ... ]
+
+मतस्य कुर्म वराह नरहरि वामन का अवतार किया
+परशुराम और राम कृष्ण बन दुष्टों को संहार किया
+हे अवतारी लीला धरी कुंज विहारी नारायण [ नारायण भज ... ]
+
+भजन से मन को साजन बनाकर भक्ति मार्ग दिखलाड़िय
+साई भजन से भाव सागर मे तारण भी सिखलाड़िय
+पतितोद्धारि पर्ती विहारी हे गिरिधारी नारायण
+पतितोद्धारि पर्ती विहारी साई मुरारी नारायण [ नारायण भज ... ]
 ## Meaning
 
 Sing the name of Lord Narayana, the one who adorns the body and mind, the one who destroys the fear of bondage and the annihilator of demons.

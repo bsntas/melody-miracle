@@ -16,6 +16,12 @@ Hey Dukha Bhanjana Gajanana [ Gowri Nandana ... ]
 Siddhi Vinayaka Gajanana
 Shankara Putra Gajanana (Shiva) (2)
 
+## Lyrics (Devanagari)
+
+गौरी नंदन गजानन
+हे दुख भंजन गजानन [ गौरी नंदन ... ]
+सिद्धि विनायक गजानन
+शंकर पुत्र गजानन (शिव) (2)
 ## Meaning
 
 O the son of Gowri, elephant-faced Lord Ganesha, You are the Lord who removes all sadness, the giver of accomplishments and the son of the Lord Shankara (Shiva).

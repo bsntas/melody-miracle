@@ -26,6 +26,12 @@ Sankata Nashini Sri Shiva Shankari [ Mangala Karini ... ]
 Vidya Dayini Veena Paani
 Sathya Swaroopini Parthi Nivasini
 
+## Lyrics (Devanagari)
+
+मंगल कारिणी महालक्ष्मी (शुभ)
+संकट नाशिनी श्री शिव शंकरी [ मंगल कारिणी ... ]
+विद्या दायिनी वीणा पानी
+सत्य स्वरूपिणी पर्ती निवासिनी
 ## Meaning
 
 Salutations to you Oh Goddess Mahalakshmi who bestows auspiciousness to all. You are also Parvathi, who destroys the obstacles in life. You bestow knowledge to all. Holding Veena (a stringed instrument) in hand you are embodiment of truth who reside in Parthi.

@@ -28,6 +28,12 @@ Sai Gopala Sai Gopala [ Giridhara ... ]
 Shirdi Pureeshwara (Parthi Pureeshwara) Sai Shankara
 Sai Shankara Sai Shankara
 
+## Lyrics (Devanagari)
+
+गिरिधर गोपाल गोपाल
+साई गोपाल साई गोपाल [ गिरिधर ... ]
+शिरडी पुरीश्वर (पर्ती पुरीश्वर) साई शंकर
+साई शंकर साई शंकर
 ## Meaning
 
 Chant the divine name of Lord Krishna, Giridhara Gopala and of Lord Sai, the resident of Shirdi and Parthi, who is verily Lord Krishna. He is also Lord Shankara (Shiva) who bestows auspiciousness.

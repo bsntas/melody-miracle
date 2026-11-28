@@ -28,6 +28,12 @@ Jaya Jaya Gowri Gangadhara
 Jaya Jaya Samba Sadashiva
 Jaya Jaya Parthi Lingeshwara
 
+## Lyrics (Devanagari)
+
+जय जय साई महेश
+जय जय गौरी गंगाधर
+जय जय साम्ब सदाशिव
+जय जय पर्ती लिंगेश्वर
 ## Meaning
 
 Victory to Sai Mahesha, Gangadhara consort of Mother Gowri, Sadashiva the consort of Mother Amba and the Lord of Linga whose abode is Parthi.

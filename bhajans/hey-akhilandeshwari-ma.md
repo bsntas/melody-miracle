@@ -33,6 +33,17 @@ Jaya Ma Jaya Ma Jaya Ma
 Jagadeeshwari Sai Ma
 Partheeshwari Sai Ma
 
+## Lyrics (Devanagari)
+
+हे अखिलन्देश्वरि माँ
+अनाथ रक्षकी माँ
+चामुंडेश्वरी करुणा सागरी
+पालय माम् देहि
+हे त्रिभुवन पालिनी माँ
+हे त्रिशूल धारिणी माँ
+जय माँ जय माँ जय माँ
+जगदीश्वरी साई माँ
+पर्तीश्वरी साई माँ
 ## Meaning
 
 Glory to Mother of the Universe, the ocean of mercy, and the savior of the unfortunate. She holds a trident and protects and preserves all the three worlds. Glory to Mother Sai of Parthi.

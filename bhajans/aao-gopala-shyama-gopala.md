@@ -29,6 +29,13 @@ Brindavan Ke Krishna Gopala
 Parthi Puri Ke Sai Gopala
 Aao Gopala Shyama ( Sai ) Gopala
 
+## Lyrics (Devanagari)
+
+आओ गोपाल श्याम गोपाल
+दर्श दिखाओ मुझे पर्ती गोपाल [ आओ गोपाल ]
+बृन्दावन के कृष्ण गोपाल
+पर्ती पूरी के साई गोपाल
+आओ गोपाल श्याम ( साई ) गोपाल
 ## Meaning
 
 Come and grant us Your divine darshan, Oh Gopala! The one with blue complexion who dwells in Brindavan and Parthi.

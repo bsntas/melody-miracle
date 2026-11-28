@@ -32,6 +32,14 @@ Venu Vilolana Vedoddharana
 Yashoda Nandana Bhaktha Samrakshana
 Ratnakara Bhooshana Hrudaya (Parthi) Viharana  [ Jaya Jaya ... ]
 
+## Lyrics (Devanagari)
+
+गिरिधर माधव मुरहर नटवर, जय जय जय हे मधुसूदन
+जय जय जय हे मधुसूदन
+जय जय जय हे जनार्धन
+वेणु विलोलन वेदोद्धारण
+यशोदा नंदन भक्त संरक्षण
+रत्नाकर भूषण हृदय (पर्ती) विहरन  [ जय जय ... ]
 ## Meaning
 
 Victory to Lord Krishna, the one who lifted the Govardhana hill, the one who vanquished the demons Mura and Madhu. Victory to the protector of mankind, the one who plays blissful music from the flute, the one who fosters the Vedas. Victory to the son of Yashoda and the one who protects His devotees. Victory to Lord Sai, the crown jewel of the Ratnakara dynasty who resides at Parthi and in the hearts of devotees and who is verily Lord Krishna.

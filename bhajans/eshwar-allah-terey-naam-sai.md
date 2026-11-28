@@ -30,6 +30,13 @@ Allah Sai Maulah Sai
 Yesu Buddha Sai Hey Mahavir Sai
 Govinda Sai Gopala Sai Nanak Sai [ Sarva Dharma ... ]
 
+## Lyrics (Devanagari)
+
+ईश्वर अल्लाह तेरे नाम साई तेरे नाम
+सर्व धर्म प्रिय साई राम सत्य साई राम
+अल्लाह साई मौला साई
+येसु बुद्ध साई हे महावीर साई
+गोविंद साई गोपाल साई नानक साई [ सर्व धर्म ... ]
 ## Meaning
 
 O Lord Sai, Eshwara is your name, so is the name Allah (the names Eshwar and Allah, both reach You, O Lord Sai). O Sathya Sai Rama, You are fond of all the faiths, You are Allah and You are Maulah. O Sai, You are Jesus Christ, Buddha, Mahavir. You are Govinda, Gopala, Guru Nanak. You are fond of all the faiths (all the Faiths lead to You).

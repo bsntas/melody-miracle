@@ -29,6 +29,13 @@ Goparipala Narayana (2)
 Narayana Narayana [ Goparipala ... ]
 Govinda Govinda Narayana (Sai)
 
+## Lyrics (Devanagari)
+
+गोपाल गिरिधर बाल
+गोपी लोल गोकुल बाल [ गोपाल ... ]
+गोपरिपाल नारायण (2)
+नारायण नारायण [ गोपरिपाल ... ]
+गोविंद गोविंद नारायण (साई)
 ## Meaning
 
 Chant the name of Gopala, who lifted the Govardhana mountain, who is the boy of Gokula and who gave happiness to the Gopis. Chant the name of Lord Narayana, Govinda - the protector of cows.

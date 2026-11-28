@@ -29,6 +29,13 @@ Parthi Pureeshwara Rama Harey Jaya Jaya Sai Harey
 Jai Jai Ram Jai Raghu Ram Jai Jai Sai Ram (2)
 Parthi Pureeshwara Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+जय जय राम हरे जय जय साई हरे (2)
+पतित पावन राम हरे जय जय राम हरे
+पर्ती पुरीश्वर राम हरे जय जय साई हरे
+जय जय राम जय रघु राम जय जय साई राम (2)
+पर्ती पुरीश्वर साई राम (2)
 ## Meaning
 
 Victory to Lord Rama of Raghu lineage and Lord Sai who is verily Lord Rama, the protector of the downtrodden. Glory to Lord Sai, Lord of Puttaparthi.

@@ -31,6 +31,14 @@ Zohrashtra Mahavira Sai Harey
 Sarva Dharma Priya Sai Harey (Baba)
 Rama Harey Sai Krishna Harey (4)
 
+## Lyrics (Devanagari)
+
+राम हरे साई कृष्ण हरे सर्व धर्म प्रिय साई हरे
+अल्लाह ईश्वर साई हरे
+गुरु नानक येसु बुद्ध हरे
+ज़ोहराष्ट्र महावीर साई हरे
+सर्व धर्म प्रिय साई हरे (बाबा)
+राम हरे साई कृष्ण हरे (4)
 ## Meaning
 
 Glory to Rama, glory to Krishna, glory to Lord Sai, who loves all religions equally. Glory to the name of the Lord of all faiths; Who is known by different names as Rama, Krishna, Allah, Eshwar, Guru Nanak, Jesus, Buddha, Zohrashtra, Mahavira. Sai responds to any of these names.

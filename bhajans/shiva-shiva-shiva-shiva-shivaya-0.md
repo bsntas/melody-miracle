@@ -29,6 +29,12 @@ Om Namah Shivaya Shivaya Namah Om [ Shiva Shiva ... ]
 Hara Hara Hara Hara Haraya Namah Om
 Om Namah Shivaya Shivaya Namah Om
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिवाय नमः ॐ
+ॐ नमः शिवाय शिवाय नमः ॐ [ शिव शिव ... ]
+हर हर हर हर हराय नमः ॐ
+ॐ नमः शिवाय शिवाय नमः ॐ
 ## Meaning
 
 Prostrations to You, O Lord Shiva, the destroyer of sins and evils. Let us chant "Om Namah Shivaya"

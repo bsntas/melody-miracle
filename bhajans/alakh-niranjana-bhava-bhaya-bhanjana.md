@@ -27,6 +27,10 @@ Lowest Note: d1 / G# (lower octave)Highest Note: P / G* Western notes are in the
 Alakh Niranjana Bhava Bhaya Bhanjana Narayan Narayan
 Narayan Narayan Narayan Sriman Narayan (2)
 
+## Lyrics (Devanagari)
+
+अलख निरंजन भाव भय भंजन नारायण नारायण
+नारायण नारायण नारायण श्रीमान नारायण (2)
 ## Meaning
 
 O Lord Narayana, the one who is free of all blemishes and the remover of fear and ignorance in this world, we chant Your Holy Name.

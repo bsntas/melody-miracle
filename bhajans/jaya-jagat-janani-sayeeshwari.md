@@ -33,6 +33,16 @@ Sreemkara Roopini Janani
 Omkara Roopini Janani
 Janani Janani Janani
 
+## Lyrics (Devanagari)
+
+जय जगत जननी साईश्वरी
+जय जगत जननी सर्वेश्वरी
+वीणा पुस्तक धारिणी जननी
+जय जय हे मधुसूधनी
+ओमकार रूपिणी ह्रींकार रूपिणी
+श्रींकर रूपिणी जननी
+ओमकार रूपिणी जननी
+जननी जननी जननी
 ## Meaning
 
 Victory to Mother Sai, Goddess of the universe. She is verily Saraswathi, Goddess of learning, the one who holds the Veena and the Holy scriptures. Victory to the Goddess of wealth, Lakshmi, the consort of Lord Madhusudhana (Krishna). Mother Sai is the very embodiment of the Primordial sound 'Om' and the sounds 'Hreem' and 'Sreem'.

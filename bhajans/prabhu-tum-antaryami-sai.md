@@ -27,6 +27,12 @@ Daya Karo Daya Karo Hey Swami [ Prabhu Tum ... ]
 Deena Dayala Hey Sayeeshwara
 Parama Krupala Jaya Partheeshwara [ Daya Karo ]
 
+## Lyrics (Devanagari)
+
+प्रभु तुम अंतर्यामी साई
+दया करो दया करो हे स्वामी [ प्रभु तुम ... ]
+दीन दयाल हे साईश्वर
+परम कृपाल जय पर्तीश्वर [ दया करो ]
 ## Meaning
 
 O Lord Sai, the inner motivator of all, please show mercy on us. You are Protector of the meek. Victory to the very compassionate Lord of Parthi. Shower Your Grace on us, O Lord.

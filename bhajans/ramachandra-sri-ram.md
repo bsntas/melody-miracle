@@ -30,6 +30,14 @@ Dasha Mukha Mardhana Rama Rama
 Tapasa Ranjana Taraka Naama
 Ahalyodharaka Rama Rama
 
+## Lyrics (Devanagari)
+
+रामचंद्र श्री राम
+साई राम जय राम [ रामचंद्र ... ]
+दशरथ नंदन दयाभी राम
+दश मुख मर्दन राम राम
+तपस्य रंजन तारक नाम
+अहल्योद्धारक राम राम
 ## Meaning
 
 Victory to the merciful Lord Ramachandra, the darling son of Dasharatha. Glory to Thee, the slayer of the ten-headed demon - Ravana. We bow to You, O Lord with the liberating name that enthralls the saintly and the one who liberated Ahalya, the chaste devotee.

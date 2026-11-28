@@ -30,6 +30,14 @@ Deenan Ke Sakha O Bhagawan
 Hrudaya Mandir Mey Aao Bhagawan
 Pooran Karo Merey Jeevan Gnan
 
+## Lyrics (Devanagari)
+
+दर्शन दीजो ओ भगवान
+ओ भगवान, ओ भगवान [ दर्शन दीजो ... ]
+भक्तों के तुम जीवन प्राण
+दीनन के सखा ओ भगवान
+हृदय मंदिर मे आओ भगवान
+पूर्ण करो मेरे जीवन ज्ञान
 ## Meaning
 
 Grant me Your Divine Darshan, O Lord. You are the very life breath of a devotee, You are the friend of the forlorn. Come into the temple of my heart, O God and fulfill the Wisdom of my life.

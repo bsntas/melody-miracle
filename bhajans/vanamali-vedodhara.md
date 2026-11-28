@@ -28,6 +28,12 @@ Vaikuntapathey Narayana
 Giridhari Gaana Manohara
 Garuda Vahana Narayana (4) [ Vaikuntapathey Narayana ]
 
+## Lyrics (Devanagari)
+
+वनमाली वेदोधर
+वैकुंठपते नारायण
+गिरिधारी गान मनोहर
+गरुड वाहन नारायण (4) [ वैकुंठपते नारायण ]
 ## Meaning
 
 O Lord Narayana, the one who adorns the garland made of forest flowers, the one who protects and nourishes the Vedas, You are the Lord of Vaikunta, the one who lifted the Govardhana mountain to protect Your devotees and the one who relishes the sweetness of divine music.

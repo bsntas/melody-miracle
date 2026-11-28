@@ -29,6 +29,12 @@ Paahi Parameshwara Skanda Subrahmanya Paahi Maam
 Subrahmanya Shanmukha Natha
 Sai Natha Karuna Sindho [ Paahi Parameshwara ... ]
 
+## Lyrics (Devanagari)
+
+देव सेनापती स्कन्द सुब्रह्मण्य पाहि माम्
+पाहि परमेश्वर स्कन्द सुब्रह्मण्य पाहि माम्
+सुब्रह्मण्य षण्मुख नाथ
+साई नाथ करुणा सिन्धो [ पाहि परमेश्वर ... ]
 ## Meaning
 
 O Lord Subrahmanya (son of Shiva), the chief of the battalion of Gods (Devas), protect us. O Skanda, the Supreme God, protect us. Protect us, O Lord with six faces, You have incarnated as Lord Sai, the embodiment of kindness.

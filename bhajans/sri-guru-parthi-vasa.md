@@ -29,6 +29,13 @@ Allah Bhi Tum Ho Maulah Bhi Tum Ho
 Zohrashtra Mahavira Yesu Bhi Tum Ho
 Ram Rahim Ho Krishna Karim Ho
 
+## Lyrics (Devanagari)
+
+श्री गुरु पर्ती वास
+साई ब्रह्म विष्णु महेश [ श्री गुरु ... ]
+अल्लाह भी तुम हो मौला भी तुम हो
+ज़ोहराष्ट्र महावीर येसु भी तुम हो
+राम रहीम हो कृष्ण करीम हो
 ## Meaning
 
 Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zohrashtra, Mahavira and He is also none other than Rama, Krishna and Karim.

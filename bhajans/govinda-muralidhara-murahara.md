@@ -31,6 +31,14 @@ Govinda Govardhana Giridhara
 Govinda Ghana Shyama (Parandhama) Harey
 Govinda Sai Shyama Harey
 
+## Lyrics (Devanagari)
+
+गोविंद मुरलीधर मुरहर
+गोविंद घन श्याम हरे
+गोविंद गोविंद
+गोविंद गोवर्धन गिरिधर
+गोविंद घन श्याम (परंधाम) हरे
+गोविंद साई श्याम हरे
 ## Meaning
 
 Chant the divine names of the Lord Krishna - Govinda, Muralidhara, Murahara, Ghana Shyama and Giridhari. Chant the name of Lord Sai who is verily Lord Krishna.

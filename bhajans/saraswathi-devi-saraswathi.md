@@ -30,6 +30,14 @@ Veda Swaroopini Vedamayi
 Vaagdevi Vageshwari
 Vaagvilasini Saraswathi
 
+## Lyrics (Devanagari)
+
+सरस्वती देवी सरस्वती
+वाणी वीणा सरस्वती
+ब्रह्म सनातनी ब्रह्ममयी
+वेद स्वरूपिणी वेदमयी
+वाग्देवी वागेश्वरी
+वाग्विलासिनी सरस्वती
 ## Meaning
 
 Our humble Salutations to Mother Saraswathi who is the embodiment of Sound, Speech and Music, who is the eternal one, who is the embodiment of all Vedas.

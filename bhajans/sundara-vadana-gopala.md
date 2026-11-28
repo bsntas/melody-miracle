@@ -28,6 +28,12 @@ Nayana Sunayana Hey Nandalala [Sundara Vadana ... ]
 Meera Ke Prabhu Giridhara Bala
 Radha Jeevana Sai Gopala
 
+## Lyrics (Devanagari)
+
+सुंदर वदन गोपाल
+नयन सुनयन हे नंदलाल [सुंदर वदन ... ]
+मीरा के प्रभु गिरिधर बाल
+राधा जीवन साई गोपाल
 ## Meaning
 
 Oh Lord Gopala (Krishna), You are most enchanting with beautiful eyes. Oh son of Nanda, Lord of Meera and the very life of Radha, You are none other than Sai.

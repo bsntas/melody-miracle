@@ -28,6 +28,12 @@ Sundara Vadani Ma Amba Suguna Manohari Ma
 Jaya Jagat Janani Ma Amba Jagadodharini Ma
 Parthi Nivasini Ma Amba Paapa Vimochani Ma
 
+## Lyrics (Devanagari)
+
+त्रिपुर सुंदरी माँ अम्बा दया सागरी माँ
+सुंदर वदनी माँ अम्बा सुगुण मनोहारी माँ
+जय जगत जननी माँ अम्बा जगदोद्धारिणी माँ
+पर्ती निवासिनी माँ अम्बा पाप विमोचनी माँ
 ## Meaning
 
 O Mother of Parthi, You are the most beautiful in all the three worlds, You are the ocean of compassion, full of virtues, You are the Mother who liberates the world and frees us from our sins.

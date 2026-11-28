@@ -31,6 +31,14 @@ Guruvai Niye Varuvaye
 Anbum Niye Arulum Niye
 Ellam Alittidum Param Porul Niye
 
+## Lyrics (Tamil)
+
+வருவாய் நீயே சாய் நாத
+பாடிடும் போடு நீயே வருவாய் [ வருவாய் நீயே ... ]
+அன்னையும் நீயே தண்டையும் நீயே
+குருவை நீயே வருவாயே
+அன்பும் நீயே அருளும் நீயே
+எல்லாம் அளித்திடும் பரம் பொருள் நீயே
 ## Meaning
 
 O Lord Sai, please come as we sing Your Name. You are our mother, father and preceptor. You are verily Love and Grace, You are the Supreme Soul who bestows everything on us.

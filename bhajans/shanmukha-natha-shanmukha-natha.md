@@ -29,6 +29,11 @@ Shanmukha Natha Shanmukha Natha, Shanmukha Natha Shanmukha Natha (2)
 Om Saravana Bhava Shanmukha Natha Guru Saravana Bhava Shanmukha Natha
 Shanmukha Natha Shanmukha Natha, Shanmukha Natha Shanmukha Natha
 
+## Lyrics (Devanagari)
+
+षण्मुख नाथ षण्मुख नाथ, षण्मुख नाथ षण्मुख नाथ (2)
+ॐ सरवान भाव षण्मुख नाथ गुरु सरवान भाव षण्मुख नाथ
+षण्मुख नाथ षण्मुख नाथ, षण्मुख नाथ षण्मुख नाथ
 ## Meaning
 
 We take refuge in Lord Shankmukha (Subrahmanya), the Lord who has six faces and who is glorified as Sharavana.

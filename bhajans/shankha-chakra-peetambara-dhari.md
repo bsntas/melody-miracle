@@ -29,6 +29,11 @@ Shankha Chakra Peetambara Dhari Karuna Sagara Rama Murari
 Shankha Chakra Peetambara Dhari Karuna Sagara Krishna Murari
 Shankha Chakra Peetambara Dhari Karuna Sagara Sai Murari
 
+## Lyrics (Devanagari)
+
+शंख चक्र पीताम्बर धरी करुणा सागर राम मुरारी
+शंख चक्र पीताम्बर धरी करुणा सागर कृष्ण मुरारी
+शंख चक्र पीताम्बर धरी करुणा सागर साई मुरारी
 ## Meaning
 
 Glory to Lord Narayana, who bears the Conch and the Discus, who wears yellow silk and who incarnated as the ever merciful Lord Rama, Krishna and Sai.

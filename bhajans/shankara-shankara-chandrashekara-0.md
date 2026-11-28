@@ -32,6 +32,14 @@ Brihadheeshwara Shaileshwara Chandrashekara
 Shirdeeshwara Partheeshwara Sayeeshwara
 Bhuvaneshwara Hrudayeshwara Sayeeshwara
 
+## Lyrics (Devanagari)
+
+शंकर शंकर चंद्रशेखर
+हर हर हर शिव शिव शिव चंद्रशेखर [ शंकर ... ]
+नीलकंठ शूलधारी चंद्रशेखर
+बृहदीश्वर शैलेश्वर चंद्रशेखर
+शिरडीश्वर पर्तीश्वर साईश्वर
+भुवनेश्वर हृदयेश्वर साईश्वर
 ## Meaning
 
 Glory to Lord Shankara (shiva), the blue-throated one who is adorned with the crescent moon on His head and who wields the Trident. He is hailed as Lord Brihadheeshwara in Tanjore and as Shaileshwara, the Lord of the mountains. He is verily our Lord Sai of Shirdi and Puttaparthi. He is the master of this universe as well as our hearts.

@@ -39,6 +39,22 @@ Shirdi Baba Jai
 Sathya Baba Jai
 Prema Baba Jai Baba Om
 
+## Lyrics (Devanagari)
+
+तमसो माँ ज्योतिर गमय (3)
+शिरडी बाबा जय (2)
+शिरडी बाबा जय बाबा ॐ
+तमसो माँ ज्योतिर गमय (3)
+सत्य बाबा जय (2)
+सत्य बाबा जय बाबा ॐ
+तमसो माँ ज्योतिर गमय (3)
+प्रेम बाबा जय (2)
+प्रेम बाबा जय बाबा ॐ
+(फास्टर)
+तमसो माँ ज्योतिर गमय (3)
+शिरडी बाबा जय
+सत्य बाबा जय
+प्रेम बाबा जय बाबा ॐ
 ## Meaning
 
 O Sai, the Lord of Shirdi and Parthi, we pray that from darkness, lead us to the light.

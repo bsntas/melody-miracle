@@ -18,6 +18,14 @@ Harey Krishna Harey Krishna Krishna Krishna Harey Harey
 Krishna Keshava Krishna Keshava Krishna Keshava Paahi Maam
 Rama Raghava Rama Raghava Rama Raghava Raksha Maam
 
+## Lyrics (Devanagari)
+
+हरे राम हरे राम राम राम हरे हरे
+हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे
+हरे राम हरे राम राम राम हरे हरे
+हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे
+कृष्ण केशव कृष्ण केशव कृष्ण केशव पाहि माम्
+राम राघव राम राघव राम राघव रक्षा माम्
 ## Meaning
 
 Chant the names of Lord: Rama, Krishna, Madhava, Raghava. The Lord's name destroys the miseries of life and grants protection.

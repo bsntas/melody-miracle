@@ -29,6 +29,12 @@ Vyagrambaradhara Harey Hari Hara [ Sai Sundara ... ]
 Anantha Guna Mandira Sundara
 Natana Sundara Bhuvana Sundara
 
+## Lyrics (Devanagari)
+
+साई सुंदर सुंदर
+व्याग्राम्बरधर हरे हरि हर [ साई सुंदर ... ]
+अनंत गुण मंदिर सुंदर
+नटन सुंदर भुवन सुंदर
 ## Meaning
 
 This song praises Lord Sai as the most beautiful in the world, the one who is none other than Lord Shiva adorning tiger skin, who is highest in virtues and who is the most charming Cosmic dancer.

@@ -28,6 +28,12 @@ Raasa Vilola Radhey Gopala [ Jaya Nandalala ... ]
 Murali Lola Munijana Pala
 Gopi Lola Gopala Bala
 
+## Lyrics (Devanagari)
+
+जय नंदलाल जय जय गोपाल
+रास विलोल राधे गोपाल [ जय नंदलाल ... ]
+मुरली लोल मुनिजन पाल
+गोपी लोल गोपाल बाल
 ## Meaning
 
 Chant the name of Gopala, the son of Nanda, who performed the Celestial dance with Radha and other Gopis, delights in playing lilting tunes with the Flute and motivator of Sages and Saints.

@@ -30,6 +30,14 @@ Sat Naam, Vahey Guru (3x)
 Rab Da Gun Gao Ram Da Naam Japo (2x)
 Sat Naam Sat Naam Bol Vahey Guru Vahey Guru Bol (2x)
 
+## Lyrics (Gurmukhi)
+
+ਸਤਿ ਨਾਮ, ਵਾਹਿ ਗੁਰੂ (3x)
+ਸਤਿ ਨਾਮ, ਵਾਹਿ ਗੁਰੂ (3x)
+ਸਤਿ ਨਾਮ, ਵਾਹਿ ਗੁਰੂ (3x)
+ਸਤਿ ਨਾਮ, ਵਾਹਿ ਗੁਰੂ (3x)
+ਰਬ ਦਾ ਗਨ ਗਾਓ ਰਾਮ ਦਾ ਨਾਮ ਜਪੋ (2x)
+ਸਤਿ ਨਾਮ ਸਤਿ ਨਾਮ ਬੋਲ ਵਾਹਿ ਗੁਰੂ ਵਾਹਿ ਗੁਰੂ ਬੋਲ (2x)
 ## Meaning
 
 Hail the Supreme Guru whose very name Truth. Sing the glory of God and chant the name of the Lord.

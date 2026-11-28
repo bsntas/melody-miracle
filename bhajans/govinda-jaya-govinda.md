@@ -30,6 +30,13 @@ Ghana Ghana Neela Govinda
 Bala Mukunda Govinda
 Hey Ghana Shyama Govinda [ Gokula Nandana ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद जय गोविंद
+गोकुल नंदन गोविंद
+घन घन नील गोविंद
+बाल मुकुंद गोविंद
+हे घन श्याम गोविंद [ गोकुल नंदन ... ]
 ## Meaning
 
 Glory to Lord Govinda (Krishna), the beloved child of Gokula, whose complexion is dark like the cloud. Glory to the child Mukunda, the one who grants liberation.

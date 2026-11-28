@@ -29,6 +29,12 @@ Sri Rama Sita Rama [ Sri Rama ... ]
 Sri Rama Megha Shyama
 Sri Rama Sai Rama
 
+## Lyrics (Devanagari)
+
+श्री राम श्री रघु राम
+श्री राम सीता राम [ श्री राम ... ]
+श्री राम मेघ श्याम
+श्री राम साई राम
 ## Meaning
 
 Glory to Lord Rama of Raghu dynasty, the consort of Sita. Glory to the one who is the color of the rain-cloud. Lord Sai is none other than Lord Rama.

@@ -29,6 +29,12 @@ Narayana Hari Narayana [ Rama Krishna ... ]
 Sri Lakshmi Ramana Narayana
 Om Anantha Narayana (Hari) (3)
 
+## Lyrics (Devanagari)
+
+राम कृष्ण गोविंद नारायण
+नारायण हरि नारायण [ राम कृष्ण ... ]
+श्री लक्ष्मी रमन नारायण
+ॐ अनंत नारायण (हरि) (3)
 ## Meaning
 
 Worship Lord Rama, Krishna, Govinda and Narayana, the Lord of the Goddess of Prosperity (goddess Lakshmi). He is the infinite, supreme Lord Hari.

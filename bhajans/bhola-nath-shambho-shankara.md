@@ -31,6 +31,14 @@ Dhimi Dhimi Dhimi Dhimi Natana Manohara
 Parthi Pureeshwara Sai Shankara
 Bhola Maheshwara Sai Shankara
 
+## Lyrics (Devanagari)
+
+भोला नाथ शम्भो शंकर
+साई नाथ भोला महेश्वर
+दम दम डमरू भोले शंकर
+धिमि धिमि धिमि धिमि नटन मनोहर
+पर्ती पुरीश्वर साई शंकर
+भोला महेश्वर साई शंकर
 ## Meaning
 
 Chant the name of the easy to please Lord Shankara (Shiva), the conferrer of all prosperity. Lord Sai is the incarnate of Lord Shiva also known as Maheshwara (Greatest Lord), the destroyer of all that is transient. He is the enchanting dancer to the rhythmic beats of the Damaru (kettle-drum). He has won over death, He is the eternal one and the bestower of all auspiciousness and prosperity.

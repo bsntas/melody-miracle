@@ -30,6 +30,12 @@ Raghupathi Raghava Raja Ram
 Dasharatha Nandana Sri Raghu Ram
 Parthi Pureeshwara Sai Ram [ Raghupathi Raghava ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम जय जय राम
+रघुपति राघव राज राम
+दशरथ नंदन श्री रघु राम
+पर्ती पुरीश्वर साई राम [ रघुपति राघव ... ]
 ## Meaning
 
 Victory to Lord Rama, the descendant of the Raghu clan, the son of Dasharatha. Victory to Lord Sai, Lord of Parthi, who is none other than Lord Rama.

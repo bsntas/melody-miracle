@@ -27,6 +27,13 @@ Kodanda Mandita Ranadheera Rama Rama
 Ananda Mandira Rama
 Rama Jai Jai Ram Sri Rama Jai Jai Ram (3)
 
+## Lyrics (Devanagari)
+
+सुंदर सुगुणभि राम राम
+मंदार मकरंद माधुर्य नाम राम [ सुंदर सुगुणभि ... ]
+कोदंड मण्डित रणधीर राम राम
+आनंद मंदिर राम
+राम जय जय राम श्री राम जय जय राम (3)
 ## Meaning
 
 Oh Beautiful and Virtuous Rama, Your name is sweeter than honey. Oh Rama, with the Kodanda (the Sacred Bow) in hand You are the personification of Valor in the battle. You are the temple of Bliss. Victory to You, Oh Rama.

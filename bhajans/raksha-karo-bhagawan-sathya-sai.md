@@ -33,6 +33,16 @@ Sathyam Shivam Sundaram
 
 Raksha Karo Bhagawan (3)
 
+## Lyrics (Devanagari)
+
+रक्षा करो भगवान सत्य साई भगवान
+पाहि डायलो देहि कृपालु [ रक्षा करो ... ]
+सत्य धर्म शांति प्रेम प्रदाता
+नित्य निर्मल जीवन दाता
+ब्रह्म विष्णु महेश्वर रूप
+सत्यम शिवम् सुंदरम
+
+रक्षा करो भगवान (3)
 ## Meaning
 
 Protect us, O Lord Sathya Sai, You are the compassionate and merciful Lord of the helpless, the bestower of truth, righteousness, peace and love, the ever - cheerful Lord who sustains all life, the embodiment of Brahma (Creator), Vishnu (Sustainer) and Maheshwara (Destroyer of evil). You are Truth, Auspiciousness and Beauty.

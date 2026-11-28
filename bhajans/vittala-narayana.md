@@ -34,6 +34,17 @@ Vittala Vittala Panduranga Vittala (2)
 Vittala Vittala Parthi Ranga Vittala
 Vittala Vittala Sai Ranga Vittala
 
+## Lyrics (Devanagari)
+
+विट्टल नारायण
+नारायण साई नारायण [ विट्टल ... ]
+मधुसूदन नारायण
+हे शेष शयन नारायण
+नारायण (हरि) साई नारायण (2)
+
+विट्टल विट्टल पांडुरंग विट्टल (2)
+विट्टल विट्टल पर्ती रंग विट्टल
+विट्टल विट्टल साई रंग विट्टल
 ## Meaning
 
 Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Sesha (the celestial Snake). He is also Madhusudhana (Krishna) and Lord Sai who resides in Parthi.

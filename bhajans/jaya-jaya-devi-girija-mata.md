@@ -28,6 +28,12 @@ Jaya Jagadambe Pranava Swaroopini
 Ashtabhujankita Akhila Dharini
 Jaya Yogeshwara Hrudaya Nivasini
 
+## Lyrics (Devanagari)
+
+जय जय देवी गिरिजा माता
+जय जगदम्बे प्रणव स्वरूपिणी
+अष्टभुजानकीट अखिल धारिणी
+जय योगेश्वर हृदय निवासिनी
 ## Meaning
 
 Praises be to the Universal Mother Girija, the embodiment of the Primordial Sound Om. She is the one who has eight arms and the one who bears the universe. She is the one who resides in the heart of Lord Shiva.

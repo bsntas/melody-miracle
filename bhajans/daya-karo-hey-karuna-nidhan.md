@@ -30,6 +30,14 @@ Prabhu Tum Sai Antaryami
 Parthi Puri Bhagawan (2)
 Tum Ho Daata Daya Karo [ Tum Ho... ]
 
+## Lyrics (Devanagari)
+
+दया करो हे करुणा निधन साई
+तुम हो दाता दया करो
+तुम हो साई कृपा करो
+प्रभु तुम साई अंतर्यामी
+पर्ती पूरी भगवान (2)
+तुम हो दाता दया करो [ तुम हो... ]
 ## Meaning
 
 Oh Lord Sai, the treasure house of Grace and compassion, kindly bless us with Your mercy. You are the ever-giver, please bestow on us Your mercy. Oh Lord Sai, You are the indweller of hearts. Oh resident of Parthi, bestow on us Your grace and mercy.

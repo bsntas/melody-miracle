@@ -32,6 +32,16 @@ Bhaktha Jana Priya Lingeshwara
 Shiva Shakthi Roopa Sarveshwara
 Om Namah Shivaya Shivaya Namah Om (7)
 
+## Lyrics (Devanagari)
+
+गंगोत्री नाथ गंगा शिव
+शम्भो महादेव साम्ब शिव
+गंगा जटाधर गौरी शिव
+सुगंध कुन्तलाम्ब समेत शिव
+मातृभूतेश्वर महादेव
+भक्त जन प्रिय लिंगेश्वर
+शिव शक्ति रूप सर्वेश्वर
+ॐ नमः शिवाय शिवाय नमः ॐ (7)
 ## Meaning
 
 Chant the name of Shiva who adorns the Ganges, who is also the Lord of Gangotri and whose other names are Shambho, Mahadeva and Samba Shiva. O Lord, You are the consort of Gowri or Kuntalamba (one who has naturally fragrant hair). You are the Lord of mighty earth, protecting the devotees. You are Sayeeshwara who is the embodiment of Shiva and Parvathi.

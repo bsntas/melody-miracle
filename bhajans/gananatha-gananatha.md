@@ -30,6 +30,14 @@ Siddhi Vinayaka Gananatha
 Buddhi Pradayaka Gananatha
 Jagadodhara Jaya Gananatha [ Sharanam ... ]
 
+## Lyrics (Devanagari)
+
+गणनाथ गणनाथ
+मूषिक वाहन जय गणनाथ
+शरणम शरणम गणनाथ [ गणनाथ ... ]
+सिद्धि विनायक गणनाथ
+बुद्धि प्रदायक गणनाथ
+जगदोद्धार जय गणनाथ [ शरणम ... ]
 ## Meaning
 
 Oh Lord of the Lords, Ganesha, victory to Thee whose vehicle is a mouse. You are the bestower of all powers, success and intellectual prowess. Oh Lord, the sustainer of the entire creation, we surrender at Your Lotus Feet.

@@ -17,6 +17,13 @@ Adi Shakthi Ma Jagadambe
 Sai Bhavani Jagadambe
 Mata Pitha Guru Jagadambe ( Jaya Jaya ... )
 
+## Lyrics (Devanagari)
+
+जय अम्बे जय अम्बे
+जय जय माँ जगदम्बे ( जय अम्बे ... )
+आदि शक्ति माँ जगदम्बे
+साई भवानी जगदम्बे
+माता पिता गुरु जगदम्बे ( जय जय ... )
 ## Meaning
 
 Hail! Mother Goddess, the primal force who is Sai, mother, father, teacher and Mother of the Universe.

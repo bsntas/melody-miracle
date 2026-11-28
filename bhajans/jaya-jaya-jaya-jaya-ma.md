@@ -29,6 +29,13 @@ Jagadodharini Sai Ma
 Jagat Paripalini Parvathi Ma
 Jagat Janani Shubha Karini
 
+## Lyrics (Devanagari)
+
+जय जय जय जय माँ
+जगत जननी शुभ कारिणी [ (माँ) जय जय ... ]
+जगदोद्धारिणी साई माँ
+जगत परिपालिनी पार्वती माँ
+जगत जननी शुभ कारिणी
 ## Meaning
 
 We offer our obeisance to our Universal Mother who confers all that is sublime and auspicious. The Uplifter, the Administrator and the Mother of the Universe that is Parvathi, is also Mother Sai.

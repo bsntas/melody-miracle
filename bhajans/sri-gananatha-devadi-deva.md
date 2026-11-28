@@ -29,6 +29,15 @@ Parvathi Tanaya Prabho Harey
 Eshwari Tanaya Prabho Sai
 Eshwari Tanaya Prabho
 
+## Lyrics (Devanagari)
+
+श्री गणनाथ देवादि देव
+प्रणव स्वरूप प्रभो पाहि
+प्रणव स्वरूप प्रभो
+हे शिव नंदन बाल गजानन
+पार्वती तनय प्रभो हरे
+ईश्वरी तनय प्रभो साई
+ईश्वरी तनय प्रभो
 ## Meaning
 
 I seek your succor Oh Lord Ganesha, the supreme one among Gods, the one who is the primordial form, son of Lord Shiva and Mother Parvathi, you are none other than Sai, the son of Eshwaramba.

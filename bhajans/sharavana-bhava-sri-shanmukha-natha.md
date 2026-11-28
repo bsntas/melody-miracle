@@ -30,6 +30,14 @@ Gangadhara Sutha Haro Hara
 Pazhani Girisha Parthi Pureesha
 Sai Natha Haro Hara (3)
 
+## Lyrics (Devanagari)
+
+शरवण भाव श्री षण्मुख नाथ
+हर हर हर हर हरो हर
+गौरी नंदन हरो हर
+गंगाधर सुत हरो हर
+पैहानी गिरीश पर्ती पुरीश
+साई नाथ हरो हर (3)
 ## Meaning
 
 This song is in praise of Lord Shanmukha (also called Muruga, Kumara), the son of Lord Shiva and Parvathi. His abode is on top of the Pazhani Hills. Lord Sai of Puttaparthi is verily Lord Shanmukha. Our humble obeisance to Him.

@@ -24,6 +24,10 @@ Notes:S R2 G2 S; R2 M1 P D2 M1 P SS P D2 M1 G2 S R2 G2 S n2In the Key of C:C D E
 Sai Natha Guru Govinda Sathya Sai Jaya Paramananda (3)
 Om Guru Natha Jaya Guru Natha Sai Guru Natha (6)
 
+## Lyrics (Devanagari)
+
+साई नाथ गुरु गोविंद सत्य साई जय परमानंद (3)
+ॐ गुरु नाथ जय गुरु नाथ साई गुरु नाथ (6)
 ## Meaning
 
 Salutations to You O Lord Sai, You are the Divine Preceptor who gives us eternal bliss.

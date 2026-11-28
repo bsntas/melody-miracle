@@ -26,6 +26,12 @@ Girija Shankara Prabho Hara [ Gowri Shankara ... ]
 Parvathi Shankara Uma Vara
 Neelakanta Manohara
 
+## Lyrics (Devanagari)
+
+गौरी शंकर उमा वर
+गिरिजा शंकर प्रभो हर [ गौरी शंकर ... ]
+पार्वती शंकर उमा वर
+नीलकंठ मनोहर
 ## Meaning
 
 Oh Lord Shankara, you are the consort of Shakthi called by many names like Gowri, Uma, Girija and Parvathi. You are Loving and having a captivating form with a blue throat (due to consumption of poison to save the world).

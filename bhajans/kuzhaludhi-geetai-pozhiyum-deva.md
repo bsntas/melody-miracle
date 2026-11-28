@@ -28,6 +28,12 @@ Gopiyar Ullam Pugundha Deva
 Parthiyil Padam Vaittha Sai Krishna
 Shirdi Krishna Parthi Krishna (2)
 
+## Lyrics (Tamil)
+
+குழலூதி கீதை பொழியும் தேவா
+கோபியர் உள்ளம் புகுந்த தேவா
+பருத்தியில் பாதம் வைத்த சாய் கிருஷ்ண
+ஷீர்டி கிருஷ்ண பர்த்தி கிருஷ்ண (2)
 ## Meaning
 
 You are Lord Krishna, the flute-player who blessed us with the Gita, the one who entered the hearts of Gopis, and the Lord who graces Shirdi and Parthi.

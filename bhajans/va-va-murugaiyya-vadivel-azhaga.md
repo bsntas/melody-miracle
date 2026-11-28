@@ -30,6 +30,13 @@ Singara Vela Shiva Shakthi Bala
 Sangeeta Lola Sathya Sayeesha
 Va Va Muruga Vadivel Azhaga (6)
 
+## Lyrics (Tamil)
+
+வ வ முருகையா வடிவேல் அழகா
+க வ வ குமார திரு கார்த்திகேய [ வ வ ... ]
+சிங்கார வேல சிவ ஷக்தி பால
+சங்கீத லோலா சத்ய சயீஷா
+வ வ முருக வடிவேல் அழகா (6)
 ## Meaning
 
 Come O beautiful Lord Muruga, protect us, Lord Karthikeya, the youthful son of Shiva and Shakthi, and the bearer of the divine spear. You are verily Lord Sathya Sai, who enjoys divine music.

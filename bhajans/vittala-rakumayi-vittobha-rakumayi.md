@@ -26,6 +26,11 @@ Vittala Rakumayi Vittobha Rakumayi
 Shirdi Maajhey Pandarpura Sai Maajhey Rakumayi
 Pundalika Varada Panduranga Hari Vittala
 
+## Lyrics (Devanagari)
+
+विट्टल राकुमायी विठोबा राकुमायी
+शिरडी माझी पंढरपुर साई माझी राकुमायी
+पुंडलिक वरद पांडुरंग हरि विट्टल
 ## Meaning
 
 Sing the praises of Mother Rakumayi and Her consort Lord Vittala, of Shirdi and Pandharpur, the one who conferred boons on His devotee Pundalika.

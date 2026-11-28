@@ -30,6 +30,14 @@ Hari Bhagawan Hari Bhagawan Hari Bhagawan Hari Hara Bhagawan
 Atma Roopa Bhagawan Paramatma Roopa Bhagawan
 Shirdi Swaroopa Sathya Swaroopa Prema Roopa Bhagawan
 
+## Lyrics (Devanagari)
+
+राम भगवान राम भगवान राम भगवान सीता राम भगवान
+कृष्ण भगवान कृष्ण भगवान कृष्ण भगवान राधे कृष्ण भगवान
+प्रेम भगवान प्रेम भगवान प्रेम भगवान साई प्रेम भगवान
+हरि भगवान हरि भगवान हरि भगवान हरि हर भगवान
+आत्मा रूप भगवान परमात्मा रूप भगवान
+शिरडी स्वरूप सत्य स्वरूप प्रेम रूप भगवान
 ## Meaning
 
 Glory to Lord Sathya Sai of Parthi who is Love incarnate and is verily Lord Rama, Krishna, Hari and Hara (Shiva). He is the very embodiment of the Supreme Atma and of Truth and Love. He is verily Lord Sai who incarnated at Shirdi.

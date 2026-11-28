@@ -30,6 +30,14 @@ Vibhuti Sundari Ma
 Jaya Ma Jaya Ma
 Puttaparthi Pureeshwari Ma [ Vibhuti ... ]
 
+## Lyrics (Devanagari)
+
+जय जय शंकरी जय परमेश्वरी
+जय शिव शंकरी माँ
+जय विश्वेश्वरि जय सर्वेश्वरी
+विभूति सुंदरी माँ
+जय माँ जय माँ
+पुट्टपर्ती पुरीश्वरी माँ [ विभूति ... ]
 ## Meaning
 
 Victory to Mother Shankari (Parvathi), Goddess of the Universe, who is besmeared with Vibhuti (Holy Ash). She has presently incarnated in Parthi as Lord Sai.

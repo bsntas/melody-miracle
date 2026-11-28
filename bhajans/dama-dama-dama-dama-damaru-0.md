@@ -28,6 +28,12 @@ Ghana Ghana Ghana Ghana Ghanta Bhajey
 Shiva Shiva Shiva Shiva Shambho Bhajey
 Shiva Sai Shankara Sada Bhajey
 
+## Lyrics (Devanagari)
+
+दम दम दम दम डमरू भजे
+घन घन घन घन घंटा भजे
+शिव शिव शिव शिव शम्भो भजे
+शिव साई शंकर सदा भजे
 ## Meaning
 
 Worship and chant the divine name of Lord Shiva, Shankara, the embodiment of auspiciousness who dances to the rhythm of Damaru, the drum that sounds "dama dama" and Ghanta, the bell that sounds "ghana ghana". Lord Sai is verily Lord Shiva.

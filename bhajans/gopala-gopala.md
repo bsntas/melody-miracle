@@ -29,6 +29,12 @@ Giridhara Bala Gopala [ Gopala ... ]
 Murali Lola Gopala
 Murahara Sai Gopala
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल
+गिरिधर बाल गोपाल [ गोपाल ... ]
+मुरली लोल गोपाल
+मुरहर साई गोपाल
 ## Meaning
 
 Chant the name of Gopala - one who lifted the mountain, the player of the flute, the slayer of the demon Mura and who is our Sai Gopala.

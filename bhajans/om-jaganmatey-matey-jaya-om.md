@@ -24,6 +24,10 @@ Notes:S R2 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B♭ C
 Om Jaganmatey Matey Jaya Om (2)
 Sai Mata Jaya Om
 
+## Lyrics (Devanagari)
+
+ॐ जगन्माते माते जय ॐ (2)
+साई माता जय ॐ
 ## Meaning
 
 We bow down to the Universal Mother Sai, who is the Mother of the whole universe. We offer our salutations in humility to the Divine Mother, Sai.

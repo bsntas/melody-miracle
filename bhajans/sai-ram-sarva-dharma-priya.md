@@ -30,6 +30,13 @@ Ram Rahim Krishna Karim
 Zohrashtra Tum Mahavira
 Yesu Buddha Tum Ho Sai Ram [ Hindu Muslim … ]
 
+## Lyrics (Devanagari)
+
+साई राम सर्व धर्म प्रिय राम
+हिन्दू मुस्लिम सिख ईसा सब का मालिक है [ साई राम … ]
+राम रहीम कृष्ण करीम
+ज़ोहराष्ट्र तुम महावीर
+येसु बुद्ध तुम हो साई राम [ हिन्दू मुस्लिम … ]
 ## Meaning
 
 Sing the glory of Lord Sai who fosters all religions. O Lord, You are worshipped by the people of all faiths. You are verily Lord Rama, Rahim (Allah) Krishna,  Zohrashtra, Mahavira, Jesus and Buddha.

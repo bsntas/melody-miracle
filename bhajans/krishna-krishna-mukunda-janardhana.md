@@ -29,6 +29,12 @@ Krishna Govinda Narayana Hari
 Achyuthananda Govinda Madhava (2)
 Satchidananda Narayana Hari
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण मुकुंद जनार्धन
+कृष्ण गोविंद नारायण हरि
+अच्युतानंद गोविंद माधव (2)
+सत्चिदानंद नारायण हरि
 ## Meaning
 
 Chant the different names of the imperishable Lord Krishna - Mukunda, Janardhana, Govinda, Narayana and Hari who is verily Truth, Awareness and Bliss.

@@ -27,6 +27,13 @@ Goparipala Gopala
 Gopala Sai Gopala [ Goparipala. ]
 Govinda Govinda Gopala
 
+## Lyrics (Devanagari)
+
+गिरिधारी गिरिधारी गोपाल
+गोपाल साई गोपाल [ गिरिधारी ... ]
+गोपरिपाल गोपाल
+गोपाल साई गोपाल [ गोपरिपाल. ]
+गोविंद गोविंद गोपाल
 ## Meaning
 
 Chant the name of Lord Gopala, one who lifted the Govardhana mountain the protector of the cows. Chant the name of the Lord Govinda and our Sai Gopala.

@@ -29,6 +29,12 @@ Sai Narayana Sathya Narayana [ Aravinda Lochana ... ]
 Eshwaramba Nandana Dosha Nivarana
 Parama Niranjana Hey Shubhanana
 
+## Lyrics (Devanagari)
+
+अरविंद लोचन आर्त जनावन
+साई नारायण सत्य नारायण [ अरविंद लोचन ... ]
+ईश्वराम्बा नंदन दोष निवारण
+परम निरंजन हे शुभानन
 ## Meaning
 
 O lotus-eyed Lord Narayana, You are the protector of the deprived and distressed. O Lord Sai, the auspicious son of Mother Eshwaramba, the blemishless one, You are the redeemer of our defects.

@@ -30,6 +30,14 @@ Jaya Rama Sita Ram
 Jaya Rama Janaki Ram
 Jaya Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+जय राम मोहन राम
+जय राम श्री रघु राम
+जय राम साई राम [ जय राम मोहन ... ]
+जय राम सीता राम
+जय राम जानकी राम
+जय राम साई राम
 ## Meaning
 
 Victory to the enchanting Lord Rama of Raghu dynasty whose consort is Sita (Janaki). Victory to Lord Sai who is none other than Lord Rama.

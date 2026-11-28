@@ -30,6 +30,13 @@ Jaya Heramba Sri Jagadamba Nandana
 Eka Dantha Dayavantha Shubhanana
 Mangala Dayaka Sri Vinayaka Vandana
 
+## Lyrics (Devanagari)
+
+जय श्री गणेश विघ्न नाश गजानन
+विद्या बुद्धि सर्व सिद्धि सुरंजन [ जय श्री ... ]
+जय हेरम्ब श्री जगदम्बा नंदन
+एक दंत डायवंत शुभानन
+मंगल दायक श्री विनायक वंदन
 ## Meaning
 
 Glory to the Lord of Ganaas, Ganesha, the destroyer of obstacles, who has the head of an elephant, who confers scholarship, intelligence and power. Glory to the son of Universal Mother (Parvathi). Glory to the one who is single tusked, compassionate and who bestows auspiciousness. I bow to Thee who is the highest.

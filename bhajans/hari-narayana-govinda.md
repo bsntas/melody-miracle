@@ -31,6 +31,14 @@ Keshava Madhava Govinda
 Govinda Govinda
 Govinda Hari (Sai) Govinda
 
+## Lyrics (Devanagari)
+
+हरि नारायण गोविंद (2)
+हरि नारायण दुरित निवारण
+हरि नारायण गोविंद
+केशव माधव गोविंद
+गोविंद गोविंद
+गोविंद हरि (साई) गोविंद
 ## Meaning
 
 Contemplate on the sweet names of the Lord Narayana - Hari, Govinda, Keshava and Madhava. Chant the Holy name of Sai, who is verily Narayana, the one who dispels the negative consequences of our deeds.

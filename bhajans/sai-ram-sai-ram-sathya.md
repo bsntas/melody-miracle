@@ -29,6 +29,12 @@ Sai Ram Sai Ram Sathya Sai Sathya Sai
 Merey Baba, Merey Sai, Merey Baba, O Merey Sai (O)
 Sathya Sai Sathya Sai Sathya Sai Avatara
 
+## Lyrics (Devanagari)
+
+साई राम साई राम सत्य साई अवतार
+साई राम साई राम सत्य साई सत्य साई
+मेरे बाबा, मेरे साई, मेरे बाबा, ओ मेरे साई (ओ)
+सत्य साई सत्य साई सत्य साई अवतार
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

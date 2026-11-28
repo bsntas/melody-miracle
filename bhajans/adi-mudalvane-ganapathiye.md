@@ -33,6 +33,16 @@ Naada Brahma Shiva Balagane
 Sharanam Sharanam Vinayagane
 Sharanam Sai Vinayagane
 
+## Lyrics (Tamil)
+
+ஆதி முதல்வனே கணபதியே
+அனைத்து வினைகளையும் தீர்ப்பவனே
+எட்டு திசைகளிலும் உண்டான் நாமமே
+ஒளித்திடும் போதேல்லாம் பரமானந்தமே
+வேழ முகத்தோனே ஞான பொருளோனே
+நாட பிரம்ம சிவ பாலகனே
+சரணம் சரணம் விநாயகனே
+சரணம் சாய் விநாயகனே
 ## Meaning
 
 Glory to Lord Ganesha, the primeval God, the destroyer of all ill-effects. Son of Lord Shiva, You are the symbol of knowledge. It brings us immense joy when Your name resonates in all eight directions. We surrender to You, Lord Sai, who is verily Lord Ganesha and the embodiment of eternal Aum.

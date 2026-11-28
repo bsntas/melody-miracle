@@ -31,6 +31,14 @@ Bhajo Bhajo Man Baba Naam
 Bhajo Bhajo Man Sai Naam
 Rama Rama Rama Ram (Sai)
 
+## Lyrics (Devanagari)
+
+भजो मन भजो राम राम
+श्री राम श्री राम राम
+साई राम राम राम राम [ भजो मन भजो ... ]
+भजो भजो मन बाबा नाम
+भजो भजो मन साई नाम
+राम राम राम राम (साई)
 ## Meaning
 
 O mind, chant the name of the Lord Rama and Lord Sai.

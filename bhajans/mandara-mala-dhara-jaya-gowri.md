@@ -29,6 +29,13 @@ Gangadhara Bimbadhara Chandramouli Shankara [ Mandara Mala Dhara ... ]
 Vamadeva Mahadeva Shiva Shiva Shiva Shankara
 Sathya Dharma Shanthi Prema Sathya Sai Shankara
 
+## Lyrics (Devanagari)
+
+मंदार माला धर जय गौरी शंकर
+हर हर पाहि त्रिनेत्र
+गंगाधर बिम्बाधर चंद्रमौलि शंकर [ मंदार माला धर ... ]
+वामदेव महादेव शिव शिव शिव शंकर
+सत्य धर्म शांति प्रेम सत्य साई शंकर
 ## Meaning
 
 Victory to Lord Shankara, the consort of Gowri, who adorns the garland of 'Mandara' flowers. Victory to the benevolent three-eyed one who wears the Ganga and the moon on His crown of hair. Victory to the God of Gods, Lord Shiva. He is none other than our Sathya Sai who is the embodiment of Truth, Righteousness, Peace and Love.

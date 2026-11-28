@@ -29,6 +29,13 @@ Kali Yuga Devanin Karunalayam
 Manavar Mohikkum Mantralayam
 Paapa Vimochanin Charanalayam (Janma)
 
+## Lyrics (Tamil)
+
+பிரசாந்தி நிலையம் பரமனின் ஆலயம்
+டைவ ஸ்வரூபனின் தேவாலயம்
+காளி யுகா தேவனின் கருணாலயம்
+மாணவர் மொஹிக்கும் மந்த்ராலயம்
+பாப விமோசனின் சரணாலயம் (ஜென்ம)
 ## Meaning
 
 Prashanthi Nilayam is the abode of Parabrahman (Supreme Lord). It is the temple of the one with the Divine Form, of the avatar of the Kali age, who showers compassion on all. It is the enchanting divine abode for all humans, the temple of Love, where the sins of His devotees are washed away at the Lotus Feet.

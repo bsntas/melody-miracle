@@ -32,6 +32,16 @@ Radha Pathey Gopala Krishna
 Pannaga Bhooshana Gowri Manohara
 Uma Pathey Shiva Shambho Shankara
 
+## Lyrics (Devanagari)
+
+आदि शेष अनंत शयन
+श्रीनिवास श्री वेंकटेश
+रघुकुल तिलक रघु रामचंद्र
+सीता पते श्री रामचंद्र [ आदि शेष ]
+यदु कुल तिलक यशोदा बाल
+राधा पते गोपाल कृष्ण
+पन्नग भूषण गौरी मनोहर
+उमा पते शिव शम्भो शंकर
 ## Meaning
 
 Adore the Lord Srinivasa also known as Venkatesha, who reclines on the seven headed serpent. Sing the glory of Ramachandra, the supreme of Raghu dynasty who is worshipped by his consort Sita. Chant the name of Krishna, the son of mother Yashoda and the supreme of Yadu dynasty who fostered the cowherds and who is worshipped by His consort Radha. Worship Lord Shiva bestower of auspiciousness, one who wears a serpent as His ornament and who is adored by his consort Parvathi.

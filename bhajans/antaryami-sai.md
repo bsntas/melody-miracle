@@ -30,6 +30,14 @@ Gopala Leela Dhari
 Hey Gopi Mana Sanchari
 Madhusudhana Murari [ Hey Giridhari ... ]
 
+## Lyrics (Devanagari)
+
+अंतर्यामी साई
+पूर्ण ब्रह्म अवतारी
+हे गिरिधारी हृदय विहारी कृष्ण कुंज विहारी [ अंतर्यामी ... ]
+गोपाल लीला धरी
+हे गोपी मन संचारी
+मधुसूदन मुरारी [ हे गिरिधारी ... ]
 ## Meaning
 
 Oh Indweller Sai, You have descended from the Supreme unmanifested state (Brahman). You are Krishna, the resident in the hearts of devotees, who wandered in the Brindavan, lifting the Govardhana mountain. You exhibited divine Leela (sports) with Gopi imprinting Yourself in their minds. You are the one who annihilated the demons Madhu and Mura.

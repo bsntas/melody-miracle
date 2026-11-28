@@ -28,6 +28,14 @@ Patitha Janavana Pavana Charitha
 Parvathi Ramana Parama Dayala
 Parvatha Raja Kumari Ramana
 
+## Lyrics (Devanagari)
+
+साम्ब सदाशिव साम्ब सदाशिव
+साम्ब सदाशिव साई शिव
+पर्ती पुरीश हे परमेष
+पतित जनावन पावन चरित
+पार्वती रमन परम दयाल
+पर्वथ राज कुमारी रमन
 ## Meaning
 
 Salutations to you Lord Samba Sadashiva, who is also the Lord of Parthi, the protector of the weak and downtrodden, the consort of Goddess Parvathi and the most merciful one.

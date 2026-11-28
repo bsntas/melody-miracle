@@ -27,6 +27,12 @@ Allah Ho Akbar Ilahi Sathya Sai Mahadeva
 Sai Shirdi Sai Sathya Sai Jagannatha
 Zohrashtra Buddha Mahavir Sathya Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+येसु मसीह सर्व लोक नायक
+अल्लाह हो अकबर इलाही सत्य साई महादेव
+साई शिरडी साई सत्य साई जगन्नाथ
+ज़ोहराष्ट्र बुद्ध महावीर सत्य साई महादेव
 ## Meaning
 
 Lord Sathya Sai, the master of the entire world and of all faiths, responds to all names such as Yesu Masiha, Allah, Zohrashtra, Buddha and Mahavir.

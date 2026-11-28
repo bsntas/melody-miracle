@@ -27,6 +27,12 @@ Gopi Sanchitha Krutha Chora
 Danava Samhara Ranadheera
 Janaki Jeevana Aadhara
 
+## Lyrics (Devanagari)
+
+दीनोद्धारण यदु वीर
+गोपी संचित कृतः चोर
+दानव संहार रणधीर
+जानकी जीवन आधार
 ## Meaning
 
 O Lord Krishna, You are the star and the courageous one of the Yadu clan, the upholder of the meek and week. You are the mischievous thief who stole butter from the Gopikas. You are the great warrior who annihilates demons. You are the same as Lord Rama, the refuge and life of Mother Janaki (Sita).

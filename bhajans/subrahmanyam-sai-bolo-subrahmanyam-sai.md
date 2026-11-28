@@ -29,6 +29,13 @@ Subrahmanyam Sai Bolo Subrahmanyam Sai
 Subrahmanyam Subrahmanyam Subrahmanyam Sai [ (Bolo) Shanmukha Natha ... ]
 Subrahmanyam Subrahmanyam Subrahmanyam Sai [ (Bolo) Shanmukha Natha ... ]
 
+## Lyrics (Devanagari)
+
+सुब्रह्मण्यम साई बोलो सुब्रह्मण्यम साई
+(बोलो) षण्मुख नाथ सुब्रह्मण्यम सुब्रह्मण्यम साई
+(बोलो) साई नाथ सुब्रह्मण्यम सुब्रह्मण्यम साई
+सुब्रह्मण्यम सुब्रह्मण्यम सुब्रह्मण्यम साई [ (बोलो) षण्मुख नाथ ... ]
+सुब्रह्मण्यम सुब्रह्मण्यम सुब्रह्मण्यम साई [ (बोलो) षण्मुख नाथ ... ]
 ## Meaning
 
 Chant the name of Lord Subrahmanya, the Lord who has six faces. He has incarnated as our beloved Lord Sathya Sai.

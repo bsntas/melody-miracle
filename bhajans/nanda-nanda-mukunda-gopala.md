@@ -29,6 +29,13 @@ Shyama Gopal Ghana Shyama Gopala [ Murali Mohana ... ]
 Jai Jai Jai Jai Jai Nandalala
 Jaya Nandalala Shyama Gopala [ Murali Mohana ... ]
 
+## Lyrics (Devanagari)
+
+नंद नंद मुकुंद गोपाल
+मुरली मोहन श्याम गोपाल
+श्याम गोपाल घन श्याम गोपाल [ मुरली मोहन ... ]
+जय जय जय जय जय नंदलाल
+जय नंदलाल श्याम गोपाल [ मुरली मोहन ... ]
 ## Meaning
 
 Glory to Lord Krishna, the son of Nanda. Glory to the cowherd boy Krishna who grants us liberation. O Lord, You are the one who enchants us by playing the flute. O blue-colored Lord resembling the dark color of the clouds, victory be to Thee, the child of Nanda.

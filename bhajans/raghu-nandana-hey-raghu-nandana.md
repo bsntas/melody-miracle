@@ -31,6 +31,14 @@ Dasharatha Tanaya Raghu Nandana
 Dasha Mukha Mardhana Raghu Nandana
 Janaki Jeevana Raghu Nandana [ Raghu Nandana ... ]
 
+## Lyrics (Devanagari)
+
+रघु नंदन हे रघु नंदन (2)
+प्यारे मेरे नंदन रघु नंदन [ रघु नंदन ... ]
+राजीव लोचन रघु नंदन
+दशरथ तनय रघु नंदन
+दश मुख मर्दन रघु नंदन
+जानकी जीवन रघु नंदन [ रघु नंदन ... ]
 ## Meaning
 
 I bow to the lotus-eyed Lord Rama of Raghu Dynasty who is beloved to me. He is the beloved Prince of King Dasharatha and is the destroyer of the ten-headed Ravana. Salutations to the one who is the very life of Mother Janaki (Sita).

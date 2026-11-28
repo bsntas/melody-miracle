@@ -29,6 +29,12 @@ Namo Shiva Nandana Jaya Sura Pathi Jai
 Siddhi Vinayaka Moksha Pradayaka
 Jaya Shubha Mangala Partheeshwara Jai [ Namo Shiva Nandana ... ]
 
+## Lyrics (Devanagari)
+
+नमो गजेंद्र वदन गणपति जय
+नमो शिव नंदन जय सुर पति जय
+सिद्धि विनायक मोक्ष प्रदायक
+जय शुभ मंगल पर्तीश्वर जय [ नमो शिव नंदन ... ]
 ## Meaning
 
 I worship Lord Ganesha, the elephant-faced one who is the son of Lord Shiva and the leader of the Suras (demi-gods). He is the bestower of success and liberation. Victory to the Lord who grants auspiciousness and who is verily Lord Sai, the Lord of Parthi.

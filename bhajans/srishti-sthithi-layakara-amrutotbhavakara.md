@@ -26,6 +26,12 @@ Guru Brahma Guru Vishnu Guru Devo Maheshwara [ Srishti Sthithi ... ]
 Lingodhbhavakara Shiva Shiva Shiva Shankara
 Shambho Mahadeva Sai Parameshwara
 
+## Lyrics (Devanagari)
+
+सृष्टि स्थिति लयकार अमृतोतभावकर
+गुरु ब्रह्म गुरु विष्णु गुरु देवो महेश्वर [ सृष्टि स्थिति ... ]
+लिंगोद्भवकर शिव शिव शिव शंकर
+शम्भो महादेव साई परमेश्वर
 ## Meaning
 
 Salutations to Lord Shiva who is responsible for creation, existence and destruction. He is the creator of Amrutha - the immortal nectar. He is the preceptor in the form of Trinity (Brahma, Vishnu and Maheshwara). Lord Sai who creates the of holy Shivalinga is none other than Lord Shiva.

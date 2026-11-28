@@ -27,6 +27,11 @@ Nacho Ghana Shyam Nacho Nachorey (3)
 Nacho Giridhari Nachorey Bansidhari
 Nachorey Nacho Nacho Nachorey
 
+## Lyrics (Devanagari)
+
+नाचो घन श्याम नाचो नचोरी (3)
+नाचो गिरिधारी नचोरी बंसीधारी
+नचोरी नाचो नाचो नचोरी
 ## Meaning
 
 Dance, Lord Krishna! You have the complexion of dark rainclouds. The music of Your flute enchants all.

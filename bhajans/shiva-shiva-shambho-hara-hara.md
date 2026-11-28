@@ -29,6 +29,12 @@ Vyagrambaradhara Vibhuti Sundara Sai Shambho Shankara
 Chandrakala Dhara Shankara Ganga Jatadhara Shankara
 Tandava Priyakara Natana Manohara Haalaahala Dhara Shankara [ Vyagrambaradhara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शम्भो हर हर शम्भो साई शम्भो शंकर
+व्याग्राम्बरधर विभूति सुंदर साई शम्भो शंकर
+चंद्रकला धर शंकर गंगा जटाधर शंकर
+तांडव प्रियकर नटन मनोहर हालाहल धर शंकर [ व्याग्राम्बरधर ... ]
 ## Meaning
 
 Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears ashes all over His body, the one with the crescent moon on His head and the Ganges flowing from His matted locks, the one who loves to do the Cosmic dance, the one who swallowed the deadly poison and held it inside His throat (during the conflict between the Gods and Demons. Hence, Lord Shiva is also called Neela Kanta, the blue-throated one).

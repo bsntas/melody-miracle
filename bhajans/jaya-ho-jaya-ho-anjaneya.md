@@ -34,6 +34,17 @@ Sharanam (Sharanam) Sharanam Anjaneya
 
 Jaya Ho Anjaneya (4)
 
+## Lyrics (Devanagari)
+
+जय हो जय हो आंजनेय
+पावन कुमार आंजनेय [ जय हो ... ]
+मरुथिरय आंजनेय
+अति बलभीम आंजनेय
+श्री राम दूत आंजनेय
+साई राम दूत आंजनेय
+शरणम (शरणम) शरणम आंजनेय
+
+जय हो आंजनेय (4)
 ## Meaning
 
 Victory to Anjaneya, the son of Pavan, the God of Wind. Victory to the most valorous one. Salutations to the messenger of Lord Rama and Lord Sai who is verily Lord Rama.

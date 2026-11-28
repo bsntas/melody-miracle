@@ -28,6 +28,12 @@ Jaya Govinda Gopala Krishna Murari
 Madhura Madhura Muralidhari
 Ananda Ananda Sai Murari
 
+## Lyrics (Devanagari)
+
+जय मीरा प्रभो गिरिधारी
+जय गोविंद गोपाल कृष्ण मुरारी
+मधुर मधुर मुरलीधारी
+आनंद आनंद साई मुरारी
 ## Meaning
 
 Victory to the Lord of Meera, Lord Govinda, Gopala (names of Krishna), who held the Govardhana mountain high and the one who plays the Flute. He is verily sweetness and Bliss personified and is none other than Lord Sai.

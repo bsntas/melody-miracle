@@ -29,6 +29,13 @@ Nanak Sai Yeshu Mahavir
 Sabka Malik Ek Hai Bhagawan
 Parthi Pureeshwara Ram
 
+## Lyrics (Devanagari)
+
+भगवान भगवान दर्शन दो भगवान
+अल्लाह साई बुद्ध ज़ोहराष्ट्र
+नानक साई येशु महावीर
+सबक मालिक एक है भगवान
+पर्ती पुरीश्वर राम
 ## Meaning
 
 O Lord Sai, please grant us Your Divine Vision. Bless us to realize that Allah, Buddha, Zohrashtra, Guru Nanak, Jesus Christ, Mahavira, and Rama are all incarnations of You, O Lord of Puttaparthi.

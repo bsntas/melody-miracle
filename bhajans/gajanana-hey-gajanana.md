@@ -31,6 +31,14 @@ Vidya Buddhi Pradayaka
 Parama Niranjana Mooshika Vahana
 Parthi Pureeshwara Gajanana
 
+## Lyrics (Devanagari)
+
+गजानन हे गजानन
+गौरी तनय गजानन [ गजानन हे ... ]
+हे शिव नंदन जय जग वंदन
+विद्या बुद्धि प्रदायक
+परम निरंजन मूषिक वाहन
+पर्ती पुरीश्वर गजानन
 ## Meaning
 
 Glory to Lord Gajanana (Ganesha), beloved son of Mother Gowri (Parvathi). O Son of Shiva, You are revered by the whole world, You are the one who bestows knowledge and intelligence, You are the supreme one who has the mouse as Your vehicle. You are Lord Sai, Lord of Puttaparthi.

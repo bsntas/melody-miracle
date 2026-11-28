@@ -28,6 +28,11 @@ Karuna Sindhu Dasharatha Nandana Parthi Pureeshwara Ram
 Prema Swaroopa Prashanthi Niketana Maruti Sevitha Ram
 Ahalyodharaka Rajeeva Lochana Raghukula Bhooshana Ram
 
+## Lyrics (Devanagari)
+
+करुणा सिंधु दशरथ नंदन पर्ती पुरीश्वर राम
+प्रेम स्वरूप प्रशांति निकेतन मारुती सेवित राम
+अहल्योद्धारक राजीव लोचन रघुकुल भूषण राम
 ## Meaning
 
 Glory to the compassionate, lotus-eyed Lord Rama, the son of Dasharatha and the one who was served by Maruti (Hanuman). Lord Rama redeemed Ahalya of her curse. He is verily the Lord of Parthi, Lord Sai, the embodiment of Love who resides at Prashanthi Nilayam.

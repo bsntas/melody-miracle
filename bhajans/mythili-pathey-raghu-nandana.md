@@ -29,6 +29,12 @@ Rama Raghava Rajeeva Lochana [ Mythili Pathey ... ]
 Deenavana Hey Karunamaya
 Kamala Nayana Kausalya Tanaya
 
+## Lyrics (Devanagari)
+
+मैथिली पते रघु नंदन
+राम राघव राजीव लोचन [ मैथिली पते ... ]
+दीनावन हे करुणामय
+कमल नयन कौसल्या तनय
 ## Meaning
 
 Glory to the descendant of the Raghu dynasty, Lord Rama, the Lord of Sita, the princess of Mithila. Glory to the lotus-eyed Lord Rama, the protector of the poor, the one filled with compassion and the one who is the son of Queen Kausalya.

@@ -31,6 +31,14 @@ Mangala Karini Maheshwari Ma
 Mahadeva Mana Mohini Ma
 Maya Nashini Sri Sai Ma
 
+## Lyrics (Devanagari)
+
+जय जय जय माँ जय साई माँ
+जनन मरण भय हरिणी माँ [ जय जय ... ]
+सुंदर वदनी सुहासिनी माँ
+मंगल कारिणी माहेश्वरी माँ
+महादेव मन मोहिनी माँ
+माया नाशिनी श्री साई माँ
 ## Meaning
 
 Let us sing in Glory of Mother Sai, who negates the fear of the cycle of birth and death. The consort of Maheshwara, has a Beautiful smiling countenance, the One who charms Mahadeva and offsets the effects of Illusion.

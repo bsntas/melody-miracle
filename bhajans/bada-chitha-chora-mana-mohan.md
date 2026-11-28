@@ -28,6 +28,14 @@ Brindavan Ke Radhey Shyam
 Shirdi Ke Sai Baba
 Parthi Ke Sathya Sai
 
+## Lyrics (Devanagari)
+
+बड़ा चित्त चोर मन मोहन
+मेरा चित्त चोर जगनमोहन
+अयोध्या के सीता राम
+बृन्दावन के राधे श्याम
+शिरडी के साई बाबा
+पर्ती के सत्य साई
 ## Meaning
 
 Chant the names of the Sita Ram - the Lord of Ayodhya, Radhey Shyam - the Lord of Brindavan, Sai Baba of Shirdi and Puttaparthi, the darling of every heart.

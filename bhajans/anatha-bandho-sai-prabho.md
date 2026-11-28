@@ -31,6 +31,14 @@ Prem Bhakthi Hum Ko Deejo
 Hrudaya Mandir Se Math Jao
 Charanamrutha Seva Deejo Prabhu
 
+## Lyrics (Devanagari)
+
+अनाथ बन्धो साई प्रभो
+अपराध क्षमा करो साई प्रभो
+जीव यात्र मे साथ रहो तुम
+प्रेम भक्ति हम को दीजो
+हृदय मंदिर से मैथ जाओ
+चरणामृत सेवा दीजो प्रभु
 ## Meaning
 
 Oh Lord Sai! You are the protector and kin of the destitute. Kindly forgive our misdeeds and be with us in our journey of life. Bless us with Divine Love and devotion and be constantly in our thoughts and our hearts, grant us the opportunity to serve Your Lotus feet.

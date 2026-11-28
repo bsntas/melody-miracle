@@ -27,6 +27,13 @@ Jaya Durge Janani Jaya Sai Janani
 Sathya Dharma Shanthi Prema Roopini
 Jai Jai Janani Sai Janani
 
+## Lyrics (Devanagari)
+
+जय दुर्गे दुर्गति परिहरिणी
+जय जय दुर्गे जय भाव भय हरिणी
+जय दुर्गे जननी जय साई जननी
+सत्य धर्म शांति प्रेम रूपिणी
+जय जय जननी साई जननी
 ## Meaning
 
 Hail Mother Durga for She absolves the misfortunes of Her devotees, releases one from the birth and death cycle. Victory be to Mother Sai who is the very manifestation of the Cardinal Values of Truth, Righteousness, Peace and Love.

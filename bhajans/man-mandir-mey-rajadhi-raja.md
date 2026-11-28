@@ -29,6 +29,12 @@ Tum Ho Sai Maharaj
 Narthana Sundara Nataraja
 Shivakami Priya Shiva Raja [ Tum Ho Sai ... ]
 
+## Lyrics (Devanagari)
+
+मन मंदिर मे राजाधि राज
+तुम हो साई महाराज
+नर्तन सुंदर नटराज
+शिवकामी प्रिय शिव राज [ तुम हो साई ... ]
 ## Meaning
 
 O Lord Sai, You are the king of kings enshrined in my heart, You are the Shiva Raja, the beloved of Mother Shivakami (Parvathi) and the master of dance.

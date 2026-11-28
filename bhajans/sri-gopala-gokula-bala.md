@@ -28,6 +28,11 @@ Sri Gopala Gokula Bala
 Tulasi Mala Sai Gopala [ Sri Gopala ... ]
 Radha Vallabha Raasa Vilola [ Tulasi Mala ]
 
+## Lyrics (Devanagari)
+
+श्री गोपाल गोकुल बाल
+तुलसी माला साई गोपाल [ श्री गोपाल ... ]
+राधा वल्लभ रास विलोल [ तुलसी माला ]
 ## Meaning
 
 Pray to Lord Sai Gopala of Gokula who is the beloved of Radha. He wears an ornament made from the beads of holy Tulasi plant.

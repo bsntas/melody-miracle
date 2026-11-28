@@ -30,6 +30,13 @@ Bhasma Vibhushitha Phaala Shashidhara
 Pingala Lochana Ganga Mohana
 Pinaka Vaibhava Sai Shankara
 
+## Lyrics (Devanagari)
+
+जयतु शिव नटन शिव
+जय जगदीश महेश शिव [ जयतु शिव ... ]
+भस्म विभूषित फाल शशिधर
+पिंगल लोचन गंगा मोहन
+पिनाक वैभव साई शंकर
 ## Meaning
 
 Sing the glories of the Lord of Dance, Lord Shiva, the Universal and Sovereign Lord. Shiva has the Sacred Ash smeared all over His body, the Crescent Moon on His forehead, has brown-colored eyes, charms Mother Ganges and holds the Bow (Pinaka) in His hand. Lord Sai is none other than Lord Shiva.

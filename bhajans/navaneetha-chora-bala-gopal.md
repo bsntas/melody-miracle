@@ -26,6 +26,12 @@ Yashoda Nandana Krishna Gopal
 Sai Gopal Sathya Sai Gopal
 Sai Gopal Bhajo Murali Gopal
 
+## Lyrics (Devanagari)
+
+नवनीत चोर बाल गोपाल
+यशोदा नंदन कृष्ण गोपाल
+साई गोपाल सत्य साई गोपाल
+साई गोपाल भजो मुरली गोपाल
 ## Meaning
 
 Salutations to The Cowherd who stole butter and butter-like hearts of people of Gokul. Known as Krishna, a darling of mother Yashoda. Sing the glory of our Sai Krishna, who manifests everywhere through the music of HIS divine flute.

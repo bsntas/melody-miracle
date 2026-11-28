@@ -27,6 +27,13 @@ Sundara Mukha Sayeeshwara Narayana
 Jaya Parthi Jaya Shirdi Narayana
 Narayana Veda Parayana
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद नारायण
+गोपाल गोपाल नारायण [ गोविंद गोविंद ... ]
+सुंदर मुख साईश्वर नारायण
+जय पर्ती जय शिरडी नारायण
+नारायण वेद परायण
 ## Meaning
 
 Chant the divine names of Govinda, Narayana and Gopala having beautiful face. You are also Sayeeshwara residing in Shirdi and Parthi and who is extolled in Vedas. Victory to you. .

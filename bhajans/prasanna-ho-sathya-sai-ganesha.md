@@ -30,6 +30,14 @@ Mooshika  Vahana Gajanana [ Prasanna Ho ... Vighna Vinasha ]
 Lambodhara He Shambhu Kumara
 Ambika Tanaya Gajanana
 
+## Lyrics (Devanagari)
+
+प्रसन्न हो सत्य साई गणेश
+प्रथम पूजित विघ्न विनाश [ प्रसन्न हो ... ]
+पाशांकुश धर परम पवित्र
+मूषिक  वाहन गजानन [ प्रसन्न हो ... विघ्न विनाश ]
+लम्बोदर हे शम्भू कुमार
+अम्बिका तनय गजानन
 ## Meaning
 
 At the outset, worship Lord Ganesha to remove all obstacles. The supremely sacred Lord uses a mouse as conveyance and carries the symbolic rope and weapon in His hands. He is the pot-bellied son of Mother Ambika (Parvathi). Lord Sathya Sai is none other than Lord Ganesha.

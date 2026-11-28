@@ -28,6 +28,14 @@ Madhusudhana Madhusudhana [ Janardhana ... ]
 Govardhanodhara Gopalana
 Sri Sai Govinda Madhava Keshava
 
+## Lyrics (Devanagari)
+
+श्री वासुदेव नारायण
+गोविंद गोपाल नारायण
+जनार्धन मधुसूदन
+मधुसूदन मधुसूदन [ जनार्धन ... ]
+गोवर्धनोद्धार गोपालन
+श्री साई गोविंद माधव केशव
 ## Meaning
 
 Worship the Lord Hari who is known by many names as Vasudeva, Narayana, Janardhana, Madhusudhana, Gopalana, Madhava, Keshava. Worship Lord Sai who is the very incarnation of Lord Hari.

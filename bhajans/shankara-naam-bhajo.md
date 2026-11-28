@@ -29,6 +29,12 @@ Shankara Shankara Naam Bhajo (3) [ Shankara Naam ... ]
 Peetambara Dhara Sai Shankara
 Chandrakala Dhara Gowri Manohara
 
+## Lyrics (Devanagari)
+
+शंकर नाम भजो
+शंकर शंकर नाम भजो (3) [ शंकर नाम ... ]
+पीताम्बर धर साई शंकर
+चंद्रकला धर गौरी मनोहर
 ## Meaning
 
 Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the one who adorns the yellow dress (Peetambara) is verily Lord Shiva who has the crescent Moon on the head.

@@ -32,6 +32,16 @@ Shritha Jana Palita Rama Rama
 Ahalyodharaka Deena Dayaghana
 Sada Smarami Rama
 
+## Lyrics (Devanagari)
+
+जय जय राम जानकी राम
+श्री रघु नंदन राम राम
+कौसल्यात्मज तारक नाम
+सदा स्मरामि राम
+पर्ती पुरीश्वर श्री साई राम
+श्रित जन पलीत राम राम
+अहल्योद्धारक दीन दयाघन
+सदा स्मरामि राम
 ## Meaning
 
 Always remember the name of the son of Kausalya, Lord Rama, who is the beloved of Mother Janaki and who belongs to the Raghu dynasty. Lord Rama's name liberates us from the cycle of birth and death. He fulfills the desires of devotees. He is all mercy for the hapless and got Ahalya liberated from the curse.

@@ -27,6 +27,11 @@ Radha Krishna Karuna Lola Radhey Govinda
 Radhey Govinda Murali Govinda
 Radhey Radhey Govinda Murali Govinda
 
+## Lyrics (Devanagari)
+
+राधा कृष्ण करुणा लोल राधे गोविंद
+राधे गोविंद मुरली गोविंद
+राधे राधे गोविंद मुरली गोविंद
 ## Meaning
 
 Chant the name of the merciful Lord, Radha Krishna. He is Radhey Govinda and Murali Govinda, who plays the enchanting flute.

@@ -29,6 +29,13 @@ Madhura Bhaav Se Baba Bhajo
 Hari Hi Sukh Hai Hari Hi Shanthi
 Hari Prashanthi Nivasi Ram
 
+## Lyrics (Devanagari)
+
+भजो मधुर हरि नाम निरंतर भजो मधुर हरि नाम
+सरल भाव से साई भजो
+मधुर भाव से बाबा भजो
+हरि ही सुख है हरि ही शांति
+हरि प्रशांति निवासी राम
 ## Meaning
 
 Worship and recite forever the enchanting and sweet name of Lord Hari. There is no happiness and peace without chanting the sweet name of the Lord Sai, the resident of Prashanthi Nilayam, the abode of everlasting peace.

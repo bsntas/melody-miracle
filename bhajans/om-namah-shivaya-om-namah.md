@@ -30,6 +30,13 @@ Gangadhara Hara Gowri Vara
 Kailasa Nathaya Namah Om
 Gangotri Vasa Sri Sai Natha [ Om Namah Shivaya Namah Om ... ]
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय ॐ नमः शिवाय
+ॐ नमः शिवाय नमः ॐ नमः ॐ
+गंगाधर हर गौरी वर
+कैलास नाथाय नमः ॐ
+गंगोत्री वास श्री साई नाथ [ ॐ नमः शिवाय नमः ॐ ... ]
 ## Meaning
 
 Chant the mantra 'Om Namah Shivaya' and bow to Lord Shiva who is the embodiment of auspiciousness, health and prosperity, the beloved of Gowri, and the one who holds the Ganga in His tresses. We bow down to Him, who is the Lord of Kailasa, who resides in Gangotri (origin of Ganga in Himalayas). He is verily our Lord Sainath.

@@ -29,6 +29,13 @@ Sri Hari Hari Bol, Hari Narayana
 Bhajo Manuva Tu, Sathya Narayana
 Merey Ram, Hey Ghana Shyam, Sathya Sai Ram [ Sathya Naam ... ]
 
+## Lyrics (Devanagari)
+
+बोलो राम, साई राम, सत्य साई राम
+सत्य नाम, साई नाम, हरि का नाम
+श्री हरि हरि बोल, हरि नारायण
+भजो मनुवा तू, सत्य नारायण
+मेरे राम, हे घन श्याम, सत्य साई राम [ सत्य नाम ... ]
 ## Meaning
 
 Chant the name of the Lord Sathya Sai Ram, The Lord's name is Sathya, the eternal, changeless truth. Chant the name of Lord Hari and Lord Narayana. O Mind, chant the names of Sathya Narayana, Rama, my Ghana Shyama and Sathya Sai Rama.

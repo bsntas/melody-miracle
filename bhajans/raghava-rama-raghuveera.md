@@ -29,6 +29,13 @@ Keshava Madhava Madhusudhana
 Achyutha Anantha Narayana
 Gopiya Lola Gopala
 
+## Lyrics (Devanagari)
+
+राघव राम रघुवीर
+श्रीधर माधव गोविंद [ राघव ... ]
+केशव माधव मधुसूदन
+अच्युत अनंत नारायण
+गोपिय लोल गोपाल
 ## Meaning
 
 Chant the name of Lord Rama, also known as Raghava, who is the champion of the Raghu lineage. Chant the various names of Krishna, Sridhara (the one who bears Mother Lakshmi in His heart), Madhava, Govinda, Keshava (the one with long hair), Madhusudhana (the one who vanquished the demon Madhu), Achyutha (un-decaying), Anantha (infinite), Narayana (indweller) and Gopala (sustainer), who is dear to the Gopis.

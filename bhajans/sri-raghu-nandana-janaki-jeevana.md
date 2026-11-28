@@ -28,6 +28,12 @@ Rama Rama Rama Sai (Ram)
 Alakh Niranjana Asura Nikhandana
 Rajeeva Lochana Bhava Bhaya Bhanjana [ Rama Rama ... ]
 
+## Lyrics (Devanagari)
+
+श्री रघु नंदन जानकी जीवन
+राम राम राम साई (राम)
+अलख निरंजन असुर निखंडन
+राजीव लोचन भाव भय भंजन [ राम राम ... ]
 ## Meaning
 
 Worship Lord Rama, who is the consort of Janaki (Sita), who is always pure, the slayer of demons, the one with eyes like Lotus and who destroys the fear of the materialistic world.

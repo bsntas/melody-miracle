@@ -34,6 +34,17 @@ Seivadum Nalladaai Seiyya Vendum
 Solvadum Nalladaai (Sai Naamam) Solla Vendum
 Baba Sai Baba
 
+## Lyrics (Tamil)
+
+அல்லாஹ் என்பார்கள் சிலபேர்கள்
+இயேசு என்பார்கள் சிலபேர்கள்
+இறைவன் என்பார்கள் பலபேர்கள்
+எல்லாம் சாய் பாபா
+பார்ப்பதும் நல்லதாய் இருக்க வேண்டும்
+கேட்பதும் நல்லதாய் கேட்க வேண்டும்
+செய்வதும் நல்லதாய் செய்ய வேண்டும்
+சொல்வதும் நல்லதாய் (சாய் நாமம்) சொல்ல வேண்டும்
+பாபா சாய் பாபா
 ## Meaning
 
 O Lord Sai, some people call You Allah, others call You Jesus. Many call You God, all forms are Yours. Bless us O Lord, so we see only good, hear only good, do only good, speak only good and always chant Your holy name.

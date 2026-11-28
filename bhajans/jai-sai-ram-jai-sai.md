@@ -33,6 +33,15 @@ Prema Swaroopa Sai Ram
 Premavatara Sai Ram
 Poornavatara Sai Ram
 
+## Lyrics (Devanagari)
+
+जय साई राम जय साई राम
+जय साई राम जय जय राम (बोलो) (2)
+अनाथ रक्षक साई राम
+आपद् बांधव साई राम
+प्रेम स्वरूप साई राम
+प्रेमावतार साई राम
+पूर्णावतार साई राम
 ## Meaning
 
 Victory to Lord Sai who protects the destitute and who is the real friend in times of trouble. Lord Sai is the very personification and the incarnation of Supreme Love.

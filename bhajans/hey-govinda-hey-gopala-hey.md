@@ -30,6 +30,13 @@ Mujhey Aakar Darsha Dikhao [ Hey Govinda ... ]
 Sathya Dharma Shanthi Prema Swaroopa
 Aao Prabhu Aao Aao [ Mujhey Aakar ... ]
 
+## Lyrics (Devanagari)
+
+हे गोविंद हे गोपाल हे माधव मधुसूदन
+आओ आओ प्रभु आओ आओ
+मुझे आकर दर्श दिखाओ [ हे गोविंद ... ]
+सत्य धर्म शांति प्रेम स्वरूप
+आओ प्रभु आओ आओ [ मुझे आकर ... ]
 ## Meaning
 
 Come, O dear Lord Gopala (Krishna), the destroyer of the demon Madhu, please come and grace us with the vision of Your beautiful form. You are the very embodiment of Truth, Righteousness, Peace and Love.

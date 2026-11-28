@@ -29,6 +29,12 @@ Daya Karo Sai Ma Krupa Karo Sai Ma
 Jaya Ma Jaya Ma Jaya Devi Bhavani Ma
 Jaya Parthi Nivasini Ma Jaya Sai Bhavani Ma
 
+## Lyrics (Devanagari)
+
+देवी भवानी माँ जय साई भवानी माँ
+दया करो साई माँ कृपा करो साई माँ
+जय माँ जय माँ जय देवी भवानी माँ
+जय पर्ती निवासिनी माँ जय साई भवानी माँ
 ## Meaning
 
 Victory to Mother Sai, the destroyer of the cycle of birth and death. O Mother Sai, bestow on us Your mercy and compassion. O Mother, the resident of Parthi, victory to Thee.

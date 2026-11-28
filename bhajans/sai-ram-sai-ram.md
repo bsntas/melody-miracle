@@ -32,6 +32,15 @@ Patitha Pavana Sita Ram
 Eshwara Allah Terey Naam
 Sab Ko Sanmati Do Bhagawan
 
+## Lyrics (Devanagari)
+
+साई राम साई राम
+साई राम जय साई राम
+पर्ती पुरीश्वर साई राम [ साई राम ... ]
+रघुपति राघव राज राम
+पतित पावन सीता राम
+ईश्वर अल्लाह तेरे नाम
+सब को सन्मति दो भगवान
 ## Meaning
 
 Chant the name of Lord Sai Ram who resides in Parthi. He is Lord Rama, the consort of Mother Sita. He is the noblest of the Raghu dynasty who uplifts the sinners. He is none other than Lord Shiva and Allah. Oh Lord, bless us with wisdom.

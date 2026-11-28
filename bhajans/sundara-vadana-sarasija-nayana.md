@@ -33,6 +33,16 @@ Krupa Karo Bhagawan
 Parthi Pureesha Hey Bhuvanesha
 Raksha (Sai Krupa) Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+सुंदर वदन सरसिज नयन
+पर्ती पूरी भगवान
+जगत परिपाल प्रशांति निलय
+तुम हो मेरे भगवान
+दया करो भगवान
+कृपा करो भगवान
+पर्ती पुरीश हे भुवनेश
+रक्षा (साई कृपा) करो भगवान
 ## Meaning
 
 O Sai, Lord of Parthi, the one with eyes like Lotus, the one who has a beautiful face, who protects and sustains the world and who resides in Prashanthi Nilayam, You are my Lord. Please have compassion on me and shower Your grace on me O Lord of the World.

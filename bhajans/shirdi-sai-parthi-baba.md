@@ -28,6 +28,12 @@ Deena Janon Ke Sai Bhaktha Janon Ke Baba
 Kali Yuga Avatara Merey Jeevan Aadhara
 Sri Guru Sai Ram Sadguru Sai Ram
 
+## Lyrics (Devanagari)
+
+शिरडी साई पर्ती बाबा
+दीन जनों के साई भक्त जनों के बाबा
+काली युग अवतार मेरे जीवन आधार
+श्री गुरु साई राम सद्गुरु साई राम
 ## Meaning
 
 Glory to Lord Shirdi Sai who is now in the form of Parthi Baba, the protector of His devotees as well as the weak and the downtrodden, He has incarnated in this Kali age to sustain and protect all beings. We offer our salutations to You, O Lord Sai, You are our divine Preceptor.

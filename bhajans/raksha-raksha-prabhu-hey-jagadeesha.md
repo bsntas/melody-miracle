@@ -26,6 +26,12 @@ Pavana Naama Shiva Sayeesha
 Mangala Daata Shiva Sayeesha
 Bhaktha Janashraya Purana Purusha
 
+## Lyrics (Devanagari)
+
+रक्षा रक्षा प्रभु हे जगदीश
+पावन नाम शिव साईश
+मंगल दाता शिव साईश
+भक्त जनाश्रय पुराण पुरुष
 ## Meaning
 
 O Lord of Universe, O granter of auspiciousness and mercy, O Lord Sai, protect us. Your name Shiva and Sayeesha are holy and bestows auspiciousness on those who chant it. Grant us Your assurance of protection, O the Master of the Universe. O Lord, You are the most ancient and loved by all devotees.

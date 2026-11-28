@@ -31,6 +31,14 @@ Ananda Dayaka Gananatha
 Prathama Vandana Pranavakara
 Vighneshwara Vinayaka
 
+## Lyrics (Devanagari)
+
+महा गणपते नमोस्तुते
+मतंग वदन नमोस्तुते [ महा गणपते ... ]
+आदि पूजित गणनाथ
+आनंद दायक गणनाथ
+प्रथम वंदन प्रणवाकार
+विघ्नेश्वर विनायक
 ## Meaning
 
 Pranaams to the elephant-faced Lord of the Ganaas, who receives the first prayer, who is the giver of bliss, the embodiment of Pranava Om and destroyer of obstacles in the path of spiritual practices.

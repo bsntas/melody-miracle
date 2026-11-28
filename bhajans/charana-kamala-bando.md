@@ -28,6 +28,10 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 Charana Kamala Bando Sai Nath Ke Charana Kamala Bando (2)
 Jo Trishavanto Piyo Charanamrutha Jeevan Mey Paavey Anando [ Charana Kamala ... ]
 
+## Lyrics (Bengali)
+
+চারানা কমলা ব্যান্ড সাি নাথ কে চারানা কমলা ব্যান্ড (2)
+যে ত্রিসাভান্ত পিয়ো চারণামৃতহে জীবন মেয়ে পাভেল আনন্দ [ চারানা কমলা ... ]
 ## Meaning
 
 Offer salutations at the Lotus Feet of Lord Sai. Whoever pines for His nectar-like Feet will be filled with bliss throughout his lifetime.

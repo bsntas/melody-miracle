@@ -28,6 +28,11 @@ Punya Naam Pavitra Naam Rama Naam Sai Ram
 Harey Krishna Harey Ram Madhura (Amrutha) Naam Sai Ram [ Punya Naam ... ]
 Karuna Sindhu Sita Ram Deena Bandhu Radhey Shyam [ Harey Krishna ... ]
 
+## Lyrics (Devanagari)
+
+पुण्य नाम पवित्र नाम राम नाम साई राम
+हरे कृष्ण हरे राम मधुर (अमृत) नाम साई राम [ पुण्य नाम ... ]
+करुणा सिंधु सीता राम दीन बंधू राधे श्याम [ हरे कृष्ण ... ]
 ## Meaning
 
 Recite the pure and holy name of Lord Sai Rama. Glory to the names of the Lord Rama, Krishna and Sai Ram that are sweet and nectarine. Chant the name of Lord Krishna, the protector of the dejected and miserable. Chant the name of Lord Rama, the ocean of mercy. The names confer auspiciousness.

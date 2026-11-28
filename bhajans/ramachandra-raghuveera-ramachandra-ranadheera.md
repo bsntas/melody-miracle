@@ -31,6 +31,15 @@ Raghunatha Jagannatha
 Raghurama Parandhama
 Mama Bandho Daya Sindho (2)
 
+## Lyrics (Devanagari)
+
+रामचंद्र रघुवीर रामचंद्र रणधीर
+रामचंद्र रघुनाथ रामचंद्र जगन्नाथ
+रामचंद्र मम बन्धो रामचंद्र दया सिन्धो
+रघुवीर रणधीर
+रघुनाथ जगन्नाथ
+रघुराम परंधाम
+मम बन्धो दया सिन्धो (2)
 ## Meaning
 
 Glory to Lord Rama, the hero of the Raghu dynasty. Glory to Ramachandra, the illustrious warrior prince. He is verily the heavenly abode, the goal of our life. He is the Lord of Raghu dynasty, the Lord of all worlds. He is our very own relative, the sea of mercy and compassion. Sing the glory of Lord Rama.

@@ -28,6 +28,12 @@ Murali Manohara Radhey Gopala [ Bhaja Mana Radhey ... ]
 Nanda Kishora Natavara Lala (2)
 Parthi Vihara Sai Gopala
 
+## Lyrics (Devanagari)
+
+भज मन राधे श्याम गोपाल
+मुरली मनोहर राधे गोपाल [ भज मन राधे ... ]
+नंद किशोर नटवर लाला (2)
+पर्ती विहार साई गोपाल
 ## Meaning
 
 O mind, worship Lord Krishna, the beautiful one with His flute, son of Nanda. He resides in Parthi as Lord Sai Gopala.

@@ -29,6 +29,13 @@ Vyagrambaradhara Hey Shiva Shankara
 Vibhuti Sundara Amaradeeshwara
 Chidambaresha Sayeeshwara [ Devadi Deva ]
 
+## Lyrics (Devanagari)
+
+चंद्रशेखर साई सुंदर
+देवादि देव महेश्वर
+व्याग्राम्बरधर हे शिव शंकर
+विभूति सुंदर अमरदीश्वर
+चिदम्बरेश साईश्वर [ देवादि देव ]
 ## Meaning
 
 Glory be to the beautiful Sai Shiva, who adorns the moon on His head, who is the God of Gods, Maheshwara. You are Lord Shankara who is clothed in tiger skin and besmeared with sacred ash. You are Lord Sayeeshwara who resides in Amarnath and Chidambaram.

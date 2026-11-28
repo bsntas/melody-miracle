@@ -28,6 +28,12 @@ Jaya Govinda Brinda Vihari [ Jaya Krishna ... ]
 Mana Mohana Madhava Shourie
 Hara Meera Prabho Giridhari
 
+## Lyrics (Devanagari)
+
+जय कृष्ण मुकुंद मुरारे
+जय गोविंद बृंद विहारी [ जय कृष्ण ... ]
+मन मोहन माधव शौरी
+हर मीरा प्रभो गिरिधारी
 ## Meaning
 
 Victory to Krishna, Mukunda, Govinda, Madhava, Murarey, the One who moves about in Brindavan and entices the Mind, the Valorous, is the Lord of Meera's Devotion.

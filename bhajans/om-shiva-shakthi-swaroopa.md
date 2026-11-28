@@ -27,6 +27,11 @@ Om Shiva Shakthi Swaroopa
 Om Shiva Shankara Roopa
 Om Sathya Sai Swaroopa
 
+## Lyrics (Devanagari)
+
+ॐ शिव शक्ति स्वरूप
+ॐ शिव शंकर रूप
+ॐ सत्य साई स्वरूप
 ## Meaning
 
 We offer our humble salutations to Sathya Sai who is the embodiment of Shiva and Shakti (Father and mother forms of universal parenthood). Offer prayers with Omkara to Shankara and Shakti for self-realization.

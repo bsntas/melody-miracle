@@ -33,6 +33,16 @@ Aao Shankara Hey Parameshwara
 Aao Aao Sai Natha
 Aao Aao Hey Jagannatha (2)
 
+## Lyrics (Devanagari)
+
+आओ आओ साई नाथ
+आओ आओ हे जगन्नाथ [ आओ आओ ... ]
+दर्शन के लिए तरस रहे हैं
+नयन हमारे ओ साई
+दर्श दिखाओ दया के सागर
+आओ शंकर हे परमेश्वर
+आओ आओ साई नाथ
+आओ आओ हे जगन्नाथ (2)
 ## Meaning
 
 Welcome O Sai, Lord of the Universe, our eyes are eager to see Your Divine form. Kindly grant us Your Divine Darshan, O Ocean of Compassion Sai. Welcome, O Lord Shiva, Lord Krishna.

@@ -31,6 +31,14 @@ Tribhuvana Sanchari Jyothi Swaroopa
 Nithya Niranjana Ram
 Adi Ananth Hey Prema Swaroopa [ Dukha Bhanjana ... ]
 
+## Lyrics (Devanagari)
+
+करुणा निकेतन भक्त सखा प्रभो
+शरण मे लो भगवान
+दुख भंजन श्री राम
+त्रिभुवन संचारी ज्योति स्वरूप
+नित्य निरंजन राम
+आदि अनंत हे प्रेम स्वरूप [ दुख भंजन ... ]
 ## Meaning
 
 O Lord Rama, the ever Compassionate one, the real friend of the devotee and destroyer of sorrow, I seek refuge in You. You move around the three worlds, ever pure, You are both the beginning and the end. You are the very embodiment of Love.

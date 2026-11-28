@@ -29,6 +29,12 @@ Bhava Nasha Kailasa Nivasa [ Shiva Shambho ... ]
 Parvathi Pathey Harey Pashupathey
 Gangadhara Hara Gowri Pathey
 
+## Lyrics (Devanagari)
+
+शिव शम्भो हर हर शम्भो
+भाव नाश कैलास निवास [ शिव शम्भो ... ]
+पार्वती पते हरे पशुपते
+गंगाधर हर गौरी पते
 ## Meaning
 
 O Lord Shiva, You are the destroyer of all fear, the one who resides in the holy mountains of Kailasa, the consort of Mother Parvathi, the one who holds the mighty Ganges in Your matted locks, the consort of Mother Gowri. We pray and offer our humble salutations at Your Feet.

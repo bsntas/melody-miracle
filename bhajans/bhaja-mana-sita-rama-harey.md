@@ -27,6 +27,12 @@ Bhaja Mana Radhey Shyam Harey [ Bhaja Mana Sita Rama ... ]
 Bhaja Mana Sai Rama Harey
 Bhaja Mana Sai Krishna Harey
 
+## Lyrics (Devanagari)
+
+भज मन सीता राम हरे
+भज मन राधे श्याम हरे [ भज मन सीता राम ... ]
+भज मन साई राम हरे
+भज मन साई कृष्ण हरे
 ## Meaning
 
 Oh Mind! Chant the name of Sita Ram, Radhey Shyam, Sai Ram and Sai Krishna, which gives immense happiness.

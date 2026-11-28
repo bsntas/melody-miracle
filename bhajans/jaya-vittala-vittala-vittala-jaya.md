@@ -27,6 +27,10 @@ Lowest Note: d1 / G# (lower octave)Highest Note: D1 / G#* Western notes are in t
 Jaya Vittala Vittala Vittala Jaya Vittala Panduranga
 Jaya Vittala Panduranga (3)
 
+## Lyrics (Devanagari)
+
+जय विट्टल विट्टल विट्टल जय विट्टल पांडुरंग
+जय विट्टल पांडुरंग (3)
 ## Meaning
 
 Chant incessantly the name of Vittala. Victory to Lord Panduranga, the one standing on a brick.

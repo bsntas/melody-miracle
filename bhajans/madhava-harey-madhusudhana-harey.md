@@ -30,6 +30,13 @@ Keshava Harey Radha Krishna Harey
 Janardhana Mana Mohana Harey
 Sai Satchidananda Harey
 
+## Lyrics (Devanagari)
+
+माधव हरे मधुसूदन हरे
+यादव हरे यदु नंदन हरे
+केशव हरे राधा कृष्ण हरे
+जनार्धन मन मोहन हरे
+साई सत्चिदानंद हरे
 ## Meaning
 
 Chant the different names of Lord Krishna, of Yadava lineage, Madhava, Madhusudhana, the charmer of the minds and hearts of devotees and the very embodiment of Truth, Awareness and Bliss.

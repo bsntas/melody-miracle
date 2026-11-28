@@ -31,6 +31,14 @@ Gnana Pradayini Duritha Nivarini
 Ambe Bhavani Ma
 Jai Jai Ma Jai Jai Ma (2)
 
+## Lyrics (Devanagari)
+
+चंडी जननी माँ
+जय जय माँ जय जय माँ
+(चंडी रण चंडी भाव) चंडी जननी माँ
+ज्ञान प्रदायिनी दुरित निवारिणी
+अम्बे भवानी माँ
+जय जय माँ जय जय माँ (2)
 ## Meaning
 
 Victory to Mother Durga, the vanquisher of the demon Chanda. She bestows wisdom and destroys evil.

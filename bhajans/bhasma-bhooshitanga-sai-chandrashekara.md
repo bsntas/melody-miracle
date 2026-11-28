@@ -31,6 +31,14 @@ Hara Hara Hara Shiva Shambho Natana Shekara
 Parthi Vasa Sai Deva Sai Shankara
 Sai Shankara Sathya Sai Shankara
 
+## Lyrics (Devanagari)
+
+भस्म भूषितांग साई चंद्रशेखर
+फाल नेत्र शूलधारी साई शंकर [ भस्म भूषितांग ... ]
+साम गान प्रियकर साई शंकर
+हर हर हर शिव शम्भो नटन शेखर
+पर्ती वास साई देव साई शंकर
+साई शंकर सत्य साई शंकर
 ## Meaning
 
 Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the moon on His head, who has a third eye on His forehead and who holds the Trident. O liker of music of the Sama Veda, O King among the dancers, we bow down to You, Sai Shankara, the resident of Parthi.

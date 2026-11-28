@@ -29,6 +29,13 @@ Nithya Nirmala Nithyananda
 Satchidananda Prabho
 Darshana Do Bhagawan
 
+## Lyrics (Devanagari)
+
+बार बार तुम आओ साई
+दर्शन दो भगवान (2)
+नित्य निर्मल नित्यानंद
+सत्चिदानंद प्रभो
+दर्शन दो भगवान
 ## Meaning
 
 Welcome O Lord Sai. Grant us the darshan of Your ever pure and blissful Form again and again.

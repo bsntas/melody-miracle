@@ -29,6 +29,13 @@ Shiva Shiva Om Hara Hara Om [ Shivaya Namah ]
 Gangadhara Gowri Shiva
 Shivaya Namah Shiva Om
 
+## Lyrics (Devanagari)
+
+जूट जटाधर गंगाधरी
+शिवाय नमः शिव ॐ
+शिव शिव ॐ हर हर ॐ [ शिवाय नमः ]
+गंगाधर गौरी शिव
+शिवाय नमः शिव ॐ
 ## Meaning
 
 Prostrations to Shiva who has Ganges on His matted Locks of Hair on His Head and consort of Gowri.

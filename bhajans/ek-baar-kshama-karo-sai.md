@@ -30,6 +30,12 @@ Kshama Murthy Sai Baba Prema Murthy Sathya Sai [ Ek Baar ... ]
 Shirdi Ke Sai Teri Dwarakamayi
 Parthi Ke Sai Teri Yaad Mujhey Aayi [ Kshama Murthy ... ]
 
+## Lyrics (Devanagari)
+
+एक बार क्षमा करो साई मेरे बाबा श्री सत्य साई
+क्षमा मूर्ति साई बाबा प्रेम मूर्ति सत्य साई [ एक बार ... ]
+शिरडी के साई तेरी द्वारकामाई
+पर्ती के साई तेरी याद मुझे आयी [ क्षमा मूर्ति ... ]
 ## Meaning
 
 O dear Lord Sathya Sai Baba, the Merciful One, please forgive me. You are full of forgiveness and love. O Shirdi Sai, residing in Dwarakamayi, You remind me that You are none other than Sathya Sai, the dweller of Parthi.

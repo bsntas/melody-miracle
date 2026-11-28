@@ -30,6 +30,13 @@ Shyama Kanhaiya Hey Giridhari
 Vanamali Bansidhari Krishna Murari Ghana Shyam
 Meera Ke Prabhu Giridhara Shyam
 
+## Lyrics (Devanagari)
+
+श्याम घन श्याम मेघ श्याम राधे श्याम
+घन श्याम सुंदर श्याम मनोहर [ श्याम घन श्याम ... ]
+श्याम कन्हैया हे गिरिधारी
+वनमाली बंसीधारी कृष्ण मुरारी घन श्याम
+मीरा के प्रभु गिरिधर श्याम
 ## Meaning
 
 Sing the praises of Lord Krishna, who is of a beautiful dark complexion and is the beloved of Radha. He lifted the Govardhana mountain, is adorned with a garland of flowers, plays the melodious flute, and is the Lord of Meera.

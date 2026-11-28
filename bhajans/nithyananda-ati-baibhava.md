@@ -31,6 +31,13 @@ Bhajo Narayana Narayana Narayana Sai Narayana [ Nithyananda Ati ... ]
 Advaitam Sutrupthi Swaroop
 Chidananda Sathya Sai Abhiroop (2)
 
+## Lyrics (Devanagari)
+
+नित्यानंद अति बैभव रूप
+हरि हरि भजो आनंद स्वरुप
+भजो नारायण नारायण नारायण साई नारायण [ नित्यानंद अति ... ]
+अद्वैतं सुतरूपति स्वरुप
+चिदानंद सत्य साई अभिरूप (2)
 ## Meaning
 
 Chant the name of Lord Narayana who has an eternally blissful form. His form gives us supreme contentment and helps us get to the state of Advaita (non-duality - where the Lord and the devotee are one). Lord Sathya Sai is the very embodiment of supreme consciousness and bliss.

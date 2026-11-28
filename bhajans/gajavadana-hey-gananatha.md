@@ -18,6 +18,14 @@ Lambodhara Mooshika  Vahana
 Girija Sutha Sankata Harana
 Hey Siddhi Vinayaka Daata
 
+## Lyrics (Devanagari)
+
+गजवदन हे गणनाथ
+शिव नंदन विघ्न विनाश [ गजवदन हे ... ]
+करुणाकर प्रशांति निलय
+लम्बोदर मूषिक  वाहन
+गिरिजा सुत संकट हरण
+हे सिद्धि विनायक दाता
 ## Meaning
 
 Glory to the elephant-faced Lord Ganesha, the Lord of the Ganaas, the son of Lord Shiva. He is none other than Sai, the resident of Parthi, who is compassionate. The pot bellied son of Mother Girija, removes obstacles and grief, confers boons and uses a mouse as a conveyance.

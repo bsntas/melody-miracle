@@ -30,6 +30,13 @@ Radha Manohara Shyama
 Manasa Chora Nanda Kishora
 Parthi Vihara Sai Gopala Sai Gopala
 
+## Lyrics (Devanagari)
+
+कान्ह कन्हैया बंसी ाधारिय बृन्दावन घन रास रचैय
+गोकुल नंदन हे चित्त मोहन
+राधा मनोहर श्याम
+मानस चोर नंद किशोर
+पर्ती विहार साई गोपाल साई गोपाल
 ## Meaning
 
 Lord Krishna also known as Kanha and Kanhaiya performed the Raasa Leela dance in Brindavan. With the flute on His lips, He is the boy of Gokula who enchants everybody's mind, the son of Nanda and the delight of Radha. He is the one who stole butter and is none other than Lord Sai of Parthi.

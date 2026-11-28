@@ -30,6 +30,14 @@ Suramuni Vanditha Vinayaka
 Bhava Bhaya Nasha Vinayaka
 Sharanam Sharanam Vinayaka (2)
 
+## Lyrics (Devanagari)
+
+विघ्नेश्वर विनायक
+विश्वधर नमोस्तुते
+नमोस्तुते नमोस्तुते [ विश्वधर ... ]
+सुरमुनि वन्दित विनायक
+भाव भय नाश विनायक
+शरणम शरणम विनायक (2)
 ## Meaning
 
 Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Universe, who is worshipped by pious sages and the one who destroys the fear of this world.

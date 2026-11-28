@@ -34,6 +34,17 @@ Vitthala Vitthala Panduranga Vitthala
 Vitthala Vitthala Parthi Ranga Vitthala
 Vitthala Vitthala Sai Ranga Vitthala
 
+## Lyrics (Devanagari)
+
+हरी म्हण तुही गोविंद म्हण तुही गोपाळ म्हण तुही नारायण
+गोविंद गोपाळ हरी नारायण
+श्याम म्हण राध श्याम म्हण राध श्याम म्हण साई श्याम म्हण
+श्याम म्हण घनश्याम म्हण मेघ श्याम म्हण साई श्याम म्हण
+ऐश म्हण सर्वेश म्हण पार्थीसह म्हण सायीष म्हण
+गोविंद गोपाळ हरी नारायण (3)
+विठ्ठल विठ्ठल पांडुरंग विठ्ठल
+विठ्ठल विठ्ठल परतही रंग विठ्ठल
+विठ्ठल विठ्ठल साई रंग विठ्ठल
 ## Meaning
 
 O Lord Hari, You are mine and mine alone. You are Krishna, Narayana, Govinda, Gopala, Shyama. You are the Lord of the Lords, Sathya Sai of Puttaparthi. We sing Your various names in rapture.

@@ -28,6 +28,13 @@ Hrudaya Vihari Hey Giridhari
 Hey Giridhari Hey Giridhari
 Hari Hari Sri Hari Sai Murari
 
+## Lyrics (Devanagari)
+
+आओ आओ अंतर्यामी
+आदि नारायण साई नारायण [ आओ आओ ... ]
+हृदय विहारी हे गिरिधारी
+हे गिरिधारी हे गिरिधारी
+हरि हरि श्री हरि साई मुरारी
 ## Meaning
 
 Welcome Lord Sai Narayana, the indweller of our hearts, the one who lifted the Govardhan hill. You are the one who assumed the form of Hari and Murari to remove the demonic characteristics in our minds.

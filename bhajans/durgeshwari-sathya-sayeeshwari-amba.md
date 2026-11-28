@@ -27,6 +27,12 @@ Paramesha Jagadeesha Partheeshwari [ Durgeshwari ... ]
 Karunya Lavanya Kamaleshwari
 Sathya Sai Jaganmata Parameshwari
 
+## Lyrics (Devanagari)
+
+दुर्गेश्वरी सत्य साईश्वरी (अम्बा)
+परमेष जगदीश पर्तीश्वरी [ दुर्गेश्वरी ... ]
+कारुण्य लावण्य कमलेश्वरी
+सत्य साई जगन्माता परमेश्वरी
 ## Meaning
 
 O Universal Mother Durga, You are none other than Mother Sathya Sai, the Supreme Lord who resides at Parthi. You are also adored as Kamaleshwari, with elegant beauty and compassion.

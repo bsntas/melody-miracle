@@ -27,6 +27,12 @@ Aao Aao Sai Mata [ Darshana Do ... ]
 Tribhuvana Dharini Parthi Nivasini
 Prema Swaroopini Sai Mata [ Aao Aao ... ]
 
+## Lyrics (Devanagari)
+
+दर्शन दो साई माता
+आओ आओ साई माता [ दर्शन दो ... ]
+त्रिभुवन धारिणी पर्ती निवासिनी
+प्रेम स्वरूपिणी साई माता [ आओ आओ ... ]
 ## Meaning
 
 O Mother Sai, please come and bless us with the vision of Your divine form. O sustainer of the three worlds, the resident of Parthi, the embodiment of Love, come bless us all.

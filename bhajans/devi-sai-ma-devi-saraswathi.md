@@ -29,6 +29,12 @@ Durga Bhavani Ma Kaali Kapalini Ma
 Jagadodharini Ma
 Sai Daya Karo Ma (Sathya)
 
+## Lyrics (Devanagari)
+
+देवी साई माँ देवी सरस्वती माँ
+दुर्गा भवानी माँ काली कपालिनी माँ
+जगदोद्धारिणी माँ
+साई दया करो माँ (सत्य)
 ## Meaning
 
 Worship Mother Sai, Mother Saraswathi (Goddess of knowledge and wisdom), Mother Durga Bhavani (Destroyer of the cycle of birth and death) and Mother Kaali (Destroyer of demonic qualities and the One holding a skull as a symbol). O Uplifter of the entire universe, please be compassionate towards us.

@@ -18,6 +18,14 @@ Rama Rama Dasharatha Rama Hey Raja Rama
 Hey Sai Rama
 Raghukula Bhooshana Rajeeva Nayana Hey Sai Rama
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण राधा कृष्ण हे गोकुल बाल
+हे गोपी लोल
+नंद कुमार नवनीत चोर हे नंदलाल
+राम राम दशरथ राम हे राज राम
+हे साई राम
+रघुकुल भूषण राजीव नयन हे साई राम
 ## Meaning
 
 Worship Lord Krishna, the beloved of the Gopis of Gokula, the son of Nanda, and the stealer of butter (our hearts). Worship the lotus-eyed Lord Rama, the jewel of the Raghu dynasty, and the son of King Dasharatha. He is none other than Lord Sai.

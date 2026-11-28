@@ -31,6 +31,13 @@ Arunachala Shiva Om Trishoola Dhari Shivom
 Hari Narayana Om Sai Narayana Om
 Jaya Devi Bharati Vidya Dayini Annapoorna Mata Om
 
+## Lyrics (Devanagari)
+
+जय जगदीश हरे जय गोविंद हरे
+नित्यानंद ब्रह्मानंद जय गोपाल हरे
+अरुणाचल शिव ॐ त्रिशूल धरी शिवोम
+हरि नारायण ॐ साई नारायण ॐ
+जय देवी भारती विद्या दायिनी अन्नपूर्ण माता ॐ
 ## Meaning
 
 Glory to the Lord of the Universe, Govinda, Gopala who is the personification of Eternal Bliss. He is Lord Shiva who holds the Trident and has made the Mountains of Arunachala as His Abode. Lord Sai is the embodiment of Narayana, Mother Bharati who gives Knowledge and Mother Annapurna who provides food for everyone.

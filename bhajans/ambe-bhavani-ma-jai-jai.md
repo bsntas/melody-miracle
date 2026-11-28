@@ -29,6 +29,13 @@ Ambe Bhavani Teri Jyothi Jalavun
 Jyothi Jalavun Teri Arathi Utarun
 Ambe Bhavani Jai Jai (Jagadambe) Bhavani [ Raksha Karo ... ]
 
+## Lyrics (Devanagari)
+
+अम्बे भवानी माँ जय जय भवानी माँ
+रक्षा करो रक्षा करो अम्बे भवानी [ अम्बे भवानी ... ]
+अम्बे भवानी तेरी ज्योति जलावन
+ज्योति जलावन तेरी आरती उतारूँ
+अम्बे भवानी जय जय (जगदम्बे) भवानी [ रक्षा करो ... ]
 ## Meaning
 
 Victory to Mother Bhavani (Parvathi), please protect us from all miseries. We light the lamp and perform the Arathi. O Mother, illumine our hearts.

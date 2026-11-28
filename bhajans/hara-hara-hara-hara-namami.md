@@ -29,6 +29,11 @@ Hara Hara Hara Hara Namami Shankara Bhaja Mana Sai Ram
 Hara Hara Shiva Shiva Sadashiva Bhaja Mana Sai Ram
 Shiva Shiva Shiva Shiva Sadashiva Bhaja Mana Sai Ram
 
+## Lyrics (Devanagari)
+
+हर हर हर हर नमामि शंकर भज मन साई राम
+हर हर शिव शिव सदाशिव भज मन साई राम
+शिव शिव शिव शिव सदाशिव भज मन साई राम
 ## Meaning
 
 Sing (chant) the name of Lord Shiva and the name of Sai Ram.

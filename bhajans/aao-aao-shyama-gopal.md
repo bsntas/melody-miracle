@@ -27,6 +27,12 @@ Madhura Manohara Sai Gopal Aao [ Aao Aao ... ]
 Dharma Uddharana Bhaktha Parayana
 Aao Narayana Krishna Gopal (Aao)
 
+## Lyrics (Devanagari)
+
+आओ आओ श्याम गोपाल
+मधुर मनोहर साई गोपाल आओ [ आओ आओ ... ]
+धर्म उद्धरण भक्त परायण
+आओ नारायण कृष्ण गोपाल (आओ)
 ## Meaning
 
 Welcome O Shyam Gopala, the one who has a charming and a captivating form. You are the upholder of righteousness and very dear to the devotees who treads the right path. We welcome You as Narayana, Krishna and Gopala.

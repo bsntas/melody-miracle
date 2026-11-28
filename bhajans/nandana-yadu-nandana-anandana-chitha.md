@@ -28,6 +28,14 @@ Govindana Gopalana
 Radha Madhava Mohana
 Muralidhara Madhusudhana
 
+## Lyrics (Devanagari)
+
+नंदन यदु नंदन आनंदन चित्त चंदन
+वंदन गुरु वंदन सत्य साई सत्चिदानन्दन
+सुंदर मुखारविंदन
+गोविंदन गोपालन
+राधा माधव मोहन
+मुरलीधर मधुसूदन
 ## Meaning
 
 O Lord Krishna, son of the cowherd chieftain Nanda, You are the source of joy. You are the sandal fragrance of the heart. Salutations to the Guru, the Preceptor Sai, who is the embodiment of Truth, Existence and Bliss. You are the one with a beautiful lotus-like face. You are verily the Protector of cows, the cowherd boy Krishna. You are the Lord of the cowherd girl Radha and are the enchanting one. You are the one who holds the flute and the one who killed the demon Madhu.

@@ -30,6 +30,13 @@ Siddhi Vinayaka Vighneshwaram Vidya Dayaka Gowri Sutham
 Vighneshwaram Bhaja Vighneshwaram
 Sharanam Sharanam Devi Sutham
 
+## Lyrics (Devanagari)
+
+विघ्नेश्वरम भज विघ्नेश्वरम सद्गुरु नाथम गौरी सुतं
+जय शिव नंदन विघ्नेश्वरम प्रणवानंदम देवी सुतं
+सिद्धि विनायक विघ्नेश्वरम विद्या दायक गौरी सुतं
+विघ्नेश्वरम भज विघ्नेश्वरम
+शरणम शरणम देवी सुतं
 ## Meaning
 
 Sing the praises of the master of obstacles, Lord Vighneshwara (Lord Ganesha), son of Shiva and Gowri, the embodiment of "Om" (the primordial sound), one who bestows knowledge and spiritual boons. Let us surrender to the son of Devi.

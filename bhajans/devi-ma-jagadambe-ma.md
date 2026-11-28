@@ -32,6 +32,14 @@ Manjula Bhaashini Sai Ma
 Bhakthoddharini Sai Ma
 (Pra) Shanthi Dayini Sai Ma
 
+## Lyrics (Devanagari)
+
+देवी माँ जगदम्बे माँ
+चिन्मय रूपिणी साई माँ [ देवी माँ … ]
+गान मनोहारी साई माँ
+मंजुल भाषिणी साई माँ
+भक्तोद्धारिणी साई माँ
+(प्र) शांति दायिनी साई माँ
 ## Meaning
 
 Glory to the Mother of the world, Mother Sai, the embodiment of consciousness, the one who is pleased by music, whose words are nectarine and pleasing. Glory to the one who uplifts Her devotees and grants Supreme Peace.

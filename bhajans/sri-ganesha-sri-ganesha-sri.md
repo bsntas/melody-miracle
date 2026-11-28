@@ -29,6 +29,12 @@ Jai Ganesha Jai Ganesha Jai Ganesha Raksha Maam
 Sri Ganesha Paahi Maam Jai Ganesha Raksha Maam
 Jai Ganesha Jai Ganesha Jai Ganesha Raksha Maam
 
+## Lyrics (Devanagari)
+
+श्री गणेश श्री गणेश श्री गणेश पाहि माम्
+जय गणेश जय गणेश जय गणेश रक्षा माम्
+श्री गणेश पाहि माम् जय गणेश रक्षा माम्
+जय गणेश जय गणेश जय गणेश रक्षा माम्
 ## Meaning
 
 Victory to Thee, O Lord Ganesha. We pray to You to protect us.

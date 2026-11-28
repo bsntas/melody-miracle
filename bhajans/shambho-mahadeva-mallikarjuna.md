@@ -30,6 +30,13 @@ Pinaka Paani Parvathi Ramana [ Shambho Mahadeva ... ]
 Bhava Bhaya Harana Sanathana
 Parthi Pureeshwara Patitha Pavana
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव मल्लिकार्जुन
+मंगल चरण त्रिलोचन
+पिनाक पानी पार्वती रमन [ शम्भो महादेव ... ]
+भाव भय हरण सनातन
+पर्ती पुरीश्वर पतित पावन
 ## Meaning
 
 Our salutations at the sacred feet of Lord Shiva, (also known as Shambho, Mahadeva and Mallikarjuna) who wields the Bow (Pinaka), who is the consort of Parvathi, who destroys the fear of materialistic world and who is none other than Lord Sai of Parthi.

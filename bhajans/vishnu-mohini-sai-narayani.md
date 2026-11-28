@@ -27,6 +27,13 @@ Lakshmi Manorama Kanchanabharini
 Kamala Kamini Sai Narayani
 Sukha Sampada Sowbhagya Pradayini
 
+## Lyrics (Devanagari)
+
+विष्णु मोहिनी साई नारायणी
+क्षीराब्धि तनये साई नारायणी [ विष्णु मोहिनी ... ]
+लक्ष्मी मनोरम कञ्चनभारिणी
+कमल कामिनी साई नारायणी
+सुख सम्पद सौभाग्य प्रदायिनी
 ## Meaning
 
 Mother Narayani (Goddess Lakshmi) is the enchanter of Lord Vishnu, born out of the ocean of milk, having a splendorous face, one who loves the Lotus flower, who bestows comfort and prosperity for everyone.

@@ -31,6 +31,15 @@ Bolo Ram Ek Hi Naam
 Sab Mil Bolo Sai Ram
 Bolo Ram Ek Hi Naam [ Sab Mil ... ]
 
+## Lyrics (Devanagari)
+
+मंदिर मे तुम राम हो साई
+मस्जिद मे नूर मोहम्मद (अल्लाह हो अकबर)
+गुरूद्वारे मे तुम गुरु नानक
+मन मंदिर मे साई साई
+बोलो राम एक ही नाम
+सब मिल बोलो साई राम
+बोलो राम एक ही नाम [ सब मिल ... ]
 ## Meaning
 
 You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You are Guru Nanak in the Gurudwara; In the temple of my mind, You are Sai. Chant the name of Ram, let us chant together 'Sai Ram'.

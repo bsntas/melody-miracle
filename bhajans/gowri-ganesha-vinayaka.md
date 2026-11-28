@@ -30,6 +30,13 @@ Sri Ganaraya Vinayaka
 Gajavadana Jaya Ganapathi Vandana
 Mangala Murthy Gajanana (2)
 
+## Lyrics (Devanagari)
+
+गौरी गणेश विनायक (3)
+शुक्लाम्बर धर नाथ गजानन
+श्री गणराय विनायक
+गजवदन जय गणपति वंदन
+मंगल मूर्ति गजानन (2)
 ## Meaning
 
 Victory to the son of Gowri, Lord Ganesha, who is adorned with white garment and who bestows auspiciousness. Victory to Thee, O Lord of the demigods, we offers our obeisance to You.

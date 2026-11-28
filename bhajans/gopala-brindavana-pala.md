@@ -29,6 +29,12 @@ Gopi Lola Gokula Bala
 Murali Lola Munijana Pala
 Suramuni Vanditha Gopala Bala
 
+## Lyrics (Devanagari)
+
+गोपाल बृन्दावन पाल
+गोपी लोल गोकुल बाल
+मुरली लोल मुनिजन पाल
+सुरमुनि वन्दित गोपाल बाल
 ## Meaning
 
 Sing the glory of Gopala of Brindavan beloved of Gopis (cow herd women) you are little Krishna of Gokula the enchanting flute player. Worshipped by saints and gods and you are the protector of them.

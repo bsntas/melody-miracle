@@ -30,6 +30,12 @@ Radha Pyaarey Krishna Murari [ Meera Nath ... ]
 Brindavana Ke Sai Murari
 Bhakthoddhari Baba Murari
 
+## Lyrics (Devanagari)
+
+मीरा नाथ हरे गिरिधारी
+राधा प्यारे कृष्ण मुरारी [ मीरा नाथ ... ]
+बृन्दावन के साई मुरारी
+भक्तोद्धारि बाबा मुरारी
 ## Meaning
 
 O Lord Krishna, You are the Lord of Meera, You are the beloved of Radha and the one who resides in Brindavan. You are verily Sai, who liberates all devotees.

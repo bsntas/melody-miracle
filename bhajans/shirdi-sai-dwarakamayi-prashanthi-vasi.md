@@ -29,6 +29,13 @@ Allah Eshwara Sai Ram
 Parthipuri Ke Hey Bhagawan
 Daya Karo Krupa Karo Raksha Karo Hey Bhagawan [ Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+शिरडी साई द्वारकामाई प्रशांति वासी साई राम
+साई राम साई राम एक नाम सुंदर नाम [ शिरडी साई ... ]
+अल्लाह ईश्वर साई राम
+पर्तीपुरी के हे भगवान
+दया करो कृपा करो रक्षा करो हे भगवान [ साई राम ... ]
 ## Meaning
 
 Salutations to Lord Shirdi Baba, the Lord of Dwarakamayi and to the Lord of Prashanthi, Sai Ram, the name so enthralling. He is none other than Allah and Eshwar (Shiva) and the Lord of Parthi. O Lord show mercy and protect us.

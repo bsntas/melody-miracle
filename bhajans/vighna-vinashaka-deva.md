@@ -28,6 +28,14 @@ Triloka Vanditha Jaya Gana Deva
 Pranava Swaroopa Deva Deva
 Pranava Swaroopa Deva
 
+## Lyrics (Devanagari)
+
+विघ्न विनाशक देव
+सुरमुनि वन्दित देव
+त्रिभुवन पालक देव देव [ विघ्न विनाशक ]
+त्रिलोक वन्दित जय गण देव
+प्रणव स्वरूप देव देव
+प्रणव स्वरूप देव
 ## Meaning
 
 Salutations to the Lord Ganesha who destroys the obstacles in life and is worshipped by sages and pious. He rules all the three worlds and is worshipped in the three worlds. He is the personification of the primordial sound "OM".

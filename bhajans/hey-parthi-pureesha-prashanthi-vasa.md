@@ -33,6 +33,16 @@ Sadguru Sai Ram (Hey)
 Harey Ram Harey Ram Harey Ram Harey Ram
 Harey Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+हे पर्ती पुरीश प्रशांति वास सद्गुरु साई राम
+सद्गुरु साई राम (हे)
+हरे राम हरे राम हरे राम हरे राम
+हरे राम साई राम
+हे अनाथ नाथ दीन बंधू सद्गुरु साई राम
+सद्गुरु साई राम (हे)
+हरे राम हरे राम हरे राम हरे राम
+हरे राम साई राम
 ## Meaning
 
 Lord Sai Ram is our sacred Preceptor who dwells in Prashanthi Nilayam in Parthi and the refuge of forlorn. Repeat the name of Lord Rama who is none other than Lord Sai.

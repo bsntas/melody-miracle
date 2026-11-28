@@ -30,6 +30,12 @@ Raghukula Tilaka Rama Sathya Sai Sri Parandhama [ Dasharatha Nandana ... ]
 Ahalyodharaka Rama Shaapa Vimochana Rama
 Shirdi Pureesha Rama Puttaparthi Puri Parandhama
 
+## Lyrics (Devanagari)
+
+दशरथ नंदन राम दया सागर राम
+रघुकुल तिलक राम सत्य साई श्री परंधाम [ दशरथ नंदन ... ]
+अहल्योद्धारक राम शाप विमोचन राम
+शिरडी पुरीश राम पुट्टपर्ती पूरी परंधाम
 ## Meaning
 
 Glory to Thee, O Lord Rama, the darling son of King Dasharatha, You are an ocean of compassion and the Crown Jewel of the Raghu Dynasty. You are the saviour of Ahalya from the curse that had turned her into a stone. You are Lord Sathya Sai, the indweller of hearts, with Shirdi and Parthi as Your supreme abodes.

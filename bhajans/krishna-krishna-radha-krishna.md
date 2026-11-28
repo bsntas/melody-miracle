@@ -29,6 +29,12 @@ Govinda Gopala Venu Krishna
 Mana Mohana Krishna Madhusudhana Krishna
 Murari Krishna Mukunda Krishna
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण राधा कृष्ण
+गोविंद गोपाल वेणु कृष्ण
+मन मोहन कृष्ण मधुसूदन कृष्ण
+मुरारी कृष्ण मुकुंद कृष्ण
 ## Meaning
 
 Chant the name of Lord Krishna, the one with flute with His consort Radha, the Charmer who slayed the demons Madhu and Mura.

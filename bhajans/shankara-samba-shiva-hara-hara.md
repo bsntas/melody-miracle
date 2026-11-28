@@ -31,6 +31,14 @@ Chandra Kaladhara Hey Paramesha
 Kailasa Vasa Kashi Pathey
 Karuna Sagara Gowri (Parthi) Pathey
 
+## Lyrics (Devanagari)
+
+शंकर साम्ब शिव हर हर
+शंकर साम्ब शिव [ शंकर साम्ब ... ]
+गंगा जटाधर गौरी महेश
+चंद्र कलाधर हे परमेष
+कैलास वास काशी पते
+करुणा सागर गौरी (पर्ती) पते
 ## Meaning
 
 Glory to Lord Shankara (Shiva), the one who holds the mighty Ganges in His Locks, the one adorned with the crescent moon, the consort of Gowri and the Lord of Kashi (the city of Banaras where He is adored as Lord Viswanath). O Sai, the Lord of Parthi, You are verily Lord Shiva, You are the ocean of compassion and mercy. We pray and offer our salutations to You.

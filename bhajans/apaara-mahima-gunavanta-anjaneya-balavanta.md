@@ -29,6 +29,13 @@ Sri Rama Dootha Jaya Hanumantha
 Jai Jai Jai Jai Jai Hanumantha
 Jai Jai Jai Jai Hanumantha
 
+## Lyrics (Devanagari)
+
+अपार महिमा गुणवंत आंजनेय बलवंत
+श्री राम दास जय हनुमंत
+श्री राम दूत जय हनुमंत
+जय जय जय जय जय हनुमंत
+जय जय जय जय हनुमंत
 ## Meaning
 
 O Anjaneya, You are endowed with immeasurable virtuous qualities and incomparable strength. You are the divine devotee and messenger of Lord Rama. Victory to Thee, O Hanumantha.

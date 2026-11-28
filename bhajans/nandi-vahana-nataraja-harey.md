@@ -33,6 +33,16 @@ Baba Harey Sai Baba Harey
 Sai Harey Sri Sai Harey
 Baba Harey Sai Baba Harey
 
+## Lyrics (Devanagari)
+
+नंदी वाहन नटराज हरे
+इंदुशेखर शिव राज हरे [ नंदी वाहन ... ]
+बंध विमोचन जय बाबा हरे
+पर्ती पुरीश्वर शिव साई हरे
+साई हरे श्री साई हरे
+बाबा हरे साई बाबा हरे
+साई हरे श्री साई हरे
+बाबा हरे साई बाबा हरे
 ## Meaning
 
 O Lord Shiva who rides the divine bull Nandi, You are the Lord of cosmic dance. You are the one who is adorned with the crescent moon on the head. O Lord Sai Baba, the Lord of Puttaparthi, You are the very incarnation of Lord Shiva. You free us of all bondage. Glory be to Thee.

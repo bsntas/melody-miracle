@@ -30,6 +30,13 @@ Nanak Sai Prema Sai
 Yesu Sai Karuna Sagara
 Sarva Dharma Priya Sathya Sai
 
+## Lyrics (Devanagari)
+
+अल्लाह साई मौला साई
+सद्गुरु साई अंतर्यामी
+नानक साई प्रेम साई
+येसु साई करुणा सागर
+सर्व धर्म प्रिय सत्य साई
 ## Meaning
 
 O Lord Sai, You are Allah, the all pervading Divine Teacher, You are Guru Nanak and Jesus, the loving and compassionate one. You are the one fostering all faiths.

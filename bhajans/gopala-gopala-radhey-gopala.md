@@ -28,6 +28,14 @@ Hey Deena Natha Vittala
 Hey Sai Natha Vittala
 Radhey Shyam Sri Ranga Sai Gopala
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल राधे गोपाल
+राधे श्याम श्री रंग साई गोपाल
+माधव हे यादव पंढरी नाथ विट्टल
+हे दीन नाथ विट्टल
+हे साई नाथ विट्टल
+राधे श्याम श्री रंग साई गोपाल
 ## Meaning
 
 Oh Gopala, the beloved of Radha, also you are Shyama and Sai Gopala the resident of Srirangam. You are the star of Yadu dynasty and you are the Lord Vittala of Pandari, who gives refuge to meek and weak devotees. Also you are Sai Natha Vittala.

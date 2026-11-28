@@ -29,6 +29,13 @@ Dama Dama Damaru Maheshwara
 Damaruka Natha Sadashiva
 Hari Om Hari Om Sadashiva
 
+## Lyrics (Devanagari)
+
+दयामय हे महेश्वर
+कृपामय हे सदाशिव
+दम दम डमरू महेश्वर
+डमरुक नाथ सदाशिव
+हरि ॐ हरि ॐ सदाशिव
 ## Meaning
 
 Hey Maheshwara (Shiva) you are full of compassion. You are also Shiva the embodiment of auspiciousness show us your kindness who loves the sound of damaru (drum) dama, dama. . chant Hari Om.

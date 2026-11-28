@@ -29,6 +29,12 @@ Sai Madhava Sai Keshava Sri Hari Naam Bolo [ Sai Naam ... ]
 Allah Eshwar Eesa Masiha
 Buddha Mahavira Naam [ Sai Madhava ... ]
 
+## Lyrics (Devanagari)
+
+साई नाम बोलो सत्य साई नाम बोलो
+साई माधव साई केशव श्री हरि नाम बोलो [ साई नाम ... ]
+अल्लाह ईश्वर ईस मसीह
+बुद्ध महावीर नाम [ साई माधव ... ]
 ## Meaning
 
 Chant the name of our dear Lord Sathya Sai. Chant the divine names Madhava, Keshava and Hari (names of Lord Vishnu). Chant the name of Allah, Eshwar, Yesu, Buddha and Mahavir.

@@ -30,6 +30,12 @@ Vibhuti Sundara Sai Shambho
 Om Hara Hara Hara Hara Shambho
 Haalaahala Dhara Shiva Sai Shambho
 
+## Lyrics (Devanagari)
+
+गंगाधर हर शिव शम्भो
+विभूति सुंदर साई शम्भो
+ॐ हर हर हर हर शम्भो
+हालाहल धर शिव साई शम्भो
 ## Meaning
 
 This is a prayer to Lord Shiva who Has the river Ganges on His head; Who has Vibhuti all over His body; Who swallowed the deadly poison (Haalaa-hala) ; Who is also our Lord Sai.

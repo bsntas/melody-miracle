@@ -30,6 +30,12 @@ Brindavana Govinda Lala
 Radha Lola Nandalala
 Radha Madhava Nandalala (Jai)
 
+## Lyrics (Devanagari)
+
+नंदलाल यदु नंदलाल
+बृन्दावन गोविंद लाला
+राधा लोल नंदलाल
+राधा माधव नंदलाल (जय)
 ## Meaning
 
 O Lord Krishna, child of Nanda, You are the darling of the Yadava (cowherd) chieftain. You are the child of Brindavan and the protector of cows. You are the favorite of Radha, the cowherd girl. Victory to You, O Krishna.

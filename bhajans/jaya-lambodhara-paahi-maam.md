@@ -31,6 +31,14 @@ Hey Karuna Nidhey Paahi Maam
 Sri Gananatha Samraksha Maam
 Nija Bhakthi Mudam Dehi Maam
 
+## Lyrics (Devanagari)
+
+जय लम्बोदर पाहि माम्
+जगदम्बा सुत रक्षा माम् [ जय लम्बोदर ... ]
+शरणागतः रक्षा माम्
+हे करुणा निधे पाहि माम्
+श्री गणनाथ संरक्ष माम्
+निज भक्ति मुदाम देहि माम्
 ## Meaning
 
 Protect me O Lord Ganesha, the one with a big belly and the son of Universal Mother Amba. Protect me, for I have surrendered to You. O the ocean of Mercy, give me true devotion to Thee, O Lord of Shiva's forces who looks after my welfare.

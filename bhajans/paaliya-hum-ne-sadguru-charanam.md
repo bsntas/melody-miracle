@@ -28,6 +28,11 @@ Paaliya Hum Ne Sadguru Charanam
 Sadguru Charanam Bhava Bhaya Haranam [ Paaliya Hum ... ]
 Sri Sai Charanam Sab Dukha Haranam [ Sadguru Charanam ]
 
+## Lyrics (Devanagari)
+
+पालिय हम ने सद्गुरु चरणम
+सद्गुरु चरणम भाव भय हरणम् [ पालिय हम ... ]
+श्री साई चरणम सब दुख हरणम् [ सद्गुरु चरणम ]
 ## Meaning
 
 We have attained the Lotus Feet of our Sadguru Sainatha, The feet, which remove the darkness of ignorance, the fear of this worldly existence. We take refuge at Your feet, which wipe away our miseries and gives enlightenment.

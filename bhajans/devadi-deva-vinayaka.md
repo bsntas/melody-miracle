@@ -30,6 +30,13 @@ Mangala Charana Paahi Gajanana
 Hey Shubha Dayaka Vighna Vinashaka
 Sri Charanam Bhava Dukha Haranam (2)
 
+## Lyrics (Devanagari)
+
+देवादि देव विनायक
+प्रणव स्वरूप सुरमुनि वन्दित [ देवादि देव ... ]
+मंगल चरण पाहि गजानन
+हे शुभ दायक विघ्न विनाशक
+श्री चरणम भाव दुख हरणम् (2)
 ## Meaning
 
 God of Gods Lord Ganesha, the elephant-faced one, You are the embodiment of Pranava, the primordial sound, You are the one who is worshipped by Gods and saints. We surrender at Your auspicious Feet, protect us, O Lord. We pray to You to bestow goodness and frees us from the miseries of the world.

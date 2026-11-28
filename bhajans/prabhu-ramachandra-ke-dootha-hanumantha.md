@@ -28,6 +28,12 @@ Hanumantha Hanumantha Hanumantha Anjaneya
 Hey Pavan Putra Hanumantha Balabheema Anjaneya
 Balabheema Balabheema Balabheema Anjaneya
 
+## Lyrics (Devanagari)
+
+प्रभु रामचंद्र के दूत हनुमंत आंजनेय
+हनुमंत हनुमंत हनुमंत आंजनेय
+हे पवन पुत्र हनुमंत बलभीम आंजनेय
+बलभीम बलभीम बलभीम आंजनेय
 ## Meaning
 
 Lord Hanumantha Oh! Anjaneya, Son of Anjana Devi and Pavana (Wind God); The messenger of Lord Ramachandra and one of Mighty Strength.

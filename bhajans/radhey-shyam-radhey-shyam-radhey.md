@@ -28,6 +28,10 @@ S R2 G1 P D2 SS D2 P G1 R2 SIn the Key of C:C D E♭ G A C C A G E♭ D C
 Radhey Shyam Radhey Shyam Radhey Shyam Radhey Shyam (2)
 Sai Ram Sai Ram Sai Ram Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+राधे श्याम राधे श्याम राधे श्याम राधे श्याम (2)
+साई राम साई राम साई राम साई राम (2)
 ## Meaning
 
 Chant the name of Radhey Shyam, the dark hued Lord Krishna, beloved of Radha.

@@ -29,6 +29,12 @@ Gowri Vara Tanaya Gunaalaya [ Gajavadana ... ]
 Vidya Dayaka Buddhi Pradayaka
 Siddhi Vinayaka Hey Shubha Dayaka
 
+## Lyrics (Devanagari)
+
+गजवदन गणनाथ नाथ
+गौरी वर तनय गुणालय [ गजवदन ... ]
+विद्या दायक बुद्धि प्रदायक
+सिद्धि विनायक हे शुभ दायक
 ## Meaning
 
 Glory to the elephant-faced Lord Ganesha, the Lord of the demigods and the beloved son of Mother Gowri. O Lord, Thou art extremely merciful. You bestow Knowledge and Wisdom. You grant auspiciousness and gifts.

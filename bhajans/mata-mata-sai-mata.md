@@ -29,6 +29,12 @@ Jagatha Mata Sai Vishwa Mata [ Mata Mata ... ]
 Durga Bhavani Kaali Kapalini
 Shanthi Dayini Sai Mata
 
+## Lyrics (Devanagari)
+
+माता माता साई माता
+जागत माता साई विश्व माता [ माता माता ... ]
+दुर्गा भवानी काली कपालिनी
+शांति दायिनी साई माता
 ## Meaning
 
 Mother Sai is the mother of the Universe. She is known by names like Durga, Bhavani, and Kali. She is the bestower of peace.

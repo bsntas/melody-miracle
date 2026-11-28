@@ -17,6 +17,13 @@ Trishoola Dhari Trinetra Dhari
 Hey Jaga Vanditha Bhuvaneshwara
 Shiva Shakthi Roopa Sayeeshwara
 
+## Lyrics (Devanagari)
+
+हे गिरिजा पति भवानी शंकर
+शम्भो महादेव शंकर
+त्रिशूल धरी त्रिनेत्र धरी
+हे जग वन्दित भुवनेश्वर
+शिव शक्ति रूप साईश्वर
 ## Meaning
 
 Glory to Lord Shiva, the consort of Mother Parvathi (Girija), who has three eyes and wields a trident. He is worshipped by the whole universe as Lord Sai who is the personification of Lord Shiva and Goddess Shakti (Parvathi).

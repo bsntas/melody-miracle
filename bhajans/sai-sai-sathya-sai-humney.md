@@ -27,6 +27,13 @@ Dukhiyon Ke Tum Dil Ka Pyaara
 Garibon Ke Tum Aankhon Ke Taara
 Merey Liye Tum Ek Sahara
 
+## Lyrics (Devanagari)
+
+साई साई सत्य साई हमने पुकारा
+तुम बिना नहीं मुझे कोई सहारा [ साई साई ... ]
+दुखियों के तुम दिल का प्यारा
+गरीबों के तुम आँखों के तार
+मेरे लिए तुम एक सहारा
 ## Meaning
 
 Oh Lord Sai, I called you Sathya Sai, You are the support for the needy, downtrodden and helpless and you are my only support Sai.

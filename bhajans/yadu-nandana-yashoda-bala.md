@@ -29,6 +29,12 @@ Madhava Keshava [ Yadu Nandana ... ]
 Mathura Natha Mama Sai Natha
 Mandara Giridhara Madhusudhana Hey
 
+## Lyrics (Devanagari)
+
+यदु नंदन यशोदा बाल
+माधव केशव [ यदु नंदन ... ]
+मथुरा नाथ मम साई नाथ
+मंदार गिरिधर मधुसूदन हे
 ## Meaning
 
 Glory be to You, Oh Lord Krishna, the son of Yadu dynasty, the son of Yashoda, You are the Lord Madhava and Keshava, the one who held aloft the hillock Mandara, You are the destroyer of the demon Madhu.

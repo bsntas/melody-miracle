@@ -28,6 +28,12 @@ Ayodhya Pathi Sri Rama Raghuvara
 Mathura Pathey Sri Krishna Natavara
 Parthi Pathey Sai Ram Shankara
 
+## Lyrics (Devanagari)
+
+कैलास पते भगवान शंकर
+अयोध्या पति श्री राम रघुवर
+मथुरा पते श्री कृष्ण नटवर
+पर्ती पते साई राम शंकर
 ## Meaning
 
 Shankara is the Lord of Kailasa. Sri Rama belongs to Raghu lineage and is the Lord of Ayodhya. Krishna the supreme actor is the Lord of Mathura and Sai Shankara is the Lord of Parthi.

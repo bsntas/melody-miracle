@@ -29,6 +29,12 @@ Maakhan Chora Yashoda Ke Bala
 Brindavan Ke Gokula Bala
 Daya Karo Hey Sai Nandalala [ Maakhan Chora ... ]
 
+## Lyrics (Devanagari)
+
+हे नंदलाल हे व्रज बाल
+माखन चोर यशोदा के बाल
+बृन्दावन के गोकुल बाल
+दया करो हे साई नंदलाल [ माखन चोर ... ]
 ## Meaning
 
 O Lord Krishna, son of Nanda and of Yashoda, You are the one who stole butter from the houses of Gopis and who moved about the gardens of Brindavan. Please have mercy on us , O Lord Sai, You are verily Lord Krishna.

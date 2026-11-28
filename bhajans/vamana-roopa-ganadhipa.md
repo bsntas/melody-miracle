@@ -31,6 +31,14 @@ Maya Vinashaka Mooshika Vahana
 Vidya Buddhi Siddhi Pradayaka
 Pranavakaara Hey Shiva Nandana
 
+## Lyrics (Devanagari)
+
+वामन रूप गणाधिप
+पार्वती नंदन पाहि गजानन [ वामन रूप ... ]
+एक दंत गुणवंत विनायक
+माया विनाशक मूषिक वाहन
+विद्या बुद्धि सिद्धि प्रदायक
+प्रणवाकार हे शिव नंदन
 ## Meaning
 
 Sing the glory of Lord Ganesha, the short-statured Lord of the Ganaas (Lord Shiva's army). Protect us, O elephant-faced son of Mother Parvathi. You are the single tusked one, the epitome of good qualities, the destroyer of Maya (illusion) and the one who rides the mouse Mooshika. You are the bestower of superior knowledge, intelligence and powers. O son of Lord Shiva, You are verily the form of Om (Pranava).

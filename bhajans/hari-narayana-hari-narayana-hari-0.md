@@ -31,6 +31,14 @@ Gopalana Gopi Gopalana Gopi Gopalana Bhajorey
 Narayana Hari Narayana Hari Narayana Bhajorey
 Hari Narayana Bhajorey (4)
 
+## Lyrics (Devanagari)
+
+हरि नारायण हरि नारायण हरि नारायण भजो रे (2)
+श्याम सुंदर मदन गोपाल
+सत्चिदानंद साई गोपाल
+गोपालन गोपी गोपालन गोपी गोपालन भजो रे
+नारायण हरि नारायण हरि नारायण भजो रे
+हरि नारायण भजो रे (4)
 ## Meaning
 
 O Mind, sing the Glory of Lord Narayana also known as Hari, who has descended on Earth as the dark-complexioned and enchanting Gopala (Krishna). He is the very embodiment of Truth, Awareness and Bliss and the one who protects the cows and the Gopis.

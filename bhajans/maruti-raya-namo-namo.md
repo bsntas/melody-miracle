@@ -31,6 +31,15 @@ Raghava Sundara Namo Namo
 Balabheema Balabheema Balabheema Namo Namo
 Sai Rama Sai Rama Sai Rama Namo Namo
 
+## Lyrics (Devanagari)
+
+मारुती राया नमो नमो
+वायु कुमार नमो नमो
+बलभीम बलभीम बलभीम नमो नमो
+रावण मर्दन नमो नमो
+राघव सुंदर नमो नमो
+बलभीम बलभीम बलभीम नमो नमो
+साई राम साई राम साई राम नमो नमो
 ## Meaning
 
 Salutations to Hanuman who is also known as Maruti Raya (King of the monkey clan), and is the mighty son of Vayu (God of wind). Victory to the valorous one who adores Lord Rama, and assisted the Lord in the annihilation of Ravana. Salutations to the most beautiful Lord Sai Rama.

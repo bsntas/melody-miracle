@@ -31,6 +31,15 @@ Sadashiva Ranjani Ma
 Sada Bhava Bhanjani Ma
 Jaya Ma Jaya Ma [ Sunaada Vinodini ... ]
 
+## Lyrics (Devanagari)
+
+जय माँ जय माँ जय माँ
+सुनाद विनोदिनी माँ [ जय माँ ... ]
+सत्य साई सरस्वती माँ
+सुनाद विनोदिनी माँ [ जय माँ ... ]
+सदाशिव रंजनी माँ
+सदा भाव भंजनी माँ
+जय माँ जय माँ [ सुनाद विनोदिनी ... ]
 ## Meaning
 
 O Mother Sathya Sai, You are verily Mother Saraswathi who rejoices in soulful music set to proper tune. You are ever a source of delight to Lord Shiva and the destroyer of the cycle of births.

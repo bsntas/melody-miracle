@@ -30,6 +30,12 @@ Shyama Manohara Hey Nandalala [ Murali Manohara ... ]
 Nanda Mukunda Goparipala
 Jaya Jaya Govinda Gopala Bala
 
+## Lyrics (Devanagari)
+
+मुरली मनोहर नटवर लाला
+श्याम मनोहर हे नंदलाल [ मुरली मनोहर ... ]
+नंद मुकुंद गोपरिपाल
+जय जय गोविंद गोपाल बाल
 ## Meaning
 
 Victory to the enchanting Flutist, Lord Krishna, the dark-hued son of Nanda and the protector of the cowherd.

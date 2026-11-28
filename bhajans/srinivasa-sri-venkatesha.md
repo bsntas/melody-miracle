@@ -30,6 +30,13 @@ Parama Dayala Tirumalai Vasa
 Padma Lakshmi Vallabha Esha
 Pundarikaaksha Paapa Vinasha
 
+## Lyrics (Devanagari)
+
+श्रीनिवास श्री वेंकटेश
+बालाजी गोविंद साईश [ श्रीनिवास श्री ... ]
+परम दयाल तिरुमलै वास
+पद्म लक्ष्मी वल्लभ ईश
+पुण्डरीकाक्ष पाप विनाश
 ## Meaning
 
 Chant the names of Lord Srinivasa of Tirupati also hailed as Venkatesha, Balaji, Govinda. O Lord, You are none other than Lord Sai. You are the compassionate Lord residing on the hills of Tirumala accompanied by Goddess Lakshmi. You are the lotus-eyed one who destroys our sins.

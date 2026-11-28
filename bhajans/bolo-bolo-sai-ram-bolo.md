@@ -29,6 +29,12 @@ Bolo Sai Ram Ji Ki Jai
 Bolo Bolo Shirdi Sai Bolo Bolo Parthi Sai Bolo Sathya Sai Ki Jai
 Bolo Sathya Sai Ki Jai [ Bolo Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+बोलो बोलो साई राम बोलो बोलो साई राम बोलो साई राम जी की जय
+बोलो साई राम जी की जय
+बोलो बोलो शिरडी साई बोलो बोलो पर्ती साई बोलो सत्य साई की जय
+बोलो सत्य साई की जय [ बोलो साई राम ... ]
 ## Meaning
 
 Let us all join in proclaiming the glory of our beloved Lord, Sai Ram. He resides in Shirdi and Puttaparthi. All praises to You, our dear Lord.

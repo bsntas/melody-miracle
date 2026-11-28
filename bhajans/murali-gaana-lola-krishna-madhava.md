@@ -28,6 +28,13 @@ Mathuradhipathey Radha Lola
 Madhura Madhura Hey Yadu Nandalala
 Hey Nandalala Yadu Nandalala (3)
 
+## Lyrics (Devanagari)
+
+मुरली गान लोल कृष्ण माधव
+वेणु गान लोल कृष्ण केशव
+मथुराधिपते राधा लोल
+मधुर मधुर हे यदु नंदलाल
+हे नंदलाल यदु नंदलाल (3)
 ## Meaning
 
 Glory to Lord Krishna, the player of soulful music on the flute who is also glorified as Keshava. Glory to the Lord of Mathura and the beloved of Radha. Glory to the sweet son of Nanda of Yadava dynasty.

@@ -27,6 +27,13 @@ Janam Maran Bhaya Haari Gopala
 Meera Prabhu Giridhari Gopala
 Parthi Vihari Sai Gopala
 
+## Lyrics (Devanagari)
+
+जय गोवर्धन धरी गोपाल
+राधा हृदय विहारी गोपाल [ जय गोवर्धन ... ]
+जनम मरण भय हारी गोपाल
+मीरा प्रभु गिरिधारी गोपाल
+पर्ती विहारी साई गोपाल
 ## Meaning
 
 Victory to Lord Gopala (Krishna) who lifted the Govardhana Hill to protect His devotees. Victory to the Lord who resides in Radha's heart. Victory to the one who destroys the fear of birth and death, who is the Lord of Meera and who is verily Lord Sai residing at Puttaparthi.

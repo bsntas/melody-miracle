@@ -29,6 +29,13 @@ Sada Rama Naama Japata Hanuman Ki Jai
 Rama Rama Rama Rama Rama Rama Rama Ram [ Sada Rama ... ]
 Sita Shoka Nasha Kaarana Hanuman Ki Jai
 
+## Lyrics (Devanagari)
+
+वीर धीर शूर हनुमान की जय
+पावन पुत्र आंजनेय हनुमान की जय [ वीर धीर ... ]
+सदा राम नाम जपत हनुमान की जय
+राम राम राम राम राम राम राम राम [ सदा राम ... ]
+सीता शोक नाश कारण हनुमान की जय
 ## Meaning
 
 Victory to Lord Hanuman, the one of valor, courage, strength, son of Pavan (the wind god) and Anjana Devi. Victory to the one who chants Lord Rama's name incessantly and who is responsible for the removal of Mother Sita's sorrow.

@@ -29,6 +29,12 @@ Mana Mohana Hey Madhusudhana
 Janardhana Radha Jeevana
 Gopalana Gopi Ranjana
 
+## Lyrics (Devanagari)
+
+हे माधव यदु नंदन
+मन मोहन हे मधुसूदन
+जनार्धन राधा जीवन
+गोपालन गोपी रंजन
 ## Meaning
 
 Glory to Lord Krishna, the beloved son of the Yadhava clan, the one who vanquished the demon Madhu. He is the one who enchants the mind of His devotees, the one who is the very life of Radha. He is the protector of the cows and is the source of delight to the Gopis.

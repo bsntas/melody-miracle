@@ -27,6 +27,11 @@ Govinda Krishna Vittaley Venu Gopala Krishna Vittaley
 Ranga Ranga Vittaley Sri Panduranga Vittaley
 Govinda Krishna Vittaley Venu Gopala Krishna Vittaley [ Ranga Ranga ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद कृष्ण विट्ठले वेणु गोपाल कृष्ण विट्ठले
+रंग रंग विट्ठले श्री पांडुरंग विट्ठले
+गोविंद कृष्ण विट्ठले वेणु गोपाल कृष्ण विट्ठले [ रंग रंग ... ]
 ## Meaning
 
 Sing the Glory of Govinda, Krishna, Vittala. Sing the Glory of Venugopala, the one who plays the flute. O Krishna, You are Panduranga who is the Lord of Pandari.

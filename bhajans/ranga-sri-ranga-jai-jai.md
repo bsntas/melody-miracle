@@ -29,6 +29,14 @@ Natavara Naagara Murali Manohara
 Parthi Pureeshwara Sri Sai Ranga
 Jai Jai Panduranga (3)
 
+## Lyrics (Devanagari)
+
+रंग श्री रंग जय जय पांडुरंग
+विट्टल जय विट्टल जय विट्टल श्री रंग [ रंग श्री ... ]
+राधे गोविंद गिरिधर गोपाल
+नटवर नागर मुरली मनोहर
+पर्ती पुरीश्वर श्री साई रंग
+जय जय पांडुरंग (3)
 ## Meaning
 
 Victory to Lord Panduranga Vittal, the Lord of Pandharpur. He is Lord Krishna of Radha. He is Giridhar, the one who lifted the mountain. He who revels in mischief and is the stealer of hearts is none other than the Lord of Parthi, Sai Ranga.

@@ -30,6 +30,14 @@ Yuga Avatar Bhagawan
 Parthi Pureeshwara Prashanthi Nilaya
 Dukha Bhanjana Bhagawan [ Sai Nath... ]
 
+## Lyrics (Devanagari)
+
+भुवन प्रदीप त्रिभुवन मोहन
+साई नाथ भगवान (2)
+भक्त जनोंके तुम हो दाता
+युग अवतार भगवान
+पर्ती पुरीश्वर प्रशांति निलय
+दुख भंजन भगवान [ साई नाथ... ]
 ## Meaning
 
 O Lord Sai who resides at Prashanthi Nilayam in Puttaparthi, the one who illuminates the entire universe, the protector of the three worlds, You have incarnated in this Kali Age to eradicate the sorrows of the devotees and bestow Your Grace.

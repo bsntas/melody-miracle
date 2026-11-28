@@ -29,6 +29,12 @@ Jai Ganesh Jai Ganesh Jai Ganesha Raksha Maam
 Lambodhara Gowri Sutha Jai Ganesha Paahi Maam
 Mangala Kara Sankata Hara Jai Ganesha Raksha Maam [ Jai Ganesh Jai Ganesh ...]
 
+## Lyrics (Devanagari)
+
+जय गणेश पाहि माम् श्री गणेश रक्षा माम्
+जय गणेश जय गणेश जय गणेश रक्षा माम्
+लम्बोदर गौरी सुत जय गणेश पाहि माम्
+मंगल कर संकट हर जय गणेश रक्षा माम् [ जय गणेश जय गणेश ...]
 ## Meaning
 
 Save me Lord Ganesh, the one with a big belly and the son of Mother Gowri. Protect me O Lord Ganesh, for You destroy the plighted condition of Your devotees and confer prosperity and auspiciousness.

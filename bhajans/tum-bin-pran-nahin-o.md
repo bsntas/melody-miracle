@@ -30,6 +30,14 @@ Nanak Yesu Mahavira Shiva Shankara Premavatara Sai Ram
 Tum Ho Merey Pran O Sai Merey
 Tum Ho Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+तुम बिन प्राण नहीं ओ साई मेरे
+सब भक्तों का तुम हो सहारा
+रहीम कहो रघु राम कहो [ तुम बिन ... ]
+नानक येसु महावीर शिव शंकर प्रेमावतार साई राम
+तुम हो मेरे प्राण ओ साई मेरे
+तुम हो साई भगवान
 ## Meaning
 
 O compassionate Lord Sai, You are none other than Lord Shankara(Shiva), Guru Nanak, Yesu and Mahavira. Lord Sai, we adore You as the very personification of Love, the basis of all faiths. Chant the names of Ram, Rahim, Nanak, Yesu, Mahavir. O Sai, there is no life without You.

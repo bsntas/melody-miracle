@@ -27,6 +27,13 @@ Vijaya Sarathi Krishna Venu Vilola Krishna
 Geeta Bodhaka Krishna Parthasarathey Krishna
 Sharanam Sharanam Sri Krishna Raksha Raksha Sai Krishna
 
+## Lyrics (Devanagari)
+
+मधुर मधुर मुरलीधर माधव मधुसूदन श्री कृष्ण
+नील बाल श्री कृष्ण वनमाली अभरन कृष्ण
+विजय सारथी कृष्ण वेणु विलोल कृष्ण
+गीता बोधक कृष्ण पार्थसारथी कृष्ण
+शरणम शरणम श्री कृष्ण रक्षा रक्षा साई कृष्ण
 ## Meaning
 
 We surrender to You Sri Krishna, the one who slayed the demon Madhu, the one who is sweetness personified and a delightful Flutist. Lord Krishna, who has adorned a flower garland, is of blue complexion. He is the Successful charioteer of Partha (Arjuna) and the One who has taught Geeta (Bhagawad Geeta). Protect us O Sai Krishna.

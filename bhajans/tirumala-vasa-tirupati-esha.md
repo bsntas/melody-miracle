@@ -27,6 +27,13 @@ Pushkarini Thata Vasa Srinivasa
 Punya Murthy Sathya Sai Govinda
 Govinda Govinda Tirupati Vasa (Parthi Nivasa) Govinda
 
+## Lyrics (Devanagari)
+
+तिरुमल वास तिरुपति ईश
+देवादि देव गोविंद
+पुष्करिणी तत वास श्रीनिवास
+पुण्य मूर्ति सत्य साई गोविंद
+गोविंद गोविंद तिरुपति वास (पर्ती निवास) गोविंद
 ## Meaning
 
 Salutations to you Oh Lord Govinda, Lord of Virtues, who has Tirumala Hills at Tirupati as your abode on the banks of sacred Pushkarini.

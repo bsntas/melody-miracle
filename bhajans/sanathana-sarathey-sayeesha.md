@@ -31,6 +31,15 @@ Sarva Janashraya Sayeesha
 Sadguru Deva Satchidananda
 Sashtanga Sharanam Mama Guru (Sai) Deva [ Ram Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+सनातन सारथी साईश
+सर्वोत्तम गुण निधे परमेष
+राम साई राम साई राम राम
+सुरमुनि वन्दित साधु जन पोषित
+सर्व जनाश्रय साईश
+सद्गुरु देव सत्चिदानंद
+साष्टांग शरणम मम गुरु (साई) देव [ राम साई राम ... ]
 ## Meaning
 
 Salutations at Your divine lotus feet Oh Lord Sai, You are the upholder of the "Eternal Laws" (Sanathana Dharma), the one who is the embodiment of all virtues, the one who is worshipped by sages and noble ones and the one whom the entire humanity worships.

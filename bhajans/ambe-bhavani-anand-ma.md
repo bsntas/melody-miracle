@@ -16,6 +16,12 @@ Adi Parashakthi Sai Ma [ Ambe Bhavani ... ]
 Abhaya Pradayini Parthi Ma
 Atmanandamayi Sai Ma
 
+## Lyrics (Devanagari)
+
+अम्बे भवानी आनंद माँ
+आदि पराशक्ति साई माँ [ अम्बे भवानी ... ]
+अभय प्रदायिनी पर्ती माँ
+आत्मानंदमयी साई माँ
 ## Meaning
 
 Mother Sai, the primal energy is our refuge. She is eternal bliss and the indeweller.

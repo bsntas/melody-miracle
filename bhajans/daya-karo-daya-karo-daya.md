@@ -28,6 +28,13 @@ Hey Ma Hey Ma
 Daya Karo Krupa Karo Sathya Sai Ma
 Sathya Sai Ma Sathya Sai Ma
 
+## Lyrics (Devanagari)
+
+दया करो दया करो दया करो माँ
+रक्षा करो रक्षा करो सत्य साई माँ
+हे माँ हे माँ
+दया करो कृपा करो सत्य साई माँ
+सत्य साई माँ सत्य साई माँ
 ## Meaning
 
 O Universal Mother Sathya Sai, show us Your mercy and kindness.

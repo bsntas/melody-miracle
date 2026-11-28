@@ -30,6 +30,13 @@ Karthikeya Karuna Sagara
 Deena Sharanya Vadivela
 Sri Sai Natha Vadivela
 
+## Lyrics (Tamil)
+
+கந்தா குமார வடிவேலா
+கௌரி புற்றை வடிவேலா [ கந்தா குமார ... ]
+கார்த்திகேய கருணை சாகர
+தீன சரண்யா வடிவேலா
+ஸ்ரீ சாய் நாத வடிவேலா
 ## Meaning
 
 Chant the names Kanda, Kumara and Karthikeya which are the names of Lord Subrahmanya, the son of Shiva and Gowri. He is an Ocean of Compassion and friend of the forlorn who is verily Lord Sai.

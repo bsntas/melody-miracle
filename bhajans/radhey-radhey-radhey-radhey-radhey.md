@@ -38,6 +38,21 @@ Brindavana Chandha [ Anatha Natha ... ]
 Pundarikaaksha Purana Purusha Radhey Govinda
 Brindavana Chandha [ Anatha Natha ... ]
 
+## Lyrics (Devanagari)
+
+राधे राधे राधे राधे राधे गोविंद
+बृन्दावन चंदा
+अनाथ नाथ दीन बन्धो राधे गोविंद
+नंद कुमार नवनीत चोर राधे गोविंद
+बृन्दावन चंदा [ अनाथ नाथ ... ]
+भक्त वत्सल भागवत प्रिय राधे गोविंद
+बृन्दावन चंदा [ अनाथ नाथ ... ]
+वेणु विलोल विजय गोपाल राधे गोविंद
+बृन्दावन चंदा [ अनाथ नाथ ... ]
+पंढरी नाथ पांडुरंग राधे गोविंद
+बृन्दावन चंदा [ अनाथ नाथ ... ]
+पुण्डरीकाक्ष पुराण पुरुष राधे गोविंद
+बृन्दावन चंदा [ अनाथ नाथ ... ]
 ## Meaning
 
 Chant continuously the name of Krishna - 'Radhey Govinda' signifying Radha (the individual soul) and Govinda (signifying the Universal soul), the beautiful shining star of Brindavana, who is the refuge of the forlorn. He is the son of Nanda. He is the one who stole butter (steals devotees' hearts), who is dear to His devotees and who takes care of them. He is the victorious one who likes to play scintillating music on His Flute. He is Panduranga, the Lord of Pandharpur. He is the one who waited at the doorstep of devotee Pundarika to grant him liberation. He is the ancient and the Supreme One.

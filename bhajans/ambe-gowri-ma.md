@@ -29,6 +29,13 @@ Mahalakshmi Mata Meri Ambe Gowri Ma
 Daya Nidhey Dukha Harnevali Ambe Gowri Ma
 Bholi Bhaali Mata Meri Ambe Gowri Ma [ Ambe Jagadambe ... ]
 
+## Lyrics (Devanagari)
+
+अम्बे गौरी माँ जगदम्बे गौरी माँ
+अम्बे जगदम्बे जय अम्बे गौरी माँ
+महालक्ष्मी माता मेरी अम्बे गौरी माँ
+दया निधे दुख हरनेवाली अम्बे गौरी माँ
+भोली भाली माता मेरी अम्बे गौरी माँ [ अम्बे जगदम्बे ... ]
 ## Meaning
 
 Victory to Mother of the Universe. You are Mother Lakshmi, the compassionate one and the remover of worldly miseries and who is innocence personified.

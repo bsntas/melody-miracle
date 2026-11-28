@@ -29,6 +29,13 @@ Sri Ranga Ranga Hrudayanta Ranga
 Bhaktha Vatsala Sai Ranga
 Govinda Govinda (4)
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद गोकुल बृंद
+गोविंद गोविंद सत्चिदानंद [ गोविंद गोविंद ... ]
+श्री रंग रंग हृदयंत रंग
+भक्त वत्सल साई रंग
+गोविंद गोविंद (4)
 ## Meaning
 
 Glory to Lord Govinda (Krishna) of Brindavan and Gokula, who is the existence, awareness and bliss. He is also the Lord residing in Srirangam who resides in our hearts and who showers His Love on His devotees.

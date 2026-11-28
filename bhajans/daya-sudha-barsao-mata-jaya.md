@@ -32,6 +32,14 @@ Jaya Jaya Jaya Ambe (2)
 
 Jaya Jaya Jaya Ambe (3)
 
+## Lyrics (Devanagari)
+
+दया सुधा बरसाओ माता जय जय जय अम्बे
+प्रेम सुधा बरसाओ माता जय जय जय अम्बे
+देवी निरंजनी साई भवानी
+जय जय जय अम्बे (2)
+
+जय जय जय अम्बे (3)
 ## Meaning
 
 Victory to Mother Ambe! Oh Ocean of mercy and love! Shower Your grace. Oh Purest One! (Mother Sai). You are the destroyer of the cycle of birth and death.

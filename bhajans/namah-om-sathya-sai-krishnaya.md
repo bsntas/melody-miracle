@@ -27,6 +27,13 @@ Madhavaya Keshavaya Yadavaya Namah Om
 Radha Ramana Madhusudhana Mohanaya Namah Om
 Bansidhara Muralidhara Giridharaya Namah Om
 
+## Lyrics (Devanagari)
+
+नमः ॐ सत्य साई कृष्णाय नमः ॐ
+गोपी जन वल्लभाय गोविन्दाय नमः ॐ
+मढ़वाय केशवाय यादवए नमः ॐ
+राधा रमन मधुसूदन मोहनाय नमः ॐ
+बंसीधर मुरलीधर गिरिधराय नमः ॐ
 ## Meaning
 
 Salutations to Lord Sathya Sai who is verily Krishna, the beloved of the cowherd girls (Gopikas). Salutations to You, the sweet one, the descendant of the Yadu clan and the slayer of the demon Kesha! You are the Lord of Radha and the slayer of the demon Madhu. You are the one who lifted the Govardhana mountain, we worship You, O divine Flutist.

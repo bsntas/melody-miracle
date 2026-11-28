@@ -32,6 +32,14 @@ Dukh Bhanjana Mera Saath Na Chodo
 Dwar Khada Hoon Mein Dukhiyara
 Sun Ley Meri Pukar O Sai Baba Sun Ley Meri Pukar
 
+## Lyrics (Devanagari)
+
+तेरे सिव प्रभु कोई नहीं है तुझको मेरा प्रणाम
+तुझको मेरा प्रणाम ओ साई बाबा तुझको मेरा प्रणाम
+मुरली मनोहर आशा न तोड़ो
+दुख भंजन मेरा साथ न छोड़ो
+द्वार खड़ हूँ में दुखियार
+सुन ले मेरी पुकार ओ साई बाबा सुन ले मेरी पुकार
 ## Meaning
 
 O Lord Sai, I have none other than You, please accept my salutations. O beautiful Lord Krishna, do not disappoint me. O the destroyer of sorrows, do not leave me. I am standing at Your door with sorrowful mind. Please listen to my cries, O Lord Sai Baba.

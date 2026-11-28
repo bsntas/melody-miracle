@@ -32,6 +32,15 @@ Brahma Vishnu Deva Sathya Sai Deva [ Panduranga Hari ... ]
 Panduranga Hari Jai Jai Panduranga Hari Hari (4)
 Panduranga Hari Hari (2)
 
+## Lyrics (Devanagari)
+
+राम कृष्ण हरि हरि मुकुंद मुरारी
+पांडुरंग हरि जय जय पांडुरंग हरि हरि
+देव देव देव महादेव देव
+आदि देव देव ब्रह्म विष्णु देव
+ब्रह्म विष्णु देव सत्य साई देव [ पांडुरंग हरि ... ]
+पांडुरंग हरि जय जय पांडुरंग हरि हरि (4)
+पांडुरंग हरि हरि (2)
 ## Meaning
 
 Chant the names of Lord Rama, Krishna, Hari, Mukunda, the one who liberates and Murari, the one who slayed the demon, Mura. He is Lord Panduranga, the Lord of Lords. He is the great God, Mahadeva (Shiva), He is the primordial Lord, the trinity of Brahma, Vishnu and Shiva. He has taken form as Lord Sathya Sai. Victory to Lord Panduranga.

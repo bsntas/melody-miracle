@@ -29,6 +29,12 @@ Nanda Ke Lal Bhajo (Radhey) (2)
 Giridhara Gopala Mathura Natha
 Kamala Nayana Hey Kaivalya Dhama [ Nanda Ke ... ]
 
+## Lyrics (Devanagari)
+
+भजो घन श्याम भजो मुरली गोपाल भजो
+नंद के लाल भजो (राधे) (2)
+गिरिधर गोपाल मथुरा नाथ
+कमल नयन हे कैवल्य धाम [ नंद के ... ]
 ## Meaning
 
 Worship the dark-hued Lord Krishna, the enchanting Divine Flute Player, the son of Nanda. Worship the lotus-eyed Lord who lifted the mountain and who is the Lord of Mathura.

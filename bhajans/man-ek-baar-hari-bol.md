@@ -30,6 +30,13 @@ Hari Pitha Hari Mata
 Hari Guru Gnana Daata
 Chidananda Roopa Hari Patitha Pavana Man Ek Baar Hari Bol
 
+## Lyrics (Devanagari)
+
+मन एक बार हरि बोल
+हरि हरि बोल हरि बोल [ मन एक बार ... ]
+हरि पिता हरि माता
+हरि गुरु ज्ञान दाता
+चिदानंद रूप हरि पतित पावन मन एक बार हरि बोल
 ## Meaning
 
 O Mind, chant the name of Lord Hari at least once. He is the Mother, Father, Preceptor and the one who bestows wisdom and who is the very embodiment of Awareness and Bliss and who is the redeemer of the downtrodden.

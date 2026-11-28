@@ -28,6 +28,11 @@ Shambho Mahadeva Shiva Shambho Mahadeva
 Hara Haraya Bhava Bhavaya Shiva Shivaya Namah Om
 Om Namah Shivaya Om Om Namah Shivaya Om
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव शिव शम्भो महादेव
+हर हराय भाव भवाय शिव शिवाय नमः ॐ
+ॐ नमः शिवाय ॐ ॐ नमः शिवाय ॐ
 ## Meaning
 
 Sing the glory of Lord Shiva who is also called Shambho and Mahadeva. He is the one who destroys the fear of the materialistic world.

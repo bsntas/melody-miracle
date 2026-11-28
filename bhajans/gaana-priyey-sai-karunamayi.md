@@ -30,6 +30,14 @@ Omkara Roopini Narayani
 Bhuvaneshwari (Amba) Jaganmohini
 Sri Chakra Vasini Sayeeshwari
 
+## Lyrics (Devanagari)
+
+गान प्रिये साई करुणामयी
+कादंबरी अम्बा कात्यायनी [ गान प्रिये ... ]
+हरि वल्लभी सुख दायिनी
+ओमकार रूपिणी नारायणी
+भुवनेश्वरी (अम्बा) जगन्मोहिनी
+श्री चक्र वासिनी साईश्वरी
 ## Meaning
 
 The Merciful Mother Sai is delighted by Music. Chant the names of the Deities Kadambari, Amba and Katyayani (different names of Goddess Parvathi). O Goddess Lakshmi, the beloved of Lord Hari (Vishnu), You are the bestower of happiness and all comforts. O Goddess Narayani, You are the embodiment of the Primodial Sound Om. You are the Goddess of the entire world and the one who beautifies the world. O Sayeeshwari, You reside in the Sri Chakra.

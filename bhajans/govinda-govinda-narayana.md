@@ -27,6 +27,11 @@ Govinda Govinda Narayana
 Gopala Govinda Narayana [ Govinda ... ]
 Govinda Narayana Hari Hari Gopala Narayana [ Gopala Govinda ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद नारायण
+गोपाल गोविंद नारायण [ गोविंद ... ]
+गोविंद नारायण हरि हरि गोपाल नारायण [ गोपाल गोविंद ... ]
 ## Meaning
 
 Chant the divine names of Govinda, Narayana and Gopala, which remove our miseries.

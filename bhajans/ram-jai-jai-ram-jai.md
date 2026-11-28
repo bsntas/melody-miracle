@@ -29,6 +29,14 @@ Ahalyodharaka Sri Raghu Nandana
 Raghukula Bhooshana Ram [ Ram Jai ... ]
 Sita Ram Sita Ram Sai Ram Sai Ram [ Sai Raghu (2) ]
 
+## Lyrics (Devanagari)
+
+राम जय जय राम जय जय राम
+सीता राम सीता राम साई राम साई राम
+साई रघु नंदन राम [ राम जय ... ]
+अहल्योद्धारक श्री रघु नंदन
+रघुकुल भूषण राम [ राम जय ... ]
+सीता राम सीता राम साई राम साई राम [ साई रघु (2) ]
 ## Meaning
 
 Let Victory be on Your side Oh Lord Rama, the consort of Sita. Rama, the son of Raghu Dynasty, the redeemer of the curse on Ahalya, you are the crest jewel of the Raghu lineage. Chant the mantra Sita Ram, Sita Ram.

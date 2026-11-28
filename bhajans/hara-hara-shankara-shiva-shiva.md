@@ -28,6 +28,12 @@ Bham Bham Bholey Nath Sai Bham Bham Bholey Nath
 Dama Dama Damaru Damaru Ka Natha Bham Bham Bholey Nath
 Bham Bham Bholey Nath Sai Bham Bham Bholey Nath (2)
 
+## Lyrics (Devanagari)
+
+हर हर शंकर शिव शिव शंकर भं भं भोले नाथ
+भं भं भोले नाथ साई भं भं भोले नाथ
+दम दम डमरू डमरू का नाथ भं भं भोले नाथ
+भं भं भोले नाथ साई भं भं भोले नाथ (2)
 ## Meaning
 
 Chant the divine name of Shiva, who redeems us from all troubles, the Lord who is easy to please, whose damaru (drum) creates sounds like 'Bham Bham' and 'Dama Dama' during the cosmic dance.

@@ -29,6 +29,13 @@ Brindavana Sanchari [ Gopala Govinda ... ]
 Shankha Chakra Gadha Padmadhari
 Krishna Mukunda Murari ( Sai )
 
+## Lyrics (Devanagari)
+
+गोपाल गोविंद गोविंद हरे मुरारे
+मयूर मुकुट पीताम्बर धरी
+बृन्दावन संचारी [ गोपाल गोविंद ... ]
+शंख चक्र गध पद्मधारी
+कृष्ण मुकुंद मुरारी ( साई )
 ## Meaning
 
 Oh Lord Gopala, You are extolled by various names such as Govinda, Hari and Murari; You are the one who wears the peacock crown and the yellow cloth; You are the one who wanders in Brindavan; You are the one who bears the Conch, Disc, Mace and Lotus in Your hands. You are verily Sai.

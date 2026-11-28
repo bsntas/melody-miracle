@@ -36,6 +36,20 @@ Patithodharana Patitha Pavana
 Parthi Vihari Krishnana Harey Harey
 Parthi Vihari Krishnana
 
+## Lyrics (Devanagari)
+
+राम गोविंद हरे कृष्ण गोपाल हरे
+श्री मधुसूदन हरे हरे हरे
+श्री मधुसूदन हरे
+देवकी नंदन गोपरिपालन
+यादव नंद नंदन हरे हरे
+यादव नंद नंदन
+हे जगत पालन दीन जनावन
+मथुरा पूरी माधव हरे हरे
+मथुरा पूरी माधव
+पतितोद्धारण पतित पावन
+पर्ती विहारी कृष्णन हरे हरे
+पर्ती विहारी कृष्णन
 ## Meaning
 
 Glory to Lord Rama and Lord Govinda (sustainer of all beings - Lord Krishna). He is the slayer of demon Madhu. He is the darling son of Devaki and beloved Yadava child, the ruler of all beings. He is the ruler of all worlds, benefactor of the meek. Glory to that Lord of Mathura, the Lord of Lakshmi. Glory to the Liberator of the chaste. Glory to Lord Sai, Lord of Parthi, who is verily Lord Krishna.

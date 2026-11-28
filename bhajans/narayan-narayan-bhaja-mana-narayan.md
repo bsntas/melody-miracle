@@ -29,6 +29,12 @@ Sri Hari Madhava Narayan Bhaja Mana Narayan
 Murali Shyam Mohana Shyam Murali Mohana Shyam
 Merey Ram Hey Ghana Shyam Sai Sadguru Naam
 
+## Lyrics (Devanagari)
+
+नारायण नारायण भज मन नारायण
+श्री हरि माधव नारायण भज मन नारायण
+मुरली श्याम मोहन श्याम मुरली मोहन श्याम
+मेरे राम हे घन श्याम साई सद्गुरु नाम
 ## Meaning
 
 O mind, sing the glory of Lord Narayana, the abode of all being. He is the dark-hued Lord Krishna who is enchants us with His flute. He is my Lord Ram, who has the complexion of the rain cloud. Sing the name of Lord Sai, the Divine Preceptor who is verily Lord Narayana, Krishna and Rama.

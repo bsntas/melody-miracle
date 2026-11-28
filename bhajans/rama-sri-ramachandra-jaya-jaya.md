@@ -31,6 +31,14 @@ Sharanagatha Paripalana Sri Charana Rama
 Rama Sri Rama Sai Rama
 Samara Vijaya Rama Saketa Rama
 
+## Lyrics (Devanagari)
+
+राम श्री रामचंद्र जय जय राम
+करुणाभी राम कमनीय राम [ राम श्री ... ]
+कोदंड राम कल्याण राम
+शरणागतः परिपालन श्री चरण राम
+राम श्री राम साई राम
+सामर विजय राम साकेत राम
 ## Meaning
 
 Pray to Lord Rama, who shines like the full moon, the compassionate, the attractive and the auspicious one who wields the bow, Kodanda . He is the one who protects those who surrender at His Lotus Feet. Pray to Lord Rama, the victorious heavenly warrior.

@@ -32,6 +32,16 @@ Sada Rahey Tero Meet Samajh Man
 Bolo Ram Ghana Shyam
 Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+लागले मन साई भजन से प्रीत
+माता पिता सुत बांधव नारी
+सब दो दिन के मीट समझ मन
+साई भजन से प्रीत
+साई प्रभो निज बंधू तुम्हरो
+सदा रहे तेरो मीट समझ मन
+बोलो राम घन श्याम
+साई राम साई राम
 ## Meaning
 
 Chant the name of Lord Sai Ram, who is the real friend and kin, who will always be with you. Hook your mind to the loving Sai Bhajans. All your kith and kin, like, mother, father, children and spouse are just friends for few moments only.

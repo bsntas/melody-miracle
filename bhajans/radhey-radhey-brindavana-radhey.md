@@ -31,6 +31,13 @@ Radhey Radhey Madhura Murali Baajey
 Nanda Kishore Ki Payal Baajey
 Rhuma Jhuma Rhuma Jhuma Payal Baajey
 
+## Lyrics (Devanagari)
+
+राधे राधे बृन्दावन राधे
+गोविंद गोपाल नाचे राधे
+राधे राधे मधुर मुरली बाजे
+नंद किशोर की पायल बाजे
+रहमा झूमा रहमा झूमा पायल बाजे
 ## Meaning
 
 O Radha of Brindavana, dance in the name of Gopala and Govinda - the names of Lord Krishna, the son of Nanda, the one who plays the Flute sweetly. May the anklets of His and all those who dance in His name ring melodiously.

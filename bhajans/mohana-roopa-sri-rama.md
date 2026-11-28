@@ -28,6 +28,13 @@ Moha Vinashaka Rama (Sri Rama)
 Madhura Madhura Hey Taraka Naama
 Sri Rama Jaya Rama Jaya Jaya Rama
 
+## Lyrics (Devanagari)
+
+मोहन रूप श्री राम
+मोक्ष प्रदायक श्री राम [ मोहन रूप ... ]
+मोह विनाशक राम (श्री राम)
+मधुर मधुर हे तारक नाम
+श्री राम जय राम जय जय राम
 ## Meaning
 
 Lord Rama with most enchanting looks, grants liberation, destroys delusion and attachment. Victory to Lord Rama whose sweet name itself liberates the humanity.

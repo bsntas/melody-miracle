@@ -31,6 +31,14 @@ Bhava Bhaya Bhanjana Taraka Naama
 Atma Rama Sai Rama
 Kalimala Bhanjana Kodanda Rama
 
+## Lyrics (Devanagari)
+
+श्री रघु नंदन सीता राम
+राजीव लोचन राज राम
+राज (साई) राम
+भाव भय भंजन तारक नाम
+आत्मा राम साई राम
+कलिमल भंजन कोदंड राम
 ## Meaning
 
 Worship Lord Rama of Raghu Dynasty, the consort of Sita, the one with lotus eyes, the one whose sacred name destroys the fear of the materialistic world and grants liberation, the one who is Atma Rama (inner self or higher conscience), the one who wields the bow named "Kodanda" and the one who destroys the impurities of the age of Kali. He is verily Lord Sai.

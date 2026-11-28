@@ -37,6 +37,20 @@ Ambe Ma Jai Jai Ma
 Gowri Ma Jai Jai Ma
 Jai Jai Ma Jai Jai Ma (4)
 
+## Lyrics (Devanagari)
+
+जय माँ देवी
+शरणम देहि
+गान विनोदिनी गौरी मनोहारी
+आनंद दायिनी माँ
+आदि पराशक्ति माँ
+
+जय भवानी जय भवानी जय भवानी गौरी माँ
+माता रानी माता रानी माता रानी अम्बे माँ
+जय जय माँ जय जय माँ
+अम्बे माँ जय जय माँ
+गौरी माँ जय जय माँ
+जय जय माँ जय जय माँ (4)
 ## Meaning
 
 Glory to the Divine Mother! Surrender to the Divine Mother, who revels in the expression of music. She bestows bliss upon Her devotees, as she has supreme power.

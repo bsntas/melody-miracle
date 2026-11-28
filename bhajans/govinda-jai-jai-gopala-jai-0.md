@@ -29,6 +29,14 @@ Madhusudhana Murali Krishna Jai Jai
 Keshava Jai Jai Madhava Jai Jai
 Narayana Hari Sri Krishna Jai Jai (Sriman)
 
+## Lyrics (Devanagari)
+
+गोविंद जय जय गोपाल जय जय
+राधा माधव हरि गोविंद जय जय
+मुकुंद जय जय मुरारी जय जय
+मधुसूदन मुरली कृष्ण जय जय
+केशव जय जय माधव जय जय
+नारायण हरि श्री कृष्ण जय जय (श्रीमान)
 ## Meaning
 
 Victory to Lord Govinda (Krishna), the beloved of Radha. He is the one who gives liberation and is the annihilator of the demon Mura. Chant His divine names Krishna, Keshava and Narayana.

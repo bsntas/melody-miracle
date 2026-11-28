@@ -30,6 +30,15 @@ Omkara Roopini Tejonmaya Mayi
 Om Shakthi Om Shakthi Shiva Shakthi Roopini
 Om Namah Shivaya Shivaya Namah Om (3)
 
+## Lyrics (Devanagari)
+
+पंच भूतमयी पर्ती निवासिनी
+पञ्चाक्षरमयी पावनि जननी [ पंच भूतह ... ]
+संचित कर्म विनाशिनी जननी
+सत्चिदानन्दमयी साई जननी
+ओमकार रूपिणी तेजोमय मयी
+ॐ शक्ति ॐ शक्ति शिव शक्ति रूपिणी
+ॐ नमः शिवाय शिवाय नमः ॐ (3)
 ## Meaning
 
 Bow to Mother Sai, who pervades the five elements, who is the source of the five-syllabled mantra (Om Namah Shivaya), the one who destroys the stored karma of an individual, the one who is Truth, Consciousness and Bliss. Oh Mother Sai, You are the embodiment of the primordial sound Aum, the effulgence that pervades and sustains the illusory power, the incarnation of Shiva and Shakti.

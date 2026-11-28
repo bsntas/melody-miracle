@@ -31,6 +31,14 @@ Shiva Shiva Shiva Shambho
 Hara Hara Hara Shambho
 Hara Gowri (Sathya Sai) Natha Shambho
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव (3) (शिव)
+चंद्रकलाधर गंगाधर
+गौरी वर शंकर
+शिव शिव शिव शम्भो
+हर हर हर शम्भो
+हर गौरी (सत्य साई) नाथ शम्भो
 ## Meaning
 
 Glory to Lord Shiva who is also known as Mahadeva and Shambho, the one who adorns the crescent Moon on His forehead and the sacred river Ganges in His matted locks, the one who is the consort of Gowri (Parvathi).

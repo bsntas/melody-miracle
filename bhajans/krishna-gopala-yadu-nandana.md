@@ -29,6 +29,13 @@ Mora Mukuta Gokula Ramana
 Ghana Shyama Ananda Govinda
 Krishna Murari Madhusudhana
 
+## Lyrics (Devanagari)
+
+कृष्ण गोपाल यदु नंदन
+वेणु विलोलन मन मोहन [ कृष्ण गोपाल ... ]
+मोर मुकुट गोकुल रमन
+घन श्याम आनंद गोविंद
+कृष्ण मुरारी मधुसूदन
 ## Meaning
 
 Sing the Glory of God by chanting His various names. Krishna, Gopala, Yadu Nandana, Ghana Shyama, Govinda, Ananda and Murari. Krishna delights in playing the Flute, is enchanting in form with a peacock plumage on His head and the chieftain of Gokul.

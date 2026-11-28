@@ -30,6 +30,13 @@ Janardhana Jagat Palana
 Deena Nath Parama Niranjana
 Guru Deva Sai Guru Namah
 
+## Lyrics (Devanagari)
+
+गुरु देव साई गुरु नमः (3)
+सद्गुरु ब्रह्म सनातन
+जनार्धन जगत पालन
+दीन नाथ परम निरंजन
+गुरु देव साई गुरु नमः
 ## Meaning
 
 I bow to the supreme Guru Sai, the Guru of Gurus, the most real one; He is the caretaker of the universe; He is the lord of the helpless. I bow to that supreme Guru Sai.

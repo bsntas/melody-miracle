@@ -28,6 +28,13 @@ Uma Varaya Namah Shivaya
 Omkaraya Namah Shivaya (2)
 Om Namah Shivaya Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+शंकराय नमः शिवाय
+सदाशिवाय नमः शिवाय [ शंकराय ... ]
+उमा वराय नमः शिवाय
+ोंकराय नमः शिवाय (2)
+ॐ नमः शिवाय शिवाय नमः ॐ (4)
 ## Meaning
 
 Salutations to Lord Shankara (Shiva) who is the consort of Mother Uma (Parvathi). Salutations to Lord Shiva who is the embodiment of the Primordial Sound "Om".

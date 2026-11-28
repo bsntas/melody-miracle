@@ -28,6 +28,12 @@ Radhey Shyam Radhey Shyam
 Giridhari Shyam Bhajo Gopi Gopala
 Meera Ke Natha Prabhu Hey Nandalala [ Radhey Shyam ... ]
 
+## Lyrics (Devanagari)
+
+नंद के लाल भजो मुरली गोपाल
+राधे श्याम राधे श्याम
+गिरिधारी श्याम भजो गोपी गोपाल
+मीरा के नाथ प्रभु हे नंदलाल [ राधे श्याम ... ]
 ## Meaning
 
 Sing the glory of the child of Nanda, Lord Krishna, the protector of cows, who plays the flute. We pray to You, the blue colored Lord of cowherd girl Radha; You lifted the mountain Govardhana. Sing the glory of the Lord of the cowherds, the Lord of the great devotee saint Meera and the beloved son of Nanda.

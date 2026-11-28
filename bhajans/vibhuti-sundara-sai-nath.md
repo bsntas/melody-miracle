@@ -28,6 +28,12 @@ Sai Nath Sai Nath Sathya Sai Nath
 Gangadhara Hara Samba Sadashiva
 Sai Nath Sathya Sai Nath [ Sai Nath ... ]
 
+## Lyrics (Devanagari)
+
+विभूति सुंदर साई नाथ
+साई नाथ साई नाथ सत्य साई नाथ
+गंगाधर हर साम्ब सदाशिव
+साई नाथ सत्य साई नाथ [ साई नाथ ... ]
 ## Meaning
 
 Chant the name of Lord Sathya Sai who is none other than Lord Shiva who is covered in sacred ash and whose head is adorned with the pious river Ganga.

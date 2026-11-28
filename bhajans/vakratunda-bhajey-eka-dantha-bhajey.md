@@ -30,6 +30,13 @@ Gowri Priya Sutha Gananatha
 Bimbadhara Sutha Gananatha
 Sai Vinayaka Gananatha
 
+## Lyrics (Devanagari)
+
+वक्रतुण्ड भजे एक दंत भजे फालचन्द्र भजे गणनाथ
+गणनाथ गणनाथ माम् पाहि प्रभो गणनाथ
+गौरी प्रिय सुत गणनाथ
+बिम्बाधर सुत गणनाथ
+साई विनायक गणनाथ
 ## Meaning
 
 Chant the name of Lord Ganesha, the one with a curved trunk, a single tusk and who is adorned with the moon on His head. O the Lord of Shiva's army, please protect us. O Lord Ganesha, the beloved son of Mother Gowri and Lord Shiva who dons the crescent moon, You are none other than our Lord Sathya Sai.

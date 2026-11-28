@@ -30,6 +30,13 @@ Chandana Kumkuma Alankruta Vadani
 Sai Maheshwari Raja Rajeshwari
 Om Shakthi Om Om Shakthi Om Om Shakthi Om Om Shakthi Om (2)
 
+## Lyrics (Devanagari)
+
+सुंदर वदनी सुगुण मनोहारी
+मंद हास मुख शशि वदनी
+चंदन कुमकुम अलंकृत वदनी
+साई माहेश्वरी राज राजेश्वरी
+ॐ शक्ति ॐ ॐ शक्ति ॐ ॐ शक्ति ॐ ॐ शक्ति ॐ (2)
 ## Meaning
 
 Chant the name 'Om Shakthi Om' repeatedly, which extols the Divine Mother as Maheshwari (great Goddess), virtuous Goddess of Emperors, having a blissful smile with the sandal paste and vermillion on Her beautiful face and who is verily Mother Sai.

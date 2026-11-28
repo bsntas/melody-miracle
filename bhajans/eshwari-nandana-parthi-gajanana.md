@@ -29,6 +29,12 @@ Pranava Swaroopa Paahi Prabho
 Omkareshwara Uma Maheshwara
 Parthi Pureeshwara Palaya Maam
 
+## Lyrics (Devanagari)
+
+ईश्वरी नंदन पर्ती गजानन
+प्रणव स्वरूप पाहि प्रभो
+ओंकारेश्वर उमा महेश्वर
+पर्ती पुरीश्वर पालय माम्
 ## Meaning
 
 O Lord Sai, son of Mother Eshwaramba, You are verily Lord Ganesha, the elephant-faced one, the son of Mother Eshwari (Parvathi). O Lord, the embodiment of primordial sound 'Om', please protect us. You are adored as Lord Maheshwara (Shiva), the consort of Mother Uma. O Lord of Parthi, please protect and sustain us.

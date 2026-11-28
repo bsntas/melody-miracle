@@ -31,6 +31,13 @@ Jai Jai Jai Mahalakshmi Ki Jai [ Ananda Se ... ]
 Jai Jai Jai Shirdi Ki Jai
 Jai Jai Jai Sathya Sai Ki Jai
 
+## Lyrics (Devanagari)
+
+आनंद से बोलो जय बाबा जय प्रेम से बोलो जय बाबा जय
+जय जय जय जय अम्बा की जय
+जय जय जय महालक्ष्मी की जय [ आनंद से ... ]
+जय जय जय शिरडी की जय
+जय जय जय सत्य साई की जय
 ## Meaning
 
 Chant "Victory to Lord Sai" blissfully and suffused in Love. Victory be to Mother Mahalakshmi, to Shirdi Sai and Sathya Sai.

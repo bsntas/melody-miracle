@@ -1,11 +1,11 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261128.3';
+const CACHE = 'melody-miracle-20261128.4';
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261128.3'; // app.js (bhajan detail redesign: pills + pitch tiles → lyrics/meaning card → one audio player with track picker + Swami's Voice switch → details)
+const V_APP        = '20261128.4'; // app.js (bhajan detail: Roman / native-script lyrics switch)
 const V_GH         = '20260922.1'; // github-store.js (merge remote payments on conflict to prevent overwrite)
-const V_CSS        = '20261128.3'; // style.css (bhajan detail redesign: pitch tiles, lyrics/meaning card, custom player with seek + speed, facts list, dark-theme pitch tiles)
+const V_CSS        = '20261128.4'; // style.css (bhajan detail: lyrics script switch, native lyrics type)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)

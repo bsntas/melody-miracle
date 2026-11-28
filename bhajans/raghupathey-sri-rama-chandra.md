@@ -26,6 +26,12 @@ Raghava Raghava [ Raghupathey ]
 Ravikula Soma Sarvabhowma
 Ramya Susheela Rama Rama
 
+## Lyrics (Devanagari)
+
+रघुपते श्री राम चंद्र
+राघव राघव [ रघुपते ]
+रविकुल सोम सार्वभौम
+रम्य सुशील राम राम
 ## Meaning
 
 We bow to Rama, Lord of the Raghu Dynasty, Who is still and shining as the moon. He is Raghava, Lord of Raghu dynasty. Raghava, who is the doyen of the Solar lineage, respected by everyone and has a charming personality.

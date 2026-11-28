@@ -30,6 +30,13 @@ Patitha Pavana Deena Natha
 Deena Natha Deena Natha [ Patitha Pavana ... ]
 Parthi Pureeshwara Sai Natha [ Sita Pathey ... ]
 
+## Lyrics (Devanagari)
+
+श्री रामचंद्र जय जगन्नाथ
+सीता पते जय रघु नाथ
+पतित पावन दीन नाथ
+दीन नाथ दीन नाथ [ पतित पावन ... ]
+पर्ती पुरीश्वर साई नाथ [ सीता पते ... ]
 ## Meaning
 
 Worship Lord Rama, who is the Lord of the whole world and of the Raghu Dynasty, the consort of Sita, the one who sanctifies the sinners and who is verily the Lord of Parthi - Lord Sai.

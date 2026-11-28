@@ -26,6 +26,11 @@ Sri Hari Jaya Hari Nanda Mukunda Hari
 Radha Ramana Hari Narayana
 Narayana Hari ( Sai ) Narayana
 
+## Lyrics (Devanagari)
+
+श्री हरि जय हरि नंद मुकुंद हरि
+राधा रमन हरि नारायण
+नारायण हरि ( साई ) नारायण
 ## Meaning
 
 Salutations to Sri Hari who is also Lord Narayana and beloved of Radha.

@@ -31,6 +31,14 @@ Kaliyug Mey Sai Shakthi Jad Chaitan Mey Hai Samayi
 Har Avartaron Mey Roop Tera Sai Kan Kan Mey Tu Samaya
 Prashanthi Vasi Sai Shankar Teri Adbhuth Maya
 
+## Lyrics (Devanagari)
+
+बोलो बाबा की जय साई बाबा की जय
+ओ शिरडी बाबा की जय पर्ती बाबा की जय [ बोलो बाबा की ... ]
+त्रेता युग मे राम रूप द्वापर मे कृष्ण कन्हैई
+कलियुग मे साई शक्ति जड़ चेतन मे है समायी
+हर अवरतारों मे रूप तेरा साई कण कण मे तू समाय
+प्रशांति वासी साई शंकर तेरी अद्भुत माया
 ## Meaning
 
 Victory to Thee, O Lord Sai of Shirdi and Parthi who incarnated as Lord Rama in Treta age, Lord Krishna in Dwapara age. In this Kali age, You are the Cosmic Energy that encompasses both the animate and inanimate objects. O Lord, every incarnation is Your divine Form. You are the Creator of this wonderful Illusion and You pervade every atom. Prashanthi Nilayam is Your divine abode.

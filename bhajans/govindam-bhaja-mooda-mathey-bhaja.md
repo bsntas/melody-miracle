@@ -29,6 +29,13 @@ Nahi Nahi Rakshati Dukrin Karane [ Govindam Bhaja ... ]
 Punarapi Jananam Punarapi Maranam
 Punarapi Janani Jathare Shayanam
 
+## Lyrics (Devanagari)
+
+गोविंदम् भज मुद माथे (भज)
+सम्प्राप्ते सन्निहिते काले
+नहीं नहीं रक्षति डुक्रिन करने [ गोविंदम् भज ... ]
+पुनरपि जननं पुनरपि मरणम
+पुनरपि जननी जठरे शयनम
 ## Meaning
 
 O mind pray to Govinda (Krishna), the protector of cows. O mind, when the time comes, the grammar and recitation of grammar will not help. Again and again we have to take births in the mother's womb, and die, so please remember the name of the Lord Govinda.

@@ -30,6 +30,12 @@ Narahari Roopa Namo Narayana [ Narayana Hari ... ]
 Neeraja Nayana Neeradi Shayana
 Narada Sannuta Namo Narayana
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण
+नरहरि रूप नमो नारायण [ नारायण हरि ... ]
+नीरज नयन नीरादि शयन
+नारद सन्नुत नमो नारायण
 ## Meaning
 
 Glory to You O Lord Narayana, You are the final refuge of all beings, the lion-faced Narasimha. Salutations to Thee, O lotus-eyed one who reclines on the ocean and who is praised by Sage Narada.

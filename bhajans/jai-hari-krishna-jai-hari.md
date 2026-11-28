@@ -28,6 +28,11 @@ Jai Hari Krishna Jai Hari Krishna Govardhana Giridhari
 Radha Jeevana Radha Mohana
 Manjula Kunja Vihari
 
+## Lyrics (Devanagari)
+
+जय हरि कृष्ण जय हरि कृष्ण गोवर्धन गिरिधारी
+राधा जीवन राधा मोहन
+मंजुल कुंज विहारी
 ## Meaning
 
 Praise be to the Lord Krishna who raised the Govardhana Hill on His little finger, the one who is the consort and the very life of Radha, the one who moved about in the beautiful thickly grown bushes of Brindavan.

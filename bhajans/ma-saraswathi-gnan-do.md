@@ -27,6 +27,13 @@ Prema Dayini Shanthi Dayini
 Bhakthi Mukthi Pradayini
 Sai Mata Taar Do
 
+## Lyrics (Devanagari)
+
+माँ सरस्वती ज्ञान दो
+विद्या बुद्धि दान दो [ माँ सरस्वती ... ]
+प्रेम दायिनी शांति दायिनी
+भक्ति मुक्ति प्रदायिनी
+साई माता तार दो
 ## Meaning
 
 O Mother Sai, bless us with spiritual knowledge, education and intelligence. O Mother, You are the bestower of Love, Peace, Devotion and Liberation.

@@ -28,6 +28,13 @@ Tejonmaya Divya Naama Roopa
 Naama Roopa Naama Roopa [ Tejonmaya ]
 Tribhuvana Vanditha Hari Hara Roopa
 
+## Lyrics (Devanagari)
+
+करुणा निधे कमल मनोहर
+करिवरद साई कारुण्य नाथ [ कमल ... ]
+तेजोमय दिव्य नाम रूप
+नाम रूप नाम रूप [ तेजोमय ]
+त्रिभुवन वन्दित हरि हर रूप
 ## Meaning
 
 We adore you Hari the consort of Lakshmi. You are also Sai the compassionate bestower of boons. Your name and form are divine and effulgent. You are the Hari worshipped by all the three worlds.

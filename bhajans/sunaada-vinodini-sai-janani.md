@@ -29,6 +29,13 @@ Sambhavi Shiva Ranjani Sai Janani
 Shankari Narayani Sai Janani
 Bhagawathi Vara Dayini Sai Janani
 
+## Lyrics (Devanagari)
+
+सुनाद विनोदिनी साई जननी
+भवानी जगन्मोहिनी साई जननी [ सुनाद विनोदिनी ... ]
+शाम्भवी शिव रंजनी साई जननी
+शंकरी नारायणी साई जननी
+भगवती वर दायिनी साई जननी
 ## Meaning
 
 Glory to Mother Sai who enjoys music and who has several forms and names - Bhavani who enchants the whole world, Sambhavi, who pleases and entertains Lord Shiva, Shankari, Narayani and Bhagawathi who bestows boons to all.

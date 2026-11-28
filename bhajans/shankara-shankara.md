@@ -30,6 +30,15 @@ Shankara Shankara
 Girija Ramana Shiva Shambho
 Hara Hara Hara Hara Hara Shambho
 
+## Lyrics (Devanagari)
+
+शंकर शंकर
+शम्भो शंकर साईश्वर [ शंकर ... ]
+गंगा जटाधर शंकर
+गौरी मनोहर शंकर
+शंकर शंकर
+गिरिजा रमन शिव शम्भो
+हर हर हर हर हर शम्भो
 ## Meaning
 
 Glory to Lord Shankara who holds the mighty Ganges in His Matted Locks, who is the consort of Mother Gowri (Girija).

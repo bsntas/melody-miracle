@@ -28,6 +28,12 @@ Shyama Gopal Bhajo Murali Gopal [ Bhajo Radhey ... ]
 Keshava Narahari Shyama Gopal
 Madhava Murahara Murali Gopal
 
+## Lyrics (Devanagari)
+
+भजो राधे गोविंद भजो श्याम गोपाल
+श्याम गोपाल भजो मुरली गोपाल [ भजो राधे ... ]
+केशव नरहरि श्याम गोपाल
+माधव मुरहर मुरली गोपाल
 ## Meaning
 
 Worship by chanting the many names of the Lord Krishna - Govinda, Gopala, Murahara, Shyama, Keshava and Madhava.

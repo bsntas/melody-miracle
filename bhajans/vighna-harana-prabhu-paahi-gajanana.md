@@ -29,6 +29,13 @@ Nithya Niranjana Bhava Bhaya Bhanjana
 Pashupathi Tanaya Hey Jagavandana
 Lambodhara Hey Mooshika Vahana [ Parvathi Nandana ... ]
 
+## Lyrics (Devanagari)
+
+विघ्न हरण प्रभु पाहि गजानन
+पार्वती नंदन परम दयाघन
+नित्य निरंजन भाव भय भंजन
+पशुपति तनय हे जगवन्दन
+लम्बोदर हे मूषिक वाहन [ पार्वती नंदन ... ]
 ## Meaning
 
 Protect us, O elephant-faced Lord Ganesha, the remover of obstacles, the most compassionate and the ever pure son of Mother Parvathi. O the son of Shiva, who is worshipped by the whole world, the one with a large stomach and the one who has the mouse as the vehicle, we pray to You to remove our fear of worldly existence.

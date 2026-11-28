@@ -28,6 +28,12 @@ Suramuni Sevitha Sumukha Gajananam [ Vande Uma ... ]
 Vidya Dayaka Buddhi Pradayaka
 Siddhi Vinayaka Paahi Gajananam
 
+## Lyrics (Devanagari)
+
+वन्दे उमा नन्दनम गजाननं
+सुरमुनि सेवित सुमुख गजाननं [ वन्दे उमा ... ]
+विद्या दायक बुद्धि प्रदायक
+सिद्धि विनायक पाहि गजाननं
 ## Meaning
 
 Salutations to Lord Gajanana, the son of Uma and the one who is worshipped by sages, who is the giver of knowledge, intellect and boons.

@@ -32,6 +32,16 @@ Mein Mangta Dar Terey Aiyaa Chod Ke Duniya Saari
 Sat Naam Vahey Guru Sat Naam Vahey Guru
 Vahey Guru Ji Vahey Guru Vahey Guru Ji Vahey Guru
 
+## Lyrics (Gurmukhi)
+
+ਆ ਗਏਂ ਬਾਬਾ ਜੀ ਤਵੱਡੇ ਨਾਮ ਦੇ ਭਿਖਾਰੀ
+ਨਾਮ ਦੇ ਭਿਖਾਰੀ ਤਵੱਡੇ ਨਾਮ ਦੇ ਭਿਖਾਰੀ [ ਆ ਗਏਂ ... ]
+ਸਬਤੋ ਊੰਚਾਨ ਤੇਰਾ ਨਾਮ ਮੇਰੇ ਵਾਹਿ ਗੁਰੂ ਤੇਰਾ ਨਾਮ
+ਸਬਤੋ ਊੰਚਾਨ ਤੇਰਾ ਨਾਮ ਮੇਰੇ ਸਾਈਆਂ ਤੇਰਾ ਨਾਮ
+ਮੈਂ ਮੰਗਤਾ ਡਾਰ ਤੇਰੇ ਆਇਆ ਛੋੜ ਕੇ ਦੁਨੀਆਂ ਸਾਰੀ
+
+ਸਤਿ ਨਾਮ ਵਾਹਿ ਗੁਰੂ ਸਤਿ ਨਾਮ ਵਾਹਿ ਗੁਰੂ
+ਵਾਹਿ ਗੁਰੂ ਜੀ ਵਾਹਿ ਗੁਰੂ ਵਾਹਿ ਗੁਰੂ ਜੀ ਵਾਹਿ ਗੁਰੂ
 ## Meaning
 
 Baba, Your devotees have come to You; O Lord Sai, You are the Supreme; Your devotees seek refuge at Your Feet leaving everything behind; Hail to You, O Sai!

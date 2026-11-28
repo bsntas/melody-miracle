@@ -26,6 +26,12 @@ Nithyam Bhajarey Vinayakam (2)
 Pranavakaram Parvathi Sutham
 Sri Sai Natham Gananatham [ Nithyam Bhajarey ... ]
 
+## Lyrics (Devanagari)
+
+प्रथम वन्दनं गणपति देवम
+नित्यं भजरे विनायकम् (2)
+प्राणवकाराम पार्वती सुतं
+श्री साई नाथम गणनाथम् [ नित्यं भजरे ... ]
 ## Meaning
 
 Offer your first prayer (obeisance) to Lord Ganapathi (Ganesha), chant incessantly the name of Vinayaka. He is the embodiment of Omkara (Pranava, the primordial sound) and the beloved son of Mother Parvathi. He is none other than our Lord Sainatha.

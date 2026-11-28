@@ -25,6 +25,9 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 
 Rama Rama Jaya Raja Ram Rama Rama Jaya Sita Ram (4)
 
+## Lyrics (Devanagari)
+
+राम राम जय राज राम राम राम जय सीता राम (4)
 ## Meaning
 
 Victory to Lord Rama, the consort of Mother Sita.

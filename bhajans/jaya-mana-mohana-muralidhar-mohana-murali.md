@@ -30,6 +30,13 @@ Jaya Madhusudhana Muraliwala
 Jaya Brindavana Giridhara Bala
 Mohana Madhusudhana Murali (3)
 
+## Lyrics (Devanagari)
+
+जय मन मोहन मुरलीधर मोहन मुरली मोहन मुरली मोहन मधुसूदन मुरली
+जय मन मोहन मेघ श्याम
+जय मधुसूदन मुरलीवाला
+जय बृन्दावन गिरिधर बाल
+मोहन मधुसूदन मुरली (3)
 ## Meaning
 
 Praise be to Lord Krishna who has bewitched our minds with the music of His flute. He destroys all evil and is the resident of Brindavan.

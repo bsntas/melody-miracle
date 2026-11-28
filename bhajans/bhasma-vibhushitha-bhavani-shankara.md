@@ -29,6 +29,13 @@ Hara Hara Shankara Samba Shiva
 Hara Hara Shankara Sai Shiva
 Om Namah Shivaya Shivaya Namah Om (3)
 
+## Lyrics (Devanagari)
+
+भस्म विभूषित भवानी शंकर
+भाव भय नाश भोला शंकर
+हर हर शंकर साम्ब शिव
+हर हर शंकर साई शिव
+ॐ नमः शिवाय शिवाय नमः ॐ (3)
 ## Meaning
 
 Worship Lord Shankara, the Lord of Bhavani(Parvathi), who has sacred ashes smeared all over the body. The easy-to-please Lord Shankara destroys the fear of the cycle of birth and death. Chant the mantra 'Om Namah Shivaya'.

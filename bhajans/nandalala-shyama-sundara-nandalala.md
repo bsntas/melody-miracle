@@ -31,6 +31,15 @@ Mathura Natha Gopala
 Parthi Nandana Hrudaya Sanjeevana
 Shyamala Madana Gopala [ Radhey Shyam ... ]
 
+## Lyrics (Devanagari)
+
+नंदलाल श्याम सुंदर नंदलाल
+कौस्तुभ धरी वनमाला धर श्यामल मदन गोपाल
+राधे श्याम राधे श्याम साई श्याम साई श्याम
+राधा माधव मदन गोपाल
+मथुरा नाथ गोपाल
+पर्ती नंदन हृदय संजीवन
+श्यामल मदन गोपाल [ राधे श्याम ... ]
 ## Meaning
 
 This song praises Lord Sai Krishna as the one who is most charming, the one who wears the jewel Koustubha, one who is the beloved of Radha, the Lord of Mathura and the one who resides in the hearts of His devotees.

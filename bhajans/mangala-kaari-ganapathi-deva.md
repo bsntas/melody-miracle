@@ -28,6 +28,14 @@ Sanatana Sukha Kaari Ganapathi Deva
 Prathama Poojana Tum Ganapathi Deva
 Naman Karey Hum Ganapathi Deva
 
+## Lyrics (Devanagari)
+
+मंगल कारी गणपति देव
+संकट हारी गणपति देव
+पीताम्बर धरी गणपति देव
+सनातन सुख कारी गणपति देव
+प्रथम पूजन तुम गणपति देव
+नमन करे हम गणपति देव
 ## Meaning
 
 Oh Lord Ganapathi, wearing yellow colored clothes, you are the one who is worshipped first, you bestow auspiciousness, you remove the obstacles in life and bestow eternal happiness, Oh Lord we offer our salutations.

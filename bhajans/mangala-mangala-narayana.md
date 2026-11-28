@@ -33,6 +33,17 @@ Paripoorna Avatara Prema Swaroopa
 Narayana Sai Narayana
 Narayana Sai Narayana (3)
 
+## Lyrics (Devanagari)
+
+मंगल मंगल नारायण
+वेदोद्धारण भक्त जन पोषण, सर्व जनाश्रय नारायण [ मंगल ... ]
+मतस्य कुर्म अवतारी वराह रूप
+नरसिम्ह वामन परशुराम
+राम कृष्ण बुद्ध देव दशावतार
+काली युग अवतार साई नाथ
+परिपूर्ण अवतार प्रेम स्वरूप
+नारायण साई नारायण
+नारायण साई नारायण (3)
 ## Meaning
 
 Sing the glory of the most auspicious Lord Narayana, the one who fosters the Vedas, the protector and sustainer of the devotees. Praise be to the Lord who incarnated as ten different forms (Mathsya, Kurma etc.). He has now incarnated in Kaliyuga as Sri Sathya Sai, the supreme personality of Godhead, the very embodiment of love.

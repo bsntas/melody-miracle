@@ -32,6 +32,14 @@ Parthi Pureeshwara Sri Sai Ram
 Jaya Jaya Ram Janaki Ram
 Ahalyodharaka Ananda Ram
 
+## Lyrics (Devanagari)
+
+दशरथ राम जानकी राम
+मारुती सेवित मनोभी राम
+सीता राम श्री रघु राम
+पर्ती पुरीश्वर श्री साई राम
+जय जय राम जानकी राम
+अहल्योद्धारक आनंद राम
 ## Meaning
 
 O Lord Rama, Prince of King Dasharatha, O Lord of Sita, You are constantly worshipped by Maruti (Hanuman, a monkey devotee of Lord Rama). Chant the name of the Lord of Parthi, Lord Sai Ram. Victory to Lord Rama, Lord of Janaki (Sita), blissful Rama, the saviour of Ahalya.

@@ -28,6 +28,12 @@ Jaya Gowri Sutha Paahi Gajanana
 Parvathi Nandana Parama Daya Ghana
 Paahi Prabho Maam Paahi Gajanana
 
+## Lyrics (Devanagari)
+
+हे शिव नंदन जय जग वंदन
+जय गौरी सुत पाहि गजानन
+पार्वती नंदन परम दया घन
+पाहि प्रभो माम् पाहि गजानन
 ## Meaning
 
 O Lord Ganesha, the son of Lord Shiva and Mother Gowri, the entire Universe bows down to You in reverence. Save me, O the elephant-faced son of Mother Parvathi, for You are the one with Supreme compassion.

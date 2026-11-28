@@ -33,6 +33,16 @@ Rama Rama Jaya Raja Ram
 Rama Rama Jaya Sita Ram
 Rama Rama Jaya Sai Ram
 
+## Lyrics (Devanagari)
+
+रघुपति राघव राज राम
+पतित पावन सीता राम
+रघुपति राघव राज राम
+पतित पावन सीता राम
+राम राम जय राज ( साई ) राम
+राम राम जय राज राम
+राम राम जय सीता राम
+राम राम जय साई राम
 ## Meaning
 
 Chant the name of Lord Sai Rama. O Lord, You are the salvation of the fallen and repentful. Chant the name of the princely Rama of Ayodhya. Chant the name of Sai Ram whose name purifies us.

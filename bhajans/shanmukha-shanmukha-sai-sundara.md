@@ -28,6 +28,12 @@ Shiva (Guru) Sharavana Bhava Om
 Mangala Gowri Shankara Nandana [ Shiva (Guru) ... ]
 Parthi Vihari Pranavakaari [ Shiva (Guru) ... ]
 
+## Lyrics (Devanagari)
+
+षण्मुख षण्मुख साई सुंदर
+शिव (गुरु) शरवण भाव ॐ
+मंगल गौरी शंकर नंदन [ शिव (गुरु) ... ]
+पर्ती विहारी प्राणवकारी [ शिव (गुरु) ... ]
 ## Meaning
 
 Glory to Lord Sai who resides in Parthi and who is the personification of the primordial sound "Om", who is worshipped as Lord Shanmukha and as the Guru, who is the blessed son of Mother Gowri and Lord Shankara.

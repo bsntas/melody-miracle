@@ -30,6 +30,14 @@ Sridhara Yaduvara Krishna Murari (2)
 Sridhara Nanda Yaduvara Bhava Bhaya Hara Giridhara Krishna Murari
 Sridhara Yaduvara Krishna Murari
 
+## Lyrics (Devanagari)
+
+श्यामल कोमल कृष्ण मुरारी (2)
+श्यामल घन श्यामल मेघ श्यामल कोमल कृष्ण मुरारी
+श्यामल कोमल कृष्ण मुरारी
+श्रीधर यदुवर कृष्ण मुरारी (2)
+श्रीधर नंद यदुवर भाव भय हर गिरिधर कृष्ण मुरारी
+श्रीधर यदुवर कृष्ण मुरारी
 ## Meaning
 
 Chant the name of the dark complexioned and soft natured Krishna, who is also known as, Murari, Ghana Shyama, Megha Shyama, Sridhara, Yaduvara, Giridhara etc.

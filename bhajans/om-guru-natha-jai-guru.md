@@ -25,6 +25,11 @@ Om Guru Natha Jai Guru Natha Sadguru Natha Om
 Om Guru Natha Jai Guru Natha
 Sadguru Natha Om
 
+## Lyrics (Devanagari)
+
+ॐ गुरु नाथ जय गुरु नाथ सद्गुरु नाथ ॐ
+ॐ गुरु नाथ जय गुरु नाथ
+सद्गुरु नाथ ॐ
 ## Meaning
 
 Salutations to the primordial sound, OM (Aum) which is our Guru, our Lord, who is the Guru of Gurus.

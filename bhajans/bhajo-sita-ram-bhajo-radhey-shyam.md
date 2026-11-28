@@ -29,6 +29,12 @@ Govinda Gopala Sai Harey Ram [ Bhajo Sita Ram ... ]
 Keshava Madhava Radha Vallabha
 Varada Narayana Nayanabhi Ram [ Govinda Gopala ... ]
 
+## Lyrics (Devanagari)
+
+भजो सीता राम भजो राधे श्याम
+गोविंद गोपाल साई हरे राम [ भजो सीता राम ... ]
+केशव माधव राधा वल्लभ
+वरद नारायण नयनभी राम [ गोविंद गोपाल ... ]
 ## Meaning
 
 Worship the Lord of Sita, Lord Rama. Worship the Lord of Radha, Lord Shyama. Chant the names of the Lord Govinda, Gopala, Sai, Keshava, Madhava and Narayana who confers boons.

@@ -29,6 +29,14 @@ Dhyan Karo Hari Naam [ Jayatu Shiva ... ]
 Taraka Naama Smaranam
 Tapatraya Samharanam
 
+## Lyrics (Devanagari)
+
+जयतु शिव शिव जानकी राम
+जय रघु नंदन राधे श्याम
+त्याग करो अभिमान
+ध्यान करो हरि नाम [ जयतु शिव ... ]
+तारक नाम स्मरणम
+तापत्रय सम्हारनाम
 ## Meaning
 
 Chant the Glory of Lord Shiva, Janaki Rama, Raghu Nandana, Radhey Shyam. Shed your Ego and Chant Hari's Name, which destroys our Sin and helps us to cross the cycle of Births.

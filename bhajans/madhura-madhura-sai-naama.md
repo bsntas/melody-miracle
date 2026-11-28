@@ -31,6 +31,14 @@ Madhura Madhura Sai Bodha
 Sundara Sundara Sai Roopa
 Jayatu Jayatu Sai Krishna
 
+## Lyrics (Devanagari)
+
+मधुर मधुर साई नाम
+मधुर मधुर साई ध्यान [ मधुर मधुर ... ]
+मधुर मधुर साई गीता
+मधुर मधुर साई बोध
+सुंदर सुंदर साई रूप
+जयतु जयतु साई कृष्ण
 ## Meaning
 
 Sing the glories of Lord Sai whose name, contemplation, song, teachings are all sweetness personified and His form is beauty personified. Victory to Lord Sai who is verily Lord Krishna.

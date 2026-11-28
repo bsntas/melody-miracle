@@ -30,6 +30,14 @@ Madhura Manohara Mangala Naama
 Parthi Pureesha Prabhu Paramatma
 Patitha Pavana Pattabhi Rama
 
+## Lyrics (Devanagari)
+
+कलिमल भंजन कोदंड राम
+करुणांत रंग कैवल्य धाम [ कलिमल भंजन ... ]
+माया मनुष मुनिजन प्रेम
+मधुर मनोहर मंगल नाम
+पर्ती पुरीश प्रभु परमात्मा
+पतित पावन पट्टाभि राम
 ## Meaning
 
 The bow wielding Rama who destroys the evil effects of the Kali age, is compassionate and grants liberation. Lord Rama who loves sages has an elusive form of a human being whose name is sweet, enchanting and confers Auspiciousness. The emancipator of the downtrodden, the cosmic consciousness is presently dwelling at Parthi.

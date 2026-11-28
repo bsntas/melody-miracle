@@ -31,6 +31,14 @@ Prema Swaroopa Premavatara
 Dwarakamayi Sri Sathya Sai
 Hey (Sai) Jaganmohana Krishna Krishna
 
+## Lyrics (Devanagari)
+
+ईश्वरी नंदन साई गोपाल
+श्री (साई) मधुसूदन कृष्ण कृष्ण [ ईश्वरी नंदन ... ]
+जगदोद्धार पर्ती विहार
+प्रेम स्वरूप प्रेमावतार
+द्वारकामाई श्री सत्य साई
+हे (साई) जगन्मोहन कृष्ण कृष्ण
 ## Meaning
 
 Glory to the son of Eshwaramba, Lord Sathya Sai, who is verily Lord Krishna, the destroyer of the demon Madhu. O Lord who resides in Parthi, You have come to uplift the whole world. You are the very embodiment of Love and the incarnation of Love. You are none other than Lord Sai of Shirdi whose abode was the Dwarakamayi. O Lord Sai, You enchant the entire world.

@@ -28,6 +28,13 @@ Lohitambara Dhara Parthi Pureeshwara
 Jaya Sadguru Sai Ram
 Jaya Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+जय सद्गुरु साई राम जय साई महादेव
+जय पर्ती पूरी के राम जय शिरडी पूरी के श्याम
+लोहिताम्बर धर पर्ती पुरीश्वर
+जय सद्गुरु साई राम
+जय साई महादेव
 ## Meaning
 
 Victory to the Sacred preceptor Sai Ram and Sai Mahadeva. Victory to Ram who has incarnated as the Lord of Parthi and Shyam who had incarnated as the Lord of Shirdi. Glory to the Sacred Preceptor Sai Ram and Sai Mahadeva who wears a red robe.

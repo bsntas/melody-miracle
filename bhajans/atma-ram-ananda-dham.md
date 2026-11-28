@@ -30,6 +30,13 @@ Sita Ram Sathya Sai Ram
 Sundara Ram Sugunabhi Ram
 Sai Ram Sai Ram Sai Ram Ram (3)
 
+## Lyrics (Devanagari)
+
+आत्मा राम आनंद धाम
+अच्युत राम अयोध्या राम
+सीता राम सत्य साई राम
+सुंदर राम सुगुणभि राम
+साई राम साई राम साई राम राम (3)
 ## Meaning
 
 Worship the beautiful Form of Lord Rama, the resident of Ayodhya who is indweller of our heart and who confers bliss. Chant the name of Ram, the Lord of Sita and the virtuous one. Chant the name of Lord Sai who is none other than Lord Rama.

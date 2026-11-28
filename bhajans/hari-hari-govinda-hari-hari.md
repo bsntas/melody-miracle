@@ -25,6 +25,11 @@ Hari Hari Govinda Hari Hari Giridhara Bala Hari Hari Shyama Gopala
 Madhava Hari Keshava Hari
 Yadava Hari Nandalala (Sai)
 
+## Lyrics (Devanagari)
+
+हरि हरि गोविंद हरि हरि गिरिधर बाल हरि हरि श्याम गोपाल
+माधव हरि केशव हरि
+यादव हरि नंदलाल (साई)
 ## Meaning
 
 Worship Lord Hari in the form of Govinda, the dark-complexioned Krishna who lifted the Govardhana hill with His little finger, Madhava, Keshava, who incarnated in the Yadava lineage as the son of Nanda.

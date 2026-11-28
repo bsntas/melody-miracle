@@ -29,6 +29,12 @@ Vittala Vittala Vittala Jai Vittala Vittala Vittala Jai
 Pandari Natha Vittala Jai Panduranga Vittala Jai
 Parthi Pureesha Vittala Jai Prashanthi Nilaya Vittala Jai [ Vittala Vittala ... ]
 
+## Lyrics (Devanagari)
+
+दीन बंधू विट्टल जय करुणा सिन्धो विट्टल जय
+विट्टल विट्टल विट्टल जय विट्टल विट्टल विट्टल जय
+पंढरी नाथ विट्टल जय पांडुरंग विट्टल जय
+पर्ती पुरीश विट्टल जय प्रशांति निलय विट्टल जय [ विट्टल विट्टल ... ]
 ## Meaning
 
 Victory to Lord Panduranga Vittala of Pandharpur, who is the refuge of the downtrodden and the reservoir of compassion. He is none other than our Sai who resides at Prashanthi Nilayam in Puttaparthi.

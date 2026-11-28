@@ -31,6 +31,14 @@ Neela Vanna Kannan Niye Sai Shyama
 Kaliyugathu Deivam Niye Parandama
 Katharulvai Karunakara Sai Rama (2)
 
+## Lyrics (Tamil)
+
+பாற்கடலில் பள்ளிகொண்ட பரந்தாமா
+பாரதிபுரியில் அவதரித்த சாய் ராம
+தர்மம் காத்த ராமன் நீயே சாய் ராம
+நீல வண்ண கண்ணன் நீயே சாய் ஷ்யாமை
+கலியுகத்து தெய்வம் நீயே பரந்தாமா
+காத்தருள்வாய் கருணாகர சாய் ராம (2)
 ## Meaning
 
 Glory to Lord Vishnu reclining on the ocean of milk (consciousness), who has incarnated as Lord Sai in Puttaparthi. Lord Rama, the protector of righteousness, and Lord Krishna of blue complexion are none other than Lord Sai of the Kali Age. Bless us and protect us, O compassionate Lord Sai Rama.

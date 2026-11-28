@@ -29,6 +29,15 @@ Raja Ramachandra
 Sita Pathey Hey Sundara Rama
 Sajjana Sadhu Samrakshaka Rama [ Jaya Rama ... ]
 
+## Lyrics (Devanagari)
+
+राजाधि राज राम राजीव नेत्र राम
+रमणीय वेष जय राम
+जय राम साई राम
+रघुकुल भूषण राजीव लोचन
+राज रामचंद्र
+सीता पते हे सुंदर राम
+सज्जन साधु संरक्षक राम [ जय राम ... ]
 ## Meaning
 
 Victory to Rama, the King of Kings, the lotus-eyed one with charming looks. Sri Rama is the crown jewel of Raghu lineage, the consort of Sita and the protector of the pious and the sages. Victory to You oh Sai Rama.

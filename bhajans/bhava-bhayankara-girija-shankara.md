@@ -26,6 +26,12 @@ Nacho Nacho Prabho Hey Nataraj
 Tandaveshwara Hey Nataraj
 Nacho Hey Nataraj Nacho Nacho Hey Nataraj (3)
 
+## Lyrics (Devanagari)
+
+भाव भयंकर गिरिजा शंकर
+नाचो नाचो प्रभो हे नटराज
+ताण्डवेश्वर हे नटराज
+नाचो हे नटराज नाचो नाचो हे नटराज (3)
 ## Meaning
 
 Dance, dance Nataraja also Shankara the consort of Girija (Parvathi) who removes fear and frees one from cycle of birth and death. Also hey, Nataraja you are cosmic dancer during creation.

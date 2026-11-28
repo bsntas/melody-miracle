@@ -26,6 +26,12 @@ Janaki Ram Jaya Jaya Ram
 Ananda Ram Ayodhya Ram
 Parthi Pureeshwara Sri Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+कोदंड राम कल्याण राम
+जानकी राम जय जय राम
+आनंद राम अयोध्या राम
+पर्ती पुरीश्वर श्री साई राम (2)
 ## Meaning
 
 Victory to Rama wielder of Kodanda (bow), bestower of auspiciousness. You are the life of Janaki (Sita). You are the blissful Rama of Ayodhya and at present Parthi as Shri Sai.

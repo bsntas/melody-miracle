@@ -29,6 +29,12 @@ Radhey Govinda Radhey Gopala [ Darshan Do ... ]
 Mathura Natha Deena Dayala
 Parthi Puri Ghana Shyam Shyama
 
+## Lyrics (Devanagari)
+
+दर्शन दो घन श्याम श्याम
+राधे गोविंद राधे गोपाल [ दर्शन दो ... ]
+मथुरा नाथ दीन दयाल
+पर्ती पूरी घन श्याम श्याम
 ## Meaning
 
 Oh the dark-hued Lord Krishna, bless us with Your vision, the Lord of Radha. You are the Lord of Mathura, the most compassionate one of the weak and meek. You are none other than the Sai, the Lord of Parthi.

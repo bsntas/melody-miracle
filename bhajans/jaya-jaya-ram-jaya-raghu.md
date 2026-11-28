@@ -27,6 +27,11 @@ Jaya Jaya Ram Jaya Raghu Ram Ravikulabdhi Soma
 Sita Ram Sri Raghu Ram Sathya Sai Bhagawan [ Jaya Jaya Ram ... ]
 Sita Kantha Ram Jaya Janaki Jeevana Ram
 
+## Lyrics (Devanagari)
+
+जय जय राम जय रघु राम रविकुलाब्दी सोम
+सीता राम श्री रघु राम सत्य साई भगवान [ जय जय राम ... ]
+सीता कंठ राम जय जानकी जीवन राम
 ## Meaning
 
 Glory to Lord Rama, Scion of the Solar race, who is the consort and the very life of Mother Sita, who has come presently in the form of Lord Sathya Sai.

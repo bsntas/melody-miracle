@@ -31,6 +31,13 @@ Nandalala Nandalala [ Nacho Nacho ... ]
 Gopi Manohara Gopala Bala
 Parthi Pureeshwara Hey Sai Natha [ Nacho Nacho ... ]
 
+## Lyrics (Devanagari)
+
+मधुवन के मुरलीवाला
+नाचो नाचो नाचो नंदलाल
+नंदलाल नंदलाल [ नाचो नाचो ... ]
+गोपी मनोहर गोपाल बाल
+पर्ती पुरीश्वर हे साई नाथ [ नाचो नाचो ... ]
 ## Meaning
 
 Dance O Krishna, the son of Nanda; dance, the one who holds the flute, moving around the forest of demon Madhu. You are the beloved Gopala of Gopis. You are none other than lord Sai of Parthi.

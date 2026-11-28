@@ -29,6 +29,14 @@ Sita Vallabha Raghukula Tilakam
 Muralidhara Sukumara Sharanam
 Gopi Vallabha Nanda Kishoram
 
+## Lyrics (Devanagari)
+
+कृष्णम वन्दे नंद कुमारम्
+राधा वल्लभ नवनीत चोरम
+रामम वन्दे दशरथ तनयम्
+सीता वल्लभ रघुकुल तिलकम
+मुरलीधर सुकुमार शरणम
+गोपी वल्लभ नंद किशोराम
 ## Meaning
 
 I bow to the little Krishna, the son of Nanda, consort of Radha, the one who stole butter, who plays the flute and had a tender body, was the beloved guardian of Gopikas. I bow to Rama, the son of Dasharatha, consort of Sita and the crown of the Raghu dynasty.

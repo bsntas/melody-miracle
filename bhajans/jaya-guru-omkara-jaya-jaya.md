@@ -30,6 +30,12 @@ Brahma Vishnu Sadashiva
 Hara Hara Hara Hara Mahadeva
 Shiva Shiva Shiva Shiva Sadashiva
 
+## Lyrics (Devanagari)
+
+जय गुरु ओमकार जय जय सद्गुरु ओमकार ॐ
+ब्रह्म विष्णु सदाशिव
+हर हर हर हर महादेव
+शिव शिव शिव शिव सदाशिव
 ## Meaning
 
 Venerable salutations to our Preceptor Lord Sai, who is the form of the primordial sound Om, the creator Brahma, protector Vishnu and destroyer Shiva. Salutations to Sai who is the embodiment of Mahadeva and Sadashiva (names of Lord Shiva).

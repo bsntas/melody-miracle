@@ -31,6 +31,14 @@ Bandha Vimochana Narayana
 Padmanabha Prabhu Kamala Manohara
 Vaikuntapathey Narayana (2) [ Pranava Swaroopa ... ]
 
+## Lyrics (Devanagari)
+
+भाव भय भंजन शेष शयन हरि
+प्रणव स्वरूप नारायण
+राजीव लोचन आदि सनातन
+बंध विमोचन नारायण
+पद्मनाभ प्रभु कमल मनोहर
+वैकुंठपते नारायण (2) [ प्रणव स्वरूप ... ]
 ## Meaning
 
 Glory to Lord Hari (Narayana), the one reclining on the Celestial Serpent Sesha and the one who removes the fear of worldly sorrows. O Lord, You are the embodiment of the Primordial sound (Om), the one having eyes resembling a lotus, one who is eternal from the beginning, one who frees us from the cycle of birth and death. You are the captivating Lord from whose navel rose the Lotus of Creation and Your abode is Vaikunta.

@@ -30,6 +30,13 @@ Sri Buddha Deva Bhajo Bhajorey Bhajo Shirdi Sai Baba Bhajo Bhajorey Bhajo
 Sri Raghu Rama Bhajo Govinda Krishna Bhajo
 Sri Sathya Sai Bhajo Bhajorey Bhajo
 
+## Lyrics (Devanagari)
+
+अल्लाह नाम भजो भजो रे भजो मौला नाम भजो भजो रे भजो
+नानक येसु महावीर नाम भजो
+श्री बुद्ध देव भजो भजो रे भजो शिरडी साई बाबा भजो भजो रे भजो
+श्री रघु राम भजो गोविंद कृष्ण भजो
+श्री सत्य साई भजो भजो रे भजो
 ## Meaning
 
 Chant the divine names Allah, Maulah, Nanak, Mahavir, Buddha, Shirdi Sai Baba, Rama, Govinda, Krishna and Sri Sathya Sai.

@@ -29,6 +29,12 @@ Lambodharaya Om Namah Om [ Gowri Suthaya ... ]
 Vighneshwaraya Om Namah Om
 Bhava Dukha Bhanjana Om Namah Om
 
+## Lyrics (Devanagari)
+
+गौरी सुठय ॐ नमः ॐ
+लम्बोदराय ॐ नमः ॐ [ गौरी सुठय ... ]
+विघ्नेश्वराय ॐ नमः ॐ
+भाव दुख भंजन ॐ नमः ॐ
 ## Meaning
 
 We bow to Lord Ganesha, son of Mother Gowri, remover of obstacles and destroyer of sorrows.

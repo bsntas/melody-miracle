@@ -28,6 +28,12 @@ Patitha Pavana Janaki Jeevana Sita Mohana Ram
 Ayodhya Vasi Ram Ram Ram Dasharatha Nandana Ram
 Patitha Pavana Janaki Jeevana Sita Mohana Ram
 
+## Lyrics (Devanagari)
+
+अयोध्या वासी राम राम राम दशरथ नंदन राम
+पतित पावन जानकी जीवन सीता मोहन राम
+अयोध्या वासी राम राम राम दशरथ नंदन राम
+पतित पावन जानकी जीवन सीता मोहन राम
 ## Meaning
 
 Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the consort of Sita and whose name purifies the deprived.

@@ -30,6 +30,13 @@ Paramatma Jaya Hari Om
 Parabrahma Sai Hari Om
 Hari Om Hari Om Jaya (Sai) Hari Om
 
+## Lyrics (Devanagari)
+
+जय नारायण जय हरि ॐ
+हरि ॐ हरि ॐ हरि ॐ साई ॐ [ जय नारायण ... ]
+परमात्मा जय हरि ॐ
+परब्रह्म साई हरि ॐ
+हरि ॐ हरि ॐ जय (साई) हरि ॐ
 ## Meaning
 
 Victory to Lord Narayana also hailed as Lord Hari. Chant the powerful mantra "Hari Om". Victory to Lord Sai, the Supreme Soul who is none other than Lord Hari.

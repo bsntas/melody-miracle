@@ -31,6 +31,16 @@ Vidya Vijaya Saraswathi
 Shruthi Laya Gaananaya Veena Pusthaka
 Paani Geervani Saraswathi
 
+## Lyrics (Devanagari)
+
+चतुर्मुख भारये माम् पाहि
+वाग्देवी वाणी सरस्वती
+अमले कमलासन साहितय
+अद्भुत चरिथेय सरस्वती
+जय जय साई डायलाकारी
+विद्या विजय सरस्वती
+श्रुथि लय गांअनय वीणा पुस्तक
+पानी गीर्वाणी सरस्वती
 ## Meaning
 
 O Mother Saraswathi, the consort of the four-headed Lord Brahma, protect us. You are the Goddess of speech and sound. You are seated in the posture of lotus and is the one with extraordinary character. You are the embodiment of the highest knowledge, holding a book as its symbol and the Veena on the other hand. You are the Goddess of music and rhythm and Your arrow is speech (Geervani).

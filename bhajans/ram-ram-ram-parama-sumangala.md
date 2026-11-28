@@ -29,6 +29,12 @@ Janani Janaki Jeevana Ram
 Jai Jai Ram Sai Ram Jayatu Jayatu Rama
 Parama Sumangala Ram Ram Ram
 
+## Lyrics (Devanagari)
+
+राम राम राम परम सुमंगल राम राम राम
+जननी जानकी जीवन राम
+जय जय राम साई राम जयतु जयतु राम
+परम सुमंगल राम राम राम
 ## Meaning
 
 The name of Ram is highly auspicious. Lord Rama is the life of the universal Mother Janaki (Sita). Victory to Lord Ram and Lord Sai, whose names are highly auspicious.

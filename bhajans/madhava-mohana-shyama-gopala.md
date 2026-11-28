@@ -30,6 +30,14 @@ Meera Ke Prabhu Giridhara Bala
 Shyama Manohara Hey Nandalala
 Parthi Pureeshwara Sai Gopala
 
+## Lyrics (Devanagari)
+
+माधव मोहन श्याम गोपाल
+मुरलीधर मुकुंद गोपाल
+द्वापर युग मे कृष्ण गोपाल
+मीरा के प्रभु गिरिधर बाल
+श्याम मनोहर हे नंदलाल
+पर्ती पुरीश्वर साई गोपाल
 ## Meaning
 
 Lord Gopala who had taken birth in the Dwapara age, Lord of Meera, son of Nanda has come again as Sai Gopala at Parthi.

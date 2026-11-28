@@ -17,6 +17,13 @@ Brindavana Bala Hey Gopi Lola
 Mana Mohana Hey Shyama Gopala
 Madhusudhana Hey Sai Gopala [ Ravela Ravela ... ]
 
+## Lyrics (Telugu)
+
+కరుణాలవాల హే నందలాల
+రావేలా రావేలా రావే గోపాల
+బృందావన బాల హే గోపి లోల
+మన మోహన హే శ్యామ గోపాల
+మధుసూధనా హే సాయి గోపాల [ రావేలా రావేలా ... ]
 ## Meaning
 
 O Compassionate son of Nanda, Gopala (Krishna), residing in Brindavan, the enchanter of Gopis and the destroyer of demon Madhu, please come. O Lord Sai, please come, You are none other than Gopala.

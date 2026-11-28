@@ -31,6 +31,15 @@ Sathya Sai Prema Sai
 Sab Dharmon Ke Baba Sai
 Sai Parameshwara
 
+## Lyrics (Devanagari)
+
+साई अवतार युग अवतार
+दीन दयाल संकट हार [ साई अवतार ... ]
+साई ब्रह्म साई विष्णु
+साई महेश्वर [ साई अवतार ... ]
+सत्य साई प्रेम साई
+सब धर्मों के बाबा साई
+साई परमेश्वर
 ## Meaning
 
 O Supreme Lord Sai, O Incarnation of this Kali Age, You are the protector of the meek, the remover of danger. You are Brahma (Creator), Vishnu (Sustainer) and Maheshwara (Destroyer of evil) and the beloved Sai of devotees. Chant the name of the Lord of Lords, Lord Sathya Sai, Prema Sai, who loves all true religions.

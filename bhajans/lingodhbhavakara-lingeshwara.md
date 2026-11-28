@@ -29,6 +29,11 @@ Lingodhbhavakara Lingeshwara
 Partheeshwara Maam Paahi Prabho
 Paahi Prabho Maam Dehi Vibho
 
+## Lyrics (Devanagari)
+
+लिंगोद्भवकर लिंगेश्वर
+पर्तीश्वर माम् पाहि प्रभो
+पाहि प्रभो माम् देहि विभो
 ## Meaning
 
 Protect us O Sai, the Lord of Parthi, You are Lingeshwara and the one who creates Lingam out of His own Self.

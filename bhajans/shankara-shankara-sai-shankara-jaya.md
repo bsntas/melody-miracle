@@ -30,6 +30,16 @@ Jaya Jaya Jaya Shiva (Shiva Sai) Om
 Jaya Jaya Jaya Shiva ( Sai ) Om (3)
 Shiva Om Sai Om (2)
 
+## Lyrics (Devanagari)
+
+शंकर शंकर साई शंकर जय जय जय शिव ॐ
+जय जय जय शिव (शिव साई) ॐ
+शिरडी महेश शिव परमेष जय जय जय शिव ॐ
+जय जय शिव साई ॐ
+पर्ती महेश प्रणवाकार जय जय जय शिव ॐ
+जय जय जय शिव (शिव साई) ॐ
+जय जय जय शिव ( साई ) ॐ (3)
+शिव ॐ साई ॐ (2)
 ## Meaning
 
 Chant the name of Lord Shankara (Shiva) who is none other than Lord Sai, Lord of Shirdi and Parthi, the very embodiment of the Primordial Sound 'Om'.

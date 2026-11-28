@@ -28,6 +28,11 @@ Shambho Murarey Shankara Murarey
 Murahara Phani Dhara Shankara Murarey
 Shambho Murarey Shankara Murarey [ Murahara Phani ... ]
 
+## Lyrics (Devanagari)
+
+शम्भो मुरारे शंकर मुरारे
+मुरहर फणि धर शंकर मुरारे
+शम्भो मुरारे शंकर मुरारे [ मुरहर फणि ... ]
 ## Meaning
 
 Sing the Glory of Lord Shankara (Shiva), the slayer of the three demons of Tripura and the one who adorns the serpent around His neck.

@@ -30,6 +30,14 @@ Sri Sai Deva Sri Sai Deva [ Bhava Bhaya ... ]
 Guru Hai Sath Chith Ananda Deva
 Ananda Deva Sri Sai Deva
 
+## Lyrics (Devanagari)
+
+अरुण रमन श्री गुरु देव
+शेष रमन सद्गुरु देव [ अरुण रमन ... ]
+भाव भय हरण श्री साई देव
+श्री साई देव श्री साई देव [ भाव भय ... ]
+गुरु है सत् चित्त आनंद देव
+आनंद देव श्री साई देव
 ## Meaning
 
 O Lord Sai, the divine Preceptor, You are the one who protects us from fear and worldly miseries. You are the embodiment of existence, awareness and bliss. You are verily Lord Arunachaleshwara (Shiva) who enlightened Saint Ramana and His Preceptor Saint Seshadri Swamigal.

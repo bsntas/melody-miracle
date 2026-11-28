@@ -29,6 +29,12 @@ Govinda Gopala Hrudaya Vihari [ Govinda Gopala ... ]
 Nanda Kumara Navaneetha Chora
 Parthi (Hrudaya) Vihara Bada Chitha Chora
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल प्रभु गिरिधारी
+गोविंद गोपाल हृदय विहारी [ गोविंद गोपाल ... ]
+नंद कुमार नवनीत चोर
+पर्ती (हृदय) विहार बड़ा चित्त चोर
 ## Meaning
 
 Glory to Lord Krishna, who is the protector of cows, the one who lifted the Govardhana hill and the one who is the indweller of our hearts. The one who is the son of Nanda and the one who stole butter in Gokula, is verily Sai, the Lord of Parthi who steals our hearts.

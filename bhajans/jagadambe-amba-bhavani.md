@@ -30,6 +30,15 @@ Narayani Mangala Karini
 Sayeeshwari Sankata Harini
 Sarveshwari Sai Janani
 
+## Lyrics (Devanagari)
+
+जगदम्बे अम्बा भवानी
+जगन्माता मंगल दायिनी
+जगदीश्वरी साई जननी [ जगदम्बे अम्बा ... ]
+परमेश्वरी पर्ती शिवानी
+नारायणी मंगल कारिणी
+साईश्वरी संकट हरिणी
+सर्वेश्वरी साई जननी
 ## Meaning
 
 Bhavani, Parameshwari, Jagadeeshwari, Narayani, Jagadambe, Sarveshwari are the various names of the same Mother who confers auspiciousness, the one who removes misery who is verily Mother Sai of Parthi.

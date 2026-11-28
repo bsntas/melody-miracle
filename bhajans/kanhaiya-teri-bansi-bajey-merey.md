@@ -32,6 +32,14 @@ Gopala Gopala
 Govinda Govinda Govinda Gopala
 Sai Krishna Sai Ram
 
+## Lyrics (Devanagari)
+
+कन्हैया तेरी बंसी बजे मेरे लाल
+निस दिन में भजूं तेरो नाम [ कन्हैया तेरी ... ]
+हे नंदलाल गोपाल
+गोपाल गोपाल
+गोविंद गोविंद गोविंद गोपाल
+साई कृष्ण साई राम
 ## Meaning
 
 Play Your enchanting flute, dear Lord Krishna, while I chant Your name everyday. O Lord Gopala (Krishna), the beloved son of Nanda, You are Govinda, the protector of cows and verily Sai Krishna and Sai Rama.

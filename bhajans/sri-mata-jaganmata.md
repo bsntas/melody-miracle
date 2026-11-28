@@ -26,6 +26,12 @@ Sai Mata Shashi Gowri Mata
 Dharani Mata Paripoorani Mata
 Jagadharani Mata Bhava Haarini Mata
 
+## Lyrics (Devanagari)
+
+श्री माता जगन्माता
+साई माता शशि गौरी माता
+धरणी माता परिपूरनी माता
+जगाधरी माता भाव हारिणी माता
 ## Meaning
 
 O Mother Sai, the mother of the Universe, the mother of auspiciousness, the one who fulfills all our wishes and liberate us from this materialistic world, who is none other than the Mother Earth, our salutations to You.

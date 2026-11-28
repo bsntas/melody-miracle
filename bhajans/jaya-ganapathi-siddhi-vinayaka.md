@@ -32,6 +32,15 @@ Prathama Poojana Gananayaka
 Chandrashekara Shambho Nandana
 Ganapathi Sri Shubha Dayaka [ Jai Ganesh Jai Ganesh ... ]
 
+## Lyrics (Devanagari)
+
+जय गणपति सिद्धि विनायक
+जय गणपति मंगल दायक
+जय गणेश जय गणेश जय गणेश गिरिजा सुत जय श्री गणेश
+मोदक हस्त सिंदूर शोभित
+प्रथम पूजन गणनायक
+चंद्रशेखर शम्भो नंदन
+गणपति श्री शुभ दायक [ जय गणेश जय गणेश ... ]
 ## Meaning
 
 Praise be to Lord Ganesha, the one who grants spiritual prowess. He is the son of Mother Parvathi. He relishes Modaks, and is adorned with vermillion. He is worshipped primordially. He is the son of Lord Shiva, who holds the crescent moon in His hair locks. Victory to Lord Ganesha, the bestower of auspiciousness.

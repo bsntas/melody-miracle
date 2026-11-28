@@ -27,6 +27,12 @@ Shyama Harey Ghana Shyama Harey
 Janaki Jeevana Rama Harey
 Radha Madhava Shyama Harey
 
+## Lyrics (Devanagari)
+
+राम हरे रघु राम हरे
+श्याम हरे घन श्याम हरे
+जानकी जीवन राम हरे
+राधा माधव श्याम हरे
 ## Meaning
 
 Sing the glory of Lord Rama of Raghu clan, the very life of Mother Janaki and the glory of Lord Shyama (Krishna), the dark complexioned one who is dear to Radha.

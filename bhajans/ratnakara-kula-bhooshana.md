@@ -27,6 +27,12 @@ Rajeeva Nayana Sai Narayana [ Ratnakara ... ]
 Eshwaramba Nandana (Hey)
 Tribhuvana Palana (Vanditha) Mrudu Charana
 
+## Lyrics (Devanagari)
+
+रत्नाकर कुल भूषण
+राजीव नयन साई नारायण [ रत्नाकर ... ]
+ईश्वराम्बा नंदन (हे)
+त्रिभुवन पालन (वन्दित) मृदु चरण
 ## Meaning
 
 Oh Lotus-Eyed Lord Sai Narayana! You are the jewel of the Ratnakara dynasty. Oh Darling son of Mother Eshwaramba and the sustainer of all creation. Your soft, Lotus Feet are worshipped and adored by the entire universe.

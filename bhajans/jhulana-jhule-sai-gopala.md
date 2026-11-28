@@ -30,6 +30,13 @@ Govinda Giridhara Gokula Bala
 Shyama Manohara Muraliwala
 Shobhita Sundara Prem Hindola
 
+## Lyrics (Devanagari)
+
+झूलन झूले साई गोपाल
+कृष्ण नटवर नंदलाल [ झूलन झूले ... ]
+गोविंद गिरिधर गोकुल बाल
+श्याम मनोहर मुरलीवाला
+शोभित सुंदर प्रेम हिंडोल
 ## Meaning
 
 Oh Gopala, rock in the swing of my heart, the mischievous son of Nanda. Govinda, the dark-complexioned boy of Gokul who held the Govardhana mountain high, has the Flute in His hand and a bewitching smile on His face.

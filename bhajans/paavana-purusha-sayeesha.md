@@ -35,6 +35,18 @@ Sathya Sayeesha Shritha Bharana (Jai)
 Bhaktha Paalana Shritha Bharana
 Parthivasa Aashritha Bharana [ Sathya Sayeesha ... ]
 
+## Lyrics (Kannada)
+
+ಪಾವನ ಪುರುಷ ಸಯೀಷಾ
+ಶರಣರ ಕಾವ ಸರ್ವೇಶ
+ಸೌಮ್ಯ ರೂಪ ಸತ್ಯ ಬಾಬಾ
+ಕಾವುದೈ ಕೈ ಮುಗಿವೆ [ ಪಾವನ ... ]
+ಚಿತ್ರವತಿ ನಧಿ ತೀರಾ ನಿವಾಸ
+ಶಿಷ್ಟ ಜನವನ ಮುನಿ ಶರಣ
+ಇಶಾ ಜಗತ್ರಯ ಮೂಲ ವಿಕಾಸ
+ಸತ್ಯ ಸಯೀಷಾ ಶ್ರಿತ ಭರಣ (ಜೈ)
+ಭಕ್ತ ಪಾಲನಾ ಶ್ರಿತ ಭರಣ
+ಪಾರ್ಥಿವಾಸ ಆಶ್ರಿತ ಭರಣ [ ಸತ್ಯ ಸಯೀಷಾ ... ]
 ## Meaning
 
 Salutations to the Supreme Lord, Sai, who protects all those who surrender to Him. Salutations to the gentle and pleasing Lord whose abode is Puttaparthi, on the banks of river Chitravathi. The sages and the noblest of men surrender to You, O Sai, You are the source and sustenance for all the three worlds. Victory unto Thee, O Lord Sathya Sai, the protector and sustainer of all devotees and the one who bears the burden of all those who take refuge in You.

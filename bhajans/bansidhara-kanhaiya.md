@@ -29,6 +29,12 @@ Giridhari Gopa Bala Brindavana Vihara [ Bansidhara ... ]
 Govinda Madhava Harey Madhusudhana Mukunda
 Radhey ( Sai ) Govinda Radhey ( Sai ) Gopala Radhey ( Sai ) Govinda Radhey ( Sai )
 
+## Lyrics (Devanagari)
+
+बंसीधर कन्हैया घन श्याम सुंदर
+गिरिधारी गोप बाल बृन्दावन विहार [ बंसीधर ... ]
+गोविंद माधव हरे मधुसूदन मुकुंद
+राधे ( साई ) गोविंद राधे ( साई ) गोपाल राधे ( साई ) गोविंद राधे ( साई )
 ## Meaning
 
 Chant the various names of Lord Krishna - Govinda, Madhava, Madhusudhana, Mukunda, Sai Gopala, the one who plays the enchanting flute and who resides in Brindavan. He is verily Lord Sai.

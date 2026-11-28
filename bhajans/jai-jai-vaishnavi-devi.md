@@ -30,6 +30,13 @@ Jai Jai Ma Jai Jai Ma Jai Jai Ma Sai Ma [ Jai Jai Vaishnavi ... ]
 Sheravali Ma Jyotavali Ma
 Pahadavali Ma, Jai Jaga Janani Sai Ma [Jai Ma ... ]
 
+## Lyrics (Devanagari)
+
+जय जय वैष्णवी देवी माँ जय जय वैष्णवी देवी माँ
+जय माँ जय माँ जय माँ साई माँ
+जय जय माँ जय जय माँ जय जय माँ साई माँ [ जय जय वैष्णवी ... ]
+शेरावाली माँ जोतावाली माँ
+पहाड़ावाली माँ, जय जग जननी साई माँ [जय माँ ... ]
 ## Meaning
 
 Victory to Mother Sai, Mother of the Universe. She is none other than Mother Vaishnavi the effulgent one who rides the lion and dwells in the mountains.

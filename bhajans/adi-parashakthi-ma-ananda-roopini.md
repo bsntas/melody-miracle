@@ -30,6 +30,13 @@ Teri Mahima Jo Koi Gave
 Janam Janam Ka Dukh Bisrave
 Premamayi Sai Ma Sathya Swaroopini Ma [ Parthi Nivasini Ma ... ]
 
+## Lyrics (Devanagari)
+
+आदि पराशक्ति माँ आनंद रूपिणी माँ
+पर्ती निवासिनी माँ जगदोद्धारिणी माँ
+तेरी महिमा जो कोई गावे
+जनम जनम का दुख बिसरावे
+प्रेममयी साई माँ सत्य स्वरूपिणी माँ [ पर्ती निवासिनी माँ ... ]
 ## Meaning
 
 O Mother Sai, the resident of Parthi, You are the supreme power and the embodiment of Bliss who sustains the universe. Those who sing Your glory would be free from miseries accumulated from multiple lives. You are suffused with Love and is verily the supreme Truth.

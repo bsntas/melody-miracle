@@ -30,6 +30,13 @@ Shirdi Pureeshwara Shiva Shankara
 Parthi Pureeshwara Parameshwara
 Hrudayeshwara Sayeeshwara
 
+## Lyrics (Devanagari)
+
+नटराज नमामि शंकर
+शिव राज शिव शिव शंकर [ नटराज नमामि ... ]
+शिरडी पुरीश्वर शिव शंकर
+पर्ती पुरीश्वर परमेश्वर
+हृदयेश्वर साईश्वर
 ## Meaning
 
 We offer our humble salutations to Lord Shankara (Shiva) who is the source of all dance forms. We pray to Shirdi Sai and Sathya Sai, incarnations of Shiva. We pray to Sai who resides in the hearts of the devoted.

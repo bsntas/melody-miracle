@@ -31,6 +31,14 @@ Vanamala Ghana Murali Bansidhari
 Krishna Murari Natavara Naagara Shourie
 Brindavana Sanchari Shyama (Sai) Murari
 
+## Lyrics (Devanagari)
+
+नील मेघ श्याम गोवर्धन गिरिधारी
+पर्ती विहारी साई मुरारी
+बृज गोपी प्रिय नंदन रास विहारी
+वनमाला घन मुरली बंसीधारी
+कृष्ण मुरारी नटवर नागर शौरी
+बृन्दावन संचारी श्याम (साई) मुरारी
 ## Meaning
 
 Salutations to Lord Krishna who is majestic like a dark blue cloud and who lifted Mount Govardhana. He annihilated demon Mura to protect the saintly people. In the land of Brij, He was dear to all cowherd people. He engaged the Gopis in Raasa leela (divine dance). Wearing a garland of Tulasi, playing the divine flute, indulging in playful mischief, He made Brindavan a heaven on earth. He is none other than our beloved Sai who resides in Parthi to uplift the mankind.

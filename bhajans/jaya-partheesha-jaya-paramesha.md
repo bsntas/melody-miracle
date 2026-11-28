@@ -29,6 +29,13 @@ Jatadhara Jaya Sai Shankara
 Vijayee Bhava Tava Sharanam Dehi
 Sharanam Dehi
 
+## Lyrics (Devanagari)
+
+जय पार्थीश जय परमेष
+जय गौरीश जय गंगाधर
+जटाधर जय साई शंकर
+विजयी भाव तव शरणम देहि
+शरणम देहि
 ## Meaning
 
 Victory to Lord Shiva, Lord of Gowri, who bears Mother Ganges in His matted locks, who is the personification of Supreme Consciousness, who is Sai Shankara, the Lord of Parthi. O Lord, I sing Your praises and seek Your protection.

@@ -29,6 +29,13 @@ Bhagawathi Bharati Devi Saraswathi
 Ambe Bhavani Lakshmi Narayani
 Parthi Nivasini Sai Janani
 
+## Lyrics (Devanagari)
+
+दुर्गे दुर्गे देवी दुर्गति नाशिनी
+काली काली महा काली कपालिनी [ दुर्गे दुर्गे ... ]
+भगवती भारती देवी सरस्वती
+अम्बे भवानी लक्ष्मी नारायणी
+पर्ती निवासिनी साई जननी
 ## Meaning
 
 Chant the name of Durga, the goddess who removes poverty. Chant the name of Kaali, the goddess who adorns the garland of skulls (of evil doers). O Mother Sai, You are also adored as Bhagawathi, Bharati, Saraswathi, Bhavani and Lakshmi.

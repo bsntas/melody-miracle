@@ -30,6 +30,13 @@ Narayanam Sriman Narayanam
 Bhaja Mana Narayanam
 Bhaja Mana Bhaja Mana Narayanam
 
+## Lyrics (Devanagari)
+
+नारायणं भज नारायणं
+नारायणं हरि नारायणं
+नारायणं श्रीमान नारायणं
+भज मन नारायणं
+भज मन भज मन नारायणं
 ## Meaning
 
 Sing the glory of Lord Narayana, O mind. Sing the Holy Name of Lord Narayana, the abode of all beings.

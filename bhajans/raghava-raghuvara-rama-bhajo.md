@@ -32,6 +32,15 @@ Raghupathi Raghava Rama Bhajo Murali Madhava Shyama Bhajo
 Nanda Nandana Shyama Bhajo Dasharatha Nandana Rama Bhajo
 Sai Sundara Naama Bhajo
 
+## Lyrics (Devanagari)
+
+राघव रघुवर राम भजो
+मंदार गिरिधर श्याम भजो [ राघव रघुवर ... ]
+तुलसीदास प्रभो राम भजो
+मीरा मोहन श्याम भजो
+रघुपति राघव राम भजो मुरली माधव श्याम भजो
+नंद नंदन श्याम भजो दशरथ नंदन राम भजो
+साई सुंदर नाम भजो
 ## Meaning
 
 Sing the praises of Lord Rama (Raghava) of Raghu lineage, the Lord of Saint Tulasidas, the son of Dasharatha and of Shyama (Lord Krishna), who lifted the Mandara mountain, the Lord of Meera, the one who delights everyone with lilting music of His Flute, the son of Nanda. Praise our beautiful (Sundara) Lord Sai.

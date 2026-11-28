@@ -28,6 +28,11 @@ Hara Shiva Shankara Shashankha Shekara Hara Bham Hara Bham Bham Bham Bolo
 Bhava Bhayankara Girija Shankara Dhimi Dhimi Dhimi Thaka Narthana Kelo
 Hara Shiva Shankara Shashankha Shekara Hara Bham Hara Bham Bham Bham Bolo [ Bhava Bhayankara ... ]
 
+## Lyrics (Devanagari)
+
+हर शिव शंकर शशांक शेखर हर भं हर भं भं भं बोलो
+भाव भयंकर गिरिजा शंकर धिमि धिमि धिमि थक नर्तन केलो
+हर शिव शंकर शशांक शेखर हर भं हर भं भं भं बोलो [ भाव भयंकर ... ]
 ## Meaning
 
 Chant the name of Lord Shiva, dancing to the rhythm of drums. Shankara, Lord of Girija, destroys the fear of the cycle of birth and death.

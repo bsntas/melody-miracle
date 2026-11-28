@@ -16,6 +16,12 @@ Koi Kahey Tujhe Yeshu Bhagawan
 Koi Kahey Allah Tero Naam
 Sai Baba Sai Baba Parthipuri Sai Baba
 
+## Lyrics (Devanagari)
+
+कोई कही तुझे राम कोई कही तुझे श्याम
+कोई कही तुझे येशु भगवान
+कोई कही अल्लाह तेरो नाम
+साई बाबा साई बाबा पर्तीपुरी साई बाबा
 ## Meaning
 
 People say You are Lord Rama, Shyam (Lord Krishna), Lord Jesus and some say Your name is Allah. O Lord Sai Baba, You are verily all the Gods and You reside in Puttaparthi.

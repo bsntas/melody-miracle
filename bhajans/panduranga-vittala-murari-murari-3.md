@@ -25,6 +25,10 @@ S R2 M1 P N2 SS N1 D2 N1 P M1 G1 R2 SIn the Key of C:C D F G B C C B♭ A B♭ G
 Panduranga Vittala Murari Murari (3)
 Vittala Murari Ranga Vittala Murari (2)
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्टल मुरारी मुरारी (3)
+विट्टल मुरारी रंग विट्टल मुरारी (2)
 ## Meaning
 
 Sing the glory of Lord Panduranga Vittala, who is none other than Lord Krishna, the slayer of demon Mura.

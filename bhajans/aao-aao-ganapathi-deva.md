@@ -18,6 +18,14 @@ Eshwaramba Nandana Sathya Sai Deva
 Vamana Roopa Varana Deva
 Vanchita Dayaka Sai Guru Deva (2)
 
+## Lyrics (Devanagari)
+
+आओ आओ गणपति देव
+आओ आओ साई गुरु देव [ आओ आओ ... ]
+ईश्वरी नंदन गजमुख देव
+ईश्वराम्बा नंदन सत्य साई देव
+वामन रूप वरन देव
+वंचित दायक साई गुरु देव (2)
 ## Meaning
 
 Welcome Lord Ganesha, the elephant-faced son of Mother Parvathi. You are none other than Lord Sathya Sai, the son of Eshwaramba. The short statured Lord, our Divine Teacher Sai, fulfills our desires.

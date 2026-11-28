@@ -27,6 +27,12 @@ Aao Aao [ Charana Kamala ... ]
 Hari Narayana Hari Narayana
 Sai Narayana Sathya Narayana
 
+## Lyrics (Devanagari)
+
+चरण कमल दीजो (मुझे)
+आओ आओ [ चरण कमल ... ]
+हरि नारायण हरि नारायण
+साई नारायण सत्य नारायण
 ## Meaning
 
 Welcome O Lord Hari Narayana. You are verily Lord Sai and Lord Sathya Narayana. Please come, O Lord, and grant us the divine vision of Your Lotus Feet.

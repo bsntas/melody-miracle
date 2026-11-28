@@ -34,6 +34,16 @@ Sathya Sai Narayana
 
 Sai Narayana (3)
 
+## Lyrics (Devanagari)
+
+मोहन रंग साई नारायण
+केशव नारायण [ मोहन रंग ... ]
+नरहरि नारायण
+मुरहर नारायण
+श्री सत्य नारायण
+सत्य साई नारायण
+
+साई नारायण (3)
 ## Meaning
 
 O Lord Sai Narayana, enamored by your divine charms, we sing the praise of Your several names - Keshava, Narahari, Murahara.

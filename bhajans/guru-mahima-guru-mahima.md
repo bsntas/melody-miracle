@@ -15,6 +15,11 @@ Guru Mahima Guru Mahima Apaara Mahima Guru Mahima
 Kim Vachaniyam Guru Mahima Kima Vachaniyam Guru Mahima [ Guru Mahima ... ]
 Satchidanadam Guru Mahima Patitha Pavanam Guru Mahima [ Guru Mahima ... ]
 
+## Lyrics (Devanagari)
+
+गुरु महिमा गुरु महिमा अपार महिमा गुरु महिमा
+किम वचनियम गुरु महिमा कीम वचनियम गुरु महिमा [ गुरु महिमा ... ]
+सचिदनदं गुरु महिमा पतित पावनम् गुरु महिमा [ गुरु महिमा ... ]
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

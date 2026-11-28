@@ -29,6 +29,12 @@ Ganadhipa Jaya Gajanana [ Lambodhara ... ]
 Phaalachandra Dhara Gaja Karneshwara
 Partheeshwara Maam (Sayeeshwara Maam) Paahi Prabho
 
+## Lyrics (Devanagari)
+
+लम्बोदर जय गौरी सुत
+गणाधिप जय गजानन [ लम्बोदर ... ]
+फालचन्द्र धर गज कर्णेश्वर
+पर्तीश्वर माम् (साईश्वर माम्) पाहि प्रभो
 ## Meaning
 
 Victory to Lord Ganesha, the big-bellied one, the Lord of the Ganas (Shiva's army) and the son of Mother Gowri (Parvathi). Victory to the elephant-faced Lord who adorns the crescent moon on His forehead and who has big ears like that of an elephant. Protect me Lord Sai, the Lord of Parthi. You are none other than Lord Ganesha.

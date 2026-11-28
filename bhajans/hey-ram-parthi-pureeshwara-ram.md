@@ -32,6 +32,15 @@ Kausalyatmaja Ram
 Ravana Mardhana Ram
 Pavana Putra Priya Ram (Hey) [ Patitha Pavana ... ]
 
+## Lyrics (Devanagari)
+
+हे राम पर्ती पुरीश्वर राम
+हे राम वैदेही प्रिय राम
+हे पतित पावन साई राम
+मणिमय भूषण राम
+कौसल्यात्मज राम
+रावण मर्दन राम
+पावन पुत्र प्रिय राम (हे) [ पतित पावन ... ]
 ## Meaning
 
 Lord Rama, You are the loving prince of Mother Kausalya and beloved Sita. You look handsome adorned with precious gems and jewels. O Slayer of demon King Ravana, You are the redeemer of the downtrodden and worshipped by Hanuman.

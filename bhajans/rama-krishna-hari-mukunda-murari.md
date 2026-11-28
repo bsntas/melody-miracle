@@ -28,6 +28,14 @@ Mukthi Daata Shakthi Daata Vittala Narahari [ Rama Krishna ... ]
 Tulasi Dhara Kandhara Bhaktha Hrudaya Mandira
 Mandaradri Dhara Mukunda Indiresha Sri Hari
 
+## Lyrics (Devanagari)
+
+राम कृष्ण हरि मुकुंद मुरारी
+पांडुरंग पांडुरंग पांडुरंग हरि
+मकर कुण्डल धरी भक्त बंधू शौरी
+मुक्ति दाता शक्ति दाता विट्टल नरहरि [ राम कृष्ण ... ]
+तुलसी धर कन्धर भक्त हृदय मंदिर
+मंदरादरी धर मुकुंद इंदिरेश श्री हरि
 ## Meaning
 
 Chant the names of the Lord Rama, Krishna, Hari, Mukunda, Murari. He is also Lord Panduranga of Pandharpur, who wears fish shaped earrings. He is the near and dear of the forlorn devotee. He is Vittala, who bestows liberation and power. Decorated by a garland of Tulasi leaves, He resides in the temple of the heart. He is the one who supported Mount Mandara, He is the one who liberates, Lord of Indra and is the Supreme Lord, Sri Hari.

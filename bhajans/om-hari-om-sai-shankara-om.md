@@ -29,6 +29,12 @@ Om Hari Om Shirdi Pureeshwara Om
 Parthi Vihari Shivom Trinetra Dhari Shivom
 Patitha Pavana Paahi Mahesha Shiva Shiva Hara Hara Om
 
+## Lyrics (Devanagari)
+
+ॐ हरि ॐ साई शंकर ॐ
+ॐ हरि ॐ शिरडी पुरीश्वर ॐ
+पर्ती विहारी शिवोम त्रिनेत्र धरी शिवोम
+पतित पावन पाहि महेश शिव शिव हर हर ॐ
 ## Meaning
 
 Glory to Lord Sai of Shirdi and Parthi, the very embodiment of Om. O Sai, You are verily Lord Hari and the three-eyed Lord Shiva. O uplifter of the downtrodden, grant us Your protection.

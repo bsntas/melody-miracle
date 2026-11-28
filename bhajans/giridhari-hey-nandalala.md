@@ -29,6 +29,13 @@ Jagata Uddhara Gokula Bala
 Murali Lola Munijana Pala
 Parthi Vihara Sai Gopala
 
+## Lyrics (Devanagari)
+
+गिरिधारी हे नंदलाल
+यशोदा के बाल त्रिभुवन पाल
+जगता उद्धार गोकुल बाल
+मुरली लोल मुनिजन पाल
+पर्ती विहार साई गोपाल
 ## Meaning
 
 Oh Giridhari, the son of Nanda and Yashoda The protector and sustainer of all the three worlds The liberator of the world and the boy of Gokula The player of flute and the protector of the Saints and Rishis Oh Lord Sai Gopala who wanders in Parthi.

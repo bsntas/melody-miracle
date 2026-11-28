@@ -29,6 +29,13 @@ Damodara Janardhana Muralidhara Mana Mohana
 Namo Sai Narayanaya Namo Sathya Narayanaya
 Namo Sai Narayanaya
 
+## Lyrics (Devanagari)
+
+गिरिधर गोविंद गोपाल घन श्याम नंदलाल
+मन मोहन मधुसूदन हे माधव [ गिरिधर गोविंद ... ]
+दामोदर जनार्धन मुरलीधर मन मोहन
+नमो साई नारायणाय नमो सत्य नारायणाय
+नमो साई नारायणाय
 ## Meaning
 
 Chant the various names of Lord Krishna, the divine flutist and the beautiful son of Nanda. Lord Krishna with a dark complexion is the slayer of the demon Madhu. Salutations to the Lord Sai who is verily Narayana.

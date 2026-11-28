@@ -29,6 +29,13 @@ Tejonmaya Vigraha Linga
 Iha Para Sukha Dayaka, Esha (Sai), Iha Para Sukha Dayaka
 Om Namah Shivaya, Shivaya Namah Om (3)
 
+## Lyrics (Devanagari)
+
+अरुणाचल शिव, अरुणाचल शिव, अरुणाचल शिव, अरुण शिव
+अक्षय लिंग आत्मा लिंग
+तेजोमय विग्रह लिंग
+इह पर सुख दायक, ईश (साई), इह पर सुख दायक
+ॐ नमः शिवाय, शिवाय नमः ॐ (3)
 ## Meaning
 
 O Lord Shiva, You reside in the Arunachala hill in the form of imperishable Atma Linga, the effulgent symbol, which bestows peace and happiness in this and the higher world. O Lord, salutations to Thee, the embodiment of the Primordial sound "Om".

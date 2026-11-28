@@ -29,6 +29,13 @@ Allah Yesu Guru Grantha Govinda
 Maulah Sai Mahavira Madhava
 Zohrashtra Buddha Sai Shankara [ Sai Deva ... ]
 
+## Lyrics (Devanagari)
+
+सर्व धर्म प्रिय साई देव
+साई देव देव देव [ सर्व धर्म ... ]
+अल्लाह येसु गुरु ग्रंथ गोविंद
+मौला साई महावीर माधव
+ज़ोहराष्ट्र बुद्ध साई शंकर [ साई देव ... ]
 ## Meaning
 
 Salutations to Lord Sai who is the embodiment of all religions and faiths. He is none other than Allah, Jesus, Nanak, Mahavir, Krishna, Buddha and Zohrashtra.

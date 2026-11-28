@@ -32,6 +32,16 @@ Yesuvai Avataram Seidavane
 Ellaiyilla Karunai Kadalallavo
 Nambinarkku Arulbavan Niyallavo
 
+## Lyrics (Tamil)
+
+அல்லாஹ் இயேசு நீயன்றோ
+அனைத்துமே சாய் உன் உருவமன்றோ
+மக்க மதினா வாழ் தெய்வமன்றோ
+நபிகள் நாயகம் நீயல்லவோ
+புத்த மகாவீர் ஸ்ஓராஷ்ட்ரனுமை
+இயேசுவை அவதாரம் செய்டவனே
+எல்லையில்லா கருணை கடலல்லவோ
+நம்பினார்க்கு அருள்பவன் நீயல்லவோ
 ## Meaning
 
 Lord Sai, You are Allah and Jesus. Everything visible is Your own form. You are the Lord of Mecca and Madina as well as Mohammad Nabi. Incarnated previously as Buddha, Mahavir, Zoroaster and Jesus, You are the boundless ocean of compassion and the Lord who blesses the faithful.

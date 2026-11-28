@@ -28,6 +28,11 @@ Govinda Govinda Gayiyere Bhajo Radhey Gopala Krishna Gayiye
 Murali Manohara Gayiyere Bhajo Nanda Ke Lal Prabhu Gayiye
 Giridhari Giridhari Gayiyere Maayi Meera Ke Nath Prabhu Gayiye (2)
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद गाइये रे भजो राधे गोपाल कृष्ण गाइये
+मुरली मनोहर गाइये रे भजो नंद के लाल प्रभु गाइये
+गिरिधारी गिरिधारी गाइये रे माई मीरा के नाथ प्रभु गाइये (2)
 ## Meaning
 
 Sing the name of Lord Krishna - Govinda, Gopala and worship the Lord of Radha. Sing the name of the handsome flute player and worship the Lord, the son of Nanda. Sing the name of the Lord of Mother Meera.

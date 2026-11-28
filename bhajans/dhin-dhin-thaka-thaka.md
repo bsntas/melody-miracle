@@ -32,6 +32,14 @@ Taal Manjira Dholak Baajey Ghanana Ghanana Ghana Baajey
 Shiva Ji Ke Mandir Mey Ghungroo Jhanana Jhanana Jhana Baajey
 Bajaavey Re Bajaavey Re Bajaavey Damaru [ Shiva Ji Bajaayey ... ]
 
+## Lyrics (Devanagari)
+
+दिन दिन थक थक दिन दिन न बाजे डमरू
+शिव जी बजाये बजाये डमरू [ दिन दिन ... ]
+नर्तन कर शिव राज दर्शन दो शिव राज
+ताल मंजीर ढोलक बाजे घनन घनन घन बाजे
+शिव जी के मंदिर मे घुंघरू झांकन झांकन झन बाजे
+बजावे रे बजावे रे बजावे डमरू [ शिव जी बजाये ... ]
 ## Meaning
 
 Behold as Lord Shiva dances gracefully to the beats of the Damaru (miniature drum), Manjira (cymbals), Dholak (folk drum). His temple resounds with the beautiful sound of the Ghungroo (anklet bells). Worship Lord Shiva as the King of all creation.

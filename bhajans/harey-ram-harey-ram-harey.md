@@ -30,6 +30,13 @@ Govinda Gopala Radha Ke Shyam
 Giridhara Gopala Meera Ke Shyam
 Bolo Ram Bolo Shyam Bolo Sai Ghana Shyam
 
+## Lyrics (Devanagari)
+
+हरे राम हरे राम हरे राम कृष्ण हरे राम
+मुकुंद माधव श्री साई राम [ हरे राम ... ]
+गोविंद गोपाल राधा के श्याम
+गिरिधर गोपाल मीरा के श्याम
+बोलो राम बोलो श्याम बोलो साई घन श्याम
 ## Meaning
 
 Chant the different names of the Lord, Rama, Krishna, Mukunda, Madhava, Govinda, the blue complexioned Gopala who is dear to Radha and Meera.

@@ -29,6 +29,14 @@ Shirdi Sai Parthi Sai Kaho
 Jis Naam Se Shanthi Miley To
 Wohi Naam Baar Baar Kaho
 
+## Lyrics (Devanagari)
+
+अल्लाह कहो चाहे ईश्वर कहो
+बुद्ध नानक महावीर कहो
+येसु पिता ज़ोहराष्ट्र कहो
+शिरडी साई पर्ती साई कहो
+जिस नाम से शांति मिले तो
+वही नाम बार बार कहो
 ## Meaning
 
 Chant repeatedly any of the names of Lord - Allah, Buddha, Nanak, Mahavir, Yesu, Zohrashtra, Shirdi Sai, Parthi Sai - which confers peace.

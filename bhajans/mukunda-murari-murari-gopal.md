@@ -32,6 +32,14 @@ Hey Antaratma Jyothi Hey Jyothi Nandalal
 Sathyam Shivam Shivam Sundaram
 Hey Sundara Roopa Hey Sai Nandalal
 
+## Lyrics (Devanagari)
+
+मुकुंद मुरारी मुरारी गोपाल
+हे गोपाल साई हे साई नंदलाल
+प्रशांति निवासी निवासी नंदलाल
+हे अंतरात्म ज्योति हे ज्योति नंदलाल
+सत्यम शिवम् शिवम् सुंदरम
+हे सुंदर रूप हे साई नंदलाल
 ## Meaning
 
 O Lord Krishna, darling son of Nanda, You are the slayer of demon Mura, You are the effulgent light of the Atma, You are Truth, Auspiciousness and Beauty. You are the embodiment of beauty, You are none other than Lord Sai who resides in Prashanthi.

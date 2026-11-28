@@ -32,6 +32,15 @@ Jai Jai Ram Sai Harey [ Jai Jai Ram Jai Jai Ram ... ]
 Jai Jai Ram Krishna Harey Jai Jai Ram Krishna Harey (3)
 Jai Jai Ram Jai Jai Ram Krishna Harey
 
+## Lyrics (Devanagari)
+
+जय जय राम कृष्ण हरे
+जय जय राम जय जय राम कृष्ण हरे
+जय जय राम कृष्ण हरे
+जय जय राम साई हरे [ जय जय राम जय जय राम ... ]
+
+जय जय राम कृष्ण हरे जय जय राम कृष्ण हरे (3)
+जय जय राम जय जय राम कृष्ण हरे
 ## Meaning
 
 Victory to Lord Rama, Krishna, Hari (Vishnu) and Lord Sai.

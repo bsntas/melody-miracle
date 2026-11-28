@@ -29,6 +29,13 @@ Sai Ram Sai Ram
 Ghana Shyam Ghana Shyam
 Sai Ram Ram Ram Sai Ram [ Ghana Shyam ... ]
 
+## Lyrics (Devanagari)
+
+कब लोगे खबर मोरे राम
+मुझे अपना बनालो घन श्याम
+साई राम साई राम
+घन श्याम घन श्याम
+साई राम राम राम साई राम [ घन श्याम ... ]
 ## Meaning
 
 When will you take notice of me Oh Lord Ram? Let me merge in you Oh dark complexioned Shyam. Chant repeatedly the name of Lord Sai Ram, Ghana Shyam.

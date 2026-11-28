@@ -29,6 +29,13 @@ Radhey Govinda Bhajo Radhey Gopala
 Radhey Mukunda Harey
 Radhey Mukunda Harey (3)
 
+## Lyrics (Devanagari)
+
+राधे राधे गोविंद
+राधे राधे गोपाल
+राधे गोविंद भजो राधे गोपाल
+राधे मुकुंद हरे
+राधे मुकुंद हरे (3)
 ## Meaning
 
 Chant the Names of the Radha's Lord Govinda and Gopala, Radhey Gopala and Radhey Mukunda over and over again.

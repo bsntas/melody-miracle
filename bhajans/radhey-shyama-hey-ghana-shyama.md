@@ -31,6 +31,13 @@ Jaya Jaya Jaya Hey Megha Shyama
 Megha Shyama Megha Shyama [ Jaya Jaya ... ]
 Jaya Jaya Jaya Brindavana Dhama
 
+## Lyrics (Devanagari)
+
+राधे श्याम हे घन श्याम
+राधा माधव मंगल धाम [ राधे श्याम ... ]
+जय जय जय हे मेघ श्याम
+मेघ श्याम मेघ श्याम [ जय जय ... ]
+जय जय जय बृन्दावन धाम
 ## Meaning
 
 Chant the name of the dark hued Lord Krishna, Lord of Radha. Glory to the Lord of Lakshmi, the abode of auspiciousness. Victory to the cloud complexioned Lord. Victory to the Lord of Brindavan, Krishna.

@@ -29,6 +29,13 @@ Omkara Priya Shiva Shankara Sai
 Kailasa Priya Shiva Shankara Sai
 Nata Jana Priya Shiva Shankara Sai [ Shankara Shankara ]
 
+## Lyrics (Devanagari)
+
+शंकर शिव शंकर शिव शंकर रूप महेश्वर साई
+शंकर शंकर शंकर साई
+ओमकार प्रिय शिव शंकर साई
+कैलास प्रिय शिव शंकर साई
+नट जन प्रिय शिव शंकर साई [ शंकर शंकर ]
 ## Meaning
 
 Salutations to You Oh Sai who is the embodiment of Lord Shiva (with other names like Shankara and Maheshwara), the one who is worshipped as the  personification of Primordial "Om", the one who is dear to the devotees and whose abode is the Holy mountains of Kailasa.

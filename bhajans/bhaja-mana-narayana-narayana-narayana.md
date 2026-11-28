@@ -30,6 +30,13 @@ Parthi Narayana Narayana Narayana [ Bhaja Mana ... ]
 Lakshmi Narayana Narayana Narayana
 Badri Narayana Narayana Narayana
 
+## Lyrics (Devanagari)
+
+भज मन नारायण नारायण नारायण
+शिरडी नारायण नारायण नारायण
+पर्ती नारायण नारायण नारायण [ भज मन ... ]
+लक्ष्मी नारायण नारायण नारायण
+बद्री नारायण नारायण नारायण
 ## Meaning
 
 O mind, worship the Lord who is known by many names such as Narayana, Lakshmi Narayana, Badri Narayana. Lord Sai of Shirdi and Parthi is verily Lord Narayana.

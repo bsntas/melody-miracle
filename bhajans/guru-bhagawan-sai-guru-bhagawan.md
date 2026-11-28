@@ -16,6 +16,12 @@ Prashanthi Vasa Sai Bhagawan [ Guru Bhagawan ... ]
 Dharma Uddharaka Sai Bhagawan
 Mama Guru Natha Sai Bhagawan (2)
 
+## Lyrics (Devanagari)
+
+गुरु भगवान साई गुरु भगवान
+प्रशांति वास साई भगवान [ गुरु भगवान ... ]
+धर्म उद्धारक साई भगवान
+मम गुरु नाथ साई भगवान (2)
 ## Meaning
 
 Lord Sai living in Prasanthi Nilayam is our guru who upholds all religions.

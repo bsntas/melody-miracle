@@ -28,6 +28,11 @@ Jaya Jaya Sadguru Sai Sadashiva
 Hara Hara Shankara Shambho Mahadeva [ Jaya Jaya ... ]
 Neelakanta Sai Bhasma Vibhushitha [ Hara Hara ... ]
 
+## Lyrics (Devanagari)
+
+जय जय सद्गुरु साई सदाशिव
+हर हर शंकर शम्भो महादेव [ जय जय ... ]
+नीलकंठ साई भस्म विभूषित [ हर हर ... ]
 ## Meaning
 
 Let us bow down in reverence to the Sacred Preceptor Sai Sadashiva, the one who confers auspiciousness, Mahadeva, the blue-throated one, who has smeared Sacred Ash all over His Body and Maheshwara, who is none other than Sai, the Lord of Parthi.

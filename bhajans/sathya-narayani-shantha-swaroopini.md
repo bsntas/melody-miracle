@@ -26,6 +26,12 @@ Mangala Vadani Malini
 Maya Vilasini Maha Kamini
 Mahishasura Mardhini Harini
 
+## Lyrics (Devanagari)
+
+सत्य नारायणी शांत स्वरूपिणी
+मंगल वदनी मालिनी
+माया विलासिनी महा कामिनी
+महिषासुर मर्दिनी हरिणी
 ## Meaning
 
 Glory to you Oh mother Sathya Narayani who is the embodiment of eternal bliss and peace whose countenance is so enchanting and soft like a creeper and emanates radiance and auspiciousness.

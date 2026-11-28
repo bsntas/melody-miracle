@@ -30,6 +30,12 @@ Harey Rama Harey Rama Rama Rama Harey Harey
 Harey Krishna Harey Krishna Krishna Krishna Harey Harey
 Harey Rama Harey Rama Rama Rama Harey Harey
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे
+हरे राम हरे राम राम राम हरे हरे
+हरे कृष्ण हरे कृष्ण कृष्ण कृष्ण हरे हरे
+हरे राम हरे राम राम राम हरे हरे
 ## Meaning
 
 Chant the names of Lord Krishna and Lord Rama.

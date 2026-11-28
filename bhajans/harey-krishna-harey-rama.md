@@ -31,6 +31,14 @@ Harey Harey Sai Rama
 Jai Guru Krishna Jai Guru Rama
 Harey Krishna Harey Rama
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण हरे राम
+साई कृष्ण साई राम
+हरे हरे साई कृष्ण
+हरे हरे साई राम
+जय गुरु कृष्ण जय गुरु राम
+हरे कृष्ण हरे राम
 ## Meaning
 
 Chant the name and sing the glory of Lord Krishna, Rama and Sai. Victory to the divine Preceptor Sai who is verily Lord Krishna and Rama.

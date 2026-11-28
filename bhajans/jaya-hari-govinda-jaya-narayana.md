@@ -18,6 +18,14 @@ Parama Niranjana Yashoda Nandana
 Jaya Narayana Jaya Narayana
 Sai Narayana Sathya Narayana
 
+## Lyrics (Devanagari)
+
+जय हरि गोविंद जय नारायण
+वासुदेव नंदन श्री मधुसूदन ( जय हरि ... )
+करुणानिधे हे माधव मोहन
+परम निरंजन यशोदा नंदन
+जय नारायण जय नारायण
+साई नारायण सत्य नारायण
 ## Meaning
 
 Victory to Lord Govinda, Hari, Narayana (names of Lord Vishnu), and Krishna, the beloved son of Vasudeva and the one who slayed the demon Madhu. He is the treasure house of compassion, is supremely pure son of Yashoda and is ever pleasing to His devotees. Victory to Lord Sai who is verily Lord Krishna.

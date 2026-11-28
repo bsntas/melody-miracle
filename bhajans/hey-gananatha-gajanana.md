@@ -28,6 +28,12 @@ Heramba Gajanana [ Hey Gananatha ... ]
 Gowri Nandana Gajanana Gajanana Hey Gajanana
 Siddhi Vinayaka Gajanana
 
+## Lyrics (Devanagari)
+
+हे गणनाथ गजानन
+हेरम्ब गजानन [ हे गणनाथ ... ]
+गौरी नंदन गजानन गजानन हे गजानन
+सिद्धि विनायक गजानन
 ## Meaning
 
 Glory to Lord Ganesha, Lord of the Ganaas (Shiva's army) and the dear son of Mother Gowri. Lord Ganesha, also known as Heramba, bestows spiritual powers.

@@ -28,6 +28,12 @@ Hey Parthi Vasa Sri Sai Deva [ Pandari Nivasa ... ]
 Deena Rakshaka Anatha Rakshaka ( Sai )
 Bhaktha Vatsala Hey Sayeeshwara (2)
 
+## Lyrics (Devanagari)
+
+पंढरी निवास हे पांडुरंग
+हे पर्ती वास श्री साई देव [ पंढरी निवास ... ]
+दीन रक्षक अनाथ रक्षक ( साई )
+भक्त वत्सल हे साईश्वर (2)
 ## Meaning
 
 Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Parthi, Lord Sai, who is the protector of the weak, the orphaned and the under privileged. He is the Lord who always takes care of His devotees.

@@ -29,6 +29,11 @@ Nanda Nanda Nandana Chandana Anandana Chandra Vadana Dayala
 Madhava Sanathana Shyamala Narayana Kaamjanaka Vanamala
 Manda Haasa Vadana Ranganatha Ranjana Nanda Raja Nandalala
 
+## Lyrics (Devanagari)
+
+नंद नंद नंदन चंदन आनंदन चंद्र वदन दयाल
+माधव सनातन श्यामल नारायण कामजनक वनमाला
+मंद हास वदन रंगनाथ रंजन नंद राज नंदलाल
 ## Meaning
 
 Chant the name of Krishna - the son of Nanda, bearing the blissful fragrance of sandalwood, with a face pleasing like the moon and dark-hued. Known by the names of Madhava and Narayana, those who look at Him, adorned in a garland of forest flowers, become desirous of Him. Bearing a gentle smile, the Lord known as Ranga entertains all.

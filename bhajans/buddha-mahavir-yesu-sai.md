@@ -31,6 +31,14 @@ Geeta Veda Quran Ho Sai
 Tan Mey Sai Man Mey Sai
 Rom Rom Mey Sai Sai [ Vahey Guru ... ]
 
+## Lyrics (Devanagari)
+
+बुद्ध महावीर येसु साई
+वाहे गुरु वाहे गुरु बोल मनुवा
+अल्लाह येसु सद्गुरु साई
+गीता वेद क़ुरान हो साई
+तन मे साई मन मे साई
+रोम रोम मे साई साई [ वाहे गुरु ... ]
 ## Meaning
 
 O mind, chant the name of Vahey Guru, Buddha, Mahavir, Jesus and the Divine Preceptor Sai, who are the essence of scriptures Bagawad Gita, Quran and Bible. O Sai, You are the indweller of the body and mind and every atom of body is filled by You.

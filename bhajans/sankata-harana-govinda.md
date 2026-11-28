@@ -28,6 +28,13 @@ Pankaja Charana Govinda
 Parthi Pureeshwara Govinda (2)
 Paahi Prabho Maam Govinda
 
+## Lyrics (Devanagari)
+
+संकट हरण गोविंद
+वेंकट रमन गोविंद [ संकट ... ]
+पंकज चरण गोविंद
+पर्ती पुरीश्वर गोविंद (2)
+पाहि प्रभो माम् गोविंद
 ## Meaning
 
 Glory to you Oh Lord Govinda who has now incarnated as the Lord of Parthi, the remover of all obstacles, we offer ourselves at your tender lotus feet.

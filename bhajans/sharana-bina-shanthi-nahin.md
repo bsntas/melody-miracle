@@ -31,6 +31,13 @@ Naama Bina Paramananda Nahin
 Naama Bhajorey Namah Shivaya
 Om Namah Shivaya Shivaya Namah Om (3)
 
+## Lyrics (Devanagari)
+
+शरण बिना शांति नहीं
+शंकर साई शंकर
+नाम बिना परमानंद नहीं
+नाम भजो रे नमः शिवाय
+ॐ नमः शिवाय शिवाय नमः ॐ (3)
 ## Meaning
 
 There is no peace (of mind) without surrendering at the lotus feet of Lord Shiva. There is no supreme happiness without reciting the name of Lord Sai or bowing to Him who is verily Lord Shiva.

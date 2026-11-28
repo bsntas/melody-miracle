@@ -28,6 +28,12 @@ Jaya Brindavana Lola
 Jaya Murali Gaana Vilola
 Gopala Gopala Sai Gopala
 
+## Lyrics (Devanagari)
+
+यदु नंदन गोपाल
+जय बृन्दावन लोल
+जय मुरली गान विलोल
+गोपाल गोपाल साई गोपाल
 ## Meaning
 
 Chant the name of Sai Gopala, the son of Yadu dynasty, who moved around in Brindavan and who is enchanted by the sound of Flute He plays.

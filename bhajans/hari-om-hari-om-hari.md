@@ -29,6 +29,12 @@ Shanthakara Bhujanga Shayana Padmanabha Narayana
 Lakshmi Ramana Kamala Nayana Sai Natha Narayana
 Hari Om Hari Om Hari Om Narayana
 
+## Lyrics (Devanagari)
+
+हरि ॐ हरि ॐ हरि ॐ नारायण (2)
+शांतकार भुजंग शयन पद्मनाभ नारायण
+लक्ष्मी रमन कमल नयन साई नाथ नारायण
+हरि ॐ हरि ॐ हरि ॐ नारायण
 ## Meaning
 
 Glory to the Lord Narayana, the one who is resting on the Celestial Serpent Adisesha and the one who is the personification of serenity. He is the lotus-eyed one who is the beloved of Goddess of wealth (Lakshmi). He is none other than Lord Sai of Parthi.

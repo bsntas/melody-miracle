@@ -29,6 +29,13 @@ Nataraja Paadam Sai Paadam
 Brahma Sevitha Punya Paadam
 Shyamala Komala Sai Paadam
 
+## Lyrics (Devanagari)
+
+साई पाद पूज करो हे मनुवा
+सकल पाप भाव भय हरणम् [ साई पाद ... ]
+नटराज पादम् साई पादम्
+ब्रह्म सेवित पुण्य पादम्
+श्यामल कोमल साई पादम्
 ## Meaning
 
 O Mind - Chant the Holy Name of Sai and offer it at His Lotus Feet. By chanting thus, redeem all your sins and fears across all births. His feet are those of Nataraja (Lord Shiva), they are the holy feet, which were worshipped by Lord Brahma the creator and they are the feet, which are soft and delicate.

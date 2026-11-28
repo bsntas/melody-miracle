@@ -30,6 +30,13 @@ Chahey Chuta Na Jaaye Mera Pran
 Meri Araj Suno Bhagawan
 Mujhe Paas Bulao Sai Ram Mujhe Sharan Mey Lelo Bhagawan [ Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+तुम कहाँ छुपे हो राम मुझे दर्शन दो भगवान
+साई राम साई राम साई राम साई राम
+चाहे छूट न जाए मेरा प्राण
+मेरी अरज सुनो भगवान
+मुझे पास बुलाओ साई राम मुझे शरण मे लेलो भगवान [ साई राम ... ]
 ## Meaning
 
 Where are You hiding dear Lord Sai, please grant Your Divine Vision. Please listen to my plea, O Lord, call me by Your side and please accept me at Thy Lotus Feet.

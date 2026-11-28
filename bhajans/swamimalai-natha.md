@@ -32,6 +32,16 @@ Sai Natha Sathya (3) Sai Natha
 Sai Natha
 Sai Natha Sathya Sai Natha
 
+## Lyrics (Devanagari)
+
+स्वमिमलाई नाथ (3) स्वामीनाथ
+स्वमिमलाई नाथ (3) स्वामीनाथ
+स्वामीनाथ
+स्वमिमलाई नाथ स्वामीनाथ
+साई नाथ सत्य (3) साई नाथ
+साई नाथ सत्य (3) साई नाथ
+साई नाथ
+साई नाथ सत्य साई नाथ
 ## Meaning
 
 Chant the name of the Lord of Swami Malai - Lord Muruga, worshipped as Swaminatha. Chant the name of Lord Sathya Sai who is verily Lord Muruga.

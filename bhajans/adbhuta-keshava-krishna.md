@@ -30,6 +30,13 @@ Chitha Chora Lavanya Krishna [ Adbhuta Keshava ...  ]
 Mora Mukuta Hari Bansidhara
 Navaneetha Chora Yashoda Lal
 
+## Lyrics (Devanagari)
+
+अद्भुत केशव कृष्ण
+हृदय कमल निवास
+चित्त चोर लावण्य कृष्ण [ अद्भुत केशव ...  ]
+मोर मुकुट हरि बंसीधर
+नवनीत चोर यशोदा लाल
 ## Meaning
 
 Glory to Lord Krishna, the miraculous one who destroyed the demon Keshi. Glory to the enchanting Lord who resides in the lotus of our hearts. Wearing a peacock feather on His Hair, He mesmerizes us with His flute. He is the beloved son of Yashoda who steals butter and our hearts.

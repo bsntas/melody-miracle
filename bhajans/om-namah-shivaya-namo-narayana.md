@@ -25,6 +25,9 @@ Notes:S G1 M1 D2 N1 SS N1 D2 M1 P D2 M1 G1 R2 SIn the Key of C:C E♭ F A B♭ C
 
 Om Namah Shivaya Namo Narayana (4)
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय नमो नारायण (4)
 ## Meaning
 
 Chant the sacred mantra, Om Nama Shivaya; Chant the sacred name Narayana and bow in reverence and humility.

@@ -31,6 +31,14 @@ Sathya Swaroopa Shiva Guru Natha
 Antaryami Vishwa Vidhata
 Mukthi Pradatha Sai Guru Natha
 
+## Lyrics (Devanagari)
+
+जय जय जय हे श्री गुरु नाथ
+जय जय जय हे सद्गुरु नाथ
+सद्गुरु नाथ सद्गुरु (श्री साई) नाथ
+सत्य स्वरूप शिव गुरु नाथ
+अंतर्यामी विश्व विधाता
+मुक्ति प्रदाता साई गुरु नाथ
 ## Meaning
 
 Let us sing in praise of our sacred Preceptor Sathya Sai, the embodiment of Truth. He is the indweller and the Creator of the Universe who grants Liberation.

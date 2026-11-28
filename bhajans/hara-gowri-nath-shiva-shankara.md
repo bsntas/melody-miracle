@@ -30,6 +30,14 @@ Shambho Shiva Shambho Deva
 Kailasa Vasa Mahadeva
 Bhola Harey Shambho Bhola Harey
 
+## Lyrics (Devanagari)
+
+हर गौरी नाथ शिव शंकर
+भोला हरे शम्बो भोला हरे
+हर गौरी नाथ शिव शंकर
+शम्भो शिव शम्भो देव
+कैलास वास महादेव
+भोला हरे शम्भो भोला हरे
 ## Meaning
 
 Chant and celebrate the many names of Lord Shiva. He is the consort of Gowri and the auspicious one. He is the Supreme Being who resides in Mount Kailasa and remains an abode of joy for all who seek him.

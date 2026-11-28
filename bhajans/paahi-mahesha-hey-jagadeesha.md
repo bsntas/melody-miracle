@@ -28,6 +28,12 @@ Dehi Dehi Tava Pada Seva
 Poorana Brahma Sanathana Swami
 Jaya Hey Jaya Hey Antaryami
 
+## Lyrics (Devanagari)
+
+पाहि महेश हे जगदीश
+देहि देहि तव पद सेवा
+पूरण ब्रह्म सनातन स्वामी
+जय हे जय हे अंतर्यामी
 ## Meaning
 
 Hail the Great God, master of the universe, Lord Sai. We pray to that Supreme Lord in human form to protect us. He is holistic and omnipresent Victory to that force who always resides in us.

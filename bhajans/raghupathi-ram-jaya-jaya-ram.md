@@ -28,6 +28,13 @@ Sita Mohana Janaki Ram
 Pavana Naam Mangala Dham
 Jaya Jagavandana Prashanthi Ram
 
+## Lyrics (Devanagari)
+
+रघुपति राम जय जय राम
+दशरथ नंदन श्री रघु राम [ रघुपति राम ... ]
+सीता मोहन जानकी राम
+पावन नाम मंगल धाम
+जय जगवन्दन प्रशांति राम
 ## Meaning
 
 Glory and victory to Prince of King Dasharatha, Lord Rama of the Raghu Dynasty. He is dearest to Sita (Janaki). Reciting His name is purifying and helps one to attain the auspicious abode. He has incarnated as Lord Sathya Sai, the Lord of Prashanthi Nilayam who is adored by the entire world.

@@ -30,6 +30,16 @@ Sai Prabho Hey Nandalala
 Surdas Ke Giridhari
 Gopi Mohana Nandalala
 
+## Lyrics (Devanagari)
+
+नील वर्ण घन श्याम
+मुरली लोल घन श्याम
+राधा माधव श्याम
+मीरा के प्रभु श्याम
+साई कृष्ण हे गिरिधारी
+साई प्रभो हे नंदलाल
+सूरदास के गिरिधारी
+गोपी मोहन नंदलाल
 ## Meaning
 
 Krishna, who shines brilliantly in dark blue steals the hearts by the melodies from the divine flute, who is the dear Lord of Radha and Meera. The mighty one who lifted the Mount Govardhan has returned as Sai to redeem us as he did for the saints like Surdas and the devout Gopis. Let us pray for our redemption.

@@ -43,6 +43,24 @@ Bhajanalu Chesi Bhakthi Shraddhalato
 Vandanamulu Chesi Varamulane Vedi
 Mangalamulu Padi Jaya Harathi Mangala Harathi Mutyaala Harathi Karpoora Harathi [ Poojinthamu … Jagadeeshunee ]
 
+## Lyrics (Telugu)
+
+పూజింతము మన సాయి నీ జయ సాయి నీ సర్వేశుని జగదీశునీ
+
+చిత్రావతి తీరము పరమ పావనము
+వేద వేదాంతుడైన సాయి మహాత్ముని
+నమ్మిన భక్తుల బాధల మాపగ
+వెలసియుండె పర్తి సాయీశుని మహేశ్వరు నీ పరాత్పరు నీ కృపాకర్ నీ [ పూజింతము … జగదీశునీ ]
+
+మరువమల్యా రోజా హారములనే వేసి
+ధూప దీపములనే వెలిగించే స్వామి కి
+పంచ భక్షణ నైవేద్యములనే చేసి
+పాలించి బ్రోచే సాయి నాథు నీ షిర్డీ వాసు నీ పార్థీషు నీ సత్య స్వామి నీ [ పూజింతము … జగదీశునీ ]
+
+భక్త వత్సలనీ పాదమే గతియని
+భజనలు చేసి భక్తి శ్రద్ధలతో
+వందనములు చేసి వారములనే వేడి
+మంగళములు పది జయ హారతి మంగళ హారతి ముత్యాల హారతి కర్పూర హారతి [ పూజింతము … జగదీశునీ ]
 ## Meaning
 
 We offer our prayers to our Lord Sai, the Lord of all, the Lord of the Universe.

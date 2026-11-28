@@ -33,6 +33,17 @@ Vitthala Sai Narayana
 Vitthala Vitthala Narayana (3)
 Vitthala Sai Narayana
 
+## Lyrics (Devanagari)
+
+विट्ठल विट्ठल विट्ठल साई नारायण
+हे पांडुरंग पर्ती वास विट्ठल साई नारायण [ विट्ठल विट्ठल ... ]
+घन श्याम नंद गोपाल
+मुरलीधर ब्रज बाल
+मन मोहन नंदलाल
+विट्ठल साई नारायण
+
+विट्ठल विट्ठल नारायण (3)
+विट्ठल साई नारायण
 ## Meaning
 
 Praise be to Lord Vitthala, who is none other than our Sai Narayana. The Lord who resides in Pandharpur, has come to us as Sai, the Lord of Puttaparthi. He frolics among the cowherds, enchanting all with the melody of His flute.

@@ -30,6 +30,13 @@ Jaya Jaya Vishwa Vidhayaka Jaya Hey
 Mangala Dayiney Jaya Gananatha Hey
 Jaya Gurudev Jaya Parthi Pureesha [ Parvathi Priya Sutha ... ]
 
+## Lyrics (Devanagari)
+
+आगर पूज्य देव बाल गणेश
+पार्वती प्रिय सुत विघ्न विनाश
+जय जय विश्व विधायक जय हे
+मंगल दायिनी जय गणनाथ हे
+जय गुरुदेव जय पर्ती पुरीश [ पार्वती प्रिय सुत ... ]
 ## Meaning
 
 Foremost prayers to the young Lord Ganesha, the beloved son of Mother Parvathi and the one removes all the obstacles. Victory to the Lord of the Ganas who sustains the Universe and bestows auspiciousness. Victory to the Divine Preceptor Sai, the Lord of Parthi who is verily Lord Ganesha.

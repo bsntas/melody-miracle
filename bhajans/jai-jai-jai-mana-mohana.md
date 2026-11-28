@@ -29,6 +29,12 @@ Madhava Keshava
 Keshava Madhava
 Gopala Gopalana
 
+## Lyrics (Devanagari)
+
+जय जय जय मन मोहन जय जय जय मधुसूदन
+माधव केशव
+केशव माधव
+गोपाल गोपालन
 ## Meaning
 
 Victory to Lord Krishna who is known by many names: Gopala, Madhava and Keshava. He is the divine charmer who destroyed the demon Madhu.

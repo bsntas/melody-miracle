@@ -27,6 +27,13 @@ Neeraja Lochana Hey Guna Dhama
 Peetambara Dhara Hey Ghana Shyama
 Darshana Do Darshana Do Nandalala [ Gopala Darshana ... ]
 
+## Lyrics (Devanagari)
+
+तेरे दर्शन को मेरा मन तरसे
+गोपाल दर्शन दो नंदलाल
+नीरज लोचन हे गुण धाम
+पीताम्बर धर हे घन श्याम
+दर्शन दो दर्शन दो नंदलाल [ गोपाल दर्शन ... ]
 ## Meaning
 
 O Lord Gopala (Krishna), the virtuous one with lotus eyes, the one wearing the yellow clothes, please give Your divnie Vision. My heart is pining for You.

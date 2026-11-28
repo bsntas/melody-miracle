@@ -26,6 +26,12 @@ Maha Ganapathey Namostuthey
 Pashankusha Dhara Parama Pavitra
 Palaya Palaya Parthi Pureesha
 
+## Lyrics (Devanagari)
+
+मूषिक वाहन मोदक हस्त
+महा गणपते नमोस्तुते
+पाशांकुश धर परम पवित्र
+पालय पालय पर्ती पुरीश
 ## Meaning
 
 Salutations to Thee, Lord Ganapathi (Ganesha) who rides the mouse and holds 'modakas' (favorite sweets of Lord Ganesha) in hand, destroyer of sins, the one who is extremely pure. Protect me, O Lord Sai, the Lord of Parthi, who is verily Lord Ganesha.

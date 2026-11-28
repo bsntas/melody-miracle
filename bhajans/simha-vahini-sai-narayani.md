@@ -23,6 +23,13 @@ Akhilandeshwari Jaya Jagat Janani
 Abhaya Pradayini Ananda Roopini
 Mangala Karini Moksha Pradayini
 
+## Lyrics (Devanagari)
+
+सिंह वाहिनी साई नारायणी
+माता माहेश्वरी दुर्गा भवानी [ सिंह वाहिनी ... ]
+अखिलन्देश्वरि जय जगत जननी
+अभय प्रदायिनी आनंद रूपिणी
+मंगल कारिणी मोक्ष प्रदायिनी
 ## Meaning
 
 Chant the name of Sai Narayani who rides on the Lion and who is known by many names as Maheshwari, Durga Bhavani, Akhilandeshwari, Jagat Janani, Abhaya Pradayini, Ananda Roopini, Mangala Karini and Moksha Pradayini.

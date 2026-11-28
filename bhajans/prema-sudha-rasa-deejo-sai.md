@@ -30,6 +30,13 @@ Prashanthi Nilaya Dwarakamayi
 Pavana Purusha Sadguru Sai
 Deena Dayaghana Sri Raghurayi
 
+## Lyrics (Devanagari)
+
+प्रेम सुधा रस दीजो साई
+परमानंद सदा सुख दायी [ प्रेम सुधा ... ]
+प्रशांति निलय द्वारकामाई
+पावन पुरुष सद्गुरु साई
+दीन दयाघन श्री रघुराई
 ## Meaning
 
 O Lord Sai, give us the nectar of divine Love and bliss of the highest order. You are the most blissful one who confers endless joy. You are the Divine Preceptor of Dwarakamayi in Shirdi and Prashanthi Nilayam at Parthi. You are verily Lord Rama of the Raghu lineage who has unending compassion for the meek.

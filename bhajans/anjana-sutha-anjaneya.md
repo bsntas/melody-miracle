@@ -28,6 +28,12 @@ Vayu Putra Vathathmaja
 Vanarotthama Bala Bheema
 Rama Dootha Ranadheera
 
+## Lyrics (Devanagari)
+
+अंजन सुत आंजनेय
+वायु पुत्र वाथात्मज
+वनरोत्थाम बाल भीम
+राम दूत रणधीर
 ## Meaning
 
 Oh Anjaneya, the son of Mother Anjana and Vayu, You are the supreme among the Vanaras (monkeys) and the strongest. You are a supreme warrior and the humble emissary of Rama.

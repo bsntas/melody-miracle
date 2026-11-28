@@ -31,6 +31,14 @@ Akhila Nivasa Jaya Hrishikesha
 Mangalakara Hey Pavana Purusha
 Shirdipuri Vasa Sai Sarvesha [ Hey Parthipuri Vasa ... ]
 
+## Lyrics (Devanagari)
+
+साई (बाबा) सत्य पालन
+शिर्डिपुरी वास साई सर्वेश
+हे पर्तीपुरी वास हे शिर्डिपुरी वास सर्वेश सत्य पालन [ साई सत्य ... ]
+अखिल निवास जय हृषिकेश
+मंगलकर्त हे पावन पुरुष
+शिर्डिपुरी वास साई सर्वेश [ हे पर्तीपुरी वास ... ]
 ## Meaning
 
 Glory to You Lord Sai Baba, the Embodiment of Truth. Glory to You, Lord of Shirdi and Parthi, the embodiment and protector of Truth. Glory to the Supreme Lord who is Omnipresent and who bestows auspiciousness and Grace.

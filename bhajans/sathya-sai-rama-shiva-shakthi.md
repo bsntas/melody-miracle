@@ -29,6 +29,14 @@ Yuga Avatara Devadi Deva
 Jaya Paramesha Parthi Pureesha
 Hrudayeshwara Sayeeshwara
 
+## Lyrics (Devanagari)
+
+सत्य साई राम शिव शक्ति रूप
+सत्य धर्म शांति प्रेम पूर्ण तेज
+ईश्वराम्बा नंदन सत्य नारायण
+युग अवतार देवादि देव
+जय परमेष पर्ती पुरीश
+हृदयेश्वर साईश्वर
 ## Meaning
 
 Glory to Lord Sai residing in Parthi. O Lord Sai, You are the personification of Lord Shiva and Goddess Shakthi. You are the one endowed with the luster of Truth, Righteousness, Peace and Love. You are the son of Eshwaramba and is verily Lord Sathya Narayana. You are the incarnation of the Kali Age, O Lord of Lords. Victory to Thee, O Lord Sai, the indweller of hearts.

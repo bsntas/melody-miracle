@@ -28,6 +28,12 @@ Parthi Puri Parameshwara
 Paahi Paahi Parameshwara
 Dehi Dehi Tava Pada Seva
 
+## Lyrics (Devanagari)
+
+रक्षा रक्षा जगदीश्वर
+पर्ती पूरी परमेश्वर
+पाहि पाहि परमेश्वर
+देहि देहि तव पद सेवा
 ## Meaning
 
 Protect us, O Lord of the Universe, Lord Sai. Protect us, O Lord of Parthi and bless us, O Supreme Lord. We pray to Thee to grant us the opportunity to serve at Thy Lotus Feet.

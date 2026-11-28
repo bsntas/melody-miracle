@@ -31,6 +31,15 @@ Sharanagatha Priya Shanmukha Natha
 Sharanam Sharanam Shambhu Kumara
 Sharanam Sharanam Shambhu Kumara (3)
 
+## Lyrics (Devanagari)
+
+करुणामय कार्तिकेय
+कैवल्य दाता श्री साई नाथ [ करुणामय ... ]
+हिमगिरि नंदिनी प्रिय कुमार
+इह पर सुख दायी भाव भय हर
+शरणागतः प्रिय षण्मुख नाथ
+शरणम शरणम शम्भू कुमार
+शरणम शरणम शम्भू कुमार (3)
 ## Meaning
 
 Karthikeya is epitome of compassion and the One who grants Liberation. The dear son of Himavan's daughter, confers welfare here and hereafter, destroys the vicious cycle of Births. Oh son of Shambho, I surrender myself to thee.

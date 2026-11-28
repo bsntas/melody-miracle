@@ -29,6 +29,13 @@ Karunakara Akhileshwara Sai Narayana
 Allah Ho Tum Mahavir Yesu Sai Narayana
 Hrudayeshwara Partheeshwara Sai Narayana
 
+## Lyrics (Devanagari)
+
+महादेव महेश्वर साई नारायण
+नटनागर दुख भंजन साई नारायण
+करुणाकर अखिलेश्वर साई नारायण
+अल्लाह हो तुम महावीर येसु साई नारायण
+हृदयेश्वर पर्तीश्वर साई नारायण
 ## Meaning
 
 Glory to Lord Sai, the Lord of all worlds, the epitome of compassion, the destroyer of sin, skillful dancer and the Lord of Lords. He is verily Lord Shiva, Narayana, Allah, Mahavir and Yesu. He is the indweller and the Lord of Parthi.

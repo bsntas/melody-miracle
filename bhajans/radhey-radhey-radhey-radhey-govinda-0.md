@@ -31,6 +31,14 @@ Murali Manohara Radhey Gopal
 Shankha Chakra Dhara Radhey Gopal
 Radhey Govinda Bhajo Radhey Gopal
 
+## Lyrics (Devanagari)
+
+राधे राधे राधे राधे गोविंद
+राधे राधे राधे राधे नंद मुकुंद
+गिरिधर व्रज धर राधे गोपाल
+मुरली मनोहर राधे गोपाल
+शंख चक्र धर राधे गोपाल
+राधे गोविंद भजो राधे गोपाल
 ## Meaning
 
 Chant the names of the Lord of Radha, Lord Govinda, the one who is the son of Nanda, Lord Mukunda, who liberates the soul, Giridhara the holder of the mountain and Lord Gopala, the enchanter with the flute. He is the bearer of the conch, disc and mace (Lord Vishnu). Sing the praise of Radhey Gopal.

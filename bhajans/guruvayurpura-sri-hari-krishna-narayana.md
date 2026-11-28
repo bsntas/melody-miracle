@@ -28,6 +28,12 @@ Mukunda Madhava Muralidhari Narayana Gopal
 Narayana Gopal Sai Narayana Gopal (2)
 Govardhana Giridhari Murari Narayana Gopal [ Mukunda Madhava ... ]
 
+## Lyrics (Devanagari)
+
+गुरुवयूरपुर श्री हरि कृष्ण नारायण गोपाल
+मुकुंद माधव मुरलीधारी नारायण गोपाल
+नारायण गोपाल साई नारायण गोपाल (2)
+गोवर्धन गिरिधारी मुरारी नारायण गोपाल [ मुकुंद माधव ... ]
 ## Meaning
 
 Chant the names of the Lord of Guruvayur, Lord Hari, Krishna, Narayana, Gopal, Madhava, Muralidhara, Mukunda and Sai Narayana. Chant the name of Krishna who lifted the Govardhana mountain.

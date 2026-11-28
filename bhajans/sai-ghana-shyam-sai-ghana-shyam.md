@@ -28,6 +28,12 @@ Radhey Govinda Bhajo Radhey Gopal Bhajo
 Murali Gopal Bhajo Sai Ghana Shyam
 Sai Ghana Shyam (Shyam) Sai Ghana Shyam
 
+## Lyrics (Devanagari)
+
+साई घन श्याम साई घन श्याम
+राधे गोविंद भजो राधे गोपाल भजो
+मुरली गोपाल भजो साई घन श्याम
+साई घन श्याम (श्याम) साई घन श्याम
 ## Meaning
 
 Sing the praises of Lord Krishna who is also known as Govinda and Gopala, who is of deep blue complexion, holding the Flute in His hands. He is none other than our beloved Sai.

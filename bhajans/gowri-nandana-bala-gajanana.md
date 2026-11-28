@@ -29,6 +29,12 @@ Gajavadana Gananatha Gajanana [ Gowri Nandana ... ]
 Maha Ganapathey Paahi Gajanana
 Gajanana Sai Gajanana
 
+## Lyrics (Devanagari)
+
+गौरी नंदन बाल गजानन
+गजवदन गणनाथ गजानन [ गौरी नंदन ... ]
+महा गणपते पाहि गजानन
+गजानन साई गजानन
 ## Meaning
 
 Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who has the face of an elephant and who is the Master of Shiva's army. Protect us O Lord, You are none other than Lord Sai.

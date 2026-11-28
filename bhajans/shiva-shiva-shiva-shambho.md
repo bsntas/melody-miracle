@@ -29,6 +29,12 @@ Jaya Kailasa Nivasa Mahesha Jaya Jaya Jaya Shambho [ Shiva Shiva ... ]
 Jaya Jaya Jaya Shambho Shiva Shiva Shiva Shambho Hara Hara Hara Shambho [ Shiva Shiva ... ]
 Parthi Vihara Rudrakaara Loka Anugraha Leela Damaruka Dhara Mandara Mala Shiva Shiva Shiva Shambho [ Shiva Shiva ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शम्भो हर हर हर शम्भो शिव शिव हर शम्भो
+जय कैलास निवास महेश जय जय जय शम्भो [ शिव शिव ... ]
+जय जय जय शम्भो शिव शिव शिव शम्भो हर हर हर शम्भो [ शिव शिव ... ]
+पर्ती विहार रुद्राकार लोक अनुग्रह लीला डमरुक धर मंदार माला शिव शिव शिव शम्भो [ शिव शिव ... ]
 ## Meaning
 
 Victory to Lord Shiva, the greatest Lord who resides in Mount Kailasa, who is the very embodiment of goodness and the one who took the form of Rudra. Glory to the one who manifested Himself for the sake of the whole universe and its people. Glory to the one who is adorned with the garland made of Mandara flowers and who plays the 'Damaru' drum. Glory to Lord Sai, Lord who resides at Parthi who is verily Lord Shiva.

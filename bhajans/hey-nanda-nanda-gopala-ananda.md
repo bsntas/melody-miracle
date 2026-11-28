@@ -27,6 +27,10 @@ Lowest Note: n2 / B (lower octave)Highest Note: N1 / B♭* Western notes are in 
 Hey Nanda Nanda Gopala Ananda Nanda Gopala (2)
 Hey Nanda Nanda Ananda Nanda Yadu Nanda Nanda Gopala
 
+## Lyrics (Devanagari)
+
+हे नंद नंद गोपाल आनंद नंद गोपाल (2)
+हे नंद नंद आनंद नंद यदु नंद नंद गोपाल
 ## Meaning
 
 Glory to the divine child Gopala (Krishna), the one who gives delight to Nanda, who belongs to the Yadava lineage and is ever blissful.

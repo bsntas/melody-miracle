@@ -29,6 +29,13 @@ Meera Ke Prabhu Giridhara Naagara (3)
 Giridhara Naagara
 Charana Kamala Balihaari Rey
 
+## Lyrics (Devanagari)
+
+गोविंद हरे गोपाल हरे
+मुरलीधर हे घन श्याम हरे [ गोविंद ... ]
+मीरा के प्रभु गिरिधर नागर (3)
+गिरिधर नागर
+चरण कमल बलिहारी रे
 ## Meaning
 
 Chant the name of Govinda, who is of dark blue complexion, holding the enchanting flute in his hand. Oh Lord of Meera who is adored as Giridhara Naagara, we salute at your divine lotus feet.

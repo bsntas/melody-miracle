@@ -29,6 +29,12 @@ Narahari Roopa Namo Narayana [ Rajeeva Lochana ... ]
 Parama Dayaghana Patitha Pavana
 Nithya Niranjana Sai Narayana [ Narahari Roopa ... ]
 
+## Lyrics (Devanagari)
+
+राजीव लोचन साई नारायण
+नरहरि रूप नमो नारायण [ राजीव लोचन ... ]
+परम दयाघन पतित पावन
+नित्य निरंजन साई नारायण [ नरहरि रूप ... ]
 ## Meaning
 
 Worship the lotus-eyed Lord Narayana, who has incarnated as Lord Sathya Sai, the saviour of devotees and towards whom He is extremely merciful and who is the embodiment of purity.

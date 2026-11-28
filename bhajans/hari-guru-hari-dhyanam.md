@@ -30,6 +30,13 @@ Bhaja Guru Hari Naamam
 Madhura Murali Naadam
 Hari Guru Hari Paadam [ Karuna Nadhi ... ]
 
+## Lyrics (Devanagari)
+
+हरि गुरु हरि ध्यानम
+करुणा नदी स्नानं [ हरि गुरु ... ]
+भज गुरु हरि नामं
+मधुर मुरली नादम
+हरि गुरु हरि पादम् [ करुणा नदी ... ]
 ## Meaning
 
 Meditate on the Divine Preceptor, Lord Hari. Worshiping Him is akin to bathing in a river of compassion. Chant Hari's name as He produces sweet music with His flute. Surrender to Lord Hari's feet.

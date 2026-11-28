@@ -27,6 +27,13 @@ Vishnu Mohini Shakthi Swaroopini
 Ksheerabdhi Tanaye Sai Narayani
 Ananda Roopini Sowbhagya Dayini (Param)
 
+## Lyrics (Devanagari)
+
+भुवन मोहिनी श्री वरलक्ष्मी
+मंगल दायिनी मुक्ति प्रदायिनी
+विष्णु मोहिनी शक्ति स्वरूपिणी
+क्षीराब्धि तनये साई नारायणी
+आनंद रूपिणी सौभाग्य दायिनी (परम)
 ## Meaning
 
 Glory to the captivating Goddess of the Universe, Sri Varalakshmi (Goddess Lakshmi who grants boons) who bestows auspiciousness and liberation. O Mother, You are the embodiment of creative power and the consort of Vishnu. You are verily Mother Narayani dwelling on ocean of the milk who has incarnated as Mother Sai. You are the emobidment of bliss who grants goodness.

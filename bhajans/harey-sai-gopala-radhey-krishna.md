@@ -29,6 +29,14 @@ Hey Nanda Nandana Dayamaya
 Kunja Vihari Krishna Murari
 Parthi Vihari Namo Namo
 
+## Lyrics (Devanagari)
+
+हरे साई गोपाल राधे कृष्ण
+हरे साई गोविंद पांडुरंग [ हरे साई गोपाल ... ]
+हे प्रभु वंदन हे यदु नंदन
+हे नंद नंदन दयामय
+कुंज विहारी कृष्ण मुरारी
+पर्ती विहारी नमो नमो
 ## Meaning
 
 Salutations to You, O Lord Sai who dwells at Parthi, who is verily Gopala, Govinda, Panduranga. You are the compassionate one who had earlier incarnated as Krishna in the Yadu lineage and moved about in Brindavan as the son of Nanda.

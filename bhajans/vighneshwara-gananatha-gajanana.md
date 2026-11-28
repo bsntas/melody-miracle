@@ -29,6 +29,13 @@ Mangala Murthy Sri Ganaraya
 Jaya Ganaraya Sri Ganaraya (2)
 Ashta (Siddhi) Vinayaka Shubhanana
 
+## Lyrics (Devanagari)
+
+विघ्नेश्वर गणनाथ गजानन
+पार्वती नंदन शुभानन
+मंगल मूर्ति श्री गणराय
+जय गणराय श्री गणराय (2)
+अष्ट (सिद्धि) विनायक शुभानन
 ## Meaning
 
 Victory to Lord Vighneshwara (Lord Ganesha) the son of Parvathi,, having a pleasant and auspicious face, who bestows eight types of blessings. He is also known as Siddhi Vinayaka, the one who fulfills our prayers.

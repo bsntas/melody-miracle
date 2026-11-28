@@ -27,6 +27,12 @@ Ganga Jata Joota Gowri Pathey
 Shirdi Pathey Puttaparthi Pathey
 Chinni Sai Krishna Shreya Pathey (2)
 
+## Lyrics (Devanagari)
+
+काशी पते वाराणसी पते
+गंगा जटा जूट गौरी पते
+शिरडी पते पुट्टपर्ती पते
+चिन्नी साई कृष्ण श्रेय पते (2)
 ## Meaning
 
 Salutations to the Lord of Kashi or Varanasi (Shiva) holding Ganges in the matted locked hair, the resident of Shirdi and presently Parthi as little Sai Krishna.

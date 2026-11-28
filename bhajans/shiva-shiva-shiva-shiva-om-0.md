@@ -30,6 +30,14 @@ Bhavani Shankara
 Shambho Shankara
 Shiva Shambho Shankara
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव ॐ हर हर हर हर ॐ
+हर हर हर हर ॐ शिव शिव शिव शिव ॐ
+हे रुद्र भैरव
+भवानी शंकर
+शम्भो शंकर
+शिव शम्भो शंकर
 ## Meaning
 
 Glory to Lord Shiva, also hailed as Rudra Bhairava, who destroys one's evil tendencies and ignorance. Glory to Lord Shankara, the Consort of Mother Bhavani (Parvathi) who wards off the dangers of His devotees. Salutations to the Lord who is the very source and bestower of auspiciousness.

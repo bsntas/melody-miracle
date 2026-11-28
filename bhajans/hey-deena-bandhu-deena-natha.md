@@ -27,6 +27,12 @@ Prem Ke Sindho Karuna Sindhu Sai Avatara
 Sarva Dharma Ke Ek Swaroopa Sai Avatara
 Bhajorey Sai Avatara
 
+## Lyrics (Devanagari)
+
+हे दीन बंधू दीन नाथ साई अवतार
+प्रेम के सिन्धो करुणा सिंधु साई अवतार
+सर्व धर्म के एक स्वरूप साई अवतार
+भजो रे साई अवतार
 ## Meaning
 
 Let us sing the Glory of Sai the Incarnation of the Modern Era who is the friend and Emancipator of the forlorn. Sai is the Single Godhead of all the different Faiths and the Ocean of Supreme Love and compassion.

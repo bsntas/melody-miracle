@@ -29,6 +29,12 @@ Jaya Radhey Govinda Gopala [ Jaya Gopala ... ]
 Chinmayananda Hey Sai Gopala
 Nithyananda Roopa Sai Gopala [ Jaya Radhey ... ]
 
+## Lyrics (Devanagari)
+
+जय गोपाल जय गोपाल
+जय राधे गोविंद गोपाल [ जय गोपाल ... ]
+चिन्मयानंद हे साई गोपाल
+नित्यानंद रूप साई गोपाल [ जय राधे ... ]
 ## Meaning
 
 Victory to Lord Gopala (Krishna), the consort of Radha. Victory to Lord Sai who is ever in the bliss of pure Consciousness and who is verily Lord Kirshna.

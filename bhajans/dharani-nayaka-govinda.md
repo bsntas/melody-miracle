@@ -31,6 +31,14 @@ Venkata Ramana Govinda
 Geeta Dayaka Govinda
 Shritha Paripalaka Govinda
 
+## Lyrics (Devanagari)
+
+धरणी नायक गोविंद
+दिनकर तेज गोविंद [ धरणी नायक ... ]
+वेणु गान प्रिय गोविंद
+वेंकट रमन गोविंद
+गीता दायक गोविंद
+श्रित परिपालक गोविंद
 ## Meaning
 
 Glory to Lord Krishna (Govinda), the Lord of the Universe who has the effulgence of the Sun, who loves to play beautiful music on His flute, who gave us the Bhagawad Geeta and who protects and sustains His devotees.

@@ -28,6 +28,13 @@ Mangala Naamam Madhuram Madhuram
 Mrudu Vachanam Smaranam Madhuram
 Mathuradhipathey Akhilam Madhuram
 
+## Lyrics (Devanagari)
+
+मोहन मुरलीधर मुरारी
+यादव साई श्याम मुरारी [ मोहन मुरलीधर ... ]
+मंगल नामं मधुरं मधुरं
+मृदु वचनं स्मरणम मधुरं
+मथुराधिपते अखिलं मधुरं
 ## Meaning
 
 Salutations to the enchanting flute player from Yadava dynasty, Lord Krishna, the slayer of demon Mura. Lord Sai who is verily Lord Krishna, the Lord of Mathura, has an auspicious and a sweet name. His soft spoken speech is ever sweet and He is the very personification of sweeetness.

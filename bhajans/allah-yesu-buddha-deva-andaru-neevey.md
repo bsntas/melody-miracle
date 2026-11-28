@@ -34,6 +34,16 @@ Sarva Dharma Priya Sathya Saivu Neevey
 Sai Ram Sai Ram
 Sai Ram Sathya Sai Ram
 
+## Lyrics (Telugu)
+
+అల్లాహ్ యేసు బుద్ధ దేవ అందరు నీవే
+మౌలాహ్ సాయి మహావీర నానక్ నీవే
+రామ కృష్ణ శివ రూప ధారియు నీవే
+వేద గీత గ్రంథముల సారము నీవే
+మతములన్ని పూజించు దేవుడవు నీవే
+సర్వ ధర్మ ప్రియా సత్య శైవు నీవే
+సాయి రామ్ సాయి రామ్
+సాయి రామ్ సత్య సాయి రామ్
 ## Meaning
 
 Salutations to You, Lord Sai, You are Allah, Jesus, Buddha, Mahavir and Nanak. We also adore You as Rama, Krishna and Shiva. You are the essence of Veda, Geeta and other Scriptures. You are the One God worshipped by all religions. O Sai, You love and foster all faiths.

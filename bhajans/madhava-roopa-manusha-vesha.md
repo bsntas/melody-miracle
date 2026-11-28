@@ -28,6 +28,12 @@ Sai Maharaj Sathya Sai Maharaj [ Madhava Roopa ... ]
 Dattatreya Daiva Swaroopa
 Devadi Deva Sai Maharaj
 
+## Lyrics (Devanagari)
+
+माधव रूप मनुष वेष
+साई महाराज सत्य साई महाराज [ माधव रूप ... ]
+दत्तात्रेय देव स्वरूप
+देवादि देव साई महाराज
 ## Meaning
 
 Salutations to Lord Krishna (Madhava) who has taken a Human Form as Lord Sathya Sai. He is verily Lord Dattatreya, the embodiment of Dvinity and the Lord of Lords.

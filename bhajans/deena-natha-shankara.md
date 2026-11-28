@@ -30,6 +30,14 @@ Bhola Natha Kailasa Vasa
 Parthi Pureeshwara Hey Paramesha
 Sayeeshwara Deva
 
+## Lyrics (Devanagari)
+
+दीन नाथ शंकर
+करुणा सागर शंकर
+पर्ती पुरीश्वर शंकर
+भोला नाथ कैलास वास
+पर्ती पुरीश्वर हे परमेष
+साईश्वर देव
 ## Meaning
 
 Salutations to You O Lord Shankara (Shiva), the bestower of happiness. You are the Lord of the destitute. You are none other than Lord Sai who resides in Parthi. O Lord, You are an ocean of compassion who is easy-to-please and whose abode is Mount Kailasa. O Lord of Parthi, You are the greatest Lord.

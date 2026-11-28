@@ -29,6 +29,12 @@ Parthi Pureeshwara Sai Gopala [ Giridhara Gopala ... ]
 Meera Ke Prabhu Giridhara Naagara
 Paahi Maam Ghana Shyam O Shyama (2)
 
+## Lyrics (Devanagari)
+
+गिरिधर गोपाल साई गिरिधर गोपाल
+पर्ती पुरीश्वर साई गोपाल [ गिरिधर गोपाल ... ]
+मीरा के प्रभु गिरिधर नागर
+पाहि माम् घन श्याम ओ श्याम (2)
 ## Meaning
 
 O Lord Sai Gopala, the lifter of the Govardhana mountain, the Lord of Meera, You are verily Lord Sai, the Lord of Parthi. O Lord, kindly protect me.

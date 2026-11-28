@@ -32,6 +32,14 @@ Paramananda Hey Jagannatha
 Paar Karo Prabhu Parthi Nivasa
 (Mujhe) Daya Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+साई मेरा जीवन धारा मुझे दया करो भगवान
+पीताम्बर धर साई कन्हैया
+मुरली मनोहर मेघ श्याम
+परमानंद हे जगन्नाथ
+पार करो प्रभु पर्ती निवास
+(मुझे) दया करो भगवान
 ## Meaning
 
 O Lord Sai, You are the very source of my life, please bestow Your compassion on me. You are verily Lord Krishna clad in yellow silk, the one who charms with Divine music from the flute, the one with the complexion of a rain cloud. You are the eternally blissful one, O Lord of the world. O resident of Parthi, please ferry us across this ocean of birth and death.

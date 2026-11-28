@@ -33,6 +33,15 @@ Parthi Pureeshwara Sri Sai Ram
 Sri Sai Ram Jaya Jaya Ram
 Parthi Pureeshwara Sri Sai Ram [ Hey Deena ... ]
 
+## Lyrics (Devanagari)
+
+कमल नयन भगवान
+सत्य साई भगवान
+हे दीन जनों के प्राण
+हे पतित पावन सीता राम
+पर्ती पुरीश्वर श्री साई राम
+श्री साई राम जय जय राम
+पर्ती पुरीश्वर श्री साई राम [ हे दीन ... ]
 ## Meaning
 
 Salutations to the lotus-eyed Lord Sathya Sai who dwells at Parthi, who is the refuge of the forlorn, emancipator of the downtrodden. He is the same as Lord Rama, the Lord of Mother Sita.

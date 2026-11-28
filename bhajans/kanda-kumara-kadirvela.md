@@ -33,6 +33,17 @@ Varuvai Muruga Muruga Muruga
 Arulvai Muruga Muruga Muruga
 Azhaga Muruga Muruga Muruga
 
+## Lyrics (Tamil)
+
+கந்தா குமார கதிர்வேலா
+கருணாகரன் சிவ பால
+வருவாய் அருள்வாய் அழகா முருக
+மாயோன் மருகா மயில் வாகனனே
+
+முருக முருக முருக முருக
+வருவாய் முருக முருக முருக
+அருள்வாய் முருக முருக முருக
+அழகா முருக முருக முருக
 ## Meaning
 
 O Lord Skanda, the compassionate Lord Subrahmanya, son of Lord Shiva and the nephew of Lord Vishnu, please come to bless us, riding on the divine peacock, O beautiful one.

@@ -29,6 +29,14 @@ Jaya Jaya Ram Krishna Dakshina Vasi
 Jaya Jaya Jaya Jaya Shirdi Nivasi
 Jaya Jaya Jaya Puttaparthi Nivasi
 
+## Lyrics (Devanagari)
+
+जय शिव शंकर कैलास वासी
+जय जय रामचंद्र अयोध्या वासी [ जय शिव ... ]
+जय जय श्री कृष्ण द्वारका वासी
+जय जय राम कृष्ण दक्षिण वासी
+जय जय जय जय शिरडी निवासी
+जय जय जय पुट्टपर्ती निवासी
 ## Meaning
 
 Victory to Shiva Shankara who has His Abode at Kailasa, Ramachandra at Ayodhya, Sri Krishna at Dwaraka, Ramakrishna at Dakshineshwar and to the One who dwells at Shirdi and Puttaparthi.

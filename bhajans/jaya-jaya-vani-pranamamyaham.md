@@ -29,6 +29,12 @@ Manjula Bhaashini Veda Vilasini [ Jaya Jaya ... ]
 Bhava Bhaya Nashini Abhaya Pradayini
 Parthi Nivasini Mukthi Pradayini
 
+## Lyrics (Devanagari)
+
+जय जय वाणी प्रणमाम्यहम
+मंजुल भाषिणी वेद विलासिनी [ जय जय ... ]
+भाव भय नाशिनी अभय प्रदायिनी
+पर्ती निवासिनी मुक्ति प्रदायिनी
 ## Meaning
 
 Prostrations to Goddess of Knowledge Vani, Mother of Vedas and of soft speech. She destroys fear of cycle of Births, bestows protection and Liberation, dwells in Parthi.

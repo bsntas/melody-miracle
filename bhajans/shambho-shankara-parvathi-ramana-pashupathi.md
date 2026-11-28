@@ -27,6 +27,11 @@ Shambho Shankara Parvathi Ramana Pashupathi Paramesha
 Chandra Chooda Dhara Chandra Kaladhara
 Gangadhara Shambho
 
+## Lyrics (Devanagari)
+
+शम्भो शंकर पार्वती रमन पशुपति परमेष
+चंद्र चूड धर चंद्र कलाधर
+गंगाधर शम्भो
 ## Meaning
 
 Obeisance to Lord Shiva who is also known as Shambho, Shankara and Paramesha. Glory to the one who is the consort of Mother Parvathi,  to the one who is as effulgent as the Moon and who holds the mighty Ganges in His matted locks.

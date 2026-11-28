@@ -31,6 +31,14 @@ Nandi Vahana Bhola Natha
 Shambho Natha (2)
 Parthi Natha (2)
 
+## Lyrics (Devanagari)
+
+साई नाथ अनाथ नाथ
+शम्भो शंकर पर्ती नाथ [ साई नाथ ... ]
+चंद्रशेखर शम्भो नाथ
+नंदी वाहन भोला नाथ
+शम्भो नाथ (2)
+पर्ती नाथ (2)
 ## Meaning
 
 Glory to Lord Sai, the Lord of Parthi, who is the Lord and Protector of the destitute. He is verily Lord Shankara(Shiva) who is adorned with the crescent Moon on His head, who rides the Nandi (Divine Bull) and who is Lord of the meek and innocent.

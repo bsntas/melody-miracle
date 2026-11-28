@@ -35,6 +35,17 @@ Sharanam Sharanam Gowri Tanaya
 Sharanam Sharanam Karthikeya
 Sharanam Sharanam Sri Sai Natha
 
+## Lyrics (Tamil)
+
+ஜய ஜய முருக கந்தா குமார
+ஹர ஹர சம்போ கௌரி தனய
+கணபதி அனுஜா கார்த்திகேய
+பாலய பாலய ஷண்முக வேல
+
+சரணம் சரணம் ஷண்முக வேல
+சரணம் சரணம் கௌரி தனய
+சரணம் சரணம் கார்த்திகேய
+சரணம் சரணம் ஸ்ரீ சாய் நாத
 ## Meaning
 
 Victory to Lord Muruga who is worshipped by many names - Kanda, Kumara and Karthikeya. Victory to the son of Lord Shiva and Mother Gowri (Parvathi). Victory to the brother of Lord Ganesha. O the six-faced one who wields the Vel, please protect us. 

@@ -30,6 +30,13 @@ Chinmaya Roopa Sai Bhagawan
 Sathya Swaroopa Sai Bhagawan
 Nithya Lola Sri Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+गुरु भगवान साई राम सद्गुरु नाथ श्री भगवान
+दयामय दीन दयालु
+चिन्मय रूप साई भगवान
+सत्य स्वरूप साई भगवान
+नित्य लोल श्री साई भगवान
 ## Meaning
 
 Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, Lord Sai Baba. He is the embodiment of truth, love and peace. He grants spiritual knowledge.

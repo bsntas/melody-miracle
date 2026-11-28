@@ -16,6 +16,12 @@ Radha Madhava Krishna Murari [ Shyama Manohara ... ]
 Meera Ke Prabhu Natavara Lala
 Narada Sangeeta Lola Gopala
 
+## Lyrics (Devanagari)
+
+श्याम मनोहर हे गिरिधारी
+राधा माधव कृष्ण मुरारी [ श्याम मनोहर ... ]
+मीरा के प्रभु नटवर लाला
+नारद संगीत लोल गोपाल
 ## Meaning
 
 The dark-hued and beautiful Lord Krishna, who held the mountain up, is Lord of Radha. He is the Lord of Meera and destroyer of Mura. Sage Narada sang His glory.

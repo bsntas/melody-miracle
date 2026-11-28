@@ -30,6 +30,16 @@ Lingeshwaraya Namah Om
 Sayeeshwaraya Namah Om (Sathya)
 Om Namah Shivaya Namah Om (2)
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय नमः ॐ
+शैलेश्वराय नमः ॐ
+गौरी वराय नमः ॐ
+नीलकण्ठाय नमः ॐ
+मृत्युंजय नमः ॐ
+लिंगेश्वराय नमः ॐ
+साईश्वराय नमः ॐ (सत्य)
+ॐ नमः शिवाय नमः ॐ (2)
 ## Meaning
 
 Meditate on Shankara, the supreme deity. He is the Lord of Srisailam and Kailasa, whose consort is Mother Gowri. He saved the universe by swallowing the 'haalaa-hala' poison (which rested in his throat turning it blue), Who grants us the power to overcome the fear of death. He manifests in the Linga form. Oh Sai Shankara! Protect us and bless us.

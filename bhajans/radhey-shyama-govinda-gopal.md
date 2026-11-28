@@ -31,6 +31,13 @@ Radhey Shyama, Radhey Shyama, Radhey Shyama Govinda Gopal
 Muralidhara Nandalal Mana Mohana Vraja Bal
 Muralidhara Mana Mohana Hey Madhava Nandalal
 
+## Lyrics (Devanagari)
+
+राधे श्याम गोविंद गोपाल
+मुरलीधर मन मोहन साई नटवर नंदलाल
+राधे श्याम, राधे श्याम, राधे श्याम गोविंद गोपाल
+मुरलीधर नंदलाल मन मोहन व्रज बल
+मुरलीधर मन मोहन हे माधव नंदलाल
 ## Meaning
 
 Praise be to Lord Krishna and Radha. O Lord Krishna, Your flute enchants all. You reside in Vraja (Brindavana).

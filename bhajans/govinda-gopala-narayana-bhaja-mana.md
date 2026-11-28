@@ -29,6 +29,13 @@ Govinda Madhava Narayana
 Govinda Gopala Narayana
 Narayana Sai Narayana (7)
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल नारायण (भज मन)
+गोविंद माधव नारायण [ भज मन गोविंद ... ]
+गोविंद माधव नारायण
+गोविंद गोपाल नारायण
+नारायण साई नारायण (7)
 ## Meaning
 
 Sing the Glory of Govinda, Gopala, Madhava and Narayana.

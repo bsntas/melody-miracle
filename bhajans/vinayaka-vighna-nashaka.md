@@ -27,6 +27,11 @@ Vinayaka Vighna Nashaka
 Anatha Rakshaka Ananda Dayaka
 Uma Maheshwara Hey Shiva Nandana
 
+## Lyrics (Devanagari)
+
+विनायक विघ्न नाशक
+अनाथ रक्षक आनंद दायक
+उमा महेश्वर हे शिव नंदन
 ## Meaning
 
 Salutations to Lord Vinayaka, the destroyer of obstacles, protector of the downtrodden, who bestows happiness and who is the son of Goddess Uma (Parvathi's another name) and Lord Shiva.

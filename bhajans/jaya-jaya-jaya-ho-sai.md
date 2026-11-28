@@ -30,6 +30,15 @@ Jaya Jaya Jaya Ho Sathya Sayeeshwara
 Jaya Jaya Jaya Ho Jagadeeshwara
 Jaya Jaya Jaya Ho Sayeeshwara
 
+## Lyrics (Devanagari)
+
+जय जय जय हो साई नाथ
+जय जय जय हो जगन्नाथ [ जय जय ... ]
+जय जय जय हो शिरडी पुरीश्वर
+जय जय जय हो पर्ती पुरीश्वर
+जय जय जय हो सत्य साईश्वर
+जय जय जय हो जगदीश्वर
+जय जय जय हो साईश्वर
 ## Meaning
 
 Glory to our Universal Lord Sayeeshwara who dwells in Shirdi and Parthi.

@@ -28,6 +28,11 @@ Om Sahasra Roopa Sayeesha
 Veda Vedantha Guna Sheela
 Sayeesha Sayeesha Sayeesha Sathya Sayeesha (2)
 
+## Lyrics (Devanagari)
+
+ॐ सहस्र रूप साईश
+वेद वेदांत गुण शील
+साईश साईश साईश सत्य साईश (2)
 ## Meaning
 
 Lord Sathya Sai is the embodiment of the primordial sound Om, who Himself takes on a thousand different forms in this universe. As He is the origin of the Vedas (holy scriptures), Sai is imbued with the best of qualities and virtues. Glory to Lord Sathya Sai.

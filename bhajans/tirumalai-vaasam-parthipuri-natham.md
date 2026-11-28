@@ -33,6 +33,17 @@ Govinda Govinda Venkata Ramana Govinda
 Govinda Govinda Narayana Hari Govinda (2)
 Govinda Govinda Parthi Pureesha Govinda
 
+## Lyrics (Devanagari)
+
+तिरुमलै वासं पर्तीपुरी नाथम आनंद रूपम भजे प्रेम स्वरूपं भजे
+सप्तगिरि वासं शंख चक्र धरम
+गद पद्म चरणम शुभम
+पर्तीपुरी नाथम भजे
+नारायण साई हरे
+
+गोविंद गोविंद वेंकट रमन गोविंद
+गोविंद गोविंद नारायण हरि गोविंद (2)
+गोविंद गोविंद पर्ती पुरीश गोविंद
 ## Meaning
 
 Chant the name of the Lord of seven hills, Narayana, who is bliss incarnate. He holds the conch (symbolic of the sound Om which signifies creation), Sudarshana Chakra (wheel of time bringing about transformation), and mace (signifies mental and physical strength). He is called by several names, including Venkata (destroyer of sins) and Sai Narayana.

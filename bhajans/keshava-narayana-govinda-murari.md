@@ -27,6 +27,12 @@ Madhava Madhusudhana Damodara Shourie
 Keshava Narayana Govinda Murari
 Madhava Madhusudhana Damodara Shourie
 
+## Lyrics (Devanagari)
+
+केशव नारायण गोविंद मुरारी
+माधव मधुसूदन दामोदर शौरी
+केशव नारायण गोविंद मुरारी
+माधव मधुसूदन दामोदर शौरी
 ## Meaning
 
 Chant the names of Lord Krishna - Keshava, Narayana, Govinda, Murari, Madhava, Madhusudhana, Damodara and Shourie.

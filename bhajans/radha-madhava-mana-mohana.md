@@ -29,6 +29,13 @@ Krishna Murari Yadu Nandana
 Mandara Giridhari Gopalana
 Madhuvana Sanchari Janardhana
 
+## Lyrics (Devanagari)
+
+राधा माधव मन मोहन
+श्याम मुकुंद मधुसूदन [ राधा माधव ... ]
+कृष्ण मुरारी यदु नंदन
+मंदार गिरिधारी गोपालन
+मधुवन संचारी जनार्धन
 ## Meaning
 
 Sing the praises of Lord Madhava (Krishna) who regales the mind of devotees, the dark complexioned Lord of the Yadu clan, the slayer of demons Mura and Madhu. He is the protector who held aloft the Mandara mountain and moves about in the forests of Madhu (Madhuvan - Brindavan).

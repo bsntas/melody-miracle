@@ -29,6 +29,12 @@ Brindavana Sanchari Govardhana Giridhari
 Jaya Parthi Vihari Sai Narayana
 Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+जय कृष्ण मधुसूदन जय राधा मन मोहन
+बृन्दावन संचारी गोवर्धन गिरिधारी
+जय पर्ती विहारी साई नारायण
+नारायण साई नारायण
 ## Meaning
 
 Victory to Lord Krishna, the one who vanquished the demon Madhu and who charms Radha. He is Lord Narayana's incarnattion who moved about in Brindavan and held aloft the Govardhana mountain. That very Lord has incarnated as Lord Sai who now dwells in Parthi.

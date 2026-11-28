@@ -29,6 +29,15 @@ Paapa Vinashini Parvathi Ma
 Jaya Bhuvaneshwari Jaya Partheeshwari
 Jagadodharini Ma
 
+## Lyrics (Devanagari)
+
+जननी जननी माँ शंकरी दुर्गति नाशिनी माँ
+माता उमा साई माँ
+जननी जननी माँ
+दशभुजाधारिणी भैरवी माँ
+पाप विनाशिनी पार्वती माँ
+जय भुवनेश्वरी जय पर्तीश्वरी
+जगदोद्धारिणी माँ
 ## Meaning
 
 Extol the Glories of Mother Uma, the origin of Auspiciousness and destroyer of misfortune. She is known as Bhairavi, when she bears ten Hands, negates the effects of sin and the Mother of Humanity, who dwells in Parthi.

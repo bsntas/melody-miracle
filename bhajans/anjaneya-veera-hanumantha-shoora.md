@@ -29,6 +29,12 @@ Vayu Kumara Vanara Veera [ Anjaneya ... ]
 Vayu Kumara Vanara Veera
 Sri Ram Jaya Ram Jai Jai Ram Sita Ram Jai Radhey Shyam (4)
 
+## Lyrics (Devanagari)
+
+आंजनेय वीर हनुमंत शूर
+वायु कुमार वानर वीर [ आंजनेय ... ]
+वायु कुमार वानर वीर
+श्री राम जय राम जय जय राम सीता राम जय राधे श्याम (4)
 ## Meaning
 
 Victory to the brave and powerful Lord Anjaneya (Hanuman), the offspring of the Wind God, Vayu. Chant the names of Lord Rama, Mother Sita and Lord Krishna (Shyam).

@@ -27,6 +27,12 @@ Omkareshwara Shiva Guru Natha [ Om Guru ]
 Sadguru Natha Sathya Sai Natha
 Parthi Pureeshwara Harey Guru ( Sai ) Natha
 
+## Lyrics (Devanagari)
+
+ॐ गुरु नाथ जय गुरु नाथ
+ओंकारेश्वर शिव गुरु नाथ [ ॐ गुरु ]
+सद्गुरु नाथ सत्य साई नाथ
+पर्ती पुरीश्वर हरे गुरु ( साई ) नाथ
 ## Meaning
 
 Meditate on the primordial sound 'OM' (AUM) representing the Parabrahman (the Supreme force). Fortunate are those who have Sai as their preceptor. Let us pray to HIM to guide us to salvation.

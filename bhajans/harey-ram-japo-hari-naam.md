@@ -32,6 +32,15 @@ Sita Ram Japo Hari Naam
 Merey Ram Merey Ram
 Sai Ram Japo Sai Naam
 
+## Lyrics (Devanagari)
+
+हरे राम जपो हरि नाम
+राधे श्याम जपो हरि नाम [ हरे राम जपो ... ]
+सीता राम जपो हरि नाम
+घन श्याम घन श्याम
+सीता राम जपो हरि नाम
+मेरे राम मेरे राम
+साई राम जपो साई नाम
 ## Meaning
 
 Chant the names of Radha and Krishna, Sita and Rama. Krishna's complexion is that of dark rainclouds. O Sai, You are our Lord. We chant the name of Lord Sathya Sai incessantly.

@@ -30,6 +30,13 @@ Shiva Shakthi Swaroopa Baba Hey Deena Palana Baba
 Hey Prashanthi Nilaya Deva Hey Poornavatara Baba
 Allah Ho Maulah Ho Sai Ram Deva
 
+## Lyrics (Devanagari)
+
+सत्य धर्म शांति प्रेम स्वरूप प्रशांति निलय देव
+राम हो कृष्ण हो साई राम देव
+शिव शक्ति स्वरूप बाबा हे दीन पालन बाबा
+हे प्रशांति निलय देव हे पूर्णावतार बाबा
+अल्लाह हो मौला हो साई राम देव
 ## Meaning
 
 Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth, Peace, Love and Harmony, O Lord Sai, You are none other than Rama, Krishna, Shiva, Shakthi, Allah and Maulah all of whom offer solace to the weak and the downtrodden.

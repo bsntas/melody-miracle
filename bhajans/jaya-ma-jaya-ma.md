@@ -29,6 +29,13 @@ Jaya Parthi Eshwari Ma
 Shiva Shakthi Sai Ma
 Jagat Janani Jaya Jaya Ma
 
+## Lyrics (Devanagari)
+
+जय माँ जय माँ
+जय शिरडी शंकरी माँ
+जय पर्ती ईश्वरी माँ
+शिव शक्ति साई माँ
+जगत जननी जय जय माँ
 ## Meaning
 
 Hail Praises on Mother who is Shankari at Shirdi and Eshwari at Parthi. Victory to the Universal Mother who is Shiva and Shakthi in One.

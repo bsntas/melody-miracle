@@ -29,6 +29,12 @@ Prem Ki Jyothi Jalao Sai Prem Ki Jyothi Jalao
 Jeevan Ke In Andhiyaron Mey Sai Deep Jalao
 Sai Deep Jalao Sathya Sai Deep Jalao [ Prem Ki Jyothi ... ]
 
+## Lyrics (Devanagari)
+
+जीवन ज्योति तुम हो साई
+प्रेम की ज्योति जलाओ साई प्रेम की ज्योति जलाओ
+जीवन के इन अंधियारों मे साई दीप जलाओ
+साई दीप जलाओ सत्य साई दीप जलाओ [ प्रेम की ज्योति ... ]
 ## Meaning
 
 You are the Lamp of Life O Lord Sai, light in us the lamp of Love. Enlighten our life so we may cross the dark crevices of this turbulent world.

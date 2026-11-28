@@ -31,6 +31,14 @@ Kodanda Ramam Bhaja Ramam
 Pattabhi Ramam Bhaja Ramam
 Pavana (Taraka) Naamam Bhaja Ramam
 
+## Lyrics (Devanagari)
+
+भज रामम भज रामम
+भजो रे मानस भज रामम [ भज रामम ... ]
+कल्याण रामम भज रामम
+कोदंड रामम भज रामम
+पट्टाभि रामम भज रामम
+पावन (तारक) नामं भज रामम
 ## Meaning
 
 O Mind, chant the name of Lord Rama, the one who bestows welfare, who wields the Kodanda bow and the one who was the coronated as the emperor. Chant the sacred name of Lord Rama that liberates us from the cycle of birth and death.

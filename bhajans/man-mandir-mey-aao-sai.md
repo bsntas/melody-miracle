@@ -29,6 +29,12 @@ Sai Bhagawan Darsha Dikhao [ Man Mandir ... ]
 Sada Nirantara Bhajo Sai Ram
 Giridhara Naagara Natavara Shyam [ Sai Bhagawan ... ]
 
+## Lyrics (Devanagari)
+
+मन मंदिर मे आओ साई
+साई भगवान दर्श दिखाओ [ मन मंदिर ... ]
+सदा निरंतर भजो साई राम
+गिरिधर नागर नटवर श्याम [ साई भगवान ... ]
 ## Meaning
 
 Come and grant me Your Vision in the altar of my mind, O Sai Bhagawan. Chant the name of Sai continuously. He is the Supreme Actor, who was the Lord of Meera.

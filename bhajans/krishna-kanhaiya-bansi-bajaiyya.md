@@ -26,6 +26,12 @@ Paar Karo Merey Jeevana Naiya
 Nanda Ji Ke Bala Murali Gopala
 Meera Ke Prabhu Giridhara Bala [ Paar Karo ... ]
 
+## Lyrics (Devanagari)
+
+कृष्ण कन्हैया बंसी बजैय
+पार करो मेरे जीवन नैया
+नंद जी के बाल मुरली गोपाल
+मीरा के प्रभु गिरिधर बाल [ पार करो ... ]
 ## Meaning
 
 O Krishna, play the divine Flute, carry the boat of my life across to the other side. You are the son of Nanda, You are the one who played the Flute, lifted the Mountain and the Lord of Meera.

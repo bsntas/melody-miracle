@@ -30,6 +30,13 @@ Kalimala Bhanjana Bhaktha Niranjana
 Maruti Sevitha Mangala Naama
 Ahalyodharaka Pavana Naama [ Sathya Sai ... ]
 
+## Lyrics (Devanagari)
+
+कोदंड राम कल्याण राम
+सत्य साई राम साकेत राम
+कलिमल भंजन भक्त निरंजन
+मारुती सेवित मंगल नाम
+अहल्योद्धारक पावन नाम [ सत्य साई ... ]
 ## Meaning
 
 Glory be to Lord Sathya Sai who as Lord Rama destroys the challenges of this Kali Yuga (modern age) with His bow. He is served by Hanuman, and is the redeemer of Ahalya.

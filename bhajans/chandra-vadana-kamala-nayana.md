@@ -28,6 +28,11 @@ Chandra Vadana Kamala Nayana
 Narayana Hari Narayana
 Anantha Shayana Deena Sharanya [ Narayana Sai ... ]
 
+## Lyrics (Devanagari)
+
+चंद्र वदन कमल नयन
+नारायण हरि नारायण
+अनंत शयन दीन शरण्य [ नारायण साई ... ]
 ## Meaning
 
 Glory to Lord Narayana who has a face pleasing like the moon and whose eyes are like lotus. He is reclining eternally on the Celestial Serpent Sesha and is the refuge to the weak and meek.

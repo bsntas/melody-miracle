@@ -29,6 +29,14 @@ Jagadodhara Nirakara [ Sita Pathey ... ]
 Ahalyodhara Sabari Raghuraya
 Raghukula Bhooshana Rajeeva Lochana [ Sita Pathey ... ]
 
+## Lyrics (Devanagari)
+
+श्री रघु नंदन भाव भय भंजन
+सीता पते रामचंद्र (हे)
+परम पवित्र वारिज नेत्र
+जगदोद्धार निराकार [ सीता पते ... ]
+अहल्योद्धार सबरी रघुराय
+रघुकुल भूषण राजीव लोचन [ सीता पते ... ]
 ## Meaning
 
 O Lord Rama, You are the ornament of Raghu Dynasty, You are the destroyer of fear of this materialistic world. O Lord of Mother Sita, Your eyes are like Lotus. O the Formless one, the upholder of the Universe, the one who liberated Ahalya from a curse, our salutations to You.

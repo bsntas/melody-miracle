@@ -28,6 +28,12 @@ Sai Shankari Namostuthey (Sathya) (2)
 Hey Jagadeeshwari Parthi Pureeshwari
 Sai Shankari Namostuthey (Sathya) (3)
 
+## Lyrics (Devanagari)
+
+पार्वती शंकरी गिरिजा शंकरी
+साई शंकरी नमोस्तुते (सत्य) (2)
+हे जगदीश्वरी पर्ती पुरीश्वरी
+साई शंकरी नमोस्तुते (सत्य) (3)
 ## Meaning
 
 Prostrations to Mother Parvathi, daughter of the King of mountains, Himavan, and the consort of Lord Shankara (Shiva). I bow down to Thee, O Mother Sai, You are the Mother of the World, residing in Puttaparthi.

@@ -17,6 +17,13 @@ Tandava Priyakara Girija Ramana
 Vibhuti Sundara Kailasa Rana
 Lingodhbhava Kara Shiva Yogeshwara
 
+## Lyrics (Devanagari)
+
+रुद्र स्वरूप ओमकार नाथ
+नीलकंठ साई दीन नाथ
+तांडव प्रियकर गिरिजा रमन
+विभूति सुंदर कैलास रण
+लिङ्गोधभाव कर शिव योगेश्वर
 ## Meaning
 
 Lord Shiva, with the blue throat, is the protector of the meek. He is the cosmic dancer, the delight of Mother Parvathi and the embodiment of Om. Lord of Kailasa, with the eye of wisdom and adorned with holy ash is the source of creative energy. He is Lord Sai.

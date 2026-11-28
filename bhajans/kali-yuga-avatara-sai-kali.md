@@ -29,6 +29,12 @@ Vel Muruga Vadivel Azhaga Kali Yuga Avatara
 Kanda Guha Kadirvel Muruga Kali Yuga Avatara
 (Sai) Karthikeya Shanmukha Natha Kali Yuga Avatara [ Vel Muruga ... ]
 
+## Lyrics (Tamil)
+
+காளி யுகா அவதார சாய் காளி யுகா அவதார
+வேல் முருக வடிவேல் அழகா காளி யுகா அவதார
+கந்தா குஹா கதிர்வேல் முருக காளி யுகா அவதார
+(சாய்) கார்த்திகேய ஷண்முக நாத காளி யுகா அவதார [ வேல் முருக ... ]
 ## Meaning
 
 O Lord Sai, You are the incarnation of the Kali age. You are none other than the beautiful Lord Muruga, wielder of the radiant spear, Vel. You are worshipped as Skanda, Guha, and Kadirvela with the shining spear. You are also known by Kartikeya and Shanmukha. Glory be Thee, O Lord Sai.

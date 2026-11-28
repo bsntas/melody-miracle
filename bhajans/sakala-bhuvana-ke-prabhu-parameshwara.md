@@ -33,6 +33,16 @@ Prana Sakha Tum Hey Praneshwara
 Prema Swaroopa Bhagawan
 Bhagawan Bhagawan
 
+## Lyrics (Devanagari)
+
+सकल भुवन के प्रभु परमेश्वर
+हृदय निवासी भगवान
+भगवान भगवान
+हृदय विहारी अंतर्यामी
+हम भक्तों के जीवन स्वामी
+प्राण सखा तुम हे प्राणेश्वर
+प्रेम स्वरूप भगवान
+भगवान भगवान
 ## Meaning
 
 O Lord Sathya Sai, You are the Lord of the entire universe. You are the resident of all hearts. You are the life of all devotees. You are nearer to us than our very own life breath. You are the very embodiment of Love.

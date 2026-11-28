@@ -29,6 +29,12 @@ Govindethi Sada Japam
 Govindethi Sada Dhyanam
 Sada Govinda Keertanam
 
+## Lyrics (Devanagari)
+
+गोविन्दति सदा स्नानं
+गोविन्दति सदा जपं
+गोविन्दति सदा ध्यानम
+सदा गोविंद कीर्तनम
 ## Meaning
 
 Always immerse (wash sins away) yourself in the name of Lord Govinda. Always chant, meditate and sing on the name of Govinda.

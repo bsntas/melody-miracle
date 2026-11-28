@@ -31,6 +31,14 @@ Murali Manohara Nandalala
 Madhusudhana Yashoda Bala
 Madhava Mohana Shyama Gopal
 
+## Lyrics (Devanagari)
+
+चित्त चोर नंदलाल
+नंद गोपाल गोविंद लाला
+देवकी नंदन गोपाल
+मुरली मनोहर नंदलाल
+मधुसूदन यशोदा बाल
+माधव मोहन श्याम गोपाल
 ## Meaning
 
 Chant the many names of Lord Krishna, the captivator of the hearts and mind, the charming cowherd boy who plays the flute and the one who destroyed the demon Madhu. He is the child of Devaki fostered by Nanda and Yashoda. He is the ever sweet and enchanting dark-complexioned Gopal.

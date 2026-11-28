@@ -33,6 +33,16 @@ Vitthala Hey Sathya Sai
 
 Vitthala Vitthala Ranga Hey Ranga
 
+## Lyrics (Devanagari)
+
+विट्ठल विट्ठल रंग हे रंग
+विट्ठल हे राकुमायी प्रभुजी विठोबा हे बलिहारी
+विट्ठल हे सत्य साई [ विट्ठल विट्ठल रंग ... ]
+विट्ठल हे वनमाली प्रभुजी विठोबा हे गिरिधारी
+विट्ठल साई मुरारी
+विट्ठल हे सत्य साई
+
+विट्ठल विट्ठल रंग हे रंग
 ## Meaning
 
 Worship Lord Vitthala who is also praised as Vithoba and Ranga. The lord of Rakumayi (Rukmini), He invests divine energy in maintaining the garden of our hearts. As the slayer of demons (like Mura), He lovingly bestows His protection on us. He is verily our Lord Sathya Sai.

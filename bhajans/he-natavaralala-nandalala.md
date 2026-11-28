@@ -16,6 +16,12 @@ Radha Ramana Hari Gopala [ He Natavaralala ... ]
 Meera Ke Prabhu Giridhara Bala
 Goparipala Gopala Bala
 
+## Lyrics (Devanagari)
+
+हे नटवरलाल नंदलाल
+राधा रमन हरि गोपाल [ हे नटवरलाल ... ]
+मीरा के प्रभु गिरिधर बाल
+गोपरिपाल गोपाल बाल
 ## Meaning
 
 Lord Krishna, the beloved of Radha and the Lord of Meera is the Son of Nanda. He is the divine dancer who protects the cows (a cowheard)

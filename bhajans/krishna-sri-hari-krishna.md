@@ -31,6 +31,14 @@ Govinda Gopala Gokula Nandana Gopala
 Krishna Sri Hari Krishna
 Krishna Sri Sai Krishna
 
+## Lyrics (Devanagari)
+
+कृष्ण श्री हरि कृष्ण
+गोविंद गोपाल कृष्ण कृष्ण
+नंद मुकुंद गोविंद नवनीत चोर गोपाल
+गोविंद गोपाल गोकुल नंदन गोपाल
+कृष्ण श्री हरि कृष्ण
+कृष्ण श्री साई कृष्ण
 ## Meaning
 
 Chant the Various names of the Lord, Krishna, Hari, Govinda, Gopala, Mukunda, of the son of Nanda and the One who steals butter and Sai Krishna.

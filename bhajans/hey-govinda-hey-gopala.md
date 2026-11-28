@@ -31,6 +31,14 @@ Shankha Chakra Gadadhari
 Meera Prabhu Giridhari
 Radhey Shyam Muralidhari
 
+## Lyrics (Devanagari)
+
+हे गोविंद हे गोपाल
+श्याम सुंदर मदन मोहन
+गोवर्धन गिरिधारी
+शंख चक्र गदाधारी
+मीरा प्रभु गिरिधारी
+राधे श्याम मुरलीधारी
 ## Meaning
 
 Sing the attributes of Lord Krishna (Gopala, Govinda), the one with dark complexion, having an enchanting form, who adorns the Conch, the Disc and the Mace. Praises be to the one who is dear to Meera and Radha and who holds the Flute in His hands.

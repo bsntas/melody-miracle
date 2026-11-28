@@ -29,6 +29,13 @@ Sai Natha Harey
 Pandari Natha Panduranga
 Vittala Paahey
 
+## Lyrics (Devanagari)
+
+पांडुरंग पांडुरंग विट्टल पाही
+दीन नाथ करुणा नाथ
+साई नाथ हरे
+पंढरी नाथ पांडुरंग
+विट्टल पाही
 ## Meaning
 
 Protect us, O Lord Panduranga. O Lord Vittala, You are the protector of the meek and helpless. You are the merciful Lord. O Sai Natha, You are verily the Lord of Pandharpur. Please protect us.

@@ -30,6 +30,12 @@ Kaveri Thata Vasa Kasturi Ranga
 Karunya Lavanya Karunanta Ranga
 Jaya Panduranga Jaya Sai Ranga (2)
 
+## Lyrics (Devanagari)
+
+श्री रंग श्री रंग रंग रंग श्री रंग (2)
+कावेरी तत वास कस्तूरी रंग
+कारुण्य लावण्य करुणांत रंग
+जय पांडुरंग जय साई रंग (2)
 ## Meaning
 
 Chant the name of Lord Sriranga (Narayana) who resides on the banks of river Kaveri and who adorns the fragrant musk. He is compassionate and His beauty is enchanting. Victory to You, O Lord Panduranga who is none other than Sai.

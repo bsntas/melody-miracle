@@ -29,6 +29,12 @@ Sai Murari Ayo Rey [ Shyama Murari ... ]
 Gaayo Rey Gun Gaayo Rey
 Payo Rey Peetambara Dhari
 
+## Lyrics (Devanagari)
+
+श्याम मुरारी ायो रे
+साई मुरारी ायो रे [ श्याम मुरारी ... ]
+गायो रे गुण गायो रे
+पायो रे पीताम्बर धरी
 ## Meaning
 
 Sing in ecstasy of the arrival of Lord Krishna who is none other than Lord Sai. Lord Krishna is also called Shyama (dark-hued) and Murari (slayer of the demon Mura). Wearing the yellow cloth is a characteristic of Lord Krishna's attire.

@@ -17,6 +17,13 @@ Gokula Brindavana Sanchari
 Kunja Vihari Raasa Vihari
 Sri Sai Natha Parthi Vihari
 
+## Lyrics (Devanagari)
+
+मथुरा नाथ कृष्ण मुरारी
+राधा माधव हे गिरिधारी [ मथुरा नाथ ... ]
+गोकुल बृन्दावन संचारी
+कुंज विहारी रास विहारी
+श्री साई नाथ पर्ती विहारी
 ## Meaning
 
 Chant the name of Lord of Mathura, Krishna, destroyer of Mura, resident of Gokul and Brindavan who roamed the woods and liked the "Raasa" dance. He is none other than Lord Sai of Parthi.

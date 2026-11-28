@@ -29,6 +29,12 @@ Yesu Masiha Sai Baba [ Allah Allah ... ]
 Nanak Sri Buddha Sai Baba
 Zohrashtra Mahavir Sai Baba
 
+## Lyrics (Devanagari)
+
+अल्लाह अल्लाह साई बाबा
+येसु मसीह साई बाबा [ अल्लाह अल्लाह ... ]
+नानक श्री बुद्ध साई बाबा
+ज़ोहराष्ट्र महावीर साई बाबा
 ## Meaning
 
 Chant the divine name of Sai Baba who is also Allah, Yesu, Nanak, Zohrashtra and Mahavir.

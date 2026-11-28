@@ -29,6 +29,13 @@ Terey Dwar Pey Mein Avoon Mujhey Shanthi Do Bhagawan
 Mujhey Shanthi Do Bhagawan
 Merey Jeevana Mey Saath Raho Sai Natha Hey
 
+## Lyrics (Devanagari)
+
+साई राम साई श्याम मेरे साई राम
+मेरे साई मेरे बाबा मेरे प्राण नाथ राम [ साई राम ... ]
+तेरे द्वार पेय में ावून मुझे शांति दो भगवान
+मुझे शांति दो भगवान
+मेरे जीवन मे साथ रहो साई नाथ हे
 ## Meaning
 
 Oh Lord Sai Rama, Sai Shyama, my dear Baba, I am standing at Your door step, bestow me with peace Oh Lord, be with me all through my life, Oh Lord Sai.

@@ -27,6 +27,12 @@ Namami Sadguru Mahadeva [ Namami Shankara ... ]
 Namami Brahma Namami Vishnu
 Namami Sadguru Sai Deva
 
+## Lyrics (Devanagari)
+
+नमामि शंकर शम्भो महेश्वर
+नमामि सद्गुरु महादेव [ नमामि शंकर ... ]
+नमामि ब्रह्म नमामि विष्णु
+नमामि सद्गुरु साई देव
 ## Meaning
 
 I worship Lord Shiva, the bestower of good, the great Lord. I prostrate to Shiva who is the true preceptor. I bow down to Brahma, the Lord of creation, I salute Vishnu, the Lord of sustenance. I prostrate to the Divine Preceptor, Lord Sai.

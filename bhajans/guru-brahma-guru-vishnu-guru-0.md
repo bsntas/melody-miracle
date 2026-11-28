@@ -31,6 +31,14 @@ Jai Jai Jai Akhileshwara
 Jai Jai Jai Shirdeeshwara
 Jai Jai Jai Partheeshwara
 
+## Lyrics (Devanagari)
+
+गुरु ब्रह्म गुरु विष्णु गुरु देवो महेश्वर
+जय देव प्रिय देव श्री सत्य साईश्वर
+जय जय जय करुणाकर
+जय जय जय अखिलेश्वर
+जय जय जय शिरडीश्वर
+जय जय जय पर्तीश्वर
 ## Meaning
 
 O Lord Sai, the Divine Preceptor who is the verily the Trinity - Brahma, Vishnu and Shiva, victory to Thee, the merciful one, the Lord of the Universe. Victory to the Lord of Shirdi and Parthi.

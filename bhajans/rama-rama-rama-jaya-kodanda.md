@@ -31,6 +31,14 @@ Rama Rama Rama Jaya Pattabhi Rama
 Rama Rama Rama Jaya Atmabhi Rama
 Rama Rama Rama Prabhu Sai Rama
 
+## Lyrics (Devanagari)
+
+राम राम राम जय कोदंड राम
+राम राम राम जय कल्याण राम
+राम राम राम जय वैदेही राम
+राम राम राम जय पट्टाभि राम
+राम राम राम जय आत्माभि राम
+राम राम राम प्रभु साई राम
 ## Meaning
 
 Victory to Lord Rama, the one with the famous bow, Kodanda. Victory to Him, the bestower of auspiciousness. Victory to Him, the beloved of Vaidehi (Mother Sita). Victory to Lord Rama, the crown Prince, the one with the sweet form and who resides in our hearts, Victory to Lord Sai who is verily Lord Rama.

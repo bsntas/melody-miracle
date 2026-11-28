@@ -31,6 +31,14 @@ Dharma Samvardhini Janani
 Shantha Swaroopini Janani
 Prema Pradayini Janani ( Sai )
 
+## Lyrics (Devanagari)
+
+जननी जननी सत्य साई शुभ जननी
+जगत कारिणी परिपूरनी साईश्वरी जननी
+सत्य स्वरूपिणी जननी
+धर्म संवर्धिनी जननी
+शांत स्वरूपिणी जननी
+प्रेम प्रदायिनी जननी ( साई )
 ## Meaning
 
 Let us sing the glory of Mother Sathya Sai, the one who personifies auspiciousness, the originator of the Universe and who is complete perfection. She is the embodiment of Truth, righteousness and peace and bestows Love.

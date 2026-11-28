@@ -28,6 +28,12 @@ Daasharathey Dayabhi Rama [ Darshan Do ... ]
 Dharma Uddhara Daya Nidhey
 Daasa Paripala Krupa Nidhey
 
+## Lyrics (Devanagari)
+
+दर्शन दो देव देव
+दाशरथे दयाभी राम [ दर्शन दो ... ]
+धर्म उद्धार दया निधे
+दास परिपाल कृपा निधे
 ## Meaning
 
 O Lord Rama, bless us with Your Divine Vision. You are the son of Dasharatha. You are the compassionate one, upholder of righteousness and the reserve of kindness. You are protector and sustainer of Your devotees who take refuge in You.

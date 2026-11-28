@@ -32,6 +32,16 @@ Maya Manusha Vesha Dharey Tum
 Jaya Leeladhara Sai Baba
 Jaya Leeladhara Sai
 
+## Lyrics (Devanagari)
+
+दीन शरण्य दीन नाथ
+करुणा सागर साई बाबा
+करुणा सागर साई
+सीता राम राधे श्याम
+साई सुंदर राम
+माया मनुष वेष धरे तुम
+जय लीलाधर साई बाबा
+जय लीलाधर साई
 ## Meaning
 
 Oh radiant Lord Sai, You are the protector of needy and downtrodden, the ocean of compassion, You are Lord Rama, the consort of Mother Sita. You are also Lord Krishna, the beloved of Radha. You have incarnated in these beautiful human form to be among Your devotees.

@@ -29,6 +29,15 @@ Janaki Jeevana Ram
 Alakh Niranjan Asura Nikhandana
 Sundara Nayanabhi Ram [ Sita Ram... ]
 
+## Lyrics (Devanagari)
+
+पर्ती पुरीश्वर श्री साई नाथ
+परम दयाल भगवान
+सीता राम जय राम
+दीनोद्धारण भाव भय हरण
+जानकी जीवन राम
+अलख निरंजन असुर निखंडन
+सुंदर नयनभी राम [ सीता राम... ]
 ## Meaning
 
 Oh Lord of Parthi! You are extremely merciful. Victory to Lord Rama, the Lord of Sita. You are the saviour of the meek, the destroyer of the fear, bondage of the birth and death. You are the very life of Janaki (Sita). Victory to the Lord who is unknowable and blemishless, who destroyed the demonic hordes and the one with the beautiful eyes.

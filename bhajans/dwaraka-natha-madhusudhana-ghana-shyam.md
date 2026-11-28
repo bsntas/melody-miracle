@@ -31,6 +31,15 @@ Kamala Vadana Ghana Shyam
 Parthi Vihari Krishna Murari
 Madhusudhana Ghana Shyama Shyama
 
+## Lyrics (Devanagari)
+
+द्वारका नाथ मधुसूदन घन श्याम
+गोकुल नंदन देवकी नंदन
+साई सुंदर श्याम [ द्वारका नाथ ... ]
+मंदार गिरिधर वेणु विलोलन
+कमल वदन घन श्याम
+पर्ती विहारी कृष्ण मुरारी
+मधुसूदन घन श्याम श्याम
 ## Meaning
 
 O Lord Krishna, the slayer of demon Madhu, You are the dark-hued Lord of Dwaraka, the darling of Gokula and Nanda. You enchant us with Your divine flute playing in the woods of Mandara mountain. Your face is like the lotus flower. You are none other than our beautiful Lord Sai.

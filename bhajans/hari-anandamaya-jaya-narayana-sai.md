@@ -29,6 +29,12 @@ Vasudeva Nandana Radha Jeevana
 Paramananda Madhava
 Narayana Hari ( Sai ) Narayana (3)
 
+## Lyrics (Devanagari)
+
+हरि आनंदमय जय नारायण ( साई )
+वासुदेव नंदन राधा जीवन
+परमानंद माधव
+नारायण हरि ( साई ) नारायण (3)
 ## Meaning
 
 Praise be to Lord Narayana who is Supreme Bliss personified, who incarnated as Lord Krishna, the son of Vasudeva and who is the very life of Radha.

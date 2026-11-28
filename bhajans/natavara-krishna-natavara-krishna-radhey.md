@@ -28,6 +28,12 @@ Harey Harey Madhava Harey Gopika Lola
 Krishna Ghana Ghana Neela Krishna Gokula Bala
 Harey Harey Madhava Hara Gopika Lola
 
+## Lyrics (Devanagari)
+
+नटवर कृष्ण नटवर कृष्ण राधे नंदलाल
+हरे हरे माधव हरे गोपिका लोल
+कृष्ण घन घन नील कृष्ण गोकुल बाल
+हरे हरे माधव हर गोपिका लोल
 ## Meaning
 
 Pray to Krishna, the little prankster, who is the soul of Radha. Hey Madhava (Lord of Lakshmi)you are the enchanter of the Gopis of Brindavan. The hue of dark blue makes you the endearing child of Gokul. Hail Krishna who showered eternal bliss on the Gopis.

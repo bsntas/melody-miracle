@@ -30,6 +30,14 @@ Parthi Lo Velasina Sathya Sai Bhajana [ Anandamey ... ]
 Sathya Dharma Shanthi Samrakshakuni Bhajana
 Sakala Sampadalosagu Sathya Sai Bhajana﻿
 
+## Lyrics (Telugu)
+
+ఆనందమే సాయి భజన
+బ్రహ్మానందమే సాయి భజన [ ఆనందమే ... ]
+చిత్రావతి తీరా చిద్విలాసుని భజన
+పర్తి లో వెలసిన సత్య సాయి భజన [ ఆనందమే ... ]
+సత్య ధర్మ శాంతి సంరక్షకుని భజన
+సకల సంపదలొసఁగు సత్య సాయి భజన﻿
 ## Meaning
 
 Singing Sai Bhajans grants us supreme bliss. Let us sing the glory of the effulgent Lord Sai who resides at Puttaparthi on the banks of the Chitravati river. Let us sing the glory of the one who is the protector of Truth, Right Conduct, and Peace. Lord Sathya Sai is the protector of all.

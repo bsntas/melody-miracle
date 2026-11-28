@@ -30,6 +30,13 @@ Hey Parameshwara Parthi Pureeshwara Daya Karo Hey Sai Ram
 Jai Jai Ram Sai Ram Jai Jai Ram
 Jai Jai Ram Sai Ram Jai Jai Ram Bolo [ Jai Jai Ram ... ]
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण हरे राम साई राम साई राम
+गोपाल गोविंद (माधव मुकुंद) बोलो जय साई राम
+हे परमेश्वर पर्ती पुरीश्वर दया करो हे साई राम
+जय जय राम साई राम जय जय राम
+जय जय राम साई राम जय जय राम बोलो [ जय जय राम ... ]
 ## Meaning
 
 Chant the names of the Lord Krishna, Rama, Gopala, Govinda, Madhava and Mukunda (names of Lord Krishna). Bless us O Sai, the Lord of Parthi. You are the Supreme Lord. Victory to Thee, O Sai Rama.

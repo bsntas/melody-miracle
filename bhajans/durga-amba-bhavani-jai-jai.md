@@ -29,6 +29,12 @@ Sankata Harini Mangala Karini
 Pranava Swaroopini Mata Jai Jai
 Durga Amba Bhavani
 
+## Lyrics (Devanagari)
+
+दुर्गा अम्बा भवानी जय जय दुर्गा अम्बा भवानी
+संकट हरिणी मंगल कारिणी
+प्रणव स्वरूपिणी माता जय जय
+दुर्गा अम्बा भवानी
 ## Meaning
 
 Victory to goddess Durga, glorified by the names Amba and Bhavani, the annihilator of miseries, bestower of auspiciousness and the embodiment of the primordial sound Om.

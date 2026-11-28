@@ -18,6 +18,14 @@ Bhavaya Guna Sambhavaya Shiva Tandavaya Namah Om
 Bhavaya Bhavaya Bhavaya Namah Om
 Guna Sambhavaya Namah Om
 
+## Lyrics (Devanagari)
+
+शिवाय परमेश्वराय चंद्रशेखराय नमः ॐ
+हराय हराय हराय नमः ॐ
+शंकराय नमः ॐ
+भवाय गुण संभवाय शिव ताण्डवाय नमः ॐ
+भवाय भवाय भवाय नमः ॐ
+गुण संभवाय नमः ॐ
 ## Meaning
 
 Bow to Lord Shiva, who is the Lord of the Universe with a crescent moon on His hair, who loves the Tandava (cosmic) dance, who gives us virtues to go through our cycle of birth and death.

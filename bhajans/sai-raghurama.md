@@ -30,6 +30,14 @@ Patitha Pavana Patithodharana
 Jaya Shirdeesha Jaya Partheesha
 Man Mandir Mey Aao Sai Ram (3)
 
+## Lyrics (Devanagari)
+
+साई रघुराम
+साई सुंदर साई मनोहर साई कोमल राम [ साई ... ]
+एक तुम ही हो सब के ईश्वर
+पतित पावन पतितोद्धारण
+जय शिरडीश जय पार्थीश
+मन मंदिर मे आओ साई राम (3)
 ## Meaning
 
 Salutations to you Lord Rama of Raghu dynasty, the enchanting and delicate one. You are the Lord for one and all and the uplifter of sinners. Victory to you Oh Lord of Shirdi and Parthi, come into the temple of my heart.

@@ -27,6 +27,12 @@ Brindavana Jaya Paramananda
 Radha Madhava Jaya Govinda (2)
 Radha Madhava Hey Nanda Nanda
 
+## Lyrics (Devanagari)
+
+मथुराधिपते नंद मुकुंद
+बृन्दावन जय परमानंद
+राधा माधव जय गोविंद (2)
+राधा माधव हे नंद नंद
 ## Meaning
 
 O Lord Krishna, Lord of Mathura, the son of Nanda, You are the beloved of Radha. Victory to You, O the blissful Lord of Brindavan.

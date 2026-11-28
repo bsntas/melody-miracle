@@ -31,6 +31,14 @@ Meera Ke Prabhu Giridhara Bala
 
 Gopala Sai Gopala (5)
 
+## Lyrics (Devanagari)
+
+गान लोल गोपाल
+साई मनोहर गोपाल [ गान लोल ... ]
+जगदोद्धार पर्ती विहार
+मीरा के प्रभु गिरिधर बाल
+
+गोपाल साई गोपाल (5)
 ## Meaning
 
 Glory to Lord Gopala (Krishna), the beautiful one who enjoys music, the liberator of the universe, the child who lifted the Govardhana hill and the Lord of Meera. Glory to Lord Sai residing at Parthi who is verily Lord Gopala.

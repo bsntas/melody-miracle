@@ -30,6 +30,13 @@ Leela Manusha Vesha Shiva
 Lingodhbhavakara Sai Shiva (Atma)
 Sai Shiva Hara Bala Shiva
 
+## Lyrics (Devanagari)
+
+धिम् धिम् धिमि धिमि नटन शिव
+तांडव केलि विलास शिव
+लीला मनुष वेष शिव
+लिंगोद्भवकर साई शिव (आत्मा)
+साई शिव हर बाल शिव
 ## Meaning
 
 Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He performs the cosmic dance, Tandava and has taken the human form, which is like a sport (leela) for Him. Glory to Sathya Sai, our young Shiva, who brings out the Lingam from within, by His Divine Will.

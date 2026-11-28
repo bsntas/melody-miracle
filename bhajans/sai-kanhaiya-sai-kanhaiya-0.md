@@ -30,6 +30,13 @@ Tum Ho Merey Ma Baap Bhaiyya
 Hrudaya Nivasi Krishna Kanhaiya
 Hrudaya Nivasi Sai Kanhaiya [ Paar Karo ... ]
 
+## Lyrics (Devanagari)
+
+साई कन्हैया साई कन्हैया
+पार करो मेरे जीवन नैया
+तुम हो मेरे माँ बाप भैया
+हृदय निवासी कृष्ण कन्हैया
+हृदय निवासी साई कन्हैया [ पार करो ... ]
 ## Meaning
 
 Glory to You, O Lord Sai Kanhaiya (Krishna), ferry us across the ocean of Life. You are our mother, father and brother. You are our Sai Kanhaiya who resides in our Inner Conscience.

@@ -28,6 +28,12 @@ Gayathri Savitri Saraswathi Om
 Om Shakthi Om Shakthi Om Shakthi Om
 Gayathri Savitri Saraswathi Om
 
+## Lyrics (Devanagari)
+
+ॐ शक्ति ॐ शक्ति ॐ शक्ति ॐ
+गायत्री सावित्री सरस्वती ॐ
+ॐ शक्ति ॐ शक्ति ॐ शक्ति ॐ
+गायत्री सावित्री सरस्वती ॐ
 ## Meaning
 
 The Mother Goddess is personification of Shakti (power) which pervades the Creation. She is revered as power of the Sun (Savitri), the bestower of wisdom (Saraswathi) and Mother Gayathri, who is the personification of Durga, Lakshmi and Saraswathi.

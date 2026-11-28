@@ -28,6 +28,13 @@ Natavara Naagara Krishnam Bhajey
 Narahara Sundara Krishnam Bhajey
 Narayana Hari Krishnam Bhajey
 
+## Lyrics (Devanagari)
+
+नंद कुमारम् कृष्णम भजे
+नवनीत चोर कृष्णम भजे [ नंद कुमारम् ... ]
+नटवर नागर कृष्णम भजे
+नरहर सुंदर कृष्णम भजे
+नारायण हरि कृष्णम भजे
 ## Meaning
 
 Sing the glory of Lord Krishna, the son of Nanda. He is the stealer of hearts, the divine dancer. He incarnated as the beautiful man-God. He is none other than Lord Narayana.

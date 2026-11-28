@@ -29,6 +29,12 @@ Hamsa Vahini Jagat Janani [ Veda Mata ... ]
 Amba Lakshmi Durga Kaali
 Jaya Ho Janani Sai Mata [ Hamsa Vahini ... ]
 
+## Lyrics (Devanagari)
+
+वेद माता गायत्री
+हंस वाहिनी जगत जननी [ वेद माता ... ]
+अम्बा लक्ष्मी दुर्गा काली
+जय हो जननी साई माता [ हंस वाहिनी ... ]
 ## Meaning
 
 Glory to the Divine Mother, worshipped as the forms of Gayathri, Lakshmi, Durga, and Kaali. She is the foremost exponent of the Vedas (holy scriptures), and rides the swan. She is none other than our Mother Sai.

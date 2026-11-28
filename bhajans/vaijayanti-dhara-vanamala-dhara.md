@@ -29,6 +29,12 @@ Shankha Chakra Dhara Peetambara Dhara [ Vaijayanti Dhara ... ]
 Sri Kara Purandara Giridhara Naagara
 Muralidhara Ghana Shyama Manohara
 
+## Lyrics (Devanagari)
+
+वैजयंती धर वनमाला धर
+शंख चक्र धर पीताम्बर धर [ वैजयंती धर ... ]
+श्री कर पुरंदर गिरिधर नागर
+मुरलीधर घन श्याम मनोहर
 ## Meaning
 
 Glory to the dark-hued Lord Krishna who wears a garland of flowers and plays the enchanting flute. Wearing the golden robe, He is Lord Vishnu who holds the Discus (time) and the Conch (the sound Om). He is the Indweller who confers auspiciousness.

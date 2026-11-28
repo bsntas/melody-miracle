@@ -29,6 +29,12 @@ Shiva Shankari Krupa Karo Ma
 Sayeeshwari Raksha Karo Ma
 Partheeshwari Bhalaa Karo Ma [ Shiva Shankari ... ]
 
+## Lyrics (Devanagari)
+
+जगदीश्वरी दया करो माँ
+शिव शंकरी कृपा करो माँ
+साईश्वरी रक्षा करो माँ
+पर्तीश्वरी भला करो माँ [ शिव शंकरी ... ]
 ## Meaning
 
 Mercy on us, O Mother Goddess of the Universe, may Your benedictions be upon us, O Shankari, consort of Lord Shiva, shower Your blessings and protect us O Sayeeshwari, the Goddess of Parthi.

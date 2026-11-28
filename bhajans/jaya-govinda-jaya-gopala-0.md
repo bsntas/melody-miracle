@@ -29,6 +29,14 @@ Parthi Nivasa Parameshwara
 Parama Pavitra Sayeeshwara
 Prema Swaroopa Sayeeshwara
 
+## Lyrics (Devanagari)
+
+जय गोविंद जय गोपाल
+हे परमेश्वर हरे मुकुंद [ जय गोविंद ... ]
+शिरडी पुरीश्वर साईश्वर
+पर्ती निवास परमेश्वर
+परम पवित्र साईश्वर
+प्रेम स्वरूप साईश्वर
 ## Meaning
 
 Victory to Lord Krishna who is also known as Govinda, Gopala and Mukunda. Glory to Lord Sai, the Supreme Lord of Shirdi and Parthi. He is the supremely sacred Lord and is the very embodiment of Love.

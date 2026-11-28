@@ -31,6 +31,14 @@ Krupa Sagari Krupa Sagari Krupa Sagari [ Mata Bhavani ... ]
 Kaarini Poorani Dharini Amba Mata Bhavani (2)
 Durga Devi Duritha Nivarini Mata Bhavani (2)
 
+## Lyrics (Devanagari)
+
+माता भवानी माहेश्वरी साई माता भवानी परमेश्वरी
+माता भवानी सर्वेश्वरी
+माता भवानी कृपा सागरी
+कृपा सागरी कृपा सागरी कृपा सागरी [ माता भवानी ... ]
+कारिणी पुरानी धारिणी अम्बा माता भवानी (2)
+दुर्गा देवी दुरित निवारिणी माता भवानी (2)
 ## Meaning
 
 Chant the name of Mother Bhavani, Maheshwari, who is none other than our Mother Sai. She is the goddess of all goddesses. She is the Ocean of Grace (Krupa Sagari), She is the Cause (Kaarini), She is the Fulfillment (Poorani), She is the one who sustains the Universe (Dharini), Mother Bhavani is the destroyer of evil.

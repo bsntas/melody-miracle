@@ -29,6 +29,15 @@ Katyayani Kamalambikey
 Pankaja Lochani Bhava Bhaya Nashini
 Mohana Roopini Moksha Pradayini
 
+## Lyrics (Devanagari)
+
+हे ईश्वरी
+साई माता ईश्वरी
+भक्त जन प्रिय साईश्वरी [ हे ईश्वरी ... ]
+शंकरी शाम्भवी सदा शिवे
+कात्यायनी कमलाम्बिकेय
+पंकज लोचनि भाव भय नाशिनी
+मोहन रूपिणी मोक्ष प्रदायिनी
 ## Meaning
 
 O Mother, You are the consort of Eshwara (Shiva), You are the lotus-eyed one and is loved by all. You are also known as Shankari, Sambhavi, Katyayani and Kamalambikey and has a very pleasing form. You are the one who destroys the cycle of births and who bestows liberation.

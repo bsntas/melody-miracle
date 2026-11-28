@@ -30,6 +30,13 @@ Meera Ke Prabhu Hey Giridhari
 Parthi Vihari Sai Murari
 Hey Mana Mohana Sharana Tihari
 
+## Lyrics (Devanagari)
+
+राधिका जीवन कृष्ण मुरारी
+गोवर्धन धरी हृदय विहारी [ राधिका जीवन ... ]
+मीरा के प्रभु हे गिरिधारी
+पर्ती विहारी साई मुरारी
+हे मन मोहन शरण टिहरी
 ## Meaning
 
 O Lord Sai residing in Parthi, You are Lord Krishna, the life of Radha, You are the resident in all hearts of devotees, You are the Lord of Meera, You are the one who lifted the hillock Govardhana aloft to save the cowherd community. We surrender to You, the most enchanting Lord.

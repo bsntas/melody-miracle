@@ -27,6 +27,13 @@ Jaya Jaya Jaya Sarva Jagat Rakshaka
 Jaya Jaya Jaya Janardhana
 Jaya Jaya Jaya Sayeeshwara
 
+## Lyrics (Devanagari)
+
+जय विजयी भाव पर्ती पुरीश्वर
+जय भक्ताश्रय कृपा माया
+जय जय जय सर्व जगत रक्षक
+जय जय जय जनार्धन
+जय जय जय साईश्वर
 ## Meaning
 
 Victory to Lord Sai, who dwells at Parthi who has utmost compassion for His devotees. He is the Protector of the whole Universe and the motivator for His followers.

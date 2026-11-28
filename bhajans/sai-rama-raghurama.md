@@ -26,6 +26,12 @@ Raja Rama Ghana Shyama [ Sai Rama ... ]
 Rama Rama Pavana Dhama
 Karuna Sindhu Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+साई राम रघुराम
+राज राम घन श्याम [ साई राम ... ]
+राम राम पावन धाम
+करुणा सिंधु सत्य साई राम
 ## Meaning
 
 Oh Lord Rama of Raghu dynasty, Your name is the most sacred one, You are the most compassionate one, Oh Sathya Sai Rama.

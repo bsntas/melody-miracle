@@ -31,6 +31,13 @@ Hara Sai Nath Shiva Shambho Bhajey
 Ghana Ghana Ghana Ghana Ghanta Bajey
 Gowri Nath Shiva Shambho Bhajey [ Hara Sai Nath ... ]
 
+## Lyrics (Devanagari)
+
+डम डम डम डम डमरू बजे
+भोला नाथ शिव शम्भो भजे
+हर साई नाथ शिव शम्भो भजे
+घन घन घन घन घंटा बजे
+गौरी नाथ शिव शम्भो भजे [ हर साई नाथ ... ]
 ## Meaning
 
 In ecstacy, the drum (Damaru) beats "Dum Dum Dum". It plays in the worship of Lord Sai and Lord Shiva, the easy-to-be-pleased Lord and the destroyer of ignorance. The gong rings out the sounds "Ghan Ghan Ghan". Worship the Lord of Goddess Parvathi (the consort of Lord Shiva).

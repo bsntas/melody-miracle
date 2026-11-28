@@ -32,6 +32,16 @@ Kamala Nayana Bhagawan
 Bhakthon Ke Prabhu Partheeshwara Sai
 Natavara Sundara Shyam Sathya Sai Sundara Shyam
 
+## Lyrics (Devanagari)
+
+अनुपम सुंदर नंद किशोर
+बृन्दावन घन श्याम
+मुरली माधव राधे गोविंद
+मधुसूदन घन श्याम सत्य साई सुंदर श्याम
+बृंद विहारी मंदार गिरिधारी
+कमल नयन भगवान
+भक्तों के प्रभु पर्तीश्वर साई
+नटवर सुंदर श्याम सत्य साई सुंदर श्याम
 ## Meaning
 
 O Krishna, son of Nanda, You are unsurpassingly beautiful. You are dark as the clouds and is adored in Brindavan as Radhey Govinda, Madhusudhana and Giridhari. O lotus-eyed Lord Sathya Sai, You are beloved to Your devotees and adored as the same dancing Shyam (Krishna).

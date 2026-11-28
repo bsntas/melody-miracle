@@ -29,6 +29,12 @@ Yadu Nandana Madhusudhana Radhey Govinda Bolo Radhey Govinda
 Nalina Nayana Narayana Radhey Govinda Bolo Radhey Govinda
 Deena Charana Dukha Harana Radhey Govinda Bolo Radhey Govinda
 
+## Lyrics (Devanagari)
+
+श्याम सुंदर मदन मोहन राधे गोविंद बोलो राधे गोविंद
+यदु नंदन मधुसूदन राधे गोविंद बोलो राधे गोविंद
+नलिन नयन नारायण राधे गोविंद बोलो राधे गोविंद
+दीन चरण दुख हरण राधे गोविंद बोलो राधे गोविंद
 ## Meaning
 
 Chant the name of the most beautiful and charming Lord Govinda (Krishna), the beloved of Radha. Chant the name of the child from Yadu dynasty and the annihilator of demon Madhu. Chant the name of the Lord with lotus eyes, the one who gives succor to the downtrodden and the one who removes our afflictions.

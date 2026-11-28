@@ -29,6 +29,11 @@ Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho
 Hey Girija Pathi Bhavani Shankara
 Shiva Shankara Shambho (3)
 
+## Lyrics (Devanagari)
+
+हे शिव शंकर नमामि शंकर शिव शंकर शम्भो
+हे गिरिजा पति भवानी शंकर
+शिव शंकर शम्भो (3)
 ## Meaning
 
 Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He is the Lord of Mother Girija who is also known as Bhavani.

@@ -25,6 +25,11 @@ Gnana Bhaskara Kumara Dayapara
 Omkara Roopa Shiva Shakthi Bala
 Shanmukha Natha Parama Dayaghana
 
+## Lyrics (Devanagari)
+
+ज्ञान भास्कर कुमार डायपर
+ओमकार रूप शिव शक्ति बाल
+षण्मुख नाथ परम दयाघन
 ## Meaning
 
 O Lord Shanmukha (six-headed Lord Karthikeya), the son of Shiva and Parvathi, You are compassionate to the needy and the embodiment of the primordial sound (Om) and the treasure house of supreme kindness.

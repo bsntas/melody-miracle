@@ -28,6 +28,13 @@ Vedamayi Hey Brahmamayi
 Premamayi Hey Gnanamayi
 Jyothi Swaroopini Jaganmayi
 
+## Lyrics (Devanagari)
+
+विश्वमयी शिव शक्तिमयी
+परम दयामयी प्रेममयी [ विश्वमयी शिव ... ]
+वेदमयी हे ब्रह्ममयी
+प्रेममयी हे ज्ञानमयी
+ज्योति स्वरूपिणी जगन्मयी
 ## Meaning
 
 Glory to Mother Sai, the one who is full of compassion, love and goodness and the embodiment of Veda, Speech and Sound (Brahma) and the effulgence pervading the whole world.

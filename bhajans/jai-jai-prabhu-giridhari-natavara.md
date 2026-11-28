@@ -27,6 +27,11 @@ Jai Jai Prabhu Giridhari Natavara Nandalala
 Natavara Nandalala Hey Giridhara Gopala (Hey)
 Hey Giridhara Gopala Hey Giridhara Gopala Hey Giridhara Gopala
 
+## Lyrics (Devanagari)
+
+जय जय प्रभु गिरिधारी नटवर नंदलाल
+नटवर नंदलाल हे गिरिधर गोपाल (हे)
+हे गिरिधर गोपाल हे गिरिधर गोपाल हे गिरिधर गोपाल
 ## Meaning
 
 Sing in praise of Lord Gopala (Krishna), the playful son of Nanda and the one who lifted the mountain Govardhana, to save His tribesmen.

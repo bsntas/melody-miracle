@@ -30,6 +30,14 @@ Parama Dayalana Hari Om Hari Om
 Garuda Vahana Hari Om Hari Om
 Pundarikaaksha Hari Om Hari Om
 
+## Lyrics (Devanagari)
+
+नारायण हरि ॐ हरि ॐ
+दुरित निवारण हरि ॐ हरि ॐ [ नारायण हरि ... ]
+त्रिलोक पालन हरि ॐ हरि ॐ
+परम दयालन हरि ॐ हरि ॐ
+गरुड वाहन हरि ॐ हरि ॐ
+पुण्डरीकाक्ष हरि ॐ हरि ॐ
 ## Meaning
 
 O Lord Narayana, You rescue us once we call out Your name. O Lord Hari, You are the protector of the three worlds and the most compassionate one. You have Garuda, the mighty Divine Eagle as Your vehicle. Prostrations to Thee, Lord Hari, the lotus-eyed one.

@@ -28,6 +28,13 @@ Krishna Narayana Rama Rama Ram
 Sri Ranga Panduranga Rama Rama Ram
 Rama Rama Rama Rama Rama Rama Ram (2)
 
+## Lyrics (Devanagari)
+
+प्रशांति निलय राम राम राम
+पर्ती पुरीश्वर राम राम राम
+कृष्ण नारायण राम राम राम
+श्री रंग पांडुरंग राम राम राम
+राम राम राम राम राम राम राम (2)
 ## Meaning
 
 Chant the name of Rama incessantly. He is the same as Lord Narayana who incarnated as Krishna and Panduranga. He is none other than Lord Sai residing in Prashanthi Nilayam.

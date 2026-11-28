@@ -17,6 +17,13 @@ Tala Mrudanga Damaru Ka Natha
 Phaala Lochana Parama Dayaghana
 Parthi Pureeshwara Sai Maheshwara
 
+## Lyrics (Devanagari)
+
+लीला मनुष वेष ( साई )
+हालाहल धर साई शिव [ लीला मनुष ... ]
+ताल मृदंग डमरू का नाथ
+फाल लोचन परम दयाघन
+पर्ती पुरीश्वर साई महेश्वर
 ## Meaning
 
 Lord Sai is the Lord in human form. He is Lord Shiva who swallowed the poison (to protect the devotees), the compassionate one with the third eye on His forehead, who performs the cosmic dance to the rhythm of the musical instruments. Lord Sai residing at Parthi is the embodiment of Lord Shiva.

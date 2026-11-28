@@ -29,6 +29,12 @@ Guru Charana Kamala Dhyana Karo [ Sai Sai ... ]
 Keshava Madhava Bhajana Karo
 Sadguru Sai Seva Karo (Sri)
 
+## Lyrics (Devanagari)
+
+साई साई स्मरण करो
+गुरु चरण कमल ध्यान करो [ साई साई ... ]
+केशव माधव भजन करो
+सद्गुरु साई सेवा करो (श्री)
 ## Meaning
 
 Chant the name of Lord Sai, meditate upon His Lotus Feet, sing the glory of Keshava, Madhava (names of Lord Krishna), serve the Divine Preceptor Sai.

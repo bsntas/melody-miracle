@@ -32,6 +32,14 @@ Prema Pradatam Sayeeshwaram
 Satchitanandam Sayeeshwaram
 Sadguru Natham Sayeeshwaram
 
+## Lyrics (Devanagari)
+
+नाद ब्रह्मम साईश्वरम
+नित्य निर्मल साईश्वरम [ नाद ब्रह्मम … ]
+ओमकार रूपम साईश्वरम
+प्रेम प्रडतम साईश्वरम
+सत्चितानंदम साईश्वरम
+सद्गुरु नाथम साईश्वरम
 ## Meaning
 
 Glory to Lord Sai, the Lord of divine music, the one who is eternally pure, the embodiment of Om, the bestower of divine love, the embodiment of truth, consciousness and bliss. Salutations to the divine Preceptor, Lord Sai.

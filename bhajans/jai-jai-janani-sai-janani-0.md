@@ -28,6 +28,12 @@ Tribhuvana Sundari Alakh Niranjani
 Jai Jai Janani Jai Shiva Ranjani
 Sundari Guna Manjari Karunakari Gowri
 
+## Lyrics (Devanagari)
+
+जय जय जननी साई जननी पर्ती निवासिनी
+त्रिभुवन सुंदरी अलख निरंजनी
+जय जय जननी जय शिव रंजनी
+सुंदरी गुण मंजरी करुणाकरी गौरी
 ## Meaning
 
 Glory be to the Mother who is most beautiful in all the three worlds, the one who is blemishless and who is a cause of delight to Shiva. Mother Gowri is ever compassionate and the storehouse of sacred attributes.

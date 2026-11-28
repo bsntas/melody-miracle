@@ -30,6 +30,14 @@ Ashta Vinayaka Mangala Dayaka Mangala Murthy Moriya
 Sindhura Vadana Pankaja Charana
 Sindhura Vadana Pankaja Charana Ganapathi Bappa Moriya
 
+## Lyrics (Devanagari)
+
+जय गणराय श्री गणराय
+जय गणराय श्री गणराय मंगल मूर्ति मोरिय
+सिद्धि विनायक मंगल दाता
+अष्ट विनायक मंगल दायक मंगल मूर्ति मोरिय
+सिंदूर वदन पंकज चरण
+सिंदूर वदन पंकज चरण गणपति बाप्प मोरिय
 ## Meaning
 
 Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and is also the personification of auspiciousness. Salutations at Thy lotus feet, O elephant-faced Lord.

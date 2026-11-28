@@ -29,6 +29,13 @@ Parvathi Ramana Ati Bhayankara
 Tripureshwara Sai Deva Maheshwara
 Dhrimiki Dhrimiki Thata Thai Thai Hara Hara [ Nagabharana Shiva ... ]
 
+## Lyrics (Devanagari)
+
+त्रिलोकेश्वर महादेव शंकर
+नागभरण शिव हर ॐ हर हर [ त्रिलोकेश्वर ... ]
+पार्वती रमन अति भयंकर
+त्रिपुरेश्वर साई देव महेश्वर
+धरिमिकी धरिमिकी तत थाई थाई हर हर [ नागभरण शिव ... ]
 ## Meaning
 
 I pray to Lord Shiva, who is the Lord of the three worlds. He is adorned with snakes and is the consort of Goddess Parvathi. He is the Lord of the Lords who as incarnated as Lord Sai. He dances to the rhythm of the drum. Glory to Lord Shiva.

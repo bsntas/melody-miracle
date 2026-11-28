@@ -30,6 +30,14 @@ Tribhuvana Palini Jagat Janani
 Sai Om Partheeshwari Janani
 Sai Om Hrudayeshwari Janani
 
+## Lyrics (Devanagari)
+
+ॐ जगत कारिणी जननी
+साई ॐ पर्तीश्वरी जननी [ ॐ जगत कारिणी ... ]
+अभय प्रदायिनी जगत जननी
+त्रिभुवन पालिनी जगत जननी
+साई ॐ पर्तीश्वरी जननी
+साई ॐ हृदयेश्वरी जननी
 ## Meaning
 
 O Mother and Creator of the Universe, You are none other than Mother Sai of Puttaparthi. You are the protector of the forlorn and the ruler of the three worlds. O Mother Sai, You are the Goddess of our hearts.

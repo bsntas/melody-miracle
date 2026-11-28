@@ -29,6 +29,13 @@ Tribhuvana Mohana Sita Rama
 Danava Bhanjana Deenodharana
 Prema Sagara Sai Rama
 
+## Lyrics (Devanagari)
+
+जय जय राम जय रघु राम दशरथ नंदन राज राम
+अभय प्रदायक आनंद दायक
+त्रिभुवन मोहन सीता राम
+दानव भंजन दीनोद्धारण
+प्रेम सागर साई राम
 ## Meaning
 
 Lord Rama was the descendant of the Raghu clan, the son of Dasharatha, who confers Bliss and fearlessness. Rama was the most handsome of all the three worlds, beloved of Mother Sita, annihilator of the Demon clan and emancipator of the downtrodden.

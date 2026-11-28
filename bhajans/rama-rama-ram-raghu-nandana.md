@@ -32,6 +32,15 @@ Eshwaramba Priya Sutha Hey Avatari Sai Ram
 Jai Jai Ram Janaki Ram
 Jai Jai Ram Sita (Sai) Ram
 
+## Lyrics (Devanagari)
+
+राम राम राम रघु नंदन आत्मा राम (श्री)
+राम राम राम दशरथ नंदन राम [ राम राम ... ]
+कौसल्यात्मज वैदेही प्रिय अयोध्या वासी राम
+दश मुख मर्दन मारुती सेवित वीर कोदंड राम
+ईश्वराम्बा प्रिय सुत हे अवतारी साई राम
+जय जय राम जानकी राम
+जय जय राम सीता (साई) राम
 ## Meaning
 
 Salutations to Lord Rama of Raghu clan, the indweller of hearts. He was the son of Dasharatha and Kausalya to whom He was the very life. Lord Rama, the consort of Sita was the resident of Ayodhya. Glory to Lord Rama who destroyed Ravana with His famous bow, Kodanda. He is served by Hanuman (Maruti). Sing the name of the son of Eshwaramba, the Lord of Puttaparthi, Lord Sai who is the incarnation of Lord Rama. Victory to Lord Rama and Lord Sai.

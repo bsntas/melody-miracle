@@ -31,6 +31,14 @@ Hara Hara Haraya Namah Om
 Shiva Shiva Shivaya Namah Om
 Sayeeshwaraya Namah Om (Sathya)
 
+## Lyrics (Devanagari)
+
+चंद्रशेखराय नमः ॐ
+गङ्गाधराय नमः ॐ [ चंद्रशेखराय ... ]
+ॐ नमः शिवाय नमः ॐ
+हर हर हराय नमः ॐ
+शिव शिव शिवाय नमः ॐ
+साईश्वराय नमः ॐ (सत्य)
 ## Meaning
 
 Obeisance to Lord Shiva, who is decorated with the crescent-moon on His head, who makes the Holy Ganges flow through His matted hair. I bow to Lord Shiva, who destroys the illusion and all that is transient. Chant the mantra " Hara Hara Haraya Namah Om, Shiva Shiva Shivaya Namah Om, Sayeeshwarya Namah Om."

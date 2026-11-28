@@ -28,6 +28,12 @@ Parthi Vasa Jagadeeshwara [ Shiva Shambho ... ]
 Shirdi Vasa Jagadeeshwara
 Sathya Sai Shiva Shankara
 
+## Lyrics (Devanagari)
+
+शिव शम्भो नारायण
+पर्ती वास जगदीश्वर [ शिव शम्भो ... ]
+शिरडी वास जगदीश्वर
+सत्य साई शिव शंकर
 ## Meaning
 
 We pray to our Lord Sai who is the embodiment of Lord Shiva and Lord Narayana who has come down to earth as the Lord of Parthi and Shirdi and the Lord of all the worlds. We surrender to you Oh Lord Sathya Sai Shiva Shankara.

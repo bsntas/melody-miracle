@@ -32,6 +32,15 @@ Zohrashtra Sarva Dharma Priya Deva
 Shanthi Nivasa Sathya Sai Deva (Pra)
 Jaya Ho Jaya Ho (2)
 
+## Lyrics (Devanagari)
+
+जगदीश हरे जय हो
+जगदोद्धार जय जय हो [ जगदीश हरे ... ]
+अल्लाह येसु नानक साई
+अंतर्यामी बुद्ध महावीर
+ज़ोहराष्ट्र सर्व धर्म प्रिय देव
+शांति निवास सत्य साई देव (प्र)
+जय हो जय हो (2)
 ## Meaning
 
 Victory to Lord Sai, the Lord and Redeemer of the Universe. Lord Sathya Sai is the very embodiment of Allah, Jesus Christ, Nanak, Buddha, Mahavira and Zohrashtra. Sai is the indweller and embodies Supreme Peace.

@@ -31,6 +31,13 @@ Anatha Rakshaka Ananda Rama
 Ananda Rama Sadananda Rama [ Anatha Rakshaka ... ]
 Atmabhi Rama Prabhu Sai Rama
 
+## Lyrics (Devanagari)
+
+दीन दयाल श्री साई राम
+जगदोद्धार प्रशांति राम
+अनाथ रक्षक आनंद राम
+आनंद राम सदानंद राम [ अनाथ रक्षक ... ]
+आत्माभि राम प्रभु साई राम
 ## Meaning
 
 O Lord Sri Rama, Sai Rama, You are merciful and kind towards the weak and the meek. O Lord of Prashanthi, You have come to uplift mankind. O Rama, the always blissful one, You are the protector of those who are orphaned. O Lord Sai Rama, You are the indweller of our hearts.

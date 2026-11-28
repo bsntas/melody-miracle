@@ -29,6 +29,13 @@ Radha Madhava Radhey Shyam
 Sai Ram Jaya Sai Ram
 Parthi Pureeshwara Sai Ram
 
+## Lyrics (Devanagari)
+
+अयोध्या के सीता राम बृन्दावन के राधे श्याम
+राधे श्याम जय राधे श्याम
+राधा माधव राधे श्याम
+साई राम जय साई राम
+पर्ती पुरीश्वर साई राम
 ## Meaning
 
 Chant the names of Sita Ram, the Lord of Ayodhya and Radhey Shyam who resides in Brindavan. Victory to Lord Sairam of Parthi.

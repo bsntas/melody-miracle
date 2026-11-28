@@ -14,6 +14,11 @@ Om Sayeeshwaraya Vidhmahe
 Sathya Devaya Dheemahi
 Thannah Sarvah Prachodayaat
 
+## Lyrics (Devanagari)
+
+ॐ साईश्वराय विधमहे
+सत्य देवाय धीमहि
+थाननः सर्वाः प्रचोदयात
 ## Meaning
 
 We know this Sai as supreme divinity incarnate

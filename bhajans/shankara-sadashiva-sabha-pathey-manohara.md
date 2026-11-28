@@ -28,6 +28,12 @@ Chandrashekara Jatadhara Uma Maheshwara [ Shankara ... ]
 Shankara Sai Shankara (2)
 Eshwara Sayeeshwara (Partheeshwara) [ Chandrashekara ... ]
 
+## Lyrics (Devanagari)
+
+शंकर सदाशिव सभ पते मनोहर
+चंद्रशेखर जटाधर उमा महेश्वर [ शंकर ... ]
+शंकर साई शंकर (2)
+ईश्वर साईश्वर (पर्तीश्वर) [ चंद्रशेखर ... ]
 ## Meaning
 
 Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the crescent moon in His matted hair. We offer our humble salutations to the consort of Goddess Uma (Parvathi). Lord Shiva is none other than Lord Sai of Puttaparthi.

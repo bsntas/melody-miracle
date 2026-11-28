@@ -30,6 +30,13 @@ Natana Kaladhara Sai Harey
 Nagabharana Sai Harey
 Sai Harey Sathya Sai Harey (3)
 
+## Lyrics (Devanagari)
+
+नाद ब्रह्म हरि साई हरे
+नारायण हरि साई हरे [ नाद ब्रह्म ... ]
+नटन कलाधर साई हरे
+नागभरण साई हरे
+साई हरे सत्य साई हरे (3)
 ## Meaning
 
 Salutations to Lord Sai, the one who exists in the form of divine music, the one who is verily Lord Narayana and Lord Shiva, the performer of the divine dance and the one who adorns the snake as a jewel. Salutations to Lord Sathya Sai.

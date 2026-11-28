@@ -29,6 +29,13 @@ Maha Jyothirmayi Shiva Shakthimayi
 Asura Vimardini Ma
 Jaya Devi Durge Jaya Ma [ Hey Durgati ... ]
 
+## Lyrics (Devanagari)
+
+गिरि राज तनय जय माँ
+हे दुर्गति नाशिनी माँ [ गिरि राज ... ]
+महा ज्योतिर्मयी शिव शक्तिमयी
+असुर विमर्दिनि माँ
+जय देवी दुर्गे जय माँ [ हे दुर्गति ... ]
 ## Meaning
 
 Victory to Mother Durga, the daughter of the King of mountains (Himalayas). O Mother, You are the destroyer of misfortune. You are the most effulgent one and the embodiment of Shiva and Shakthi. You are the destroyer of demons (all evils). Victory to Thee.

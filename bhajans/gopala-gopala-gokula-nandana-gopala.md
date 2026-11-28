@@ -30,6 +30,13 @@ Navaneetha Chora Gopala
 Yashoda Bala Gopala
 Yadu Kula Tilaka Gopala
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल गोकुल नंदन गोपाल (3)
+नंद किशोर गोपाल
+नवनीत चोर गोपाल
+यशोदा बाल गोपाल
+यदु कुल तिलक गोपाल
 ## Meaning
 
 Chant the name of Gopala, who is the darling of Gokul and Nanda. The One who stole butter, son of Yashoda and star of Yadu clan.

@@ -31,6 +31,13 @@ Bholey Baba Bhola Bandari
 Parthi Baba Bhola Bandari
 Bhola Bandari Bhola Bandari Bhola Bandari Bhola [ Bholarey Bhola ... ]
 
+## Lyrics (Devanagari)
+
+अलख निरंजन भाव भय भंजन नित्य निरंजन भोला
+भोले भोला भोले भोला जय शिव शंकर भोला [ अलख निरंजन ... ]
+भोले बाबा भोला बंदरी
+पर्ती बाबा भोला बंदरी
+भोला बंदरी भोला बंदरी भोला बंदरी भोला [ भोले भोला ... ]
 ## Meaning
 
 Sing the glory of Lord Shiva, the imperceptible and flawless one who destroys our attachment to worldly things, breaking the root cause of sorrows. Victory to the one who is easily pleased, Lord Shiva, the auspicious one who is eternally peaceful. Chant the name of the Lord of Parthi, Lord Sai Baba, the most profound and yet the simplest of Beings and who is verily Lord Shiva.

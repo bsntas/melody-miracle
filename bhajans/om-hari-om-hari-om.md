@@ -29,6 +29,12 @@ Sathya (Sai) Narayana Hari Om (2)
 Narayana Hari Narayana Hari Narayana Hari Om (2)
 Sathya (Sai) Narayana Hari Om
 
+## Lyrics (Devanagari)
+
+ॐ हरि ॐ हरि ॐ भजो रे सदा ॐ हरि ॐ हरि ॐ
+सत्य (साई) नारायण हरि ॐ (2)
+नारायण हरि नारायण हरि नारायण हरि ॐ (2)
+सत्य (साई) नारायण हरि ॐ
 ## Meaning
 
 Chant incessantly the divine names of Lord Hari, Narayana and Sai. Lord Sathya Sai is verily Lord Narayana.

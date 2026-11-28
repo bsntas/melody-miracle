@@ -20,6 +20,16 @@ Nayan Vachan Me Premamrutha Dhari
 Karacharano Me Kaivalya Dhari
 Bhagawan Bhagawan
 
+## Lyrics (Devanagari)
+
+भगवान भगवान भगवान
+साई प्राण सखा भगवान
+पुट्टपर्तीपुरी भगवान
+बाबा भक्तो के भगवान [ भगवान भगवान ... ]
+जूट जटा में सब जग धरी
+नयन वचन में प्रेमामृत धरी
+करचरणो में कैवल्य धरी
+भगवान भगवान
 ## Meaning
 
 Lord Sai of Parthi is our friend for life. The Lord of His devotees, His speech and glance convey divine love and His hands bestow liberation.

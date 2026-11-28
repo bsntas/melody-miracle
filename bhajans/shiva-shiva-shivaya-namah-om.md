@@ -33,6 +33,15 @@ Parthi Shivaya Namah Om
 Samba Shivaya Namah Om
 Parthi Pureeshwara Shambho Shankara [ Hara Hara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शिवाय नमः ॐ
+भाव भाव भवाय नमः ॐ
+शिरडी (पर्ती) पुरीश्वर शम्भो शंकर
+हर हर हराय नमः ॐ
+पर्ती शिवाय नमः ॐ
+साम्ब शिवाय नमः ॐ
+पर्ती पुरीश्वर शम्भो शंकर [ हर हर ... ]
 ## Meaning
 
 Chant the name of Lord Shiva who dispels the fear of the materialistic world, He is none other than Shirdi Sai and Parthi Sai.

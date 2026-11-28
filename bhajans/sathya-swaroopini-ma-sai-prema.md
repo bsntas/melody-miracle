@@ -30,6 +30,12 @@ Ananda Dayini Hrudaya Viharini Parthi Nivasini Ma (Param)
 Vighna Vinashini Bhava Bhaya Harini Kaali Kapalini Ma
 Hey Tribhuvana Palini Mangala Karini Moksha Pradayini Ma [ Ananda ... ]
 
+## Lyrics (Devanagari)
+
+सत्य स्वरूपिणी माँ साई प्रेम स्वरूपिणी माँ
+आनंद दायिनी हृदय विहारिणी पर्ती निवासिनी माँ (परम)
+विघ्न विनाशिनी भाव भय हरिणी काली कपालिनी माँ
+हे त्रिभुवन पालिनी मंगल कारिणी मोक्ष प्रदायिनी माँ [ आनंद ... ]
 ## Meaning
 
 Sing the Glory of Mother Sai - the embodiment of truth and bliss, the one who showers joy, the one who is present in everyone's heart, the one who removes all obstacles, fear and sorrow, the one who protects and sustains all the three worlds and is the embodiment of auspiciousness and the one who leads us to the path of liberation.

@@ -30,6 +30,14 @@ Buddha Mahavir Nanak Naam
 Sab Dharmon Mey Sai Ghana Shyam
 Hrudaya (Parthi) Nivasi Sai Ghana Shyam
 
+## Lyrics (Devanagari)
+
+जय साई राम सत्य साई राम
+जय साई श्याम साई घन श्याम [ जय साई राम ... ]
+राम रहीम तेरे ही नाम
+बुद्ध महावीर नानक नाम
+सब धर्मों मे साई घन श्याम
+हृदय (पर्ती) निवासी साई घन श्याम
 ## Meaning
 
 Victory to Lord Sathya Sai who is verily Lord Rama and Ghanashyam (Krishna). He embodies all names and forms of divinity. He is worshipped by all religions. He is the resident of Puttaparthi as well as our hearts.

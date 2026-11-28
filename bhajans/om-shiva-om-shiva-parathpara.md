@@ -16,6 +16,12 @@ Omkar Atmaka Tava Sharanam
 Namami Shankara Bhavani Shankara
 Uma Maheshwara Tava Sharanam
 
+## Lyrics (Devanagari)
+
+ॐ शिव ॐ शिव परात्पर शिव
+ओमकार आत्मक तव शरणम
+नमामि शंकर भवानी शंकर
+उमा महेश्वर तव शरणम
 ## Meaning
 
 Bow to Lord Shiva and take refuge in Him. He is the primeval power and Lord of Uma (Parvathi).

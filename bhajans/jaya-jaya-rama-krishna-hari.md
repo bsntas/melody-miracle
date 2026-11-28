@@ -32,6 +32,15 @@ Shirdi Rama Krishna Hari
 Parthi Krishna Rama Hari
 Sathya Sai Narayana Krishna (Vittala) Hari
 
+## Lyrics (Devanagari)
+
+जय जय राम कृष्ण हरि
+साई राम कृष्ण हरि [ जय जय ... ]
+अयोध्या राम कृष्ण हरि
+द्वारका कृष्ण राम हरि
+शिरडी राम कृष्ण हरि
+पर्ती कृष्ण राम हरि
+सत्य साई नारायण कृष्ण (विट्टल) हरि
 ## Meaning
 
 Chant the names of Rama of Ayodhya, Krishna of Dwaraka, Hari, Vittala and Sai of Shirdi and Sathya Sai of Parthi.

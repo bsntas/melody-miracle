@@ -31,6 +31,14 @@ Jaya Lambodara Vighna Vinasha
 Pashankusha Dhara Paapa Vinasha
 Parthi Pureeshwara Sai Gajanana
 
+## Lyrics (Devanagari)
+
+शुभ मंगल दायक विनायक
+गजवदन गणनाथ गजानन [ शुभ मंगल ... ]
+मूषिक वाहन मोदक हस्त
+जय लम्बोदर विघ्न विनाश
+पाशांकुश धर पाप विनाश
+पर्ती पुरीश्वर साई गजानन
 ## Meaning
 
 Praise be to Lord Ganesha, the bestower of auspiciousness. His vehicle is the mouse and He enjoys the sweet Modaks. He is the remover of all obstacles and the destroyer of sin. Residing in Puttaparthi, He is none other than our Lord Sai.

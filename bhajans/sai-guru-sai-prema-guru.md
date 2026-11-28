@@ -31,6 +31,14 @@ Paramatma Guru (Sai) Antaryami
 Parabrahma Roopa Sanathana Sai
 Paramananda Prema (Sayeesha) Guru
 
+## Lyrics (Devanagari)
+
+साई गुरु साई प्रेम गुरु
+सद्गुरु साई बाबा गुरु [ साई गुरु ... ]
+परब्रह्म रूप सनातन साई
+परमात्मा गुरु (साई) अंतर्यामी
+परब्रह्म रूप सनातन साई
+परमानंद प्रेम (साईश) गुरु
 ## Meaning
 
 Meditate on the Divine Preceptor, Lord Sai. He eternally takes the form of the highest consciousness, Brahman. Within the deepest recesses of our soul, He is the indweller. His love alone imparts supreme, universal Bliss.

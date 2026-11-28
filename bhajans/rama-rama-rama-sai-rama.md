@@ -33,6 +33,16 @@ Zohrashtra Zohrashtra Sai Namo
 Mahavira Mahavira Sai Namo
 Guru Nanak Guru Nanak Nanak Namo
 
+## Lyrics (Devanagari)
+
+राम राम राम साई राम नमो
+कृष्ण कृष्ण कृष्ण साई कृष्ण नमो
+येसु येसु येसु साई येसु नमो
+बुद्ध बुद्ध बुद्ध साई बुद्ध नमो [ राम राम ... ]
+अल्लाह अल्लाह अल्लाह साई अल्लाह नमो
+ज़ोहराष्ट्र ज़ोहराष्ट्र साई नमो
+महावीर महावीर साई नमो
+गुरु नानक गुरु नानक नानक नमो
 ## Meaning
 
 I bow to Lord Rama, Krishna, Jesus Christ, Allah, Buddha, Zohrashtra, Mahavir and Guru Nanak. All are but emanations of our Lord Sai.

@@ -29,6 +29,13 @@ Kali Yug Ke Avatar
 Jagadodhara Sai Bhagawan
 Patitha Pavana Sita Ram ( Sai Ram )
 
+## Lyrics (Devanagari)
+
+भजो भजो राम सत्य साई राम
+भजो भजो श्याम साई घन श्याम [ भजो भजो ... ]
+काली युग के अवतार
+जगदोद्धार साई भगवान
+पतित पावन सीता राम ( साई राम )
 ## Meaning
 
 Worship Lord Sai Bhagawan, who has incarnated in the Kali Age to uplift humanity and lead the fallen to deliverance.

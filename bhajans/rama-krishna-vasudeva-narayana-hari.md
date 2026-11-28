@@ -28,6 +28,11 @@ Rama Krishna Vasudeva Narayana Hari Hari
 Vishwa Roopa Vasudeva Narayana Hari Hari
 Narayana Hari Hari Om Narayana Hari Hari [ Vishwa Roopa ... ]
 
+## Lyrics (Devanagari)
+
+राम कृष्ण वासुदेव नारायण हरि हरि
+विश्व रूप वासुदेव नारायण हरि हरि
+नारायण हरि हरि ॐ नारायण हरि हरि [ विश्व रूप ... ]
 ## Meaning
 
 Chant the names of Lord Rama, Krishna, Vasudeva, Hari, Narayana, the all-pervading cosmic form of the Lord of Lords, Lord Hari, who is verily Lord Sai.

@@ -29,6 +29,13 @@ Rhumaka Jhumaka Jhum Ghungaroo Baajey Nachey Ghana Shyam
 Nachey Natavara Sai Sundara Merey Sai Ram
 Nachey Nachey Man Mandir Mey Merey Sai Ram [ Nacherey ... ]
 
+## Lyrics (Devanagari)
+
+सुंदर सुंदर नाचे सुंदर साई घन श्याम
+नाचे रे साई सुंदर श्याम
+रहुमक झुमका झूम घुंगरू बाजे नाचे घन श्याम
+नाचे नटवर साई सुंदर मेरे साई राम
+नाचे नाचे मन मंदिर मे मेरे साई राम [ नाचे रे ... ]
 ## Meaning
 
 O the most beautiful, dark-complexioned Lord Krishna, it is a treat for the eyes and ears when the You dance with the anklets jingling on Thy little feet, which go in rhythm to the tune. O Lord, please dance in our hearts the same way for the song of our life.

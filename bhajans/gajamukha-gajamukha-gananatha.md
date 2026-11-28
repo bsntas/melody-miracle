@@ -29,6 +29,12 @@ Suramuni Vanditha Guna Sheela [ Gajamukha ... ]
 Suramuni Vanditha Guna Sheela
 Gajamukha Gajamukha Gananatha [ Suramuni ... ]
 
+## Lyrics (Devanagari)
+
+गजमुख गजमुख गणनाथ
+सुरमुनि वन्दित गुण शील [ गजमुख ... ]
+सुरमुनि वन्दित गुण शील
+गजमुख गजमुख गणनाथ [ सुरमुनि ... ]
 ## Meaning
 
 We chant the glory of Gajamukha, the elephant faced Lord Ganesha, who is the leader of Ganaas (demigods), who is worshipped by the sages and noble people and who is the embodiment of virtues.

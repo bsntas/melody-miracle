@@ -30,6 +30,13 @@ Kanakambara Dhara Karuna Sagara
 Meera Ke Prabhu Giridhara Naagara
 Parthi Pureeshwara Sai Shyam
 
+## Lyrics (Devanagari)
+
+मुरली मुरली मुरली घन श्याम
+मोहन मुरली राधे (साई) श्याम [ मुरली मुरली ... ]
+कनकाम्बर धर करुणा सागर
+मीरा के प्रभु गिरिधर नागर
+पर्ती पुरीश्वर साई श्याम
 ## Meaning
 
 Salutations to Lord Krishna (Shyam) who plays enchanting music on the Flute (Murali). He is the beloved of Radha, He adorns the golden colored cloth, He is compassion personified, He is the Lord of His greatest devotee Meera, He saved the cowherds by deftly lifting the Govardhana Mountain. He is none other than Lord Sai residing in Parthi.

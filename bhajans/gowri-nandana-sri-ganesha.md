@@ -28,6 +28,13 @@ Adi Poojita Vijaya Ganesha
 Pashankusha Dhara Varada Ganesha
 Yuga Yuga Vanditha Paahi Ganesha
 
+## Lyrics (Devanagari)
+
+गौरी नंदन श्री गणेश
+पार्वती नंदन पर्ती गणेश [ गौरी नंदन ... ]
+आदि पूजित विजय गणेश
+पाशांकुश धर वरद गणेश
+युग युग वन्दित पाहि गणेश
 ## Meaning
 
 Oh Lord Ganesha (lord of demigods), You are the beloved son of Mother Gowri (Parvathi) and is verily Sai, the resident of Parthi. Victory unto You who is always invoked first, the one who holds the noose and hook, bestower of boons and who is worshipped from age to age. Protect us, Oh Lord.

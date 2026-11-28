@@ -28,6 +28,10 @@ Lowest Note: n2 / B (lower octave)Highest Note: P / G* Western notes are in the 
 Radha Radha Radha Krishna Radha
 Radha Krishna Radha (Jai) [ Radha Radha ... ]
 
+## Lyrics (Devanagari)
+
+राधा राधा राधा कृष्ण राधा
+राधा कृष्ण राधा (जय) [ राधा राधा ... ]
 ## Meaning
 
 Chant the Holy name of Lord Krishna, the Lord of Radha, incessantly.

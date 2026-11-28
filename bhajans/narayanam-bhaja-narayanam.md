@@ -21,6 +21,17 @@ Karuna Payonidhi Narayanam
 Bhaktha Sharanagatham Nithyam Narayanam
 Narayanam Bhaja Narayanam
 
+## Lyrics (Devanagari)
+
+नारायणं भज नारायणं
+सत्य नारायणं श्रीमान नारायणं
+पंकज विलोचनं नारायणं
+भक्त संकट विमोचनं नारायणं
+अग्नन नाशकं नारायणं
+सुगनान पोषकम नारायणं
+करुणा पयोनिधि नारायणं
+भक्त शरणागतम नित्यं नारायणं
+नारायणं भज नारायणं
 ## Meaning
 
 Chant the name of the lotus-eyed Lord Sathya Narayana (Sai, Vishnu), who dispels devotees' grief and suffering. He destroys ignorance (darkness) and bestows intelligence (knowledge). Let us devotees always surrender to this treasure house of compassion, Lord Sai.

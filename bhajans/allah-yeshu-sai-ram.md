@@ -30,6 +30,14 @@ Dwapar Mey Tum Sai Shyam
 Sarva Dharma Priya Sai Ram
 Parthi Pureeshwara Sai Ram
 
+## Lyrics (Devanagari)
+
+अल्लाह येशु साई राम
+बुद्ध महावीर साई राम
+त्रेता मे तुम साई राम
+द्वापर मे तुम साई श्याम
+सर्व धर्म प्रिय साई राम
+पर्ती पुरीश्वर साई राम
 ## Meaning
 
 O Lord Sai, You are Allah, Yeshu, Buddha and Mahavira. In Treta era, You incarnated as Lord Rama and in Dwapara as Lord Krishna. You are the patron of all religions and the Lord of Puttaparthi.

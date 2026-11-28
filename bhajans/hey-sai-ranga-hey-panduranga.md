@@ -30,6 +30,12 @@ Karunanta Ranga Hrudayanta Ranga [ Hey Sai ... ]
 Sri Ranga Ranga Jaya Ranga Ranga
 Ananda Ranga Sadananda Ranga [ Karunanta Ranga ... ]
 
+## Lyrics (Devanagari)
+
+हे साई रंग हे पांडुरंग
+करुणांत रंग हृदयंत रंग [ हे साई ... ]
+श्री रंग रंग जय रंग रंग
+आनंद रंग सदानंद रंग [ करुणांत रंग ... ]
 ## Meaning
 
 O Lord Sai Ranga, You are infinitely merciful. Reciting Your name creates waves of sublime feelings and emotions in the heart. Glory to Lord Sai Ranga, who is all bliss and who is ever in bliss.

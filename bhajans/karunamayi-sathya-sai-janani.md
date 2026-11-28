@@ -31,6 +31,14 @@ Tala Mela Priyey Varadayi
 Pranava Swaroopey Parameshwari
 Sakala Janma Dayi Sayeeshwari
 
+## Lyrics (Devanagari)
+
+करुणामयी सत्य साई जननी
+जगत परिपालिनी हे भुवनेश्वरी [ करुणामयी ... ]
+त्रिलोक सुंदरी अभिरामि
+ताल मेल प्रिये वरदायी
+प्रणव स्वरूपी परमेश्वरी
+सकल जन्म दायी साईश्वरी
 ## Meaning
 
 Glory to Divine Mother Sathya Sai, the most compassionate one who fosters the Universe. O Mother, You are the most beautiful of the three worlds, the one who likes rhythm and music. You are the bestower of boons, the very embodiment of the Pranava (Om). You are the Supreme Being who grants us good lives.

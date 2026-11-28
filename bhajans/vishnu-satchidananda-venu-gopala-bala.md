@@ -27,6 +27,10 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 Vishnu Satchidananda Venu Gopala Bala
 Krishna Rama Govinda Hari Hari (3)
 
+## Lyrics (Devanagari)
+
+विष्णु सत्चिदानंद वेणु गोपाल बाल
+कृष्ण राम गोविंद हरि हरि (3)
 ## Meaning
 
 Chant the various names of the Lord Vishnu, namely Rama, Govinda, Hari and the sweet child Krishna holding the flute in His hand, who are all the embodiments of Being (Sath), Awareness (Chith) and Bliss (Ananda).

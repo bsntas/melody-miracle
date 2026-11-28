@@ -30,6 +30,14 @@ Paapa Vimochana Bhava Bhaya Bhanjana
 Sundara Nayanabhi Ram [ (Baba) Tum Ho ... ]
 Jai Sai Ram Jai Sai Ram
 
+## Lyrics (Devanagari)
+
+जगता उद्धरण पर्ती विहरन
+तुम हो मंगल धाम (प्रभु)
+जय साई राम जय साई राम
+पाप विमोचन भाव भय भंजन
+सुंदर नयनभी राम [ (बाबा) तुम हो ... ]
+जय साई राम जय साई राम
 ## Meaning
 
 O Lord Sai, You are the benefactor of the entire Universe, repository of all virtues. Victory be to Thee, the one with beautiful eyes, destroyer of sins and the vicious cycle of birth and death and the one who dwells at Parthi.

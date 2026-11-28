@@ -28,6 +28,13 @@ Madhura Madhura Hey Muralidhari
 Meera Ke Prabhu Giridhara Naagara
 Govardhana Dhara Shyama (Sai) Murari
 
+## Lyrics (Devanagari)
+
+भज मन श्याम सुंदर गिरिधारी
+मोर मुकुट पीताम्बर धरी
+मधुर मधुर हे मुरलीधारी
+मीरा के प्रभु गिरिधर नागर
+गोवर्धन धर श्याम (साई) मुरारी
 ## Meaning
 
 O Mind, chant the name of Lord Krishna, the beautiful, dark-complexioned Lord who lifted the Govardhana mountain with His little finger, who adorns a crown of peacock feathers and is draped in yellow silk. So sweet and enchanting is Thy form and name. Glory to the one who plays the Divine Flute and who is the Lord of Meera.

@@ -30,6 +30,13 @@ Sarva Dharma Palaka Hey Prema Roopa Sai
 Sarva Jana Rakshaka Sai Ram Ek Ram
 Ram Rahim Sai Ram Rahim Sai Ram Rahim Sai Ram
 
+## Lyrics (Devanagari)
+
+राम रहीम हो साई कृष्ण बुद्ध साई
+ज़ोहराष्ट्र येशु साई महावीर भी हो साई [ राम रहीम … ]
+सर्व धर्म पालक हे प्रेम रूप साई
+सर्व जन रक्षक साई राम एक राम
+राम रहीम साई राम रहीम साई राम रहीम साई राम
 ## Meaning
 
 O Lord Sai, You are Lord Rama, Rahim, Krishna, Buddha, Zohrashtra, Jesus Christ and Mahavira. You foster all religions and is the very embodiment of Love. You are the protector of all and You preach the oneness of all faiths. Glory to Thee, the most merciful Lord Sai.

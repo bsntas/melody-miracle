@@ -32,6 +32,16 @@ Radhey Radhey Murali Gopal
 Radhey Radhey Shyam Gopal
 Radhey Radhey Sai Gopal
 
+## Lyrics (Devanagari)
+
+नंद के लाल मुरली गोपाल
+गिरिधारी गोविंद राधे गोपाल
+नंद मुकुंद राधे गोपाल
+राधे जय राधे जय राधे गोपाल
+राधे राधे राधे गोपाल
+राधे राधे मुरली गोपाल
+राधे राधे श्याम गोपाल
+राधे राधे साई गोपाल
 ## Meaning
 
 Oh son of Nanda! Oh Lord Krishna, the player of the flute and the cowherd boy! The One who lifted the Govardhan mountain, the protector of the cows and the Lord of Radha, the cowherd girl. The son of Nanda, who grants liberation and glory to you. You are the blue colored Lord of Radha, the flute playing Lord and the Lord Sai.

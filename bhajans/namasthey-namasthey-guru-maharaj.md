@@ -28,6 +28,12 @@ Sadguru Sri Sathya Sai Maharaj
 Sharanam Sharanam Sri Sayeesha
 Sashtanga Sharanam Sarvesha
 
+## Lyrics (Devanagari)
+
+नमस्ते नमस्ते गुरु महाराज
+सद्गुरु श्री सत्य साई महाराज
+शरणम शरणम श्री साईश
+साष्टांग शरणम सर्वेश
 ## Meaning
 
 Oh King of Preceptors! I bow down to You. You are the Eternal Preceptor Sathya Sai. I surrender to You Oh Sai! I offer reverential prostration with all the eight limbs to You, Oh Lord of the Lords!

@@ -19,6 +19,15 @@ Eshwari Nandana Sai Ram
 Jagadodhara Sai Ram
 Sri Sathya Sai Swagatham
 
+## Lyrics (Devanagari)
+
+योगेश्वर सत्य साईश्वर
+पारथीपुरीष पावन
+पतितोद्धार साई राम
+अमृत रूप आनंद दाता
+ईश्वरी नंदन साई राम
+जगदोद्धार साई राम
+श्री सत्य साई स्वागतम
 ## Meaning
 
 Welcome Lord Sai, master of the Saints, holy Lord of the Parthi and son of the Mother Eswaramma. You are the uplifter of the weak, personification of the Eternal who grants bliss and protects the Universe.

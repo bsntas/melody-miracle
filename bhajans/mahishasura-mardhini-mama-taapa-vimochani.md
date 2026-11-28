@@ -28,6 +28,12 @@ Madhava Sodari Mangala Kaarini [ Mahishasura Mardhini ... ]
 Puttapartheeshwari Sathya Sayeeshwari
 Sangeeta Roopini Saraswathi Manohari
 
+## Lyrics (Devanagari)
+
+महिषासुर मर्दिनी मम ताप विमोचनी
+माधव सोदरी मंगल कारिणी [ महिषासुर मर्दिनी ... ]
+पुट्टपर्थीश्वरी सत्य साईश्वरी
+संगीत रूपिणी सरस्वती मनोहारी
 ## Meaning
 
 Glory be to Goddess Parvathi, the slayer of Mahisha, the remover of sins, the sister of Lord Madhava, the bestower of auspiciousness and Saraswathi, the very embodiment of music. She is verily Lord Sathya Sai, the dweller at Parthi.

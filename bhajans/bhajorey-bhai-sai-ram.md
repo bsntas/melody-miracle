@@ -29,6 +29,12 @@ Sai Sab Ka Hai Bhagawan [ Bhajorey Bhai ... ]
 Ram Hi Sai Krishna Hi Sai
 Yuga Avatara Narayana Sai [ Sai Sab Ka ... ]
 
+## Lyrics (Devanagari)
+
+भजो रे भाई साई राम
+साई सब का है भगवान [ भजो रे भाई ... ]
+राम ही साई कृष्ण ही साई
+युग अवतार नारायण साई [ साई सब का ... ]
 ## Meaning
 
 Let us chant the name Sai Ram who is the Lord of all. He is Lord Rama, Lord Krishna and Lord Narayana who has descended in the Kali Yuga.

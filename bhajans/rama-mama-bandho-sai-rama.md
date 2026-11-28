@@ -32,6 +32,16 @@ Rama Daya Sindho
 Jai Jai Ram Sai Ram (4)
 Rama Mama Bandho Sai Rama Daya Sindho
 
+## Lyrics (Devanagari)
+
+राम मम बन्धो साई राम दया सिन्धो
+राम रघुवीर मम बन्धो
+राम रणधीर दया सिन्धो
+राम मम बन्धो साई (साईश)
+राम दया सिन्धो
+
+जय जय राम साई राम (4)
+राम मम बन्धो साई राम दया सिन्धो
 ## Meaning
 
 Lord Rama is our very own relative and is the ocean of mercy and compassion. He is the hero of the Raghu dynasty and is a fearless warrior. Victory to Rama, who is verily our Lord Sai.

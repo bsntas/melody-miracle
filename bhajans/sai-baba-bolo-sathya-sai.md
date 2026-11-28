@@ -30,6 +30,13 @@ Ram Tu Hi Rehman Tu Hi Sai Baba Bolo
 Allah Tu Hi Maulah Tu Hi Sai Baba Bolo
 Sai Rama Bolo Sathya Sai Shyama Bolo [ Shirdi Sai … ]
 
+## Lyrics (Devanagari)
+
+साई बाबा बोलो सत्य साई बाबा बोलो
+शिरडी साई बोलो सत्य साई बाबा बोलो
+राम तू ही रेहमान तू ही साई बाबा बोलो
+अल्लाह तू ही मौला तू ही साई बाबा बोलो
+साई राम बोलो सत्य साई श्याम बोलो [ शिरडी साई … ]
 ## Meaning
 
 Chant the Holy Names of Lord Sri Sathya Sai Baba and Shirdi Sai Baba. Lord Sai is verily Lord Rama and Allah (also glorified as Rehman and Maulah).

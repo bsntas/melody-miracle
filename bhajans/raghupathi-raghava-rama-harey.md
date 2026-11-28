@@ -28,6 +28,14 @@ Purushottama Sai Rama Harey
 Asha Paasha Vinashaka Rama
 Sai Rama Rama Harey
 
+## Lyrics (Devanagari)
+
+रघुपति राघव राम हरे
+श्याम सुंदर साई राम हरे
+परमात्मा राम परंधाम राम
+पुरुषोत्तम साई राम हरे
+आशा पाश विनाशक राम
+साई राम राम हरे
 ## Meaning
 
 Pray to Lord Rama who is the doyen of Raghu lineage who has a dark-hued lovely form. He is the cosmic consciousness, the ultimate abode, the most exalted of humans. The destroyer of desires and attachment has come down as Lord Sai Rama.

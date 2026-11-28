@@ -27,6 +27,13 @@ Mukunda Madhava Hari Hari Om
 Natavara Naagara Sri Hari Om
 Karuna Sagara Sri ( Sai ) Hari Om
 
+## Lyrics (Devanagari)
+
+हरि हरि ॐ श्री हरि ॐ
+गोविंद गिरिधर हरि हरि ॐ
+मुकुंद माधव हरि हरि ॐ
+नटवर नागर श्री हरि ॐ
+करुणा सागर श्री ( साई ) हरि ॐ
 ## Meaning
 
 Sing in praises of the Lord Hari, Govinda, Mukunda, Madhava, Giridhara, the Supreme actor, the Ocean of Compassion and the Originator of the Primordial sound Om.

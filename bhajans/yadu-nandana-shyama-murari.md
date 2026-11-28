@@ -35,6 +35,17 @@ Kamala Nayana Peetamabara Dhari
 Chakra Sudharshana Bhava Bhaya Haari
 Mana Mohana Govardhana Dhari [ Vande Keshavam ... ]
 
+## Lyrics (Devanagari)
+
+यदु नंदन श्याम मुरारी हे राधा कुंज विहारी
+मधुसूदन मन मोहन
+वन्दे केशवम् (माधवं) [ यदु नंदन ... ]
+जय मुरली गान विलोल
+जय राधे श्याम गोपाल
+नंद नंदन श्यामल वदन [ वन्दे केशवम् ... ]
+कमल नयन पीतमबर धरी
+चक्र सुदर्शन भाव भय हारी
+मन मोहन गोवर्धन धरी [ वन्दे केशवम् ... ]
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

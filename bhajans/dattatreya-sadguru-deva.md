@@ -30,6 +30,14 @@ Vishnu Narayana Sri Vasudeva
 Pannaga Bhooshana Shiva Mahadeva
 Dehi Dehi Tava Sri Paada Seva (2)
 
+## Lyrics (Devanagari)
+
+दत्तात्रेय सद्गुरु देव
+देहि देहि तव श्री पाद सेवा
+तुम ही ब्रह्म सनातन देव
+विष्णु नारायण श्री वासुदेव
+पन्नग भूषण शिव महादेव
+देहि देहि तव श्री पाद सेवा (2)
 ## Meaning
 
 Oh God and Noble teacher Dattatreya, grant us to serve Your Feet. You are Brahma the eternal God, Vishnu, Narayana who is indweller in all. You are Shiva, Mahadeva adorned with the serpent.

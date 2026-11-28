@@ -27,6 +27,12 @@ Gowri Mata Sai Mata [ Jaya Jagadambe ... ]
 Kaala Vinashini Jagadodharini
 Parthi Nivasini Sai Mata
 
+## Lyrics (Devanagari)
+
+जय जगदम्बे गौरी माता
+गौरी माता साई माता [ जय जगदम्बे ... ]
+काल विनाशिनी जगदोद्धारिणी
+पर्ती निवासिनी साई माता
 ## Meaning
 
 Hail Gowri the Universal Mother, who swallows time and resurrects the world is presently Sai Mata who dwells in Parthi.

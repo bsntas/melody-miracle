@@ -26,6 +26,12 @@ Parameshwari Sathya Sayeeshwari
 Partheeshwari Annapoorneshwari
 Sarveshwari Sathya Sayeeshwari
 
+## Lyrics (Devanagari)
+
+राजेश्वरी श्री भुवनेश्वरी
+परमेश्वरी सत्य साईश्वरी
+पर्तीश्वरी अन्नपूर्णेश्वरी
+सर्वेश्वरी सत्य साईश्वरी
 ## Meaning
 
 Sing the glory of the Divine Mother Sathya Sai, the ruler of the worlds. O Mother, You are the Supreme One, the Goddess of Parthi, who confers sustenance to one and all. You are the the Goddess of all.

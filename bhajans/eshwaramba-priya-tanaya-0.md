@@ -28,6 +28,12 @@ Esha Mahesha Sri Sayeesha
 Yuga Avatara Sayeesha
 Poornavatara (Premavatara) Sayeesha
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा प्रिय तनय
+ईश महेश श्री साईश
+युग अवतार साईश
+पूर्णावतार (प्रेमावतार) साईश
 ## Meaning
 
 Glory to the loving son of Mother Eshwaramba, Lord Sai, the embodiment of Lord Shiva. Sai is the incarnation of the Kali Age in His complete glory. He is the very incarnation of Love.

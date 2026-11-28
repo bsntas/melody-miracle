@@ -30,6 +30,13 @@ Siddhi Vinayaka Hey Dukha Bhanjana
 Asura Vinashaka Shubhanana
 Gowri Nandana Mooshika Vahana [ Vighna Vinashaka ... ]
 
+## Lyrics (Devanagari)
+
+लम्बोदर हे गौरी नंदन
+विघ्न विनाशक शुभानन
+सिद्धि विनायक हे दुख भंजन
+असुर विनाशक शुभानन
+गौरी नंदन मूषिक वाहन [ विघ्न विनाशक ... ]
 ## Meaning
 
 Glory to Lord Vinayaka (Ganesha), the son of Gowri, the one who removes obstacles, destroys worry, grants spiritual powers, bestows auspiciousness and uproots the demon clan.

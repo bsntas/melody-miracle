@@ -31,6 +31,13 @@ Govinda Vittala Gopala Vittala
 Panduranga Vittala Pandari Natha Vittala
 Vittala Vittala Panduranga (4)
 
+## Lyrics (Devanagari)
+
+गोविंद कृष्ण विट्टल वेणु गोपाल कृष्ण विट्टल
+पांडुरंग विट्टल जय पंढरी नाथ विट्टल
+गोविंद विट्टल गोपाल विट्टल
+पांडुरंग विट्टल पंढरी नाथ विट्टल
+विट्टल विट्टल पांडुरंग (4)
 ## Meaning
 
 Chant the names of Lord Govinda, Lord Krishna who plays the flute, Lord Vittala and Panduranga, the Lord of Pandharpur.

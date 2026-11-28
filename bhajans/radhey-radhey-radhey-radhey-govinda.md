@@ -28,6 +28,12 @@ Hey Radhey Gopala
 Radhey Govinda Bhajo Radhey Gopala (2) [ Radhey Radhey ... ]
 Murali Manohara Govinda Hey Madhava Murahara Govinda (2)
 
+## Lyrics (Devanagari)
+
+राधे राधे राधे राधे गोविंद
+हे राधे गोपाल
+राधे गोविंद भजो राधे गोपाल (2) [ राधे राधे ... ]
+मुरली मनोहर गोविंद हे माधव मुरहर गोविंद (2)
 ## Meaning
 
 Let us sing in praise of Lord Krishna and Radha. Praise be to Lord Krishna who is the protector and sustainer, whose music from the flute enchants us. He is Madhava, the Lord of Lakshmi.

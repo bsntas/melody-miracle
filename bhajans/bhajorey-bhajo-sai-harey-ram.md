@@ -31,6 +31,14 @@ Sri Madhusudhana Bhava Bhaya Bhanjana
 Bharey Premanand Se Bolo Ram Harey Ram
 Govinda Gopala Sai Harey Ram [ Madhava Mohana ... ]
 
+## Lyrics (Devanagari)
+
+भजो रे भजो साई हरे राम
+गोविंद गोपाल साई हरे राम
+माधव मोहन साई हरे राम (हे) [ भजो रे भजो ... ]
+श्री मधुसूदन भाव भय भंजन
+भरे प्रेमानंद से बोलो राम हरे राम
+गोविंद गोपाल साई हरे राम [ माधव मोहन ... ]
 ## Meaning
 
 Chant the holy name and sing the glory of Lord Sai, Govinda, Gopala, Madhava and Madhusudhana (names of Lord Krishna). O Lord, You remove the fear of birth and death. Chant the names of the Lord filled with love and bliss.

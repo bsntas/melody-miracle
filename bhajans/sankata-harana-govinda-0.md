@@ -30,6 +30,13 @@ Sathya Sai Deva Govinda
 Saptagiri Vasa Govinda
 Govinda Hari (Sai) Govinda
 
+## Lyrics (Devanagari)
+
+संकट हरण गोविंद
+पंकज चरण गोविंद
+सत्य साई देव गोविंद
+सप्तगिरि वास गोविंद
+गोविंद हरि (साई) गोविंद
 ## Meaning
 
 Glory to Lord Govinda (Narayana) who resides in the seven hills and has now incarnated as Lord Sathya Sai, who is the remover of all obstacles. O Lord, we offer ourselves at Your tender lotus feet.

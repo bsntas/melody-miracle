@@ -30,6 +30,14 @@ Madhava Sai Mathura Sai
 Mangala Dayi Baba Sai
 Baba Sai Leela Sai (2)
 
+## Lyrics (Devanagari)
+
+बृन्दावन के सुंदर साई
+पर्ती पूरी के पावन साई
+भक्त जनों के लीला साई
+माधव साई मथुरा साई
+मंगल दायी बाबा साई
+बाबा साई लीला साई (2)
 ## Meaning
 
 O beautiful Sai of Brindavan, who is all sacredness, with Parthi as Your abode, You are the saviour of the devotees. O Lord Madhava, the dweller of Mathura (You are verily the embodiment of sweetness). Glory to Lord Sai, the bestower of auspiciousness.

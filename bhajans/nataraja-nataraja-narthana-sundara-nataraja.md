@@ -28,6 +28,12 @@ Shiva Raja Shiva Raja Shiva Tandava Priya Shiva Raja
 Chidambaresha Nataraja
 Parthi Pureesha Nataraja
 
+## Lyrics (Devanagari)
+
+नटराज नटराज नर्तन सुंदर नटराज
+शिव राज शिव राज शिव तांडव प्रिय शिव राज
+चिदम्बरेश नटराज
+पर्ती पुरीश नटराज
 ## Meaning
 
 Salutations of the Lord of dance form, Nataraja (Lord Shiva), who enacts the enchanting cosmic dance known as Tandava. He thrills the whole universe. Lord Shiva who appears in His cosmic dance form as Nataraja at Chidambaram in Southern India, has incarnated as our Lord of Parthi.

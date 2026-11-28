@@ -31,6 +31,15 @@ Madhava Murali Yadava Murali
 Madhumathi Radha Lola Murali
 Madhuvana Sanchari Shyama Murali
 
+## Lyrics (Devanagari)
+
+सुन ले पुकार साई मुरली (2)
+मधुर मुरली मंगल मुरली
+मोहन मुरली मुकुंद मुरली
+सुमधुर मुरली सुनाद मुरली
+माधव मुरली यादव मुरली
+मधुमती राधा लोल मुरली
+मधुवन संचारी श्याम मुरली
 ## Meaning
 
 O Lord Krishna of Yadava clan, please listen to my appeal, You are the Murali krishna who raptures everyone with sublime, sweet lilting music on Your flute going around the beautiful forest with Radha as consort.

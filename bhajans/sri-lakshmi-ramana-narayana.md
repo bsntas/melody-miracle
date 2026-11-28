@@ -30,6 +30,13 @@ Bhava Bhaya Harana Vanditha Charana
 Alakh Niranjana Narayana
 Vaidehi Mohana Narayana (2)
 
+## Lyrics (Devanagari)
+
+श्री लक्ष्मी रमन नारायण
+नारायण वेद परायण [ श्री लक्ष्मी ... ]
+भाव भय हरण वन्दित चरण
+अलख निरंजन नारायण
+वैदेही मोहन नारायण (2)
 ## Meaning
 
 Salutation to Lord Narayana who is the beloved of Goddess Lakshmi. Salutations to the one who has knowledge of all the Vedas, the one who removes the fear of the materialistic world, whose feet are worshipped by all, who is always pure and who has enchanted Vaidehi (Sita) as Lord Rama.

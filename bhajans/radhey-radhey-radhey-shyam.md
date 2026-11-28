@@ -28,6 +28,12 @@ Krishna ( Sai ) Murari Radhey Shyam
 Kunja Vihari Radhey Shyam
 Muralidhari Radhey Shyam [ Krishna Murari ... ]
 
+## Lyrics (Devanagari)
+
+राधे राधे राधे श्याम
+कृष्ण ( साई ) मुरारी राधे श्याम
+कुंज विहारी राधे श्याम
+मुरलीधारी राधे श्याम [ कृष्ण मुरारी ... ]
 ## Meaning
 
 Let us chant the Name of Radhey Shyam, He is Krishna, the one who killed demon Mura. He moves around the thick bushes of (Kunj) Brindavan, Who holds the flute in his hands.

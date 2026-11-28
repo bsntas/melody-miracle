@@ -29,6 +29,13 @@ Hey Bandha Vimochana Rama Harey
 Hey Paapa Samharaka Sai Harey
 Sai Ram Harey Harey [ Sai Ram Ghana Shyam ]
 
+## Lyrics (Devanagari)
+
+हे दीन दयालु हरे हरे साई राम हरे हरे
+साई राम घन श्याम साई राम
+हे बंध विमोचन राम हरे
+हे पाप संहारक साई हरे
+साई राम हरे हरे [ साई राम घन श्याम ]
 ## Meaning
 
 Glory be to the Lord Sai Rama who has a soft corner to the deprived ones, the One who relieves us of Bondages of the World, the annihilator of Sins.

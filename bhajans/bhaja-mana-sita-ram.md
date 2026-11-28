@@ -29,6 +29,12 @@ Bhaja Mana Sri Raghu Rama Sai Ram [ Bhaja Mana Sita ... ]
 Bhajarey Manasa Bhaja Sai Ram
 Bhajo Bhajo Parthi Baba Naam (Bhajo)
 
+## Lyrics (Devanagari)
+
+भज मन सीता राम
+भज मन श्री रघु राम साई राम [ भज मन सीता ... ]
+भजरे मानस भज साई राम
+भजो भजो पर्ती बाबा नाम (भजो)
 ## Meaning
 
 O mind, meditate and sing the glory of Mother Sita and Lord Rama of Raghu dynasty. O mind, chant incessantly the name of Lord Sai, the Lord of Parthi who is none other than Lord Rama.

@@ -30,6 +30,14 @@ Om Shiva Shakthi Mayam
 Prema Mayam Sai Naama Mayam
 Pranavakaara Brahma Mayam
 
+## Lyrics (Devanagari)
+
+जगमय सर्वं विष्णु मयम्
+सद्गुरु श्री सत्य साई मयम् (2) [ जगमय ... ]
+ओमकार नाद मयम्
+ॐ शिव शक्ति मयम्
+प्रेम मयम् साई नाम मयम्
+प्रणवाकार ब्रह्म मयम्
 ## Meaning
 
 Lord Vishnu, whose incarnation is our sacred preceptor Sathya Sai, is the Supreme Principle from whom the Primordial sound Om originates and pervades the entire Universe. The Universe is the manifestation of Matter and Energy, of Supreme Love and the name of Sai.

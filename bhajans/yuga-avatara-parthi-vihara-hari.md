@@ -18,6 +18,14 @@ Parama Dayakara Paapa Samhara Vibhuti Sundara Om
 Shirdi Pureeshwara Parthi Pureeshwara Prema Sayeeshwara Om
 [ Paramananda Satchidananda ... ]
 
+## Lyrics (Devanagari)
+
+युग अवतार पर्ती विहार हरि नारायण ॐ
+परमानंद सत्चिदानंद श्री साई शंकर ॐ
+परम दयाकर पाप संहार विभूति सुंदर ॐ
+[ परमानंद सत्चिदानंद ... ]
+शिरडी पुरीश्वर पर्ती पुरीश्वर प्रेम साईश्वर ॐ
+[ परमानंद सत्चिदानंद ... ]
 ## Meaning
 
 Glory to Lord Sathya Sai, the incarnation of Lord Vishnu in this Kali age who resides at Puttaparthi. He is Supreme Bliss, all merciful and the destroyer of sins. Shirdi Sai, Parthi Sai and Prema Sai are incarnations of Lord Shiva.

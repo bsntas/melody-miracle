@@ -28,6 +28,13 @@ Shankha Chakra Dhara Chinmaya Roopa Radhey Govinda Jaya Radhey Gopala
 Bhaktha Jana Priya Parthi Pureeshwara Sai Govinda
 Jaya Sai Govinda
 
+## Lyrics (Devanagari)
+
+करुणा सागर कृष्ण मुरारी राधे गोविंद
+माधव मोहन मंगल रूप राधे गोविंद जय राधे गोपाल [ करुणा ]
+शंख चक्र धर चिन्मय रूप राधे गोविंद जय राधे गोपाल
+भक्त जन प्रिय पर्ती पुरीश्वर साई गोविंद
+जय साई गोविंद
 ## Meaning
 
 Chant the name of Radhey Govinda who is also Krishna, Murari the ocean of compassion. Victory to Radhey Govinda who has an Auspicious and captivating form. He has a blissful form, who holds the conch and wheel in His Hands. You are the Beloved of devotees and you are Sai the resident of Parthi.

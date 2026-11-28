@@ -31,6 +31,14 @@ Hari Hari Narayana
 Hrishikesha Narayana
 Partheesha Narayana
 
+## Lyrics (Devanagari)
+
+हरि हरि नारायण
+हरि गोविंद नारायण
+हरि गोपाल नारायण
+हरि हरि नारायण
+हृषिकेश नारायण
+पार्थीश नारायण
 ## Meaning
 
 Worship Lord Narayana who is none other than Hari, Govinda, Gopala, the master of senses and who has incarnated in Parthi as Lord Sai.

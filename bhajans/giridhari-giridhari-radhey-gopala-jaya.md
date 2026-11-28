@@ -26,6 +26,11 @@ Giridhari Giridhari Radhey Gopala Jaya Giridhari
 (Aa)Shritha Jana Vihari Giridhari
 Meera Ke Nath Prabho Giridhari (Mayi)
 
+## Lyrics (Devanagari)
+
+गिरिधारी गिरिधारी राधे गोपाल जय गिरिधारी
+(आ)श्रित जन विहारी गिरिधारी
+मीरा के नाथ प्रभो गिरिधारी (मयी)
 ## Meaning
 
 Victory to Lord Krishna, also known as Giridhari (who lifted the mountain), the Lord of Radha. You are the refuge to Your devotees. You are the Lord of  Meera.

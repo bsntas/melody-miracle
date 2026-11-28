@@ -32,6 +32,15 @@ Alakha Niranjana Rama Harey
 Rama Harey Sita (Sai) Rama Harey
 Raghupathi Raghava Rama Harey [ Dasharatha Nandana ... ]
 
+## Lyrics (Devanagari)
+
+श्री हरि नंद मुकुंद हरे
+दशरथ नंदन राम हरे [ श्री हरि ... ]
+गीता प्रबोधन श्रीवत्सलांछन
+असुर निखंड रावण मर्दन
+अलख निरंजन राम हरे
+राम हरे सीता (साई) राम हरे
+रघुपति राघव राम हरे [ दशरथ नंदन ... ]
 ## Meaning
 
 Chant the names Lord Hari (Krishna), Nanda's son and the name of Dasaratha's son, Lord Rama, in whose heart Goddess Lakshmi resides. O Rama, destroyer of many demons like Ravana, You are purity personified. Chant the name of Lord Sai who is verily Lord Rama.

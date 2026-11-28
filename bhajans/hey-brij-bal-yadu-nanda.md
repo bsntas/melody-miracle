@@ -28,6 +28,12 @@ Shyama Sundara Mohana Gopal [ Hey Brij ... ]
 Yashoda Ke Bal Yadu Nanda Gopal
 Gopal Gopal Gokula Bal
 
+## Lyrics (Devanagari)
+
+हे ब्रिज बल यदु नंद गोपाल
+श्याम सुंदर मोहन गोपाल [ हे ब्रिज ... ]
+यशोदा के बल यदु नंद गोपाल
+गोपाल गोपाल गोकुल बल
 ## Meaning
 
 Oh Lord Gopala, You are the son of Nanda and Yashoda and of the Yadava lineage. You are the one who moved about in the thick bushes of Brindavan, is of dark complexion and attractive to behold.

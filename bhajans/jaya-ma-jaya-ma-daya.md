@@ -29,6 +29,13 @@ Mukthi Pradayini Prema Pradayini Shanthi Pradayini Ma
 Janani Ma Janani Jagat Janani Sai Ma
 Daya Karo Sai Ma Jaya Ma [ (Sab Ko) Krupa ]
 
+## Lyrics (Devanagari)
+
+जय माँ जय माँ दया करो साई माँ
+कृपा करो साई माँ (सब को)
+मुक्ति प्रदायिनी प्रेम प्रदायिनी शांति प्रदायिनी माँ
+जननी माँ जननी जगत जननी साई माँ
+दया करो साई माँ जय माँ [ (सब को) कृपा ]
 ## Meaning
 
 Glory to Mother who confers Love and Peace and grants Liberation. Shower your mercy on us Oh Mother of the Universe.

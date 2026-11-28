@@ -31,6 +31,14 @@ Raasa Vilola Venu Gopala
 Nanda Nanda Ke Mukunda Bala
 Kamala Vadana Sai Krishna Gopala
 
+## Lyrics (Devanagari)
+
+गोपाल गोकुल बाल
+नंदलाल गोपरिपाल [ गोपाल गोकुल ... ]
+श्याम गोविंद कृष्ण गोपाल
+रास विलोल वेणु गोपाल
+नंद नंद के मुकुंद बाल
+कमल वदन साई कृष्ण गोपाल
 ## Meaning
 
 Sing the Glory of Lord Gopala (Krishna), the beloved son of Nanda of Gokula. He is the dark-hued Govinda, the protector of the cows and the one who performed the Raasa Leela. He plays Divine Music with His Flute and is the Liberator of all. He is none other than the lotus-faced Lord Sai.

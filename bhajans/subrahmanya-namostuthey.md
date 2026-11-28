@@ -30,6 +30,16 @@ Shankari Bala Namostuthey
 Shanmukha Natha Namostuthey
 Sai Natha Namostuthey (2)
 
+## Lyrics (Devanagari)
+
+सुब्रह्मण्य नमोस्तुते
+सूर संहार नमोस्तुते
+सुरमुनि पाल नमोस्तुते
+कांड कुमार नमोस्तुते
+शम्भू कुमार नमोस्तुते
+शंकरी बाल नमोस्तुते
+षण्मुख नाथ नमोस्तुते
+साई नाथ नमोस्तुते (2)
 ## Meaning
 
 Pray to Lord Subrahmanya, the destroyer of demon Soora. He is protector of pious sages and noble souls. He is the son of Mother Shankari (Parvathi). Our salutations to You, O Lord Sai.

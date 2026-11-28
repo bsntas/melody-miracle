@@ -29,6 +29,11 @@ Hey Nandalala Gopala
 (Ghana) Shyama Gopal Sai Gopal [ Hey Nandalala ... ]
 Giridhara Gopala Sai Gopala [ Shyam Gopal ... ]
 
+## Lyrics (Devanagari)
+
+हे नंदलाल गोपाल
+(घन) श्याम गोपाल साई गोपाल [ हे नंदलाल ... ]
+गिरिधर गोपाल साई गोपाल [ श्याम गोपाल ... ]
 ## Meaning
 
 Sing the Glory of Lord Gopala (Krishna) who is of dark complexion, the dear son of Nanda and the one who protected everyone by holding the Govardhana mountain with His little finger.

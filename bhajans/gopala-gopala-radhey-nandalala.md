@@ -29,6 +29,12 @@ Govinda Gopala Radhey Nandalala [ Gopala ... ]
 Brindavana Sanchara Radhey Nandalala
 Murali Manohara Radhey Nandalala
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल राधे नंदलाल
+गोविंद गोपाल राधे नंदलाल [ गोपाल ... ]
+बृन्दावन संचार राधे नंदलाल
+मुरली मनोहर राधे नंदलाल
 ## Meaning
 
 Chant the name of Gopala, the one who is the beloved of Radha and the darling son of Nanda, the one who resides in Brindavan, the one with an enchanting form and who holds the flute.

@@ -18,6 +18,14 @@ Dasharatha Priya Nandana
 Hanumath Sri Charana Vandana
 Pooran Hota Man Ki Kamna [ Japte Manabhi ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम राम राम राम
+जपते मनभी राम
+सीतापति रामचंद्र
+दशरथ प्रिय नंदन
+हनुमत श्री चरण वंदन
+पूर्ण होत मन की कामन [ जपते मनभी ... ]
 ## Meaning
 
 Chanting in our minds the name of Lord Rama, the consort of Sita and Dasaratha's favorite son, and at whose Feet Hanuman served, will fulfill our desires and wishes.

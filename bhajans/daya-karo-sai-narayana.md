@@ -29,6 +29,13 @@ Krupa Karo Baba Daya Karo [ Daya Karo Sai ... ]
 Deena Ke Bandho Deena Sharana Sai Narayana
 Daya Karo Krupa Karo Narayana (Sai)
 
+## Lyrics (Devanagari)
+
+दया करो साई नारायण
+दया करो हे कृपा करो
+कृपा करो बाबा दया करो [ दया करो साई ... ]
+दीन के बन्धो दीन शरण साई नारायण
+दया करो कृपा करो नारायण (साई)
 ## Meaning
 
 O Lord Sai Narayana, please shower Your mercy on us. O Baba, please confer Your compassion on us. O Lord, the companion of the forlorn and the refuge to the destitute, O Sai Narayana, grant us mercy and compassion.

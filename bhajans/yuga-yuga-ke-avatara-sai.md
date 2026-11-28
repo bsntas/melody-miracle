@@ -31,6 +31,13 @@ Allah Yesu Nanak Sai
 Buddha Zohrashtra Mahavira Sai
 Ram Rahim Jai Ram Rahim Jai Ram Rahim Jai Ram (2)
 
+## Lyrics (Devanagari)
+
+युग युग के अवतार साई राम साई कृष्ण साई बाबा
+बाबा साई बाबा बाबा साई बाबा [ युग युग ... ]
+अल्लाह येसु नानक साई
+बुद्ध ज़ोहराष्ट्र महावीर साई
+राम रहीम जय राम रहीम जय राम रहीम जय राम (2)
 ## Meaning
 
 O Lord Sai, You incarnate through different ages as Rama, Krishna and as Sai Baba. The devotees worship You by different names as Allah, Eshwara (Shiva), Nanak, Buddha, Zohrashtra, Mahavira, Ram and Rahim.

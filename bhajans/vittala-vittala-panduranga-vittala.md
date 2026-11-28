@@ -29,6 +29,13 @@ Narayana Hari Narayana
 Narayana Sai Narayana [ Govinda Gopala ... ]
 Parthi Pureesha Prashanthi Vasa Panduranga Vittala (2) [ Govinda Gopala ... ]
 
+## Lyrics (Devanagari)
+
+विट्टल विट्टल पांडुरंग विट्टल
+गोविंद गोपाल हरि नारायण ( साई )
+नारायण हरि नारायण
+नारायण साई नारायण [ गोविंद गोपाल ... ]
+पर्ती पुरीश प्रशांति वास पांडुरंग विट्टल (2) [ गोविंद गोपाल ... ]
 ## Meaning
 
 Chant the different names of the Lord Narayana - Panduranga Vittala, Govinda, Gopala and Hari. He is none other than Lord Sai whose abode is at Prashanthi Nilayam in Parthi.

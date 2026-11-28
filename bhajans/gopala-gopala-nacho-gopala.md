@@ -28,6 +28,12 @@ Nacho Nacho Sai Nandalala
 Rhuma Jhuma Rhuma Jhuma Nacho Gopala
 Nacho Nacho Sai Nandalala
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल नाचो गोपाल
+नाचो नाचो साई नंदलाल
+रहमा झूमा रहमा झूमा नाचो गोपाल
+नाचो नाचो साई नंदलाल
 ## Meaning
 
 Please dance and give us the enjoyment of seeing you dance - Gopala and son of Nanda. While you dance, let us hear the sound of your anklets "Rhuma Jhuma".

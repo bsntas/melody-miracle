@@ -29,6 +29,12 @@ Narayana Hari Narayana Narayana Sai Narayana (2)
 Narayana Hari Narayana Jaya Narayana Sai Narayana
 Narayana Hari Narayana Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण भज नारायण साई नारायण
+नारायण हरि नारायण नारायण साई नारायण (2)
+नारायण हरि नारायण जय नारायण साई नारायण
+नारायण हरि नारायण नारायण साई नारायण
 ## Meaning
 
 Worship Lord Narayana, the refuge of all beings. Victory be to You, O Lord Hari. O Lord Sai, the incarnation of Lord Narayana, victory to You.

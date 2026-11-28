@@ -29,6 +29,13 @@ Ati Balavanta Jaya Hanuman
 Jaya Hanuman (2) Jai Jai Hanuman Jaya Hanuman
 Jaya Hanuman Jai Jaya Hanuman (2)
 
+## Lyrics (Devanagari)
+
+श्री राम दूत जय हनुमान
+अंजनी पुत्र जय हनुमान
+अति बलवंत जय हनुमान
+जय हनुमान (2) जय जय हनुमान जय हनुमान
+जय हनुमान जय जय हनुमान (2)
 ## Meaning
 
 Glory to Lord Hanuman, the son of Mother Anjana. Victory to the foremost devotee of Lord Rama. Victory to the one who possesses immense strength.

@@ -32,6 +32,14 @@ Sri Madhusudhana Murali Gopal
 Yashoda Ke Bal Nanda Gopal
 Eshwaramba Priya Sai Gopal
 
+## Lyrics (Devanagari)
+
+गिरिधारी लाल श्याम गोपाल
+नटवर लाल मदन गोपाल
+मथुरा नाथ कृष्ण गोपाल
+श्री मधुसूदन मुरली गोपाल
+यशोदा के बल नंद गोपाल
+ईश्वराम्बा प्रिय साई गोपाल
 ## Meaning
 
 Chant the name of the handsome boy Gopala (Krishna) who is the supreme dancer and actor, who is the Lord of Mathura and the slayer of demon Madhu. He is the player of flute, the beloved son of Yashoda and Nanda. He is verily Lord Sai whom Mother Eshwaramba is very fond of.

@@ -29,6 +29,14 @@ Gokula Brindavana Sanchari
 Sai Mukunda Parthi Vihari
 Radha Madhava Giridhari
 
+## Lyrics (Devanagari)
+
+कृष्ण मुरारी मुरलीधारी
+राधा माधव गिरिधारी
+कुंज विहारी रास विहारी
+गोकुल बृन्दावन संचारी
+साई मुकुंद पर्ती विहारी
+राधा माधव गिरिधारी
 ## Meaning
 
 Muralidhara is the one who holds the flute in his hands who performs Raasa leela with Radha, who moves around Gokula is the same Lord who has come as Sai Mukunda at Parthi.

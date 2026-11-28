@@ -30,6 +30,14 @@ Mohana Madhusudhana Jaya Radha Ke Pyaarey
 Sridhara Muralidhara Jaya Sai Murare
 Bhajo Radhey Shyama Bhajo Sai Shyama
 
+## Lyrics (Devanagari)
+
+माखन चोर राधा लोल
+वेद वेदांत राधा कंठ [ मखान चोर ... ]
+मोहन मधुसूदन जय राधा के प्यारे
+(राधा के प्यारे राधा के प्यारे)
+श्रीधर मुरलीधर जय साई मुरारे
+भजो राधे श्याम भजो साई श्याम
 ## Meaning
 
 Chant the name of dark-hued Lord Krishna, who is Radha’s beloved. He steals the butter of our ignorance and is the origin of the Vedas and Upanishads. Destroyer of demons like Mura and Madhu, He is charming and plays His egoless devotees like a hollow flute, bestowing good fortune. Victory to Lord Sai who is none other than Lord Krishna.

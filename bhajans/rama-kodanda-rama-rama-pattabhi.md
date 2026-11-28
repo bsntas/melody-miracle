@@ -36,6 +36,19 @@ Nee Naamamey Melu Nee Chintaney Chaalu
 Naamamey Melu Chintaney Chaalu
 Rama Neevu Nannelu Rama Raayadey Chaalu [ Rama Kodanda ... ]
 
+## Lyrics (Telugu)
+
+రామ కోదండ రామ రామ పట్టాభి రామ రామ కల్యాణ రామ రాఘవ
+రామ సీత పతి రామ నీవే గతి
+రామ నీకు మ్రొక్కితి రామ నీ చెయ్ జిక్కితి [ రామ కోదండ ... ]
+రామ నీకొక్క మాట రామ నాకొక్క మూట
+రామ నీ పాటెక్ పాత రామ నీ బాటెయ్ బాట [ రామ కోదండ ... ]
+రామ నీకెవరు తోడు రామ క్రీగంట చూడు
+రామ నేను నీవాడు రామ నాతో మతాడు [ రామ కోదండ ... ]
+రామ నామమే మేలు రామ (స్వామి) చింతనే చాలు
+నీ నామమే మేలు నీ చింతనే చాలు
+నామమే మేలు చింతనే చాలు
+రామ నీవు నన్నేలు రామ రాయడేయ్ చాలు [ రామ కోదండ ... ]
 ## Meaning
 
 Glory to Lord Rama who bears the bow and arrow, the crowned King of Ayodhya, who incarnated for the welfare of entire humanity. There is no refuge other than You, O Lord Rama, consort of Sita. I pleaded with You, O Lord, I got the support of your benevolent hand. Your one word is enough to contemplate and that is equivalent to a sack full (moota). O Lord, there is no song other than the song about You, there is no path other than the way to You. O Rama, who is there for Your company, why don't you look at me? I am Yours O Lord, please converse with me. Chanting the name of Rama is better, contemplating on Rama is enough. Please protect me, O Lord Rama, Your name alone is enough.

@@ -29,6 +29,13 @@ Megha Shyama Ghana Gagana Shareera
 Shantha Brahmamaya Abhayakara
 Megha Shyama Ghana Gagana Shareera [ Shantha Brahmamaya ]
 
+## Lyrics (Devanagari)
+
+कमल नेत्र साईश्वर
+कैवल्य तेज सुरेश्वर [ कमल नेत्र ... ]
+मेघ श्याम घन गगन शरीर
+शांत ब्रह्ममय अभयकार
+मेघ श्याम घन गगन शरीर [ शांत ब्रह्ममय ]
 ## Meaning
 
 Salutations to Sayeeshwara the Lotus eyed One who confers Liberation, whose complexion is that of thick clouds in the sky, guards against fear and embodiment of Peace.

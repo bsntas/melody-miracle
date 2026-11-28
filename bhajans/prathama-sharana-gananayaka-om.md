@@ -29,6 +29,12 @@ Vighna Vinashaka Siddhi Vinayaka [ Prathama Sharana ... ]
 Vidya Dayaka Buddhi Pradayaka
 Mooshika Vahana Sai Gajanana
 
+## Lyrics (Devanagari)
+
+प्रथम शरण गणनायक ॐ
+विघ्न विनाशक सिद्धि विनायक [ प्रथम शरण ... ]
+विद्या दायक बुद्धि प्रदायक
+मूषिक वाहन साई गजानन
 ## Meaning
 
 Let us pay our foremost obeisance and surrender to the Lord of the divine forces, Lord Vinayaka. He destroys obstacles and assures success. He who rides a mouse as a vehicle, grants knowledge and pure intellect, Lord Sai is His embodiment.

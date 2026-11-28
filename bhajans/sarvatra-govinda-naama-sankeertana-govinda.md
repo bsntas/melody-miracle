@@ -32,6 +32,14 @@ Bhaktha Vatsala Govinda Hari Bhaagavatha Priya Govinda
 Krishna Rama Govinda Hari Rama Krishna Govinda
 Sai Rama Govinda Hari Sai Krishna Govinda
 
+## Lyrics (Devanagari)
+
+सर्वत्र गोविंद नाम संकीर्तन गोविंद हरि गोविंद
+गोविंद हरि गोविंद हरि गोविंद हरि गोविंद
+पुराण पुरुष गोविंद हरि पुण्य श्लोक गोविंद
+भक्त वत्सल गोविंद हरि भागवत प्रिय गोविंद
+कृष्ण राम गोविंद हरि राम कृष्ण गोविंद
+साई राम गोविंद हरि साई कृष्ण गोविंद
 ## Meaning
 
 Chant the name of Lord Govinda, the Supreme Lord who is extolled in the Vedas, the one who is dear to His devotees and to whom He is affectionate. Chant the names of Lord Rama and Krishna who are the same as Lord Sai.

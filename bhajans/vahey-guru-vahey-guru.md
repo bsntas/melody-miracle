@@ -29,6 +29,13 @@ Govinda Bol Hari Gopala Bol
 Radha Ramana Hari Govinda Bol
 Shirdi (Parthi) Pureeshwara Sri Sai Bol
 
+## Lyrics (Devanagari)
+
+वाहे गुरु वाहे गुरु वाहे गुरु बोल
+सत्य नाम सत्य नाम सत्य नाम बोल [ वाहे गुरु ... ]
+गोविंद बोल हरि गोपाल बोल
+राधा रमन हरि गोविंद बोल
+शिरडी (पर्ती) पुरीश्वर श्री साई बोल
 ## Meaning
 
 Chant the names of Vahey Guru, Sathya Sai, Govinda, Gopala (names of Krishna) and the name of Lord Sai of Shirdi and Parthi.

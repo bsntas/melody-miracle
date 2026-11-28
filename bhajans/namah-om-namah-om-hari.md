@@ -18,6 +18,14 @@ Parthipureesha Sai Omkareshwara
 Bhava Bhava Bhavaya Bhavaya Namah Om
 Hara Hara Haraya Haraya Namah Om
 
+## Lyrics (Devanagari)
+
+नमः ॐ नमः ॐ हरि ॐ हर ॐ
+शिव शिव शिवाय शिवाय नमः ॐ [ नमः ॐ ]
+शिर्डिपुरीष साई शक्ति महेश्वर
+पारथीपुरीष साई ओंकारेश्वर
+भाव भाव भवाय भवाय नमः ॐ
+हर हर हराय हराय नमः ॐ
 ## Meaning
 
 Bow to Lord Shiva, Lord of Shirdi and Parthi, the remover of worldly fears, and the Lord of Om.

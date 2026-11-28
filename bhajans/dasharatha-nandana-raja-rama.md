@@ -28,6 +28,13 @@ Rama Rama Ravikula Soma
 Ravikula Soma Ravikula Soma [ Rama Rama ... ]
 Danava Samhara Kodanda Rama
 
+## Lyrics (Devanagari)
+
+दशरथ नंदन राज राम
+जानकी जीवन श्री रघु राम [ दशरथ नंदन ... ]
+राम राम रविकुल सोम
+रविकुल सोम रविकुल सोम [ राम राम ... ]
+दानव संहार कोदंड राम
 ## Meaning
 
 O King Rama, You are the son of Dasharatha. You are the consort and life of Mother Janaki (Sita). You are the star of the Sun clan, the annihilator of demons and the wielder of the Kodanda bow.

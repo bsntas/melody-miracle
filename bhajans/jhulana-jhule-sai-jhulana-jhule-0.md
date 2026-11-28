@@ -26,6 +26,11 @@ Jhulana Jhule Sai Jhulana Jhule (2)
 Nandana Nandana Ananda Chandana
 Madhava Mana Mohana Sai Narayana
 
+## Lyrics (Devanagari)
+
+झूलन झूले साई झूलन झूले (2)
+नंदन नंदन आनंद चंदन
+माधव मन मोहन साई नारायण
 ## Meaning
 
 Rock the Swing of My Heart Oh son of Nanda who is Bliss Supreme, Oh Madhava who draws everyone's Mind, Oh Sai Narayana.

@@ -30,6 +30,13 @@ Aao Sai Hamarey
 Man Ki Veena Tujhe Pukarey Aao Sai Hamarey
 Bhava Sagar Mey Naiya Mori Paar Karo Rakhwarey
 
+## Lyrics (Devanagari)
+
+मन मंदिर मे आओ प्यारे आओ साई हमारे
+एक तुम ही हो बंधू साखरे
+आओ साई हमारे
+मन की वीणा तुझे पुकारे आओ साई हमारे
+भाव सागर मे नैया मोरी पार करो रखवारे
 ## Meaning
 
 O dear Sai, please come into the temple of our hearts. You are our only kin and friend. Our heart pines for You, O Lord, please come. Take our boats safely across this ocean of life, O Protector.

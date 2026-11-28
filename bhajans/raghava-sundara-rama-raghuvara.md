@@ -29,6 +29,13 @@ Patithodharana Bhaktha Parayana
 Ravana Mardhana Vighna Bhanjana
 Parthi Pureeshwara Sai Narayana
 
+## Lyrics (Devanagari)
+
+राघव सुंदर राम रघुवर
+परम पावन हे जग वंदन [ राघव सुंदर ... ]
+पतितोद्धारण भक्त परायण
+रावण मर्दन विघ्न भंजन
+पर्ती पुरीश्वर साई नारायण
 ## Meaning
 
 The beautiful Lord Rama is Supreme among the Raghu dynasty. He is worshipped by the entire creation. Liberator of the chaste, venerated by the devotees, He destroys obstacles and annihilated the demon-king Ravana. Worship Lord Narayana, who has incarnated in Parthi as Lord Sai Ram.

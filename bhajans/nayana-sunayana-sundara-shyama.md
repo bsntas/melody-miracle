@@ -30,6 +30,13 @@ Kamala Kantha Karuna Daata
 Raja Gambhira Raja Gopala
 Manasa Ranjita Shyama [ Madana Mohana ... ]
 
+## Lyrics (Devanagari)
+
+नयन सुनयन सुंदर श्याम
+मदन मोहन प्रभु हे व्रज बाल
+कमल कंठ करुणा दाता
+राज गंभीर राज गोपाल
+मानस रंजीत श्याम [ मदन मोहन ... ]
 ## Meaning
 
 The beautiful eyes of Lord Krishna have entranced us. This child of Brindavan has enraptured our hearts. He is soft like the lotus, showering compassion on all, yet He is the supreme King of Kings.

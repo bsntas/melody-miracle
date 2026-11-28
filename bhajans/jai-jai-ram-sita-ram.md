@@ -34,6 +34,16 @@ Poornavatara Sai Ram
 Sita Ram Jai Jai Ram, Sita Ram Jai Jai Ram
 Jai Jai Ram Jai Jai Ram, Sita Ram Jai Jai Ram
 
+## Lyrics (Devanagari)
+
+जय जय राम सीता राम
+कारुण्य रूप राज राम
+आनंद राम आत्माभि राम
+प्रेमावतार साई राम
+पूर्णावतार साई राम
+
+सीता राम जय जय राम, सीता राम जय जय राम
+जय जय राम जय जय राम, सीता राम जय जय राम
 ## Meaning
 
 Victory to Lord Rama, the consort of Sita. Victory to the one who is the very embodiment of compassion, who is full of Atmic Bliss and the indweller of hearts. Victory to Lord Sai, the incarnation of Love who embodies all divine qualities.

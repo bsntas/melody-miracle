@@ -27,6 +27,12 @@ Bhairavi Shankari Durga Bhavani [ Avatarini Amba ... ]
 Bhaktha Jana Priya Tribhuvana Dharini
 Bhagawathi Bharati Brahma Sanathani [ Bhairavi Shankari ... ]
 
+## Lyrics (Devanagari)
+
+अवतारिणी अम्बा भय हरिणी
+भैरवी शंकरी दुर्गा भवानी [ अवतारिणी अम्बा ... ]
+भक्त जन प्रिय त्रिभुवन धारिणी
+भगवती भारती ब्रह्म सनातनी [ भैरवी शंकरी ... ]
 ## Meaning
 
 O Mother of the Universe, You have descended in the form of Bhairavi, Shankari, Durga, Bhavani. You are the beloved of devotees and who supports the three worlds. We adore You as Bhagawathi, Bharati and the Brahma Sanathani (primordial goddess).

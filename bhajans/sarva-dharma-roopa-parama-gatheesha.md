@@ -28,6 +28,13 @@ Vishwadhara Poorana Brahma Sathya Sayeesha
 Prema Roopa Dhara Kali Avatara Sai Mahesha
 Shirdi Sai Mahesha Sathya Sai Mahesha
 
+## Lyrics (Devanagari)
+
+सर्व धर्म रूप परम गाथीश
+महा शक्ति हे महान तेज
+विश्वधर पूरण ब्रह्म सत्य साईश
+प्रेम रूप धर काली अवतार साई महेश
+शिरडी साई महेश सत्य साई महेश
 ## Meaning
 
 Salutations to Lord Sathya Sai who is the embodiment of all religions, who is extolled as the most effulgent, powerful, personification of Love and the incarnation of this Kali age.

@@ -31,6 +31,14 @@ Shiva Sharavana Bhava Haro Hara
 Pazhani Girisha Haro Hara Puttaparthi Pureesha Haro Hara
 Hara Hara Hara Hara Shiva Shiva Shiva Shiva [ Shiva Sharavana ... ]
 
+## Lyrics (Tamil)
+
+ஷாம்பு குமார ஹரோ ஹர
+சிவ சங்கரி பால ஹரோ ஹர
+உமா சுத்த ஷண்முக குஹா
+சிவ சரவண பாவ ஹரோ ஹர
+பழனி கிரீசா ஹரோ ஹர புட்டபர்த்தி புரீச ஹரோ ஹர
+ஹர ஹர ஹர ஹர சிவ சிவ சிவ சிவ [ சிவ சரவண ... ]
 ## Meaning
 
 Worship Lord Karthikeya residing on the hills of Pazhani, the son of Lord Shiva and Mother Parvathi. He is none other than Lord Sai whose abode is Puttaparthi.

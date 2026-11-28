@@ -28,6 +28,11 @@ Hara Bhola Natha Uma Pathey, Shambho Shankara Pashupathey
 Kailasa Vasa Chidambaresha, Neelakanta Sadashiva
 Bham Bham Hara Hara Bhola Maheshwara, Parvathi Ramana Sadhashiva
 
+## Lyrics (Devanagari)
+
+हर भोला नाथ उमा पते, शम्भो शंकर पशुपते
+कैलास वास चिदम्बरेश, नीलकंठ सदाशिव
+भं भं हर हर भोला महेश्वर, पार्वती रमन सदाशिव
 ## Meaning
 
 Let us chant the divine names of Shiva or Shambho who is the consort of Uma, the blue-throated Lord who resides in mount Kailasa and Chidambaram, whose drum resounds Bham Bham, who is the consort of Parvathi.

@@ -28,6 +28,12 @@ Sai Mera Main Tera Yeh Prem Ki Beheti Dhaara
 Yeh Prem Ki Beheti Dhaara
 Mera Sai Prasanna Hoga
 
+## Lyrics (Devanagari)
+
+दीन दुखियों से प्रेम करो मेरा साई प्रसन्न होग
+साई मेरा मैं तेरा यह प्रेम की बहती धारा
+यह प्रेम की बहती धारा
+मेरा साई प्रसन्न होग
 ## Meaning
 
 My Lord Sai will be very happy, if you love and serve those afflicted with misery and pain. The flow of love binds us to Sai and binds Sai to us. This is the Stream of Love that flows amongst us.

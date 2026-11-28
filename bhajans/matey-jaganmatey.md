@@ -29,6 +29,15 @@ Jaya Jaya Ananda Amrutha Varshini
 Parthi Nivasini Paapa Vinashini
 Patithodharini Matey
 
+## Lyrics (Devanagari)
+
+माते जगन्माते
+संकट हरिणी मंगल कारिणी
+मानस भवानी माते [ माते जगन्माते ... ]
+शिव मन मोहिनी सुमधुर भाषिणी
+जय जय आनंद अमृत वर्षिणी
+पर्ती निवासिनी पाप विनाशिनी
+पतितोद्धारिणि माते
 ## Meaning
 
 Salutations to mother of the Universe, Mother Bhavani, who is the remover of distress and bestower of auspiciousness, enchanter of Lord Shiva, with beauty in speech. Victory to the one who showers bliss and nectar, to the one who resides in Parthi, the destroyer of sins, the liberator of the downtrodden.

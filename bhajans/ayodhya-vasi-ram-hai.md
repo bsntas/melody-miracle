@@ -29,6 +29,12 @@ Dwaraka Vasi Shyam Hai Shirdi Mey Aayey
 Shirdi Vasi Shyam Hai Parthi Sathya Sai
 Bolo Ram Sai Ram Bolo Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+अयोध्या वासी राम है द्वारका मे आये
+द्वारका वासी श्याम है शिरडी मे आये
+शिरडी वासी श्याम है पर्ती सत्य साई
+बोलो राम साई राम बोलो सत्य साई राम
 ## Meaning
 
 Chant the name of Sathya Sai Ram, who is the same Lord who incarnated in Ayodhya as Ram, in Dwaraka as Shyam, in Shirdi as Lord Shirdi Sai and in Puttaparthi as Sathya Sai.

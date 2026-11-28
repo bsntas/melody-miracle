@@ -29,6 +29,13 @@ Girjaghar Mey Yesu Sai
 Buddha Zohrashtra Mahavir Sai
 Sarva Dharma Priya Sri Sathya Sai
 
+## Lyrics (Devanagari)
+
+पर्ती पुरीश्वर साई अल्लाह मौला साई
+गुरूद्वारे मे नानक साई
+गिरजाघर मे येसु साई
+बुद्ध ज़ोहराष्ट्र महावीर साई
+सर्व धर्म प्रिय श्री सत्य साई
 ## Meaning
 
 O Lord Sai, the Lord of Puttaparthi, You are verily Allah. You reside in Gurudwaras as Nanak and in churches as Lord Jesus Christ. You are none other than Buddha, Zohrashtra and Mahavira. Glory to Thee, O Lord Sathya Sai who fosters all religions.

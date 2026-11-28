@@ -29,6 +29,13 @@ Dama Dama Dama Dama Damaru Mahesha
 Dhimithaka Dhimithaka Digambaresha
 (Hey) Shanthakara Saguna Prasanna Shiva Shiva Sayeesha
 
+## Lyrics (Devanagari)
+
+भज मोह प्रिय सुधा परम पवित्र पर्ती पुरीश
+(हे) सदा निरंजन भाव भय भंजन शिव शिव साईश [ भज मोह ... ]
+दम दम दम दम डमरू महेश
+धिमिथक धिमिथक दिगम्बरेश
+(हे) शांतकार सगुण प्रसन्न शिव शिव साईश
 ## Meaning
 
 Let the praises flow passionately to Sai Shiva, the Lord of Puttaparthi, who is the supremely sacred one. Always without blemishes, Lord Sai Shiva is the remover of fear and ignorance in this world. He dances rhythmically to the beat of the drum. Lord Sai Shiva is the embodiment of peace, happiness, and all the good qualities in this world.

@@ -29,6 +29,13 @@ Deenon Ke Tum Prana Sakha Prabhu
 Merey Sai Ram
 Merey Sai Ram Baba Parthipuri Bhagawan
 
+## Lyrics (Devanagari)
+
+साई मेरा तुम हो सहारा
+शिरडी अवतार साई पर्ती पूरी भगवान
+दीनों के तुम प्राण सखा प्रभु
+मेरे साई राम
+मेरे साई राम बाबा पर्तीपुरी भगवान
 ## Meaning
 
 My Sai is the support and sustenance of my life; Glory to You, O Lord of Parthi, the re-incarnation of Shirdi Sai. Glory to You O Sai, who is the life-mate of the poor and the downtrodden. You are our very own O dearest Sai, the Lord of Parthi.

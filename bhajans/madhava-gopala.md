@@ -30,6 +30,13 @@ Shyama Sundara Brindavana Lola
 Murali Manohara Giridhara Bala
 Jaya Hari Govinda Radhe Gopala (3)
 
+## Lyrics (Devanagari)
+
+माधव गोपाल
+नंद नंदन घन श्याम गोपाल [ माधव ... ]
+श्याम सुंदर बृन्दावन लोल
+मुरली मनोहर गिरिधर बाल
+जय हरि गोविंद राधे गोपाल (3)
 ## Meaning
 
 Sing the glory of Lord Krishna, the dark complexioned son of Nanda and dear consort of Radha. With His enchanting form with the Flute in hand, He played in Brindavan. He held aloft the Govardhana mountain to protect His devotees. Victory be to Lord Hari and Govinda.

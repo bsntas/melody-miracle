@@ -32,6 +32,15 @@ Sai Shiva Hara Sai Shiva
 
 Shankaraya Shiva Shankaraya Shiva Shankaraya Shiva Namostuthey (3)
 
+## Lyrics (Devanagari)
+
+घन घन नील ॐ शिवाय
+ॐ शिवाय ॐ शिवाय [ घन घन ... ]
+शिवाय नमः ॐ साई शिव
+साई शिव साई शिव [ शिवाय नमः ... ]
+साई शिव हर साई शिव
+
+शंकराय शिव शंकराय शिव शंकराय शिव नमोस्तुते (3)
 ## Meaning
 
 Chant the divine name of Lord Shiva, whose throat is dark blue in color (due to consumption of deadly poison). Salutations to Lord Shankara who is none other than our Sai.

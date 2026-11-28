@@ -29,6 +29,12 @@ Jaya Sai Bhavani Ma [ Jaya Devi ... ]
 Jagadeeshwari Sai Ma Parameshwari Sai Ma
 Jaya Sai Bhavani Ma Jaya Parthi Nivasini Ma (2)
 
+## Lyrics (Devanagari)
+
+जय देवी भवानी माँ
+जय साई भवानी माँ [ जय देवी ... ]
+जगदीश्वरी साई माँ परमेश्वरी साई माँ
+जय साई भवानी माँ जय पर्ती निवासिनी माँ (2)
 ## Meaning
 
 Victory to Goddess Bhavani, the very existence. Victory to Divine Mother Sathya Sai, the eternal one who rules over the entire universe. Puttaparthi is Her divine abode.

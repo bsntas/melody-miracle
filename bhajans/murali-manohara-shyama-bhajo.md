@@ -27,6 +27,12 @@ Munijana Sevitha Sai Bhajo [ Murali Manohara ]
 Shyama Bhajo Radhey Shyama Bhajo
 Shyama Krishna Sai Krishna Bhajo
 
+## Lyrics (Devanagari)
+
+मुरली मनोहर श्याम भजो
+मुनिजन सेवित साई भजो [ मुरली मनोहर ]
+श्याम भजो राधे श्याम भजो
+श्याम कृष्ण साई कृष्ण भजो
 ## Meaning
 
 Chant the name of Lord Krishna the one who conquers the mind with his divine music of the flute, the dark blue complexioned Lord. Sing about the one who was served by the pious sages. The dark blue Krishna is none other than my Sai Krishna.

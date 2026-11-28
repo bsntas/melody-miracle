@@ -28,6 +28,12 @@ Mahavir Tum Buddha Zohrashtra
 Yesu Pitha Prabhu Nanak Shyam
 Sab Hai Sai Bhagawan (2)
 
+## Lyrics (Devanagari)
+
+अल्लाह ईश्वर तेरे नाम करुणा सिंधु साई राम
+महावीर तुम बुद्ध ज़ोहराष्ट्र
+येसु पिता प्रभु नानक श्याम
+सब है साई भगवान (2)
 ## Meaning
 
 Oh Sai, you are full of kindness and we adore you as Allah, Buddha, Zohrashtra, Yesu, Nanak and Shyam (Krishna).

@@ -25,6 +25,11 @@ Giridhari Giridhari Murali Shyam Murari
 Radha Ramana Veda Bharana
 Pavana Charana Karuna Bharana
 
+## Lyrics (Devanagari)
+
+गिरिधारी गिरिधारी मुरली श्याम मुरारी
+राधा रमन वेद भरन
+पावन चरण करुणा भरन
 ## Meaning
 
 We chant your name Giridhari the enchanting flute player having dark blue complexion, beloved of Radha, embodiment of Vedas and kindness having divine lotus feet.

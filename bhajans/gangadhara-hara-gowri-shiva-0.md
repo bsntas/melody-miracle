@@ -31,6 +31,14 @@ Shirdi Nivasa Sayeeshwara
 Parthi Pureesha Sayeeshwara
 Jagadodhara Sayeeshwara [ Shambho Shankara ... ]
 
+## Lyrics (Devanagari)
+
+गंगाधर हर गौरी शिव
+शम्भो शंकर साम्ब शिव
+जय जगदीश्वर जय परमेश्वर [ गंगाधर हर ... ]
+शिरडी निवास साईश्वर
+पर्ती पुरीश साईश्वर
+जगदोद्धार साईश्वर [ शम्भो शंकर ... ]
 ## Meaning
 
 Glory to Lord Shiva, the one who has the river Ganges on His head and the consort of Gowri. Glory to Lord Sai Shiva, the auspicious one who confers happiness and prosperity. Glory to Thee, the Lord of the world, the greatest Lord who resided as Sai in Shirdi and is now residing in Parthi. Glory to Lord Sai who liberates the world.

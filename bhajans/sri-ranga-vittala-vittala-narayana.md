@@ -27,6 +27,13 @@ Rakumayi Vittala Vittala Narayana
 Dwarakamayi Vittala Vittala Narayana
 Sri Sai Vittala Vittala Narayana
 
+## Lyrics (Devanagari)
+
+श्री रंग विट्टल विट्टल नारायण
+पांडुरंग विट्टल विट्टल नारायण
+राकुमायी विट्टल विट्टल नारायण
+द्वारकामाई विट्टल विट्टल नारायण
+श्री साई विट्टल विट्टल नारायण
 ## Meaning
 
 Pray to Lord Vittala who is none other than Lord Narayana. He is Lord Panduranga and the beloved of Rakumayi. He is also Lord Sai, the resident of Dwarakamayi in Shirdi.

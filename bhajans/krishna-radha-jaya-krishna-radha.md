@@ -29,6 +29,11 @@ Krishna Radha Jaya Krishna Radha
 Nanda Gopa Bala Navaneetha Chora [ Krishna Radha ... ]
 Krishna Radha Jaya Krishna Radha (3) [ Nanda Gopa ... ]
 
+## Lyrics (Devanagari)
+
+कृष्ण राधा जय कृष्ण राधा
+नंद गोप बाल नवनीत चोर [ कृष्ण राधा ... ]
+कृष्ण राधा जय कृष्ण राधा (3) [ नंद गोप ... ]
 ## Meaning
 
 Chant the name of Krishna who is dear to Radha, the son of Nanda and the one who stole butter (worldly desires of devotees).

@@ -29,6 +29,12 @@ Govinda Gopala Hey Ghana Shyam
 Sundara Shyam Nayanabhi Ram
 Madhura Manohara Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम जय जय राम
+गोविंद गोपाल हे घन श्याम
+सुंदर श्याम नयनभी राम
+मधुर मनोहर साई भगवान
 ## Meaning
 
 Victory to the Lord Rama, the beautiful lotus-eyed one and Lord Gopala (Krishna), the beautiful dark-hued one who is the protector of cows. Victory to Lord Sai, the sweetest and most pleasing Lord.

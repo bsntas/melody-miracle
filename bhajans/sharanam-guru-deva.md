@@ -29,6 +29,14 @@ Bandhu Sakha Sai Deva
 Sab Ka Malik Sai Deva
 Satchidananda Guru Sai Deva
 
+## Lyrics (Devanagari)
+
+शरणम गुरु देव
+शरणम साई देव [ शरणम ... ]
+माता पिता गुरु देव
+बंधू सखा साई देव
+सब का मालिक साई देव
+सत्चिदानंद गुरु साई देव
 ## Meaning
 
 Surrender to Sai who is our Preceptor, Mother, Father, Friend and Relation. He is the Lord of all Faiths, He is Being (Sath), Awareness (Chith) and Bliss (Ananda).

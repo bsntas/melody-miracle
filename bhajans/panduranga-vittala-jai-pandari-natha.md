@@ -29,6 +29,12 @@ Panduranga Vittala Jai Pundarikaaksha Vittala [ Panduranga ... ]
 Vittala Jai Vittala Purandara Vittala (2)
 Vittala Jai Vittala Jai Rakumayi Vittala
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्टल जय पंढरी नाथ विट्टल
+पांडुरंग विट्टल जय पुण्डरीकाक्ष विट्टल [ पांडुरंग ... ]
+विट्टल जय विट्टल पुरंदर विट्टल (2)
+विट्टल जय विट्टल जय राकुमायी विट्टल
 ## Meaning
 
 Victory to the Lord of Pandari, Lord Vittala, who waited patiently for His devotee Pundalika. Victory to that Pundarikaksha. Recite the name of Lord Panduranga and Vittala. Victory to Vittala (Vishnu), the Lord of Rakumayi (Rukmini).

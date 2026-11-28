@@ -28,6 +28,11 @@ Harey Murarey Sai Ram Harey Murarey Ram
 Parama Sumangala Sai Ram Parama Sumangala Ram
 Eshwar Allah Terey Naam Sab Tum Ho Bhagawan [ Parama Sumangala ... ]
 
+## Lyrics (Devanagari)
+
+हरे मुरारे साई राम हरे मुरारे राम
+परम सुमंगल साई राम परम सुमंगल राम
+ईश्वर अल्लाह तेरे नाम सब तुम हो भगवान [ परम सुमंगल ... ]
 ## Meaning
 
 Glory be to Lord Sai Ram, the one who is supremely auspicious who is glorified by many names - Rama, Allah and Eshwara (Shiva).

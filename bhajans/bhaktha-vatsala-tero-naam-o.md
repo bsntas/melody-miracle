@@ -31,6 +31,14 @@ Sumiran Karoon Tero Naam O Sai
 Patithodharana Bhaktha Parayana
 Partheeshwara Sai Ram
 
+## Lyrics (Devanagari)
+
+भक्त वत्सल तेरो नाम ओ साई
+दुख भंजन तेरो नाम ओ साई
+तुम संघ बाँधी प्रेम की डोरी
+सुमिरन करूँ तेरो नाम ओ साई
+पतितोद्धारण भक्त परायण
+पर्तीश्वर साई राम
 ## Meaning
 
 O Sai, the Lord of Parthi, we chant Your name, which is loved by Your devotees as it destroys their miseries. You bind everything in this universe by the cord of love. We chant Your name mentally all the time. You are uplifter of downtrodden and Your devotees sing Your praise.

@@ -32,6 +32,14 @@ Rama Rahim Krishna Karim Yesu Buddha Mahavir
 Sarva Dharma Priya Sai Devaya
 Sarva Dharma Priya Sai Roopaya
 
+## Lyrics (Devanagari)
+
+नमो भगवते वासुदेवाय
+नमो भगवते राम रूपाय
+नमो भगवते श्याम रूपाय [ नमो भगवते ... ]
+राम रहीम कृष्ण करीम येसु बुद्ध महावीर
+सर्व धर्म प्रिय साई देवाय
+सर्व धर्म प्रिय साई रूपाय
 ## Meaning
 
 I bow down to the Lord in the form of Krishna, son of Vasudeva, I worship the Lord in the form of Rama, I prostrate the Lord in the form of Krishna, the star of Yadu dynasty or the blue-colored Lord Rama, the star of Raghu dynasty. He is Rahim and Karim (names of Allah), the merciful and compassionate one, Jesus Christ, Buddha and Mahavir. I bow down to Lord Sai who is fond of all faiths.

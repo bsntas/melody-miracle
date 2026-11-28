@@ -28,6 +28,12 @@ Mangala Kaarini Sai Janani [ Bhajorey Bhajo ... ]
 Mahishasura Mardhini Bhavani
 Daya Sagari Hey Jagat Janani
 
+## Lyrics (Devanagari)
+
+भजो रे भजो सदा दुर्गा भवानी
+मंगल कारिणी साई जननी [ भजो रे भजो ... ]
+महिषासुर मर्दिनी भवानी
+दया सागरी हे जगत जननी
 ## Meaning
 
 Always worship the Mother of the Universe, Durga (Parvathi), the bestower of auspiciosness. She is the slayer of the demon Mahishasura. O Mother of the Universe, You are the ocean of mercy.

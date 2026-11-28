@@ -26,6 +26,12 @@ Vayu Kumara Namo Namo [ Veera Hanumathey ... ]
 Raghava Priyakara Namo Namo
 Sri Rama Dootha Namo Namo
 
+## Lyrics (Devanagari)
+
+वीर हनुमते नमो नमो
+वायु कुमार नमो नमो [ वीर हनुमते ... ]
+राघव प्रियकर नमो नमो
+श्री राम दूत नमो नमो
 ## Meaning
 
 Salutations to Hanuman the personification of courage, who is son of wind god, messenger and dearest to Lord Rama.

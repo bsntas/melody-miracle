@@ -34,6 +34,16 @@ Gowri Vara Shankara
 Bala Gangadhara Shankara
 Sayeeshwara Shankara (Sathya)
 
+## Lyrics (Devanagari)
+
+जागो जागो जागो शंकर
+जागो जागो जागो साईश्वर [ जागो जागो ... ]
+हालाहल धर हे परमेष
+हे त्रिपुरारी जय पार्थीश
+गंगाधर शंकर
+गौरी वर शंकर
+बाल गंगाधर शंकर
+साईश्वर शंकर (सत्य)
 ## Meaning
 
 Awake us to the inner reality, O bestower of auspiciousness, the supreme Lord who has held the vicious poison in His throat. Lord Shankara (Shiva), the one who holds the sacred Ganges in His matted locks, the consort of Mother Gowri, is the same as Lord Sai who dwells in Parthi.

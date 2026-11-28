@@ -33,6 +33,17 @@ Om Hara Hara Hara Shiva Shiva Shiva Shanmuga Natha [ Vel Muruga ... ]
 Aadi Va Vel Muruga
 Ni Odi Va Vadivela [ Vetri Vadivelava ... ]
 
+## Lyrics (Tamil)
+
+மயிலாடு வருபவன் வேல் முருக
+ஆறுமுகம் கொண்டவனே வேல் முருக
+வேல் முருக வடிவேல் அழகா
+சரவண பாவ குஹா ஷண்முக நாத
+வெற்றி வடிவேலவ வேல் முருக
+ஹர ஹர சிவ சிவ ஷண்முக நாத
+ஓம் ஹர ஹர ஹர சிவ சிவ சிவ ஷண்முக நாத [ வேல் முருக ... ]
+ஆடி வ வேல் முருக
+நீ ஓடி வ வடிவேலா [ வெற்றி வடிவேலவ ... ]
 ## Meaning
 
 O Lord Muruga, You rush to us on Your blessed peacock wielding the divine sacred spear 'Vel' (a symbol of knowledge), as we sing Your praises. What joy, what rapture, what glory to see the beautiful captivating Lord with the Vel in His hands. O Guha, born out of Sharavana pond, You grant victory with Your Vel. May we be ever engaged in Your worship chanting the divine names 'Hara' and 'Shiva'. Dear Lord, as we sing for You, please come dancing and running to us.

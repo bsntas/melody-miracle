@@ -29,6 +29,13 @@ Pranavakaara Jyothi Swaroopa
 Jaya Mangala Kara Deva
 Jaya Mangala Kara Deva (3)
 
+## Lyrics (Devanagari)
+
+विघ्नेश्वर महा देवादि देव
+विघ्न विनाशक देव
+प्रणवाकार ज्योति स्वरूप
+जय मंगल कर देव
+जय मंगल कर देव (3)
 ## Meaning
 
 Victory to Lord Vighneshwara (Lord Ganesha), the Lord of Lords, the destroyer of obstacles in life, the personification of the primordial sound "Om" and the very embodiment of divine light.

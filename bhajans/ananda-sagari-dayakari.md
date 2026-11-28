@@ -28,6 +28,12 @@ Adi Parashakthi Krupakari
 Hey Jagadeeshwari Partheeshwari
 Hey Jagadeeshwari Sayeeshwari
 
+## Lyrics (Devanagari)
+
+आनंद सागरी दयाकरी
+आदि पराशक्ति कृपाकरी
+हे जगदीश्वरी पर्तीश्वरी
+हे जगदीश्वरी साईश्वरी
 ## Meaning
 
 Glory to Mother Sai, the Goddess of the Universe, the primal and supreme force, the one who is an ocean of bliss. She confers mercy and compassion.

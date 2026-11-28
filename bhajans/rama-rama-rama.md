@@ -30,6 +30,15 @@ Lakshmana Sevitha Ram Lakshmi Manohara Ram
 Rama Rama Rama Rama Rama Rama Ram
 Rama Rama Rama Rama Rama Rama Ram (Sri)
 
+## Lyrics (Devanagari)
+
+राम राम राम राम राम राम राम
+पाठितः पावन राम, दीन रक्षक राम
+राम राम राम राम राम राम राम
+दशरथ नंदन राम देशमुख मर्दन राम
+लक्ष्मण सेवित राम लक्ष्मी मनोहर राम
+राम राम राम राम राम राम राम
+राम राम राम राम राम राम राम (श्री)
 ## Meaning
 
 Salutaions to You, Lord Rama, the refuge of the downtrodden and the protector of the destitute. You are the slayer of the ten headed Ravana. You are worshipped and attended by Brother Lakshmana and You are the enchanter of Goddess Lakshmi.

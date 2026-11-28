@@ -30,6 +30,13 @@ Hey Giridhari Parthi Vihari
 Sri Madhusudhana Hrudaya Vihari
 Meera Ke Prabhu Radha Pyaari
 
+## Lyrics (Devanagari)
+
+मोहन मुरली सुनाओ गिरिधारी
+आओ हृदय मे प्रभु गिरिधारी [ मोहन मुरली ... ]
+हे गिरिधारी पर्ती विहारी
+श्री मधुसूदन हृदय विहारी
+मीरा के प्रभु राधा प्यारी
 ## Meaning
 
 Play for us the enchanting music of the flute, O Lord Krishna. Welcome to my heart O Lord Giridhari, You are the one who resides in Parthi as Lord Sai. Be the resident of my heart, O Madhusudhana (slayer of demon, Madhu), Lord of Meera and beloved of Radha.

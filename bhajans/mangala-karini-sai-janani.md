@@ -27,6 +27,13 @@ Raga Priyakari Bageshwari Ma
 Jagat Janani Ma Jagat Janani Ma Jagat Janani Ma
 Mata Pitha Guru Sai Janani
 
+## Lyrics (Devanagari)
+
+मंगल कारिणी साई जननी
+माता माहेश्वरी वेद कलामयी
+राग प्रियकारी बागेश्वरी माँ
+जगत जननी माँ जगत जननी माँ जगत जननी माँ
+माता पिता गुरु साई जननी
 ## Meaning
 
 Oh Mother Sai, you bestow auspiciousness to one and all. You are the embodiment of Vedas, you are the lover of music and you are the Mother, Father and Preceptor to the entire humanity.

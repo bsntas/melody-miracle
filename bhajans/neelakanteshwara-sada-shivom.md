@@ -31,6 +31,14 @@ Kaileshwara Sathya Sayeeshwara
 Shaileshwara Sathya Sayeeshwara
 (Atma) Lingodbhavakara Sai Shiva [ Sundara Shankara ... ]
 
+## Lyrics (Devanagari)
+
+नीलकंठेश्वर सदा शिवोम
+सुंदर शंकर पार्वती रमन [ नीलकंठेश्वर ... ]
+महेश्वर सत्य साईश्वर
+कैलेश्वर सत्य साईश्वर
+शैलेश्वर सत्य साईश्वर
+(आत्मा) लिंगोद्भवकर साई शिव [ सुंदर शंकर ... ]
 ## Meaning
 
 Glory to the blue-throated and beautiful Lord Shiva, the beloved of Goddess Parvati. He has incarnated as our Lord Sathya Sai, and is the greatest of the Lords, residing atop mount Kailash. Lord Shiva is the source of all the emerging and merging processes (Linga).

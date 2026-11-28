@@ -30,6 +30,13 @@ Sarva Jeeva Vasa Narayana
 Saama Gaana Lola Narayana
 Sathya Sai Roopa Narayana (Hey)
 
+## Lyrics (Devanagari)
+
+शेष शैल वास नारायण
+भक्त पारिजात नारायण [ शेष शैल ... ]
+सर्व जीव वास नारायण
+साम गान लोल नारायण
+सत्य साई रूप नारायण (हे)
 ## Meaning
 
 Salutations to Lord Narayana who is reclining on the Celestial Serpent Adi Sesha. O Lord, You are the ever-pleasing Parijata flower for Your devotees, the indweller of all beings. You foster the Saama Veda which is the basis of music. O Lord Sathya Sai, You are none other than Lord Narayana.

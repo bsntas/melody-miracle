@@ -30,6 +30,12 @@ Jagat Vitaya Vishwa Roopaya
 (Sathya) Sayeeshwaraya Namo
 Om Namah Shivaya Shivaya Namah Om (5)
 
+## Lyrics (Devanagari)
+
+कालातीथय सिद्धि रूपाय योगेश्वराय नमो
+जगत विटाय विश्व रूपाय
+(सत्य) साईश्वराय नमो
+ॐ नमः शिवाय शिवाय नमः ॐ (5)
 ## Meaning
 
 We bow to the Lord of Yogis, Lord Sai who is beyond time and who is the embodiment of supreme power. We bow to Lord Sai, the provider of the world, the one who has the Universe as His form, who is verily Lord Shiva and the embodiment of Om.

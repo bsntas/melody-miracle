@@ -28,6 +28,11 @@ Shivaya Parameshwaraya Chandrashekaraya Namah Om
 Bhavaya Guna Sambhavaya Shiva Tandavaya Namah Om
 Shivaya Parameshwaraya Chandrashekaraya Namah Om [ Bhavaya Guna ... ]
 
+## Lyrics (Devanagari)
+
+शिवाय परमेश्वराय चंद्रशेखराय नमः ॐ
+भवाय गुण संभवाय शिव ताण्डवाय नमः ॐ
+शिवाय परमेश्वराय चंद्रशेखराय नमः ॐ [ भवाय गुण ... ]
 ## Meaning
 
 Chant the name of Lord Shiva, the supreme one, who dispels the fear of the materialistic world, the one who adorns the crescent shaped moon on His head and performs the cosmic dance.

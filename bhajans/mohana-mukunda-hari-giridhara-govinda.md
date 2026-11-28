@@ -29,6 +29,14 @@ Nanak Narayan Yesu Narayan
 Buddha Narayan Mahavira Narayan
 Sai Narayan Sai Narayan [ Narayan Sai ]
 
+## Lyrics (Devanagari)
+
+मोहन मुकुंद हरि गिरिधर गोविंद हरि
+नारायण साई नारायण (3)
+अल्लाह नारायण ईश्वर नारायण
+नानक नारायण येसु नारायण
+बुद्ध नारायण महावीर नारायण
+साई नारायण साई नारायण [ नारायण साई ]
 ## Meaning
 
 Oh enchanting Lord Mukunda (Krishna) you are the one who lifted the mountain (Giridhara), you are Govinda Hari (Vishnu) you are none other than Narayana, Allah, Eshwar, Nanak, Jesus, Buddha, Mahavir, all are but emanations of the same Narayana, who is our beloved Sai Narayana.

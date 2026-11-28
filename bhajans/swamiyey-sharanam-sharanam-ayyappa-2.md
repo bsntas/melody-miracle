@@ -34,6 +34,17 @@ Bhaktha Samrakshaka Kali Avatara (2)
 Swamiyey Sharanam Sharanam Ayyappa (3)
 Sharanam Sharanam Ayyappa (2)
 
+## Lyrics (Devanagari)
+
+स्वामिये शरणम शरणम अय्यप्प (2)
+साईश शरणम शरणम साईश (2) [ स्वामिये शरणम ... ]
+सबरी गिरि वास धर्म शास्त
+पर्ती पूरी वास धर्म रक्षक
+मोहिनी बाल पाम्प वास
+ईश्वरी बाल चित्रावती वास
+भक्त संरक्षक काली अवतार (2)
+स्वामिये शरणम शरणम अय्यप्प (3)
+शरणम शरणम अय्यप्प (2)
 ## Meaning
 
 I surrender myself to thee O Lord Ayyappa, son of Mohini, who has incarnated to establish righteousness on Earth residing on the hills of Sabari near the river Pampa. I surrender myself to Lord Sai, son of Mother Eshwaramba residing on the banks of river Chitravathi, the incarnated in this Kali age to protect His devotees.

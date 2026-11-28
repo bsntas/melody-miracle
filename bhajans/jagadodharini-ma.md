@@ -33,6 +33,17 @@ Sambhavi Ma Gowri Ma
 Jaya Parameshwari Jaya Bhuvaneshwari
 Jaya Partheeshwari Parvathi Ma
 
+## Lyrics (Devanagari)
+
+जगदोद्धारिणी माँ
+विश्व विलासिनी माँ
+स्थिर सुख दायिनी माँ
+दुर्गति नाशिनी माँ [ जगदोद्धारिणी माँ, विश्व ... ]
+पर्ती पुरीश्वरी पार्वती माँ
+भाव भय हरिणी भैरवी माँ
+शाम्भवी माँ गौरी माँ
+जय परमेश्वरी जय भुवनेश्वरी
+जय पर्तीश्वरी पार्वती माँ
 ## Meaning
 
 O Divine Mother, You are the nourisher and charmer of the Universe. You are the provider of lasting happiness and the destroyer of misfortune. You are known by several names, Parvathi, Bhairavi, Sambhavi, Gowri, Parameshwari and Bhuvaneshwari and presently You have incarnated as Mother Sai of Parthi.

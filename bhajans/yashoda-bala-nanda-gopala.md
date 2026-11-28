@@ -27,6 +27,12 @@ Gokula Bala Gopala Bala [ Yashoda Bala ... ]
 Yaduvara Giridhara Krishna Gopala
 Jaya Jaya Meera Prabhu Nandalala
 
+## Lyrics (Devanagari)
+
+यशोदा बाल नंद गोपाल
+गोकुल बाल गोपाल बाल [ यशोदा बाल ... ]
+यदुवर गिरिधर कृष्ण गोपाल
+जय जय मीरा प्रभु नंदलाल
 ## Meaning
 
 Oh son of Nanda born of Yadu clan who held aloft the hillock Govardhana, who moves about in Gokula, Victory to you Oh Lord of devotee Meera.

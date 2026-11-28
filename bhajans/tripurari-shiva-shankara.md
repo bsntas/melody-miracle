@@ -29,6 +29,12 @@ Naga Bhooshana Naga Bharana [ Tripurari Shiva ... ]
 Omkareshwara Namah Shivaya
 Mahakaleshwara Namah Shivaya
 
+## Lyrics (Devanagari)
+
+त्रिपुरारी शिव शंकर
+नाग भूषण नाग भरन [ त्रिपुरारी शिव ... ]
+ओंकारेश्वर नमः शिवाय
+महाकालेश्वर नमः शिवाय
 ## Meaning
 
 Oh Lord Shiva (also called Shankara), the slayer of the demons of Tripura, the one who wears the serpent as ornament, the personification of the primordial sound "Om", the Lord Mahakaleshwar (Shiva's another name), I offer my salutations to Thee.

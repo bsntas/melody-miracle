@@ -18,6 +18,14 @@ Buddha Zohrashtra Mahavir Naam
 Ek Omkar Bolo Jai Sathya Naam
 Vahey Guru Vahey Guru Nanak Naam
 
+## Lyrics (Devanagari)
+
+अल्लाह ईश्वर एक ही नाम
+सब मिल बोलो हरि का नाम
+राम रहीम येशु साई नाम
+बुद्ध ज़ोहराष्ट्र महावीर नाम
+एक ओमकार बोलो जय सत्य नाम
+वाहे गुरु वाहे गुरु नानक नाम
 ## Meaning
 
 Let us all sing the name of the Lord who is our Preceptor, Sathya Sai, who has many names: Allah, Hari, Buddha, Zoroaster, Yeshu (Jesus), Mahavir, and Nanak.

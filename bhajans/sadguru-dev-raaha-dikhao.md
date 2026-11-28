@@ -29,6 +29,12 @@ Raaha Dikhao Sai Deva [ Sadguru ... ]
 Tum Ho Merey Prana Daata
 Tum Ho Merey Bhagya Daata
 
+## Lyrics (Devanagari)
+
+सद्गुरु देव राहा दिखाओ प्रभु
+राहा दिखाओ साई देव [ सद्गुरु ... ]
+तुम हो मेरे प्राण दाता
+तुम हो मेरे भाग्य दाता
 ## Meaning
 
 O Lord Sai, our Divine Preceptor, show us the path to liberation, You are our life giver as well as the one who bestows all prosperity.

@@ -16,6 +16,12 @@ Sathya Dharma Shanthi Prema Sardhaka Rama
 Prema Swaroopa Ananda Swaroopa
 Jai Jai Sathya Sai Jai Divya Swaroopa
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा नंदन साई राम
+सत्य धर्म शांति प्रेम सर्दक राम
+प्रेम स्वरूप आनंद स्वरूप
+जय जय सत्य साई जय दिव्य स्वरूप
 ## Meaning
 
 Oh Lord the son of Eshwaramba, Sai Ram, The Lord of Prasanthi Nilayam, 

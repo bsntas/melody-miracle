@@ -16,6 +16,12 @@ Parthi Nivasa Sri Sai Rama
 Shirdi Nivasa Sri Sai Rama
 Ashraya Do Mujhey Hey Bhagawan
 
+## Lyrics (Devanagari)
+
+आरती करूँ में श्री साई चरणम (3)
+पर्ती निवास श्री साई राम
+शिरडी निवास श्री साई राम
+आश्रय दो मुझे हे भगवान
 ## Meaning
 
 Please grant me refuge, Lord Sai of Shirdi and Parthi, as I offer the lamp of love at Your holy feet.

@@ -27,6 +27,13 @@ Madhava Madhava Hari Narayana
 Sathya Sai Ki Jai Jai Bolo
 Madhura Madhura Sangeeta Sunao
 
+## Lyrics (Devanagari)
+
+आनंद मंगल आरती गाओ
+वीणा वेणु मृदंग बजाओ [ आनंद मंगल ... ]
+माधव माधव हरि नारायण
+सत्य साई की जय जय बोलो
+मधुर मधुर संगीत सुनाओ
 ## Meaning
 
 Sing the blissful and auspicious Arathi of Lord Sathya Sai to the accompaniment of musical instruments such as Veena, Flute and Mrudunga set in tune to sweet melodious music. Victory to Lord Sai is verily Lord Madhava (Krishna) and Lord Narayana.

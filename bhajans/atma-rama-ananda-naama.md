@@ -29,6 +29,12 @@ Ananda Mohana Sri Parandhama [ Atma Rama ... ]
 Mayabhi Rama Manasa Prema
 Sundara Naama Sugunabhi Rama
 
+## Lyrics (Devanagari)
+
+आत्मा राम आनंद नाम
+आनंद मोहन श्री परंधाम [ आत्मा राम ... ]
+मयाभी राम मानस प्रेम
+सुंदर नाम सुगुणभि राम
 ## Meaning
 
 O Lord Rama, the indweller of hearts, Your form gives happiness, bliss and love. You are the embodiment of virtues who assumed an illusive form of a human being.

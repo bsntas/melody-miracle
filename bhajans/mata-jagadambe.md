@@ -36,6 +36,20 @@ Mein Arathi Teri Utarun (2)
 Maiya Arathi Teri Utarun
 Mein Arathi Teri Utarun (2)
 
+## Lyrics (Devanagari)
+
+माता जगदम्बे
+में आरती तेरी उतारूँ [ माता जगदम्बे ]
+माता भवानी जय जगदम्बे दुर्गा माता जय जय अम्बे
+जय जय अम्बे जय जय अम्बे जय जगदम्बे
+जय जगदम्बे जय जगदम्बे जय जय अम्बे
+तेरे चरणों मे शीश नमाऊं
+मैया आरती तेरी उतारूँ
+
+जय जय माता जगदम्बे (6)
+में आरती तेरी उतारूँ (2)
+मैया आरती तेरी उतारूँ
+में आरती तेरी उतारूँ (2)
 ## Meaning
 
 All praise to the Mother of the Universe. We offer to You the flame of love that burns within our hearts. We bow our heads at Your Lotus Feet.

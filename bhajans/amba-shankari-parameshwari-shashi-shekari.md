@@ -29,6 +29,12 @@ Sarveshwari Jagadeeshwari Maheshwari Amba
 Sundari Guna Manjari Shiva Shankari Amba
 Kadambari Shwetambari Hari Sodari Amba
 
+## Lyrics (Devanagari)
+
+अम्बा शंकरी परमेश्वरी शशि शिकारी अम्बा
+सर्वेश्वरी जगदीश्वरी माहेश्वरी अम्बा
+सुंदरी गुण मंजरी शिव शंकरी अम्बा
+कादंबरी श्वेताम्बरी हरि सोदरी अम्बा
 ## Meaning
 
 Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned with the beautiful Crescent Moon. O Mother, You are the Goddess who is the Protector of the Universe, the most beautiful one with abundant good qualities. You are the sibling of Lord Hari. We offer our salutations to You.

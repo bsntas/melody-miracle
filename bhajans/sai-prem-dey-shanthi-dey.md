@@ -32,6 +32,15 @@ Alakh Niranjana Sai Janardhana
 Satchidananda Prabho Krupa Karo
 Prem Dey Shanthi Dey Anand Dey Baba Prem Dey (Sai)
 
+## Lyrics (Devanagari)
+
+साई प्रेम दे शांति दे आनंद दे बाबा प्रेम दे
+तुम हो बाबा दया के सागर
+तुम हो गुण मंदिर नट नागर
+आदि अनंत हे सत्य सनातन
+अलख निरंजन साई जनार्धन
+सत्चिदानंद प्रभो कृपा करो
+प्रेम दे शांति दे आनंद दे बाबा प्रेम दे (साई)
 ## Meaning
 
 O Lord Sai, please grant us peace, bliss and love. O Lord, You are an ocean of compassion who possesses all good and pure qualities. Your form is infinite, eternal truth, with no beginning or end. You are beyond the perception of senses, always supremely pure. O Sai, uplifter of humanity, You are Satchidananda - Existence, Consciousness and Divine bliss. Please shower Your Grace on us.

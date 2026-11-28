@@ -29,6 +29,13 @@ Tum Ho Merey Nayanon Ke Pyarey
 Darshan Do Mujhey Prabhu Giridhari
 Krupa Karo Mujhey Sai Murari
 
+## Lyrics (Devanagari)
+
+कृपा करो मुझे साई मुरारी
+दुखियाँ हूँ मैं दर्श भिखारी [ कृपा करो ... ]
+तुम हो मेरे नयनों के प्यारे
+दर्शन दो मुझे प्रभु गिरिधारी
+कृपा करो मुझे साई मुरारी
 ## Meaning
 
 Show mercy on me O Lord Sai Murari, I feel depressed without Your vision. Grant me Your Vision, O Lord, You are the one who lifted the Govardhana Mountain. You are the Star of my Eyes.

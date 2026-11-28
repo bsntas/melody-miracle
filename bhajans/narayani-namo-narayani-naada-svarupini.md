@@ -17,6 +17,13 @@ Narayana Priya Manohari
 Ambe Narayani Lakshmi Narayani
 Sathya Narayani Sai Narayani
 
+## Lyrics (Devanagari)
+
+नारायणी नमो नारायणी नाद स्वरूपिणी नारायणी
+जगदोद्धारिणी नारायणी
+नारायण प्रिय मनोहारी
+अम्बे नारायणी लक्ष्मी नारायणी
+सत्य नारायणी साई नारायणी
 ## Meaning
 
 Pay obeisance to the Mother Goddess, embodiment of sound (vibration), sustainer of the Universe, beautiful and beloved consort of Vishnu. She has presently incarnated as Sai.

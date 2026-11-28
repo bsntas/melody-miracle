@@ -29,6 +29,13 @@ Sri Guru Charanam Bhava Dukha Haranam
 Sathya Sai Smaranam Smaranam
 Sathya Sai Smaranam
 
+## Lyrics (Devanagari)
+
+सत्य साई स्मरणम स्मरणम पर्ती साई स्मरणम
+त्रिभुवन पालक साई महेश सत्य साई स्मरणम
+श्री गुरु चरणम भाव दुख हरणम्
+सत्य साई स्मरणम स्मरणम
+सत्य साई स्मरणम
 ## Meaning
 
 Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sustains all three worlds, chant the name of Sai Mahesha the one who removes all fears and sorrows of this materialistic world.

@@ -29,6 +29,12 @@ Megha Shyamala Madhava Murahara [ Ghana Ghana ... ]
 Mandasmitha Mukha Radha Manohara
 Govinda Gopala Natavara Giridhara [ Megha Shyamala ... ]
 
+## Lyrics (Devanagari)
+
+घन घन नील वदन अति सुंदर
+मेघ श्यामल माधव मुरहर [ घन घन ... ]
+मन्दस्मितः मुख राधा मनोहर
+गोविंद गोपाल नटवर गिरिधर [ मेघ श्यामल ... ]
 ## Meaning
 
 Lord Krishna is described as the one having a dark blue complexion like that of a rain cloud, one who is very sweet in nature and one who killed the demon Mura. He has a gentle smile on His face and is adored by Radha. He is the Supreme Cowherd looking after His cows (mankind), He is the Supreme Dancer and Actor, the one who lifted the mountain Govardhana for protecting the people of Gokula from the wrath of Indra.

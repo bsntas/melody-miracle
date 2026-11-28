@@ -28,6 +28,12 @@ Muralidhara Mana Mohana Sathya Sai Sundara
 Jagat Karana Paripoorana Hey Sai Sundara
 Shirdeeshwara Partheeshwara Sai Prema Mandira
 
+## Lyrics (Devanagari)
+
+नील मेघ श्यामल घन श्याम सुंदर
+मुरलीधर मन मोहन सत्य साई सुंदर
+जगत करण परिपूर्ण हे साई सुंदर
+शिरडीश्वर पर्तीश्वर साई प्रेम मंदिर
 ## Meaning
 
 The beauty of the dark clouds reflects in immensely charming Krishna. The holder of the flute, the enchanter of the hearts, he is also our beautiful Sathya Sai. The cause and completeness of creation, is our beloved Sai. We offer our prayers to both Shirdi Sai and Parthi Sai to adorn our hearts.

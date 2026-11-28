@@ -17,6 +17,13 @@ Nayana Manohara Navamani Mala
 Aao Sundara Shyama Gopala
 Aao Sundara Sai Gopala
 
+## Lyrics (Devanagari)
+
+हे घन श्याम वेणु गोपाल
+नंद नंदन नंद गोप बाल [ हे घन ... ]
+नयन मनोहर नवमनी माला
+आओ सुंदर श्याम गोपाल
+आओ सुंदर साई गोपाल
 ## Meaning
 
 Lord Gopala, the dark hued, enchanting flute-player is the beloved child of Nanda. He is beautiful, adorned with a garland of nine precious gems. O beautiful Sai Gopal, please come.

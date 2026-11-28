@@ -28,6 +28,14 @@ Ananda Tandava Shiva Raja
 Shakthi Mahesha Nataraja
 Sai Manohara Shiva Raja
 
+## Lyrics (Devanagari)
+
+हे नटराज हे नटराज
+नट शिव शंकर नटराज
+अम्बुज लोचन नटराज
+आनंद तांडव शिव राज
+शक्ति महेश नटराज
+साई मनोहर शिव राज
 ## Meaning
 
 Hail the Lord of Dance, Lotus eyed, Lord of Mother Shakthi, who performs the celestial dance who has now come down as Lord Sai.

@@ -27,6 +27,12 @@ Shirdi Puri Sai Gopala Bala [ Parthi Puri Sai ... ]
 Meera Ke Prabhu Giridhara Gopala
 Saama (Bhajana) Gaana Priya Sai Gopala
 
+## Lyrics (Devanagari)
+
+पर्ती पूरी साई गोपाल बाल
+शिरडी पूरी साई गोपाल बाल [ पर्ती पूरी साई ... ]
+मीरा के प्रभु गिरिधर गोपाल
+साम (भजन) गान प्रिय साई गोपाल
 ## Meaning
 
 Sing the glory of the protector of all beings, Lord Sai of Parthi, who is also Sai of Shirdi and Krishna, the Lord of Meera. Glory to the one who loves songs and Saama Veda.

@@ -30,6 +30,14 @@ Gagan Pavan Mey Sai Om [ Shayan ... ]
 Nayan Nayan Mey Sai Om
 Janam Maran Mey Sai Om
 
+## Lyrics (Devanagari)
+
+साई ॐ साई ॐ साई ॐ
+तन मन प्राण मे साई ॐ [ साई ॐ ... ]
+शयन सपन मे साई ॐ
+गगन पवन मे साई ॐ [ शयन ... ]
+नयन नयन मे साई ॐ
+जनम मरण मे साई ॐ
 ## Meaning
 
 The entire Universe is permeated with the sound of 'Sai Om' the primordial sound. 'Sai Om' is everywhere, it is in the body, in the conscience, in sleep, in dream, in the sky, ether and wind. Whatever and wherever, the eyes perceive, it is nothing but 'Sai Om'. It is from emergence to dissolution.

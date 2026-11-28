@@ -29,6 +29,13 @@ Allah Eshwar Yesu Bhi Tum Ho
 Tum Ho Ram Aur Shyama Murari
 Buddha Bhi Tum Ho Brahma Bhi Tum Ho [ Sai Murari ... ]
 
+## Lyrics (Devanagari)
+
+राम कृष्ण हरि सत्य साई मुरारी
+साई मुरारी सत्य साई मुरारी [ राम कृष्ण ... ]
+अल्लाह ईश्वर येसु भी तुम हो
+तुम हो राम और श्याम मुरारी
+बुद्ध भी तुम हो ब्रह्म भी तुम हो [ साई मुरारी ... ]
 ## Meaning
 
 Oh Sai Baba, You are none other than Rama, Krishna and Hari. Victory to You! You are Jesus Christ, You are Allah. You are Eshwar, Buddha and Lord Brahma.

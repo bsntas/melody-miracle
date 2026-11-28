@@ -29,6 +29,13 @@ Sai Ram Sai Ram (2)
 Parama Dayala Paapa Vinasha
 Raksha Karo Raksha Karo Sayeeshwara [ Daya Karo ... ]
 
+## Lyrics (Devanagari)
+
+ब्रह्म विष्णु महेश्वर साईश्वर (हे)
+दया करो कृपा करो परमेश्वर
+साई राम साई राम (2)
+परम दयाल पाप विनाश
+रक्षा करो रक्षा करो साईश्वर [ दया करो ... ]
 ## Meaning
 
 O Lord Sai, You are verily the Trinity - Brahma, Vishnu and Shiva (Creator, Sustainer and Annihilator). You are the most compassionate one and the destroyer of sins. Please shower Your grace on us and protect us, O Lord.

@@ -26,6 +26,12 @@ Partheeshwari Amba Parameshwari [ Sayeeshwari Amba ... ]
 Omkara Roopini Akhileshwari
 Uma Maheshwari Jagadeeshwari (Amba)
 
+## Lyrics (Devanagari)
+
+साईश्वरी अम्बा भुवनेश्वरी
+पर्तीश्वरी अम्बा परमेश्वरी [ साईश्वरी अम्बा ... ]
+ओमकार रूपिणी अखिलेश्वरी
+उमा माहेश्वरी जगदीश्वरी (अम्बा)
 ## Meaning
 
 Salutations to You, Mother Sai, residing in Parthi. You are verily Mother Parvathi called by other names such as, Bhuvaneshwari, Parameshwari, Akhileshwari and Maheshwari. You are the primordial sound of 'Om' personified.

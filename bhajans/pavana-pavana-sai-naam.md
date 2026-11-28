@@ -16,6 +16,12 @@ Bhajo Nirantara Sai Ram
 Bhakthi Bhaava Se Bhajana Sunao
 Guru (Sai) Charanon Mey Dhyana Lagao
 
+## Lyrics (Devanagari)
+
+पावन पावन साई नाम
+भजो निरंतर साई राम
+भक्ति भाव से भजन सुनाओ
+गुरु (साई) चरणों मे ध्यान लगाओ
 ## Meaning
 
 Always worship the pure and sacred name of Lord Sai. Chant the glory of the Lord with full devotion. Meditate on the Lotus feet of the divine master and guide, Lord Sai.

@@ -31,6 +31,14 @@ Abhaya Pradayaka Ananda Rama
 Janaki Vallabha Sugunabhi Rama
 Jagadodhara Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+राजीव लोचन जय जय राम
+रघुकुल भूषण जय रघु राम
+दशरथ नंदन लावण्य राम
+अभय प्रदायक आनंद राम
+जानकी वल्लभ सुगुणभि राम
+जगदोद्धार सत्य साई राम
 ## Meaning
 
 Victory to Lord Rama, the lotus-eyed one, the crown jewel of Raghu dynasty, the beloved son of Dasharatha and the consort of Sita. Victory to the virtuous one who protects His devotees and the one who is ever blissful. He is none other than Lord Sai who is the liberator of the entire Universe.

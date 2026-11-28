@@ -26,6 +26,10 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 Manuva Bolo Jai Sita Ram Bolo Jai Radhey Shyam
 Jai Sita Ram Bolo Jai Radhey Shyam (3)
 
+## Lyrics (Devanagari)
+
+मनुवा बोलो जय सीता राम बोलो जय राधे श्याम
+जय सीता राम बोलो जय राधे श्याम (3)
 ## Meaning
 
 Let us chant and meditate on Lord Rama whose consort is Mother Sita, and Lord Shyam (Krishna), the savior of Mother Radha. Victory to Lord Rama and Lord Krishna.

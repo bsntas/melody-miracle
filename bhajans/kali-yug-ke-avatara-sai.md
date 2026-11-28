@@ -31,6 +31,15 @@ Deena Janon Ke Sai Baba
 Bhaktha Janon Ke Sai Baba
 Sathya Sanathana Sai Baba
 
+## Lyrics (Devanagari)
+
+काली युग के अवतार साई बाबा
+अरज सुनो पर्ती बाबा [ काली युग के ... ]
+दया के सागर साई बाबा
+करुणामय साई प्रेम प्रदाता
+दीन जनों के साई बाबा
+भक्त जनों के साई बाबा
+सत्य सनातन साई बाबा
 ## Meaning
 
 Oh Lord Sai, You are the incarnation of this Kali age, please listen to my appeal. Oh Lord of Compassion, the bestower of Love, the kin of Your devotees, the needy and the downtrodden, You are Eternal.

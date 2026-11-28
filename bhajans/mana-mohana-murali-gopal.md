@@ -30,6 +30,13 @@ Ghana Shyam Ghana Shyam Ghana Shyam Ghana Shyam [ Mana Mohana ... ]
 Hey Giridhari Hrudaya Vihari Krishna Murari Gopal
 Krishna Murari Gopal Sai Murari Gopal
 
+## Lyrics (Devanagari)
+
+मन मोहन मुरली गोपाल
+मन मोहन श्याम गोपाल
+घन श्याम घन श्याम घन श्याम घन श्याम [ मन मोहन ... ]
+हे गिरिधारी हृदय विहारी कृष्ण मुरारी गोपाल
+कृष्ण मुरारी गोपाल साई मुरारी गोपाल
 ## Meaning
 
 Glory to Lord Krishna, the beloved flutist and the protector of cows who enraptures the mind of His devotees. His complexion is that of dark rainclouds. Lord Sai is verily Lord Krishna.

@@ -26,6 +26,12 @@ Uma Pathey Kailasa Shankara
 Gangadhara Hara Chandrakaladhara
 Parthi Pureeshwara Shiva Sai Shankara
 
+## Lyrics (Devanagari)
+
+हर हर शंकर नमामि शंकर
+उमा पते कैलास शंकर
+गंगाधर हर चंद्रकलाधर
+पर्ती पुरीश्वर शिव साई शंकर
 ## Meaning
 
 Salutations to Lord Shankara (Shiva) the consort of Uma, whose abode is Mount Kailasa. Lord Shiva has Mother Ganges and the crescent moon over His Head. He is the same Sai who dwells in Parthi.

@@ -27,6 +27,13 @@ Raghupathi Raghava Rama Harey
 Ghana Shyama Sundara Sai Krishna Harey
 Rama Harey Krishna Harey
 
+## Lyrics (Devanagari)
+
+जय राम राम राम हरे
+घन श्याम श्याम श्याम हरे
+रघुपति राघव राम हरे
+घन श्याम सुंदर साई कृष्ण हरे
+राम हरे कृष्ण हरे
 ## Meaning
 
 Repeat the name of Rama, Lord of the Raghu dynasty and Shyama the Dark complexioned Lord who has compelling looks.

@@ -29,6 +29,13 @@ Sri Rama Jaya Rama Mangala Naama
 Sri Rama Jaya Rama Atma Rama
 Sri Rama Jaya Rama Sita (Sai) Rama
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम जय जय राम
+श्री राम जय राम सुंदर राम [ श्री राम ... ]
+श्री राम जय राम मंगल नाम
+श्री राम जय राम आत्मा राम
+श्री राम जय राम सीता (साई) राम
 ## Meaning
 
 Victory to Lord Rama, the most beautiful one whose name is auspicious, the one who is the indweller, Atma Rama (Higher conscience or Higher Self). Victory to Lord Sai who is none other than Lord Rama.

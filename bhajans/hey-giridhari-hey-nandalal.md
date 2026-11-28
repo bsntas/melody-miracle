@@ -28,6 +28,12 @@ Yashoda Tanaya Hey Nandalal [ Hey Giridhari ... ]
 Radha Pyaarey Hey Nandalal
 Nandalal Nandalal
 
+## Lyrics (Devanagari)
+
+हे गिरिधारी हे नंदलाल
+यशोदा तनय हे नंदलाल [ हे गिरिधारी ... ]
+राधा प्यारे हे नंदलाल
+नंदलाल नंदलाल
 ## Meaning
 
 Praises be to the son of Nanda and Yashoda, who is dear to Radha and the One who lifted the Mountain to save his tribesmen.

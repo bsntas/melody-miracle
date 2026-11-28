@@ -30,6 +30,13 @@ Giridhari Murari Krishna Ghana Shyama Murari Krishna
 Sri Krishna Krishna Krishna Ghana Shyama Murari Krishna
 Ab Aajaavo Krishna Mujhey Darshan Do Krishna
 
+## Lyrics (Devanagari)
+
+कृष्ण ओ कृष्ण मुझे दर्शन दो कृष्ण
+कृष्ण साई कृष्ण मुझे दर्शन दो कृष्ण [ कृष्ण ओ कृष्ण ... ]
+गिरिधारी मुरारी कृष्ण घन श्याम मुरारी कृष्ण
+श्री कृष्ण कृष्ण कृष्ण घन श्याम मुरारी कृष्ण
+अब आजावो कृष्ण मुझे दर्शन दो कृष्ण
 ## Meaning
 
 Hey Krishna! Please grant Your Divine vision (darshan) to me. O blue-complexioned Lord Krishna, the Destroyer of the demon Mura, You lifted the mountain and enchanted everyone with Your Flute music. O Lord Sathya Sai, You are my beloved Lord Krishna, please listen to my heart’s yearnings. Come O Krishna, please come now and grant me Your darshan; I am longing for Your Divine Presence.

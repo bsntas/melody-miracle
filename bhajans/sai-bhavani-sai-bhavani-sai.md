@@ -29,6 +29,12 @@ Shubhankari Jai Abhayankari Jai Sai Bhavani Ma
 Durga Lakshmi Saraswathi Jai Bhavani Sai Bhavani Ma
 Gayathri Shiva Gowri Manohari Sai Bhavani Ma
 
+## Lyrics (Devanagari)
+
+साई भवानी साई भवानी साई भवानी माँ (2)
+शुभंकरी जय अभयंकरी जय साई भवानी माँ
+दुर्गा लक्ष्मी सरस्वती जय भवानी साई भवानी माँ
+गायत्री शिव गौरी मनोहारी साई भवानी माँ
 ## Meaning
 
 Victory and salutations to the auspiciousness Mother Sai, who is the destroyer of the bondage of life and death and the remover of fear. Victory to the Mother as Durga, Lakshmi, Saraswathi and Gayathri. Glory to Mother Sai Bhavani, who bestows goodness and who protects us. Glory to goddess Gayathri and Gowri (Parvathi), who is the consort of Lord Shiva.

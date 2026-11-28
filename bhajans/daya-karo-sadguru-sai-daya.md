@@ -32,6 +32,15 @@ Tum Ho Brahma Eshwara
 Radha Kantha Parvathi Ramana
 Deena Bandhava Sai Daya Karo [ Parthi Nivasa ... ]
 
+## Lyrics (Devanagari)
+
+दया करो सद्गुरु साई दया करो
+शिरडी निवास साई दया करो
+पर्ती निवास साई दया करो [ दया करो ... ]
+मीरा के प्रभु गिरिधर नागर
+तुम हो ब्रह्म ईश्वर
+राधा कंठ पार्वती रमन
+दीन बांधव साई दया करो [ पर्ती निवास ... ]
 ## Meaning
 
 O Lord Sai, our divine Preceptor who dispells the darkness of ignorance, the resident of Shirdi and Parthi, please shower Your mercy. O Lord Krishna, the one who held aloft the mountain to save the devotees, You are the Lord of Meera. You are Brahma (creator) and Eshwara (destroyer - Lord Shiva). O Radha's beloved and the enchanter of Goddess Parvathi, You are the Saviour of the helpless and the destitute. O Lord Sai, the dweller of Parthi, shower Your compassion on us.

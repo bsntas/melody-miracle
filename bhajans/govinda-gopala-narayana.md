@@ -30,6 +30,13 @@ Govinda Madhava Narayana
 Govinda Gopala Narayana (2)
 Narayana Hari (Sai) Narayana (4)
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल नारायण
+गोविंद माधव नारायण [ गोविंद गोपाल ... ]
+गोविंद माधव नारायण
+गोविंद गोपाल नारायण (2)
+नारायण हरि (साई) नारायण (4)
 ## Meaning
 
 Glory to Lord Govinda (Vishnu) who is known by many names - Gopala, the protector of the cows, Narayana, the infinite, auspicious one, Madhava, the one whose is as sweet as Madhu or honey and Hari. Glory to Lord Sai who is verily Lord Narayana.

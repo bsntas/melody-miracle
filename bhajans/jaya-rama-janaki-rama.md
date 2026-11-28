@@ -31,6 +31,14 @@ Jaya Rama Sai Rama
 Jaya Rama Sita Rama
 Jaya Rama Sai Rama
 
+## Lyrics (Devanagari)
+
+जय राम जानकी राम
+जय राम साई राम
+जय राम श्री रघु राम
+जय राम साई राम
+जय राम सीता राम
+जय राम साई राम
 ## Meaning
 
 Victory to Lord Rama of Raghu clan, whose consort is Janaki, also known as Sita. Lord Rama has incarnated in this age as Sai Rama.

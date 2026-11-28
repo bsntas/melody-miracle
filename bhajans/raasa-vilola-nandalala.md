@@ -30,6 +30,13 @@ Nanda Kishora Nandalala
 Navaneetha Chora Nandalala
 Nandalala Sai Nandalala (2)
 
+## Lyrics (Devanagari)
+
+रास विलोल नंदलाल
+राधा माधव नंदलाल [ रास विलोल ... ]
+नंद किशोर नंदलाल
+नवनीत चोर नंदलाल
+नंदलाल साई नंदलाल (2)
 ## Meaning
 
 Chant the name of the son of Nanda, Lord Krishna, who is fond of the Raasa leela (divine folk dance with Gopis). The Lord of Radha, is the one who steals the hearts of devotees.

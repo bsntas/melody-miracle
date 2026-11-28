@@ -31,6 +31,13 @@ Vidya Dayaka Guru Baba
 (Pra)Shantha Swaroopa Guru Baba
 Guruvara Guruvara Guru Baba
 
+## Lyrics (Devanagari)
+
+गुरु बाबा गुरु बाबा
+चरण नमोस्तुते गुरु बाबा
+विद्या दायक गुरु बाबा
+(प्र)शांत स्वरूप गुरु बाबा
+गुरुवर गुरुवर गुरु बाबा
 ## Meaning
 
 Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, Lord Sai Baba. He is the embodiment of truth, love and peace. He grants spiritual knowledge.

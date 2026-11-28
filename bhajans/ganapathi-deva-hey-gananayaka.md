@@ -29,6 +29,13 @@ Parvathi Nandana Hey Dukha Bhanjana
 Lambodhara Hey Mooshika Vahana (2)
 Prathama Poojana Hey Sai Gajanana
 
+## Lyrics (Devanagari)
+
+गणपति देव हे गणनायक
+प्रणव स्वरूप हे शुभ दायक
+पार्वती नंदन हे दुख भंजन
+लम्बोदर हे मूषिक वाहन (2)
+प्रथम पूजन हे साई गजानन
 ## Meaning
 
 O Lord Ganesha, the Lord of the Ganas, You are the embodiment of the Primodial Sound Om. O son of Goddess Parvathi and the one who rides on Mooshika, You bestow auspiciousness and destroy wordly afflications. Our foremost obeisance to You who is none other than Sai.

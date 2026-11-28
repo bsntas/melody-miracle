@@ -30,6 +30,14 @@ Vani Saraswathi Vijayambikey
 Vageshwari Vaagdevi Janani (2)
 Karunya Lavanya Guna Shalini
 
+## Lyrics (Devanagari)
+
+नारायणी वेद परायणि
+करुणांत रंजनी नारायणी [ नारायणी वेद ... ]
+कामाक्षी सुंदरी कात्यायनी
+वाणी सरस्वती विजयाम्बिकेय
+वागेश्वरी वाग्देवी जननी (2)
+कारुण्य लावण्य गुण शालिनी
 ## Meaning
 
 O Mother Parvathi, You are the sister of Narayana, You are the protector of all Vedas, You have other names like Kamakshi, the one with attractive eyes, Sundari, the beautiful one, Katyayani or the consort of Shiva. You are the Goddess of learning and art, Saraswathi, You are the Mother responsible for oratory skills, You are endowed with qualities of compassion and beauty.

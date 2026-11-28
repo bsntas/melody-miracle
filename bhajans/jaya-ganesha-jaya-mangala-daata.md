@@ -27,6 +27,13 @@ Mooshika Vahana Sri Gananatha
 Vighna Vinashaka Bhagya Vidhata
 Vande Saraswathi Sai Mata
 
+## Lyrics (Devanagari)
+
+जय गणेश जय मंगल दाता
+वन्दे सरस्वती साई माता [ जय गणेश ]
+मूषिक वाहन श्री गणनाथ
+विघ्न विनाशक भाग्य विधाता
+वन्दे सरस्वती साई माता
 ## Meaning
 
 Glory to Lord Ganesha who confers prosperity and welfare, the one who has a Mouse as His Vehicle, the one who is the leader of Shiva's army of Ganaas and destroys impediments. Salutations to Mother Saraswathi.

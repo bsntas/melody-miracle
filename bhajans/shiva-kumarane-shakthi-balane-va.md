@@ -32,6 +32,15 @@ Kanda Va Va Va
 Vela Va Va Va
 Sai Va Va Va
 
+## Lyrics (Tamil)
+
+சிவ குமரனே ஷக்தி பாலனே வ வ வ
+சரவண பாவ குஹா ஷண்முக வேல வ வ வ
+ஓம்கார தத்துவமே நீ வ வ வ
+பாரதிபுருஷ சாய் நாத வ வ வ
+கந்தா வ வ வ
+வேல வ வ வ
+சாய் வ வ வ
 ## Meaning
 
 Grace us with Your presence, O Lord Shanmukha, son of Shiva and Shakthi (Parvathi). You are the inner meaning of Omkara. Please come, O Lord Sai, residing in Parthi.

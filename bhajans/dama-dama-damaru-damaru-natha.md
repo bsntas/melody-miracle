@@ -31,6 +31,14 @@ Hara Hara Shankara Bholey Nath Shiva
 Shambho Shankara Vishwanath Shiva
 Shivaya Namah Shiva Sai Nath Shiva
 
+## Lyrics (Devanagari)
+
+दम दम डमरू डमरू नाथ शिव
+धिमिता धिमिता धिमि भोले नाथ शिव [ दम दम ... ]
+नटन मनोहर नटराज शिव
+हर हर शंकर भोले नाथ शिव
+शम्भो शंकर विश्वनाथ शिव
+शिवाय नमः शिव साई नाथ शिव
 ## Meaning
 
 Glory to Lord Shiva who loves the sound of the Drum "Dum Dum Dum", "Dhim Dhim Dhim"" and ""Bhum Bhum Bhum". Chant the name of Bholey Nath, the easy-to-please Lord Shiva, Lord Gowri Natha, the Lord of Goddess Parvathi, Lord Nataraja, the Lord of dance, Lord Shankara, the one who gives happiness, Lord Shambho, the bestower of good and Lord Sai who is verily Lord Shiva.

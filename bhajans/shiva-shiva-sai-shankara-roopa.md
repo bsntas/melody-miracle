@@ -28,6 +28,13 @@ Hara Hara Hara Hara Bhola Shankara
 Shirdi (Parthi) Pureeshwara Sai Shiva
 Samba Shiva Sai Shiva (2)
 
+## Lyrics (Devanagari)
+
+शिव शिव साई शंकर रूप
+शिव परमेश्वर साम्ब शिव
+हर हर हर हर भोला शंकर
+शिरडी (पर्ती) पुरीश्वर साई शिव
+साम्ब शिव साई शिव (2)
 ## Meaning
 
 Salutations to Lord Sai who is the embodiment of Lord Shankara (Shiva). He is worshipped by many as Lord Parameshwara, Samba Shiva and Bhola Shankara. The One who took the form of the Lord of Shirdi is now with us as the Lord of Parthi.

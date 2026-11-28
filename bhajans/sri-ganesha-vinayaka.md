@@ -29,6 +29,13 @@ Mangala Dayaka Vinayaka
 Bhava Bhaya Nasha Vinayaka
 Parthi Pureeshwara Vinayaka
 
+## Lyrics (Devanagari)
+
+श्री गणेश विनायक
+विघ्न विनाशक विनायक
+मंगल दायक विनायक
+भाव भय नाश विनायक
+पर्ती पुरीश्वर विनायक
 ## Meaning
 
 Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obstacles and grant auspiciousness, Oh Lord Vinayaka of Parthi.

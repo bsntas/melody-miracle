@@ -29,6 +29,12 @@ Hara Hara Hara Hara Mahadeva Shiva Shambho Mahadeva
 Haalaahala Dhara Shambho Anatha Natha Shambho
 Hari Om (Om Om) Hari Om Hari Om Namah Shivaya
 
+## Lyrics (Devanagari)
+
+शिव शम्भो शम्भो शिव शम्भो महादेव
+हर हर हर हर महादेव शिव शम्भो महादेव
+हालाहल धर शम्भो अनाथ नाथ शम्भो
+हरि ॐ (ॐ ॐ) हरि ॐ हरि ॐ नमः शिवाय
 ## Meaning
 
 We sing the glory of Lord Shiva (Shambho Mahadeva), the one who has consumed the poison to save the world and the one who is compassionate and protects the needy and downtrodden. We pray to You, O Lord Shiva and offer our salutations.

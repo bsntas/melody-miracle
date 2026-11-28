@@ -26,6 +26,12 @@ Bhaja Mana Sita Manasa Lolam [ Bhaja Mana ... ]
 Bhaja Mana Megha Shyamala Ramam
 Bhaja Mana Pavana Taraka Naamam
 
+## Lyrics (Devanagari)
+
+भज मन दशरथ बालम
+भज मन सीता मानस लोलम [ भज मन ... ]
+भज मन मेघ श्यामल रामम
+भज मन पावन तारक नामं
 ## Meaning
 
 O mind, chant the name of Lord Rama, the son of Dasharatha. Chant the Holy name which delights the mind of Sita. Chant the name of Rama whose complexion is like the dark cloud and whose name when chanted protects us.

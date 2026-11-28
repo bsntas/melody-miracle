@@ -31,6 +31,14 @@ Narayana Govinda Mukunda Maaku Prapanchamu Neevey Kadaa
 Nanda Sunanda Nanda Mukunda Brindavana Chandha
 Sri Sathya Sai Guru Natha
 
+## Lyrics (Telugu)
+
+హరి గురు నాథ ప్రభు గురు నాథ పర్తీశ నాథ
+శ్రీ సత్య సాయి గురు నాథ
+తల్లి తండ్రియు నీవే కదా దారి చూపే గురు దేవుడు కదా
+నారాయణ గోవింద ముకుంద మాకు ప్రపంచము నీవే కదా
+నంద సునంద నంద ముకుంద బృందావన చందా
+శ్రీ సత్య సాయి గురు నాథ
 ## Meaning
 
 Let us worship Sri Sathya Sai as our preceptor, the one who is both Mother and Father, the Divine Master who guides on our path of Spiritual progress. There is no other world for us except You dear Lord Sai. You are verily Lord Krishna, the dear child of Nanda. You are none other than Narayana glorified by the names Govinda and Mukunda, the pleasing child of Brindavana.

@@ -25,6 +25,11 @@ Sri Ram Jaya Ram Jaya Jaya Ram (2)
 Sri Ram Jaya Ram Jaya Sai Ram
 Sri Ram Jaya Ram Sri Ram Jaya Ram Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम जय जय राम (2)
+श्री राम जय राम जय साई राम
+श्री राम जय राम श्री राम जय राम सत्य साई राम
 ## Meaning
 
 Chant the glory of Lord Rama. Victory to Lord Sathya Sai Ram.

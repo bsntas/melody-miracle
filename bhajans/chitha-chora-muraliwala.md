@@ -33,6 +33,17 @@ Nandalala Nandalala
 Nandalala Nanda Gopala
 Nandalala Nandalala
 
+## Lyrics (Devanagari)
+
+चित्त चोर मुरलीवाला
+नंदलाल नंद गोपाल
+नंदलाल नंदलाल
+बृन्दावन श्याम गोपाल
+मथुरा व्रज गोकुल बाल
+मन मोहन मदन गोपाल
+नंदलाल नंदलाल
+नंदलाल नंद गोपाल
+नंदलाल नंदलाल
 ## Meaning
 
 Chant the many names of Lord Krishna, the stealer of hearts, the seat of consciousness, the enchanting Flutist, the dark-blue complexioned Lord Gopala moving about in Brindavan.

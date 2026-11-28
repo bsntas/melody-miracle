@@ -29,6 +29,14 @@ Parabrahma Paramananda
 Guru Nanak Guru Govinda
 Atma Swaroopa Sai Guru Deva
 
+## Lyrics (Devanagari)
+
+जय देव जय देव जय गुरु देव
+जय साई देव
+सत्चिदानंद साई गुरु देव
+परब्रह्म परमानंद
+गुरु नानक गुरु गोविंद
+आत्मा स्वरूप साई गुरु देव
 ## Meaning
 
 Victory to the Sacred Preceptor Sai, who is verily of Truth, Awareness and Bliss. Sing the praises of Guru Nanak and Guru Govinda. Glory to Lord Sai, the embodiment of the Supreme Self.

@@ -30,6 +30,13 @@ Mangala Kaarini Karunya Roopini
 Narayani Devi Narayani
 Mahishasura Mardhini Ambe Bhavani
 
+## Lyrics (Devanagari)
+
+देवी भवानी जगत जननी
+मंद हासिनि आनंद दायिनी [ देवी भवानी ... ]
+मंगल कारिणी कारुण्य रूपिणी
+नारायणी देवी नारायणी
+महिषासुर मर्दिनी अम्बे भवानी
 ## Meaning
 
 Glory to Goddess Bhavani, the Mother of Universe and the destroyer of cycle of birth and death. She has a bewitching smile and she confers bliss. She confers auspiciousness and is the embodiment of mercy. Worship Goddess Narayani. She is the annihilator of the demon Mahisha. She is worshipped as Goddess Amba.

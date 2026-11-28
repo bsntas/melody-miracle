@@ -31,6 +31,13 @@ Kailasa Vasa Mahadeva
 Jagadeeshwara Hara Mahadeva
 Tribhuvana Pala Baba Sai Deva
 
+## Lyrics (Devanagari)
+
+शिव महेश्वर शिव महेश्वर शिव महेश्वर साई राम
+शिव महेश्वर शिव शंकर शिव महादेव साई राम
+कैलास वास महादेव
+जगदीश्वर हर महादेव
+त्रिभुवन पाल बाबा साई देव
 ## Meaning
 
 Salutations to Lord Shiva, also known as Maheshwara, who resides in the holy mountains of Kailasa. We sing Your glory, O Lord Sai, You are the Lord and protector of all creatures in the three worlds. (According to Hindu mythology there are three worlds, Sky, Earth and Sub-terrain.)

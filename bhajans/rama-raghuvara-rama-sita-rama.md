@@ -29,6 +29,12 @@ Sri Rama Rama Ram Sai Rama Rama Ram [ Rama Raghuvara ... ]
 Hey Patitha Pavana Ram Hey Shyamala Komala Ram
 Hey Vaidehi Priya Ram Sai Ram Rama Jaya Ram [ Sri Rama ... ]
 
+## Lyrics (Devanagari)
+
+राम रघुवर राम सीता राम राम राम
+श्री राम राम राम साई राम राम राम [ राम रघुवर ... ]
+हे पतित पावन राम हे श्यामल कोमल राम
+हे वैदेही प्रिय राम साई राम राम जय राम [ श्री राम ... ]
 ## Meaning
 
 Chant the name of Lord Rama of Raghu dynasty whose consort is Mother Sita; He is the handsome and tender Lord who liberates the penitent. He is the beloved of Vaidehi (Sita), victory to Lord Ram.

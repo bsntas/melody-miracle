@@ -29,6 +29,12 @@ Sambhavi Shankari Durga Bhavani [ Sadashiva Ranjani ... ]
 Akhilandeshwari Raja Rajeshwari
 Mata Maheshwari Narayani
 
+## Lyrics (Devanagari)
+
+सदाशिव रंजनी साई जननी
+शाम्भवी शंकरी दुर्गा भवानी [ सदाशिव रंजनी ... ]
+अखिलन्देश्वरि राज राजेश्वरी
+माता माहेश्वरी नारायणी
 ## Meaning
 
 Sing the glory of Mother Durga, the eternal joy of Lord Shiva, the giver of life, the Mother of all worlds, the queen of queens. She is Mother Parvathi, the sister of Lord Vishnu. She is none other than Mother Sai.

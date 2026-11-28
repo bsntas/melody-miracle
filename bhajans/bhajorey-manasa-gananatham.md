@@ -27,6 +27,12 @@ Vighna Vinashaka Vinayakam [ Bhajorey Manasa ... ]
 Buddhi Pradayaka Gajananam
 Bhava Bhaya Nashaka Vinayakam
 
+## Lyrics (Devanagari)
+
+भजो रे मानस गणनाथम्
+विघ्न विनाशक विनायकम् [ भजो रे मानस ... ]
+बुद्धि प्रदायक गजाननं
+भाव भय नाशक विनायकम्
 ## Meaning
 
 O mind! adore Ganapathi (elephant headed god) who is leaderless, who bestows intellect, destroys the fear of worldly miseries.

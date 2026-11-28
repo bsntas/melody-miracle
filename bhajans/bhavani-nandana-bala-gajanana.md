@@ -27,6 +27,11 @@ Bhavani Nandana Bala Gajanana
 Pranava Swaroopa Paahi
 Hey Parthi Pureeshwara Sai
 
+## Lyrics (Devanagari)
+
+भवानी नंदन बाल गजानन
+प्रणव स्वरूप पाहि
+हे पर्ती पुरीश्वर साई
 ## Meaning
 
 O young Lord Ganesh, the elephant-headed son of Mother Bhavani (Parvathi), please protect us, O Lord, the embodiment of the primordial sound Om (Pranava). You are verily Lord Sai of Parthi.

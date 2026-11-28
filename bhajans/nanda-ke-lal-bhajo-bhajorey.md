@@ -30,6 +30,13 @@ Giridhari Lal Bhajo (Sai)
 Nanda Kishora Navaneetha Chora
 Parthi Vihara Sai Gopala [ Giridhari Lal ... ]
 
+## Lyrics (Devanagari)
+
+नंद के लाल भजो भजो रे गोपी गोपाल भजो
+मुरली मोहन श्याम भजो रे
+गिरिधारी लाल भजो (साई)
+नंद किशोर नवनीत चोर
+पर्ती विहार साई गोपाल [ गिरिधारी लाल ... ]
 ## Meaning
 
 Sing the glory of Lord Krishna, the darling of Nanda and the Lord of the cowherd. Sing of the dark-hued one with the enchanting flute. Sing of Nanda's child who lifted the Govardhana mountain and the stealer of butter (hearts of devotees). Sing of the one who dwells in Parthi, Lord Sai who is verily Lord Krishna.

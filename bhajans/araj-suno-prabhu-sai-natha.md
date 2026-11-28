@@ -28,6 +28,14 @@ Charana Sharana Do Swami
 Hrudaya Nivasi Sai Baba Sai
 Pran Sakha Tum Swami
 
+## Lyrics (Devanagari)
+
+अरज सुनो प्रभु साई नाथ
+दर्शन दो अब स्वामी
+द्वार खड़ हूँ आओ साई
+चरण शरण दो स्वामी
+हृदय निवासी साई बाबा साई
+प्राण सखा तुम स्वामी
 ## Meaning
 
 Oh Lord Sai Natha, please listen to my appeal and appear before me now. I am standing at Your door step, bestow me the protection of Your feet, Oh the indweller Sai, You are my best friend.

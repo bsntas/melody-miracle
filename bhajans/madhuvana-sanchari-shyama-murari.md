@@ -29,6 +29,12 @@ Sri Madhusudhana Muralidhari [ Madhuvana Sanchari ... ]
 Madhava Mohana Mayura Mukutadhara
 Mathura Natha Prabhu (Sai) Giridhari
 
+## Lyrics (Devanagari)
+
+मधुवन संचारी श्याम मुरारी
+श्री मधुसूदन मुरलीधारी [ मधुवन संचारी ... ]
+माधव मोहन मयूर मुकुटधर
+मथुरा नाथ प्रभु (साई) गिरिधारी
 ## Meaning
 
 Glory to You, Lord Krishna. You are the slayer of demon Mura and the one who moved about in the forest of demon Madhu to slay him. You have worn the feather of the Peacock on Your head and is the Lord of Mathura who lifted the Govardhana mountain.

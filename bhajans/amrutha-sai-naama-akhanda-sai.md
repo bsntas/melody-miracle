@@ -28,6 +28,12 @@ Aganita Guna Dhama Anantha Sai Prema
 Sathya Sai Rama Sarva Samana Prema
 Jaya Jaya Ram Jaya Raghu Ram Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+अमृत साई नाम अखण्ड साई प्रेम
+अगनित गुण धाम अनंत साई प्रेम
+सत्य साई राम सर्व सामन प्रेम
+जय जय राम जय रघु राम सत्य साई राम
 ## Meaning
 
 The name of Sri Sathya Sai is verily an infinite stream of love in the form of nectar. His glories are endless. His Love is universal. Praise be to Lord Sai Rama.

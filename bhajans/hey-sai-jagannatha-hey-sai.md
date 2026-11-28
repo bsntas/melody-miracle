@@ -30,6 +30,12 @@ Deena Bandhu Sai Natha Karuna Sindhu Jagannatha
 Hey Sai Jagannatha Hey Sai Jagannatha
 Hey Shirdi Jagannatha Hey Parthi Jagannatha Hey Sai Jagannatha
 
+## Lyrics (Devanagari)
+
+हे साई जगन्नाथ हे साई जगन्नाथ हे साई जगन्नाथ
+दीन बंधू साई नाथ करुणा सिंधु जगन्नाथ
+हे साई जगन्नाथ हे साई जगन्नाथ
+हे शिरडी जगन्नाथ हे पर्ती जगन्नाथ हे साई जगन्नाथ
 ## Meaning
 
 Repeat the sacred name of Sai, the Lord of the Universe, the refuge of the forlorn, the ocean of compassion and the one who dwells at Shirdi and Parthi.

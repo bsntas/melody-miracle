@@ -29,6 +29,14 @@ Chamara Karna Vilambita Sutra
 Vamana Roopa Maheshwara Putra
 Parthi Gajanana Paada Namostuthey
 
+## Lyrics (Devanagari)
+
+हे शिव नंदन नंदन
+हे शिव नंदन साई गजानन [ हे शिव ... ]
+मूषिक वाहन मोदक हस्त
+चामर कर्ण विलम्बित सूत्र
+वामन रूप महेश्वर पुत्र
+पर्ती गजानन पाद नमोस्तुते
 ## Meaning
 
 I bow down to the feet of the elephant-faced Lord Ganesha, the son of Shiva. He has a short stature and big ears with the sacred thread hanging on His body and has the mouse Mooshika as His vehicle.

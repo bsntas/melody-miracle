@@ -28,6 +28,12 @@ Gopi Jana Priya Giridhara
 Brindavana Sanchara Jagadodhara
 Yashoda Bala Nanda Kumara
 
+## Lyrics (Devanagari)
+
+मुरलीधर मुरहर नटवर
+गोपी जन प्रिय गिरिधर
+बृन्दावन संचार जगदोद्धार
+यशोदा बाल नंद कुमार
 ## Meaning
 
 Salutations to you Lord Krishna, son of Nanda and Yashoda, holding flute in hand, you are the supreme dancer whom the Gopis adore, you stroll in Brindavan and up lift the humanity from miseries.

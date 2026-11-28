@@ -19,6 +19,12 @@ Hara Bham Bham Hara Bham Bham Hey Digambara [ Hey Gowri ... ]
 Dam Dama Dam Dam Dama Dam Damaru Dhara
 Bhola Bhandari Parameshwara [ Hara Bham ... ]
 
+## Lyrics (Devanagari)
+
+हे गौरी नाथ शिव शंकर
+हर भं भं हर भं भं हे दिगम्बर [ हे गौरी ... ]
+डम दम डम डम दम डम डमरू धर
+भोला भंडारी परमेश्वर [ हर भं ... ]
 ## Meaning
 
 Worship the auspicious and all-pervading Lord Shiva, the beloved of Parvathi. He is full of grace, dancing to the rhythms of the drum (the sound of Creation).

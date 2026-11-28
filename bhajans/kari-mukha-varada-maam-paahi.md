@@ -27,6 +27,13 @@ Gajanana Maam Paahi
 Gananatha Maam Paahi
 Lambodhara Maam Paahi (Jaya)
 
+## Lyrics (Devanagari)
+
+करि मुख वरद माम् पाहि
+गजमुख नाथ माम् पाहि
+गजानन माम् पाहि
+गणनाथ माम् पाहि
+लम्बोदर माम् पाहि (जय)
 ## Meaning
 
 O elephant-faced Lord Ganesha, the bestower of boons who has many names - Gajamukha, Gananatha (God of Demigods) and Lambodhara. please protect me.

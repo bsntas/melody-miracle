@@ -29,6 +29,13 @@ Darshan Deejo Deena Dayala
 Prabhu Paramatma Tribhuvana Pala
 Sai Narayana Natavara Lala
 
+## Lyrics (Devanagari)
+
+जागो जागो गिरिधारी गोपाल
+जागो जागो हे गोकुल बाल
+दर्शन दीजो दीन दयाल
+प्रभु परमात्मा त्रिभुवन पाल
+साई नारायण नटवर लाला
 ## Meaning
 
 O Lord Gopala (Krishna), grant us with the vision of Your Form. O Lord, awaken us from the slumber of Ignorance. You are the one who held the Govardhana mountain high, the one who is the Lord of the three worlds, the one who is an absolute pretender who moved about in Gokula and the one who is the refuge of the hapless.

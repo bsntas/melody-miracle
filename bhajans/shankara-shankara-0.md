@@ -31,6 +31,17 @@ Chandrabimba Mukha
 Chandrashekara Harey
 Jai Jai Shankara Hara Hara Shankara (6)
 
+## Lyrics (Devanagari)
+
+शंकर शंकर
+शंकरी मनोहर
+पार्वती नायक
+पाहि गंगाधर
+पंकज लोचन
+पन्नग भूषण
+चन्द्रबिम्बे मुख
+चंद्रशेखर हरे
+जय जय शंकर हर हर शंकर (6)
 ## Meaning
 
 Glory to Lord Shankara, the consort of Mother Shankari (Parvathi) and the One who holds the Ganges in His Locks, who is as beautiful as the Moon and has Lotus eyes, who adorns serpents as ornaments and who holds the crescent Moon, We pray and offer our salutations to Thee.

@@ -33,6 +33,16 @@ Sathya Sai Hanuman Sharanam
 Ram Ram Jaya Jaya Ram Ram Jaya Jaya Ram Ram Jaya Jaya Ram (2)
 Sai Ram Ram Jaya Jaya Ram (2)
 
+## Lyrics (Devanagari)
+
+जय आंजनेय जय राम दूत शरणम प्रभो शरणम
+वानर वीर वायु कुमार
+रणधीर शरणम
+राम प्रिये शरणम (साई)
+सत्य साई हनुमान शरणम
+
+राम राम जय जय राम राम जय जय राम राम जय जय राम (2)
+साई राम राम जय जय राम (2)
 ## Meaning
 
 Victory to Anjaneya, the messenger of Lord Rama and the courageous son of the Wind God. Salutations to the valorous one who is the favorite of Lord Rama. Salutations to Lord Rama and Lord Sathya Sai who is verily Lord Rama.

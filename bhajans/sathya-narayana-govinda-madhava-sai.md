@@ -28,6 +28,11 @@ Sathya Narayana Govinda Madhava Sai Narayana Govinda Keshava (3)
 Harey Rama Harey Rama Harey Rama Harey Harey
 Harey Krishna Harey Krishna Harey Krishna Harey Harey
 
+## Lyrics (Devanagari)
+
+सत्य नारायण गोविंद माधव साई नारायण गोविंद केशव (3)
+हरे राम हरे राम हरे राम हरे हरे
+हरे कृष्ण हरे कृष्ण हरे कृष्ण हरे हरे
 ## Meaning
 
 Salutations to Lord Sathya Narayana, also known as Govinda, Madhava, Narayana, Keshava, Rama and Krishna.

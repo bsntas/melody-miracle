@@ -27,6 +27,11 @@ Shirdi Sai Dwarakamayi Jai Jai Ho Sathya Sai Ram
 Sai Ram Sai Ram
 Jai Jai Ho Sathya (Parthi Pureeshwara) Sai Ram
 
+## Lyrics (Devanagari)
+
+शिरडी साई द्वारकामाई जय जय हो सत्य साई राम
+साई राम साई राम
+जय जय हो सत्य (पर्ती पुरीश्वर) साई राम
 ## Meaning
 
 Glory and salutations to Lord Sai of Shirdi and Lord Sathya Sai of Puttaparthi.

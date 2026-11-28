@@ -30,6 +30,12 @@ Gopala Gopala Hey Murali Gopala
 Govardhanodhara Gopala Bala
 Gopi Manohara Radhey Gopala
 
+## Lyrics (Devanagari)
+
+बड़ा चित्त चोर बृन्दावन संचार
+गोपाल गोपाल हे मुरली गोपाल
+गोवर्धनोद्धार गोपाल बाल
+गोपी मनोहर राधे गोपाल
 ## Meaning
 
 Chant the name of Lord Gopala (Krishna), who played in Brindavan, who lifted the Govardhana mountain and who captivated the hearts of Radha and the Gopis.

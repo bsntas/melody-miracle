@@ -31,6 +31,14 @@ Prabhu Yesu Tum Ho Mahavir Tum Ho
 Buddha Deva Tum Ho Merey Pran ( Sai ) Nath Tum Ho
 Sai Ram Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+भुवन बांधव साई भगवान
+माता पिता बंधू सखा तुम हो भगवान
+ईश्वर भी तुम हो अल्लाह नानक तुम हो
+प्रभु येसु तुम हो महावीर तुम हो
+बुद्ध देव तुम हो मेरे प्राण ( साई ) नाथ तुम हो
+साई राम साई राम (2)
 ## Meaning
 
 Chant the name of Lord Sai, the Lord of this Universe. O Sai, You are my mother, father, relative and friend. You are verily Lord Shiva, Guru Nanak, Jesus Christ, Mahavir and Buddha. You are my very life force.

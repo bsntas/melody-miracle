@@ -29,6 +29,13 @@ Allah Tum Ho Yesu Tum Ho
 Buddha Zohrashtra Mahavir Tum Ho
 Sab Ka Malik Ek Hai Bhagawan [ Narayana Sai ]
 
+## Lyrics (Devanagari)
+
+माता पिता गुरु बंधू सखा हरि
+नारायण साई नारायण (2)
+अल्लाह तुम हो येसु तुम हो
+बुद्ध ज़ोहराष्ट्र महावीर तुम हो
+सब का मालिक एक है भगवान [ नारायण साई ]
 ## Meaning
 
 Oh Lord Sai Narayana you are the Mother, Father, Guru, Kith and Kin. You are none other than Allah, Jesus, Buddha, Zohrashtra, Mahavir and the Lord of the entire humanity.

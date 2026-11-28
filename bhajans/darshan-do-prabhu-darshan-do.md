@@ -21,6 +21,17 @@ Dhyan Mey Aao Sai Bhagawan
 Sai Bhagawan Sai Bhagawan
 Parthipuri Ke Sai Bhagawan [ Darshan Do Mujhey ... ]
 
+## Lyrics (Devanagari)
+
+दर्शन दो प्रभु दर्शन दो
+दर्शन दो मुझे साई भगवान
+विनती करूँ में बार बार [ दर्शन दो प्रभु ... ]
+ह्रदय मे आओ साई भगवान
+भजन मे आओ साई भगवान
+नयन मे आओ साई भगवान
+ध्यान मे आओ साई भगवान
+साई भगवान साई भगवान
+पर्तीपुरी के साई भगवान [ दर्शन दो मुझे ... ]
 ## Meaning
 
 O Lord Sai, the resident of Parthi, grant us Your divine vision. Please come in our hearts, in our prayers, and in our meditation.

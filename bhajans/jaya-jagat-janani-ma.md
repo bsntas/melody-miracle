@@ -28,6 +28,12 @@ Jaya Ma Jaya Ma Jaya Ma
 Sai Shiva Shankari Sai Parameshwari
 Ambe Bhavani Ma (Jagad)
 
+## Lyrics (Devanagari)
+
+जय जगत जननी माँ
+जय माँ जय माँ जय माँ
+साई शिव शंकरी साई परमेश्वरी
+अम्बे भवानी माँ (जगद)
 ## Meaning
 
 Victory to Mother Sai, the One who confers all that is Auspicious, Supreme, the one who is also known as Amba Bhavani.

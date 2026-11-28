@@ -27,6 +27,13 @@ Haath Na Chodo Anatha Natha
 Saath Na Chodo Sai Prabho (Merey)
 Terey Charan Mey Lelo Sai Prabho
 
+## Lyrics (Devanagari)
+
+बाबा दिल मे बसे रहो
+जनम जनम मे साथ रहो
+हाथ न छोड़ो अनाथ नाथ
+साथ न छोड़ो साई प्रभो (मेरे)
+तेरे चरण मे लेलो साई प्रभो
 ## Meaning
 
 Baba, please install thee in our hearts, be with us for all births. Oh supreme Lord Sai! Do not leave our hands and deprive us from your grace and always place us at your lotus feet.

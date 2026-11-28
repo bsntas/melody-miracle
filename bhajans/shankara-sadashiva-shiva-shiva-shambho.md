@@ -30,6 +30,16 @@ Om Namah Shivaya Hara Hara Shambho
 
 Om Namah Shivaya (4)
 
+## Lyrics (Devanagari)
+
+शंकर सदाशिव शिव शिव शम्भो
+चंद्रशेखर हर हर हर शम्भो [ शंकर सदाशिव ... ]
+भस्म भूषितांग साई शिव शिव शम्भो
+बाल शशि विभूषण हर हर शम्भो
+ओमकार रूप साई शिव शिव शम्भो
+ॐ नमः शिवाय हर हर शम्भो
+
+ॐ नमः शिवाय (4)
 ## Meaning
 
 Chant the name of Lord Shiva, who is adorned with sacred ash and has crescent of moon on His head, who is the Primordial "Om" personified.

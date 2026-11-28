@@ -29,6 +29,12 @@ Mahadeva Shiva Gowri Nandana Jaya Jaya Jaya Gananatha
 Mooshika Vahana Mukthi Pradayaka Jaya Jaya Jaya Gananatha
 Mahadeva Shiva Gowri Nandana Jaya Jaya Jaya Gananatha
 
+## Lyrics (Devanagari)
+
+मंगल दायक मतंग मुख जय जय जय गणनाथ
+महादेव शिव गौरी नंदन जय जय जय गणनाथ
+मूषिक वाहन मुक्ति प्रदायक जय जय जय गणनाथ
+महादेव शिव गौरी नंदन जय जय जय गणनाथ
 ## Meaning
 
 Victory to Lord Ganesha who bestows auspiciousness, who is the beloved son of Lord Shiva and Mother Gowri. Victory to the Lord of Ganaas (Shiva's army), provider of liberation who rides on the mouse (represents the temperamental mind).

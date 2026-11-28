@@ -30,6 +30,13 @@ Prabhu Dhama Parama Dhama
 Japorey Japo Mana Sai Naama
 Jaya Jaya Jaya Hey Sai Rama
 
+## Lyrics (Devanagari)
+
+प्रभु लीला प्रभु महिमा
+काली अवतार साई नारायण
+प्रभु धाम परम धाम
+जपो रे जपो मन साई नाम
+जय जय जय हे साई राम
 ## Meaning
 
 Lord Sai Narayana, the incarnation of Kali age is the compassionate Lord who works His miracles as part of the divine play. Lord Sai's abode is Supremely sacred. O Mind, chant the name of Lord Sai. Victory to Thee, O Lord Sai Rama.

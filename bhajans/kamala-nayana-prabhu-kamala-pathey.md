@@ -29,6 +29,12 @@ Kamalasana Prabhu Kamala Kantha [ Kamala Nayana ... ]
 Kamalanabha Prabhu Kamala Ramana
 Kamaleshwara Prabhu Kamala Natha
 
+## Lyrics (Devanagari)
+
+कमल नयन प्रभु कमल पते
+कमलासन प्रभु कमल कंठ [ कमल नयन ... ]
+कमलनाभ प्रभु कमल रमन
+कमलेश्वर प्रभु कमल नाथ
 ## Meaning
 
 Our salutations to the lotus-eyed Lord who is the consort of Kamala (Goddess Lakshmi). The Lord who is the enchanter of Kamala, seated on the lotus from whose navel arises the lotus of creation, is Lord Narayana, the Lord of Kamala (Goddess Kamala).

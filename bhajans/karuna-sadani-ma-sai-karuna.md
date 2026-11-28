@@ -29,6 +29,13 @@ Kamala Manohari Ma Sai Kalyana Dayini Ma
 Kalusha Vidhurini Ma Sai Kali Avatarini Ma
 Kali Avatarini Ma
 
+## Lyrics (Devanagari)
+
+करुणा सदनी माँ साई करुणा सागरी माँ
+कंचन अभरनि माँ साई कारुण्य रूपिणी माँ
+कमल मनोहारी माँ साई कल्याण दायिनी माँ
+कलुष वीधूरिनि माँ साई काली अवतारिणी माँ
+काली अवतारिणी माँ
 ## Meaning
 
 Mother Sai is another name for absolute Compassion, is an enchanting Goddess of Wealth bedecked with Gold jewels. She confers benevolence, removes impurity and is an Incarnation of the present Kali age.

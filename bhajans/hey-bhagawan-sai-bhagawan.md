@@ -31,6 +31,15 @@ Deena Janon Ke Pran
 Patitha Pavana Paapa Nivarana
 Sai Nath Bhagawan [ Daya Karo ... ]
 
+## Lyrics (Devanagari)
+
+हे भगवान साई भगवान
+दया करो भगवान
+कृपा करो भगवान
+जनन मरण भय शोक निवारण
+दीन जनों के प्राण
+पतित पावन पाप निवारण
+साई नाथ भगवान [ दया करो ... ]
 ## Meaning
 
 Salutations to You O Lord Sai, the Lord of Puttaparthi, please have compassion on us and deliver us from the fear of life and death. O Lord Supreme, the compassionate one who has come as a savior of the less privileged and deprived, deliver us from our sins.

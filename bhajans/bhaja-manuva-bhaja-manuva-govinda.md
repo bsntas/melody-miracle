@@ -29,6 +29,15 @@ Krishnaya Narayana
 Sri Sai Narayana
 Sai Govinda (Gopala) Narayana
 
+## Lyrics (Devanagari)
+
+भज मनुवा भज मनुवा गोविंद नारायण
+गोविंद नारायण गोपाल नारायण
+साई गोविंद (गोपाल) नारायण
+रामय नारायण
+कृष्णाय नारायण
+श्री साई नारायण
+साई गोविंद (गोपाल) नारायण
 ## Meaning
 
 Oh mind! Chant the divine name of Gopala, Sai Govinda, Rama & Krishna - forms of Narayana.

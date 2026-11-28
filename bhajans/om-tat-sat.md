@@ -39,6 +39,22 @@ Chidananda Hari Tu
 Advitiya Tu Akala Nirbhaya
 Atma Linga Shiva Tu (Sai) (3)
 
+## Lyrics (Devanagari)
+
+ॐ तत् सत् श्री नारायण तू
+पुरुषोतम गुरु तू
+सिद्ध बुद्ध तू, स्कन्द विनायक
+सवित पावक तू, सवित पावक तू
+
+ब्रह्म मज़्द तू, यहव शक्ति तू
+येशु पिता प्रभु तू
+रुद्र विष्णु तू, राम कृष्ण तू
+रहीम ताओ तू, रहीम ताओ तू
+
+वासुदेव गो विश्व रूप तू
+चिदानंद हरि तू
+अद्वितीय तू अकेल निर्भय
+आत्मा लिंग शिव तू (साई) (3)
 ## Meaning
 
 Om, Thou art that, You are Narayana, God in the form of man; 

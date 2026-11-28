@@ -28,6 +28,11 @@ Govinda Gopala Bolo Radhey Shyam
 Bolo Radhey Shyam Bolo Sai Ghana Shyam [ Govinda Gopala ... ]
 Govinda Gopala Bolo Radhey Shyam (2) [ Bolo Radhey ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल बोलो राधे श्याम
+बोलो राधे श्याम बोलो साई घन श्याम [ गोविंद गोपाल ... ]
+गोविंद गोपाल बोलो राधे श्याम (2) [ बोलो राधे ... ]
 ## Meaning
 
 Chant the glorious names of Lord Krishna - Govinda, Ghana Shyam and Lord Sai who is verily Lord Krishna.

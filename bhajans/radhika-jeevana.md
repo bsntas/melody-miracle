@@ -32,6 +32,15 @@ Nanda Nandana Hey Gopika Ranjana
 Murali Mohana
 Sri Madhusudhana (Krishna Krishna)
 
+## Lyrics (Devanagari)
+
+राधिका जीवन
+कृष्ण जनार्धन
+राधे गोविंद राधे गोपाल
+देवकी नंदन [ राधिका ... ]
+नंद नंदन हे गोपिका रंजन
+मुरली मोहन
+श्री मधुसूदन (कृष्ण कृष्ण)
 ## Meaning
 
 Sing the praises of Lord Krishna, the very soul of His devotee Radha. Lord Krishna is the one adored by all, the darling son of Devaki and fostered by Nanda. He is the enchanter of the Gopikas. He has a beautiful form playing the flute. He is the slayer of the demon Madhu.

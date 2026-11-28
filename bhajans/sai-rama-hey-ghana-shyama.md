@@ -28,6 +28,13 @@ Parthi Pureeshwara Pavana Naama
 Pavana Naama Pavana Naama [ Parthi Pureeshwara ... ]
 Sharanam Sharanam Hey Sai Rama
 
+## Lyrics (Devanagari)
+
+साई राम हे घन श्याम
+दशरथ नंदन श्री रघु राम [ साई राम ... ]
+पर्ती पुरीश्वर पावन नाम
+पावन नाम पावन नाम [ पर्ती पुरीश्वर ... ]
+शरणम शरणम हे साई राम
 ## Meaning
 
 Salutations to You O Lord Rama, the son of King Dasharatha and the scion of the Raghu dynasty. Glory to You O Lord Sai, the Lord of Parthi whose name is the most sacred one. We surrender ourselves to You O Sai Rama.

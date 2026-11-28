@@ -30,6 +30,13 @@ Radha Ramana Sai Ranga [ Kamala Nayana ... ]
 Parama Pitha Hamey Sahara Do Prabhu
 Kar Chintana (Vandana) Sai Ranga
 
+## Lyrics (Devanagari)
+
+कमल नयन साई रंग
+सब सुख दाता साई भाग्य विधाता साई
+राधा रमन साई रंग [ कमल नयन ... ]
+परम पिता हमे सहारा दो प्रभु
+कर चिंतन (वंदन) साई रंग
 ## Meaning
 
 O Lord Sai with lotus-petal shaped eyes, You are the bestower of happiness and auspiciousness for all. You are verily Lord Krishna, the beloved of Radha. O Supreme Father, You are our only support. O Lord, may we incessantly contemplate on You and offer obeisance to You.

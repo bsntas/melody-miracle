@@ -30,6 +30,13 @@ Om Namah Shivaya Shivaya Namah Om
 Hari Om Hari Om Sai Om Sai Om
 Hari Om Hari Om [ Hari Om Hari ... ]
 
+## Lyrics (Devanagari)
+
+शम्भो नाचे महाराज
+डमरू बाजे नाचे नटराज [ शम्भो नाचे ... ]
+ॐ नमः शिवाय शिवाय नमः ॐ
+हरि ॐ हरि ॐ साई ॐ साई ॐ
+हरि ॐ हरि ॐ [ हरि ॐ हरि ... ]
 ## Meaning
 
 Sing the glory of Lord Shiva (Shambho) who is worshipped in the form of the cosmic dancer Nataraja, the eternal one who dances to the beat of the Damaru (miniature drum). Chant Hari Om and Sai Om.

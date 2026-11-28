@@ -29,6 +29,13 @@ Parama Esha Jagadeesha Namo
 Shiva Shakthi Partheesha Namo
 Bholey Baba Sayeesha Namo
 
+## Lyrics (Devanagari)
+
+नंदी वाहन नटराज नमो
+फाल लोचन शिव राज नमो [ नंदी वाहन ... ]
+परम ईश जगदीश नमो
+शिव शक्ति पार्थीश नमो
+भोले बाबा साईश नमो
 ## Meaning
 
 Recite the name of Lord Shiva who rides on the celestial Bull Nandi, has the third eye on His forehead, who is the consort of Goddess Shakthi (Parvathi). Lord Sai of Parthi is the very embodiment of Shiva and Shakthi.

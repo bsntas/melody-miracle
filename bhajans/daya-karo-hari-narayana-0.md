@@ -29,6 +29,12 @@ Krupa Karo Hey Mana Mohana [ Daya Karo ... ]
 Deena Dayala Dashavathara (2)
 Darshan Do Hey Sai Gopala
 
+## Lyrics (Devanagari)
+
+दया करो हरि नारायण
+कृपा करो हे मन मोहन [ दया करो ... ]
+दीन दयाल दशावतार (2)
+दर्शन दो हे साई गोपाल
 ## Meaning
 
 O Lord Hari Narayana, bestow on us Your mercy, You are the Lord of the destitute and the helpless who incarnated ten times for the sake of Your devotees. O Lord Gopala (Krishna), grant us Your Darshan.

@@ -31,6 +31,14 @@ Paapa Vinashana Bhaktha Samrakshana
 Omkaara Pranava Sri Roopa
 Parvathi Nandana Jaya Jagavandana
 
+## Lyrics (Devanagari)
+
+जय गणेश जय गणेश जय गणेश देव
+श्री गणेश श्री गणेश श्री गणेश देव [ जय गणेश … ]
+भक्तोद्धारण भक्त जन पोषण
+पाप विनाशन भक्त संरक्षण
+ओमकार प्रणव श्री रूप
+पार्वती नंदन जय जगवन्दन
 ## Meaning
 
 Victory to Lord Ganesha, the lord of Ganas who is ever auspicious, always engaged in uplifting, nourishing, redeeming and protecting devotees. He is the source of the primordial sound, Pranava. He is the darling son of Mother Parvathi and is worshipped by the whole world.

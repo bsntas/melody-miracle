@@ -27,6 +27,11 @@ Sri Rama Daasa Rama Dootha Jai Bolo Hanuman Ki
 Rama Bhaktha Rama Priyakara
 Jai Bolo Hanuman Ki
 
+## Lyrics (Devanagari)
+
+श्री राम दास राम दूत जय बोलो हनुमान की
+राम भक्त राम प्रियकर
+जय बोलो हनुमान की
 ## Meaning
 
 Glory be to Lord Hanuman, the messenger, devotee, servant of Lord Rama.

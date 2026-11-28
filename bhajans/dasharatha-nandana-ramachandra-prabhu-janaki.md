@@ -29,6 +29,13 @@ Patitha Pavana Sita Ram
 Raghupathi Raghava Raja Ram
 Patitha Pavana Sita Ram
 
+## Lyrics (Devanagari)
+
+दशरथ नंदन रामचंद्र प्रभु जानकी जीवन जय जय राम
+रघुकुल भूषण दीन जनावन
+पतित पावन सीता राम
+रघुपति राघव राज राम
+पतित पावन सीता राम
 ## Meaning
 
 Oh Rama, You are the darling son of King Dasharatha, You are life to Janaki, Janaka's daughter (Goddess Sita), You are the crown jewel of the Raghu Clan and the saviour of the destitute. Oh Lord of Sita, You are the uplifter of the fallen (destitute) and the Lord of the Raghu clan.

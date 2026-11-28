@@ -104,6 +104,10 @@ def parse_bhajan(filepath):
     m = re.search(r'## Lyrics\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---\r?\n|\Z)', content, re.DOTALL)
     lyrics = m.group(1).strip() if m else None
 
+    # Native-script lyrics, e.g. "## Lyrics (Devanagari)" (scripts/transliterate-lyrics.py)
+    m = re.search(r'## Lyrics \(([^)]+)\)\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---\r?\n|\Z)', content, re.DOTALL)
+    lyrics_script, lyrics_native = (m.group(1), m.group(2).strip()) if m else (None, None)
+
     # Meaning section
     m = re.search(r'## Meaning\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---\r?\n|\Z)', content, re.DOTALL)
     meaning = m.group(1).strip() if m else None
@@ -120,6 +124,8 @@ def parse_bhajan(filepath):
         'gents_pitch': clean_pitch(get_field('Gents Pitch')),
         'ladies_pitch': clean_pitch(get_field('Ladies Pitch')),
         'lyrics': lyrics,
+        'lyrics_native': lyrics_native,
+        'lyrics_script': lyrics_script,
         'meaning': meaning,
         'audio_url': audio_url,
         'audio_tracks': audio_tracks,

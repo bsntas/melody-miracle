@@ -29,6 +29,13 @@ Meera Ke Nath Prabhu Madana Mohana
 Bansidhara Dharanidhara Gopi Ranjana
 Shirdeesha Partheesha Gopalana Sai Gopalana
 
+## Lyrics (Devanagari)
+
+नंद नंदन हे भक्त चंदन
+गिरिधारी गोविंद राधिका जीवन [ नंद नंदन ... ]
+मीरा के नाथ प्रभु मदन मोहन
+बंसीधर धरणीधर गोपी रंजन
+शिरडीश पार्थीश गोपालन साई गोपालन
 ## Meaning
 
 Chant the many names of the son of Nanda, Lord Krishna - Govinda, Gopala, and Giridhari. He is the very life of Radha and the Lord of Meera. He delights His devotees and Gopis with His flute playing. He is none other than Lord Sai, Lord of Shirdi and Parthi.
