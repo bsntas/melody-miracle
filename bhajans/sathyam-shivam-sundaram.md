@@ -34,7 +34,7 @@ Bhava Bhaya Haari Bhakthoddhari Raksha Karo Shiva Om
 सत्यम शिवम् सुंदरम सत्यम शिवम् सुंदरम
 हे परमेश पाप विनाश सत्यम शिवम् सुंदरम
 त्रिनेत्र धारी जय शिव ॐ त्रिशूल धारी जय शिव ॐ
-भाव भय हारी भक्तोद्धारि रक्षा करो शिव ॐ
+भव भय हारी भक्तोद्धारि रक्षा करो शिव ॐ
 ## Meaning
 
 Glory to Lord Shiva, the embodiment of Truth, Goodness and Beauty, the Supreme Lord who removes our sins. Victory to the three-eyed one who wields the Trident, the one who destroys the fear of birth and death and uplifts His devotees. Protect us, O Lord.

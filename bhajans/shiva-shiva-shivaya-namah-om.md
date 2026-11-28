@@ -36,7 +36,7 @@ Parthi Pureeshwara Shambho Shankara [ Hara Hara ... ]
 ## Lyrics (Devanagari)
 
 शिव शिव शिवाय नमः ॐ
-भाव भाव भवाय नमः ॐ
+भव भव भवाय नमः ॐ
 शिरडी (पर्ती) पुरीश्वर शम्भो शंकर
 हर हर हराय नमः ॐ
 पर्ती शिवाय नमः ॐ

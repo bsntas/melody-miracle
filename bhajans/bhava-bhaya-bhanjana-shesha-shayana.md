@@ -33,7 +33,7 @@ Vaikuntapathey Narayana (2) [ Pranava Swaroopa ... ]
 
 ## Lyrics (Devanagari)
 
-भाव भय भंजन शेष शयन हरि
+भव भय भंजन शेष शयन हरि
 प्रणव स्वरूप नारायण
 राजीव लोचन आदि सनातन
 बंध विमोचन नारायण

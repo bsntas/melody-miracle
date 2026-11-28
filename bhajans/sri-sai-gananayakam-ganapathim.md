@@ -33,7 +33,7 @@ Bhava Bhaya Haranam Bhavani Tanayam
 श्री साई गणनायकम गणपतिं
 भक्त जन वंदितं पावनम् [ श्री साई ... ]
 विद्या बुद्धि प्रदायक देवम
-भाव भय हरणम् भवानी तनयम्
+भव भय हरणम् भवानी तनयम्
 ## Meaning
 
 Salutations to Lord Ganapathi (Ganesha), who is the Lord of Ganaas (attendants of Lord Shiva). He is worshipped by His devotees who are sanctified by His grace. O son of Bhavani (Parvathi), You are the provider of knowledge, education and the one who dispels fear of sins and cycle of birth and death. You are none other than Lord Sai.

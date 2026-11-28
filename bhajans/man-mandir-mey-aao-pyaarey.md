@@ -36,7 +36,7 @@ Bhava Sagar Mey Naiya Mori Paar Karo Rakhwarey
 एक तुम ही हो बंधु सखा रे
 आओ साई हमारे
 मन की वीणा तुझे पुकारे आओ साई हमारे
-भाव सागर मे नैया मोरी पार करो रखवारे
+भव सागर मे नैया मोरी पार करो रखवारे
 ## Meaning
 
 O dear Sai, please come into the temple of our hearts. You are our only kin and friend. Our heart pines for You, O Lord, please come. Take our boats safely across this ocean of life, O Protector.

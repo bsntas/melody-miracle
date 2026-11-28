@@ -31,7 +31,7 @@ Bhava Bhaya Harini (Tribhuvana Palini) Sai Janani
 हंस वाहिनी देवी नारायणी
 जय जगन्मोहिनी त्रिभुवन पालिनी [ हंस वाहिनी ... ]
 जय मृदु भाषिणी माता भवानी
-भाव भय हरिणी (त्रिभुवन पालिनी) साई जननी
+भव भय हरिणी (त्रिभुवन पालिनी) साई जननी
 ## Meaning
 
 Oh Goddess Lakshmi (Narayani) who has the swan as vehicle, You are the sustainer of all the three worlds, who has a captivating form. Victory unto You, Oh Mata Bhavani, who speaks softly. You are none other than our mother Sai who redeems us from fear and worldly troubles.

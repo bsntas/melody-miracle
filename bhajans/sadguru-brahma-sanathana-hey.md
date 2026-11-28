@@ -41,7 +41,7 @@ Bhava Bhaya Jaladhi Taarana Hey
 जगदोद्धारण करण हे
 साई कृष्ण जनार्दन हे
 जनार्दन हे जनार्दन हे [ साई कृष्ण ...  ]
-भाव भय जलधि तारण हे
+भव भय जलधि तारण हे
 ## Meaning
 
 Worship the most merciful Divine Preceptor, Lord Sai, who is the Supreme Soul (Brahman). He is the saviour of the world and is verily Lord Krishna. O Lord, You are the one who helps overcome sorrows and the fear of crossing the ocean of life and death.

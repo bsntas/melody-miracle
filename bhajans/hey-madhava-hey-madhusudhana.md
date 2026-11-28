@@ -34,7 +34,7 @@ Deenavana Bhava Bhaya Bhanjana
 हे माधव हे मधुसूदन
 दामोदर हे मुरलीधर [ हे माधव ... ]
 मन मोहन हे यदु नंदन
-दीनावन भाव भय भंजन
+दीनावन भव भय भंजन
 ## Meaning
 
 Glory be to the Lord Madhava, who vanquished demon Madhu and who holds the Flute in His hands. Lord Damodara removes the fear of repetitive births, has an Enchanting Form and the source of succor to the underprivileged.

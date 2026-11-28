@@ -31,7 +31,7 @@ Raghukula Bhooshana Rajeeva Lochana [ Sita Pathey ... ]
 
 ## Lyrics (Devanagari)
 
-श्री रघु नंदन भाव भय भंजन
+श्री रघु नंदन भव भय भंजन
 सीता पते रामचंद्र (हे)
 परम पवित्र वारिज नेत्र
 जगदोद्धार निराकार [ सीता पते ... ]

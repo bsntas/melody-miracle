@@ -33,7 +33,7 @@ Karunakara Bhava Bhaya Harana
 शिव शंकर पार्वती रमण
 गंगाधर भुवनाभरण
 शरणागत वन्दित चरण
-करुणाकर भाव भय हरण
+करुणाकर भव भय हरण
 ## Meaning
 
 Glory to Lord Shiva Shankara who is the consort of Mother Parvathi, the one who holds the mighty Ganges in His Locks and whose radiance shines brilliantly over all worlds. We surrender and offer our prayers at Your Holy Feet Oh Lord who is most Compassionate and the one and who removes all fears.

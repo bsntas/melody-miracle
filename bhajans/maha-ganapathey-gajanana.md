@@ -34,7 +34,7 @@ Tava Charanam Bhava Bhaya Harana [ Uma Maheshwara ... ]
 महा गणपते गजानन
 उमा महेश्वर प्रिय नंदन [ महा गणपते ... ]
 गणनायक वन्दित चरण
-तव चरणम भाव भय हरण [ उमा महेश्वर ... ]
+तव चरणम भव भय हरण [ उमा महेश्वर ... ]
 ## Meaning
 
 The dear son of Uma (Mother Parvathi) is the elephant-faced Lord Ganesha, the Lord of Ganaas (Shiva's army) whose feet are worshipped by everyone. Prostrations to You O Lord, the destroyer of cycle of birth and death.

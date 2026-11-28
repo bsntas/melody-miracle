@@ -35,7 +35,7 @@ Bhava Harana Bhadrachala Rama
 जय रघु नंदन जय जय राम
 जय जगत जननी जानकी राम [ जय रघु नंदन ... ]
 नव नव कोमल मेघ श्याम
-भाव हरण भद्राचल राम
+भव हरण भद्राचल राम
 ## Meaning
 
 Victory to Rama whose consort is Janaki, the Mother of Universe. Victory to the one who is ever new and fresh, the one who is of deep blue complexion, the Lord of Bhadrachala (pilgrim city in Andhra Pradesh) who destroys the cycle of Birth.

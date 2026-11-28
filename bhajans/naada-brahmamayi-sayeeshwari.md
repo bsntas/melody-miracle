@@ -37,7 +37,7 @@ Bhava Bhaya Haarini Sathya Sayeeshwari
 वाराही वैष्णवी वागेश्वरी
 मातंगी महामाये मूकाम्बिके
 परमेश्वरी हरि सोदरी
-भाव भय हारिणी सत्य साईश्वरी
+भव भय हारिणी सत्य साईश्वरी
 ## Meaning
 
 O Mother Sai, the abode of divine music, You are the Ocean of compassion. You are adored by various names, Varahi (a form of Shakthi), Vaishnavi (the sister of Vishnu). You are the bestower of speech who is worshipped as Meenakshi, Mahamayi and Mookambike in various forms in temples. O Supreme Mother, the sister of Vishnu, You are the one who removes the fear of worldly existence. O Mother Sathya Sai, You are verily Mother Parvathi.

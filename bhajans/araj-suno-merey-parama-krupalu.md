@@ -37,7 +37,7 @@ Bhava Bandhan Se Uddhar Karo (Baba)
 सत्य सनातन अंतर्यामी
 सकल चराचर तुम हो स्वामी
 जनम मरण से पार करो
-भाव बंधन से उद्धार करो (बाबा)
+भव बंधन से उद्धार करो (बाबा)
 ## Meaning
 
 O Supremely merciful Lord of Parthi! Kindly listen to my prayer and help me come out of the bondage of the cycle of birth and death. O Lord Sai! You are omnipresent, infinite and the indweller of our heart.

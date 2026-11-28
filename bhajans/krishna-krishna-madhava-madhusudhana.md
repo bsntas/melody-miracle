@@ -31,7 +31,7 @@ Bhaktha Janodhara Bhava Bhaya Harana
 कृष्ण कृष्ण माधव मधुसूदन
 यादव यदु कुल यदु नंदन
 गोवर्धनोद्धार गोपी रमण
-भक्त जनोद्धार भाव भय हरण
+भक्त जनोद्धार भव भय हरण
 ## Meaning
 
 Sing the glories of Lord Krishna (Madhava), the slayer of demon Madhu and who is of Yadava lineage. Glory to Lord Krishna who held aloft the Govardhana Hill with His little finger in order to save Gopis and Gopas. He is the redeemer of His devotees and destroys the fear of rebirth.

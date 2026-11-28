@@ -32,7 +32,7 @@ Bhava Sagar Se Paar Karey
 जो भी हरि का भजन करे
 वो ही ब्रह्म हरि पद पावे
 साई नाथ जो भजन करे
-भाव सागर से पार करे
+भव सागर से पार करे
 ## Meaning
 
 Those who chant the name of Hari alone reach the position of Brahman (Lord of Universe). Those who chant the name of Sai is sure to cross the cycle of birth and death.

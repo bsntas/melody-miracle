@@ -36,7 +36,7 @@ Shiva Bhava Hara Chandrashekhara
 चंद्रकलाधर शंकर गंगा जटाधर शंकर [ शंकर शंकर ... ]
 कैलास वास शंकर त्रिशूल धारी शंकर
 शिवाय भवाय
-शिव भाव हर चंद्रशेखर
+शिव भव हर चंद्रशेखर
 ## Meaning
 
 Glory to Lord Shiva, the most auspicious one who is adorned with the crescent moon and who bears the Holy Ganges on His head. He is the resident of Mount Kailasa, wields a Trident and destroys the fear of the materialistic world.
