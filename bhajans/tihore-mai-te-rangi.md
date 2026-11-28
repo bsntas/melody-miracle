@@ -27,10 +27,16 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 
 Tihore mai te rangi ihore mai
 Mao mao mao te ua whiti mai te ra (2)
+
+E rere te kotare ki runga puwharawhara
 Ruru parirau kei mate i te ua (2)
 [ Tihore mai te rangi . . . ]
+
+E rere e noke mai i te pokorua
 Kai ki i te wai kai mate i te ua (2)
 [ Tihore mai te rangi ... whiti mai te ra ]
+
+e . . . i . . . e . . . whiti mai te ra (2)
 
 ## Meaning
 

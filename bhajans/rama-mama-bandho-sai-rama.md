@@ -28,6 +28,8 @@ Rama Raghuveera Mama Bandho
 Rama Ranadheera Daya Sindho
 Rama Mama Bandho Sai (Sayeesha)
 Rama Daya Sindho
+
+Jai Jai Ram Sai Ram (4)
 Rama Mama Bandho Sai Rama Daya Sindho
 
 ## Meaning

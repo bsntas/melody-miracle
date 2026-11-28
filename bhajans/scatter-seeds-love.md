@@ -31,6 +31,8 @@ Which will fill the air with fragrance mmm
 Rivers of love will murmur ecstatically through the vales
 And every child, bird, beast and pebble will sing the song
 Of Love
+
+Start the day with Love
 Spend the day with Love
 End the day with Love, sweet Love
 That’s the way to God

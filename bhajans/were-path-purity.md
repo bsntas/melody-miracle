@@ -27,8 +27,14 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 
 We're on the path to purity
 We love all, we serve all
+
+We're on the path to divinity
 We love all, we serve all
+
+We're on the path to divinity
 We help ever, hurt never
+
+We love all, we serve all, help ever, hurt never (3)
 
 ## Audio
 

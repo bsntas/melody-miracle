@@ -29,6 +29,8 @@ Sarva jana priya Deva
 Whatever the name, whatever the form, we know You’ve come to save us
 Sai Ram, Sai Ram, let us feel Your Love and Grace
 Sai Ram, Bhagawan, let us see You in every face
+
+Sathya Sai Bhagawan
 Sarva dharma priya Deva
 We know that You’ve come to teach us how to love
 You’ve come to teach us seva

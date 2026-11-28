@@ -25,6 +25,8 @@ S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C B A G 
 ## Lyrics
 
 The Heart's Melody
+
+On the strings of my heart, Lord,
 Play Your melody of love,
 May I dance to Your music, oh Lord?
 With each step I'Il bow to Your grace,

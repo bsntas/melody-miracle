@@ -59,7 +59,7 @@ Saayi Prema Kadhale Kerataala Laasyam
 Bhakthaaliki Oka Kshanamuna Divyaanubhoothula Paaravashyam
 Marukshanamuna Sathya Premaakarshana Maanava Sahaja Naijam
 Pasithanambunane Paramaathmagaa Nerigina
-Alanatibhakthula Bhaagyame Bhaagyam 
+Alanatibhakthula Bhaagyame Bhaagyam
 
 --------- Sai Pancharatna Kritis - 1 ---------
 

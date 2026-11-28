@@ -27,9 +27,13 @@ We saw the love in Your eyes
 When You were giving darshan
 Although no words were spoken
 We knew our love would be forever
+
+We saw the love in Your eyes
 When You walked among us
 The world stopped turning
 When we received Your love
+
+Sri Sathya Sai (4x)
 
 ## Audio
 

@@ -26,6 +26,8 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 ## Lyrics
 
 Remover of obstacles
+
+God of wisdom, Creator of the universe,
 Remove the obstacles from our path, oh Lord.
 Lead us to the temple of divine truth,
 That in surrender we find our freedom.

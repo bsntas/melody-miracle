@@ -30,6 +30,8 @@ Sai as Krishna came with joy
 Sai as Jesus came to save us
 Sathya Sai, Om Sathya Sai, Om Sri Sathya Sai
 Hari Om, Sri Sathya Sai
+
+Sai as Jesus came to save us
 Now He comes again as love
 Sathya, Dharma, Shanthi, Prema
 Sathya Sai, Om Sathya Sai, Om Sri Sathya Sai

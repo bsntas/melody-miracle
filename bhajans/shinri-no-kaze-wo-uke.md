@@ -28,6 +28,8 @@ Shinri no Kaze wo Uke Ai no Utagoe to tomoni
 Yuuki no Unabara wo Wataraseta mou, Shiva no Miko Gajavadana
 Ganesha Sharanam, Ganesha Sharanam (3)
 Ganesha Ganesha Ganesha Sharanam
+
+Gowri Ganesha Shambho Ganesha
 Shirdi Ganesha Parthi Ganesha
 Gowri Ganesha Shambho Ganesha
 Shirdi Ganesha Parthi (Sathya Sai) Ganesha

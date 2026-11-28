@@ -24,10 +24,10 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G1 / E♭ (higher octave)* We
 
 ## Lyrics
 
-Vakratunda Bhajey Eka Dantha Bhajey Phaalachandra Bhajey Gananatha 
-Gananatha Gananatha Maam Paahi Prabho Gananatha 
-Gowri Priya Sutha Gananatha 
-Bimbadhara Sutha Gananatha 
+Vakratunda Bhajey Eka Dantha Bhajey Phaalachandra Bhajey Gananatha
+Gananatha Gananatha Maam Paahi Prabho Gananatha
+Gowri Priya Sutha Gananatha
+Bimbadhara Sutha Gananatha
 Sai Vinayaka Gananatha
 
 ## Meaning

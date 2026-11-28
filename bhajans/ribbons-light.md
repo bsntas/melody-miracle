@@ -30,9 +30,13 @@ Ribbons of light streaming through all beings
 God glistening everywhere
 Lord, You shine through every soul
 Radiating love to all
+
+Sounds of God throughout creation
 Creating a whole in diversity
 Lord, You fill the world with light
 A constant reminder that we are one
+
+Shining through the blackest night
 Showing love where to return
 Lord, You guide me ever closer
 Through this dream of human life

@@ -24,7 +24,7 @@ Lowest Note: S / CHighest Note: D1 / G#* Western notes are in the Key of C
 
 ## Lyrics
 
-Rama Rama Ravikula Soma 
+Rama Rama Ravikula Soma
 Kodanda Rama Pattabhi Rama
 Sai Rama Saketha Rama
 Jaya Jaya Rama Janaki Rama

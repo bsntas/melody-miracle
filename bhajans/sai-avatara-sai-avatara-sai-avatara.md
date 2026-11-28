@@ -29,10 +29,16 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 Sai Avatara, Sai Avatara, Sai Avatara
 When dharma declines
 You take on a form to save all mankind
+
+Sai Avatara, Sai Avatara, Sai Avatara
 The saints have prayed, so You have come
 To lift the burden from the earth
+
+Sai Avatara, Sai Avatara, Sai Avatara
 Truth is declining, love is waning
 Peace is losing ground
+
+Sai Avatara, Sai Avatara, Sai Avatara
 So You have come to dry our tears
 To show us how to love
 

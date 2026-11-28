@@ -27,22 +27,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F* Western notes are in 
 
 Sweet Ganesha, sweet Ganesha, dancing in my heart
 Sweet Ganesha, sweet Ganesha, dancing in the light of love
- 
+
 Your compassion guides me through the night
 Ganesha, You guide me through the troubles of life
- 
+
 Sweet Lord Krishna, Sweet Lord Krishna, dancing in my heart
 Sweet Lord Krishna, Sweet Lord Krishna, dancing in the light of love
- 
+
 Divine Flute echoes in my heart
 Krishna, sweet Krishna, come to me
- 
+
 Sweet Sathya Sai, Sweet Sathya Sai, singing in my heart
 Sweet Sathya Sai, Sweet Sathya Sai, singing in the light of love
- 
+
 Your love is all I need
 Sathya Sai, You embrace my truth
- 
+
 Sweet Ganesha, sweet Ganesha, dancing in my heart
 
 ## Audio

@@ -25,9 +25,17 @@ S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C B A G 
 ## Lyrics
 
 Utsukushiki Hana no Kokoro ni
+
+Naruzo Yoki Hikari Urara no
 Sakura no Hana ni Naruzo Yoki [ Utsukushiki ... ]
+
+Naruzo Yoki Nigori ni Somanu
 Hachisu no Hana ni Naruzo Yoki [ Utsukushiki ... ]
+
+Naruzo Yoki Kaori mo Takaki
 Kiku no Hana ni Naruzo Yoki [ Utsukushiki ... ]
+
+Naruzo Yoki Sugata mo Yukashi
 Ume no Hana ni Naruzo Yoki [ Utsukushiki ... ]
 
 ## Meaning

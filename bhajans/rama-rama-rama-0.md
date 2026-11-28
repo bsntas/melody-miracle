@@ -28,12 +28,18 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 Rama, Rama, Rama
 Krishna, Krishna, Krishna
 Sathya Sai Baba
+
+Inochi ga Utau
 Kokoro ga Warau
 Tamashi ga Hikaru
 Kami no Ai
+
+Seigi ni Mukau
 Seigi ni Ikiru
 Seigi wo Mederu
 Kami no Ai
+
+Rama, Rama, Rama
 Krishna, Krishna, Krishna
 Sathya Sai Baba
 

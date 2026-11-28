@@ -27,9 +27,13 @@ Surely goodness and mercy shall follow me all the days of my life
 Surely goodness and mercy shall follow me all the days of my life
 Surely goodness and mercy shall follow me all the days of my life
 For I dwell in the House of The Lord now and forevermore…
+
+Be certain of My Love for you
 Be certain that My Love is True
 Look to no man..place your life in My Hand
 Look to Me only
+
+Surely Surely goodness and mercy shall follow me all the days of my life
 Surely goodness and mercy shall follow me all the days of my life
 For I dwell in the House of The Lord now and forevermore…
 I will dwell in the House of The Lord now and forevermore…

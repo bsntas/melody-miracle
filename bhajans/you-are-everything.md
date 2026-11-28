@@ -29,9 +29,15 @@ You are the rhythm in the holy rain
 You are the song in the rolling sea
 You are the whisper in the holy cave
 You are everything to me Lord (2x)
+
+It's gentle music inside my heart
 Sai I can feel you there
 And the celebration fills the air
 You are everything to me (2x)
+
+Ram, Sai Ram, Sai Ram, Sai Ram (3x)
+
+Sai you are everything in my heart
 
 ## Audio
 

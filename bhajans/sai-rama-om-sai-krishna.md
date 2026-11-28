@@ -28,6 +28,8 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 Sai Rama Om Sai Krishna Sai Shiva Buddha Sai Baba Om
 Hari Om Hari Om Hari Hari Om Hari Om Hari Om Hari Hari Om
 Rama Rama Krishna Krishna Shiva Shiva Buddha (Om) (2)
+
+Rama Rama Rama Rama Rama, Krishna Krishna Krishna, Shiva Shiva Shiva Shiva, Shiva Buddha Shiva Sai Buddha
 Rama Rama Rama Rama Rama, Krishna Krishna, Shiva Shiva Shiva Shiva, Shiva Buddha Shiva Sai Buddha
 
 ## Meaning

@@ -25,7 +25,7 @@ Notes:S R2 M1 P N1 SS N1 P M1 R2 SIn the Key of C:C D F G B♭ C C B♭ G F D C
 ## Lyrics
 
 Sathya Sai Avathaara Vaibhavam, Nithya Noothanam Sathya Sanaathanam
- (Pallavi)
+(Pallavi)
 
 Sathya Dharma Shanthi Prema
 Prathihrudhi Nilipina Vishwaprema Prasthaanam
@@ -42,14 +42,14 @@ Prema Ekaika Matham Sai Bodhaamrutha Saaram
 
 4. Bhaava Raaga Thaala Melana, Bhajanaanandame Bhakthi Maargam
 
-5. Soham, Soham, Soham Yerukaye Jnaanam              
+5. Soham, Soham, Soham Yerukaye Jnaanam
 Anuvanuvuna Ninnu Kanugonute Jnaana Maargam
 
 6. Kalushitha Kali Maanava Medhaahamkruthi Doorikaranam
 Kula Matha Deshaatheeta Vishwajaneena,
 Sathyapathanirdheshanam Saayi Mahitodhyamam
 
-7. Premaakarshana Shakthiyutha Sayee    
+7. Premaakarshana Shakthiyutha Sayee
 Janaganamanamula Divyathwa Jaagruthiki Velasina Vishwa Viraat Roopaa
 Nithya, Shuddha, Buddha, Chaitanya Deepthaa Apuroopa Leelaavathaara
 

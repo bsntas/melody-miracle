@@ -27,10 +27,16 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 
 Why Fear When I Am Here?
 So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord [ Why Fear ... ]
+
+All I Want Is Your Love My Child, All I Want Is Your Faith
 All I Want Is Your Love In God, No Matter What Your Faith
 So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord [ Why Fear ... ]
+
+Krishna, Buddha, Jesus, Mohammed All Came To This Land
 All Of Them Brought The Message Of Love, Love Your Fellow Man
 So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord [ Why Fear ... ]
+
+The Light You See In The Dark Of Night Is That Of God In Man
 Find The Light That Is In Your Heart And Reach The Promised Land
 So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord
 

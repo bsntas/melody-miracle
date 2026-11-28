@@ -14,13 +14,19 @@ If you're feeling angry,
 You need a change of pace.
 Take away that ugly frown,
 Put a smile on your face.
+
+Chorus:
 Smile, smile, smile,
 Smile the whole day through.
 Smile smile, smile,
 And the world is smiling too.
+
+When you are unhappy,
 And everything looks blue,
 Don't give up and start to cry,
 But this is what you do.
+
+Chorus:
 Smile, smile, smile,
 Smile the whole day through.
 Smile smile, smile,

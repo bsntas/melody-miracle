@@ -29,6 +29,8 @@ Ghana Shyama Nanda Gopala
 Muralidhara Braj Bala
 Mana Mohana Nandalala
 Vitthala Sai Narayana
+
+Vitthala Vitthala Narayana (3)
 Vitthala Sai Narayana
 
 ## Meaning

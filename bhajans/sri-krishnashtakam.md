@@ -26,14 +26,32 @@ Notes:S R2 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B♭ 
 
 Vasudēva sutaṃ dēvaṃ kaṃsa cāṇūra mardanam
 Dēvakī paramānandaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Atasī puṣpa saṅkāśam hāranūpura śōbhitam
 Ratnakaṅkaṇa kēyūraṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Kuṭilālaka saṃyuktaṃ pūrṇa candra nibhānanam
 Vilasat kuṇḍaladharaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Mandāra gandha saṃyuktaṃ cāruhāsaṃ caturbhujam
 Barhipiñchāva cūḍāṅgaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Utphulla padmapatrākṣaṃ nīlajīmūta sannibham
 Yādavānāṃ śirōratnaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Rukmiṇīkēli saṃyuktaṃ pītāmbara suśōbhitam
 Avāpta tulasīgandhaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Gōpikānāṃ kucadvandva kuṅkumāṅkitavakṣasam
 Śrīnikētaṃ mahēṣvāsaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Śrīvatsāṅkaṃ mahōraskaṃ vanamālā virājitam
 Śaṅkha cakradharaṃ dēvaṃ kṛṣṇaṃ vandē jagadgurum ॥
+
+Kṛṣṇāṣṭakamidaṃ puṇyaṃ prātarutthāya yaḥ paṭhēt
 Kōṭi janma kṛtaṃ pāpaṃ smaraṇēna vinaśyati ॥
+
+--------- Krishnashtakam ---------
 
 ## Meaning
 

@@ -29,6 +29,8 @@ Sri Krishna Krishna Natanagar Ghana Shyama Shyama Jagadeeshwar
 Barsana Mey Kunja Vihari, Brindavan Mey Hey Giridhari, Parthi Mey Chitta Chora Murari, Hrudaya Vihari
 Sri Krishna Krishna Karunakar Ghana Shyama Shyama Sayeeshwar
 (Hey) Nanda Kishora Navaneetha Chora Sai Shyama Sukh Sagar
+
+Ghana Sundar, Muralidhar, Kamalavar, Yamunavar
 Natanagar, Jagadeeshwar, Karunakar, Sayeeshwar
 
 ## Meaning

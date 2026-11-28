@@ -27,6 +27,8 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 ## Lyrics
 
 Sathya Sai Baba  (8x)
+
+Krishna, Oh Krishna  (3x)
 Oh Krishna
 Shirdi Sai Baba  (4x)
 Rama, Oh Rama  (3x)
@@ -37,6 +39,8 @@ Buddha, Oh Buddha  (3x)
 Oh (Sai) Buddha
 Swami, Oh Swami  (3x)
 Oh Swami
+
+Sathya Sai Baba  (8x)
 
 ## Audio
 

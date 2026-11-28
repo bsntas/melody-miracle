@@ -27,6 +27,8 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 
 We are opening up in sweet surrender
 To the luminous love light of the Lord
+
+We are opening
 We are opening
 We are opening
 

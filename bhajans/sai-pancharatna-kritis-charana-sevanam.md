@@ -24,9 +24,9 @@ Notes:S R2 M1 P D2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D F G A C C B A G F E 
 
 ## Lyrics
 
-Charana Sevanam Parama Paavanam 
+Charana Sevanam Parama Paavanam
 Madhuram Madhuram Sai Roopa Naamam
- (Pallavi)
+(Pallavi)
 
 Arishadvarga Haranam Harishadvarga Varadam
 Apaarajana Parivarthana Daksham
@@ -39,17 +39,17 @@ Kaarunya Laavanya Kamaneeya Gaathram
 
 2. Sathyam Shivam Sundaram Maanavathaa Moolya Sambharitam
 
-3. Vinaya Bhaasura Mrudhu Subhaashana Sahana Sheela Thyaagamaya Roopa 
+3. Vinaya Bhaasura Mrudhu Subhaashana Sahana Sheela Thyaagamaya Roopa
 
 4. Pancha Bhoothaadhaara Sarvajeevanaadhaara
 Sarvavyaapaka, Sarva Shakthi Maya, Sarvajna
 
 5. Vaathsalyaadhi Gunojwala Sai Sadayaa
-Aadhyaathmika Soothrathraya Bodhanaa Chathura 
+Aadhyaathmika Soothrathraya Bodhanaa Chathura
 Bhakthasakhaa Chitthaakaasha Jnaana Bhaaskara
 
-6. Maatha Pitha Gurudaivamu Mari Sakhudavu Neevainaavu 
-Puraajanma Paramparaagatha Mokshadaayaka Punyaphalam 
+6. Maatha Pitha Gurudaivamu Mari Sakhudavu Neevainaavu
+Puraajanma Paramparaagatha Mokshadaayaka Punyaphalam
 Bhakthaaliki Paramanidhaanam Amulya Mooladhanam
 
 7. Animishula Keesu Janimpaga Anthevaasula Darishana Vela
@@ -60,7 +60,7 @@ Sathkeerthinondaga Santhasinthunatanchu Sarvamuthaaneyai
 Brathukubaatanu Poodotaga Chesina Hrudaya Brundaavana Vanamaali
 
 Maa Tanuvu Needi Maa Talapu Needi
-Maa Hrudhi Velugu Roopu Needi 
+Maa Hrudhi Velugu Roopu Needi
 Prema Sougandhikaabharithamou Maa Jeevana Kalhaarame
 Needhu Charana Yugaliki Nivaali
 

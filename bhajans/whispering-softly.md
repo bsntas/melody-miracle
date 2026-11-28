@@ -33,6 +33,8 @@ I discover my true goal, Om Sai Ram my Lord
 God residing in my heart, Om Sai Ram, Om Sai Ram
 Never shall we be apart, Om Sai Ram my Lord
 
+Om Sai Ram, Om Sai Ram,  Om Sai Ram, Om Sai Ram (4x)
+
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/whispering-softly.mp3)

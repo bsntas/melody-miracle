@@ -26,7 +26,7 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 You are mine mine mine, You are mine
 My beloved Divine, You are mine!
-No one can ever take You from me, 
+No one can ever take You from me,
 Nor surpass You in Your beauty.
 For I possess You and You possess me.
 You are mine mine mine, You are mine
