@@ -22,9 +22,9 @@ Bhola Bhandari Parameshwara [ Hara Bham ... ]
 ## Lyrics (Devanagari)
 
 हे गौरी नाथ शिव शंकर
-हर भं भं हर भं भं हे दिगम्बर [ हे गौरी ... ]
+हर बम बम हर बम बम हे दिगम्बर [ हे गौरी ... ]
 डम डम डम डम डम डम डमरू धर
-भोला भंडारी परमेश्वर [ हर भं ... ]
+भोला भंडारी परमेश्वर [ हर बम ... ]
 ## Meaning
 
 Worship the auspicious and all-pervading Lord Shiva, the beloved of Parvathi. He is full of grace, dancing to the rhythms of the drum (the sound of Creation).

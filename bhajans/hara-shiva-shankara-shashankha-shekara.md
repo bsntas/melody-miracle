@@ -30,9 +30,9 @@ Hara Shiva Shankara Shashankha Shekara Hara Bham Hara Bham Bham Bham Bolo [ Bhav
 
 ## Lyrics (Devanagari)
 
-हर शिव शंकर शशांक शेखर हर भं हर भं भं भं बोलो
+हर शिव शंकर शशांक शेखर हर बम हर बम बम बम बोलो
 भाव भयंकर गिरिजा शंकर धिमि धिमि धिमि थक नर्तन केलो
-हर शिव शंकर शशांक शेखर हर भं हर भं भं भं बोलो [ भाव भयंकर ... ]
+हर शिव शंकर शशांक शेखर हर बम हर बम बम बम बोलो [ भाव भयंकर ... ]
 ## Meaning
 
 Chant the name of Lord Shiva, dancing to the rhythm of drums. Shankara, Lord of Girija, destroys the fear of the cycle of birth and death.
