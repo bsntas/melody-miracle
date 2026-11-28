@@ -2,6 +2,269 @@
   {
     "bhajans": [
       {
+        "addedAt": 1795872254052,
+        "bhajan_deity": "Ganesha",
+        "bhajan_id": "sundara-sundara-vinayaka",
+        "bhajan_title": "Sundara Sundara Vinayaka",
+        "id": "e_mx0fyzqc8dcs",
+        "pitch": "6 Pancham / A",
+        "pitch_indian": "6 Pancham",
+        "pitch_western": "A",
+        "singers": [
+          "Isha"
+        ]
+      },
+      {
+        "addedAt": 1795838195750,
+        "bhajan_deity": "Devi",
+        "bhajan_id": "hey-chinmayi-sai-janani",
+        "bhajan_title": "Hey Chinmayi Sai Janani",
+        "id": "e_mwzvp06efizr",
+        "pitch": "6 Madhyam / D",
+        "pitch_indian": "6 Madhyam",
+        "pitch_western": "D",
+        "singers": [
+          "Bhawana"
+        ]
+      },
+      {
+        "addedAt": 1795840554765,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "hey-shyama-sundara-hey-sai",
+        "bhajan_title": "Hey Shyama Sundara Hey Sai",
+        "id": "e_mwzx3kelubds",
+        "pitch": "6.5 Pancham / A#",
+        "pitch_indian": "6.5 Pancham",
+        "pitch_western": "A#",
+        "singers": [
+          "Anisha"
+        ]
+      },
+      {
+        "addedAt": 1795870648078,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "baba-aao-merey-keertan-mey",
+        "bhajan_title": "Baba Aao Merey Keertan Mey",
+        "id": "e_mx0f0kjy7fxp",
+        "pitch": "4 Pancham / F",
+        "pitch_indian": "4 Pancham",
+        "pitch_western": "F",
+        "singers": [
+          "Ashik"
+        ]
+      },
+      {
+        "addedAt": 1795838162640,
+        "bhajan_deity": "Anjaneya",
+        "bhajan_id": "veera-dheera-shoora-hanuman-ki",
+        "bhajan_title": "Veera Dheera Shoora Hanuman Ki",
+        "id": "e_mwzvoamo3umr",
+        "pitch": "6 Pancham / A",
+        "pitch_indian": "6 Pancham",
+        "pitch_western": "A",
+        "singers": [
+          "Sayujya"
+        ]
+      },
+      {
+        "addedAt": 1795853663571,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "radhey-govinda-gopala-jaya-govinda",
+        "bhajan_title": "Radhey Govinda Gopala Jaya Govinda",
+        "id": "e_mx04wj83x6zx",
+        "pitch": "4 Pancham / F",
+        "pitch_indian": "4 Pancham",
+        "pitch_western": "F",
+        "singers": [
+          "Bishal"
+        ]
+      },
+      {
+        "addedAt": 1795872061327,
+        "bhajan_deity": "Shiva",
+        "bhajan_id": "shiva-maheshwara-shiva-maheshwara-shiva",
+        "bhajan_title": "Shiva Maheshwara Shiva Maheshwara Shiva",
+        "id": "e_mx0fuv0v8yuk",
+        "pitch": "4.5 Pancham / F#",
+        "pitch_indian": "4.5 Pancham",
+        "pitch_western": "F#",
+        "singers": [
+          "Gigme",
+          "Ashik"
+        ]
+      },
+      {
+        "addedAt": 1795872231381,
+        "bhajan_deity": "Krishna, Shiva, Narayana",
+        "bhajan_id": "hari-hari-om-shiva-shankara",
+        "bhajan_title": "Hari Hari Om Shiva Shankara",
+        "id": "e_mx0fyi8lmxux",
+        "pitch": "5.5 Pancham / G#",
+        "pitch_indian": "5.5 Pancham",
+        "pitch_western": "G#",
+        "singers": [
+          "Gyalchen"
+        ]
+      },
+      {
+        "addedAt": 1795869383389,
+        "bhajan_deity": "Narayana, Krishna",
+        "bhajan_id": "hari-narayana-hari-narayana-hari-0",
+        "bhajan_title": "Hari Narayana Hari Narayana Hari",
+        "id": "e_mx0e9gpp4ep9",
+        "pitch": "1.5 Pancham / C#",
+        "pitch_indian": "1.5 Pancham",
+        "pitch_western": "C#",
+        "singers": [
+          "Basanta"
+        ]
+      }
+    ],
+    "createdAt": "2026-11-28T03:55:40.780Z",
+    "currentBhajan": "e_mx0e9gpp4ep9",
+    "date": "2026-11-28",
+    "id": "weekendbhajansecityhsr-2026-11-28",
+    "isBackdated": false,
+    "label": "Weekend Bhajans E-City HSR",
+    "phase": "playing",
+    "roomCode": "weekendbhajansecityhsr-2026-11-28",
+    "series": "Weekend Bhajans E-City HSR",
+    "startedAt": "2026-11-28T14:08:25.222Z",
+    "status": "completed",
+    "singers": [
+      "Isha",
+      "Bhawana",
+      "Anisha",
+      "Ashik",
+      "Sayujya",
+      "Bishal",
+      "Gigme",
+      "Gyalchen",
+      "Basanta"
+    ],
+    "endedAt": "2026-11-28T14:28:30.947Z",
+    "duration": 1206
+  },
+  {
+    "bhajans": [
+      {
+        "addedAt": 1794971136439,
+        "bhajan_deity": "Ganesha",
+        "bhajan_id": "sri-ganesha-vinayaka",
+        "bhajan_title": "Sri Ganesha Vinayaka",
+        "id": "e_mwljgwxjxi9q",
+        "pitch": "1.5 Pancham / C#",
+        "pitch_indian": "1.5 Pancham",
+        "pitch_western": "C#",
+        "singers": [
+          "Bishal"
+        ]
+      },
+      {
+        "addedAt": 1795250770943,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "antaranga-sai-anatha-natha-sai",
+        "bhajan_title": "Antaranga Sai Anatha Natha Sai",
+        "id": "e_mwq5yganzw19",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Isha"
+        ]
+      },
+      {
+        "addedAt": 1795267651730,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "jaya-sayeesha-jaya-sayeesha",
+        "bhajan_title": "Jaya Sayeesha Jaya Sayeesha",
+        "id": "e_mwqg09le6wmh",
+        "pitch": "5 Madhyam / C",
+        "pitch_indian": "5 Madhyam",
+        "pitch_western": "C",
+        "singers": [
+          "Sayujya"
+        ]
+      },
+      {
+        "addedAt": 1795267067991,
+        "bhajan_deity": "Guru",
+        "bhajan_id": "sadguru-dev-raaha-dikhao",
+        "bhajan_title": "Sadguru Dev Raaha Dikhao",
+        "id": "e_mwqfnr6f39ko",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Basanta"
+        ]
+      },
+      {
+        "addedAt": 1795268204483,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "sai-darbar-mey-aao-gao",
+        "bhajan_title": "Sai Darbar Mey Aao Gao",
+        "id": "e_mwqgc43ngehg",
+        "pitch": "5 Pancham / G",
+        "pitch_indian": "5 Pancham",
+        "pitch_western": "G",
+        "singers": [
+          "Bhawana"
+        ]
+      },
+      {
+        "addedAt": 1795266417351,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "prashanthi-sai-prashanthi-baba",
+        "bhajan_title": "Prashanthi Sai Prashanthi Baba",
+        "id": "e_mwqf9t53anyy",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Ashik"
+        ]
+      },
+      {
+        "addedAt": 1795266977223,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "hey-sai-jagannatha-hey-sai",
+        "bhajan_title": "Hey Sai Jagannatha Hey Sai",
+        "id": "e_mwqflt53cb8p",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Gigme"
+        ]
+      }
+    ],
+    "createdAt": "2026-11-18T03:05:01.734Z",
+    "currentBhajan": "e_mwqgdc0798z8",
+    "date": "2026-11-21",
+    "id": "weekendbhajansecityhsr-2026-11-21",
+    "isBackdated": false,
+    "label": "Weekend Bhajans E-City HSR",
+    "phase": "playing",
+    "roomCode": "weekendbhajansecityhsr-2026-11-21",
+    "series": "Weekend Bhajans E-City HSR",
+    "startedAt": "2026-11-21T13:37:41.383Z",
+    "status": "completed",
+    "singers": [
+      "Bishal",
+      "Isha",
+      "Sayujya",
+      "Basanta",
+      "Bhawana",
+      "Ashik",
+      "Gigme"
+    ],
+    "endedAt": "2026-11-21T14:25:21.384Z",
+    "duration": 2860
+  },
+  {
+    "bhajans": [
+      {
         "addedAt": 1794641719231,
         "bhajan_deity": "Ganesha",
         "bhajan_id": "jaya-ho-jaya-ho-mooshika",
@@ -11904,122 +12167,5 @@
     "createdAt": "2026-06-28T06:39:50.116Z",
     "startTime": null,
     "duration": null
-  },
-  {
-    "bhajans": [
-      {
-        "addedAt": 1794971136439,
-        "bhajan_deity": "Ganesha",
-        "bhajan_id": "sri-ganesha-vinayaka",
-        "bhajan_title": "Sri Ganesha Vinayaka",
-        "id": "e_mwljgwxjxi9q",
-        "pitch": "1.5 Pancham / C#",
-        "pitch_indian": "1.5 Pancham",
-        "pitch_western": "C#",
-        "singers": [
-          "Bishal"
-        ]
-      },
-      {
-        "addedAt": 1795250770943,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "antaranga-sai-anatha-natha-sai",
-        "bhajan_title": "Antaranga Sai Anatha Natha Sai",
-        "id": "e_mwq5yganzw19",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Isha"
-        ]
-      },
-      {
-        "addedAt": 1795267651730,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "jaya-sayeesha-jaya-sayeesha",
-        "bhajan_title": "Jaya Sayeesha Jaya Sayeesha",
-        "id": "e_mwqg09le6wmh",
-        "pitch": "5 Madhyam / C",
-        "pitch_indian": "5 Madhyam",
-        "pitch_western": "C",
-        "singers": [
-          "Sayujya"
-        ]
-      },
-      {
-        "addedAt": 1795267067991,
-        "bhajan_deity": "Guru",
-        "bhajan_id": "sadguru-dev-raaha-dikhao",
-        "bhajan_title": "Sadguru Dev Raaha Dikhao",
-        "id": "e_mwqfnr6f39ko",
-        "pitch": "2 Pancham / D",
-        "pitch_indian": "2 Pancham",
-        "pitch_western": "D",
-        "singers": [
-          "Basanta"
-        ]
-      },
-      {
-        "addedAt": 1795268204483,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "sai-darbar-mey-aao-gao",
-        "bhajan_title": "Sai Darbar Mey Aao Gao",
-        "id": "e_mwqgc43ngehg",
-        "pitch": "5 Pancham / G",
-        "pitch_indian": "5 Pancham",
-        "pitch_western": "G",
-        "singers": [
-          "Bhawana"
-        ]
-      },
-      {
-        "addedAt": 1795266417351,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "prashanthi-sai-prashanthi-baba",
-        "bhajan_title": "Prashanthi Sai Prashanthi Baba",
-        "id": "e_mwqf9t53anyy",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Ashik"
-        ]
-      },
-      {
-        "addedAt": 1795266977223,
-        "bhajan_deity": "Sai",
-        "bhajan_id": "hey-sai-jagannatha-hey-sai",
-        "bhajan_title": "Hey Sai Jagannatha Hey Sai",
-        "id": "e_mwqflt53cb8p",
-        "pitch": "1 Pancham / C",
-        "pitch_indian": "1 Pancham",
-        "pitch_western": "C",
-        "singers": [
-          "Gigme"
-        ]
-      }
-    ],
-    "createdAt": "2026-11-18T03:05:01.734Z",
-    "currentBhajan": "e_mwqgdc0798z8",
-    "date": "2026-11-21",
-    "id": "weekendbhajansecityhsr-2026-11-21",
-    "isBackdated": false,
-    "label": "Weekend Bhajans E-City HSR",
-    "phase": "playing",
-    "roomCode": "weekendbhajansecityhsr-2026-11-21",
-    "series": "Weekend Bhajans E-City HSR",
-    "startedAt": "2026-11-21T13:37:41.383Z",
-    "status": "completed",
-    "singers": [
-      "Bishal",
-      "Isha",
-      "Sayujya",
-      "Basanta",
-      "Bhawana",
-      "Ashik",
-      "Gigme"
-    ],
-    "endedAt": "2026-11-21T14:25:21.384Z",
-    "duration": 2860
   }
 ]
