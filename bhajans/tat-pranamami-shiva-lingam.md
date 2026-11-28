@@ -32,6 +32,15 @@ Vibhuti Sundara Shiva Lingam
 Namami Sai Shiva Lingam
 Smarami Sai Shiva Lingam
 
+## Lyrics (Devanagari)
+
+तत् प्रणमामि शिव लिंगम
+नमामि साई शिव लिंगम
+स्मरामि साई शिव लिंगम
+हालाहल धर शिव लिंगम
+विभूति सुंदर शिव लिंगम
+नमामि साई शिव लिंगम
+स्मरामि साई शिव लिंगम
 ## Meaning
 
 We offer prostrations to the Shiva Lingam (a sacred elliptical stone - a form of Lord Shiva). We lovingly worship the Shiva Lingam. We contemplate and meditate on the Shiva Lingam. Lord Shiva saved the world by Himself absorbing the poison. Glory to the beautiful Shiva Lingam that is adorned with Vibhuti.

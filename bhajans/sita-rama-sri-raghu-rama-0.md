@@ -31,6 +31,14 @@ Parthi Vihara Sri Sai Rama
 Madhuvana Ramana Hey Ghana Shyama
 Raasa Vilola Radhey Shyama
 
+## Lyrics (Devanagari)
+
+सीता राम श्री रघु राम
+आनंद रूप हे गुण धाम
+दशरथ नंदन जानकी राम
+पर्ती विहार श्री साई राम
+मधुवन रमन हे घन श्याम
+रास विलोल राधे श्याम
 ## Meaning
 
 Glory to the consort of Sita, Lord Rama, of Raghu dynasty, the embodiment of bliss, the abode of good qualities. the son of Dasharatha and the consort of Mother Janaki (Sita). Glory to the dark-hued Lord Krishna of Madhuvana, who danced with the Gopis and who is the Lord of Radha. Lord Sai of Parthi is verily Rama and Krishna.

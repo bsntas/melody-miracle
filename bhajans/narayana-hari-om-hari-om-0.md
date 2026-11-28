@@ -30,6 +30,13 @@ Shanthakara Bhujanga Shayana
 Padmanabha Hari Om
 Sai Narayana Hari Om
 
+## Lyrics (Devanagari)
+
+नारायण हरि ॐ हरि ॐ हरि ॐ
+साई नारायण हरि ॐ हरि ॐ हरि ॐ [ नारायण हरि ... ]
+शांतकार भुजंग शयन
+पद्मनाभ हरि ॐ
+साई नारायण हरि ॐ
 ## Meaning
 
 O Lord Narayana, You are the Lord Sai who is the incarnation of Hari. You are the embodiment of peace, You recline on the serpent Adi Sesha. You have a Lotus emerging from Your navel (symbolizes creation arising from the Lord). O Lord Sai! O Lord Narayana! Salutations to You.

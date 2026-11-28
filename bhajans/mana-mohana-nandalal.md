@@ -30,6 +30,12 @@ Mana Mohana Madhusudhana Brindavana Nandalal [ Mana Mohana ... ]
 Mana Mohana Nandalal
 Brindavana Nandalal [ Mana Mohana Madhusudhana ... ]
 
+## Lyrics (Devanagari)
+
+मन मोहन नंदलाल
+मन मोहन मधुसूदन बृन्दावन नंदलाल [ मन मोहन ... ]
+मन मोहन नंदलाल
+बृन्दावन नंदलाल [ मन मोहन मधुसूदन ... ]
 ## Meaning
 
 O entrancing Lord Krishna, the son of Nanda, You are the slayer of the demon Madhu and the one who played in the bower of Brindavan. You steal our minds, O Lord, who spent His playful and precious childhood in Brindavan.

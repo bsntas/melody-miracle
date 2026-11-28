@@ -30,6 +30,14 @@ Shiva (4) Shivaya Namah Om
 Hara (4) Haraya Namah Om
 Shivaya Namah Om Haraya Namah Om (2)
 
+## Lyrics (Devanagari)
+
+शिरडी महेश शिव शंकर
+पर्ती पुरीश परमेश्वर
+शंकर शिव शंकर साई शंकर
+शिव (4) शिवाय नमः ॐ
+हर (4) हराय नमः ॐ
+शिवाय नमः ॐ हराय नमः ॐ (2)
 ## Meaning
 
 Salutations to Lord Sai who resides in Shirdi and Parthi. He is verily Lord Shankara (Shiva), the Lord of the Lords. Chant the name of Lord Shiva.

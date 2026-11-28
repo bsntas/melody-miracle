@@ -29,6 +29,13 @@ Jaya Jaya Jaya Shiva Sai Mahesha
 Jaya Hey Shambho Sai Natha
 Jaya Jaya Jaya Hey Anatha Natha
 
+## Lyrics (Devanagari)
+
+जय जय हे जगदीश महेश
+जय जय हे कैलास वास [ जय जय हे जगदीश ... ]
+जय जय जय शिव साई महेश
+जय हे शम्भो साई नाथ
+जय जय जय हे अनाथ नाथ
 ## Meaning
 
 Victory to the Universal Lord Mahesha (Shiva), who dwells at Mountain Kailasa and who is the beloved Lord of Mother Gowri (Parvathi). He is the protector of the destitute and is none other than Lord Sai.

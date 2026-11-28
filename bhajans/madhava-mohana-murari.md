@@ -30,6 +30,13 @@ Govinda Ananda Dayaka
 Gopala Giridhari Sri Hari
 Sri Hari Sai Sri Hari
 
+## Lyrics (Devanagari)
+
+माधव मोहन मुरारी
+मधुसूदन हे मुरलीधर [ माधव मोहन ... ]
+गोविंद आनंद दायक
+गोपाल गिरिधारी श्री हरि
+श्री हरि साई श्री हरि
 ## Meaning
 
 Glory to the sweet and enchanting Lord Krishna, the slayer of demon Madhu and the one who holds the flute. He held the Govardhana mountain aloft and grants Supreme Bliss. Lord Hari (Vishnu) is none other than Lord Sai.

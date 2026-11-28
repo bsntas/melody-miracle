@@ -30,6 +30,14 @@ Bhavani Shankara Namah Shivaya
 Lingodhbhavakara Sai Manohara
 Namah Shivaya Namah Shivaya (2)
 
+## Lyrics (Devanagari)
+
+नमः शिवाय नमः शिवाय
+साम्ब सदाशिव नमः शिवाय
+गिरिजा शंकर नमः शिवाय
+भवानी शंकर नमः शिवाय
+लिंगोद्भवकर साई मनोहर
+नमः शिवाय नमः शिवाय (2)
 ## Meaning
 
 Prostrations to Shiva, One who is with Divine Mother Parvathi, Who is Eternal, Who is the Lord of Parvathi, Who as Sai creates the divine Linga, who conquers the mind.

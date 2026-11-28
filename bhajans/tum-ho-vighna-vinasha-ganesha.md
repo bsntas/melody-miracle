@@ -28,6 +28,12 @@ Parvathi Nandana Paahi Gajanana
 Pranava Swaroopa Parthi Pureesha
 Paahi Ganesha Vighna Vinasha
 
+## Lyrics (Devanagari)
+
+तुम हो विघ्न विनाश गणेश (3)
+पार्वती नंदन पाहि गजानन
+प्रणव स्वरूप पर्ती पुरीश
+पाहि गणेश विघ्न विनाश
 ## Meaning
 
 Protect me Oh Lord Ganesha, the destroyer of all obstacles, the son of Parvathi, the embodiment of primordial sound "OM" and the Lord of Parthi.

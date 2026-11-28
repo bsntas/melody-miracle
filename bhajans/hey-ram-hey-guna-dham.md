@@ -31,6 +31,14 @@ Kausalya Tanaya Raghukula Ram
 Ayodhya Shiromani Dasharatha Ram
 Jaya Jaya Ram Jaya Sai Ram
 
+## Lyrics (Devanagari)
+
+हे राम हे गुण धाम
+राघव सुंदर राम
+जानकी जीवन राम [ हे राम ... ]
+कौसल्या तनय रघुकुल राम
+अयोध्या शिरोमणि दशरथ राम
+जय जय राम जय साई राम
 ## Meaning
 
 Glory to Lord Rama, the repository of virtues, the most beautiful one, the descendant of the Raghu dynasty and the very life of Mother Janaki (Sita). Lord Rama is the crest jewel of Ayodhya and the son of Mother Kausalya and King Dasharatha. Victory to Lord Rama and Lord Sai who is verily Lord Rama.

@@ -30,6 +30,13 @@ Naama Madhura Shubha Mangala Kaari
 Alakha Niranjana Trishoola Dhari
 Daya Karo Daya Karo Daya Karo Bhola Bhandari
 
+## Lyrics (Devanagari)
+
+दया करो शिव गंगाधरी
+कृपा करो शिव हे त्रिपुरारी [ दया करो ... ]
+नाम मधुर शुभ मंगल कारी
+अलख निरंजन त्रिशूल धरी
+दया करो दया करो दया करो भोला भंडारी
 ## Meaning
 
 O Lord Shiva, the one who holds the Holy Ganges in Your locks of hair, shower Your compassion on us. O Lord who destroyed the city of Tripura, shower Your mercy on us. Your sweet name bestows all auspiciousness. O the imperceptible and faultless one, the holder of the trident, O the easy-to-please Lord, shower Your mercy on us.

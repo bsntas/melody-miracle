@@ -30,6 +30,13 @@ Japana Manana Karo Hari Naama Re
 Shravana Smarana Karo Hari Naama Re
 Sai Om Sai Om Bhajo Mana Re
 
+## Lyrics (Devanagari)
+
+हरि गुण गाओ हरि नाम गाओ
+नंद आनंद हरि नाम रे [ हरि गुण ... ]
+जपन मानन करो हरि नाम रे
+श्रवण स्मरण करो हरि नाम रे
+साई ॐ साई ॐ भजो मन रे
 ## Meaning
 
 Sing the glorious name of the Lord Hari. He grants bliss to all. Chant, contemplate, hear, and meditate on His name. O Mind, chant the name of Lord Sai.

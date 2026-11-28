@@ -21,6 +21,17 @@ Sankeertan Me Sai Bhajan Me
 Aao Parthi Vihara
 Aao Aao Hrdaya Vihara
 
+## Lyrics (Devanagari)
+
+आओ आओ श्याम किशोर
+आओ आओ नंद कुमार
+रहम झूम नाचत पायल बजवात
+आओ नवनीत चोर
+आओ आओ पर्ती विहार [ आओ आओ श्याम ... ]
+मन मंदिर में संकीर्तन में
+संकीर्तन में साई भजन में
+आओ पर्ती विहार
+आओ आओ ह्रदय विहार
 ## Meaning
 
 Please come, Krishna, son of Nanda. Let us hear the sound of the anklets adorning your dancing feet. O Lord of Parthi, please come into the temple of our hearts through our songs.

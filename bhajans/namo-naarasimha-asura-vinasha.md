@@ -31,6 +31,14 @@ Prahalada Rakshaka Hari Narayana
 Sri Parthi Vasaya Sathya Narayana
 Bhakthoddharaka Sai Narayana
 
+## Lyrics (Devanagari)
+
+नमो नरसिम्ह असुर विनाश
+त्रिलोक पाल त्रिविक्रम
+सिंह मुख धरी हरि नारायण
+प्रहलाद रक्षक हरि नारायण
+श्री पर्ती वासाय सत्य नारायण
+भक्तोद्धारक साई नारायण
 ## Meaning
 
 Salutations to Lord Narasimha, the destroyer of demons, the incarnation of Lord Vishnu. He sustains the three worlds, has the fierce face of a lion, and is the protector of Prahalada. He lives in Puttaparthi as our Lord Sathya Sai, the one who rescues all of His devotees.

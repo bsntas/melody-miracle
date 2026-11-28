@@ -32,6 +32,15 @@ Sridhara Madhava Damodara
 Achyutha Anantha Narayana
 Sri Sai Krishna Narayana (2) [ Munijana Sevitha ... ]
 
+## Lyrics (Devanagari)
+
+जगत पालन जगन्मोहन
+सुंदर साई गोपालन
+मुनिजन सेवित मधुसूदन [ जगत पालन ... ]
+केशव गोविंद जनार्धन
+श्रीधर माधव दामोदर
+अच्युत अनंत नारायण
+श्री साई कृष्ण नारायण (2) [ मुनिजन सेवित ... ]
 ## Meaning
 
 Sing the various names of the Lord Krishna, Gopala, Keshava, Govinda, Janardhana, Sridhara, Madhava, Damodara, Achyutha, Anantha, Narayana, and Madhusudhana. He is the nourisher and captivator of the Universe, the one who is handsome and served by saints, who has incarnated as Lord Sai.

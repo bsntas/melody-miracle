@@ -26,6 +26,12 @@ Parthi Pureeshwara Hey Parameshwara Hrudaya Vihari Gopala [ Karuna Sagara ... ]
 Dwaraka Natha Sri Madhusudhana Meera Natha Gopala
 Bhaktha Janashraya Deenodharana Sai Yuga Avatara
 
+## Lyrics (Devanagari)
+
+करुणा सागर हे भगवान जगदीश्वर जगन्नाथ
+पर्ती पुरीश्वर हे परमेश्वर हृदय विहारी गोपाल [ करुणा सागर ... ]
+द्वारका नाथ श्री मधुसूदन मीरा नाथ गोपाल
+भक्त जनाश्रय दीनोद्धारण साई युग अवतार
 ## Meaning
 
 We adore You, Sai, the descent of Kali age who is refuge of devotees and uplifter of weak and meek. You are the Lord of universe and an ocean of compassion. You are Lord Gopala (Krishna) who revels in our hearts, the slayer of demon Madhu, the Lord of Meera, the resident of Dwaraka and as Sai, You are the resident of Parthi.

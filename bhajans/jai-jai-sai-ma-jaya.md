@@ -27,6 +27,11 @@ Jai Jai Sai Ma Jaya Sai Saraswathi Ma
 Veena Vadini Ma Vidya Daayini Ma [ Jai Jai ... ]
 Mukthi Pradayini Ma Shakthi Pradayini Ma [ Veena Vadini ... ]
 
+## Lyrics (Devanagari)
+
+जय जय साई माँ जय साई सरस्वती माँ
+वीणा वादिनी माँ विद्या दायिनी माँ [ जय जय ... ]
+मुक्ति प्रदायिनी माँ शक्ति प्रदायिनी माँ [ वीणा वादिनी ... ]
 ## Meaning
 
 Victory to Mother Sai who is Mother Saraswathi Herself, the One who bestows Knowledge and the One who plays on the Veena (stringed instrument). Mother Saraswathi gives strength and grants Liberation.

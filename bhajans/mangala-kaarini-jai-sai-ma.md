@@ -31,6 +31,15 @@ Tribhuvana Palini Jai Sai Ma
 Mata Maheshwari Sai Ma
 Jai Jai Jai Sai Ma (3)
 
+## Lyrics (Devanagari)
+
+मंगल कारिणी जय साई माँ
+जय साई माँ जय साई माँ [ मंगल कारिणी ... ]
+भाग्य प्रदायिनी साई माँ
+भाव भय हारिणी साई माँ
+त्रिभुवन पालिनी जय साई माँ
+माता माहेश्वरी साई माँ
+जय जय जय साई माँ (3)
 ## Meaning
 
 Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroyer of fear (worldly attachments) and who is the ruler of the three worlds.

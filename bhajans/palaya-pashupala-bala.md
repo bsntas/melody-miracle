@@ -29,6 +29,12 @@ Shishupaladi Kaala Gunasheela [ Palaya Pashupala ... ]
 Neeraja Samaneela Nirupama Guna Sheela
 Varija Bhaava Lola Bala Gopala Bala
 
+## Lyrics (Devanagari)
+
+पालय पशुपाल बाल
+शिशुपालड़ी काल गुणशील [ पालय पशुपाल ... ]
+नीरज समानील निरुपम गुण शील
+वारिज भाव लोल बाल गोपाल बाल
 ## Meaning
 
 O Lord Gopala (Krishna) - the Protector of all animals, the slayer of Sisupala and others, the one who has the color of the Blue Lotus, the one who has good qualities beyond comparison - please protect us.

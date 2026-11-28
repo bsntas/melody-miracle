@@ -29,6 +29,12 @@ Sharadey Jaya Sharadey Vidya Dayini Sharadey
 Sharadey Jaya Sharadey Veda Mata Sharadey
 Veda Mata Sharadey
 
+## Lyrics (Devanagari)
+
+शारदे जय शारदे वाग्विलासिनी शारदे
+शारदे जय शारदे विद्या दायिनी शारदे
+शारदे जय शारदे वेद माता शारदे
+वेद माता शारदे
 ## Meaning
 
 Victory to Mother Sharada (Saraswathi) who resides in our speech, who is the embodiment of knowledge and who is the mother of all Vedas.

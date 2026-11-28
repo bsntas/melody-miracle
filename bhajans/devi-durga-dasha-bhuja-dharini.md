@@ -30,6 +30,14 @@ Mata Maheshwari Mangala Kaarini
 Raja Rajeshwari Girija Bhavani
 Bhaktha Janashraya Sai Bhavani
 
+## Lyrics (Devanagari)
+
+देवी दुर्गा दश भुज धारिणी
+दानव दैत्य दुष्ट संहारिणी [ देवी दुर्गा ... ]
+भगवती भारती भाव भय हारिणी
+माता माहेश्वरी मंगल कारिणी
+राज राजेश्वरी गिरिजा भवानी
+भक्त जनाश्रय साई भवानी
 ## Meaning
 
 Chant the name of Goddess Durga, who has ten arms. She is the destroyer of evil people and demons. Mother Maheshwari, confers auspiciousness. Mother Bhavani, the daughter of Himavan, mountain king, is also Raja Rajeshwari - the queen of queens. She is verily Sai Bhavani, who protects the devotees.

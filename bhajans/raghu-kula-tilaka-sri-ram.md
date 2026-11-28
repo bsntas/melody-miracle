@@ -17,6 +17,13 @@ Ravana Mardhana Sita Rama [ Raghu Kula ... ]
 Raghupathi Raghava Raja Rama
 Patitha Pavana Sita Rama
 
+## Lyrics (Devanagari)
+
+रघु कुल तिलक श्री राम श्री राम (3)
+कौसलयेश जय जय राम
+रावण मर्दन सीता राम [ रघु कुल ... ]
+रघुपति राघव राज राम
+पतित पावन सीता राम
 ## Meaning
 
 Glory to Lord Rama, the jewel of Raghu dynasty and son of mother Kausalya. The Lord of Sita, who destroyed Ravana is the savior of the destitute.

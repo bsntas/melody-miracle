@@ -30,6 +30,13 @@ Anatha Natha Namo Namo
 Maruti Raya Mahanubhava
 Ati Balavanta (Veera Anjaneya) Namo Namo
 
+## Lyrics (Devanagari)
+
+हे राम दूत हे राम भक्त हे राम दास नमो नमो
+सीता माता शोक विनाश
+अनाथ नाथ नमो नमो
+मारुती राया महानुभाव
+अति बलवंत (वीर आंजनेय) नमो नमो
 ## Meaning
 
 Salutations to Hanuman, the messenger, devotee and the servant of Lord Rama. Salutations to the one who destroyed Mother Sita's agony. Salutations to Maruti, the guide to the orphaned, the Supreme being and the brave one who possesses magnificent strength.

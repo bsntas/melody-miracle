@@ -26,6 +26,9 @@ Notes:* showing details for HarikambojiS R2 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R2 SI
 
 Radhey Radhey Govinda Gopala Radhey (4)
 
+## Lyrics (Devanagari)
+
+राधे राधे गोविंद गोपाल राधे (4)
 ## Meaning
 
 Chant the various names of Lord Krishna - Govinda and Gopala, the one who is the protector of cows and the Lord of Radha.

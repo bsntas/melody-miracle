@@ -28,6 +28,12 @@ Jagadeeshwara Sayeeshwara [ Daya Sagara ]
 Bhuvaneshwara Akhileshwara
 Guna Gambhira Sayeeshwara (2)
 
+## Lyrics (Devanagari)
+
+दया सागर करुणाकर
+जगदीश्वर साईश्वर [ दया सागर ]
+भुवनेश्वर अखिलेश्वर
+गुण गंभीर साईश्वर (2)
 ## Meaning
 
 Oh Lord Sai, you are the ocean of compassion and mercy. Oh Lord of the entire creation, Oh Sai eshwara You are the Lord of the entire world, You are the master of the entire world and the entire Universe Oh Lord Sai, You are the embodiment of all virtues qualities.

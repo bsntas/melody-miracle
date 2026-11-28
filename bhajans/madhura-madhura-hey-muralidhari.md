@@ -29,6 +29,12 @@ Murahara Shourie Hey Giridhari
 Parthi Vihari Hrudaya Vihari
 Hari Hari Sri Hari Sai Murari
 
+## Lyrics (Devanagari)
+
+मधुर मधुर हे मुरलीधारी
+मुरहर शौरी हे गिरिधारी
+पर्ती विहारी हृदय विहारी
+हरि हरि श्री हरि साई मुरारी
 ## Meaning
 
 Salutations to Lord Hari who incarnated as Lord Krishna, the sweet one with the flute who destroyed the demon Mura,, the one who gives bliss, the resident of every heart and who is verily Lord Sai, the resident of Parthi.

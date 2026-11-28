@@ -28,6 +28,12 @@ Shyama Mukunda Gopala [ Devaki Nandana ... ]
 Radha Madhava Raasa Vilola
 Leela Manusha Natavara Lala
 
+## Lyrics (Devanagari)
+
+देवकी नंदन गोपाल (वसु)
+श्याम मुकुंद गोपाल [ देवकी नंदन ... ]
+राधा माधव रास विलोल
+लीला मनुष नटवर लाला
 ## Meaning
 
 Chant the name of Lord Gopala, the beloved son of Mother Devaki Chant the name of Lord Gopala, who is also known as Shyama, the one who is beautiful because of the color black and the conferrer of Liberation. Chant the name of the one who is as sweet as honey and who delights in participating in folk dances with Radha. Chant the name of the Lord, who is a supreme dancer.

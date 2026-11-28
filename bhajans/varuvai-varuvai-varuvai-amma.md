@@ -34,6 +34,17 @@ Varalakshmi Varahi Visalakshi Niye
 Ulagalum Maye Prashanthi Thaye
 Amma Amma Amma Amma
 
+## Lyrics (Tamil)
+
+வருவாய் வருவாய் வருவாய் அம்மா
+திருவே உருவை வருவாய் அம்மா
+இருளை நீக்கிட வருவாய் அம்மா
+உண்டான் அருளை பொழிந்திடு சாய் அம்மா [ வருவாய் வருவாய் ... ]
+கல்யாணி கருமாரி காமாக்ஷி நீயே
+மஹாலக்ஷ்மி மடங்கி மீனாட்சி நீயே
+வரலக்ஷ்மி வராஹி விசாலாக்ஷி நீயே
+உலகாளும் மயே பிரசாந்தி தாயே
+அம்மா அம்மா அம்மா அம்மா
 ## Meaning
 
 O Mother Sai, please come in the form of grace to remove darkness. You are the various goddesses, and the Mother of the Universe who resides in Prashanthi Nilayam.

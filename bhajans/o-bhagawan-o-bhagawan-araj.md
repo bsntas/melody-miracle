@@ -32,6 +32,14 @@ Sab Bhakthon Ke Man Ko Bhata
 Paar Utharo Naiya Mori
 Sai Ghana Shyama Sai Ghana Shyama
 
+## Lyrics (Devanagari)
+
+ओ भगवान ओ भगवान अरज सुनो मेरे साई भगवान
+पर्तीपुरी के तुम हो दाता
+बृन्दावन के तुम हो दाता
+सब भक्तों के मन को भात
+पार उतारो नैया मोरी
+साई घन श्याम साई घन श्याम
 ## Meaning
 
 O Lord Sai, hear my prayers, You are the boon bestowing Lord of Parthi and Brindavan. You are the beloved of all devotees, enchanting their minds and hearts. Please help us cross this boat safely across the river of life, O Sai. You are none other than Lord Krishna, the one with deep blue complexion.

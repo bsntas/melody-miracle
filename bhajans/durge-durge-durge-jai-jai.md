@@ -30,6 +30,13 @@ Kaali Kapalini Ma
 Jagadodharini Ma
 (Amba) Durge Jai Jai (Sai) Ma
 
+## Lyrics (Devanagari)
+
+दुर्गे दुर्गे दुर्गे जय जय माँ (2)
+करुणा सागरी माँ
+काली कपालिनी माँ
+जगदोद्धारिणी माँ
+(अम्बा) दुर्गे जय जय (साई) माँ
 ## Meaning
 
 Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is adorned with a garland of human skulls (represents the destruction of our ego) and who uplifts the whole world. Victory to Mother Durga who is none other than our dear Mother Sai.

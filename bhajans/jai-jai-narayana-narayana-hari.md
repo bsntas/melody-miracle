@@ -33,6 +33,17 @@ Narayana Hari Jai Jai Narayana Hari
 Sriman Narayana Narayana Hari Hari
 Sai Narayana Narayana Hari Hari
 
+## Lyrics (Devanagari)
+
+जय जय नारायण नारायण हरि हरि
+श्रीमान नारायण नारायण हरि हरि
+साई नारायण नारायण हरि हरि
+अलख निरंजन हरि हरि
+असुर निखंडन हरि हरि [ श्रीमान नारायण ... ]
+
+नारायण हरि जय जय नारायण हरि
+श्रीमान नारायण नारायण हरि हरि
+साई नारायण नारायण हरि हरि
 ## Meaning
 
 Victory be to Lord Narayana who is glorified as Hari, who is none other than Lord Sai. Sing the glory of Lord Hari, the attributeless and the blemishless one who vanquished the demonic forces.

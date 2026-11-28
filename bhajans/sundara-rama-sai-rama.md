@@ -29,6 +29,14 @@ Munijana Poojita Taraka Naama
 Sath Chith Ananda Swaroopa Naam (2)
 Sai Ram Sai Ram (4)
 
+## Lyrics (Devanagari)
+
+सुंदर राम साई राम
+सुगुनाथीथ मेघ श्याम
+सृष्टि स्थिति लय करण राम
+मुनिजन पूजित तारक नाम
+सत् चित्त आनंद स्वरूप नाम (2)
+साई राम साई राम (4)
 ## Meaning
 
 Oh Beautiful Rama, your virtues are of highest order, your color is that of dark clouds, you are responsible for Creation and existence, you are adored by sages, you are the liberator from the cycle of birth and death and you are always in bliss.

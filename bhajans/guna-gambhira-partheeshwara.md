@@ -28,6 +28,12 @@ Prema Hrudaya Sanchara Sayeesha [ Guna Gambhira ... ]
 Gaana Vilola Ananda Roopa
 Mangala Kara Hey Prashanti Nivasa [ Prema Hrudaya ... ]
 
+## Lyrics (Devanagari)
+
+गुण गंभीर पर्तीश्वर
+प्रेम हृदय संचार साईश [ गुण गंभीर ... ]
+गान विलोल आनंद रूप
+मंगल कर हे प्रशांति निवास [ प्रेम हृदय ... ]
 ## Meaning
 
 Lord Sai, the Lord of Puttaparthi, is the salient embodiment of all good qualities. Lord Sathya Sai resides in hearts filled with Love. He is the beloved of devotional singing. He is the personification of bliss. He is the giver of auspiciousness. He resides in Prasanthi Nilayam.

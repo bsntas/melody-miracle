@@ -27,6 +27,13 @@ Sai Rama Harey Govinda Sai Krishna Harey Govinda
 Deena Dayalu Govinda Prema Swaroopa Govinda
 Govinda Hari Govinda (3)
 
+## Lyrics (Devanagari)
+
+नंद कुमार गोविंद नवनीत चोर गोविंद
+श्रीनिवास हरि गोविंद श्रित जन पाल गोविंद [ नंद कुमार ... ]
+साई राम हरे गोविंद साई कृष्ण हरे गोविंद
+दीन दयालु गोविंद प्रेम स्वरूप गोविंद
+गोविंद हरि गोविंद (3)
 ## Meaning
 
 I sing of the son of Nanda, the protector of cows; the One Who stole butter and who is the Lord of cows (all beings)! Oh Lord of Lakshmi! You are One that protects those that seek refuge in you. You are Sairam, you are Sai Krishna. You are the One that is compassionate towards the downtrodden and you are the form of Divine Love. You are the protector of cows (all beings), Lord Vishnu.

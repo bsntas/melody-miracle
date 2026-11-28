@@ -29,6 +29,12 @@ Hey Deena Pala Gopala
 Meera Ke Prabhu Giridhara Bala
 Giridhara Bala Sai Gopala
 
+## Lyrics (Devanagari)
+
+हे विश्व पाल गोपाल
+हे दीन पाल गोपाल
+मीरा के प्रभु गिरिधर बाल
+गिरिधर बाल साई गोपाल
 ## Meaning
 
 Sing the glory of Lord Gopala who sustains the whole Universe and the protector of the downtrodden. He held aloft the Govardhana Mountain and is the Lord of Meera. He is verily Lord Sai.

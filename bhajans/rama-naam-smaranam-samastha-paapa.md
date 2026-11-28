@@ -26,6 +26,11 @@ Rama Naam Smaranam Samastha Paapa Haranam
 Kaama Krodha Haranam Raghuveera Naama Smaranam
 Deena Janodharanam Bhavaabdhi Dukha Haranam
 
+## Lyrics (Devanagari)
+
+राम नाम स्मरणम समस्थ पाप हरणम्
+काम क्रोध हरणम् रघुवीर नाम स्मरणम
+दीन जनोद्धारणाम भवाब्धि दुख हरणम्
 ## Meaning
 
 Contemplating on the Name of Rama destroys all sins. Remembering the Name of the Hero of Raghu Dynasty (Rama) destroys desire and anger. Serving the hapless and the forlorn destroys the sorrows of the cycle of birth and death.

@@ -31,6 +31,14 @@ Shashi Vadana Alankruta Kesha
 Sundara Sai Ananda Dayi
 Daya Sagara Karunakara Sai Guru Deva
 
+## Lyrics (Devanagari)
+
+दीन नाथ साई गुरु नाथ
+प्रेम स्वरूप शांति प्रदाता [ दीन नाथ ... ]
+जय जय गुरु देव सत्चिदानंद
+शशि वदन अलंकृत केश
+सुंदर साई आनंद दायी
+दया सागर करुणाकर साई गुरु देव
 ## Meaning
 
 O Divine Preceptor Sai, the Lord of the destitute, You are the embodiment of love. You grant peace to the devotees. Victory unto You, O Lord, the embodiment of truth, awareness and bliss, who has a face like the moon, decorated with a crown of hair. O Sai, You are the ocean of compassion and kindness.

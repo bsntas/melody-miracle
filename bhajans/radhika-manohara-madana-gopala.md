@@ -28,6 +28,12 @@ Deena Vatsala Hey Raja Gopala
 Bhaktha Jana Mandara Venu Gopala
 Muralidhara Hey Gaana Vilola
 
+## Lyrics (Devanagari)
+
+राधिका मनोहर मदन गोपाल
+दीन वत्सल हे राज गोपाल
+भक्त जन मंदार वेणु गोपाल
+मुरलीधर हे गान विलोल
 ## Meaning
 
 Sing the glory of Lord Krishna (Gopala), who attracts Radha's mind. We bow to Him, the protector of the meek, the Royal Lord. He who enchants the devotees with his divine flute music and songs, our salutations to Thee!

@@ -30,6 +30,12 @@ Deenon Ke Dukha Harthey Baba [ O Baba ... ]
 Ram Hi Baba Krishna Hi Baba
 Nara Dehi Narayan Baba (2)
 
+## Lyrics (Devanagari)
+
+ओ बाबा साई बाबा
+दीनों के दुख ह्रदय बाबा [ ओ बाबा ... ]
+राम ही बाबा कृष्ण ही बाबा
+नर देहि नारायण बाबा (2)
 ## Meaning
 
 O Lord Sai Baba, please remove the miseries of the meek. You are none other than Lord Rama, Krishna and Narayana who has incarnated as Lord Sai Baba.

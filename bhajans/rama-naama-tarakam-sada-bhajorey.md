@@ -26,6 +26,12 @@ Rama Naama Tarakam Sada Japo Rey [ Rama Naama ... ]
 Sai Darshanam Paapa Nashanam
 Sai Sparshanam Moksha Dayakam
 
+## Lyrics (Devanagari)
+
+राम नाम तारकम सदा भजो रे
+राम नाम तारकम सदा जपो रे [ राम नाम ... ]
+साई दर्शनम पाप नाशनम
+साई स्पर्शनं मोक्ष दायकम
 ## Meaning
 
 Always worship Lord Rama who helps to liberate oneself. Incessantly chant the liberating name of Rama. The darshan (sight) of Sai liberates one from all sins. The touch of Sai bestows enlightenment.

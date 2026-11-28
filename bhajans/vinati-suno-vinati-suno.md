@@ -32,6 +32,16 @@ Sada Ananda Dayini Ma
 Sadashiva Priya Sai Ma
 Sathya Sai Ma
 
+## Lyrics (Devanagari)
+
+विनती सुनो विनती सुनो
+विनती सुनो माँ विनती सुनो
+माँ विनती सुनो
+संकट हरिणी संतोषी माँ
+साधु जन प्रिय साई माँ
+सदा आनंद दायिनी माँ
+सदाशिव प्रिय साई माँ
+सत्य साई माँ
 ## Meaning
 
 O Mother Parvathi, You are very dear to Lord Shiva, You bestow happiness to all, You are very dear to all the Saints. O Mother Santoshi, You are the annihilator of all sufferings. O Mother Sai, who is none other than Mother Parvathi, please listen to my pleadings.

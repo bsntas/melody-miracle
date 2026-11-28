@@ -32,6 +32,14 @@ Parama Dayaghana Sai Shankara
 Eshwaramba Nandana Parthi Shankara
 Paramananda Prabhu Parameshwara
 
+## Lyrics (Devanagari)
+
+साई शंकर शम्भो शंकर
+नटन मनोहर जय अभयंकर
+चंद्रकलाधर गौरी शंकर
+परम दयाघन साई शंकर
+ईश्वराम्बा नंदन पर्ती शंकर
+परमानंद प्रभु परमेश्वर
 ## Meaning
 
 Salutations to Lord Sai of Parthi, the Son of Eshwaramba. O Lord Sai, You are none other than Lord Shankara (Shiva) who is fond of dance, who bestows victory, who wears the crescent-shaped moon on the head and the consort of Gowri (Parvathi). You are the most compassionate one who is always in bliss.

@@ -16,6 +16,12 @@ Parthi Pureeshwari Palaya Maam
 Jaya Bhuvaneshwari Raja Rajeshwari
 Vara Dayini Amba Palaya Maam
 
+## Lyrics (Devanagari)
+
+जय जगदीश्वरी अखिलन्देश्वरि
+पर्ती पुरीश्वरी पालय माम्
+जय भुवनेश्वरी राज राजेश्वरी
+वर दायिनी अम्बा पालय माम्
 ## Meaning
 
 Victory to the Mother of the Universe, Mother Sai, the resident of Puttaparthi and the bestower of wishes. O Mother Sai, kindly protect me.

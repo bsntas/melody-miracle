@@ -30,6 +30,14 @@ Sathya Swaroopa Shanthi Pradayaka Rama Jai Jai Ram
 Amrutha Bhaashi Abhaya Pradayaka Rama Jai Jai Ram
 Anatha Natha Deena Natha Rama Jai Jai Ram [ Sai Rama ]
 
+## Lyrics (Devanagari)
+
+राम जय जय राम साई राम जय जय राम
+राजीव लोचन राघव सुंदर राम जय जय राम
+साई राम जय जय राम
+सत्य स्वरूप शांति प्रदायक राम जय जय राम
+अमृत भाषी अभय प्रदायक राम जय जय राम
+अनाथ नाथ दीन नाथ राम जय जय राम [ साई राम ]
 ## Meaning
 
 Glory be to Rama, the lotus eyed One, the handsome King, Glory be to Sai Rama. Rama is the personification of Truth; grants Peace and freedom from fear. Glory to the One of nectarine words. Rama, the refuge of the forlorn, Lord Sai Rama.

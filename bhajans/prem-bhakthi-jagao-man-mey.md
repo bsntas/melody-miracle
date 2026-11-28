@@ -29,6 +29,12 @@ Aao Merey Hruday Mey Baba
 Tum Ho Deena Janon Ke Baba
 Tum Ho Bhaktha Janon Ke Sai [ Aao Merey ... ]
 
+## Lyrics (Devanagari)
+
+प्रेम भक्ति जगाओ मन मे
+आओ मेरे ह्रदय मे बाबा
+तुम हो दीन जनों के बाबा
+तुम हो भक्त जनों के साई [ आओ मेरे ... ]
 ## Meaning
 
 Oh Lord Sai Baba! Welcome to my heart and please awake within me the love and devotion for Thee. You are the support of those who are meek. You are the dear Sai of the devoted.

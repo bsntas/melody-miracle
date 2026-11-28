@@ -27,6 +27,12 @@ Panduranga Vittaley Sathya Narayana
 Ranga Ranga Mohana Ranga
 Jaya Hari Vittala Jaya Sai Vittala
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्ठले हरि नारायण
+पांडुरंग विट्ठले सत्य नारायण
+रंग रंग मोहन रंग
+जय हरि विट्टल जय साई विट्टल
 ## Meaning
 
 Oh Lord Panduranga, the dweller of Pandharpur, thou art Lord Hari. Oh Lord of Pandharpur, Oh Sathya Narayana, the enchanting director of the drama of life, victory to You, Oh Sai Vittala.

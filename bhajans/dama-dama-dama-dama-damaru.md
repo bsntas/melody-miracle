@@ -31,6 +31,14 @@ Nachey Pralayankara Nacheyrey
 Srishti Shankara Laya Pralayankara
 Nacherey Shiva (Sai) Nacherey
 
+## Lyrics (Devanagari)
+
+दम दम दम दम डमरू बाजे
+नाचे शंकर नाचे रे [ दम दम ... ]
+तुंग हिमाचल श्रिंग निवासित
+नाचे प्रलयंकर नचैये
+सृष्टि शंकर लय प्रलयंकर
+नाचे रे शिव (साई) नाचे रे
 ## Meaning
 
 O Lord Shankara (Shiva), dance in rhythm with the Damaru (drum), You are the one who dwells at the peak of highest ice-laden mountain, Himachala, You perform the cosmic dance of creation, sustenance and destruction. Dance O Lord Sai Shiva.

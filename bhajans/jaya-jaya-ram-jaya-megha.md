@@ -28,6 +28,12 @@ Dasharatha Nandana Danava Bheema
 Jagadabhi Ram Janaki Ram
 Suramuni Vanditha Sundara Ram
 
+## Lyrics (Devanagari)
+
+जय जय राम जय मेघ श्याम
+दशरथ नंदन दानव भीम
+जगदाभी राम जानकी राम
+सुरमुनि वन्दित सुंदर राम
 ## Meaning
 
 Victory to Lord Rama, the one who is deep blue in complexion, the son of Dasharatha and the uprooter of the demonic clan. He is the consort of Mother Janaki, the Lord of the world and is worshipped by the sages.

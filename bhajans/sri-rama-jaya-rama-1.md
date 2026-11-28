@@ -31,6 +31,14 @@ Sita Rama Sri Raghu Rama
 Sri Ram Jaya Ram
 Sri Rama Jaya Rama Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम
+दाशरथे जय रघु राम
+कल्याण राम कोदंड राम
+सीता राम श्री रघु राम
+श्री राम जय राम
+श्री राम जय राम सत्य साई राम
 ## Meaning
 
 Victory to Lord Rama of Raghu dynasty, the son of Dasharatha and the consort of Mother Sita. Victory to the one who wields the Kodanda bow and who bestows welfare on all. Victory to Lord Sathya Sai who is verily Lord Rama.

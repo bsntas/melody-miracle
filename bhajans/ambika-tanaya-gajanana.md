@@ -31,6 +31,14 @@ Tribhuvana Palaka Mangala Dayaka
 Vidya Buddhi Siddhi Pradayaka
 Paahi Ganesha Vinayaka (2)
 
+## Lyrics (Devanagari)
+
+अम्बिका तनय गजानन
+गजवदन गणनाथ गजानन
+पाहि गणेश विनायक
+त्रिभुवन पालक मंगल दायक
+विद्या बुद्धि सिद्धि प्रदायक
+पाहि गणेश विनायक (2)
 ## Meaning
 
 O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protect us. You are the sustainer of the three worlds, the one who confers auspiciousness, knowledge, wisdom and success.

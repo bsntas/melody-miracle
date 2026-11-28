@@ -29,6 +29,11 @@ Harey Krishna Madhusudhana
 Harey Krishna Guna Ranjana
 Harey Krishna Yadu Nandana
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण मधुसूदन
+हरे कृष्ण गुण रंजन
+हरे कृष्ण यदु नंदन
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-madhusudhana.mp3)

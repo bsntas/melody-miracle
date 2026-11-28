@@ -26,6 +26,12 @@ Sita Rama Sai Rama
 Sundara Naama Hey Ghana Shyama
 Radhey Shyama Sai Rama
 
+## Lyrics (Devanagari)
+
+आत्माभि राम आनंद राम
+सीता राम साई राम
+सुंदर नाम हे घन श्याम
+राधे श्याम साई राम
 ## Meaning
 
 Chant the sweet names of Lord Rama, Ghana Shyama, Radhey Shyama, Sai Rama, the indweller of our hearts and embodiment of bliss.

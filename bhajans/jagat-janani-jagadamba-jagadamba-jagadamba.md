@@ -28,6 +28,14 @@ Sharada Sangeeta Vadini
 Nava Durge Nava Roopa Dharini
 Amba Bhavani Jagadamba Bhavani (2)
 
+## Lyrics (Devanagari)
+
+जगत जननी जगदम्बा जगदम्बा जगदम्बा भवानी
+महिषासुर मर्दिनी कल्याणी
+शुम्भ निशुंभ प्राण हारिणी [ जगत जननी ... ]
+शारदा संगीत वादिनी
+नव दुर्गे नव रूप धारिणी
+अम्बा भवानी जगदम्बा भवानी (2)
 ## Meaning
 
 Mother Bhavani is the Universal Mother who vanquished the demon Mahishasura as well as demons Shumbha and Nishumbha to promote the welfare of the world. Mother Sharada plays sublime notes on Her Veena and Mother Durga assumes nine different forms. Glory to the Divine Mother.

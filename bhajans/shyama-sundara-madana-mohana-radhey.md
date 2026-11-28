@@ -30,6 +30,13 @@ Radhey Gopal Bhajo Radhey Gopal
 Shankha Chakra Gadadhara Radhey Gopal
 Jai Radhey Gopal [ Radhey Gopal ... ]
 
+## Lyrics (Devanagari)
+
+श्याम सुंदर मदन मोहन राधे गोपाल
+जय राधे गोपाल
+राधे गोपाल भजो राधे गोपाल
+शंख चक्र गदाधर राधे गोपाल
+जय राधे गोपाल [ राधे गोपाल ... ]
 ## Meaning
 
 Chant the various names of Lord Krishna such as, Shyama Sundara, Madana Mohana, Shankha Chakra Gadadhara, Radhey Gopala, Murali Manohara etc.

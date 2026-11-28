@@ -30,6 +30,14 @@ Shanthi Swaroopa Prema Swaroopa
 Shirdi Swaroopa Parthi Swaroopa
 Deva Deva Deva Sathya Sai Deva
 
+## Lyrics (Devanagari)
+
+ब्रह्म स्वरूप नाद स्वरूप
+सत्य स्वरूप धर्म स्वरूप [ ब्रह्म स्वरूप ... ]
+ज्योति स्वरूप दिव्य स्वरूप
+शांति स्वरूप प्रेम स्वरूप
+शिरडी स्वरूप पर्ती स्वरूप
+देव देव देव सत्य साई देव
 ## Meaning
 
 O Lord Sathya Sai, You are the Supreme Brahman (Universal God), the embodiment of the primordial sound Om. You are truth, righteousness, effulgence, peace and divine love. You are the resident of Shirdi and Parthi.

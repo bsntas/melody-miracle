@@ -29,6 +29,12 @@ Keertan Karoon Main Sai Tumharey [ Aao Aao ... ]
 Tum Ho Merey Nayanon Ke Taarey
 Darshan Do Jeevan Ke Saharey
 
+## Lyrics (Devanagari)
+
+आओ आओ साई प्यारे
+कीर्तन करूँ मैं साई तुम्हारे [ आओ आओ ... ]
+तुम हो मेरे नयनों के तारे
+दर्शन दो जीवन के सहारे
 ## Meaning
 
 Welcome, O beloved Lord Sai, I sing Your glory. O Supreme Lord, You are the twinkling star of my eyes. O companion of my life, kindly grant us Your Divine Darshan.

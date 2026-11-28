@@ -29,6 +29,15 @@ Janani Jagat Janani
 Jaya Jaya Jaya Jagat Janani
 Jagat Janani
 
+## Lyrics (Devanagari)
+
+जननी जगत जननी
+जय जय जय जगत जननी
+जगदोद्धारिणी साई माँ
+भाव भय हरिणी भारती माँ
+जननी जगत जननी
+जय जय जय जगत जननी
+जगत जननी
 ## Meaning
 
 Praises be to Mother of the Universe. Mother Sai sustains and nourishes the Universe, removes the fear of successive births.

@@ -28,6 +28,12 @@ Guruvayur Pura Hari Deva
 Hari Narayana Jaya Narayana
 Sharanam Sharanam Sai Deva
 
+## Lyrics (Devanagari)
+
+गुरु देव गुरु देव
+गुरुवायुर पुर हरि देव
+हरि नारायण जय नारायण
+शरणम शरणम साई देव
 ## Meaning
 
 Victory to the Divine Preceptor, Lord Sai, You are verily Lord Narayana (Hari), the Lord of Guruvayur (a place in Kerala). We surrender to You, O Lord Sai.

@@ -30,6 +30,13 @@ Bhaavatheetha Bhaava Gochara
 Kaalatheetha Kaala Bhairava
 Jai Jagadeeshwara Omkareshwara (5)
 
+## Lyrics (Devanagari)
+
+शिरडी निवास साई शंकर
+पर्ती निवास साई शंकर
+भावाथीथ भाव गोचर
+कालाथीथ काल भैरव
+जय जगदीश्वर ओंकारेश्वर (5)
 ## Meaning
 
 Glory to Lord Sai Shankara who is the embodiment of Shirdi Baba and Parthi Baba, and who is beyond time and imagination. Victory to Lord Sai, the Lord of the world and who is the very embodiment of Om.

@@ -30,6 +30,14 @@ Kamakshi Karuna Katakshi
 Karunya Lavanya Akhilandeshwari
 Jagadeeshwari Amba Shiva (Sai) Shankari
 
+## Lyrics (Devanagari)
+
+जगन्माते जगत जननी
+जगदीश्वरी अम्बा शिव शंकरी
+श्री चक्र वासिनी शिव शक्ति रूपिणी
+कामाक्षी करुणा कटाक्ष
+कारुण्य लावण्य अखिलन्देश्वरि
+जगदीश्वरी अम्बा शिव (साई) शंकरी
 ## Meaning
 
 Victory to the Divine Mother Shankari (Parvathi), the consort of Shiva, who protects the entire Universe. The manifestation of Shakthi (cosmic energy), she is the resident of the Sri Chakra (divine symbol). With Her beautiful lotus-shaped eyes, Her glance itself showers compassion on Her devotees.

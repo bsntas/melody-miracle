@@ -29,6 +29,12 @@ Radha Vallabha Raasa Vilola [ Jaya Govinda ... ]
 Nanda Mukunda Goparipala
 Munijana Vanditha Murali Gopala
 
+## Lyrics (Devanagari)
+
+जय गोविंद जय गोपाल
+राधा वल्लभ रास विलोल [ जय गोविंद ... ]
+नंद मुकुंद गोपरिपाल
+मुनिजन वन्दित मुरली गोपाल
 ## Meaning
 
 Chant the name of Gopala, the consort of Radha, who is fond of the Raasa leela (divine folk dance with Gopis). He is the son of Nanda and the protector of cows, who is worshipped by sages and who plays the flute.

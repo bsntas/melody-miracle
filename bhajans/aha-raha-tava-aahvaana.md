@@ -31,6 +31,13 @@ Hindu Bauddha Sikha, Jaina Paarasika, Musalmaana Kiristaani
 Purab Pashchim Vaasi, Tava Simhaasana Paasi
 Prema Vahini
 
+## Lyrics (Bengali)
+
+াহ রাহা ট্যাব আহ্বাণ প্রচারিথা
+সুনিশিথা উদার বাণী
+হিন্দু বৌদ্ধ শিক্ষা, যায়না পারসিক, মুসলমান কিরিসতানি
+পূর্ব পশ্চিম ভাসি, ট্যাব সিমহাসনা পাশি
+প্রেম বাহিনী
 ## Meaning
 
 Day and night Your voice goes out from land to land calling the Hindus, Buddhists, Sikhs, Jains, Parsees, Muslims and Christians round Thy throne. The East and the West join hands in their prayers to Thee, and the garland of Love is woven. Glory to Thee the eternal stream of Love.

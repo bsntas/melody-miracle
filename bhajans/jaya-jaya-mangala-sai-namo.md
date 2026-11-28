@@ -29,6 +29,12 @@ Jaya Partheeshwara Sai Namo [ Jaya Jaya ... ]
 Shiva Shaktheeshwara Sai Namo
 Sri Shaileshwara Sai Namo
 
+## Lyrics (Devanagari)
+
+जय जय मंगल साई नमो
+जय पर्तीश्वर साई नमो [ जय जय ... ]
+शिव शक्तीश्वर साई नमो
+श्री शैलेश्वर साई नमो
 ## Meaning
 
 Prostrations to Lord Sai, the Lord of Parthi, the embodiment of Shiva and Shakthi (Matter and Energy) who also dwells at Shaila Mountains.

@@ -30,6 +30,13 @@ Sai Rama Rama Rama Ram (2)
 Hey Patitha Pavana Sai Rama Ram
 Bhaktha Vatsala Sai Rama Ram [ Sai Rama ... ]
 
+## Lyrics (Devanagari)
+
+हे दीन दयालु साई राम राम
+परम कृपालु साई राम राम
+साई राम राम राम राम (2)
+हे पतित पावन साई राम राम
+भक्त वत्सल साई राम राम [ साई राम ... ]
 ## Meaning
 
 Repeat the name of Sai Rama, the redeemer of the forlorn, the ever compassionate, the uplifter of the oppressed and the one who is ever endearing to His devotees.

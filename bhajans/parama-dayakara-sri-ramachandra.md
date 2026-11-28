@@ -17,6 +17,13 @@ Sri Ram Jaya Ram Jaya Jaya Ram (2) [ Parama Dayakara ... ]
 Jagadabhi Ram Nayanabhi Ram
 Jagadodhara Nayanabhi Ram [ Sri Ram ... ]
 
+## Lyrics (Devanagari)
+
+परम दयाकर श्री रामचंद्र
+परमानंद श्री साई राम
+श्री राम जय राम जय जय राम (2) [ परम दयाकर ... ]
+जगदाभी राम नयनभी राम
+जगदोद्धार नयनभी राम [ श्री राम ... ]
 ## Meaning
 
 Victory to the supremely merciful Lord Rama who is verily Lord Sai, the eternally blissful one. He is the protector of the Universe who has pleasing eyes.

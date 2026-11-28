@@ -17,6 +17,13 @@ Ramaya Charanam Krishnaya Charanam
 Saishwaraya Namasthey Namasthey
 Sri Guru Charanam Sadguru Charanam [ Prabhu Sai ... ]
 
+## Lyrics (Devanagari)
+
+श्री साई चरणम सत्य साई चरणम
+प्रभु साई चरणम नमस्ते नमस्ते
+रामय चरणम कृष्णाय चरणम
+ेश्वराय नमस्ते नमस्ते
+श्री गुरु चरणम सद्गुरु चरणम [ प्रभु साई ... ]
 ## Meaning
 
 Salutation at the feet of Lord Rama, Krishna, Sai, the Lord of Parthi.

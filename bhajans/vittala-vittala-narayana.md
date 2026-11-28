@@ -30,6 +30,15 @@ Paramatma Narayana
 Jaya Parthi Vasa Narayana
 Narayana Hari (Sai) Narayana
 
+## Lyrics (Devanagari)
+
+विट्टल विट्टल नारायण
+पांडुरंग विट्टल नारायण
+श्री रंगनाथ नारायण [ विट्टल विट्टल ... ]
+परमेष नारायण
+परमात्मा नारायण
+जय पर्ती वास नारायण
+नारायण हरि (साई) नारायण
 ## Meaning
 
 Victory to Lord Panduranga Vittala who is verily Lord Narayana. He is the Supreme Lord and the highest Soul. He is the one who resides at Parthi as Lord Sai.

@@ -18,6 +18,14 @@ Parvathi Putra Sri Gana Natha
 Jagadodhara Jaya Gana Natha
 Sharanam Sharanam Gana Natha
 
+## Lyrics (Devanagari)
+
+गण नाथ गण नाथ
+मूषिक  वाहन जय गण नाथ
+मंगल दायक गण नाथ (शुभ) [ गण नाथ ... ]
+पार्वती पुत्र श्री गण नाथ
+जगदोद्धार जय गण नाथ
+शरणम शरणम गण नाथ
 ## Meaning
 
 Surrender to Lord Ganesha, Lord of the Ganaas, the one who rides the Mooshika (mouse) and who gives us all types of auspiciousness. He is the son of goddess Parvathi and He uplifts the whole world.

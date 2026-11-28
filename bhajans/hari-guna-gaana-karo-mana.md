@@ -28,6 +28,12 @@ Sai Guna Gaana Karo Mana Mero
 Harey Rama Harey Krishna Krishna Krishna Sai Krishna
 Sai Guna Gaana Karo Mana Mero (2)
 
+## Lyrics (Devanagari)
+
+हरि गुण गान करो मन मेरो
+साई गुण गान करो मन मेरो
+हरे राम हरे कृष्ण कृष्ण कृष्ण साई कृष्ण
+साई गुण गान करो मन मेरो (2)
 ## Meaning
 
 Oh Mind! Sing blissfully the divine attributes of Hari, Rama, Krishna and Sairam.

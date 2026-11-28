@@ -29,6 +29,13 @@ Karuna Nidhey Prabhu Karunya Rama
 Bhaktha Jana Priya Palita Rama
 Parthi Pureeshwara Hey Sai Rama (2)
 
+## Lyrics (Devanagari)
+
+मोहन राम हे साई राम
+पावन नाम प्रशांति राम [ मोहन राम ... ]
+करुणा निधे प्रभु कारुण्य राम
+भक्त जन प्रिय पलीत राम
+पर्ती पुरीश्वर हे साई राम (2)
 ## Meaning
 
 The enchanting Rama is our Sai Rama. The blessed name of Prashanthi Rama, the Compassionate Lord who is full of mercy, is the beloved of the devotees.

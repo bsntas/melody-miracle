@@ -29,6 +29,13 @@ Kesari Nandana Anjani Putra
 Jaya Ho Jaya Ho Pavana Kumara (2)
 Jaya Ho Jaya Ho Pavana Kumara (2)
 
+## Lyrics (Devanagari)
+
+वायु कुमार वानर वीर
+अति बलवंत हनुमंत
+केसरी नंदन अंजनी पुत्र
+जय हो जय हो पावन कुमार (2)
+जय हो जय हो पावन कुमार (2)
 ## Meaning
 
 O Lord Hanuman, the son of Kesari and Anjana, You are the most powerful. Victory to You, O blessed son of the Wind God (born to Kesari and Anjana out of boon from the Lord of Wind).

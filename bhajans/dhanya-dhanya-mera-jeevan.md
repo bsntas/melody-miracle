@@ -31,6 +31,13 @@ Teri Charanon Mey Aaya Prabhuji [ Dhanya Dhanya ... ]
 Teri Leela Sabse Nyaari
 Teri Mahima Jeevan Daatri
 
+## Lyrics (Devanagari)
+
+धन्य धन्य मेरा जीवन प्रभुजी
+तेरा दर्शन पाय मैंने
+तेरी चरणों मे आय प्रभुजी [ धन्य धन्य ... ]
+तेरी लीला सबसे न्यारी
+तेरी महिमा जीवन दात्री
 ## Meaning
 
 O Lord Sai, my life is blessed as I have received Your Divine Darshan and have offered myself at Thy Lotus Feet. O Lord, Your Divine Miracles are unique and life bestowing. Glory to Thee O Lord Sai.

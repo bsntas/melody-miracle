@@ -31,6 +31,14 @@ Sur Sangeet Sajaanewala
 Bansidhara Ghana Shyama
 Hey Parthi Pureeshwara Shyama
 
+## Lyrics (Devanagari)
+
+बंसी बजाओ मन मंदिर मे
+बंसीधर घन श्याम
+हे मुरली मनोहर श्याम
+सुर संगीत सजानेवाल
+बंसीधर घन श्याम
+हे पर्ती पुरीश्वर श्याम
 ## Meaning
 
 O Lord Krishna, play Your flute in the Temple of my mind. Your complexion is that of dark rainclouds. You give music its beauty. You are none other than Lord Sai, the Lord of Puttaparthi.

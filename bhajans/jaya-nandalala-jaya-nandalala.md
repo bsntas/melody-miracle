@@ -29,6 +29,13 @@ Vishwa Vanditha Vijaya Gopala
 Veda Vedantha Venu Gopala
 Radha Vallabha Raasa Vilola
 
+## Lyrics (Devanagari)
+
+जय नंदलाल जय नंदलाल
+गोपी लोल गोकुल बाल [ जय नंदलाल ... ]
+विश्व वन्दित विजय गोपाल
+वेद वेदांत वेणु गोपाल
+राधा वल्लभ रास विलोल
 ## Meaning
 
 Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danced the celestial dance with the Gopis. Lord Gopala who holds the flute in His hand, is worshipped by the entire Universe and He is the origin of Vedas and Upanishads.

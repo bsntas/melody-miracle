@@ -31,6 +31,14 @@ Raghupathi Raghava Raja Ram Naam
 Hrudaya Vihari Sri Sathya Sai Ram
 Gowri Manohara Shankara Naam Bhajo
 
+## Lyrics (Devanagari)
+
+मधुवन मुरली गुण गाओ
+मधुसूदन हरि नाम जपो [ मधुवन मुरली ... ]
+व्रज गोपी प्रिय राधे श्याम नाम
+रघुपति राघव राज राम नाम
+हृदय विहारी श्री सत्य साई राम
+गौरी मनोहर शंकर नाम भजो
 ## Meaning
 
 Sing the glory of Lord Krishna, the one with the Flute, who moves about in the forest and who is the slayer of demon Madhu. Chant the name of Shyam, the beloved Radha and the Gopis of Brindavan. Chant the name of Lord Rama of the Raghu dynasty and Lord Shankara (Shiva) who charms Mother Gowri and the name of Lord Sathya Sai who resides in everyone's heart.

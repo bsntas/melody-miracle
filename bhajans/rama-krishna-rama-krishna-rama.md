@@ -26,6 +26,12 @@ Sri Hari Madhava Govinda Keshava [ Rama Krishna ... ]
 Nanda Nanda Shyama Govinda
 Pandari Natha Panduranga Bhajorey
 
+## Lyrics (Devanagari)
+
+राम कृष्ण राम कृष्ण राम कृष्ण भजो रे
+श्री हरि माधव गोविंद केशव [ राम कृष्ण ... ]
+नंद नंद श्याम गोविंद
+पंढरी नाथ पांडुरंग भजो रे
 ## Meaning
 
 Sing the Glory of Rama, Krishna, Hari, Madhava, Govinda and Keshava. Sing the Glory of Shyama, the son of Nanda and Panduranga, the Lord of Pandharpur.

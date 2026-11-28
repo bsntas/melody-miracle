@@ -29,6 +29,13 @@ Muralidharam Mana Mohanam Nanda Nandanam
 Achyutham Paramatmajam Hey Sai Sundaram
 Hey Sai Sundaram (2)
 
+## Lyrics (Devanagari)
+
+मोहनम मधुसूदनम जय राधा गोविंदम्
+केशवम् नारायणं माधवं मुकुन्दं [ मोहनम मधुसूदनम ... ]
+मुरलीधरम मन मोहनम नंद नन्दनम
+अच्युतम परमात्मजं हे साई सुंदरम
+हे साई सुंदरम (2)
 ## Meaning
 
 Victory to the the Lord Krishna, the beautiful cowherd who is the beloved of Radha and the slayer of the demons Madhu and Keshi. He is known by various names, including Narayana, Madhava, and Mukunda. The son of Nanda, Lord Krishna, captivates the mind with His beautiful flute. He is imperishable as He is the Supreme Self, none other than our beautiful Lord Sathya Sai.

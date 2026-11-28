@@ -31,6 +31,13 @@ Govinda Gopala Narayana
 Govinda Govinda Narayana
 Govinda Gopala Narayana
 
+## Lyrics (Devanagari)
+
+गोविंद नारायण गोपाल नारायण
+गोविंद गोविंद नारायण
+गोविंद गोपाल नारायण
+गोविंद गोविंद नारायण
+गोविंद गोपाल नारायण
 ## Meaning
 
 Chant the names of Lord Krishna - Govinda, Gopala and Lord Narayana.

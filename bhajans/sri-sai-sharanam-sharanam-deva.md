@@ -28,6 +28,13 @@ Guru Sakshath Parabrahma Deva
 Guru Vishnu Guru Maheshwara Deva
 Sadguru Charanam Sharanam Deva (2)
 
+## Lyrics (Devanagari)
+
+श्री साई शरणम शरणम देव
+सद्गुरु मम गुरु शरणम देव [ श्री साई ... ]
+गुरु साक्षात परब्रह्म देव
+गुरु विष्णु गुरु महेश्वर देव
+सद्गुरु चरणम शरणम देव (2)
 ## Meaning
 
 I surrender at the feet of my Divine preceptor, Sai, who is none other than the all pervading Parabrahma (The Supreme Cosmic Spirit). HE is Trinity (Brahma, Vishnu and Shiva) combined in one form.

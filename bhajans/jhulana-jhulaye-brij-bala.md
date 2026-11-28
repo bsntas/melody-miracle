@@ -30,6 +30,12 @@ Jhule Nandalala Jhule Sai Bala [ Jhulana Jhulaye ... ]
 Resham Ki Dori Sone Ka Palna
 Arathi Utarey Sai Bala [ Jhule Nandala ... ]
 
+## Lyrics (Devanagari)
+
+झूलन झुलाये ब्रिज बाल
+झूले नंदलाल झूले साई बाल [ झूलन झुलाये ... ]
+रेशम की डोरी सोने का पलन
+आरती उतरे साई बाल [ झूले नन्दल ... ]
 ## Meaning
 
 Rock the swing gently, my dear Sai Krishna, the sweet child of Brij and the son of Nanda. O Sai Krishna, accept our salutations while You rock in the golden cardle, draped in silk.

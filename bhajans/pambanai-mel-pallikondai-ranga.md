@@ -30,6 +30,14 @@ Adi Mudal Ana Sai Ranga Ranga
 Maragada Vanna (Sai) Madhusudhana
 Achyutha Anantha Mukunda Govinda (2)
 
+## Lyrics (Tamil)
+
+பாம்பணை மேல் பள்ளிகொண்டாய் ரங்க ரங்க
+பர்த்தி புரியில் அவதரித்த ரங்க ரங்க [ பாம்பணை மேல் ... ]
+மூவடியால் உலகளந்த ரங்க ரங்க
+ஆதி முதல் அனா சாய் ரங்க ரங்க
+மரகத வண்ண (சாய்) மதுசூதன்
+அச்சித்த அனந்த முகுந்த கோவிந்த (2)
 ## Meaning
 
 Lord Ranga, reclining on the bed of snake has now incarnated at Parthi as Lord Sai. He is the same as the one who scaled the Universe in three steps (during the incarnation as Lord Vamana), and the dark-hued Krishna. Glory to the one who is the source of everything.

@@ -30,6 +30,13 @@ Yug Avatara Tum Ho Vishwa Shakthi Tum Ho
 Sarva Dharma Priya Sai Mahesha
 Parabrahma Tum Ho (Sai)
 
+## Lyrics (Devanagari)
+
+राम कहो कृष्ण कहो ईश्वर अल्लाह साई कहो
+बुद्ध कहो गुरु नानक कहो ज़ोहराष्ट्र महावीर येसु कहो [ राम कहो ... ]
+युग अवतार तुम हो विश्व शक्ति तुम हो
+सर्व धर्म प्रिय साई महेश
+परब्रह्म तुम हो (साई)
 ## Meaning
 
 Chant the name of all the Gods - Rama, Krishna, Eshwara (Shiva) or Allah. Chant the name of Buddha, Guru Nanak or Zohrashtra. Chant either Mahavir or Jesus. O Sai, You are the incarnation of this age. You are the power behind the Universe, the one who loves all religion equally. You are the embodiment of the Supreme One.

@@ -36,6 +36,20 @@ Nanda Bhagawan Ananda Bhagawan Nithyananda Bhagawan Brahmananda Bhagawan
 Ayodhya Bhagawan Dwaraka Bhagawan Shirdi Bhagawan Sri Parthi Bhagawan
 Rammu Bhagawan Rammu Bhagawan Rammu Bhagawan Itu Rammu Bhagawan
 
+## Lyrics (Telugu)
+
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ సాయి బాబా భగవాన్
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ సత్య సాయి భగవాన్
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ సాయి రామ భగవాన్
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ సాయి కృష్ణ భగవాన్
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ శివ సాయి భగవాన్
+ఓ భగవాన్ ఓ భగవాన్ ఓ భగవాన్ సాయి దత్త భగవాన్
+హర భగవాన్ హర భగవాన్ హర భగవాన్ హర హర భగవాన్
+ఓం భగవాన్ ఓం భగవాన్ ఓం భగవాన్ తత్ సత్ భగవాన్
+ప్రేమ భగవాన్ జ్యోతి భగవాన్ ఆత్మ భగవాన్ పరమాత్మా భగవాన్
+నంద భగవాన్ ఆనంద భగవాన్ నిత్యానంద భగవాన్ బ్రహ్మానంద భగవాన్
+అయోధ్య భగవాన్ ద్వారకా భగవాన్ షిర్డీ భగవాన్ శ్రీ పర్తి భగవాన్
+రమ్ము భగవాన్ రమ్ము భగవాన్ రమ్ము భగవాన్ ఇటు రమ్ము భగవాన్
 ## Meaning
 
 We bow to Lord Sathya Sai Baba who is the divine parent to all, who is the embodiment of truth, who grants love to one and all. We bow to Lord Sai Rama, who pleases everyone and the saviour to the devotees and Lord Sai Krishna who gives joy and protects all beings. We bow to Lord Datta (the form of the Trinity). O Lord Sai, You are the Lord Shiva, You are the eternal Truth. You are the ever effulgent Atma, the Supreme Soul. You are the ever blissful son of Nanda, the source of divine bliss. You are the Lord of Ayodhya and Dwaraka, having incarnated now at Parthi. Welcome to You, Bhagawan, hearty welcome to You, please come to me.

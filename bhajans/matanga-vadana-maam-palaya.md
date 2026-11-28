@@ -27,6 +27,11 @@ Matanga Vadana Maam Palaya
 Mouleeshwara Shiva Gowri Nandana (2)
 Mangala Dayaka Siddhi Vinayaka
 
+## Lyrics (Devanagari)
+
+मतंग वदन माम् पालय
+मौलीश्वर शिव गौरी नंदन (2)
+मंगल दायक सिद्धि विनायक
 ## Meaning
 
 O elephant-faced Lord Ganesha, protect me. O beloved son of Lord Shiva and Gowri, You are the one who bestows auspiciousness and success in our endeavors.

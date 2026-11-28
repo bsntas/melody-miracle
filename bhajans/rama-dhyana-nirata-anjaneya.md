@@ -34,6 +34,17 @@ Maayaavi Bhanjana Balabheema
 Maaravi Daya Ghana Rama Dootha
 Muni Guna Kapivara Vatatmaja [ Daasanudaasa ... ]
 
+## Lyrics (Devanagari)
+
+राम ध्यान निरत आंजनेय
+राम सेवा वृथ हनुमंत
+स्वामी मुख्य प्राण पवमान
+दैत्य कुलांतक महावीर
+अंजनाद्रि वास गुणवंत
+दासानुदास (श्री राम दास) हनुमंत [ राम ध्यान … हनुमंत ]
+मायावी भंजन बलभीम
+मारवी दया घन राम दूत
+मुनि गुण कपिवर वातात्मज [ दासानुदास ... ]
 ## Meaning
 
 Salutations to Anjaneya, who is always immersed in meditation on Lord Rama, who has taken a vow to be at service to Lord Rama and who has won the confidence of Lord Rama. Hanuman is the champion uprooter of the demon race, the storehouse of good qualities, who lives in the Anjanaadri Hills. He is the one who serves those who serve the Lord, the true servant of Lord Rama.

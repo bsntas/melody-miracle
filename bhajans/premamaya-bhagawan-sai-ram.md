@@ -29,6 +29,13 @@ Hey Dukha Bhanjana Palanhaarey
 Hey Leelamaya Apad Saharey
 Sharan Mey Lelo Sai Rama Rama Rama Ram
 
+## Lyrics (Devanagari)
+
+प्रेममय भगवान साई राम
+करुणामय साई राम राम राम राम
+हे दुख भंजन पालनहारे
+हे लीलामय आपद् सहारे
+शरण मे लेलो साई राम राम राम राम
 ## Meaning
 
 Lord Sai Rama, You are the personification of Love and compassion, who destroys our miseries, who takes care of our troubles, Oh Lord, take us in Your fold. We surrender at Your Feet.

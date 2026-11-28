@@ -29,6 +29,13 @@ Hrudaya Nivasini Sai Ma
 Abhaya Pradayini Sai Ma
 Gaana Vinodini Ma Sai Ma Sai Ma
 
+## Lyrics (Devanagari)
+
+करुणामयी जननी माँ
+हे प्रेम स्वरूपिणी माँ [ करुणामयी जननी माँ]
+हृदय निवासिनी साई माँ
+अभय प्रदायिनी साई माँ
+गान विनोदिनी माँ साई माँ साई माँ
 ## Meaning
 
 Oh Mother Sai, You are the most compassionate one, personification of Love, the one residing in our hearts. Oh Mother, You enjoy music and are the protector of this world.

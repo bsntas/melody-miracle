@@ -30,6 +30,13 @@ Hrudaya Nivasini Akhilandeshwari
 Tripura Sundari Veena Vadini
 Dasha Bhuja Dharini Asura Vinashini [ Tribhuvana Palini ... ]
 
+## Lyrics (Devanagari)
+
+करुणा स्वरूपिणी राज राजेश्वरी
+त्रिभुवन पालिनी पर्ती पुरीश्वरी
+हृदय निवासिनी अखिलन्देश्वरि
+त्रिपुर सुंदरी वीणा वादिनी
+दश भुज धारिणी असुर विनाशिनी [ त्रिभुवन पालिनी ... ]
 ## Meaning
 
 Salutations to Mother Sai residing in Parthi, who is the embodiment of compassion, the one who is ruler of the three worlds, the one residing in everyone's hearts, the one who is the most beautiful in all the three worlds and the one who annihilated demons.

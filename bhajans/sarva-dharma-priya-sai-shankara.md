@@ -32,6 +32,16 @@ Sadananda Dayaka Shankara
 Shankara Sai Shankara (2)
 Shankara Parthi Shankara (2)
 
+## Lyrics (Devanagari)
+
+सर्व धर्म प्रिय साई शंकर
+सर्व धर्म सेवित शंकर
+सर्व जन पूजित शंकर
+सर्व लोक नायक शंकर
+सर्व पाप क्षयकार शंकर
+सदानंद दायक शंकर
+शंकर साई शंकर (2)
+शंकर पर्ती शंकर (2)
 ## Meaning
 
 Glory to Lord Shiva (Shankara), the one who encompasses all religions, the one who is worshipped by all, the one who is the Lord of the Universe, the one who destroys all sins and the one who is always in bliss. Bow to Lord Sai of Parthi who is the very embodiment of Lord Shankara.

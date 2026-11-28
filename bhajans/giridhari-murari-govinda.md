@@ -28,6 +28,12 @@ Ghana Shyama Murari Gopala [ Giridhari ... ]
 Radhey Krishna Murari Govinda
 Sathya Sai Murari Gopala
 
+## Lyrics (Devanagari)
+
+गिरिधारी मुरारी गोविंद
+घन श्याम मुरारी गोपाल [ गिरिधारी ... ]
+राधे कृष्ण मुरारी गोविंद
+सत्य साई मुरारी गोपाल
 ## Meaning
 
 Chant the name of Giridhari Govinda who is the destroyer of the demon 'Mura' chant the name of Radha Krishna and Sathya Sai Gopala.

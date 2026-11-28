@@ -29,6 +29,14 @@ Tum Ho Baba Deena Dayala
 Tum Ho Baba Parama Krupala
 Tum Ho Karuna Nidhan (Baba) [ Darshana Do Sai ... ]
 
+## Lyrics (Devanagari)
+
+दर्शन दो दर्शन दो
+दर्शन दो साई भगवान [ दर्शन दो ... ]
+तुम हो बाबा नटवर लाला
+तुम हो बाबा दीन दयाल
+तुम हो बाबा परम कृपाल
+तुम हो करुणा निधन (बाबा) [ दर्शन दो साई ... ]
 ## Meaning
 
 O Lord Sai, grant me Darshan, the vision of Your holy form. You are the sustainer of the entire world, You have Shirdi as Your holy abode. O Lord, with Your Love and supreme compassion, You destroy the ill-effects of this Kali age. O Lord of Shirdi and Parthi, You are the treasure house of compassion. O Supreme Lord of Parthi, You are the refuge to the destitute. O Lord, who resides in Shirdi, please grant me Your vision.

@@ -31,6 +31,14 @@ Karuna Sai Karuna Sai [ Mangala Kara ... ]
 Madhura Madhura Hrudaya Nivasi
 Murali Gaana Vilola Sai
 
+## Lyrics (Devanagari)
+
+प्रेम साई पर्ती साई
+पावन साई परम गुरु साई [ प्रेम साई ... ]
+मंगल कर करुणा साई
+करुणा साई करुणा साई [ मंगल कर ... ]
+मधुर मधुर हृदय निवासी
+मुरली गान विलोल साई
 ## Meaning
 
 Sing the name of Sai who is the embodiment of Love, the inner purifier who is the Supreme Guru, who bestows auspiciousness and full of Grace. Sai is the sweetest indweller of our hearts. He is none other than Lord Krishna, the enchanter with the flute.

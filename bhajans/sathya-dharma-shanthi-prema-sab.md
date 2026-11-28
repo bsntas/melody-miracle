@@ -29,6 +29,12 @@ Sathya Dharma Shanthi Prema Swaroopa Aap Hai
 Sathya Dharma Shanthi Prema Jeevan Ka Marm Hai
 Guru Dev Guru Dev (2)
 
+## Lyrics (Devanagari)
+
+सत्य धर्म शांति प्रेम सब को दीजो
+सत्य धर्म शांति प्रेम स्वरूप आप है
+सत्य धर्म शांति प्रेम जीवन का मर्म है
+गुरु देव गुरु देव (2)
 ## Meaning
 
 O Lord Sai, our Divine Preceptor, You are the personification of Truth, Righteousness, Peace and Love, which are the foundations of this human life.

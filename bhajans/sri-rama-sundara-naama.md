@@ -28,6 +28,14 @@ Dharma Samrakshaka Sugunabhi Rama
 Kalimala Bhanjana Kodanda Rama
 Karuna Sagara Kalyana Rama
 
+## Lyrics (Devanagari)
+
+श्री राम सुंदर नाम
+रघु राम तारक नाम [ श्री राम ... ]
+दशरथ नंदन श्री राम
+धर्म संरक्षक सुगुणभि राम
+कलिमल भंजन कोदंड राम
+करुणा सागर कल्याण राम
 ## Meaning
 
 The name Rama is beautiful and provides deliverance from sins. Rama, the son of King Dasharatha has come to uphold righteousness and is noble. He gives succor to sins of the Kali age, is ocean of compassion and auspiciousness.

@@ -29,6 +29,12 @@ Shankara Abhayankara Bhava Bhaya Haari Shankara [ Shirdi Sai ... ]
 Paramatma Shiva Shankara Pavana Purusha Shankara
 Sathya Swaroopa Shankara Sathya Sai Shankara
 
+## Lyrics (Devanagari)
+
+शिरडी साई शंकर पर्ती विहारी शंकर
+शंकर अभयंकर भाव भय हारी शंकर [ शिरडी साई ... ]
+परमात्मा शिव शंकर पावन पुरुष शंकर
+सत्य स्वरूप शंकर सत्य साई शंकर
 ## Meaning
 
 Obeisance to Lord Sai of Shirdi who has now incarnated at Parthi. He is the embodiment of Lord Shankara (Shiva). O Lord who is all pervading, the most auspicious and sacred, who removes all fear, we offer our humble salutations.

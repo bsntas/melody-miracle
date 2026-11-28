@@ -29,6 +29,14 @@ Mangala Dayaka Sai Guru Deva
 Munijana Mohana Madhava Sai
 Prashanthi Nilaya Deva [ Parthi Pureeshwara ... ]
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा नंदन साई जनार्धन
+पर्ती पुरीश्वर साई गुरु देव
+साई गुरु देव साई गुरु देव
+मंगल दायक साई गुरु देव
+मुनिजन मोहन माधव साई
+प्रशांति निलय देव [ पर्ती पुरीश्वर ... ]
 ## Meaning
 
 Salutations to you Oh Lord Sai, residing in Prashanthi Nilayam, Oh son of Eshwaramba, you bestow auspiciousness and you are worshipped by sages.

@@ -29,6 +29,12 @@ Sathya Sai Roopamey Nayananandamu
 Leela Vinodamey Sai Sankalpamu
 Premanandamey Sai Sowmya Roopamu (2)
 
+## Lyrics (Telugu)
+
+సాయి నామమే బ్రహ్మానందం సాయి చరణమే దివ్యానందము
+సత్య సాయి రూపమే నయనానందము
+లీల వినోదమే సాయి సంకల్పము
+ప్రేమానందమే సాయి సౌమ్య రూపము (2)
 ## Meaning
 
 Glory to Lord Sai - The chanting of that name confers on all of us supreme Joy, the Lotus Feet confer divine bliss, the vision of the very form of Sri Sathya Sai is blissful to the eyes that see Him He is determined to provide us joy with his miraculous love His subtle and graceful form bestows on us eternal Love and Joy.

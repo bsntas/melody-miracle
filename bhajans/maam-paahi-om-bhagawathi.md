@@ -28,6 +28,12 @@ Sharada Ma Saraswathi [ Maam Paahi ... ]
 Naada Narayani Brahma Sanathani
 Bhava Bhaya Bhanjani Sai Maheshwari (2)
 
+## Lyrics (Devanagari)
+
+माम् पाहि ॐ भगवती
+शारदा माँ सरस्वती [ माम् पाहि ... ]
+नाद नारायणी ब्रह्म सनातनी
+भाव भय भंजनी साई माहेश्वरी (2)
 ## Meaning
 
 O Divine Mother, please protect us. You are Mother Saraswathi, the mother of learning and art. You are the embodiment of sound. You are the eternally Supreme Mother Sai, the remover of all worldly fears.

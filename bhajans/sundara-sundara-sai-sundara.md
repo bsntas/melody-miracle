@@ -31,6 +31,14 @@ Murali Madhava Mohana Roopa
 Munijana Manasa Chora
 Chitha Chora Maakhan Chora
 
+## Lyrics (Devanagari)
+
+सुंदर सुंदर साई सुंदर
+सुंदर नंद गोपाल
+गोपाल साई गोपाल
+मुरली माधव मोहन रूप
+मुनिजन मानस चोर
+चित्त चोर माखन चोर
 ## Meaning
 
 Salutations to the enchanting son of Nanda, Lord Gopala (Krishna), the one who loves the music of the flute, the one who steals butter as well as the hearts of sages and the one who is verily Lord Sai.

@@ -29,6 +29,12 @@ Sadashiva Hey Samba Shiva [ Shankara ... ]
 Amba Sahita Samba Shiva
 Samba Shiva Hey Sadashiva
 
+## Lyrics (Devanagari)
+
+शंकर शंकर सदाशिव
+सदाशिव हे साम्ब शिव [ शंकर ... ]
+अम्बा सहित साम्ब शिव
+साम्ब शिव हे सदाशिव
 ## Meaning
 
 Pray to the ever blissfull Lord Shankara (Shiva) who is always with Mother Amba (Parvathi).

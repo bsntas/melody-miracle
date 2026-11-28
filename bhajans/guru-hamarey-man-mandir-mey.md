@@ -28,6 +28,14 @@ Gnana Bhakthi Ke Tum Ho Daata Sai Nath Bhagawan
 Jai Jai Sai Nath Bhagawan
 Jaya Guru Deva Sri Guru Deva Sai Nath Bhagawan [ Jai Jai Sai Nath ]
 
+## Lyrics (Devanagari)
+
+गुरु हमारे मन मंदिर मे गुरु हमारे प्राण
+सत्य प्रेम के तुम हो दाता साई नाथ भगवान
+जय जय साई नाथ भगवान
+ज्ञान भक्ति के तुम हो दाता साई नाथ भगवान
+जय जय साई नाथ भगवान
+जय गुरु देव श्री गुरु देव साई नाथ भगवान [ जय जय साई नाथ ]
 ## Meaning
 
 Salutations to my Guru who is the remover of ignorance who stays in my heart, who is the giver of truth and love. Victory to Lord Sai who gives peace and devotion. Victory to you Oh Guru Deva who is none other than our Sainath.

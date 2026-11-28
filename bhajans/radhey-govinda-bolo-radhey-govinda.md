@@ -28,6 +28,14 @@ Prabhu Paramananda Krishna Mukunda
 Sai Satchidananda Sri Mukharavinda [ Krishna Mukunda ... ]
 Krishna Mukunda Bolo Krishna Mukunda
 
+## Lyrics (Devanagari)
+
+राधे गोविंद बोलो राधे गोविंद
+कृष्ण मुकुंद बोलो कृष्ण मुकुंद
+बृन्दावन चंदा राधे गोविंद
+प्रभु परमानंद कृष्ण मुकुंद
+साई सत्चिदानंद श्री मुखारविंद [ कृष्ण मुकुंद ... ]
+कृष्ण मुकुंद बोलो कृष्ण मुकुंद
 ## Meaning
 
 Chant the names of Lord Krishna - Govinda and Mukunda. He is the crown jewel of Brindavan. While Lord Krishna endows one with Supreme Bliss, the lotus-faced Lord Sai is the very personification of Truth, Awareness and Bliss.

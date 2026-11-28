@@ -26,6 +26,12 @@ Shankari Tanaya Gajanana
 Ambika Tanaya Gajanana
 Ambuja Lochana Gajanana
 
+## Lyrics (Devanagari)
+
+शम्भू कुमार गजानन
+शंकरी तनय गजानन
+अम्बिका तनय गजानन
+अम्बुज लोचन गजानन
 ## Meaning
 
 Salutations to Lord Gajanana son of Lord Shiva (Shambho) and Mother Parvathi (Shankari, Ambika). His eyes are of the shape of Lotus.

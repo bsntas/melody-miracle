@@ -31,6 +31,15 @@ Gajamukham Sai Gajananam (2)
 Gajamukham Sai Gajananam (3)
 Gajananam Sai Gajananam (2)
 
+## Lyrics (Devanagari)
+
+एक डांठं साई गजाननं
+गणपतिं वर सिद्धि विनायकम् [ एक डांठं ... ]
+गणनाथम् शिव गौरी सुतं
+गजमुखम साई गजाननं (2)
+
+गजमुखम साई गजाननं (3)
+गजाननं साई गजाननं (2)
 ## Meaning
 
 Glory to Lord Ganesha, the single tusked, elephant-faced lord, the leader of Ganaas (demigods), bestower of boons, the one who as none above, the beloved son of Mother Gowri (Parvathi) and Lord Shiva.

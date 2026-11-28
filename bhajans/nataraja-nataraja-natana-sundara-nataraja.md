@@ -16,6 +16,12 @@ Shivaraja Shivaraja Shivakami Priya Shivaraja
 Chidambaresha Nataraja (Shiva)
 Parthi Purisha Shivaraja (Putta)
 
+## Lyrics (Devanagari)
+
+नटराज नटराज नटन सुंदर नटराज
+शिवराज शिवराज शिवकामी प्रिय शिवराज
+चिदम्बरेश नटराज (शिव)
+पर्ती पुरिष शिवराज (पुट्ट)
 ## Meaning
 
 Supreme dancer Lord Shiva, loving Lord of Parvathi, dwells in Chidambaram and in Puttaparthi.

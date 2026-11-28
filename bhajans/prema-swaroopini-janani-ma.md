@@ -30,6 +30,13 @@ Jagadambe Krupakari Sai Ma
 Karunamayi Janani Sai Ma
 Tribhuvana Palini Sai Ma [ Charana Namostuthey ... ]
 
+## Lyrics (Devanagari)
+
+प्रेम स्वरूपिणी जननी माँ
+चरण नमोस्तुते साई माँ [ प्रेम स्वरूपिणी ... ]
+जगदम्बे कृपाकरी साई माँ
+करुणामयी जननी साई माँ
+त्रिभुवन पालिनी साई माँ [ चरण नमोस्तुते ... ]
 ## Meaning
 
 You are embodiment of Divine Love, O Sai, Mother of the Universe. Humble salutations at Your Holy Feet. Please have compassion for me, O Divine Mother of the three worlds.

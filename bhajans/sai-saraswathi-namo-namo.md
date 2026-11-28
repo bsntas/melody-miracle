@@ -29,6 +29,14 @@ Veda Kalamayi Gnana Swaroopini [ Sai Saraswathi ... ]
 Sathya Dharma Shanthi Prema Pradayini
 Saama Gaana Priya Prashanthi Nilayey
 
+## Lyrics (Devanagari)
+
+साई सरस्वती नमो नमो
+देवी भगवती नमो नमो
+वीणा वाणी विश्व कल्याणी
+वेद कलामयी ज्ञान स्वरूपिणी [ साई सरस्वती ... ]
+सत्य धर्म शांति प्रेम प्रदायिनी
+साम गान प्रिय प्रशांति निलये
 ## Meaning
 
 Salutations to Sai Saraswathi (also known as Devi Bhagawathi) residing in Prashanthi Nilayam, the one who holds Veena and looks after the welfare of the Universe, who is mother of Vedas and music, the one who bestows Truth, Righteousness, Peace and Love and the one who is delighted to sing Saama Veda (One of the four Vedas).

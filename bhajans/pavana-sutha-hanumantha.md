@@ -28,6 +28,13 @@ Rama Rama Ram Sada Japantha
 Rama Rama Rama Rama Sada Japantha
 Ati Balavanta Hey Gunavanta
 
+## Lyrics (Devanagari)
+
+पावन सुत हनुमंत
+पावन चरित भगवंत
+राम राम राम सदा जपंथ
+राम राम राम राम सदा जपंथ
+अति बलवंत हे गुणवंत
 ## Meaning
 
 We pray to Hanumantha, the son of Pavana (God of Wind). The Divine one who has a Sacred History. He is one with Extraordinary strength, virtuous and given to chanting the name of Rama incessantly.

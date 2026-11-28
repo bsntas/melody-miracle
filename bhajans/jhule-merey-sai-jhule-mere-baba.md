@@ -28,6 +28,12 @@ Jhulana Jhulaye Merey Sai (Baba) (2)
 Resham Ki Dori Sone Ka Palana [ Jhulana Jhulaye ... ]
 Shirdi Ke Sai Parthi Ke Baba [ Jhulana Jhulaye ... ]
 
+## Lyrics (Devanagari)
+
+झूले मेरे साई झूले मेरे बाबा
+झूलन झुलाये मेरे साई (बाबा) (2)
+रेशम की डोरी सोने का पालन [ झूलन झुलाये ... ]
+शिरडी के साई पर्ती के बाबा [ झूलन झुलाये ... ]
 ## Meaning
 
 Rock gently in the golden swing draped in silk, O my Lord Sai, You are the Lord of Shirdi and Parthi.

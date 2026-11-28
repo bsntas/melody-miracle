@@ -29,6 +29,13 @@ Shiva Shakthi Roopini Sai Ma Moksha Pradayini Ma
 Jaya Ma Jaya Ma
 Jaya Ma Jaya Ma Jaya Ma
 
+## Lyrics (Devanagari)
+
+प्रेममयी साई माँ ज्ञानमयी साई माँ
+जय माँ जय माँ जय माँ
+शिव शक्ति रूपिणी साई माँ मोक्ष प्रदायिनी माँ
+जय माँ जय माँ
+जय माँ जय माँ जय माँ
 ## Meaning
 
 Victory to Mother Sai, the one who is suffused with love, wisdom and bliss. You are the very embodiment of Lord Shiva and Shakthi in one and ever remaining in a state of bliss. You are supreme consciousness incarnate and You grant Liberation.

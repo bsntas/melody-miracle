@@ -34,6 +34,17 @@ Yesu Sai Bolo Buddha Sai Bolo
 Nanak Sai Bolo Govinda Sai Bolo
 Allah Sai Bolo Maulah Sai Bolo
 
+## Lyrics (Devanagari)
+
+राम हरे हरि नाम बोलो
+हरि नाम बोलो साई नाम बोलो [ राम हरे ... ]
+साई राम परम दयाल
+परम दयाल (2)
+मन मंदिर मे दिया उजाल
+अल्लाह साई बोलो मौला साई बोलो
+येसु साई बोलो बुद्ध साई बोलो
+नानक साई बोलो गोविंद साई बोलो
+अल्लाह साई बोलो मौला साई बोलो
 ## Meaning
 
 Sing the many names of the Lord Rama, Hari, Govinda. Chant the name of Guru Nanak, Allah, Maulah and the all-pervasive Lord who is extremely compassionate and whose presence has kindled the light in the temple of our hearts. Chant the Name of Rama and of Hari. Light the lamp of Love in our Hearts, O Sai, the most merciful One.

@@ -31,6 +31,14 @@ Vivekamanu Chala Kolanun Tisi
 Vishalamagu Mee Hrudayamu Dunnudo [ Sathya Dharmamu ... ]
 Hrudaya Bhumini Sagu Cheyyandi
 
+## Lyrics (Telugu)
+
+సత్య ధర్మమూ శాంతి ప్రేమలతో
+ని నిత్య జీవన యాత్ర సాగించు (జీవ)
+మనసు మాదకదా గుణములు ఎద్దుల
+వివేకమును చాల కోలనుం తీసి
+విశాలమగు మీ హృదయము దున్నుడో [ సత్య ధర్మమూ ... ]
+హృదయ భూమిని సాగు చెయ్యండి
 ## Meaning
 
 Truth, Righteousness, Peace, and Love are the guiding tools of the journey of life. With mind as the tiller, character as the pulling bulls and intellect as the reins, we must cultivate broadmindedness and love for everybody.

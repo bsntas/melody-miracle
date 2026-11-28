@@ -20,6 +20,16 @@ Sarva Dharma Priya Gurudev
 Gurudev Gurudev
 Sai Ram Megha Shyam
 
+## Lyrics (Devanagari)
+
+तुम हो अल्लाह तुम हो मौला
+सर्व धर्म प्रिय गुरुदेव
+तुम हो येशु तुम हो नानक
+सर्व धर्म प्रिय गुरुदेव
+तुम हो बुद्ध तुम हो भगवान
+सर्व धर्म प्रिय गुरुदेव
+गुरुदेव गुरुदेव
+साई राम मेघ श्याम
 ## Meaning
 
 Lord Sai, You uphold all religions and support the unity of all faiths. You are Allah, Nanak, Buddha, Jesus, and the Eternal Teacher.

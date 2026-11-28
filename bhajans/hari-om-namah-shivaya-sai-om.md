@@ -31,6 +31,14 @@ Om Namah Shivaya Shivaya Namah Om
 Shivaya Namah Om Namah Shivaya (2)
 Sai Om Namah Shivaya (Sathya)
 
+## Lyrics (Devanagari)
+
+हरि ॐ नमः शिवाय साई ॐ नमः शिवाय
+गंगा जटाधर गौरी मनोहर हे शिव शंकर नमः शिवाय
+त्रिशूल धरी हे त्रिपुरारी साई मुरारी नमः शिवाय
+ॐ नमः शिवाय शिवाय नमः ॐ
+शिवाय नमः ॐ नमः शिवाय (2)
+साई ॐ नमः शिवाय (सत्य)
 ## Meaning
 
 Salutations to Lord Sai who is verily Lord Shiva, the one who holds the Holy river Ganges in His matted locks and who pleases Mother Gowri (Parvathi). He wields the Trident and is the destroyer of the three demons of Tripura. Chant the name of Lord Sathya Sai.

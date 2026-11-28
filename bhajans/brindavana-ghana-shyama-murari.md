@@ -17,6 +17,13 @@ Radha Madhava Kunja Vihari
 Raasa Vilola Hey Giridhari
 Rajeeva Lochana Parthi Vihari
 
+## Lyrics (Devanagari)
+
+बृन्दावन घन श्याम मुरारी
+मधुर मनोहर मुरलीधारी [ बृन्दावन घन ... ]
+राधा माधव कुंज विहारी
+रास विलोल हे गिरिधारी
+राजीव लोचन पर्ती विहारी
 ## Meaning
 
 Lord Krishna, slayer of the demon Mura, is Radha's Lord and moves about in the gardens of Brindavan. The lotus-eyed Lord who lifted the mountain Govardhan to protect His devotees is Lord Sai of Parthi.

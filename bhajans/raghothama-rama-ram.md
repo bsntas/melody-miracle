@@ -27,6 +27,13 @@ Chidananda Rama Ram
 Sarojaksha Rama Ram
 Sai Rama Rama Ram (4)
 
+## Lyrics (Devanagari)
+
+रघुतम राम राम
+रामकथ राम राम
+चिदानंद राम राम
+सरोजाक्श राम राम
+साई राम राम राम (4)
 ## Meaning
 
 Sing the praises of Rama who belongs to the Highest order of the Raghu lineage. One who charms Sita (Mother Lakshmi), One who bestows supreme bliss, the Lotus eyed Ram. He is none other than Sai Rama.

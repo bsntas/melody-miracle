@@ -25,6 +25,11 @@ Madhava Madhusudhana (Hey)
 Yadava Kula Bhooshana Harey Krishna [ (Hey) Madhava ... ]
 Jagat Palana Jaganmohana Hey Nandana
 
+## Lyrics (Devanagari)
+
+माधव मधुसूदन (हे)
+यादव कुल भूषण हरे कृष्ण [ (हे) माधव ... ]
+जगत पालन जगन्मोहन हे नंदन
 ## Meaning
 
 Praise be to Lord Krishna, the annihilator of demon Madhu, the ornament of Yadava Clan, son of Nanda and the one who enchants and nourishes the Universe.

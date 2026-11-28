@@ -31,6 +31,14 @@ Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
 Shiva Sharavana Bhava Subrahmanyam Guru Sharavana Bhava Subrahmanyam
 Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
 
+## Lyrics (Devanagari)
+
+सुब्रह्मण्यम सुब्रह्मण्यम षण्मुख नाथ सुब्रह्मण्यम
+सुब्रह्मण्यम सुब्रह्मण्यम साई नाथ सुब्रह्मण्यम
+शिव शिव शिव शिव सुब्रह्मण्यम हर हर हर हर सुब्रह्मण्यम
+शिव शिव हर हर सुब्रह्मण्यम हर हर शिव शिव सुब्रह्मण्यम
+शिव शरवण भाव सुब्रह्मण्यम गुरु शरवण भाव सुब्रह्मण्यम
+शिव शिव हर हर सुब्रह्मण्यम हर हर शिव शिव सुब्रह्मण्यम
 ## Meaning
 
 We take refuge in Lord Subrahmanya and praise Him as Sharavana. Glory to Lord Subrahmanya and Lord Sai Natha.

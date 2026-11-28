@@ -30,6 +30,13 @@ Sarva Manohara Sai Naamam
 Sayeeshwara Paramatma Naamam
 Sai Ram Sai Ram Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+तारक नामं भजरे मानस साई राम साई राम साई राम
+धर्म उद्धारक तारक नामं
+सर्व मनोहर साई नामं
+साईश्वर परमात्मा नामं
+साई राम साई राम साई राम साई राम
 ## Meaning
 
 O Mind, chant the Holy Name of Lord Sai Rama that liberates one from the cycle of birth and death, the Name that uplifts and fosters righteousness and the Name of the Supreme Lord Sai that is beautiful in all aspects.

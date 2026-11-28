@@ -32,6 +32,15 @@ Sathya Sayeeshwari Mata
 Sathya Sayeeshwari Sathya Sayeeshwari Sathya Sayeeshwari Mata
 Sathya Sayeeshwari Mata
 
+## Lyrics (Devanagari)
+
+नमो शारदा नमो शारदा नमो शारदा माता
+हे विद्या ज्ञान प्रदायिनी
+माँ वीणा पुस्तक धारिणी
+भाव भंजनी मनोरंजनी
+सत्य साईश्वरी माता
+सत्य साईश्वरी सत्य साईश्वरी सत्य साईश्वरी माता
+सत्य साईश्वरी माता
 ## Meaning
 
 I bow down to Mother Sharada (Saraswathi), the one who bestows education, knowledge, the one who holds the string instrument 'Veena' and the book in Her hands. She removes the fear of existence and enchants the mind. She is none other than Mother Sathya Sai.

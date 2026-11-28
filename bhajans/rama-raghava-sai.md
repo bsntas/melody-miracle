@@ -26,6 +26,12 @@ Raghu Nandana Ravikula Soma [ Rama ... ]
 Ravana Mardhana Ramabhi Rama
 Ramethi Rama Raghu ( Sai ) Rama
 
+## Lyrics (Devanagari)
+
+राम राघव ( साई )
+रघु नंदन रविकुल सोम [ राम ... ]
+रावण मर्दन रामभि राम
+रामेति राम रघु ( साई ) राम
 ## Meaning
 
 Chant the name of Lord Rama, Lord Sai Rama and Lord Raghava. Rama, also known as Raghava, is the Scion of Raghu dynasty, of Solar lineage. Rama who vanquished the demon Ravana, has now incarnated as Sai Rama.

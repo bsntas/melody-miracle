@@ -29,6 +29,12 @@ Jaya Ho Jaya Ho Narayana
 Jaya Ho Jaya Ho Janardhana
 Jaya Ho Jaya Ho Niranjana
 
+## Lyrics (Devanagari)
+
+जय हो जय हो गोपालन
+जय हो जय हो नारायण
+जय हो जय हो जनार्धन
+जय हो जय हो निरंजन
 ## Meaning
 
 Victory to Lord Krishna who fosters cowherds, victory to the one whom man is a part of, victory to the one who uplifts humanity and the one who is faultless and pure.

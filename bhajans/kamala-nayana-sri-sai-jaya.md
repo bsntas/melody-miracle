@@ -31,6 +31,14 @@ Yadu Kula Bhooshana Shyama Jaya Jaya
 Esha Manusha Vesha Jaya Jaya
 Meera Ke Prabhu Natha Jaya Jaya
 
+## Lyrics (Devanagari)
+
+कमल नयन श्री साई जय जय
+करुणाकर नारायण जय जय
+श्री रघु नंदन राम जय जय
+यदु कुल भूषण श्याम जय जय
+ईश मनुष वेष जय जय
+मीरा के प्रभु नाथ जय जय
 ## Meaning
 
 Victory to Sri Sai whose eyes resembles the lotus. Victory to compassionate Narayana, Rama the beloved of Raghu clan, Shyama (Krishna) the jewel of Yadu clan, the Supreme Lord who is in the human form and Lord of Meera.

@@ -26,6 +26,11 @@ Amruthamaya Vichara
 Sri Rama Charitha Katha Saara [ Amruthamaya ... ]
 Sri Rama Charitha Katha Saara (2)
 
+## Lyrics (Devanagari)
+
+अमृतमय विचार
+श्री राम चरित कथा सार [ अमृतमय ... ]
+श्री राम चरित कथा सार (2)
 ## Meaning
 
 Oh Mind! Dwell on the nectarine experience of Story of Sri Rama.

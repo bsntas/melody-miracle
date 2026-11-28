@@ -31,6 +31,15 @@ Parama Purusha Prabhu Sri Sai Natha
 Purushottama Hey Parthi Pureesha
 Prema Sai Bhagawan [ Sathya Sai ... ]
 
+## Lyrics (Devanagari)
+
+पूर्णावतार साई गुरु देव
+सत्य साईश परमानंद
+प्रेम साई भगवान
+सत्य साई भगवान
+परम पुरुष प्रभु श्री साई नाथ
+पुरुषोत्तम हे पर्ती पुरीश
+प्रेम साई भगवान [ सत्य साई ... ]
 ## Meaning
 
 Pray to the Divine Preceptor, the complete Avatar, Sai. He bestows divine bliss on His devotees. He is the very embodiment of Divine Love. Lord Sathya Sai is none other than the Supreme Lord, who took the form as the perfect human. He will incarnate again as Lord Prema Sai.

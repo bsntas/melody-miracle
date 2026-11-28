@@ -29,6 +29,14 @@ Kausalya Tanaya Ram
 Janaki Jeevana Ram
 Patitha Pavana Sita Ram [ Sita Ram ... ]
 
+## Lyrics (Devanagari)
+
+भजो भजो सीता राम
+सीता राम सीता राम सीता राम [ भजो भजो ... ]
+दशरथ नंदन राम
+कौसल्या तनय राम
+जानकी जीवन राम
+पतित पावन सीता राम [ सीता राम ... ]
 ## Meaning
 
 Worship Lord Sita Ram, Lord Rama the son of Dasharatha, Lord Rama who killed the ten headed Ravana, uplifted humanity and lead the fallen to deliverance.

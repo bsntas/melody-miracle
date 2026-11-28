@@ -29,6 +29,13 @@ Lingeshwaraya Namah Om
 Sayeeshwaraya Namah Om
 Om Namah Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+मृत्युञ्जयाय नमः ॐ
+त्र्यम्बकाय नमः ॐ
+लिंगेश्वराय नमः ॐ
+साईश्वराय नमः ॐ
+ॐ नमः शिवाय नमः ॐ (4)
 ## Meaning
 
 Humble salutations to Lord Sayeeshwara who is none other than Lord Shiva also known as, Mruthyunjaya (one who has conquered death), Tryambaka (one with three eyes) and Lingeshwara (one with a form that has no beginning or end).

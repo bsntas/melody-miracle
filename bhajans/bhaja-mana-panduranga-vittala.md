@@ -28,6 +28,12 @@ Purandara Vittala Vittala Jai Vittala [ Bhaja Mana Panduranga ... ]
 Bhaja Mana Panduranga Vittala Jai Vittala
 Purandara Vittala Vittala Jai Vittala
 
+## Lyrics (Devanagari)
+
+भज मन पांडुरंग विट्टल जय विट्टल
+पुरंदर विट्टल विट्टल जय विट्टल [ भज मन पांडुरंग ... ]
+भज मन पांडुरंग विट्टल जय विट्टल
+पुरंदर विट्टल विट्टल जय विट्टल
 ## Meaning
 
 Oh Mind! Worship Lord Panduranga Vittala, Lord Purandara Vittala. Victory to Vittala.

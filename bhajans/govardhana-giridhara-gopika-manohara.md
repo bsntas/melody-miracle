@@ -27,6 +27,12 @@ Mohana Muralidhara Sathya Sai Natavara [ Govardhana Giridhara ... ]
 Vasudeva Giridhara Brindavana Sanchara
 Keshava Damodara Sathya Sai Natavara
 
+## Lyrics (Devanagari)
+
+गोवर्धन गिरिधर गोपिका मनोहर
+मोहन मुरलीधर सत्य साई नटवर [ गोवर्धन गिरिधर ... ]
+वासुदेव गिरिधर बृन्दावन संचार
+केशव दामोदर सत्य साई नटवर
 ## Meaning
 
 Glory to Thee, O Lord Krishna, You lifted the mountain to save people of Gokula, You are the beloved of Gopikas, You are the enchanting flute player and a delightful dancer. You are the one wandering in Brindavan. You are also known as Keshava (destroyer of demon Keshi) and Damodara. Lord Sathya Sai of Parthi is none other than You.

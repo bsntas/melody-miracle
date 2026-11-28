@@ -28,6 +28,12 @@ Gopala Sri Hari Sri Hari (2)
 Parama Niranjana Madhava Sai
 Sakala Charachara Vyapaka Sai [ Gopala Sri ... ]
 
+## Lyrics (Devanagari)
+
+सुंदर श्याम मुरारी साई
+गोपाल श्री हरि श्री हरि (2)
+परम निरंजन माधव साई
+सकल चराचर व्यापक साई [ गोपाल श्री ... ]
 ## Meaning
 
 Sing the praises of beautiful Lord Sai, who is none other than Lord Krishna also known as Shyama Murari, Gopala, Sri Hari and Madhava. Lord Sai is eternally pure and encompasses all the animate and inanimate things.

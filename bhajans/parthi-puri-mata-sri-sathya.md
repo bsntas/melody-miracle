@@ -28,6 +28,12 @@ Daya Karo Mata Mujhey Krupa Karo Mata
 Merey Janam Janam Saathi Merey Jeevan Ke Aadhaar
 Terey Charanon Ke Pyaasi Mujhey Darshan Do Mata
 
+## Lyrics (Devanagari)
+
+पर्ती पूरी माता श्री सत्य साई माता
+दया करो माता मुझे कृपा करो माता
+मेरे जनम जनम साथी मेरे जीवन के आधार
+तेरे चरणों के प्यासी मुझे दर्शन दो माता
 ## Meaning
 
 O Mother Sathya Sai of Puttaparthi, please have mercy and show compassion on me. You are the Eternal Companion and the very basis of my life. I thirst for the vision of Thy Lotus Feet, please grant me Your Divine Darshan, O Mother Sai.

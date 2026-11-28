@@ -30,6 +30,13 @@ Jaya Brindavana Madana Gopala
 Madana Gopala (2) [ Jaya Brindavana ... ]
 Jaya Partheeshwara Sai Gopala
 
+## Lyrics (Devanagari)
+
+जगदोद्धार श्याम गोपाल
+मुरली लोल हृदय विहार [ जगदोद्धार ... ]
+जय बृन्दावन मदन गोपाल
+मदन गोपाल (2) [ जय बृन्दावन ... ]
+जय पर्तीश्वर साई गोपाल
 ## Meaning
 
 Glory to Lord Gopala (Lord Krishna), the Lord of the universe and the indweller of hearts. Victory to the one who is dark in complexion and who entices everyone with His Flute playing. Glory to Lord Gopala who moves about in Brindavan - who is verily Lord Sai residing in Parthi.

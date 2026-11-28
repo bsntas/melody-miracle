@@ -30,6 +30,12 @@ Panduranga Hari Panduranga [ Vittobha Vittala ... ]
 Narahari Ranga Ranga Panduranga
 Purandara Ranga Panduranga [ Panduranga Hari ... ]
 
+## Lyrics (Devanagari)
+
+विठोबा विट्टल पांडुरंग
+पांडुरंग हरि पांडुरंग [ विठोबा विट्टल ... ]
+नरहरि रंग रंग पांडुरंग
+पुरंदर रंग पांडुरंग [ पांडुरंग हरि ... ]
 ## Meaning
 
 Sing the glory of Lord Panduranga, also known as Vittobha and Vittala, Narahari Ranga, Purandara Ranga and several other names.

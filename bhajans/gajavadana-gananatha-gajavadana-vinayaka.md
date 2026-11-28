@@ -31,6 +31,13 @@ Buddhi Pradayaka Gajanana
 Parvathi Nandana Bhava Bhaya Bhanjana
 Yuga Yuga Vanditha Jaya Sri Ganesha
 
+## Lyrics (Devanagari)
+
+गजवदन गणनाथ गजवदन विनायक
+सिद्धि विधाता शिव तनय
+बुद्धि प्रदायक गजानन
+पार्वती नंदन भाव भय भंजन
+युग युग वन्दित जय श्री गणेश
 ## Meaning
 
 Worship the elephant-faced Ganesha, the Lord of the demigods, the son of Lord Shiva who can bestow powers and intellectual prowess. O Son of Mother Parvathi, You remove the fear of the cycle of birth and death and help cross it. Victory to Lord Ganesha, who is worshipped in all ages (yugas).

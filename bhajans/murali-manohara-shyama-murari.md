@@ -28,6 +28,12 @@ Gopala Sai Gopala (2)
 Radha Lola Harey Giridhari
 Gopala Sai Gopala (2)
 
+## Lyrics (Devanagari)
+
+मुरली मनोहर श्याम मुरारी
+गोपाल साई गोपाल (2)
+राधा लोल हरे गिरिधारी
+गोपाल साई गोपाल (2)
 ## Meaning
 
 Salutations to you Oh Lord Gopala (Krishna) you are fond of the music on flute, you are the beloved of Radha.

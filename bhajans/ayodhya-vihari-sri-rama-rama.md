@@ -29,6 +29,12 @@ Dwaraka Vihari Sri Krishna Krishna Krishna
 Saptagiri Vihari Govinda Govinda
 Nija Bhaktha Hrudaya Vihari Sri Sai Natha Deva
 
+## Lyrics (Devanagari)
+
+अयोध्या विहारी श्री राम राम राम
+द्वारका विहारी श्री कृष्ण कृष्ण कृष्ण
+सप्तगिरि विहारी गोविंद गोविंद
+निज भक्त हृदय विहारी श्री साई नाथ देव
 ## Meaning
 
 Sing the glory of Rama who is the resident of Ayodhya, Krishna the resident of Dwaraka and Govinda the God of seven hills. O Lord Sai, You revel in the hearts of devotees.

@@ -30,6 +30,14 @@ Shanthi Vidayaka Guru Govinda
 Mangala Dayaka Sadguru Natha
 Eshwaramba Priya Tanaya
 
+## Lyrics (Devanagari)
+
+नमन करूँ में गुरु चरणम गुरु चरणम सद्गुरु चरणम
+प्रणवानंद आनंद चंदा
+साई गुरु मम गुरु सत्चिदानंद [ नमन करूँ ... ]
+शांति विदायक गुरु गोविंद
+मंगल दायक सद्गुरु नाथ
+ईश्वराम्बा प्रिय तनय
 ## Meaning
 
 I bow down to the feet of the eternal Guru, the embodiment of Om or the Pranava. The blissful Sai is my Guru and the form of Satchidananda - symbolizing Truth, Existence and Bliss. He is the One who bestows everlasting peace, He is Guru Govinda, the great Preceptor, He is the Real Teacher who blesses with auspiciousness. He is Sai, the beloved son of Mother Eshwaramba.

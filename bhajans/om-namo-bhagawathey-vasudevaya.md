@@ -28,6 +28,11 @@ Om Namo Bhagawathey Vasudevaya
 Hari Om Namo Bhagawathey Vasudevaya [ Om Namo ... ]
 Om Namah Shivaya Om Namo Narayanaya (2) [ Hari Om Namo ... ]
 
+## Lyrics (Devanagari)
+
+ॐ नमो भगवते वासुदेवाय
+हरि ॐ नमो भगवते वासुदेवाय [ ॐ नमो ... ]
+ॐ नमः शिवाय ॐ नमो नारायणाय (2) [ हरि ॐ नमो ... ]
 ## Meaning
 
 I bow down to Thee, O Lord Krishna, son of Vasudeva. I bow down to Lord Shiva, to Lord Narayana. Adoration to Lord Vishnu and Lord Shiva, who abide and shine in all beings and is one with the primordial sound Om. Om symbolizes the creator and creation.

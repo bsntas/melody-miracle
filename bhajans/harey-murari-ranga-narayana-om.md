@@ -29,6 +29,13 @@ Mayura Mukutadhara Narayana Om [ Harey Murari ... ]
 Lakshmi Kantha Narayana Om
 Narayana Narayana Narayana Om
 
+## Lyrics (Devanagari)
+
+हरे मुरारी रंग नारायण ॐ
+पीताम्बर धर नारायण ॐ
+मयूर मुकुटधर नारायण ॐ [ हरे मुरारी ... ]
+लक्ष्मी कंठ नारायण ॐ
+नारायण नारायण नारायण ॐ
 ## Meaning
 
 Glory to Lord Lord Narayana, the one who is dressed in yellow attire, with the peacock feather on His head, the one who is dear to Mother Lakshmi, who is also known as Ranga of Pandharpur.

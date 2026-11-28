@@ -34,6 +34,16 @@ Gautama Buddha Karim [ Merey Ram ... ]
 
 Merey Ram Merey Ram Ram Rahim (3)
 
+## Lyrics (Devanagari)
+
+अल्लाह तुम हो ईश्वर तुम हो
+तुम ही हो राम रहीम
+मेरे राम मेरे राम राम रहीम
+येसु तुम हो नानक तुम हो
+ज़ोहराष्ट्र भी हो महावीर तुम हो
+गौतम बुद्ध करीम [ मेरे राम ... ]
+
+मेरे राम मेरे राम राम रहीम (3)
 ## Meaning
 
 Oh Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zohrashtra, Mahavir, Gautama Buddha.

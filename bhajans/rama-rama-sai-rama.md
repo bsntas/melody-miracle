@@ -32,6 +32,14 @@ Shyamala Komala Nayanabhi Ram
 Ravikula Mandana Rajana Ram
 Parama Pavana Mangala Dham
 
+## Lyrics (Devanagari)
+
+राम राम साई राम
+पर्ती पुरीश साई राम [ राम राम ... ]
+मधुर मनोहर सुंदर नाम
+श्यामल कोमल नयनभी राम
+रविकुल मंडन राजन राम
+परम पावन मंगल धाम
 ## Meaning
 
 Chant the name of Lord Rama and Lord Sai of Puttaparthi. O Lord Rama, nectarine is Thy name. You are exceedingly beautiful and charming with a graceful look. You are the jewel of the Ravi Kula (descendant of the Solar dynasty) and You are the greatest among all kings. Reciting Your name confers auspiciousness.

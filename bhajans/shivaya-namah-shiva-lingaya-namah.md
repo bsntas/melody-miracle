@@ -32,6 +32,15 @@ Bhasmaya Namah Bhasma Lingaya Namah Om
 Atmaya Namah Atma Lingaya Namah Om
 Namah Om Namah Om Namah Om
 
+## Lyrics (Devanagari)
+
+शिवाय नमः शिव लिंगाय नमः ॐ
+भवाय नमः भाव लिंगाय नमः ॐ
+सर्वय नमः सर्व लिंगाय नमः ॐ
+रुद्रय नमः रुद्र लिंगाय नमः ॐ
+भस्मय नमः भस्म लिंगाय नमः ॐ
+ात्मय नमः आत्मा लिंगाय नमः ॐ
+नमः ॐ नमः ॐ नमः ॐ
 ## Meaning
 
 Worship Lord Shiva who is present in the form of sacred Lingam. He manifests Himself in different forms such as, the one who dispels the fear of the materialistic world, the one who is Omnipresent, the one who is our in-dweller (higher self or Conscience).

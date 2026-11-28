@@ -29,6 +29,13 @@ Pranava Swaroopini Hey Kalyani
 Mata Maheshwari Durga Bhavani
 Sharanam Sharanam Sharanam Bhavani
 
+## Lyrics (Devanagari)
+
+दया करो हे जय जगत जननी
+कृपा करो हे दुर्गा भवानी [ दया करो ... ]
+प्रणव स्वरूपिणी हे कल्याणी
+माता माहेश्वरी दुर्गा भवानी
+शरणम शरणम शरणम भवानी
 ## Meaning
 
 Oh mother of the Universe Bhavani, show compassion and mercy on us. You are the personification of the primordial sound "OM", Oh mother Durga we surrender at your feet.

@@ -27,6 +27,13 @@ Parthi Baba Namostuthey
 Namostuthey Namostuthey
 Sai Krishna Namostuthey
 
+## Lyrics (Devanagari)
+
+श्री राम नमोस्तुते साई कृष्ण नमोस्तुते
+शिरडी साई नमोस्तुते
+पर्ती बाबा नमोस्तुते
+नमोस्तुते नमोस्तुते
+साई कृष्ण नमोस्तुते
 ## Meaning
 
 We worship and chant Sri Rama and Sri Krishna who is also residing in Shirdi and Parthi.

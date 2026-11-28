@@ -29,6 +29,12 @@ Savariya Morey Raasa Vihari
 Gokula Nandana Hey Giridhari
 Deenan Ke Tum Bhava Bhaya Haari (2)
 
+## Lyrics (Devanagari)
+
+मधुवन मुरली श्याम मुरारी
+सावरिय मोरे रास विहारी
+गोकुल नंदन हे गिरिधारी
+दीनन के तुम भाव भय हारी (2)
 ## Meaning
 
 O dear Lord Krishna who danced the Raasa leela (celestial dance), O dear child of Gokula who lifted the Govardhan mountain and the one who removes the fear of birth and death, salutations to Thee.

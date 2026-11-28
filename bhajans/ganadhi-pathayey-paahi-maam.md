@@ -28,6 +28,11 @@ Ganadhi Pathayey Paahi Maam
 Girija Tava Sutha Raksha Maam (2)
 (Shubha) Mangala Moorata Palaya Maam
 
+## Lyrics (Devanagari)
+
+गणाधी पठाये पाहि माम्
+गिरिजा तव सुत रक्षा माम् (2)
+(शुभ) मंगल मूरत पालय माम्
 ## Meaning
 
 O Lord Ganesha, the Leader of Ganas, son of Mother Girija (Parvathi), You are the very embodiment of auspiciousness. Please protect us, O Lord.

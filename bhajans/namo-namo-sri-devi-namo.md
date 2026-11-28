@@ -30,6 +30,12 @@ Shritha Jana Palini Sai Namo
 Chinmaya Roopini Devi Namo
 Sri Partheeshwari Sai Namo
 
+## Lyrics (Devanagari)
+
+नमो नमो श्री देवी नमो
+श्रित जन पालिनी साई नमो
+चिन्मय रूपिणी देवी नमो
+श्री पर्तीश्वरी साई नमो
 ## Meaning
 
 Salutations to the Divine Mother Sai, the Goddess of Parthi, the embodiment of pure consciousness and the protector of all those to surrender to Her.

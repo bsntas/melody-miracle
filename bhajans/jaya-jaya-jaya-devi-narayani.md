@@ -30,6 +30,14 @@ Jaya Jaya Jaya Devi Jagat Janani
 Jagat Janani Shubha Karini
 Jaya Jaya Jaya Devi Jagat Janani
 
+## Lyrics (Devanagari)
+
+जय जय जय देवी नारायणी
+जनन मरण भय हरिणी [ जय जय ... ]
+दुख विनाशिनी जगत परिपालिनी
+जय जय जय देवी जगत जननी
+जगत जननी शुभ कारिणी
+जय जय जय देवी जगत जननी
 ## Meaning
 
 Sing the glory of Mother Narayani, who removes the fear of birth and death, destroys sorrow and fosters the world. She is the Goddess of the Universe and confers welfare to all.

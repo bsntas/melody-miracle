@@ -31,6 +31,14 @@ Simha Vahini Trishoola Dharini Ambe Bhavani Ma
 Jai Jai Janani Sai Janani Parthi Nivasini Ma
 Jaya Ma Jaya Ma [ Sai Bhavani ... ]
 
+## Lyrics (Devanagari)
+
+जय जय जननी साई जननी अम्बे भवानी माँ
+जय माँ जय माँ
+साई भवानी माँ (सत्य)
+सिंह वाहिनी त्रिशूल धारिणी अम्बे भवानी माँ
+जय जय जननी साई जननी पर्ती निवासिनी माँ
+जय माँ जय माँ [ साई भवानी ... ]
 ## Meaning
 
 Victory to Mother Bhavani who has the lion as Her vehicle, who holds the Trident in Her hands, who is the same as Mother Sathya Sai who dwells in Parthi.

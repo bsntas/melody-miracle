@@ -28,6 +28,13 @@ Govinda Giridhari Gopala Bhajo
 Rakumayi Panduranga Vittala Bhajo
 Sri Sai Parabrahma Ananda Bhajo (Hey)
 
+## Lyrics (Devanagari)
+
+गोविंद भजो श्री हरि गोपाल भजो
+गोपी गोपाल भजो श्याम भजो
+गोविंद गिरिधारी गोपाल भजो
+राकुमायी पांडुरंग विट्टल भजो
+श्री साई परब्रह्म आनंद भजो (हे)
 ## Meaning
 
 Chant and worship the various names of Krishna, Govinda, Hari, Gopala, Shyama, Giridhari. Chant the names of Rakumayi Panduranga Vittala (the beloved of Rakumayi and the Lord of Pandharpur) who is also presently Sai of Parthi, who is ever supreme and blissful.

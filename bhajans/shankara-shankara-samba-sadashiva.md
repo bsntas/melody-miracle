@@ -30,6 +30,13 @@ Kailasa Vasa Shankara Trishoola Dhari Shankara
 Shivaya Bhavaya
 Shiva Bhava Hara Chandrashekhara
 
+## Lyrics (Devanagari)
+
+शंकर शंकर साम्ब सदाशिव शंकर शंकर शम्भो
+चंद्रकलाधर शंकर गंगा जटाधर शंकर [ शंकर शंकर ... ]
+कैलास वास शंकर त्रिशूल धरी शंकर
+शिवाय भवाय
+शिव भाव हर चंद्रशेखर
 ## Meaning
 
 Glory to Lord Shiva, the most auspicious one who is adorned with the crescent moon and who bears the Holy Ganges on His head. He is the resident of Mount Kailasa, wields a Trident and destroys the fear of the materialistic world.

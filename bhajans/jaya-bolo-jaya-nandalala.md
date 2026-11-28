@@ -27,6 +27,13 @@ Nanda Kishora Shyama Gopala
 Murali Lola Munijana Pala
 Dwarakanatha Deena Dayala
 
+## Lyrics (Devanagari)
+
+जय बोलो जय नंदलाल
+जय बोलो जय मुरली गोपाल [ जय बोलो ... ]
+नंद किशोर श्याम गोपाल
+मुरली लोल मुनिजन पाल
+द्वारकानाथ दीन दयाल
 ## Meaning
 
 Victory to the son of Nanda, the one who plays the Flute, the one who is dark complexioned, the one who is the Lord of Dwaraka, the one who encourages saints and sages and source of succor to the helpless.

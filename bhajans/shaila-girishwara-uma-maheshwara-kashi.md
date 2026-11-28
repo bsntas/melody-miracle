@@ -28,6 +28,11 @@ Shaila Girishwara Uma Maheshwara Kashi Vishweshwara Sadashiva
 Sadashiva Sadashiva
 Sadashiva Shambho Sadashiva
 
+## Lyrics (Devanagari)
+
+शैल गिरीश्वर उमा महेश्वर काशी विश्वेश्वर सदाशिव
+सदाशिव सदाशिव
+सदाशिव शम्भो सदाशिव
 ## Meaning
 
 Salutations to Lord Shiva who is the Lord of Kashi (also known as Banares) and the consort of Goddess Uma (Parvathi).

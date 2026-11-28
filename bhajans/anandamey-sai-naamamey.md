@@ -29,6 +29,12 @@ Adbhutamey Sai Geetamey
 Akhandamey Jyothirmayamey
 Sundaramey Sai Roopamey (Ati)
 
+## Lyrics (Tamil)
+
+ஆனந்தமே சாய் நாமமே
+அடபுடமே சாய் கீதமே
+ஹாண்டமே ஜ்யோதிர்மயமே
+சுந்தரமே சாய் ரூபமே (அதி)
 ## Meaning
 
 Oh Lord Sai! Chanting Your divine name is true bliss and singing Your glory confers ecstasy. Your infinite effulgence is all pervading and Your form is beauty personified.

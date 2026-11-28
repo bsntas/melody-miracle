@@ -32,6 +32,14 @@ Soham Sai Dhyana Karo
 Soham Atma Shiva Paramatma
 Brahmananda Se Hrudaya Bharo
 
+## Lyrics (Devanagari)
+
+सोऽहं सोऽहं ध्यान करो
+सद्गुरु साई ध्यान करो [ सोऽहं सोऽहं ... ]
+सोऽहं ब्रह्म सोऽहं विष्णु
+सोऽहं साई ध्यान करो
+सोऽहं आत्मा शिव परमात्मा
+ब्रह्मानंद से हृदय भरो
 ## Meaning
 
 Meditate on the divine word 'Soham' which means 'I am That'. Meditate on Sai who is our true and Divine Mentor. Soham is none other than Brahma, Vishnu and Shiva and the Atma (Higher self or Higher Conscience). Fill your hearts with Divine Bliss.

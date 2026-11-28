@@ -31,6 +31,14 @@ Daya (Mujhey Krupa) Karo Bhagawan
 Karuna Sagara Dayabhi Rama
 Jai Sai Ram Bolo Jai Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+ईश्वर अल्लाह एक तुम ही हो
+करुणा सिन्धो राम
+दीन (भक्त) जनों के जीवन सहारे
+दया (मुझे कृपा) करो भगवान
+करुणा सागर दयाभी राम
+जय साई राम बोलो जय साई राम (2)
 ## Meaning
 
 Eshwara (refers to God in Hinduism) and Allah (God in Islam) are both one and the same. The name refers to the same Almighty. O Lord Rama, You are the most compassionate one, You are the refuge to the destitute and the saviour of the devotees. Chant victory to Lord Sai who is verily Lord Rama and Allah.

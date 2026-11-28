@@ -27,6 +27,10 @@ Lowest Note: p / G (lower octave)Highest Note: G2 / E* Western notes are in the 
 Om Shivaya Om Shivaya
 Shambho Shankara Om Shivaya (3)
 
+## Lyrics (Devanagari)
+
+ॐ शिवाय ॐ शिवाय
+शम्भो शंकर ॐ शिवाय (3)
 ## Meaning
 
 Bow down to Lord Shiva who gives happiness and prosperity and who is the bestower of good. We offer humble prayers to Lord Shankara who grants auspiciousness and Lord Shiva who grants sustenance to be submerged in universal consciousness.

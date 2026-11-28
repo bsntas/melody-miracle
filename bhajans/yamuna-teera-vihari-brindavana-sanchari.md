@@ -28,6 +28,12 @@ Govardhana Giridhari Gopala Krishna Murari
 Chithravathi Teera Vihari Chinni Krishna Murari [ Govardhana Giridhari ... ]
 Prema Hrudaya Sanchari Parthi Puri Sri Sai [ Govardhana Giridhari ... ]
 
+## Lyrics (Devanagari)
+
+यमुना तीर विहारी बृन्दावन संचारी
+गोवर्धन गिरिधारी गोपाल कृष्ण मुरारी
+चित्रावती तीर विहारी चिन्नी कृष्ण मुरारी [ गोवर्धन गिरिधारी ... ]
+प्रेम हृदय संचारी पर्ती पूरी श्री साई [ गोवर्धन गिरिधारी ... ]
 ## Meaning
 
 Lord Krishna moves about in Brindavan and in the hearts of devotees filled with divine love and also on the banks of river Yamuna. The cute little Krishna who lifted the hillock Govardhana with his little finger, is the Sai of Parthi on the banks of the river Chitravathi.

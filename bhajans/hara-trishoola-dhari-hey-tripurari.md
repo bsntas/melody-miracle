@@ -29,6 +29,12 @@ Dama Dama Dama Dama Dam Dam Damaru Baajey
 Ghana Ghana Ghana Ghana Ghanta Ghanta Baajey
 Hara Trishoola Dhari Hey Tripurari Sai Murari Namah Shivaya
 
+## Lyrics (Devanagari)
+
+हर त्रिशूल धरी हे त्रिपुरारी गंगाधरी नमः शिवाय (2)
+दम दम दम दम डम डम डमरू बाजे
+घन घन घन घन घंटा घंटा बाजे
+हर त्रिशूल धरी हे त्रिपुरारी साई मुरारी नमः शिवाय
 ## Meaning
 
 Praise be to Lord Shiva, who holds the trident, destroys all evil, rules over the three worlds and who holds the holy river Ganges in His matted locks. His drum resounds as the Temple bells ring in His glory. Salutations to Lord Sai who is verily Lord Shiva.

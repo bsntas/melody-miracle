@@ -34,6 +34,16 @@ Paramananda Ke Yeh Kholtey Hai Dwarey
 Jo Naam Chaho Woh Naam Bolo
 Prem Se Bolo Bhaav Se Bolo
 
+## Lyrics (Devanagari)
+
+गोविंद बोलो गोपाल बोलो
+राम राम बोलो हरि नाम बोलो
+अल्लाह साई येसु नानक
+ज़ोहराष्ट्र महावीर बुद्ध नाम बोलो [ गोविंद बोलो ... ]
+यह नाम सारे है जीवन सहारे
+परमानंद के यह खोलते है द्वारे
+जो नाम चाहो वह नाम बोलो
+प्रेम से बोलो भाव से बोलो
 ## Meaning
 
 Sing the glorious names of Govinda, Gopala, Rama, Hari, Allah, Sai, Yesu, Nanak, Zohrashtra, Mahavira and Buddha. When these names are chanted with love and devotion, they sustain the devotee through the journey of life.

@@ -33,6 +33,16 @@ Prema Sai Bolo Parabrahma Bolo
 Parthi Baba Bolo Paramatma Bolo
 Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+गोविंद बोलो गुरु साई बोलो
+गोपाल बोलो गुरु साई बोलो [ गोविंद बोलो ... ]
+शिरडी साई बोलो शिव गुरु नाम बोलो
+सत्य साई बोलो सद्गुरु नाम बोलो
+साई राम साई राम
+प्रेम साई बोलो परब्रह्म बोलो
+पर्ती बाबा बोलो परमात्मा बोलो
+साई राम साई राम
 ## Meaning
 
 Chant the names of Lord Sai, the Divine Preceptor, Lord Govinda, Gopala (names of Lord Krishna). Chant the names of  Lord Sai of Shirdi, Parthi and Prema Sai who are all the embodiments of Love and the very incarnation of the Lord Supreme.

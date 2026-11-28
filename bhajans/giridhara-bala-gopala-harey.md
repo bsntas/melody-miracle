@@ -30,6 +30,12 @@ Govinda Govinda Gopala [ Giridhara Bala ... ]
 Gopi Lola Gopala
 Govardhanodhari Gopala
 
+## Lyrics (Devanagari)
+
+गिरिधर बाल गोपाल (हरे)
+गोविंद गोविंद गोपाल [ गिरिधर बाल ... ]
+गोपी लोल गोपाल
+गोवर्धनधारी गोपाल
 ## Meaning
 
 Glory to Lord Krishna, the cowherd boy who danced with the Gopis and the one who lifted the Govardhana mountain.

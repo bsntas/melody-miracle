@@ -18,6 +18,14 @@ Veda Vidyavati Gnanamayi
 Parthi Pureeshwara Premamayi
 Sri Sayeeshwari Shwetambari
 
+## Lyrics (Devanagari)
+
+सद्गुरु साई सरस्वती
+संगीत प्रिय शांतिमती [ सद्गुरु साई ... ]
+विण वादिनी नादमयी
+वेद विद्यावती ज्ञानमयी
+पर्ती पुरीश्वर प्रेममयी
+श्री साईश्वरी श्वेताम्बरी
 ## Meaning
 
 Worship the supreme teacher, Sai, the embodiment of Saraswathi with all knowledge and wisdom. A lover of music, She is also full of peace. She plays beautiful melodies on the Veena and She is the embodiment of eternal sound of creation. As Sai of Parthi, wearing a white robe, She personifies love.

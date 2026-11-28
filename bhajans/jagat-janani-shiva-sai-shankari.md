@@ -31,6 +31,14 @@ Mata Bhavani Ma (Jaya Ma)
 Jaya Ma Jaya Ma
 Kaali Kapalini Ma (Jaya Ma)
 
+## Lyrics (Devanagari)
+
+जगत जननी शिव साई शंकरी
+माता माहेश्वरी पार्वती माँ
+अभय प्रदायिनी गान विनोदिनी
+माता भवानी माँ (जय माँ)
+जय माँ जय माँ
+काली कपालिनी माँ (जय माँ)
 ## Meaning
 
 Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who confers freedom from fear, one who is delighted by music and the one wearing a garland of skulls.

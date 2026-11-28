@@ -26,6 +26,11 @@ Hey Shiva Nandana Hey Shiva Nandana Hey Shiva Nandana Palaya Maam
 Hey Girija Sutha Hey Girija Sutha
 Hey Girija Sutha Raksha Maam
 
+## Lyrics (Devanagari)
+
+हे शिव नंदन हे शिव नंदन हे शिव नंदन पालय माम्
+हे गिरिजा सुत हे गिरिजा सुत
+हे गिरिजा सुत रक्षा माम्
 ## Meaning
 
 Protect me, O Lord Ganesha, the son of Lord Shiva and Mother Girija (Parthi).

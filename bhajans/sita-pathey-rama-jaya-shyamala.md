@@ -28,6 +28,12 @@ Veda Gamanutha Vimala Charitha
 Vathathmaja Priya Rama
 Varija Netra Rama
 
+## Lyrics (Devanagari)
+
+सीता पते राम जय श्यामल कोमल राम
+वेद गमनथ विमल चरित
+वाथात्मज प्रिय राम
+वारिज नेत्र राम
 ## Meaning
 
 Salutations to You, O Lord Rama, the consort of Mother Sita. With Your dark complexion and soft nature, You are the personification of the essence of Vedas. You are the one with blemishless character and adored by Hanuman (Vathathmaja). You are most beautiful with lotus-shaped eyes.

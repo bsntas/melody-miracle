@@ -25,6 +25,9 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 Rama Lakshmana Janaki Jai Bolo Hanuman Ki (4)
 
+## Lyrics (Devanagari)
+
+राम लक्ष्मण जानकी जय बोलो हनुमान की (4)
 ## Meaning
 
 Victory to Lord Rama, Lakshmana, Sita. Victory to Hanuman (monkey devotee of Lord Rama) and Lord Sai Rama.

@@ -28,6 +28,12 @@ Durga Durga Devi Durga Bhavani
 Mangala Gowri Mata Maheshwari
 Raja Rajeshwari Lakshmi ( Sai ) Narayani
 
+## Lyrics (Devanagari)
+
+काली काली महा काली कपालिनी
+दुर्गा दुर्गा देवी दुर्गा भवानी
+मंगल गौरी माता माहेश्वरी
+राज राजेश्वरी लक्ष्मी ( साई ) नारायणी
 ## Meaning
 
 Salutations to Mother Kaali, the dark complexioned, ferocious, wearing a garland of skulls. She is Durga Bhavani the destroyer of evil. She is the Lord of Emperors also known as Maheshwari, Gowri, Lakshmi and Narayani the bestower of Auspiciousness.

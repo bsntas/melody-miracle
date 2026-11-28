@@ -28,6 +28,12 @@ Sadananda Roopini Sayeeshwari [ Triloka Palini ... ]
 Karunya Lavanya Kadambari
 Partheeshwari Amba Shiva Shankari
 
+## Lyrics (Devanagari)
+
+त्रिलोक पालिनी जगदीश्वरी
+सदानंद रूपिणी साईश्वरी [ त्रिलोक पालिनी ... ]
+कारुण्य लावण्य कादंबरी
+पर्तीश्वरी अम्बा शिव शंकरी
 ## Meaning
 
 Oh Mother Sayeeshwari, the protector of the three worlds, one who is always blissful, compassionate and beautiful, the Mother of Parthi, the consort of Shiva, our salutations to Thee.

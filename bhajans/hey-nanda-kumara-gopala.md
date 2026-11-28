@@ -27,6 +27,12 @@ Brindavana Sanchara Gopala
 Mana Mohana Murali Gopala
 Mana Mohana Radhey Gopala
 
+## Lyrics (Devanagari)
+
+हे नंद कुमार गोपाल
+बृन्दावन संचार गोपाल
+मन मोहन मुरली गोपाल
+मन मोहन राधे गोपाल
 ## Meaning
 
 Lord Gopala is a Mind charmer, who plays the Flute, consort of Radha, son of Nanda and the One who moved about Brindavana.

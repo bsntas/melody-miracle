@@ -26,6 +26,12 @@ Kaali Kapalini Kadambari [ Kamala Manohari ... ]
 Jaya Katyayani Bhagawathi Bharati
 Kanchi Nivasini Kamakshi Sundari
 
+## Lyrics (Devanagari)
+
+कमल मनोहारी शिव साई शंकरी
+काली कपालिनी कादंबरी [ कमल मनोहारी ... ]
+जय कात्यायनी भगवती भारती
+कैंची निवासिनी कामाक्षी सुंदरी
 ## Meaning
 
 Salutations to the enchanting form of Mother Parvathi, the consort of Lord Shankara, seated on the Lotus, Mother Kaali adorning the garland made of skulls and wild flowers. Victory to Mother Katyayani, Mother Saraswathi also known as Bharati and Mother Kamakshi, the presiding deity at Kanchi.

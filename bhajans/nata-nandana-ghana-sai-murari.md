@@ -28,6 +28,13 @@ Mukunda Madhava Hey Giridhari
 Raasa Vilola Kunja Vihari
 Savari Surath Par Javun Balihaari
 
+## Lyrics (Devanagari)
+
+नट नंदन घन साई मुरारी
+श्याम मनोहर बंसी धरी [ नट नंदन ... ]
+मुकुंद माधव हे गिरिधारी
+रास विलोल कुंज विहारी
+सवारी सुरथ पर जावून बलिहारी
 ## Meaning
 
 Oh Lord Krishna! You are the divine dancing child! You destroyed the demon Mura, You are the blue-colored Lord of enchanting beauty, holding the flute. You are the Lord of Liberation, the consort of Lakshmi, You lifted the mountain Govardhan. You danced with the cowherd girls and played in Brindavan. I am enchanted by Your captivating dark-colored form.

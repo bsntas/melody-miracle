@@ -28,6 +28,12 @@ Karunakari Kadambari [ Ma Daya ... ]
 Maatheshwari Yogeshwari Jagadeeshwari Amba
 Sayeeshwari Sarveshwari Shwetambari Amba (2)
 
+## Lyrics (Devanagari)
+
+माँ दया निधे शिव शंकरी
+करुणाकरी कादंबरी [ माँ दया ... ]
+मातेश्वरी योगेश्वरी जगदीश्वरी अम्बा
+साईश्वरी सर्वेश्वरी श्वेताम्बरी अम्बा (2)
 ## Meaning
 
 Glory to the merciful Mother Shankari (Parvathi) who drapes Herself in white. Glory to Amba, the Mother of the Universe. She is the Lord of all and is verily Mother Sai of Parthi.

@@ -31,6 +31,14 @@ Sab Ka Malik Tum Ho O Sai Baba
 Yesu Nanak Buddha Mahavir Sab Hai Sai Ram
 Sab Hai Sai Ram
 
+## Lyrics (Devanagari)
+
+साई राम जय साई राम शिरडी पुरीश्वर राम
+साई राम जय साई राम पर्ती पुरीश्वर राम [ साई राम ... ]
+अल्लाह नाम है तेरा ओ साई बाबा
+सब का मालिक तुम हो ओ साई बाबा
+येसु नानक बुद्ध महावीर सब है साई राम
+सब है साई राम
 ## Meaning
 
 Victory to You O Lord Sai of Shirdi and Parthi. You are the Lord of the entire humanity, You are Allah, Jesus, Nanak, Buddha and Mahavira.

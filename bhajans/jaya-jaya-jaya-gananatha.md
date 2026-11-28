@@ -29,6 +29,13 @@ Heramba Gananatha Natha
 Hey Shiva Nandana Parvathi Nandana
 Jaya Jaya Jaya Gananatha Natha
 
+## Lyrics (Devanagari)
+
+जय जय जय गणनाथ
+जय गणनाथ श्री गणनाथ
+हेरम्ब गणनाथ नाथ
+हे शिव नंदन पार्वती नंदन
+जय जय जय गणनाथ नाथ
 ## Meaning
 
 Victory to the Lord of the Ganas, Lord Ganesha, the son of Lord Shiva and Mother Parvathi.

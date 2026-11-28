@@ -29,6 +29,12 @@ Sai Gopala Shyama Gopala [ Jai Jai ... ]
 Hey Nandalala Gopi Lola Gokula Bala
 Brindavana Sanchara [ Sai Gopala ... ]
 
+## Lyrics (Devanagari)
+
+जय जय गोपाल
+साई गोपाल श्याम गोपाल [ जय जय ... ]
+हे नंदलाल गोपी लोल गोकुल बाल
+बृन्दावन संचार [ साई गोपाल ... ]
 ## Meaning
 
 Victory to Lord Gopala (Krishna) whose consort is Radha. Victory to the son of Nanda, to the one who is endearing to the Gopis and who moved about in Brindavan.

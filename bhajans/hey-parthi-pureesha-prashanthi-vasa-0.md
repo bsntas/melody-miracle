@@ -28,6 +28,11 @@ Hey Parthi Pureesha Prashanthi Vasa Sai Murari
 Sai Murari Sai Murari Sai Murari Sai Murari [ Hey Parthi Pureesha ... ]
 Hey Hrishikesha Hrudaya Nivasa Hrudaya Nivasa [ Sai Murari ... ]
 
+## Lyrics (Devanagari)
+
+हे पर्ती पुरीश प्रशांति वास साई मुरारी
+साई मुरारी साई मुरारी साई मुरारी साई मुरारी [ हे पर्ती पुरीश ... ]
+हे हृषिकेश हृदय निवास हृदय निवास [ साई मुरारी ... ]
 ## Meaning
 
 The Lord of Parthi, Sai, the resident of Prashanthi Nilayam, is the indweller of every heart. He is Lord Sai who also dwells at Hrishikesh and is verily Lord Krishna who annihilated the demon Mura.

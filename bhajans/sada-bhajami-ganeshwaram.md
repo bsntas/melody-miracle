@@ -28,6 +28,14 @@ Bhava Dooram Guha Sodaram
 Karunya Jaladharam
 Bhaktha Kanshepa Pradakaram
 
+## Lyrics (Devanagari)
+
+सदा भजामि गणेश्वरम
+नित्य स्मरामि सर्वेश्वरम [ सदा भजामि ... ]
+धीराम दया सागरम
+भाव दूराम गुह सोदरं
+कारुण्य जलधाराम
+भक्त कंषेप प्रदक्रम
 ## Meaning
 
 Chant the name of Lord Ganesha always and constantly remember the Lord of all, the one of valor and the ocean of compassion who removes the fear of birth and death. Glory to the brother of Lord Guha (Lord Subrahmanya), who is an ocean of compassion to His devotees.

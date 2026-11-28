@@ -25,6 +25,9 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 
 Shyama Shyama Radhey Radhey Radhey Radhey Shyama Shyam (2)
 
+## Lyrics (Devanagari)
+
+श्याम श्याम राधे राधे राधे राधे श्याम श्याम (2)
 ## Meaning
 
 Chant Lord Shyam, Radhey Shyam.

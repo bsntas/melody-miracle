@@ -29,6 +29,12 @@ Deena Janavana Hari Narayana
 Deena Sharanya Narayana
 Bhava Bhaya Harana Sai Narayana
 
+## Lyrics (Devanagari)
+
+राम कृष्ण हरि नारायण
+दीन जनावन हरि नारायण
+दीन शरण्य नारायण
+भाव भय हरण साई नारायण
 ## Meaning
 
 Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is the protector and the one in whom the downtrodden takes refuge. He is none other than Lord Sai, who protects and liberates us from the bondage of life and death.

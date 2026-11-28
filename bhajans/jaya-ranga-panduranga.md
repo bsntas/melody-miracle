@@ -30,6 +30,13 @@ Sai Ranga Pandareesha
 Jaya Shirdeesha Jaya Partheesha
 Pavana Purusha Jaya Sayeesha
 
+## Lyrics (Devanagari)
+
+जय रंग पांडुरंग
+श्री रंग पंढरीश
+साई रंग पंढरीश
+जय शिरडीश जय पार्थीश
+पावन पुरुष जय साईश
 ## Meaning
 
 Victory to Panduranga, the Lord of Pandharpur. Victory to Sai, the Supreme Divinity who is the Lord of Shirdi and Parthi.

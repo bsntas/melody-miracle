@@ -28,6 +28,12 @@ Shaileshwara Hara Vishwambara Dhara [ Hara Bhola Shankara ... ]
 Surya Chandra Pralayagni Netra Dhara
 Shakthi Sahita Shiva Natana Manohara
 
+## Lyrics (Devanagari)
+
+भोला शंकर भोला ( हर )
+शैलेश्वर हर विश्वम्बर धर [ हर भोला शंकर ... ]
+सूर्य चंद्र प्रलयाग्नि नेत्र धर
+शक्ति सहित शिव नटन मनोहर
 ## Meaning
 
 O Lord Shankara (Shiva), the giver of prosperity, You are easily pleased. You are the one who resides on the snow-clad mountain, You pervade the entire universe. Your three eyes denote the Sun, the Moon and the Agni (the fire of deluge). You are the Enchanter who dances with His consort Shakthi (Parvathi).

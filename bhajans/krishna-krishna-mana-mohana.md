@@ -29,6 +29,12 @@ Chitha Chora Radha Jeevana
 Megha Shyama Madhusudhana
 Radha Kantha Yadu Nandana
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण मन मोहन
+चित्त चोर राधा जीवन
+मेघ श्याम मधुसूदन
+राधा कंठ यदु नंदन
 ## Meaning
 
 O Lord Krishna of the Yadu clan, You have an enchanting form, You are the very life of Radha. You are the dark-complexioned one who slayed the demon Madhu.

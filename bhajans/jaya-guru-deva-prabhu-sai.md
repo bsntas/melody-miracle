@@ -28,6 +28,12 @@ Devadi Deva Pranamamyaham
 Shiva Shiva Shambho Kailasa Pathey
 Parthi Pureeshwara Palaya Maam [ Devadi Deva ... ]
 
+## Lyrics (Devanagari)
+
+जय गुरु देव प्रभु साई देव
+देवादि देव प्रणमाम्यहम
+शिव शिव शम्भो कैलास पते
+पर्ती पुरीश्वर पालय माम् [ देवादि देव ... ]
 ## Meaning
 
 Our Salutations to the Preceptor and Lord of Lords Sathya Sai. Protect me O Shiva, the originator of Auspiciousness, Lord of Mount Kailasa who is verily Lord Sai, Lord of Parthi.

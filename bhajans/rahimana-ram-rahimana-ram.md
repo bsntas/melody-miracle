@@ -30,6 +30,15 @@ Ek Omkara Bolo Jai Sathya Naam
 Vahey Guru Vahey Guru Nanak Naam
 Prem Hi Eshwar Prem Hi Ram [ Bhajorey Manuva ... ]
 
+## Lyrics (Devanagari)
+
+रहिमन राम रहिमन राम
+अल्लाह ईश्वर एक ही नाम
+पांडुरंग विट्टल विट्टल नाम
+भजो रे मनुवा हरि का नाम ( साई राम )
+एक ओमकार बोलो जय सत्य नाम
+वाहे गुरु वाहे गुरु नानक नाम
+प्रेम ही ईश्वर प्रेम ही राम [ भजो रे मनुवा ... ]
 ## Meaning
 
 O mind, chant the various names of the Lords Ram and Rahim, the gracious One. Allah and Eshwar are one and the same. Chant the names of Panduranga Vittala and Hari, O mind; Omkara is the one true reality as preached by the great Guru Nanak. Love is God. O mind, chant the name of Hari and Sai Ram.

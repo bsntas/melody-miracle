@@ -31,6 +31,14 @@ Mangala Kaarini Manjula Bhaashini
 Tribhuvana Palini Kali Kapalini
 Sambhavi Shankari Linga Bhairavi (3)
 
+## Lyrics (Devanagari)
+
+शाम्भवी शंकरी लिंग भैरवी
+शूल धारिणी माँ
+त्रिशूल धारिणी माँ [ शाम्भवी शंकरी ... ]
+मंगल कारिणी मंजुल भाषिणी
+त्रिभुवन पालिनी काली कपालिनी
+शाम्भवी शंकरी लिंग भैरवी (3)
 ## Meaning
 
 Praise the Divine Mother, embodied as the sacred Lingam. Bearing the trident, she is the bestower of auspiciousness, and speaks charmingly. She sustains all three worlds.

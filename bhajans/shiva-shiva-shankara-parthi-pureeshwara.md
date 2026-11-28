@@ -29,6 +29,13 @@ Haalaahala Dhara Hey Gangadhara
 Natana Manohara Chandra Kaladhara
 Samba Sadashiva Hara Parameshwara
 
+## Lyrics (Devanagari)
+
+शिव शिव शंकर पर्ती पुरीश्वर
+व्याग्राम्बरधर साई महेश्वर [ शिव शिव ... ]
+हालाहल धर हे गंगाधर
+नटन मनोहर चंद्र कलाधर
+साम्ब सदाशिव हर परमेश्वर
 ## Meaning
 
 Lord Sai, the resident of Parthi is none other than Lord Shankara, who wears the tiger skin, who swallowed the poison for saving the gods, who holds the sacred river Ganges in His matted hair, who is fond of dance and who wears the crescent moon on the head.

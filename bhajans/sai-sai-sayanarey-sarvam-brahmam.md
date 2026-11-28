@@ -33,6 +33,14 @@ Krishna Krishna Krishnanarey Kashtamulanu Poguttunurey [ Sai Sai .. ]
 Hari Hari Hari Hari Hari Anarey Atma Ramuni Madigonarey
 Shiva Shiva Shiva Shiva Shiva Anarey Shiva Keshavulanu Samamanarey
 
+## Lyrics (Devanagari)
+
+साई साई सायनरी सर्वं ब्रह्मम मायमानारी
+बाबा बाबा बबनरी भक्तहितो भजन लो पालगोनरी [ साई साई .. ]
+राम राम रमणरे राक्षस गुणमुलु पॉमनरे
+कृष्ण कृष्ण कृष्णनारी कष्टमुलानु पोगुट्टूनुरे [ साई साई .. ]
+हरि हरि हरि हरि हरि अनार्य आत्मा रमुनि माड़ीगोनरी
+शिव शिव शिव शिव शिव अनार्य शिव केशवुलानु सममनरे
 ## Meaning
 
 Chant the name of Sai and realize that the universe is Brahman (the ultimate and unchanging reality); Chant the name of Baba and participate in group singing with devotion; Chant the name of Rama and drive away the demonic qualities within you. Chant the name of Krishna and it will eliminate your troubles; Chant the name of Hari and find the indweller in you; Chant the name of Shiva and realize that Shiva and Keshava (Krishna) are one and the same.

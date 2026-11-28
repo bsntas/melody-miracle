@@ -28,6 +28,12 @@ Meera Ke Prabhu Giridhara Naagara
 Surdas Ke Shyama Manohara
 Bhakthon Ke Sathya Sai Manohara
 
+## Lyrics (Devanagari)
+
+गिरिधर गोपाल हे गिरिधर गोपाल हे गिरिधर गोपाल
+मीरा के प्रभु गिरिधर नागर
+सूरदास के श्याम मनोहर
+भक्तों के सत्य साई मनोहर
 ## Meaning
 
 Chant the name of Lord Gopala, One who lifted the mountain The Lord of Meera and Surdas and the beautiful Lord Sathya Sai the beloved of his devotees.

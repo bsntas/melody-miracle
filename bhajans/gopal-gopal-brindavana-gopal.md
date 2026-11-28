@@ -27,6 +27,12 @@ Hey Nanda Ananda Mukunda Gopal [ Gopal Gopal ... ]
 Govardhanodhara Gopalana
 Gopi Janodhara Niranjana [ Hey Nanda ]
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल बृन्दावन गोपाल
+हे नंद आनंद मुकुंद गोपाल [ गोपाल गोपाल ... ]
+गोवर्धनोद्धार गोपालन
+गोपी जनोद्धार निरंजन [ हे नंद ]
 ## Meaning
 
 Chant Gopala, Gopala the unstained God of Brindavan, one who delighted Nanda and liberated the devotees. Uplifted the Govardhana mountain to save the people, you are protector of cows and Gopis.

@@ -27,6 +27,13 @@ Navaneetha Chora Manasa Vihara
 Darshana Do Nandalala (2)
 Mujhey Darshana Do Nandalala
 
+## Lyrics (Devanagari)
+
+आओ आओ आओ आओ
+आओ सुंदर नंद गोपाल
+नवनीत चोर मानस विहार
+दर्शन दो नंदलाल (2)
+मुझे दर्शन दो नंदलाल
 ## Meaning
 
 Welcome the charming Gopala, the son of Nanda who lovingly stole butter and who revels in the hearts of devotees. O Nandalala, grace us with your Darshan.

@@ -28,6 +28,13 @@ Giridhara Gopala [ Jaya Hari ... ]
 Surdasa Prabhu Hey Giridhari
 Sri Hari Jaya Hari Sai Giridhari
 
+## Lyrics (Devanagari)
+
+जय हरि गोविंद जय हरि गोपाल
+माधव मोहन मयूर मुकुटधर
+गिरिधर गोपाल [ जय हरि ... ]
+सूरदास प्रभु हे गिरिधारी
+श्री हरि जय हरि साई गिरिधारी
 ## Meaning
 
 Chant the Glory of Govinda, Gopala, Madhava, Hari, the One who has the peacock feather on His Head, who lifted Govardhana Mountain on His finger and throne who is the dear Lord of Surdas.

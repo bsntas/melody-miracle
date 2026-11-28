@@ -18,6 +18,14 @@ Sri Lakshmi Ramana Narayana
 Sri Ranganatha Narayana
 Narayana Namo Narayana
 
+## Lyrics (Devanagari)
+
+नारायण नमो नारायण
+जय जय गोविंद नारायण
+जय जय आनंद नारायण
+श्री लक्ष्मी रमन नारायण
+श्री रंगनाथ नारायण
+नारायण नमो नारायण
 ## Meaning
 
 Bow to Lord Vishnu and glory be to Him, the blissful Lord of Consort Lakshmi, Ranganatha.

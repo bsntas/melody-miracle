@@ -30,6 +30,14 @@ Dasha Mukha Mardhana Rama Harey
 Gokula Nandana Shyama Harey
 Parthi Pureeshwara Sai Harey
 
+## Lyrics (Devanagari)
+
+राम गोविंद हरे
+भजो रे राम गोविंद हरे [ राम गोविंद ... ]
+दशरथ नंदन राम हरे
+दश मुख मर्दन राम हरे
+गोकुल नंदन श्याम हरे
+पर्ती पुरीश्वर साई हरे
 ## Meaning
 
 Sing in praise of Lord Rama and Lord Govinda (Krishna). Rama, the darling son of Dasharatha, is the the one who annihilated the ten-headed Ravana. Shyama (Krishna) is the dear son of Gokula. Lord Sai, the Lord of Parthi is none other than Rama and Krishna.

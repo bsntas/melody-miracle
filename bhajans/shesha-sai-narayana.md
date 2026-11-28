@@ -31,6 +31,13 @@ Paasha Nashana Narayana
 Narayana Hari (Sathya) Narayana
 Narayana Hari ( Sai ) Narayana (3)
 
+## Lyrics (Devanagari)
+
+शेष साई नारायण
+वासुदेव नारायण
+पाश नाशन नारायण
+नारायण हरि (सत्य) नारायण
+नारायण हरि ( साई ) नारायण (3)
 ## Meaning
 
 Salutations to Lord Narayana who is worshipped as Sesha Sai, Vasudeva, Hari and Lord Sathya Narayana who destroys all our sins.

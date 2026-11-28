@@ -31,6 +31,15 @@ Lambodhara Paapa Nikhandana
 Vighneshwara Bhava Dukha Nashana
 Dukha Bhanjana Shubha Dayaka (2)
 
+## Lyrics (Devanagari)
+
+जय गणेश विघ्न विनाशक
+दुख भंजन शुभ दायक
+हे आदि पूज्य गजानन
+गजानन शुभानन
+लम्बोदर पाप निखंडन
+विघ्नेश्वर भाव दुख नाशन
+दुख भंजन शुभ दायक (2)
 ## Meaning
 
 Victory to Lord Ganesha, the one who removes obstacles, destroyer of sorrows and the one who grants prosperity. The elephant-faced Lord who is offered the first prayers, has a big belly and He roots out our sins.

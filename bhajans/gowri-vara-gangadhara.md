@@ -30,6 +30,13 @@ Vyagrambaradhara Jyothi Prakasha
 Pavana Naama Harey Paramesha
 Om Namah Shivaya Shivaya Namah Om (2)
 
+## Lyrics (Devanagari)
+
+गौरी वर गंगाधर
+शम्भो शिव बिम्बाधर [ गौरी वर ... ]
+व्याग्राम्बरधर ज्योति प्रकाश
+पावन नाम हरे परमेष
+ॐ नमः शिवाय शिवाय नमः ॐ (2)
 ## Meaning
 
 Salutation to Shiva, the embodiment of Aum, who is the consort of Gowri. You are adorned with the Ganges on the head and the crescent moon, wearing the tiger skin as your attire. You are the supreme God of effulgence and the saviour of all.

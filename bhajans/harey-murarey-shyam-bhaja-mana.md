@@ -26,6 +26,12 @@ Shyam Mukunda Harey Bhaja Mana Radhey Govinda [ Harey Murarey ... ]
 Sai Govinda Harey Bhaja Mana Radhey Govinda
 Radhey Jai Radhey Jai Radhey Bhaja Mana Radhey Govinda
 
+## Lyrics (Devanagari)
+
+हरे मुरारे श्याम भज मन राधे गोविंद
+श्याम मुकुंद हरे भज मन राधे गोविंद [ हरे मुरारे ... ]
+साई गोविंद हरे भज मन राधे गोविंद
+राधे जय राधे जय राधे भज मन राधे गोविंद
 ## Meaning
 
 Oh Mind Sing in praise of Radhey Govinda of blue complexion whose other names are Murarey, Mukunda and also Sai.

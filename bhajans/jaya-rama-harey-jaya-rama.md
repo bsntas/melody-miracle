@@ -27,6 +27,11 @@ Jaya Rama Harey Jaya Rama Harey Jaya Sita Rama Harey
 Jaya Krishna Harey Jaya Krishna Harey Jaya Radha Krishna Harey
 Jaya Sai Harey Jaya Sai Harey Jaya Sai Baba Harey
 
+## Lyrics (Devanagari)
+
+जय राम हरे जय राम हरे जय सीता राम हरे
+जय कृष्ण हरे जय कृष्ण हरे जय राधा कृष्ण हरे
+जय साई हरे जय साई हरे जय साई बाबा हरे
 ## Meaning
 
 Sing the Glory of Rama whose consort is Mother Sita, Krishna whose consort is Radha and Sai who is also known as Sai Baba.

@@ -27,6 +27,13 @@ Om Sharavana Bhava Vela Muruga
 Vela Muruga Vela Muruga [ Om Sharavana ... ]
 Bhaktha Mandara Sathya Sai Muruga
 
+## Lyrics (Tamil)
+
+ஓம் முருக ஜய ஓம் முருக
+ஹர ஹர ஷண்முக சிவ ஷக்தி பால [ ஓம் முருக ... ]
+ஓம் சரவண பாவ வேல முருக
+வேல முருக வேல முருக [ ஓம் சரவண ... ]
+பக்த மந்தார சத்ய சாய் முருக
 ## Meaning
 
 Hail Lord Muruga, the six-faced Lord, son of Lord Shiva and Mother Parvathi. We surrender to Him as He destroys the ill effects of our earthly activities and grants us welfare by His powerful weapon, Vel (spear). He has come as the bestower of Happiness, Lord Sathya Sai, for the sake of His devotees.

@@ -28,6 +28,12 @@ Nacho Nacho Nacho Nandalala
 Navaneetha Chora Hey Bala Gopala
 Gopi Manohara Gopala Bala
 
+## Lyrics (Devanagari)
+
+नंदलाल नंदलाल
+नाचो नाचो नाचो नंदलाल
+नवनीत चोर हे बाल गोपाल
+गोपी मनोहर गोपाल बाल
 ## Meaning
 
 Oh child of Nanda! Rejoice in dance, dance and dance! You are the Lord of the cowherds who stole butter! You are the beautiful child Krishna! The one who enchanted the cowherd girls! The cowherd child!

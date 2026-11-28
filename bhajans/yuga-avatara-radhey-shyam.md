@@ -30,6 +30,13 @@ Bhava Bhaya Bhanjana Radhey Shyam
 Paapa Vimochana Radhey Shyam
 Parthi Pureeshwara Radhey Shyam [ Radhey Shyam ... ]
 
+## Lyrics (Devanagari)
+
+युग अवतार राधे श्याम
+राधे श्याम बोल राधे श्याम
+भाव भय भंजन राधे श्याम
+पाप विमोचन राधे श्याम
+पर्ती पुरीश्वर राधे श्याम [ राधे श्याम ... ]
 ## Meaning
 
 Sing the name of Lord Sai of Parthi who is verily Lord Krishna (Shyam). Lord Sai is the incarnation of this Kali age, who destroys the fear of worldly afflictions and liberates us from all our sins.

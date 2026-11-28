@@ -30,6 +30,13 @@ Jai Raasa Ranjana Krishna Jai Govinda Gopal
 Tana Mana Ranjana Krishna Jai Govinda Gopal Jai Govinda Gopal (Jai)
 Jai Jai Govinda Gopal Jai Govinda Gopal
 
+## Lyrics (Devanagari)
+
+राधे श्याम मुरारी जय गोविंद गोपाल जय गोविंद गोपाल
+मधु मुरली कुंजन कृष्ण गो गोपी वंदन कृष्ण
+जय रास रंजन कृष्ण जय गोविंद गोपाल
+तन मन रंजन कृष्ण जय गोविंद गोपाल जय गोविंद गोपाल (जय)
+जय जय गोविंद गोपाल जय गोविंद गोपाल
 ## Meaning
 
 Victory to Lord Shyam, to Govinda and Gopal, (nanmes of Lord Krishna), the one who slayed demon Mura, the one who moved about the forests playing on His enchanting Flute, the one who is adored by the residents and all the beings of Gokula. Victory to the one who performed the celestial dance, the one who captivates the body and mind of His devotees Victory to that Govinda Gopal.

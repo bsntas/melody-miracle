@@ -29,6 +29,12 @@ Sai Narayana Sathya Narayana [ Eshwaramba ... ]
 Kali Yug Mey Avatar Liye
 Kan Kan Mey Tera Naam (O Sai) (2)
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा प्रिय तनय साई नारायण
+साई नारायण सत्य नारायण [ ईश्वराम्बा ... ]
+काली युग मे अवतार लिए
+कण कण मे तेरा नाम (ओ साई) (2)
 ## Meaning
 
 O Lord Narayana, You are the beloved son of Mother Eshwaramba, to whom You are Sai Narayana. You have incarnated in this present Kali Age as our Lord Sathya Narayana. You are all pervading and Your name is present in every atom.

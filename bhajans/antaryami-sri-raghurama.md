@@ -31,6 +31,14 @@ Sathya Dharma Shanthi Palaka Rama
 Kali Yug Ke Avatar Sai Rama
 Sarva Dharma Priya Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+अंतर्यामी श्री रघुराम
+अखिलांड कोटि नायक राम [ अंतर्यामी ... ]
+आत्माभि राम पावन नाम
+सत्य धर्म शांति पालक राम
+काली युग के अवतार साई राम
+सर्व धर्म प्रिय श्री साई राम
 ## Meaning
 
 O Lord Rama, You the indweller of the heart, the supreme leader of the universe, the Atma (soul) in all and Your name is ever purifying. You foster truth, righteousness and peace in the world. You have incarnated in this Kali Age as Lord Sai who loves and fosters all faiths.

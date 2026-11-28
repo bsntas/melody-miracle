@@ -32,6 +32,15 @@ Sai Ram Bolo Sai Shyam Bolo
 Sai Ram Gun Gao
 Govinda Govinda Govinda Bolo [ Govinda Ke ... ]
 
+## Lyrics (Devanagari)
+
+हरि हरि हरि हरि हरि हरि बोलो
+हरि हरि के गुण गाओ
+गोविंद गोविंद गोविंद बोलो
+गोविंद के गुण गाओ
+साई राम बोलो साई श्याम बोलो
+साई राम गुण गाओ
+गोविंद गोविंद गोविंद बोलो [ गोविंद के ... ]
 ## Meaning
 
 Sing the Holy Name and divine attributes of Lord Hari, Govinda who has incarnated as Lord Rama, Krishna and Sai.

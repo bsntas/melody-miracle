@@ -30,6 +30,12 @@ Giridhara Bala Nanda Kishore
 Rhumka Jhumaka Jhuma Ghungaroo Bajey
 Rhuma Jhuma Rhuma Jhuma Payal Baajey
 
+## Lyrics (Devanagari)
+
+मुरलीधर बड़ा चित्त चोर
+गिरिधर बाल नंद किशोर
+रहंक झुमका झूमा घुंगरू बजे
+रहमा झूमा रहमा झूमा पायल बाजे
 ## Meaning
 
 Glory to the beautiful Flutist Lord Krishna, the stealer of hearts, the one who lifted the Govardhana mountain and the beloved son of Nanda. Dance, dear Lord, may the anklets that adorn Your Holy Feet play mellifluous music.

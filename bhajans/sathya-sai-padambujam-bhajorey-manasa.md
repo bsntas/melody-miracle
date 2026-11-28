@@ -32,6 +32,15 @@ Parthi Pureeshwara Pankaja Charanam
 Bhajorey Manasa Nirantharam
 Bhajorey Manasa Nirantharam (2)
 
+## Lyrics (Devanagari)
+
+सत्य साई पदांबुजं भजो रे मानस निरन्तरं
+परम पवित्रम पावन चरणम
+कलिमल दहनं श्री गुरु चरणम
+भाव भय नाशन दुरित निवारण
+पर्ती पुरीश्वर पंकज चरणम
+भजो रे मानस निरन्तरं
+भजो रे मानस निरन्तरं (2)
 ## Meaning
 
 Meditate incessantly upon the most holy and auspicious Lotus Feet of Lord Sathya Sai, the Feet of the Divine Preceptor, which will eradicate the sins of this Kali age, the Feet, which will destroy all the fears of this materialistic world and remove the obstacles.

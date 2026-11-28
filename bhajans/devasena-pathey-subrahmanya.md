@@ -32,6 +32,15 @@ Paahi Maam Paahi Maam Pazhani (Parthi) Pureesha
 Hara Haro Hara Muruga Hara Haro Hara
 Hara Haro Hara Shanmukha Hara Haro Hara
 
+## Lyrics (Devanagari)
+
+देवसेन पते सुब्रह्मण्य
+सुब्रह्मण्य षण्मुख नाथ [ (वाली) देवसेन पते ... ]
+हर हरो हर गौरी नंदन
+पाहि माम् पाहि माम् पैहानी (पर्ती) पुरीश
+
+हर हरो हर मुरुग हर हरो हर
+हर हरो हर षण्मुख हर हरो हर
 ## Meaning
 
 Lord Subrahmanya is the consort of Valli and Devasena, and the son of Mother Gowri (Parvathi). O Lord of Pazhani and Puttaparthi, please protect me. Destroy all our troubles and afflictions, O Lord Muruga.

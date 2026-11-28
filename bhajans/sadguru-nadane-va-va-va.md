@@ -32,6 +32,15 @@ Shirdipuri Vasane Va Va Va
 Parthipuri Vasane Va Va Va
 Shiva Shakthi Roopane Va Va Va [ Sathya Sayi ... ]
 
+## Lyrics (Tamil)
+
+சத்குரு நாதனே வ வ வ
+சச்சிதானந்தனே வ வ வ
+சர்வ தயாளனே வ வ வ
+சத்ய சாயி நாதனே வ வ வ
+ஷிர்டிபுரி வாசனே வ வ வ
+பர்த்திபுரி வாசனே வ வ வ
+சிவ ஷக்தி ரூபனே வ வ வ [ சத்ய சாயி ... ]
 ## Meaning
 
 O come, our Divine Preceptor Lord Sathya Sai, the embodiment of true bliss, merciful incarnation of Shiva and Shakthi, and Lord of Shirdi and Parthi.

@@ -29,6 +29,12 @@ Mayura Mukutadhara Murali Manohara Sai Shyama Naam Hai
 Hey Shiva Shankara Uma Maheshwara Sai Shambho Naam Hai
 Hey Parameshwara Parthi Pureeshwara Tu Hi Mera Pran Hai
 
+## Lyrics (Devanagari)
+
+पर्ती पूरी मे जनम लिया जो साई बाबा नाम है
+मयूर मुकुटधर मुरली मनोहर साई श्याम नाम है
+हे शिव शंकर उमा महेश्वर साई शम्भो नाम है
+हे परमेश्वर पर्ती पुरीश्वर तू ही मेरा प्राण है
 ## Meaning
 
 O Lord Krishna, You are the one who is adorned with the crown of peacock feathers. You are the enchanter with the flute! You have incarnated in Parthi as Lord Sai Baba. Oh Lord Shambho, Oh Lord Shankara Oh the Lord of Uma, Lord Maheshwara! You have incarnated in Parthi as Sai. Oh Supreme Lord of Parthi, You are my very life.

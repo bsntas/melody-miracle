@@ -30,6 +30,13 @@ Radha Meera Raasa Vihari
 Krishna Ranga Ananda Dayi
 Yaduvara Shyama Shyama Ghana Shyama
 
+## Lyrics (Devanagari)
+
+श्याम मुरारी बंसीधारी
+जगदोद्धारण लीला धरी [ श्याम मुरारी ... ]
+राधा मीरा रास विहारी
+कृष्ण रंग आनंद दायी
+यदुवर श्याम श्याम घन श्याम
 ## Meaning
 
 Glory to Lord Krishna of Yadu dynasty, who has a darkened complexion and who enchants all with the music of His flute. He is the redeemer of the world who enjoys playing divine sports. Radha and Meera join Him in Raasa Leela. Glory to the bestower of bliss.

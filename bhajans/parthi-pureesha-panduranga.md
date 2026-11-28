@@ -28,6 +28,13 @@ Nanda Kishora Navaneetha Chora
 Narayana Hari Narayana
 Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+पर्ती पुरीश पांडुरंग
+पंढरी नाथ हरि हरि
+नंद किशोर नवनीत चोर
+नारायण हरि नारायण
+नारायण साई नारायण
 ## Meaning
 
 Glory to Lord Sai, the Lord of Parthi, who is none other than Panduranga, the Lord of Pandarpur. He is Lord Vishnu (Narayana), who incarnated as Krishna, the stealer of the hearts and the divine child of Nanda.

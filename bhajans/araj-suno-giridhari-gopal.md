@@ -28,6 +28,14 @@ Brindavana Sanchari Gopal
 Radha Hrudaya Vihari Gopal
 Saath Raho Sathya Sai Gopal
 
+## Lyrics (Devanagari)
+
+अरज सुनो गिरिधारी गोपाल
+सुंदर श्याम मुरारी गोपाल [ अरज सुनो ... ]
+मोहन मुरली धरी गोपाल
+बृन्दावन संचारी गोपाल
+राधा हृदय विहारी गोपाल
+साथ रहो सत्य साई गोपाल
 ## Meaning
 
 O Krishna, the one who lifted the Govardhana mountain, kindly listen to my prayer. You are charming and captivating and sanctified Brindavan by Your presence. You are the indweller of Radha's heart. Always be our companion.

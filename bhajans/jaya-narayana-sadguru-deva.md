@@ -30,6 +30,13 @@ Nirakara Saakara Tum Hi Ho
 Poorna Brahma Avatara Tum Hi Ho
 Parthi Pureeshwara Sai Mahadeva
 
+## Lyrics (Devanagari)
+
+जय नारायण सद्गुरु देव
+गयान नर्तन प्रिय महादेव (साई देव) [ जय नारायण ... ]
+निराकार साकार तुम ही हो
+पूर्ण ब्रह्म अवतार तुम ही हो
+पर्ती पुरीश्वर साई महादेव
 ## Meaning
 
 Victory to the Divine Preceptor Sai who is none other than Lord Narayana and Lord Mahadeva. Glory to the one who delights in soulful music and dance. O Lord Sai, You are both the Form and Formless divinity and the Incarnation of God in its Totality. You are the Lord of Parthi.

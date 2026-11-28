@@ -31,6 +31,14 @@ Sindhura Vadana Prathama Vandana
 Alaka Niranjana Mooshika Vahana
 Pashankusha Dhara Shambho Nandana [ Mangala Dayaka ... ]
 
+## Lyrics (Devanagari)
+
+पार्वती तनय सिद्धि विनायक
+मंगल दायक देव
+जय गणेश जय गणेश जय गणेश
+सिंदूर वदन प्रथम वंदन
+अलक निरंजन मूषिक वाहन
+पाशांकुश धर शम्भो नंदन [ मंगल दायक ... ]
 ## Meaning
 
 Victory to the auspicious conferring Lord Ganesha, the son of Mother Parvathi. He is the elephant-faced one to whom the foremost prayers are offered. He is the attributeless and blemishless one who has the Mouse (represents the darkness of ignorance) as His vehicle. He holds the noose and the hook and is the son of Lord Shiva.

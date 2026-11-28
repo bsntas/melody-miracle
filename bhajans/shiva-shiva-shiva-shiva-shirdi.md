@@ -29,6 +29,12 @@ Bhava Hara Purahara Puttapartheeshwara Shambho Shankara Sada Shivom [ Shiva Shiv
 Kailasachala Bala Shiva Kalakoota Dhara Bala Shiva
 Keli Lalasa Bala Shiva Leela Tandava Bala Shiva
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिरडी पुरीश्वर शम्भो शंकर साम्ब शिवोम
+भाव हर पुरहर पुट्टपर्तीश्वर शम्भो शंकर सदा शिवोम [ शिव शिव ... ]
+कैलासचल बाल शिव कालकूट धर बाल शिव
+केलि लालस बाल शिव लीला तांडव बाल शिव
 ## Meaning
 
 O Lord Sai, Lord of Shirdi and Parthi, we worship You as Shiva, Parameshwara, Shambho and Shankara. You are the remover of fear and worldly misery, Your abode is Kailasa and You are a great dancer of the Tandava (Celestial Dance).

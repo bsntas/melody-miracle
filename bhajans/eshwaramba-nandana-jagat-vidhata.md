@@ -31,6 +31,14 @@ Ananda Dayaka Hey Giridhari
 Charan Sharan Mey Lelo Hum Ko
 Yuga Avatara Krishna (Sai) Murari [ Parthi Nivasa ... ]
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा नंदन जगत विधाता
+पर्ती निवास साई देव दया करो गुरु देव (हे)
+कमल नयन हे हृदय विहारी
+आनंद दायक हे गिरिधारी
+चरण शरण मे लेलो हम को
+युग अवतार कृष्ण (साई) मुरारी [ पर्ती निवास ... ]
 ## Meaning
 
 O Lord Sai Baba, son of Eshwaramba, creator of the universe, dweller of Puttaparthi, noble Lord and Teacher, O lotus-eyed one, indweller of devotees' hearts, O Sai Krishna, incarnation of this age, bestow Thy Grace on us, make us merge in You.

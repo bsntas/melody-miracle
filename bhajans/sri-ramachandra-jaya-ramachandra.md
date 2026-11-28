@@ -30,6 +30,13 @@ Dasharatha Nandana Dayabhi Rama
 Danava Bhanjana Kodanda Rama
 Kalyana Rama Kamaneeya Rama [ Raghuveera ... ]
 
+## Lyrics (Devanagari)
+
+श्री रामचंद्र जय रामचंद्र
+रघुवीर रणधीर रघुकुल राम [ श्री रामचंद्र ... ]
+दशरथ नंदन दयाभी राम
+दानव भंजन कोदंड राम
+कल्याण राम कमनीय राम [ रघुवीर ... ]
 ## Meaning
 
 Victory to Lord Rama, the valiant hero of the battlefield, the son of Dasharatha. Lord Rama is the most compassionate one, the slayer of demons, the wielder of the sacred bow Kodanda, one who does good to everyone and who is very attractive to look at.

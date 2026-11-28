@@ -24,6 +24,15 @@ Dukhiyon Ke Dukh Door Karo Tum
 Sai Hey Parameshwara
 Bolo Ram Sai Ram Sai Ram Sai Ram [ Dhanya Ho ... ]
 
+## Lyrics (Devanagari)
+
+काली युग के अवतार हो साई बाबा
+धन्य हो धन्य हो धन्य हो ेश्वराम्म
+साई ब्रह्म साई विष्णु
+साई हे परमेश्वर
+दुखियों के दुख दूर करो तुम
+साई हे परमेश्वर
+बोलो राम साई राम साई राम साई राम [ धन्य हो ... ]
 ## Meaning
 
 Blessed be Mother Eswaramma, the mother of Lord Sai. O Lord of this Kali age, You are none other than Brahma, Vishnu and Parameshwara (Shiva).  O Lord, drive away the miseries of the downtrodden. Chant the name Sai Ram.

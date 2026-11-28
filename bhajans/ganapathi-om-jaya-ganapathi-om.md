@@ -31,6 +31,14 @@ Modaka Hasta Gajanana
 Parama Niranjana Gajanana
 Paada Namasthey Gajanana
 
+## Lyrics (Devanagari)
+
+गणपति ॐ जय गणपति ॐ
+गजमुख वरद गणपति ॐ [ गणपति ॐ ... ]
+मूषिक वाहन गजानन
+मोदक हस्त गजानन
+परम निरंजन गजानन
+पाद नमस्ते गजानन
 ## Meaning
 
 Glory to Thee, O Ganesha, the elephant faced one, the bestower of boons, the one who has the mouse as His vehicle, the one who has Modaka (a sweet preparation) in His hand, the one who is supremely pure. O Lord, I offer obeisance at Your Lotus feet.

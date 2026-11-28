@@ -31,6 +31,14 @@ Praneshwara Sayeeshwara
 Karunakara Karunamaya
 Prashanthi Sai Sundara
 
+## Lyrics (Devanagari)
+
+अखिलांड कोटि ब्रह्मांड साई
+आनंददायी साई राम
+परमेश्वर पर्तीश्वर
+प्राणेश्वर साईश्वर
+करुणाकर करुणामय
+प्रशांति साई सुंदर
 ## Meaning
 
 Lord Sai created the entire cosmos. He grants bliss to all. He is the supreme Lord of Puttaparthi. He is the Lord of our breath. He is the embodiment of compassion. This beautiful Lord resides in Prasanthi Nilayam.

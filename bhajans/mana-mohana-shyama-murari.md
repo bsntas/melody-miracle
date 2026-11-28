@@ -31,6 +31,15 @@ Sundara Shyama Gopala
 Gopi Lola Gokula Bala
 Hasita Vadana Sai Gopala
 
+## Lyrics (Devanagari)
+
+मन मोहन श्याम मुरारी
+हे गिरिधारी हृदय विहारी
+बृन्दावन संचारी [ मन मोहन ... ]
+गान विलोल मुरली गोपाल
+सुंदर श्याम गोपाल
+गोपी लोल गोकुल बाल
+हसित वदन साई गोपाल
 ## Meaning
 
 Glory to Lord Krishna who charms the Mind, who held aloft the mountain high, who is of dark complexion, the indweller of the Heart and who moves about the thick bushes of Brindavan. Lord Sai is verily Krishna who loves music, plays the Flute, delights in playing with the Gopis and has a smiling face.

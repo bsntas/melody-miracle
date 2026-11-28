@@ -28,6 +28,12 @@ Shankara Shiva Shankara Shiva Shambho Mahadeva [ Shankara ... ]
 Dama Dama Damaru Bajey Shankara Ghana Ghana Ghanta Bajey
 (Hara) Hara Bholey Natha Shambho Hara Sai Natha Shambho
 
+## Lyrics (Devanagari)
+
+शंकर शिव शंकर शिव शंकर शम्भो
+शंकर शिव शंकर शिव शम्भो महादेव [ शंकर ... ]
+दम दम डमरू बजे शंकर घन घन घंटा बजे
+(हर) हर भोले नाथ शम्भो हर साई नाथ शम्भो
 ## Meaning
 
 Salutations to Lord Shankara, also known as Shiva and Shambho who dances to the sound of Damaru (the miniature drum in His hand) and the ringing of bells. Chant the name of Sai Natha who is verily Lord Shiva.

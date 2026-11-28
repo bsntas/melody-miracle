@@ -30,6 +30,14 @@ Hari Om Sai Om
 Devadi Deva Deena Dayala
 Chandrashekara Shambho (2) [ Neelakanta Sadashiva ]
 
+## Lyrics (Devanagari)
+
+जय जगदीश जय परमेष
+नीलकंठ सदाशिव
+ॐ हरि ॐ
+हरि ॐ साई ॐ
+देवादि देव दीन दयाल
+चंद्रशेखर शम्भो (2) [ नीलकंठ सदाशिव ]
 ## Meaning
 
 Victory to Lord Shiva who is the Supreme Lord. He is the origin of all that is auspicious and the one who is blue throated. He is the Lord of the Lords, the most compassionate one. Glory to the one who bears the crescent moon on His head.

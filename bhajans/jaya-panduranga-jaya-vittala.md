@@ -29,6 +29,12 @@ Jagadodhara Hari Vittala
 Pandari Natha Jaya Hari Vittala
 Purandara Vittala Parama Dayala
 
+## Lyrics (Devanagari)
+
+जय पांडुरंग जय विट्टल
+जगदोद्धार हरि विट्टल
+पंढरी नाथ जय हरि विट्टल
+पुरंदर विट्टल परम दयाल
 ## Meaning
 
 Victory to Lord Vittala, the one standing on a brick, the redeemer of the Universe, Lord of Pandharpur, the Indweller and the one who is supremely compassionate.

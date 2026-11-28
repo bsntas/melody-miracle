@@ -28,6 +28,12 @@ Sai Bhavani Ma (Sathya)
 Paapa Vinashini Parthi Nivasini
 Suramuni Vandini Ma (3) [ Sai Bhavani Ma ]
 
+## Lyrics (Devanagari)
+
+जय जगत जननी जगत पालिनी
+साई भवानी माँ (सत्य)
+पाप विनाशिनी पर्ती निवासिनी
+सुरमुनि वंदिनी माँ (3) [ साई भवानी माँ ]
 ## Meaning
 
 Salutations to the Mother Sai Bhavani, who is ever compassionate, the one who destroys sins, One who dwells in Parthi and worshipped by sages and Holy men.

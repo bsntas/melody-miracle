@@ -17,6 +17,13 @@ Nanda Ananda Sai Ananda
 Nanda Ananda Nanda Ananda
 Tum Ho Bhakton Ke Pran
 
+## Lyrics (Devanagari)
+
+मुझे साई नाम जगत से प्यारा
+भगवान भगवान [ मुझे साई ... ]
+नंद आनंद साई आनंद
+नंद आनंद नंद आनंद
+तुम हो भक्तों के प्राण
 ## Meaning
 
 What I love most in this world is the name of Lord Sai. He is ever blissful. He is none other than Lord Krishna, son of Nanda. Lord Sai is the very life breath of His devotees.

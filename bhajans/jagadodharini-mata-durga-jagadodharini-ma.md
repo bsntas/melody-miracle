@@ -29,6 +29,13 @@ Hey Durga Devi Rana Chandi Devi
 Hey Shiva Ramana Jago Ma (2)
 Jago Jagadodharini Ma
 
+## Lyrics (Devanagari)
+
+जगदोद्धारिणी माता दुर्गा जगदोद्धारिणी माँ
+जागो जागो माँ जागो जागो माँ जागो जागो माँ जननी
+हे दुर्गा देवी रण चंडी देवी
+हे शिव रमन जागो माँ (2)
+जागो जगदोद्धारिणी माँ
 ## Meaning
 
 Oh Universal Mother Durga! Awaken us from the slumber of ignorance. You are Mother Gowri and the valiant Chandi devi. Awaken us to the inherent Atmic reality, the charmer of Lord Shiva.

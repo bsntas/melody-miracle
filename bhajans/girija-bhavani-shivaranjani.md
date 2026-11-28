@@ -27,6 +27,12 @@ Mata Bhavani Jagat Karini [ Girija Bhavani ]
 Shakthi Swaroopini Bhaya Harini
 Sowbhagya Dayini Sukha Dayini
 
+## Lyrics (Devanagari)
+
+गिरिजा भवानी शिवरंजनी
+माता भवानी जगत कारिणी [ गिरिजा भवानी ]
+शक्ति स्वरूपिणी भय हरिणी
+सौभाग्य दायिनी सुख दायिनी
 ## Meaning
 
 Chant the names of Girija and Bhavani who pleases and makes Shiva happy. Chant the name of Mother Bhavani who liberates the world. She is the embodiment of power and destroys all our fears. She gives happiness and good luck.

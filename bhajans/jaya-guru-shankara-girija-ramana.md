@@ -27,6 +27,12 @@ Jaya Jaya Mangala Divya Charana [ Jaya Guru ... ]
 Jaya Muni Vanditha Nagabharana
 Jaya Sarveshwara (Sayeeshwara) Saroja Nayana
 
+## Lyrics (Devanagari)
+
+जय गुरु शंकर गिरिजा रमन
+जय जय मंगल दिव्य चरण [ जय गुरु ... ]
+जय मुनि वन्दित नागभरण
+जय सर्वेश्वर (साईश्वर) सरोज नयन
 ## Meaning
 
 Victory to the beloved of Mother Girija whose Divine feet confers all that is auspicious, who adorns snakes on His body and meditated upon by the Sages and who is none other than the lotus eyed Sayeeshwara.

@@ -28,6 +28,12 @@ Ranadheera Sukumara [ Jaya Rama ... ]
 Raghupathi Raghava Raja Rama
 Rajeeva Lochana Rama Rama
 
+## Lyrics (Devanagari)
+
+जय राम रघु राम
+रणधीर सुकुमार [ जय राम ... ]
+रघुपति राघव राज राम
+राजीव लोचन राम राम
 ## Meaning
 
 Victory to the lotus-eyed Lord Rama, the mighty and valorous yet so tender natured, the reputed one who is the crown jewel of the Raghu clan.

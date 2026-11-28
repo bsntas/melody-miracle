@@ -31,6 +31,14 @@ Namo Namo Sai Bhajo Bhajo Sai
 Sai Namo Namo Sai Namo Namo
 Sai Namo Namo Sainatha
 
+## Lyrics (Devanagari)
+
+प्रशांति साई प्रशांति बाबा
+शिवाय शिवाय नमः शिवाय (2)
+शिरडी साई कृष्ण कन्हाई
+नमो नमो साई भजो भजो साई
+साई नमो नमो साई नमो नमो
+साई नमो नमो साईनाथ
 ## Meaning
 
 Chant the name of Lord Sai, whose abode is Prashanthi Nilayam at Parthi. He is the very embodiment of Lord Shiva and Lord Krishna. Worship and sing the Holy name of Sai who is also the Lord of Shirdi.

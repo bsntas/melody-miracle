@@ -28,6 +28,12 @@ Deena Dayakari Maam Paahi [ Devi Lakshmi ... ]
 Ksheerabdhi Tanaye Maam Paahi
 Sarva Mangaley Maam Paahi
 
+## Lyrics (Devanagari)
+
+देवी लक्ष्मी माम् पाहि
+दीन दयाकरी माम् पाहि [ देवी लक्ष्मी ... ]
+क्षीराब्धि तनये माम् पाहि
+सर्व मंगली माम् पाहि
 ## Meaning
 
 O Goddess Lakshmi, protect us. You are compassionate towards the meek and week. You are the consort of Narayana, reclining on the ocean of milk. Protect us, O Goddess of auspiciousness.

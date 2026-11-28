@@ -29,6 +29,12 @@ Yashoda Ke Bal Darshan Deejo [ Pyaarey Nandalal ... ]
 Natavara Lal Darshan Deejo
 Giridhara Bal Darshan Deejo
 
+## Lyrics (Devanagari)
+
+प्यारे नंद लाल दर्शन दीजो
+यशोदा के बल दर्शन दीजो [ प्यारे नंदलाल ... ]
+नटवर लाल दर्शन दीजो
+गिरिधर बल दर्शन दीजो
 ## Meaning
 
 O loving Lord Krishna, kindly present Thyself. O the beloved Prince of Nanda and Mother Yashoda, give me Your Darshan, You are the divinely mischievous child and the one who lifted the Govardhan mountain. O Lord, please grant me Your Darshan!

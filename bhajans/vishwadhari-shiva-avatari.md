@@ -29,6 +29,12 @@ Sai Shankara Namo Namo [ Vishwadhari Shiva ... ]
 Mathura Natha Narayana Hari
 Sai Shankara Namo Namo (Sathya) (2)
 
+## Lyrics (Devanagari)
+
+विश्वधारी शिव अवतारी
+साई शंकर नमो नमो [ विश्वधारी शिव ... ]
+मथुरा नाथ नारायण हरि
+साई शंकर नमो नमो (सत्य) (2)
 ## Meaning
 
 Salutations to You O Lord Sai, You are the very incarnation of Lord Shiva and Lord Narayana of Mathura (Krishna).

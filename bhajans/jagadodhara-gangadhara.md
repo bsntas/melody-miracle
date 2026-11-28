@@ -28,6 +28,13 @@ Baraso Hum Par Prem Ki Dhaara
 Sakala Jagat Mey Naam Tumhara
 Bhakthon Ke Sathya Sai Sahara
 
+## Lyrics (Devanagari)
+
+जगदोद्धार गंगाधर
+जगदोद्धार साईश्वर
+बरसो हम पर प्रेम की धारा
+सकल जगत मे नाम तुम्हारा
+भक्तों के सत्य साई सहारा
 ## Meaning
 
 O Lord Sai, the uplifter of the entire world, shower us with Your unceasing flow of love. O Lord Sai, You are known all over the world, You are the support and strength of all devotees.

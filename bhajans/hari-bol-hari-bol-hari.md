@@ -29,6 +29,12 @@ Mukunda Madhava Govinda Bol
 Hari Bol Hari Bol Hari Hari Bol
 Keshava Madhava Govinda Bol
 
+## Lyrics (Devanagari)
+
+हरि बोल हरि बोल हरि हरि बोल
+मुकुंद माधव गोविंद बोल
+हरि बोल हरि बोल हरि हरि बोल
+केशव माधव गोविंद बोल
 ## Meaning
 
 Contemplate on the name and meditate on the Lotus Feet of Lord Hari. Worship the divine Flutist, Lord Madhava (Krishna). Sing the glory of Lord Keshava.

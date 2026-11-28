@@ -27,6 +27,10 @@ Lowest Note: P / GHighest Note: G2 / E (higher octave)* Western notes are in the
 Narayana Hari Narayana Hari Narayana Veda Parayana
 Shambho Mahadeva Shambho Mahadeva Shambho Mahadeva Sadashiva
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण हरि नारायण वेद परायण
+शम्भो महादेव शम्भो महादेव शम्भो महादेव सदाशिव
 ## Meaning
 
 Glory to Lord Narayana, the author of Vedas. Glory to Lord Shiva who is ever blissful and who bestows welfare.

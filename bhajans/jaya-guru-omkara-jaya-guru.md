@@ -27,6 +27,13 @@ Sathya Swaroopa Sai Mahadeva
 Dharma Bodhaka Sai Guru Deva
 Shantha Swaroopa Prema Swaroopa (Pra) [ Sadguru Deva ]
 
+## Lyrics (Devanagari)
+
+जय गुरु ओमकार जय गुरु ओमकार
+सद्गुरु देव साई महादेव [ जय गुरु ]
+सत्य स्वरूप साई महादेव
+धर्म बोधक साई गुरु देव
+शांत स्वरूप प्रेम स्वरूप (प्र) [ सद्गुरु देव ]
 ## Meaning
 
 Prostrations to the venerable preceptor Sai Mahadeva, the very form of the Primordial sound Om. Sai Guru deva is the direct manifestation of Truth, Peace and Supreme Love and preacher of Righteousness.

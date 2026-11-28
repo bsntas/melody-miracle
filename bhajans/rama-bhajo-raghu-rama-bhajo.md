@@ -18,6 +18,14 @@ Radha Manohara Shyama Bhajo
 Shambho Bhajo Shiva Shambho Bhajo
 Gowri Manohara Shambho Bhajo
 
+## Lyrics (Devanagari)
+
+राम भजो रघु राम भजो
+सीता मनोहर राम भजो
+श्याम भजो घन श्याम भजो
+राधा मनोहर श्याम भजो
+शम्भो भजो शिव शम्भो भजो
+गौरी मनोहर शम्भो भजो
 ## Meaning
 
 Chant the names of Lord Rama, consort of Sita, of blue complexioned Lord Krishna, beloved of Radha, and of Lord Shiva, the consort of Gowri.

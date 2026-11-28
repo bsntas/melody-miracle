@@ -29,6 +29,13 @@ Rama Krishna Hari Govinda Vittala
 Subrahmanyam Subrahmanyam Shanmukha Natha Subrahmanyam
 Subrahmanyam Subrahmanyam Sai Natha Subrahmanyam
 
+## Lyrics (Devanagari)
+
+श्री गणेश जय गणेश, सद्गुरु देव साई गणेश
+पार्वती शंकर हे परमेष
+राम कृष्ण हरि गोविंद विट्टल
+सुब्रह्मण्यम सुब्रह्मण्यम षण्मुख नाथ सुब्रह्मण्यम
+सुब्रह्मण्यम सुब्रह्मण्यम साई नाथ सुब्रह्मण्यम
 ## Meaning
 
 Glory to Lord Ganesha, son of Mother Parvathi and Lord Shiva. O Lord Ganesha, You are none other than Lord Sai. Chant the names of Rama, Krishna, Hari, Govinda, Vittala, Subrahmanya and Lord Sai.

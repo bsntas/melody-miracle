@@ -29,6 +29,12 @@ Kodanda Rama Pattabhi Rama
 Sai Rama Saketha Rama
 Jaya Jaya Rama Janaki Rama
 
+## Lyrics (Devanagari)
+
+राम राम रविकुल सोम
+कोदंड राम पट्टाभि राम
+साई राम सकेठ राम
+जय जय राम जानकी राम
 ## Meaning
 
 O lotus-eyed Lord Rama, the Crown Prince of Solar dynasty, the resident of the heart of devotees and holder of the 'Kodanda' bow, You are merciful and beautiful to look at. Victory to Lord Rama consort of Mother Sita. You are none other than Lord Sai.

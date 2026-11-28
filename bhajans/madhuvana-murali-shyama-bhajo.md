@@ -27,6 +27,12 @@ Madhura Manohara Krishna Bhajo
 Radha Madhava Shyama Bhajo
 Brindavana Gopala Bhajo
 
+## Lyrics (Devanagari)
+
+मधुवन मुरली श्याम भजो
+मधुर मनोहर कृष्ण भजो
+राधा माधव श्याम भजो
+बृन्दावन गोपाल भजो
 ## Meaning
 
 Sing the sweet name of Lord Krishna of enchanting beauty, consort of Radha and the one who moves about in Brindavan.

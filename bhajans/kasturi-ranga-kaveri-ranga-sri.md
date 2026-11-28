@@ -30,6 +30,13 @@ Sri Ranga Ranga Ranga
 Garuda Gamana Ranga Shesha Shayana Ranga
 Sri Ranga Ranga Ranga
 
+## Lyrics (Devanagari)
+
+कस्तूरी रंग कावेरी रंग श्री रंग रंग रंग
+कल्याण रंग करुणांत रंग
+श्री रंग रंग रंग
+गरुड गमन रंग शेष शयन रंग
+श्री रंग रंग रंग
 ## Meaning
 
 Sing the name of Lord Ranga (Narayana) with the scented vermillion on His forehead who resides in Srirangam on the banks of river Kaveri. He is the most compassionate one who bestows welfare. He has Garuda as His chariot and reclines on the Celestial Serpent Adi Sesha.

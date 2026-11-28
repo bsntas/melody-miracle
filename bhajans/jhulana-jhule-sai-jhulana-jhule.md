@@ -16,6 +16,12 @@ Jhulana Jhule ( Sai ) Jhulana Jhule [ Jhulana Jhule ... ]
 Sathya Dharma Shanthi Prema Jhulana Jhule
 Sarva Dharma Aikya Roopa Jhulana Jhule [ Jhulana Jhule ... ]
 
+## Lyrics (Devanagari)
+
+झूलन झूले साई झूलन झूले
+झूलन झूले ( साई ) झूलन झूले [ झूलन झूले ... ]
+सत्य धर्म शांति प्रेम झूलन झूले
+सर्व धर्म ऐक्य रूप झूलन झूले [ झूलन झूले ... ]
 ## Meaning
 
 Ride the swing, O Lord Sai; You are truth, righteousness, peace, and love, and You personify the unity of all faiths.

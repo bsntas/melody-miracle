@@ -28,6 +28,10 @@ S R2 G1 M1 P D2 N2 SS N2 D2 P M1 G1 R2 SIn the Key of C:C D E♭ F G A B C C B A
 Om Namah Shivay Om Namah Shivay (3)
 Om Namah Shivay Hari Om Namah Shivay (2)
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय ॐ नमः शिवाय (3)
+ॐ नमः शिवाय हरि ॐ नमः शिवाय (2)
 ## Meaning
 
 Praise be to Lord Shiva, the embodiment of the primordial sound Om.

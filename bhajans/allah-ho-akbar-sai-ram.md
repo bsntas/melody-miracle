@@ -28,6 +28,13 @@ Ram Ram Sai Ram Bolo Sundara Naam [ Allah Ho ... ]
 Bolo Mahavir Naam Yesu Prabhu Ka Naam
 Gurbani Ki Jai Jai Bolo Jai Jai Sai Ram
 
+## Lyrics (Devanagari)
+
+अल्लाह हो अकबर साई राम मौला हो अकबर साई राम
+राम राम जय साई राम बोलो सुंदर नाम
+राम राम साई राम बोलो सुंदर नाम [ अल्लाह हो ... ]
+बोलो महावीर नाम येसु प्रभु का नाम
+गुरबाणी की जय जय बोलो जय जय साई राम
 ## Meaning
 
 Chant the divine names Allah, Maulah, Rama, Mahavir and Yesu. Victory unto them and Gurubani (divine verses of Gurugranth scripture of the Sikhs).

@@ -28,6 +28,12 @@ Hara Hara Hara Hara Sadashiva [ Shiva Shiva ]
 Tandava Priyakara Shambho Sabesha
 Parthi Mahesha Sai Shiva
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शम्भो शिव
+हर हर हर हर सदाशिव [ शिव शिव ]
+तांडव प्रियकर शम्भो सबेश
+पर्ती महेश साई शिव
 ## Meaning
 
 Chant the holy name of Shiva, Shambho and Sadashiva, Hara who is fond of celestial dance Tandava. He is also the Lord of Parthi, Sai Shiva.

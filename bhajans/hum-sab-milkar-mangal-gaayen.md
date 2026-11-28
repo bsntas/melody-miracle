@@ -33,6 +33,17 @@ Parthi Nivasa Sai Bhagawan
 
 Sai Bhagawan Sathya Sai Bhagawan (5)
 
+## Lyrics (Devanagari)
+
+हम सब मिलकर मंगल गायें
+साई भगवान सत्य साई भगवान (2)
+सब सुख जीवन साई भगवान
+सब दुख हरण साई भगवान
+सत्य स्वरूप साई भगवान
+हृदय निवास साई भगवान
+पर्ती निवास साई भगवान
+
+साई भगवान सत्य साई भगवान (5)
 ## Meaning
 
 Let us all sing together the glory of Lord Sathya Sai, the one who confers happiness to all and removes misery from everyone's life, the one who is the embodiment of Truth, the indweller of our hearts and the resident of Parthi.

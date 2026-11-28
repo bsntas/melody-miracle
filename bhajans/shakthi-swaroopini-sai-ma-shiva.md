@@ -28,6 +28,13 @@ Bhava Bhaya Harini Sai Ma
 Bhakthoddharini Sai Ma
 Sai Ma Sathya Sai Ma (2)
 
+## Lyrics (Devanagari)
+
+शक्ति स्वरूपिणी साई माँ (शिव)
+चिदानंद रूपिणी साई माँ [ शिव शक्ति ... ]
+भाव भय हरिणी साई माँ
+भक्तोद्धारिणी साई माँ
+साई माँ सत्य साई माँ (2)
 ## Meaning
 
 Glory to Mother Sai who is the embodiment of Shakthi who destroys all fears and sorrows, who protects and uplifts Her devotees.

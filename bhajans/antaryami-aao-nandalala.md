@@ -30,6 +30,14 @@ Hey Madhava Govinda
 Narayana Govinda
 Radha Pathey Krishna Gopala (Priya) [ Sathya Dharma ... ]
 
+## Lyrics (Devanagari)
+
+अंतर्यामी आओ नंदलाल
+सत्य धर्म प्रेमी साई गोपाल
+घन श्याम नील कारुण्य शील
+हे माधव गोविंद
+नारायण गोविंद
+राधा पते कृष्ण गोपाल (प्रिय) [ सत्य धर्म ... ]
 ## Meaning
 
 Wecome O Lord Krishna, the indweller of our hearts, the compassionate son of Nanda and the Lord of Radha. You are worshipped by many names such as Madhava, Govinda, Narayana and Gopala. You are verily Lord Sai who loves Truth and Righteousness.

@@ -28,6 +28,14 @@ Brindavana Ghana Shyama Mukunda
 Sai Mukunda Hari Govinda [ Brindavana Ghana ]
 Baba Harey Sai Baba Harey
 
+## Lyrics (Devanagari)
+
+मन मोहन गिरिधर श्याम हरे
+श्याम हरे घन श्याम हरे
+कृष्ण मुकुंद आनंद चंद
+बृन्दावन घन श्याम मुकुंद
+साई मुकुंद हरि गोविंद [ बृन्दावन घन ]
+बाबा हरे साई बाबा हरे
 ## Meaning
 
 Chant the names of Giridhara, Shyama, Krishna, Mukunda, Hari, Govinda and Sai Baba. Krishna lures the mind, has the complexion that of dark blue clouds.

@@ -34,6 +34,17 @@ Vamana Roopam Sai Ganesham
 Vishwa Swaroopam Sai Ganesham
 Sai Ganesham Sai Ganesham (4)
 
+## Lyrics (Devanagari)
+
+पर्ती पुरीशम् साई गणेशं
+प्राणवकाराम साई गणेशं
+विघ्न विनाशं साई गणेशं
+विश्वाधारं साई गणेशं
+मूषिक वाहन साई गणेशं
+मोदक हस्तम साई गणेशं
+वामन रूपम साई गणेशं
+विश्व स्वरूपं साई गणेशं
+साई गणेशं साई गणेशं (4)
 ## Meaning
 
 Sing the glory of Lord Sai of Parthi, the very embodiment of Lord Ganesha, who is the source of the primordial sound of creation, Om. He is the remover of all obstacles and sustainer of the universe. His vehicle is the mouse (which symbolizes darkness) and He holds the sweet 'Modaka' in His hands. He embodies the diminutive as well as the expansive form of the universe.

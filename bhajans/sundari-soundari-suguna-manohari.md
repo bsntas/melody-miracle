@@ -27,6 +27,12 @@ Shankari Sambhavi Sayeeshwari (2)
 Nithya Niranjani Niramayi
 Ranjani Rakshaki Sathya Sayeeshwari
 
+## Lyrics (Devanagari)
+
+सुंदरी सौंदर्य सुगुण मनोहारी
+शंकरी शाम्भवी साईश्वरी (2)
+नित्य निरंजनी निरमयी
+रंजनी रक्षकी सत्य साईश्वरी
 ## Meaning
 
 The Divine Mother is beauty personified, highly virtuous, consort of Shankara (Shiva), ever blemishless, the one who protects Her devotees and is none other than Mother Sathya Sai.

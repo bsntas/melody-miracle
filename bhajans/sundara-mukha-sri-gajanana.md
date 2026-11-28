@@ -30,6 +30,13 @@ Prathama Namami Gajanana
 Rishi Muni Vanditha Gajanana
 Gajanana Om Gajanana (3)
 
+## Lyrics (Devanagari)
+
+सुंदर मुख श्री गजानन
+एक दंत श्री गजानन [ सुंदर मुख ... ]
+प्रथम नमामि गजानन
+ऋषि मुनि वन्दित गजानन
+गजानन ॐ गजानन (3)
 ## Meaning
 
 Salutations to Lord Ganesh, the beautiful elephant-faced Lord with a single tusk and the one whom the entire universe worships first. The wise and noble sages too worship Him first.

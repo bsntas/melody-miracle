@@ -30,6 +30,14 @@ Sada Saath Raho Hey Bhagawan
 Sada Raksha Karo Hey Bhagawan
 Shanthi Bhakthi Prem Do Bhagawan
 
+## Lyrics (Devanagari)
+
+सहारा दो भगवान
+मुझे दया करो मुझे कृपा करो
+सन्मति दो भगवान [ सहारा दो ... ]
+सदा साथ रहो हे भगवान
+सदा रक्षा करो हे भगवान
+शांति भक्ति प्रेम दो भगवान
 ## Meaning
 
 Oh Lord! Be my companion in this life. Have mercy and shower Your grace on me. Bless me with wisdom. Please be with me always and always protect me. I pray to Thee to grant me peace, devotion and love.

@@ -29,6 +29,12 @@ Radha Ramana Hari Radhey Gopala [ Hey Nandalala ... ]
 Natavara Giridhara Sai Gopala
 Murali Manohara Hey Nandalala
 
+## Lyrics (Devanagari)
+
+हे नंदलाल जय जय गोपाल
+राधा रमन हरि राधे गोपाल [ हे नंदलाल ... ]
+नटवर गिरिधर साई गोपाल
+मुरली मनोहर हे नंदलाल
 ## Meaning
 
 Victory be to You Oh son of Nanda and the consort of Radha, the One with the flute in His hands, the Supreme actor, who lifted the entire mountain with a finger.

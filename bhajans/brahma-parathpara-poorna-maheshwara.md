@@ -28,6 +28,12 @@ Adi ( Sai ) Natha Sri Kedareshwara
 Bilva Dala Priya Chandrakaladhara
 Dhimi Dhimi Damaru Ninaada Kara (3)
 
+## Lyrics (Devanagari)
+
+ब्रह्म परात्पर पूर्ण महेश्वर
+आदि ( साई ) नाथ श्री केदारेश्वर
+बिल्व दल प्रिय चंद्रकलाधर
+धिमि धिमि डमरू निनाद कर (3)
 ## Meaning
 
 Worship the supreme Brahman who has taken the form of Maheshwara with full divine qualities. He is the eternal Lord from beginning resident of Kedareshwara, who loves worship with Bilva leaves, adorn with moon on the head and who dances to the rhythm of Damaru.

@@ -26,6 +26,12 @@ Sai Harey Sathya Sai Harey
 Baba Harey Baba Harey
 Baba Harey Sai Baba Harey
 
+## Lyrics (Devanagari)
+
+साई हरे साई हरे
+साई हरे सत्य साई हरे
+बाबा हरे बाबा हरे
+बाबा हरे साई बाबा हरे
 ## Meaning
 
 Praise be to the Lord Sai and Baba who is verily our dear Sathya Sai.

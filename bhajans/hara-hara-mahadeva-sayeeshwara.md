@@ -16,6 +16,12 @@ Namo Namami Shirdeeshwara [ Hara Hara ... ]
 Vishweshwara Vishwambara
 Hara Hara Gangey Mahadeva (2)
 
+## Lyrics (Devanagari)
+
+हर हर महादेव साईश्वर
+नमो नमामि शिरडीश्वर [ हर हर ... ]
+विश्वेश्वर विश्वम्बर
+हर हर गंगे महादेव (2)
 ## Meaning
 
 Worship and chant the names of Lord Mahadeva (Shiva) who bears the Holy Ganges, of Lord Sai of Shirdi and Parthi.

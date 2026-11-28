@@ -26,6 +26,12 @@ Janaki Rama Jaya Rama
 Karunya Rama Lavanya Rama
 Palita Sundara Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+कोदंड राम कल्याण राम
+जानकी राम जय राम
+कारुण्य राम लावण्य राम
+पलीत सुंदर श्री साई राम
 ## Meaning
 
 Victory to the bow wielding Rama, one who fosters, compassionate and charming and consort of Janaki is full of sacred attributes.

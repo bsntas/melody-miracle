@@ -17,6 +17,13 @@ Akasha Lingam Digambara
 Shivakami Sundara Chidambara
 Shiva Shakthi Roopa Vishwambara
 
+## Lyrics (Devanagari)
+
+कैलास वास शिव शंकर
+कनक सबेश नटेश्वर
+अकाश लिंगम दिगम्बर
+शिवकामी सुंदर चिदंबर
+शिव शक्ति रूप विश्वम्बर
 ## Meaning
 
 Lord Shiva, Lord of Chidambaram, the resident of Kailasa and of the golden (grandiose) assembly of the Universe, is the embodiment of Shiva-Shakti (energy). He represents the energy (lingam), with neither a beginning nor an end that pervades the entire universe.

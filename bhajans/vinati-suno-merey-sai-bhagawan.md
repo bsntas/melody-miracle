@@ -29,6 +29,13 @@ Bhaktha Janon Ke Tum Ho Pran
 Deena Dayala Karuna Nidhan
 Tribhuvana Pala Sadhu Paritra
 
+## Lyrics (Devanagari)
+
+विनती सुनो मेरे साई भगवान
+दया करो मेरे साई भगवान
+भक्त जनों के तुम हो प्राण
+दीन दयाल करुणा निधन
+त्रिभुवन पाल साधु परित्र
 ## Meaning
 
 Please listen to my pleadings Oh my Lord Sai, have compassion on me, you are the very life of your devotees, you are the treasure house of compassion showing mercy on the downtrodden, you are the one who sustains the three worlds and the protector of Saints.

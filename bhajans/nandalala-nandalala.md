@@ -30,6 +30,16 @@ Yashoda Bala Nandalala
 Yamuna Vihari Nandalala
 Nandalala Nandalala [ Nanda Gopa ]
 
+## Lyrics (Devanagari)
+
+नंदलाल नंदलाल
+नंद गोप नंदन श्री नंदलाल
+नंद कुमार नंदलाल
+नवनीत चोर नंदलाल
+नंदलाल नंदलाल [ नंद गोप ]
+यशोदा बाल नंदलाल
+यमुना विहारी नंदलाल
+नंदलाल नंदलाल [ नंद गोप ]
 ## Meaning
 
 Oh child of Nanda, the cowherd chieftain! You are the One who stole butter (hearts)! You are the son of Yashoda You are the One who played on the banks of River Yamuna!

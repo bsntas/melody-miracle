@@ -32,6 +32,14 @@ Zohrashtra Mahavira Tum Ho
 Rama Bhi Tum Ho Krishna Bhi Tum Ho
 Vishwa Roopa Tum Ho (2)
 
+## Lyrics (Devanagari)
+
+सर्व धर्म प्रिय देव
+सत्य साई देव
+अल्लाह येसु बुद्ध और नानक
+ज़ोहराष्ट्र महावीर तुम हो
+राम भी तुम हो कृष्ण भी तुम हो
+विश्व रूप तुम हो (2)
 ## Meaning
 
 Glory to Lord Sathya Sai who fosters all faiths and religions. He is verily the embodiment of Allah, Christ, Buddha, Nanak, Zohrashtra, Mahavira, Ram and Krishna.

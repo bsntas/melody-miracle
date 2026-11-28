@@ -30,6 +30,13 @@ Rama Danava Bhanjana Kodanda Raja Ram
 Deena Bandhu Karuna Sindhu Rama Sai Ram
 Rama Bhaja Mana Rama Bhaja Mana Rama Pavana Naam
 
+## Lyrics (Devanagari)
+
+राम रघुवर राम सीता राम राम राम (2)
+राम दशरथ नंदन कमनीय कोमल राम
+राम दानव भंजन कोदंड राज राम
+दीन बंधू करुणा सिंधु राम साई राम
+राम भज मन राम भज मन राम पावन नाम
 ## Meaning
 
 Chant the name of Lord Rama, the consort of Mother Sita and the son of King Dasharatha. Lord Rama, the tender, handsome one is the annihilator of the demon clan. He is the one who wields the Kodanda bow, the ocean of compassion and who is dear to the forlorn. Sing, O mind, the purifying name of Lord Rama.

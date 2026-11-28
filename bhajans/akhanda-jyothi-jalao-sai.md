@@ -33,6 +33,15 @@ Akhanda Jyothi Jalao (2)
 Divya Jyothi Gnana Jyothi Prema Jyothi Jalao
 Akhanda Jyothi Jalao
 
+## Lyrics (Devanagari)
+
+अखण्ड ज्योति जलाओ साई मन मंदिर मे
+अखण्ड ज्योति जलाओ
+कोटि सूर्य सम तेज स्वरूप
+साई तुम हो दिव्य स्वरूप
+अखण्ड ज्योति जलाओ (2)
+दिव्य ज्योति ज्ञान ज्योति प्रेम ज्योति जलाओ
+अखण्ड ज्योति जलाओ
 ## Meaning
 
 O Lord Sai! Illumine the temple of my mind so that the flame of knowledge may glow continuously. O Sai, the one with the effulgence of ten million suns, kindle the infinite flame of divinity, wisdom and Divine Love in my mind.

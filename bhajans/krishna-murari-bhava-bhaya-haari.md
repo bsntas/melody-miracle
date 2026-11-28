@@ -28,6 +28,11 @@ Krishna Murari Bhava Bhaya Haari Hey Giridhari Gopal
 Parthi Vihari Hrudaya Vihari Bhaktha Sakha Bhagawan
 Bhaktha Sakha Bhagawan ( Sai ) (2)
 
+## Lyrics (Devanagari)
+
+कृष्ण मुरारी भाव भय हारी हे गिरिधारी गोपाल
+पर्ती विहारी हृदय विहारी भक्त सखा भगवान
+भक्त सखा भगवान ( साई ) (2)
 ## Meaning
 
 The slayer of demon Murari also destroys the fear of the cycle of birth and death, the resident of Parthi is the true friend of his devotees.

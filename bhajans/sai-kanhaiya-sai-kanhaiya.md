@@ -27,6 +27,12 @@ Natavara Naagara Krishna Kanhaiya [ Sai Kanhaiya ]
 Giridhara Naagara Gopi Kanhaiya
 Yuga Avatara Sai Kanhaiya
 
+## Lyrics (Devanagari)
+
+साई कन्हैया साई कन्हैया
+नटवर नागर कृष्ण कन्हैया [ साई कन्हैया ]
+गिरिधर नागर गोपी कन्हैया
+युग अवतार साई कन्हैया
 ## Meaning
 
 Glory to Lord Sai Kanhaiya (Krishna)Glory to the merry mischief maker Lord Krishna Kanhaiya Glory to Lord Kanhaiya who lifted the mountain Govardhana to protect his Gopis and Gopikas (cowherds) Glory to Lord Sai who is the very incarnation of Lord Krishna.

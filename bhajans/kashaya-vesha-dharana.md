@@ -30,6 +30,13 @@ Kunja Vihari Sri Sathya Sai
 Dwarakamayi Narayana
 Chithravathi Teera Narayana Hari
 
+## Lyrics (Devanagari)
+
+कषाय वेष धरन
+काली युग अवतार राधा रमन [ कषाय वेष ... ]
+कुंज विहारी श्री सत्य साई
+द्वारकामाई नारायण
+चित्रावती तीर नारायण हरि
 ## Meaning
 
 Glory be to the incarnations of Kali Age, Shirdi Sai and Sathya Sai who has donned the ochre robe. Lord Krishna, the beloved of Radha and who resides in the gardens has reincarnated as Sai. Dwarakamayi was Shirdi Sai's abode while Sathya Sai has chosen the banks of Chitravathi.

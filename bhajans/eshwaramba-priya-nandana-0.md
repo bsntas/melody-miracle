@@ -33,6 +33,16 @@ Antaranga Rangana
 Bharadwajasa Gotrana
 Bhavya Naama Keerthana
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा प्रिय नंदन
+रत्नाकर कुल भूषण
+अखिल लोक नायक
+परम पूज्य पावन
+आपस्तम्ब सूत्रन
+अन्तरंग रंगन
+भरद्वाजस गोत्रन
+भव्य नाम कीर्तन
 ## Meaning
 
 Glory to Lord Sathya Sai, the beloved son of Mother Eshwaramba. Glory to the crown jewel of the Ratnakara clan, the Master of the whole world, the supremely sacred Lord worthy of worship, the one born in the lineage of sages Bharadwaja and Apastamba. Glory to the omniscient one, the indweller of all beings. We offer our salutations and reverentially sing Your Holy Name.

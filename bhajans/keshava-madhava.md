@@ -28,6 +28,12 @@ Govinda Gopala
 Hari Bol Hari Bol Hari Hari Bol
 Keshava Madhava Govinda Bol
 
+## Lyrics (Devanagari)
+
+केशव माधव
+गोविंद गोपाल
+हरि बोल हरि बोल हरि हरि बोल
+केशव माधव गोविंद बोल
 ## Meaning
 
 O mind, chant the name of Hari, Keshava, Madhava, Govinda and Gopala incessantly.

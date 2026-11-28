@@ -29,6 +29,14 @@ Mangala Kaari Gajavadana
 Gajanana Hey Shubhanana
 Partheesha (Sayeesha) Sharanam Gajavadana
 
+## Lyrics (Devanagari)
+
+मतंग वदन गजवदन
+शरणम शरणम गजवदन [ मतंग वदन ... ]
+विघ्न विनाशक पार्वती नंदन
+मंगल कारी गजवदन
+गजानन हे शुभानन
+पार्थीश (साईश) शरणम गजवदन
 ## Meaning
 
 We seek Your shelter oh the elephant-faced Lord Ganesha, we surrender to You. You are the remover of obstacles. Oh the son of Parvathi, You bestow auspiciousness and well being. You are the Lord of Parthi, we surrender to You.

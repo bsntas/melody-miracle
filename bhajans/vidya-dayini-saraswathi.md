@@ -30,6 +30,13 @@ Vaagvilasini Veena Vaadini
 Vidya Dhari Bhagawathi
 Moukta Haari Bhagawathi
 
+## Lyrics (Devanagari)
+
+विद्या दायिनी सरस्वती
+वेद माता भगवती
+वाग्विलासिनी वीणा वादिनी
+विद्या धरी भगवती
+मूकत हारी भगवती
 ## Meaning
 
 Salutations to the Goddess Saraswathi, the Mother of the Vedas. She is the Goddess of speech who plays the Veena. Glory to Mother Saraswathi, the source of wisdom, who wears a necklace of pearls.

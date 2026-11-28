@@ -31,6 +31,14 @@ Sayeeshwaraya Namah Om
 Pranava Swaroopa Parameshwara
 Partheeshwaraya (Sathya Sayeeshwaraya) Namah Om
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिवाय नमः ॐ
+हर हर हर हर हराय नमः ॐ [ शिव शिव ... ]
+अलख निरंजन भाव भय भंजन
+साईश्वराय नमः ॐ
+प्रणव स्वरूप परमेश्वर
+पार्थेष्वरय (सत्य साईश्वराय) नमः ॐ
 ## Meaning
 
 Worship Lord Shiva with the mantra "Shivaya Namah Om Haraya Namah Om". Pray to Lord Shiva who is ever pure, who dispels the fear of this materialistic world, who is the personification of the Primordial "Om". He is none other than Lord Sai, Lord of Parthi.

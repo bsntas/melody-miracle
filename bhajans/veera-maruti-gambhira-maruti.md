@@ -30,6 +30,13 @@ Geeta Maruti Sangeeta Maruti
 Dootha Maruti Rama Dootha Maruti
 Bhaktha Maruti Parama Bhaktha Maruti
 
+## Lyrics (Devanagari)
+
+वीर मारुती गंभीर मारुती
+धीर मारुती अति धीर मारुती
+गीता मारुती संगीत मारुती
+दूत मारुती राम दूत मारुती
+भक्त मारुती परम भक्त मारुती
 ## Meaning
 
 Maruti, the son of Wind God, is one of supreme valor, courage and is highly talented in Music. He is the messenger and devotee of the highest order of Lord Rama.

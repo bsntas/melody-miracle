@@ -29,6 +29,14 @@ Om Namah Shivaya Om Om Namah Shivaya Om
 Dama Dama Dama Dama Damaru Bholey Bholey Shankara Om
 Bholey Shankara Om (2) [ Om Namah ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव ॐ हर हर हर हर ॐ
+शिव शिव शिव शिव हर हर हर हर साई शंकर ॐ
+साई शंकर ॐ (सत्य) (2)
+ॐ नमः शिवाय ॐ ॐ नमः शिवाय ॐ
+दम दम दम दम डमरू भोले भोले शंकर ॐ
+भोले शंकर ॐ (2) [ ॐ नमः ... ]
 ## Meaning
 
 Worship Lord Shiva who is a remover of all sins and cycle of birth and death, whose Damaru (the miniature drum) chants "Om Shankara". He has incarnated as Lord Sai residing in Parthi.

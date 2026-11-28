@@ -32,6 +32,14 @@ Mujhey Shakthi Do Merey Sai Shiva
 Mujhey Bhakthi Do Merey Sai Shiva
 Mujhey Mukthi Do Merey Sai Shiva
 
+## Lyrics (Devanagari)
+
+साई माता पिता दीन बंधू सखा
+तेरे चरणों मे साई मेरा कोटि प्रणाम
+साई माता पिता दीन बंधू सखा [ तेरे चरणों ... ]
+मुझे शक्ति दो मेरे साई शिव
+मुझे भक्ति दो मेरे साई शिव
+मुझे मुक्ति दो मेरे साई शिव
 ## Meaning
 
 O Lord Sai, You are the mother, father, kith, kin and friend of the forlorn. A million prostrations at Your Lotus Feet. O Lord Sai Shiva, grant me strength, devotion and liberation.

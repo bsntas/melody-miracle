@@ -29,6 +29,14 @@ Radha Manohara Raasa Vilola
 Jhulana Mey Jhule Merey Sai Nandalala
 Dheere Dheere Hauley Hauley
 
+## Lyrics (Devanagari)
+
+झूलन मे झूले मेरे साई नंदलाल
+साई नंदलाल जय जय गोपाल [ झूलन मे ... ]
+मुरली लोल गोकुल बाल
+राधा मनोहर रास विलोल
+झूलन मे झूले मेरे साई नंदलाल
+धीरे धीरे हौले हौले
 ## Meaning
 
 Rock the swing gently, my Sai who is verily Lord Krishna, the darling son of Nanda; You are the boy from Gokul, who plays the flute, likes to perform the folk dance, Raasa, and You enchant Radha's mind.

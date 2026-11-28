@@ -17,6 +17,13 @@ Dama Dama Dama Dama Damaru Baajey
 Ghana Ghana Baajey Payaliya
 Nachey Gangadhara Nachey Bimbadhara [ Nachey Sai ... ]
 
+## Lyrics (Devanagari)
+
+तांडव प्रियकर साई परमेश्वर
+नाचे साई शंकर नटराज
+दम दम दम दम डमरू बाजे
+घन घन बाजे पायलिया
+नाचे गंगाधर नाचे बिम्बाधर [ नाचे साई ... ]
 ## Meaning
 
 Chant the name of Sai, the Lord of Lords who is verily Lord Shiva adorned with the sacred Ganges on His hair and who wears the crescent moon. He delights in His cosmic dance to the beat of the drums while the sound of His anklets reverberates in tune.

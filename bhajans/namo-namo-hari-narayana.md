@@ -31,6 +31,14 @@ Parthi Pureesha Narayana
 Paapa Vimochana Narayana
 Narayana Hari (Sai) Narayana
 
+## Lyrics (Devanagari)
+
+नमो नमो हरि नारायण (3)
+नरहरि रूप नारायण
+नाद स्वरूप नारायण
+पर्ती पुरीश नारायण
+पाप विमोचन नारायण
+नारायण हरि (साई) नारायण
 ## Meaning
 
 I bow down to Lord Sai who is the incarnation of Lord Vishnu - the ultimate abode of all creation. He is the form of the lion-faced Lord Narasimha. He is the form of divine music. He is the Lord of Puttaparthi. He is the one who cleanses us of our sins.

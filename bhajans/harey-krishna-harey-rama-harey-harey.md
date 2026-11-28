@@ -31,6 +31,13 @@ Krishna Rama Rama Krishna Harey Harey (Jai)
 Govinda Krishna Gopala Krishna (2)
 Radhey Krishna Radhey Krishna Harey Harey (Jai)
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण हरे राम हरे हरे हरे हरे
+हरे हरे हरे हरे
+कृष्ण राम राम कृष्ण हरे हरे (जय)
+गोविंद कृष्ण गोपाल कृष्ण (2)
+राधे कृष्ण राधे कृष्ण हरे हरे (जय)
 ## Meaning
 
 Chant the names of Lord Rama and Lord Krishna. Victory to Lord Rama and Radha's Lord, Krishna who is known by many names such as Govinda and Gopala.

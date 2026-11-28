@@ -29,6 +29,14 @@ Sharanagatha Ke Bhava Bhaya Mochana
 Sathya Swaroopa Aao
 Prema Swaroopa Aao Swami
 
+## Lyrics (Devanagari)
+
+आओ आओ स्वामी
+हृदय मंदिर मे आओ स्वामी [ आओ आओ ... ]
+दर्शन दे प्रभु पाप विनाशक
+शरणागतः के भाव भय मोचन
+सत्य स्वरूप आओ
+प्रेम स्वरूप आओ स्वामी
 ## Meaning
 
 Welcome Lord Sai, please come and install Yourself in our hearts. Your Divine Darshan dispels all sins. Give me refuge and save me from the cycle of birth and death. Please come, Oh embodiment of Divine Love and Truth.

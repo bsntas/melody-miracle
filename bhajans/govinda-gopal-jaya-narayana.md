@@ -28,6 +28,11 @@ Govinda Gopal Jaya Narayana Gopal
 Madhava Gopal Madhusudhana Gopal
 Keshava Gopal Mukunda Gopal
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल जय नारायण गोपाल
+माधव गोपाल मधुसूदन गोपाल
+केशव गोपाल मुकुंद गोपाल
 ## Meaning
 
 Victory to You, Oh Narayana, Gopal and Govinda, You are the slayer of demon Madhu and the one who gives liberation to the deserved.

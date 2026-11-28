@@ -28,6 +28,12 @@ Radha Madhava Jaya Partheesha [ Jaya Sayeesha ... ]
 Hrudaya Sarathi Sai Kanhaiya
 Radhey Govinda Prashanthi Nilaya
 
+## Lyrics (Devanagari)
+
+जय साईश जय साईश
+राधा माधव जय पार्थीश [ जय साईश ... ]
+हृदय सारथी साई कन्हैया
+राधे गोविंद प्रशांति निलय
 ## Meaning
 
 Victory to Lord Sai, who is verily Lord Krishna incarnated again on Earth, who is the charioteer of the Spiritual Heart and dwells at Prashanthi Nilayam in Parthi.

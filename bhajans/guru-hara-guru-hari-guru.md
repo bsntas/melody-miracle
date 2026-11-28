@@ -31,6 +31,14 @@ Jagadidam Akhilam Tava Roopam
 Jaya (4) Hara (4) Shiva (4) Jagat Guru
 Jagat Guru Hey (Sathya) Sai Guru
 
+## Lyrics (Devanagari)
+
+गुरु हर गुरु हरि गुरु ब्रह्म
+गुरवे साक्षात परब्रह्म
+जय जय जय जय जगत गुरु
+जगदिदं अखिलं तव रूपम
+जय (4) हर (4) शिव (4) जगत गुरु
+जगत गुरु हे (सत्य) साई गुरु
 ## Meaning
 
 Glory to the Divine Preceptor Sathya Sai who removes ignorance and is Lord Shiva (Hara), Lord Vishnu (Hari) and Lord Brahma. He is verily the Parabrahma, the Supreme Lord who is formless. Victory to the Guru of whole world whose beauty is supreme and who is auspicious.

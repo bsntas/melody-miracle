@@ -28,6 +28,13 @@ Sathya Dharma Shanthi Prema Krishna Jai Jai
 Mayi Meera Mana Vihari Krishna Jai Jai
 Krishna Krishna Krishna Krishna Sai Krishna Jai (Bolo)
 
+## Lyrics (Devanagari)
+
+बोलो कृष्ण जय बोलो कृष्ण जय
+बोलो कृष्ण कृष्ण कृष्ण कृष्ण साई कृष्ण जय
+सत्य धर्म शांति प्रेम कृष्ण जय जय
+मयी मीरा मन विहारी कृष्ण जय जय
+कृष्ण कृष्ण कृष्ण कृष्ण साई कृष्ण जय (बोलो)
 ## Meaning
 
 Chant the name of Krishna, Sai Krishna who is the foster of truth, righteousness, peace and love. The charmer of Meera's mind.

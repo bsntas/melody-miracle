@@ -31,6 +31,14 @@ Shiva Shakthimayi Krupa Karo
 Deena Dayamayi Patitha Pavani
 Sai Jagat Janani Raksha (Krupa) Karo
 
+## Lyrics (Devanagari)
+
+अंतर ज्योति जलाओ साई
+ब्रह्म सनातनी दया करो
+दया करो हे पूर्ण ज्योतिर्मयी
+शिव शक्तिमयी कृपा करो
+दीन दयामयी पतित पावनि
+साई जगत जननी रक्षा (कृपा) करो
 ## Meaning
 
 Oh Mother Sai! You have neither beginning nor end. Kindly illumine our soul and shower your mercy. Oh Effulgent Mother of the Universe! You are the form of Shiva and Shakthi and merciful to the deprived. Kindly protect us.

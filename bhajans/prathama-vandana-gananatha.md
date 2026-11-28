@@ -29,6 +29,13 @@ Vidya Dayaka Buddhi Pradayaka
 Vighna Vinashaka Vinayaka
 Suramuni Vanditha Vinayaka
 
+## Lyrics (Devanagari)
+
+प्रथम वंदन गणनाथ
+गजवदन जय गणनाथ [ प्रथम वंदन ... ]
+विद्या दायक बुद्धि प्रदायक
+विघ्न विनाशक विनायक
+सुरमुनि वन्दित विनायक
 ## Meaning
 
 Our first prayers to the Lord of the ganaas, the elephant-faced Lord Ganesh who confers knowledge and intelligence, the remover of obstacles in the spiritual path, the One who is praised and adored by the wise and saintly.

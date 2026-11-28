@@ -29,6 +29,14 @@ Dasha Maha Vidya Veda Vilasini
 Mukthi Pradayini Bhava Bhaya Haarini
 Sathya Sai Bhuvaneshwari
 
+## Lyrics (Devanagari)
+
+जय जगत जननी जगदीश्वरी
+पर्तीपुरी परमेश्वरी
+अनंत कोटि ब्रह्मांड नायकी
+दश महा विद्या वेद विलासिनी
+मुक्ति प्रदायिनी भाव भय हारिणी
+सत्य साई भुवनेश्वरी
 ## Meaning
 
 Hail the Universal Sovereign Mother Sathya Sai Bhuvaneshwari, who dwells in Parthi, the Goddess of innumerable Galaxies that exist, an Exponent of all Ten Texts (4 Vedas and the 6 Scriptures) who confers Liberation and negates the vicious cycle of Birth and Death.

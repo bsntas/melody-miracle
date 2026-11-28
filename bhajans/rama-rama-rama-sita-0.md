@@ -30,6 +30,12 @@ Rama Krishna Govinda Harey Paahi Maam
 Krishna Krishna Gopala Vasudeva Paahi Maam [ Rama Krishna ... ]
 Hara Hara Gangadhara Neelakanta Paahi Maam [ Rama Krishna ... ]
 
+## Lyrics (Devanagari)
+
+राम राम राम सीता रामचंद्र पाहि माम्
+राम कृष्ण गोविंद हरे पाहि माम्
+कृष्ण कृष्ण गोपाल वासुदेव पाहि माम् [ राम कृष्ण ... ]
+हर हर गंगाधर नीलकंठ पाहि माम् [ राम कृष्ण ... ]
 ## Meaning
 
 Protect me O Lord Rama, the consort of Sita. Protect me O Lord Krishna, the son of Vasudeva and the protector of cows. Protect me O Lord Shiva, the blue-throated one who holds the river Ganges on His head. Protect me O Lord Rama, Krishna and Govinda.

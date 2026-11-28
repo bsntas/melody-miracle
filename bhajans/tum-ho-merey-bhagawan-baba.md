@@ -29,6 +29,13 @@ Shirdi Pureesha Hey Jagannatha [ Tum Ho ... ]
 Prashanthi Vasa Sri Sai Natha
 Purana Purusha Hey Jagannatha
 
+## Lyrics (Devanagari)
+
+तुम हो मेरे भगवान (बाबा)
+पर्ती पुरीश श्री साई नाथ
+शिरडी पुरीश हे जगन्नाथ [ तुम हो ... ]
+प्रशांति वास श्री साई नाथ
+पुराण पुरुष हे जगन्नाथ
 ## Meaning
 
 Glory to Lord Sai, the Lord of Shirdi and Parthi, is also Lord of the world and the Lord who was mentioned in great Epics (Puranas) like Mahabharata, Ramayana etc. O Sai, You are my Lord.

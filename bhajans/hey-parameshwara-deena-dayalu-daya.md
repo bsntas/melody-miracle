@@ -23,6 +23,9 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 Hey Parameshwara Deena Dayalu Daya Sindhu Sayeesha Krupalu (3)
 
+## Lyrics (Devanagari)
+
+हे परमेश्वर दीन दयालु दया सिंधु साईश कृपालु (3)
 ## Meaning
 
 Glory to Lord Parameshwara (Shiva) who is the refuge of the downtrodden and the ocean of mercy who has incarnated as Lord Sai.

@@ -30,6 +30,13 @@ Nagabharana Namah Shivaya
 Nata Shiva Shankara Namah Shivaya [ Nataraja Om ... ]
 Sai Raja Om Namah Shivaya (2)
 
+## Lyrics (Devanagari)
+
+नंदीश्वर ॐ नमः शिवाय
+नटराज ॐ नमः शिवाय
+नागभरण नमः शिवाय
+नट शिव शंकर नमः शिवाय [ नटराज ॐ ... ]
+साई राज ॐ नमः शिवाय (2)
 ## Meaning
 
 O Lord Shiva, Lord of the divine bull Nandi, prayerful prostrations to Thee. O Lord of cosmic dance, the one who adorns the snake as an ornament, salutations to Thee. Humble salutations to the bestower of auspiciousness, Lord Shiva, who is none other than Lord Sai.

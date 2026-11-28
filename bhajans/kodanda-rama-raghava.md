@@ -30,6 +30,12 @@ Govinda Madhava Gopala Keshava
 Narasimha Achyutha Narayana
 Dasharatha Nandana Sita Manohara Danava Samhara Daya Nidhey
 
+## Lyrics (Devanagari)
+
+कोदंड राम राघव जय कल्याण कृष्ण केशव
+गोविंद माधव गोपाल केशव
+नरसिम्ह अच्युत नारायण
+दशरथ नंदन सीता मनोहर दानव संहार दया निधे
 ## Meaning
 
 Victory to Lord Rama, who was born in Raghu dynasty and who held the great Kodanda bow. He is the darling son of Dasharatha and the beloved of Mother Sita. Glory to Lord Krishna whose beauty is unparalleled. He is also known by different names Govinda, Madhava, Gopala, Keshava, Narasimha, Achuyta and Narayana.

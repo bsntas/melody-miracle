@@ -29,6 +29,12 @@ Karuna Nidhey Sharanam Prabho [ Kailasa Pathey ... ]
 Ganga Jatadhara Girija Pathey
 Shambho Shankara Sai Prabho
 
+## Lyrics (Devanagari)
+
+कैलास पते करुणा निधे
+करुणा निधे शरणम प्रभो [ कैलास पते ... ]
+गंगा जटाधर गिरिजा पते
+शम्भो शंकर साई प्रभो
 ## Meaning
 
 I surrender to the Lord of Kailasa (Lord Shiva) who is an Ocean of compassion. Glory to the one who holds the river Ganges on His matted locks and who is the consort of Mother Girija (Parvathi). Surrender to Lord Sai, who is verily Lord Shiva, the origin of all that is auspicious,

@@ -30,6 +30,13 @@ Sundara Sai Shirdi (Parthi) Vihari
 Radhey Shyam Radhey Shyam Radhey Shyam Radhey Shyam
 Sai Ram Sai Ram Sai Ram Sai Ram [ Radhey Shyam ... ]
 
+## Lyrics (Devanagari)
+
+जय जय जय हे मधुसूदन
+जय बृन्दावन मन मोहन [ जय जय ... ]
+सुंदर साई शिरडी (पर्ती) विहारी
+राधे श्याम राधे श्याम राधे श्याम राधे श्याम
+साई राम साई राम साई राम साई राम [ राधे श्याम ... ]
 ## Meaning
 
 Glory be to Lord Krishna, the one who vanquished the demon Madhu. Glory to the charmer who moves about in Brindavan. Praise the one who dwells in Shirdi and Parthi as Lord Sai. Repeat the names of Radhey Shyam and Sairam.

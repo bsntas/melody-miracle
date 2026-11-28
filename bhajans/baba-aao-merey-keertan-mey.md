@@ -31,6 +31,13 @@ Naiya Hamarey Paar Lagao [ Baba Aao ... ]
 Antar Jyothi Jalao Sai
 Jeevan Jyothi Tum Ho Sai
 
+## Lyrics (Devanagari)
+
+बाबा आओ मेरे कीर्तन मे
+अंतर्यामी दर्श दिखाओ
+नैया हमारे पार लगाओ [ बाबा आओ ... ]
+अंतर ज्योति जलाओ साई
+जीवन ज्योति तुम हो साई
 ## Meaning
 
 O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us cross the boat of life. Kindle the lamp of wisdom in our hearts just as You illuminate our lives.

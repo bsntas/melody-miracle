@@ -27,6 +27,12 @@ Sathya Sai Shyama Gopala [ Chitha Chora ... ]
 Jagadodhara Sai Gopala
 Brahmananda Swaroopa Gopala
 
+## Lyrics (Devanagari)
+
+चित्त चोर ईश्वराम्बा बाल
+सत्य साई श्याम गोपाल [ चित्त चोर ... ]
+जगदोद्धार साई गोपाल
+ब्रह्मानंद स्वरूप गोपाल
 ## Meaning
 
 Oh Beloved Son of Mother Eshwaramba, Lord Sathya Sai, you are the stealer of our Chitta, the spiritual Heart.

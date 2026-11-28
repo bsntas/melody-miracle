@@ -37,7 +37,7 @@ scripts/            Python data-pipeline scripts
 id, title, deity, language, raga, beat, tempo, level,
 gents_pitch, ladies_pitch, gents_pitch_indian, gents_pitch_western,
 ladies_pitch_indian, ladies_pitch_western, scale, lyrics, meaning,
-audio_url, source_url
+audio_url, source_url, lyrics_native?, lyrics_script?
 ```
 
 **Session** (stored in `data/sessions.json` and localStorage draft):
@@ -92,6 +92,10 @@ DB paths: `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-
 ## How to add a bhajan
 
 Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` to regenerate `data/bhajans.json`.
+
+## Native-script lyrics
+
+`python scripts/transliterate-lyrics.py` adds a `## Lyrics (<Script>)` section (Devanagari, Tamil, Telugu, Gurmukhi, …) to every Indic-language bhajan and merges `lyrics_native` / `lyrics_script` into `data/bhajans.json` (only those two fields — it doesn't rebuild the catalog). It works word by word from reviewed dictionaries in `scripts/translit/<code>.tsv`; unknown words are fetched from Google Input Tools and appended (`--offline` skips fetching). Fix a bad transliteration by editing the `.tsv` and re-running. English lines and IAST-diacritic stotrams are handled specially. The bhajan detail view shows a Roman / native switch on the lyrics card (`_lyricsHTML()`, choice kept in `mm-lyrics-script`).
 
 ## Auth gate pattern
 

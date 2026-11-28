@@ -30,6 +30,14 @@ Apne Hrudaya Basaoon
 Shirdi Sai Parthi Sai
 Prema Sai Guna Gaoon [ Janam ... ]
 
+## Lyrics (Devanagari)
+
+साई तेरो नाम तेरो नाम
+जनम जनम में गाऊं (2)
+चरण तुम्हारे सद्गुरु साई
+अपने हृदय बसाऊं
+शिरडी साई पर्ती साई
+प्रेम साई गुण गाऊं [ जनम ... ]
 ## Meaning
 
 (Aalap: We have been blessed with the ever pure Sai Ram just like how Surdas was blessed by Lord Krishna or Shabari by Lord Rama.) O Lord Sai, I will sing Your name in all my several lives, I will install Your feet in my heart and continue to sing the glory of Shirdi Sai, Parthi Sai and Prema Sai.

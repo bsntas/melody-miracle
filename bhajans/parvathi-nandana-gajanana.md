@@ -29,6 +29,12 @@ Pashupathi Nandana Niranjana [ Parvathi Nandana ... ]
 Paahi Prabho Maam Paahi Prasanna
 Girija Nandana Shubhanana
 
+## Lyrics (Devanagari)
+
+पार्वती नंदन गजानन
+पशुपति नंदन निरंजन [ पार्वती नंदन ... ]
+पाहि प्रभो माम् पाहि प्रसन्न
+गिरिजा नंदन शुभानन
 ## Meaning
 
 O the elephenat-faced Lord Ganesha, the beloved son of Mother Parvathi, O the pleasant-faced Lord of all beings, kindly shower Your grace and protect us. You are the beloved son of Mother Girija who confers auspiciousness.

@@ -31,6 +31,13 @@ Raghukula Bhooshana Rama Rama Ram
 Radha Madhava Shyama Shyama Shyam
 Harey Ram Harey Ram Harey Krishna Harey Ram
 
+## Lyrics (Devanagari)
+
+राम कृष्ण जय बोलो (भज मन)
+राम कृष्ण जय साई कृष्ण जय [ राम कृष्ण ... ]
+रघुकुल भूषण राम राम राम
+राधा माधव श्याम श्याम श्याम
+हरे राम हरे राम हरे कृष्ण हरे राम
 ## Meaning
 
 O mind, chant the name of Lord Rama and Krishna. Victory to Lord Rama, the Jewel of the Raghu dynasty. Victory to the dark-hued Lord Krishna, Lord of Radha. Chant the Mantra, 'Harey Ram Harey Krishna'.

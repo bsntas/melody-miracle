@@ -17,6 +17,13 @@ Krupahi Kevalam Krupahi Kevalam
 Guru Deva Sai Mahadeva
 Mahadeva Sai Gurudeva
 
+## Lyrics (Devanagari)
+
+जय गुरु सद्गुरु श्री साई देव
+श्री गुरु गोविंद सद्गुरु देव
+कृपाहि केवलं कृपाहि केवलं
+गुरु देव साई महादेव
+महादेव साई गुरुदेव
 ## Meaning
 
 Salutations to the true Guru Sathya Sai. Please bestow us with your kindness and compassion.

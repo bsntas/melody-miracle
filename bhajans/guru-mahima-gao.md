@@ -30,6 +30,14 @@ Sarva Dharma Sathya Sai Guru
 Sai Guru Sathya Sai Guru [ Sarva Dharma ... ]
 Guru Ke Vani Gao
 
+## Lyrics (Devanagari)
+
+गुरु महिमा गाओ (3)
+सद्गुरु साई अनंत गुरु
+ब्रह्मानंद आनंद गुरु
+सर्व धर्म सत्य साई गुरु
+साई गुरु सत्य साई गुरु [ सर्व धर्म ... ]
+गुरु के वाणी गाओ
 ## Meaning
 
 Sing about the greatness of the eternal, universal and ever-blissful teacher, Sathya Sai who loves all the religions. He is the truth, knowledge and bliss.

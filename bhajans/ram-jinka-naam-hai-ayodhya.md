@@ -29,6 +29,14 @@ Hamarey Yadunath Ji Ko Hamarey Lakh Pranam Hai
 Sai Jinka Naam Hai Parthi Jinka Dhaam Hai
 Hamarey Pran Nath Ko Hamarey Lakh Pranam Hai
 
+## Lyrics (Devanagari)
+
+राम जिनका नाम है अयोध्या जिनका धाम है
+हमारे रघुनाथ जी को हमारे लाख प्रणाम है
+कृष्ण जिनका नाम है गोकुल जिनका धाम है
+हमारे यदुनाथ जी को हमारे लाख प्रणाम है
+साई जिनका नाम है पर्ती जिनका धाम है
+हमारे प्राण नाथ को हमारे लाख प्रणाम है
 ## Meaning
 
 We offer a lakh (hundred thousand) obeisance to our Lord of Raghu lineage, whose Name is Ram and Ayodhya His abode. We offer a Lakh obeisance to Lord of Yadu lineage, whose Name is Krishna and Gokul being His abode. We offer a Lakh obeisance to the Lord of our Life, whose Name is Sai and Parthi His abode.

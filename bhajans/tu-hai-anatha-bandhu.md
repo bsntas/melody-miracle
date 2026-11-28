@@ -30,6 +30,14 @@ Sukh Ke Karana Dukh Ke Nivaran
 Main Kya Janoon Teri Leela (Mahima)
 Mamata Maya Mey Sab Hai Andhera (2)
 
+## Lyrics (Devanagari)
+
+तू है अनाथ बंधू
+करुणा सिन्धो श्री साई भगवान [ तू है ... ]
+दुख और दर्द को दूर करो
+सुख के करण दुख के निवारण
+मैं क्या जानूं तेरी लीला (महिमा)
+ममत माया मे सब है अँधेरा (2)
 ## Meaning
 
 Lord Sai is the friend of the forlorn and HE is full of compassion. How can we ever know your grandeur, Oh Sai ? You are the cause of happiness and remover of sorrow when we are stooped in the darkness of ignorance ?

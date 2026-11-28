@@ -34,6 +34,17 @@ Haalaahala Dhara Shambho
 Samba Sadashiva Shambho [ Partheeshwara Sai ... ]
 Partheeshwara Sai Shiva Shambho (2)
 
+## Lyrics (Devanagari)
+
+जय कैलास पते शिव शंकर
+साम्ब सदाशिव शम्भो
+पर्तीश्वर साई शिव शम्भो
+शैलेश्वर करुणामय शंकर
+लिंगोद्भवकर शिव शम्भो
+त्रिशूल जटाधर गंगाधरी
+हालाहल धर शम्भो
+साम्ब सदाशिव शम्भो [ पर्तीश्वर साई ... ]
+पर्तीश्वर साई शिव शम्भो (2)
 ## Meaning
 
 Glory to the Lord of Kailasa Mountains, Lord Shiva, who is Shiva and Shakthi (Parvathi). Glory to Lord Sai, the Lord of Parthi who is the very embodiment of Lord Shiva. Salutations to the Lord of Shaila mountains, who is full of compassion, who has the Trident and who holds Mother Ganges in His matted locks. Salutations to Lord Sai who creates the Lingam (symbol of infinite proportions).

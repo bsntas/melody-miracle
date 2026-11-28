@@ -30,6 +30,14 @@ Parthi Pureesha (Panduranga)
 Vitthala Vitthala (Panduranga)
 Ranga Panduranga Jai Jai Vitthala
 
+## Lyrics (Devanagari)
+
+रंग पांडुरंग जय जय विट्ठल (3)
+पंढरी नाथ (पांडुरंग)
+राधे श्याम (पांडुरंग)
+पर्ती पुरीश (पांडुरंग)
+विट्ठल विट्ठल (पांडुरंग)
+रंग पांडुरंग जय जय विट्ठल
 ## Meaning
 
 Victory to Lord Vitthala, known as Panduranga. He is the beloved of Radha, and has incarnated as Lord Sai, the Lord of Puttaparthi.

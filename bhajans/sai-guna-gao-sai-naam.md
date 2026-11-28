@@ -28,6 +28,13 @@ Naman Japan Karoon Sai Naam Ke
 Shravan Smaran Karoon Sai Naam Ke
 Sai Om Sai Om Bhajorey Sada
 
+## Lyrics (Devanagari)
+
+साई गुण गाओ साई नाम गाओ
+आनंद आनंद साई नाम हे [ साई गुण ]
+नमन जापान करूँ साई नाम के
+श्रवण स्मरण करूँ साई नाम के
+साई ॐ साई ॐ भजो रे सदा
 ## Meaning
 
 Oh Man, Sing the Name of the Lord and His Virtues. The name of Sai confers infinite bliss. Chant and contemplate on this name. Hear and meditate on the Sai name. Sing about the name of Sai.

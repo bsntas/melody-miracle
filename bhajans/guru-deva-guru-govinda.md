@@ -29,6 +29,13 @@ Jaya Partheeshwara Sai Shiva [ Guru Deva ... ]
 Sundara Roopa Sri Sai Deva
 Vaidehi Mohana Narayana (2)
 
+## Lyrics (Devanagari)
+
+गुरु देव गुरु गोविंद
+मंदार गिरिधर शिरडी पुरीश्वर
+जय पर्तीश्वर साई शिव [ गुरु देव ... ]
+सुंदर रूप श्री साई देव
+वैदेही मोहन नारायण (2)
 ## Meaning
 
 Glory to the Lord Sai of Shirdi and Parthi. Glory to Lord Vishnu, the benevolent teacher whose beautiful form enchanted Vaidehi (Goddess Lakshmi).

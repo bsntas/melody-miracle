@@ -31,6 +31,14 @@ Vighnesham Bhajorey
 Abhaya Pradayaka Ananda Dayaka
 Shiva Nandanam Bhajorey Gananatham Bhajorey
 
+## Lyrics (Devanagari)
+
+भजो रे भजो रे गणनाथम् भजो रे
+भजो रे गणनाथम् भजो रे
+बुद्धि प्रदायक पाप विनाशक
+विघ्नेशं भजो रे
+अभय प्रदायक आनंद दायक
+शिव नन्दनम भजो रे गणनाथम् भजो रे
 ## Meaning
 
 Chant the name of Lord Ganesha, the son of Shiva who bestows intellect, destroys sins and removes obstacles, protects from fear and grants joy.

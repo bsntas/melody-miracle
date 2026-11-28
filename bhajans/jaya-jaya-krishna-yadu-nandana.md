@@ -29,6 +29,12 @@ Jaya Jaya Brindavana Chandana [ Jaya Jaya ... ]
 Jaya Jaya Krishna Mana Mohana
 Jaya Jaya Sai Gopalana (2)
 
+## Lyrics (Devanagari)
+
+जय जय कृष्ण यदु नंदन
+जय जय बृन्दावन चंदन [ जय जय ... ]
+जय जय कृष्ण मन मोहन
+जय जय साई गोपालन (2)
 ## Meaning
 
 Victory to Lord Krishna of  Yadu lineage, the shining star of Brindavan, the one who charms the mind. He is none other than our Sai Gopala.

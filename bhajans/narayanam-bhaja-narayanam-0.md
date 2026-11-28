@@ -32,6 +32,15 @@ Narayanam Sriman Narayanam
 Narayanam Sathya Narayanam
 Narayanam Sai Narayanam
 
+## Lyrics (Devanagari)
+
+नारायणं भज नारायणं
+नारायणं सत्य (साई) नारायणं [ नारायणं भज ... ]
+तव पाद चरणम नारायणं
+शेष शयनम नारायणं (आदि)
+नारायणं श्रीमान नारायणं
+नारायणं सत्य नारायणं
+नारायणं साई नारायणं
 ## Meaning
 
 Sing the glory of Lord Narayana, the one who is the ultimate refuge and the one who recline on the celestial serpent Adi Sesha. We surrender to Your feet, Oh Lord Sai, You are verily Lord Narayana.

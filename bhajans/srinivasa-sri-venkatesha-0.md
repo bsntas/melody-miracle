@@ -28,6 +28,14 @@ Pundarikaaksha Govinda
 Parthi Nivasa Govinda
 Govinda Hari ( Sai ) Govinda (2)
 
+## Lyrics (Devanagari)
+
+श्रीनिवास श्री वेंकटेश
+दशविध रूप गोविंद
+तिरुमलेश गोविंद
+पुण्डरीकाक्ष गोविंद
+पर्ती निवास गोविंद
+गोविंद हरि ( साई ) गोविंद (2)
 ## Meaning
 
 Chant Lord Srinivasa, Sri Venkatesha who took ten forms. He is also adored as Pundarikaksha. He resides at Parthi. HE is Govinda, Hari and Sai Govinda. (All are names of Krishna)

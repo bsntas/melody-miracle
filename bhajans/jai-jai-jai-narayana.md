@@ -31,6 +31,13 @@ Mukunda Madhava Narayana
 Sri Krishna Govinda Narayana
 Narayana (Sathya) Sai Narayana
 
+## Lyrics (Devanagari)
+
+जय जय जय नारायण
+गोविंद गोपाल नारायण [ जय जय ... ]
+मुकुंद माधव नारायण
+श्री कृष्ण गोविंद नारायण
+नारायण (सत्य) साई नारायण
 ## Meaning
 
 Lord Narayana has incarnated as Krishna and is known by various names such as Govinda, Gopala, Mukunda, Madhava and Sai.

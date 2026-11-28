@@ -31,6 +31,15 @@ Govardhana Giridhari Krishna
 Eshwaramba Nandana Sai Krishna
 Karuna (Prema) Sagara Parthi Krishna
 
+## Lyrics (Devanagari)
+
+मन मोहन मुरलीधारी श्री हरि
+साई नारायण साई नारायण
+राधा वल्लभ गान विलोल [ मन मोहन ... ]
+गिरिधर बाल श्याम गोपाल
+गोवर्धन गिरिधारी कृष्ण
+ईश्वराम्बा नंदन साई कृष्ण
+करुणा (प्रेम) सागर पर्ती कृष्ण
 ## Meaning
 
 Sing the glory of Lord Krishna, the enchanting one who holds the flute and who steals the hearts of devotees. O Lord, You are the beloved of Radha. You are the one who revels in divine music and is immersed in bliss. O youthful dark-hued Gopala, the one who held aloft the Govardhana mountain to protect His devotees, You are none other than the beloved son of Mother Eshwaramba, Lord Sai, who is an ocean of compassion and divine love. Chant the Holy names of Lord Narayana, Krishna and Sai.

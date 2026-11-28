@@ -30,6 +30,12 @@ Krupa Karo Hey Jaga Vandana [ Daya Karo ... ]
 Bhavatheetha Bhagya Vidhata
 Deena Natha Anatha Ke Natha
 
+## Lyrics (Devanagari)
+
+दया करो हरि नारायण
+कृपा करो हे जग वंदन [ दया करो ... ]
+भवतीथ भाग्य विधाता
+दीन नाथ अनाथ के नाथ
 ## Meaning
 
 O Lord Hari Narayana, bestow on us Your mercy, You are worshipped by the whole world. You are the Lord of the destitute and the helpless; You are the saviour from worldly miseries and the bestower of auspiciousness.

@@ -28,6 +28,13 @@ Patithodhari Paapa Viduri
 Leela Nataka Sutradhari
 Parthi Vihari Sai Murari
 
+## Lyrics (Devanagari)
+
+बंसीधारी कृष्ण मुरारी
+गोवर्धन गिरिधारी शौरी
+पतितोद्धारि पाप विदुरि
+लीला नाटक सूत्रधारी
+पर्ती विहारी साई मुरारी
 ## Meaning
 
 Oh Krishna Murari, You are so enchanting with Your flute. You saved the devotees by lifting the entire Govardhana Mountain. You are the redeemer of the downtrodden and remover of their sins. You are the director of Your divine play and who resides in Parthi.

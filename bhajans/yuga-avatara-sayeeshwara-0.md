@@ -28,6 +28,13 @@ Hrudaya Vihari Hey Deena Bandho
 Hari Hari Hari Om Jagadeka Bandho
 Hey Deena Bandho Karuna Sindho
 
+## Lyrics (Devanagari)
+
+युग अवतार साईश्वर
+यादव यदु नंदन
+हृदय विहारी हे दीन बन्धो
+हरि हरि हरि ॐ जगदेक बन्धो
+हे दीन बन्धो करुणा सिन्धो
 ## Meaning
 
 O Lord Sai, You are the incarnation of this Kali age. You are verily Lord Krishna of Yadava dynasty. You are the kin of the downtrodden and also the whole world, You wander in people's hearts and You are the ocean of compassion.

@@ -18,6 +18,14 @@ Kalimala Hari Sai Murari
 Jaya Baba Jaya Narayana
 Parthipurisha Pavana Purusha
 
+## Lyrics (Devanagari)
+
+माधव जय केशव जय गोविंद साई नारायण
+गोविंद साई नारायण
+गोपाल साई नारायण [ माधव जय ... ]
+कलिमल हरि साई मुरारी
+जय बाबा जय नारायण
+पारथीपुरीष पावन पुरुष
 ## Meaning
 
 Victory to Sai Narayana, the incarnation of Madhava and Gopala. Glory to Sai, the Lord of Parthi and the Supreme being, the destroyer of evil and of the demon Mura.

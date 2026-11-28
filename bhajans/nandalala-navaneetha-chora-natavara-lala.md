@@ -30,6 +30,13 @@ Deva Deva Gopala [ Nandalala ... ]
 Mohana Murali Gaana Vilola
 Mohana Jaya (Sai) Gopala (Mana)
 
+## Lyrics (Devanagari)
+
+नंदलाल नवनीत चोर नटवर लाला गोपाल
+देवकी वासुदेव कुमार
+देव देव गोपाल [ नंदलाल ... ]
+मोहन मुरली गान विलोल
+मोहन जय (साई) गोपाल (मन)
 ## Meaning
 
 Glory to Lord Krishna, son of Nanda, the stealer of butter, the beautiful dancer, the protector of cows, the son of Devaki and Vasudeva, the Lord of the Lords who plays melodiously on the flute. Victory to the one with an enchanting form.

@@ -30,6 +30,12 @@ Hey Yadu Nandana Krishna Harey
 Vaidehi Priya Rama Harey
 Radha Ramana Shyama Harey
 
+## Lyrics (Devanagari)
+
+श्री रघु नंदन राम हरे
+हे यदु नंदन कृष्ण हरे
+वैदेही प्रिय राम हरे
+राधा रमन श्याम हरे
 ## Meaning
 
 Glory to Lord Rama of Raghu dynasty and the beloved of Mother Sita. Glory to Lord Krishna of Yadu dynasty and the beloved of Radha.

@@ -27,6 +27,13 @@ Lakshmi Ramana Aganita Guna Gana
 Sai Narayana Namo Namo
 Sathya (Parthi) Narayana Namo Namo
 
+## Lyrics (Devanagari)
+
+गोपी रमन गोकुल नंदन
+श्रित जन पालन नारायण
+लक्ष्मी रमन अगनित गुण गण
+साई नारायण नमो नमो
+सत्य (पर्ती) नारायण नमो नमो
 ## Meaning
 
 Glory to Lord Krishna, the beloved of Gopis and the boy from Gokula. O Lord, You are Narayana, the protector of the Holy and the pious people, You are the consort of Lakshmi, and is the immeasurable treasure house of virtuous qualities. Salutations to Lord Sai residing in Puttaparthi who is verily Lord Narayana.

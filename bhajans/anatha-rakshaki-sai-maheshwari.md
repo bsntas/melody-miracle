@@ -18,6 +18,14 @@ Abhayam Abhayam Dehi [ Anatha Rakshaki ... ]
 Sajjana Vanditha Sankata Nashini
 Sharanam Sharanam Sai
 
+## Lyrics (Devanagari)
+
+अनाथ रक्षकी साई माहेश्वरी
+अभय प्रदायिनी आनंद रूपिणी [ अनाथ रक्षकी ... ]
+अम्बुज लोचनि अखिलन्देश्वरि
+अभयं अभयं देहि [ अनाथ रक्षकी ... ]
+सज्जन वन्दित संकट नाशिनी
+शरणम शरणम साई
 ## Meaning
 
 Mother Sai protects and gives refuge to the destitute. The lotus-eyed Goddess of the Universe frees us from fear, destroys grief and is worshipped by all living beings. Let us surrender to Sai.

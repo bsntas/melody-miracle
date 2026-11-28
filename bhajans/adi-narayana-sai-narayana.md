@@ -30,6 +30,13 @@ Pandari Vasa Hari Narayana
 Parthi Nivasa Sai Narayana
 Varada Narayana Veda Narayana [ Jaya Hari ... ]
 
+## Lyrics (Devanagari)
+
+आदि नारायण साई नारायण
+जय हरि नारायण जय जय
+पंढरी वास हरि नारायण
+पर्ती निवास साई नारायण
+वरद नारायण वेद नारायण [ जय हरि ... ]
 ## Meaning
 
 Victory to Lord Sai who is verily Lord Narayana, the primordial one. O Lord, You are the resident of Pandari and the Lord of Parthi. Victory to Lord Narayana who confers boons and who is the source of the Vedas.

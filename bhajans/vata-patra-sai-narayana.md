@@ -17,6 +17,13 @@ Dwarakamayi Narayana
 Vasudeva Narayana
 Narayana Sai Narayana (3)
 
+## Lyrics (Devanagari)
+
+वट पत्र साई नारायण
+वन्दित चरण नारायण
+द्वारकामाई नारायण
+वासुदेव नारायण
+नारायण साई नारायण (3)
 ## Meaning
 
 Bow at the feet of Lord Sai Narayana reclining on a Banyan leaf. He is also Lord Krishna and Lord Shirdi Sai who resided in Dwarakamayi.

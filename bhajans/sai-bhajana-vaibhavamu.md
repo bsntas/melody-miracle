@@ -29,6 +29,12 @@ Sai Smarana Cheyyudamu
 Sai Charana Daasulamu
 Sai Sharana Pondedamu
 
+## Lyrics (Telugu)
+
+సాయి భజన వైభవము
+సాయి స్మరణ చేయుదము
+సాయి చరణ దాసులము
+సాయి శరన పొందెదము
 ## Meaning
 
 Let us experience the grandeur of Sai Bhajans by singing His name. Let us constantly remember Him and His teachings. Let us serve Sai's Lotus Feet and surrender to Him.

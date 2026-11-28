@@ -29,6 +29,13 @@ Jaya Brindavana Sanchari Jaya Radhey Govinda
 Jaya Meera Prabhu Giridhari Jaya Radhey Govinda
 Jaya Brindavana Sanchari Jaya Radhey Govinda [ Jaya Yamuna ... ]
 
+## Lyrics (Devanagari)
+
+मन मोहन मुरलीधारी जय राधे गोविंद
+जय यमुना तीर विहारी जय राधे गोविंद
+जय बृन्दावन संचारी जय राधे गोविंद
+जय मीरा प्रभु गिरिधारी जय राधे गोविंद
+जय बृन्दावन संचारी जय राधे गोविंद [ जय यमुना ... ]
 ## Meaning
 
 Glory be to Lord Krishna (Govinda) who is a delight to the Mind, the player of Flute, who moves about on the banks of Yamuna river and Brindavan, and who is the Lord of Meera.

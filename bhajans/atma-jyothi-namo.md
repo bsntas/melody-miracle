@@ -29,6 +29,11 @@ Atma Jyothi Namo Paramatma Jyothi Namo
 Akhanda Jyothi Namo Mama Jeevana Jyothi Namo
 Antaryami Namo Sri Sadguru Sai Namo
 
+## Lyrics (Devanagari)
+
+आत्मा ज्योति नमो परमात्मा ज्योति नमो
+अखण्ड ज्योति नमो मम जीवन ज्योति नमो
+अंतर्यामी नमो श्री सद्गुरु साई नमो
 ## Meaning
 
 Bow to the omnipresent light, the light of God within. Bow to the never-ending light, which is the very essence of life. Bow to the indwelling true Guru, Lord Sai.

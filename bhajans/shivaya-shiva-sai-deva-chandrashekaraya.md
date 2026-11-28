@@ -28,6 +28,12 @@ Bhavaya Partheeshwaraya Devadi Devaya Namah Om
 Namah Om Namah Om Namah Om
 Namah Om Namah Om Namah Om Namah Om
 
+## Lyrics (Devanagari)
+
+शिवाय शिव साई देव चंद्रशेखराय नमः ॐ
+भवाय पार्थेष्वरय देवादि देवाय नमः ॐ
+नमः ॐ नमः ॐ नमः ॐ
+नमः ॐ नमः ॐ नमः ॐ नमः ॐ
 ## Meaning
 
 Chant name of Lord Sai, who is none other than Lord Shiva who dispels the fear of the materialistic world.

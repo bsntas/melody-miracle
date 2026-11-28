@@ -30,6 +30,14 @@ Tum Ho Anatha Natha Deena Bandhu
 Tum Bin Kaun Sahara
 Tum Bin Kaun Sahara Prabhuji
 
+## Lyrics (Devanagari)
+
+दया करो हे करुणा मूर्ति कृपा करो भगवान
+तुम बिन कोई और न दूज
+तुम हो हमारे प्राण [ दया करो ... ]
+तुम हो अनाथ नाथ दीन बंधू
+तुम बिन कौन सहारा
+तुम बिन कौन सहारा प्रभुजी
 ## Meaning
 
 Show mercy on us Oh compassionate Lord, no one but You care for us, You are our life, You are the saviour of the downtrodden, Oh Lord who else other than You can help us.

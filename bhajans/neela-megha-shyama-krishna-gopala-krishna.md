@@ -30,6 +30,13 @@ Vata Patra Shayana Sai Narayana [ Neela Megha ... ]
 Manusha Veshadhari Sathya Narayana
 Parthipuri Nayaka Sai Narayana
 
+## Lyrics (Devanagari)
+
+नील मेघ श्याम कृष्ण गोपाल कृष्ण
+राधा रमन सत्य नारायण
+वट पत्र शयन साई नारायण [ नील मेघ ... ]
+मनुष वेषधारी सत्य नारायण
+पर्तीपुरी नायक साई नारायण
 ## Meaning
 
 Chant the name of the dark-hued Lord Krishna, protector of cows and the beloved of Radha. Chant the name of Lord Sathya Narayana who reclines on the Vata leaf and who incarnated in human form. He is none other than Lord Sai, Lord of Parthi.

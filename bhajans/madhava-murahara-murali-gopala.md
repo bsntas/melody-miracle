@@ -28,6 +28,12 @@ Jaya Govinda Jaya Gopala
 Parthi Purandara Parama Daya Ghana
 Deena Janavana Sai Gopala [ Jaya Govinda ... ]
 
+## Lyrics (Devanagari)
+
+माधव मुरहर मुरली गोपाल
+जय गोविंद जय गोपाल
+पर्ती पुरंदर परम दया घन
+दीन जनावन साई गोपाल [ जय गोविंद ... ]
 ## Meaning
 
 Victory to Govinda and Gopala (names of Lord Krishna), the one of unbounded compassion, dear to the forlorn and who is none other than Lord Sai, the life principle at Parthi.

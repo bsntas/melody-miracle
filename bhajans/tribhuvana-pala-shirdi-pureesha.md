@@ -22,6 +22,14 @@ Shyama Manohara Muraliwale
 In Aankhon Ke Pyaas Bujhadey
 Darshana Do Parthi Baba [ Araj Suno ... ]
 
+## Lyrics (Devanagari)
+
+त्रिभुवन पाल शिरडी पुरीश
+अरज सुनो मेरे बाबा
+दीन जनों के तुम रखवाली
+श्याम मनोहर मुरलीवाले
+इन आँखों के प्यास बुझदे
+दर्शन दो पर्ती बाबा [ अरज सुनो ... ]
 ## Meaning
 
 Oh Lord of Shirdi, who sustains the three worlds, guardian of the helpless, You are verily Lord Krishna with the enchanting form with the flute in His hand. Oh Lord, pay heed to our prayers and satiate our hunger for Your vision, Oh Lord of Parthi.

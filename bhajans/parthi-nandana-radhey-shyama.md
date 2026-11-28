@@ -30,6 +30,13 @@ Brindavan Ghana Shyama Govinda
 Madhura Manohara Mukharavinda
 Hey Giridhari Sai Murari [ Aao Aao ... ]
 
+## Lyrics (Devanagari)
+
+पर्ती नंदन राधे श्याम
+आओ आओ साई घन श्याम [ पर्ती नंदन ... ]
+बृन्दावन घन श्याम गोविंद
+मधुर मनोहर मुखारविंद
+हे गिरिधारी साई मुरारी [ आओ आओ ... ]
 ## Meaning
 
 Come O beautiful and charming Lord Krishna, the dark-hued one who has incarnated as Lord Sai of Parthi. You are the same Lord Krishna of Brindavan, the sweet, enchanting, lotus-faced Lord, who lifted the mountain and conquered the demonic force Mura. Chant the many names of the Lord Govinda and Lord Sai.

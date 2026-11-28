@@ -26,6 +26,12 @@ Mangala Dayaka Siddhi Vinayaka
 Lambodhara Gajavadana Manohara
 Parvathi Nandana Siddhi Vinayaka
 
+## Lyrics (Devanagari)
+
+जय गणेश गजानन दया निधे
+मंगल दायक सिद्धि विनायक
+लम्बोदर गजवदन मनोहर
+पार्वती नंदन सिद्धि विनायक
 ## Meaning
 
 Victory to the Elephant faced Lord, compassion personified, who grants auspiciousness and Occult powers. Lord Ganesha has an enormous belly, son of Parvathi and is also known as Vinayaka (the remover of obstacles).

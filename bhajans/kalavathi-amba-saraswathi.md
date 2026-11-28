@@ -29,6 +29,13 @@ Ananda Roopini Vidyavathi
 Veda Brahmamayi Sai Bhagawathi
 Parthi Pureeshwari Amba Saraswathi [ Naada Brahma ]
 
+## Lyrics (Devanagari)
+
+कलावती अम्बा सरस्वती
+नाद ब्रह्ममयी वेदवती
+आनंद रूपिणी विद्यावती
+वेद ब्रह्ममयी साई भगवती
+पर्ती पुरीश्वरी अम्बा सरस्वती [ नाद ब्रह्म ]
 ## Meaning
 
 Salutations to Mother Saraswathi the mother of all arts. She is also the Mother of Vedas, Brahman in the form of sound. Saraswathi is the mother of all knowledge and has bliss as her form, residing at Parthi.

@@ -27,6 +27,12 @@ Gopi Gopi Jana Giridhari [ Krishna Krishna ... ]
 Meera Ke Prabhu Muralidhari
 Radha Mohana Shyama Murari [ Gopi Gopi Jana ]
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण मुकुंद मुरारी
+गोपी गोपी जन गिरिधारी [ कृष्ण कृष्ण ... ]
+मीरा के प्रभु मुरलीधारी
+राधा मोहन श्याम मुरारी [ गोपी गोपी जन ]
 ## Meaning
 
 Glory to Krishna, Mukunda and Murari, the One who lifted the Mountain for sake of Gopis. The Lord of Meera's devotion, one with the Flute, the dark colored charmer of Radha.

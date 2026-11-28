@@ -30,6 +30,14 @@ Chinmayi Chiraamayi
 Veda Mata Gayathri
 Premamayi Sathya Sai Mayi
 
+## Lyrics (Devanagari)
+
+माता सरस्वती
+विद्या दायिनी वीणा पानी [ (जगन) माता ... ]
+श्वेतमयी संगीतमयी
+चिन्मयी चिरामयी
+वेद माता गायत्री
+प्रेममयी सत्य साई मयी
 ## Meaning
 
 O Mother Saraswathi, playing divine music with the Veena, You are the Mother of the whole world. Adorned in white, You are the embodiment of music, full of consciousness and is permanent. You are the Mother of the Vedas and the bestower of Knowledge. You are none other than Sathya Sai who is full of Love.

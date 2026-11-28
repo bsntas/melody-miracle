@@ -30,6 +30,12 @@ Parvathi Nandana Shubhanana [ Jaya Jaya ... ]
 Neelakanta Sutha Gajanana
 Nithya Shubhanga Gajanana
 
+## Lyrics (Devanagari)
+
+जय जय जय हे गजानन
+पार्वती नंदन शुभानन [ जय जय ... ]
+नीलकंठ सुत गजानन
+नित्य शुभांग गजानन
 ## Meaning
 
 Victory to the elephant-faced Lord Ganesha, the son of Parvathi and the blue-throated Shiva and the one who confers grace on His devotees continuously.

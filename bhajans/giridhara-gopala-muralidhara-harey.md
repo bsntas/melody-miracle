@@ -28,6 +28,11 @@ Giridhara Gopala Muralidhara Harey
 Govinda Gopala Damodara
 Giridhara Gopala Muralidhara Harey [ Govinda Gopala ... ]
 
+## Lyrics (Devanagari)
+
+गिरिधर गोपाल मुरलीधर हरे
+गोविंद गोपाल दामोदर
+गिरिधर गोपाल मुरलीधर हरे [ गोविंद गोपाल ... ]
 ## Meaning
 
 Chant the names of the Lord Krishna - Gopala, Giridhara. Glory to the One with the flute who is also called Damodara.

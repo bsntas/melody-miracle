@@ -28,6 +28,12 @@ Kailasa Vasa Shiva Shankara [ Shambho Mahadeva ... ]
 Parvathi Ramana Parameshwara
 Parathpara Jagadeeshwara (Partheeshwara)
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव गंगाधर
+कैलास वास शिव शंकर [ शम्भो महादेव ... ]
+पार्वती रमन परमेश्वर
+परात्पर जगदीश्वर (पर्तीश्वर)
 ## Meaning
 
 Salutations to Lord Shiva Shankara (also known as Mahadeva) who holds the sacred river Ganges in His matted locks, who has made Mount Kailasa His abode, who is Higher than the Highest, the Lord of the Universe and the consort of Goddess Parvathi.

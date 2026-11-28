@@ -29,6 +29,13 @@ Lelo Mujhey Sai Sharan Tumharey
 Deejo Merey Sai Darsha Tumharey
 Aao Merey Sai Man Mandir Mey (2)
 
+## Lyrics (Devanagari)
+
+साई गोविंद साई गोपाल
+तेरे बिना साई सब है अँधेरा [ साई गोविंद ... ]
+लेलो मुझे साई शरण तुम्हारे
+दीजो मेरे साई दर्श तुम्हारे
+आओ मेरे साई मन मंदिर मे (2)
 ## Meaning
 
 Oh Lord Sai Govinda! Oh Lord Sai Gopala! Without Thee, there is no one to lead us to the light (of wisdom) and to remove the darkness (of ignorance). Oh Lord Sai Govinda! I pray to Thee to kindly accept me at Your Lotus feet. Oh Lord Sai Gopala! Kindly install Thyself in the temple of my mind and heart.

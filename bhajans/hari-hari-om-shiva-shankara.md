@@ -31,6 +31,14 @@ Narayana Hari Om (2)
 Paramatma Antaryami
 Narayana Hari Om (3)
 
+## Lyrics (Devanagari)
+
+हरि हरि ॐ शिव शंकर ॐ
+नारायण हरि ॐ (2)
+केशव हे शिव माधव हे
+नारायण हरि ॐ (2)
+परमात्मा अंतर्यामी
+नारायण हरि ॐ (3)
 ## Meaning
 
 Meditate on the primordial sound Om and chant the divine names of the Lord - Hari, Shiva, Shankara, Narayana, Keshava and Madhava. Lord Narayana is the indweller, the Supreme Consciousness.

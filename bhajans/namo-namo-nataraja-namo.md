@@ -34,6 +34,17 @@ Namo Namo Nataraja
 
 Namo Namo Nataraja (2)
 
+## Lyrics (Devanagari)
+
+नमो नमो नटराज नमो हर जटा जूटधर शम्भो
+नमो नमो नटराज
+पावन गंगाधरी
+दानव माद सम्हारि
+पर्तीपुरी विहारी
+परम दयाघन शौरी
+नमो नमो नटराज
+
+नमो नमो नटराज (2)
 ## Meaning
 
 I bow down to Lord Shiva who is the Lord of the cosmic dance. He is the doer of good, Shambho, who has matted locks on His head, the pure one who bears the holy river Ganga on His hair. He is one who has killed the pride of the demons. He is one who resides in Puttaparthi as Sai. He is full of infinite compassion.

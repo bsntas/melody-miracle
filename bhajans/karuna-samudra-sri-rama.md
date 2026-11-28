@@ -28,6 +28,12 @@ Kausalya Tanaya Sri Rama
 Sharanagatha Priya Sai Rama
 Sharanam Sharanam Sai Rama
 
+## Lyrics (Devanagari)
+
+करुणा समुद्र श्री राम
+कौसल्या तनय श्री राम
+शरणागतः प्रिय साई राम
+शरणम शरणम साई राम
 ## Meaning
 
 Oh Rama the son of Kausalya, you are verily the ocean of compassion. Oh Sai Rama, you love those who have surrendered to you and hence I thus surrender myself.

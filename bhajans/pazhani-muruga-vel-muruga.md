@@ -33,6 +33,17 @@ Sri Sai Natha Vel Muruga
 Hara Haro Hara Muruga Hara Haro Hara
 Haro Hara Haro Hara Hara Haro Hara
 
+## Lyrics (Tamil)
+
+பழனி முருக வேல் முருக
+சரணம் சரணம் வேல் முருக
+கணபதி சோதர வேல் முருக
+கார்த்திகேய வேல் முருக
+ஸுப்ரஹ்மண்ய வேல் முருக
+ஸ்ரீ சாய் நாத வேல் முருக
+
+ஹர ஹரோ ஹர முருக ஹர ஹரோ ஹர
+ஹரோ ஹர ஹரோ ஹர ஹர ஹரோ ஹர
 ## Meaning
 
 We surrender to You Lord Muruga, the Lord of Pazhani Hills, the one who holds the 'Vel' (spear), the brother of Lord Ganesha and the one born to the Krithika mothers. You are verily Lord Sai. Destroy all our difficulties and afflictions, O Lord.

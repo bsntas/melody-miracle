@@ -30,6 +30,14 @@ Karunakara Krishna Muralidhara
 Madhusudhana Mohana Narayana Keshava
 Natavaralal Giridhara Bal [ Karunakara Krishna ... ]
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण बाल कृष्ण नंद नंद गोपी कृष्ण ...
+... गोवर्धनधारी गोपालन
+नवनीत चोर नील मेघ श्याम
+करुणाकर कृष्ण मुरलीधर
+मधुसूदन मोहन नारायण केशव
+नटवरलाल गिरिधर बल [ करुणाकर कृष्ण ... ]
 ## Meaning
 
 Glory to Lord Krishna, the one who has the complexion of dark clouds, the one who stole butter and the merciful boy who lifted a mountain to protect His devotees. He likes to dance and play the flute. He is verily the beautiful Lord Narayana.

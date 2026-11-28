@@ -28,6 +28,12 @@ Hey Guru Natha Sai Natha
 Parthi Pureesha Hey Paramatma
 Patitha Janavana Sai Natha
 
+## Lyrics (Devanagari)
+
+हे दीन बंधू अनाथ नाथ
+हे गुरु नाथ साई नाथ
+पर्ती पुरीश हे परमात्मा
+पतित जनावन साई नाथ
 ## Meaning
 
 Our Lord Sai is that Supreme Consciousness, the uplifter of the downtrodden and refuge of the forlorn. Lord Sai is also our mentor and the source of succor to the orphaned.

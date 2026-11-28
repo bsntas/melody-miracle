@@ -32,6 +32,15 @@ Hari Katha Choti Sai Ram Ko Sunaye
 Apni Hi Katha Suno Sai Nandalala
 Jhulana Mey Jhule Sai Bala Gopala
 
+## Lyrics (Devanagari)
+
+झूलन मे झूले मेरे साई नंदलाल
+झूलन झूले झूलन झूले [ झूलन मे झूले ... ]
+माँ ेश्वराम्म झूलन झुलावे
+गोदी मे बित्ताके कहानी सुनाये
+हरि कथा छोटी साई राम को सुनाये
+अपनी ही कथा सुनो साई नंदलाल
+झूलन मे झूले साई बाल गोपाल
 ## Meaning
 
 O young, Lord Sai, swing my Lord. Mother Eshwaramma rocks Your cradle gently. She seats You on her lap and tells You Your own story. She tells You the stories of Lord Hari. Listen to Your own story, O Lord Sai while You rock gently on the cradle.

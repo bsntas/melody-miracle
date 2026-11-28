@@ -31,6 +31,14 @@ Antaryami Sai Bhagawan
 Karuna Sindhu Sai Bhagawan
 Parthi Pureeshwara Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+काली युग अवतार साई भगवान
+कृपा निधे दीनों के प्राण [ काली युग अवतार ... ]
+ईश्वराम्बा नंदन साई भगवान
+अंतर्यामी साई भगवान
+करुणा सिंधु साई भगवान
+पर्ती पुरीश्वर साई भगवान
 ## Meaning
 
 Sing the Glory of Lord Sai, the Incarnation of the Kali Age, son of Mother Eshwaramba, the indweller of every being, the ocean of compassion, the very life of the underprivileged and the Lord of Puttaparthi.

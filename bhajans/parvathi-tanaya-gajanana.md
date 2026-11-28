@@ -29,6 +29,12 @@ Siddhi Vinayaka Gajavadana [ Parvathi Tanaya ... ]
 Mooshika Vahana Gajavadana
 Suramuni Sevitha Tava Charana
 
+## Lyrics (Devanagari)
+
+पार्वती तनय गजानन
+सिद्धि विनायक गजवदन [ पार्वती तनय ... ]
+मूषिक वाहन गजवदन
+सुरमुनि सेवित तव चरण
 ## Meaning
 
 Glory to Lord Ganesha, the elephant-faced son of Mother Parvathi. He is the bestower of all powers and has the mouse Mooshika as His vehicle. He is worshipped and served by the pious and the righteous. We bow at Thy lotus feet, O Lord Ganesha.

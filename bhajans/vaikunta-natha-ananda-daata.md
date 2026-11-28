@@ -32,6 +32,15 @@ Shanthi Swaroopa Sai Mahesha
 Prema Swaroopa Sai Mahesha
 Alakha Niranjana Sai
 
+## Lyrics (Devanagari)
+
+वैकुंठ नाथ आनंद दाता
+अलख निरंजन साई
+सत्य स्वरूप साई महेश
+धर्म स्वरूप साई महेश
+शांति स्वरूप साई महेश
+प्रेम स्वरूप साई महेश
+अलख निरंजन साई
 ## Meaning
 
 Lord Sai, residing in Vaikunta, is the bestower of bliss. He is unstained from the world and attribute-less. Lord Sai is the supreme embodiment of the human values: Truth, Right Action, Peace, and Love.

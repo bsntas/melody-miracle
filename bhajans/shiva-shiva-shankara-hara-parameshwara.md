@@ -29,6 +29,12 @@ Bala Gangadhara Sai
 Shiva Shiva Shankara Parthi Pureeshwara
 Nata Shiva Shankara Sai [ Bala Gangadhara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शंकर हर परमेश्वर
+बाल गंगाधर साई
+शिव शिव शंकर पर्ती पुरीश्वर
+नट शिव शंकर साई [ बाल गंगाधर ... ]
 ## Meaning
 
 Worship Shiva who is also known as Hara, Shankara, Gangadhara, Parameshwara and Nata Shiva Shankara (the one who performs Cosmic dance). He is also Lord of Parthi.

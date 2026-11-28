@@ -31,6 +31,14 @@ Parvathi Ramana Sadashiva
 Namami Shankara Tava Charanam
 Bhajami Shankara Tava Charanam
 
+## Lyrics (Devanagari)
+
+शिव हर हे हर शिव हे
+साम्ब सदाशिव शिव हर हे
+हर हर हर हर महादेव
+पार्वती रमन सदाशिव
+नमामि शंकर तव चरणम
+भजामि शंकर तव चरणम
 ## Meaning
 
 We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva, Mahadeva and as the consort of Mother Parvathi.

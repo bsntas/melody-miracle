@@ -16,6 +16,12 @@ Gowri Tanaya Gajanana
 Gangadhara Shiva Nandana
 Girija Priya Nandana
 
+## Lyrics (Devanagari)
+
+गजवदन हे गजानन
+गौरी तनय गजानन
+गंगाधर शिव नंदन
+गिरिजा प्रिय नंदन
 ## Meaning
 
 Lord Ganesha is the beloved elephant-faced son of Mother Goddess Gowri (Parvathi, Girija) and Lord Shiva.

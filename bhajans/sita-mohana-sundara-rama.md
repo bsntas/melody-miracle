@@ -30,6 +30,14 @@ Ratnakara Kula Sri Sai Rama
 Raghava Sundara Sri Raghu Rama
 Ramya Manohara Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+सीता मोहन सुंदर राम
+श्री राम जय राम
+रघुकुल भूषण श्री रघु राम
+रत्नाकर कुल श्री साई राम
+राघव सुंदर श्री रघु राम
+रम्य मनोहर श्री साई राम
 ## Meaning
 
 Oh Sai Rama form the lineage of Ratnakara, you are Sri Rama from Raghu dynasty, consort of Mother Sita, you are the most beautiful and elegant Sai Rama.

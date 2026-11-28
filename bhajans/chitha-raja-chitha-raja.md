@@ -29,6 +29,13 @@ Savari Surath Prema Bharana [ Chitha Raja ... ]
 Roopa Manohara Murali Madhuvana
 Parthi Pureeshwara Chitha Raja Chitha Raja
 
+## Lyrics (Devanagari)
+
+चित्त राज चित्त राज
+बृन्दावन घन मंगल चरण
+सवारी सुरथ प्रेम भरन [ चित्त राज ... ]
+रूप मनोहर मुरली मधुवन
+पर्ती पुरीश्वर चित्त राज चित्त राज
 ## Meaning
 
 O Sai, Lord of Parthi, You are the king of my mind (Chitha - the spiritual Heart). Your auspicious feet (when You incarnated as Lord Krishna) rambled the thick forests of Brindavan and made them auspicious. Your beautiful complexion captivates us and fills us with Love. O Lord of Parthi and King of my mind, You have a charming beautiful loving Lotus face. O holder of the Flute, You are the bestower of auspiciousness.

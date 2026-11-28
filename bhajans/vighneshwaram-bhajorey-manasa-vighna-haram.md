@@ -26,6 +26,10 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey (2)
 (Bhajorey) Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey
 
+## Lyrics (Devanagari)
+
+विघ्नेश्वरम भजो रे मानस विघ्न हराम भजो रे (2)
+(भजो रे) विघ्नेश्वरम भजो रे मानस विघ्न हराम भजो रे
 ## Meaning
 
 Oh Mind! Sing the praises of Lord Vighneshwara (Lord Ganesha) who removes all obstacles and destroys them.

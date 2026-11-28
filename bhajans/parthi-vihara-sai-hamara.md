@@ -30,6 +30,14 @@ Mata Naasti Pitha Naasti Naasti Bandhu Sakha
 Apna Banaloon Sai Ram
 Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+पर्ती विहार साई हमारा
+अपना बनालून साई राम
+साई राम साई राम
+माता नास्ति पिता नास्ति नास्ति बंधू सखा
+अपना बनालून साई राम
+साई राम साई राम
 ## Meaning
 
 O Lord Sai of Puttaparthi, please be ours! Relationships like mother, father, and friends are illusory; only the relationship with God is real. Chant the name of Lord Sai Ram.

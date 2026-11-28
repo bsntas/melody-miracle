@@ -28,6 +28,12 @@ Madhura Madhura Sangeeta Sunao [ Sai Ke... ]
 Veena Venu Mrudanga Bajao
 Raga Sudha Ras Sabko Pilavo [ Madhura Madhura... ]
 
+## Lyrics (Devanagari)
+
+साई के दरबार मे आओ
+मधुर मधुर संगीत सुनाओ [ साई के... ]
+वीणा वेणु मृदंग बजाओ
+राग सुधा रास सबको पिलावो [ मधुर मधुर... ]
 ## Meaning
 
 Let us all gather in the Divine presence of Lord Sai, glorify Him by singing sweet music and playing the instruments Veena, Flute and Mrudanga and may everyone drink the sweet nectar of devotion.

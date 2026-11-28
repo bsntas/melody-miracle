@@ -29,6 +29,12 @@ Jaya Madhava Jaya Keshava Jaya Murali Gaana Lola [ Radhey Shyam ... ]
 Pandari Natha Parama Dayala
 Parthi Pureesha Sai Deva [ Jaya Madhava ... ]
 
+## Lyrics (Devanagari)
+
+राधे श्याम राधे श्याम राधे गोपाल
+जय माधव जय केशव जय मुरली गान लोल [ राधे श्याम ... ]
+पंढरी नाथ परम दयाल
+पर्ती पुरीश साई देव [ जय माधव ... ]
 ## Meaning
 
 Chant the name of Lord Shyam (Krishna), the dark-complexioned one who is the beloved of Radha. Victory to Thee who is worshipped as Madhava and Keshava, the one who enjoys sweet music from His flute. O Lord, You are verily Lord Vittala, the Lord of Pandari, the most compassionate one and the Lord of Parthi, Lord Sai.

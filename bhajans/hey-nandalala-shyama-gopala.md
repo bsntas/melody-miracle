@@ -30,6 +30,13 @@ Krishna Gopala Karunakara
 Hey Devaki Nandana Damodara
 Sai Nandalala Jai Jai Gopala (3)
 
+## Lyrics (Devanagari)
+
+हे नंदलाल श्याम गोपाल
+मुरली मनोहर कृष्ण गोपाल
+कृष्ण गोपाल करुणाकर
+हे देवकी नंदन दामोदर
+साई नंदलाल जय जय गोपाल (3)
 ## Meaning
 
 Victory to the One who is the dear child of Devaki, of Nanda, Compassionate, the One of dark complexion and attractive with the flute in His hands and a rope around His waist.

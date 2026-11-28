@@ -26,6 +26,11 @@ Jaya Rama Harey Jaya Krishna Harey Parthi Puri Sai Ram
 Jaya Sai Harey Jaya Baba Harey Jaya Brindavana Ghana Shyam
 Jaya Rama Harey Jaya Krishna Harey Parthi Puri Sai Ram [ Jaya Sai Harey ]
 
+## Lyrics (Devanagari)
+
+जय राम हरे जय कृष्ण हरे पर्ती पूरी साई राम
+जय साई हरे जय बाबा हरे जय बृन्दावन घन श्याम
+जय राम हरे जय कृष्ण हरे पर्ती पूरी साई राम [ जय साई हरे ]
 ## Meaning
 
 Sing in Praise of Rama, Krishna the dark colored One who moves about in Brindavan, Sai Baba otherwise known as Sai Rama who dwells in Parthi.

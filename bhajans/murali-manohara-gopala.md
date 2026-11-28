@@ -27,6 +27,13 @@ Narahari Roopa Narayana
 Namo Namo Sai Narayana
 Narayana Sai Narayana (2)
 
+## Lyrics (Devanagari)
+
+मुरली मनोहर गोपाल
+मुरहर शौरी यादव
+नरहरि रूप नारायण
+नमो नमो साई नारायण
+नारायण साई नारायण (2)
 ## Meaning
 
 Chant the name of Lord Narayana who took the form of Narahari (Half man Half Lion- Lord Narasimha), He is none other than the enchanting Lord Krishna also known by names such as, Gopala, Murahara, Shauri and Yadava.

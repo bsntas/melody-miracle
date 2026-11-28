@@ -29,6 +29,12 @@ Dasha Mukha Mardhana Rama Daithya Kulaantaka Rama [ Dasharatha Nandana ... ]
 Lakshmana Sevitha Rama Lakshmi Manohara Rama
 Sookshma Swaroopa Rama Sundara Vadana Rama
 
+## Lyrics (Devanagari)
+
+दशरथ नंदन राम दया सागर राम
+दश मुख मर्दन राम दैत्य कुलांतक राम [ दशरथ नंदन ... ]
+लक्ष्मण सेवित राम लक्ष्मी मनोहर राम
+सूक्ष्म स्वरूप राम सुंदर वदन राम
 ## Meaning
 
 O merciful Lord Rama, beloved son of King Dasharatha, You are an ocean of mercy. You slayed the ten headed Ravana thereby putting an end to the clan of demons. You are worshipped and attended by brother Lakshmana and You are the enchanter of Goddess Lakshmi. O beautiful-faced Rama, You are the formless one.

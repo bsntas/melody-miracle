@@ -28,6 +28,12 @@ Janam Janam Merey Saath Raho Tum Sathya Sai Bhagawan [ Hey Nirakari ... ]
 Nanak Yesu Buddha Mahavir
 Sab Hai Sai Bhagawan [ Janam Janam ... ]
 
+## Lyrics (Devanagari)
+
+हे निराकारी अल्लाह हे अवतारी प्रभु राम
+जनम जनम मेरे साथ रहो तुम सत्य साई भगवान [ हे निराकारी ... ]
+नानक येसु बुद्ध महावीर
+सब है साई भगवान [ जनम जनम ... ]
 ## Meaning
 
 Oh Lord Sai, be with us through many lives. You are the Formless Allah, Guru Nanak, Yesu, Buddha, Mahavir and every other form of Divine Personage.

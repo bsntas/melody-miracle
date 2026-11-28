@@ -30,6 +30,13 @@ Gopika Mala Haari Pyaari Maayi Meera Mana Vihari Madana Mohana Muralidhari Krish
 Krishna Jai Rama Krishna Jai Radha Krishna Jai Bala Krishna Krishna Krishna Krishna Jai
 Krishna Jai Krishna Jai Krishna Jai Krishna Jai Krishna Krishna Krishna Krishna Jai
 
+## Lyrics (Devanagari)
+
+गोविंद कृष्ण जय गोपाल कृष्ण जय गोपाल पाल बाल राधा कृष्ण जय
+कृष्ण जय कृष्ण जय कृष्ण जय कृष्ण कृष्ण कृष्ण कृष्ण जय [ गोविंद ... ]
+गोपिका माला हारी प्यारी माई मीरा मन विहारी मदन मोहन मुरलीधारी कृष्ण जय
+कृष्ण जय राम कृष्ण जय राधा कृष्ण जय बाल कृष्ण कृष्ण कृष्ण कृष्ण जय
+कृष्ण जय कृष्ण जय कृष्ण जय कृष्ण जय कृष्ण कृष्ण कृष्ण कृष्ण जय
 ## Meaning
 
 Victory be to Krishna, the Lord of Radha; Victory be to the beloved Lord who wears the garland of the Gopis; Victory be to the one who dwells in the heart of Meera; Victory be to the Lord of Love who enchants our hearts and who plays flute.

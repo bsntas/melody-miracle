@@ -29,6 +29,12 @@ Panduranga (Purandara) Vittaley Hari Narayana
 Hari Narayana Bhajo Narayana
 Sai Narayana Sathya Narayana
 
+## Lyrics (Devanagari)
+
+विट्टल हरि विट्टल (3)
+पांडुरंग (पुरंदर) विट्ठले हरि नारायण
+हरि नारायण भजो नारायण
+साई नारायण सत्य नारायण
 ## Meaning
 
 Sing the glory of Hari Vittala, also known as Panduranga Vittala, Purandara Vittala, Sai Narayana and Sathya Narayana.

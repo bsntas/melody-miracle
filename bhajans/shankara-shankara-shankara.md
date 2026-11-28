@@ -26,6 +26,12 @@ Shankara Abhayankara
 Paahi Maam Krupakara
 Paahi Maam Sayeeshwara
 
+## Lyrics (Devanagari)
+
+शंकर शंकर शंकर
+शंकर अभयंकर
+पाहि माम् कृपाकर
+पाहि माम् साईश्वर
 ## Meaning
 
 We seek your protection Oh Lord Sai who in the form of Lord Shankara gives succor to all.

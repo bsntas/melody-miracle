@@ -29,6 +29,12 @@ Janaki Jeevana Kodanda Rama [ Raghupathey ... ]
 Rajeeva Lochana Ravikula Soma
 Ravana Mardhana Jaya Jaya Rama
 
+## Lyrics (Devanagari)
+
+रघुपते सीता राम
+जानकी जीवन कोदंड राम [ रघुपते ... ]
+राजीव लोचन रविकुल सोम
+रावण मर्दन जय जय राम
 ## Meaning
 
 Victory to the Lord Rama, the Lord of the Raghu dynasty, who is the life-breath of Mother Sita. Victory to the lotus-eyed one who is the nectarine essence of the Solar dynasty, the one who wields the Kodanda bow and the one who destroyed the demon Ravana.

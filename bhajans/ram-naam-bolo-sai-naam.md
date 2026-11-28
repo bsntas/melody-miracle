@@ -28,6 +28,11 @@ Ram Naam Bolo Sai Naam Bolo Sai Shyam Ghana Shyam Jai Bolo
 Ram Naam Bolo Sai Naam Bolo
 Sai Shyam Ghana Shyam
 
+## Lyrics (Devanagari)
+
+राम नाम बोलो साई नाम बोलो साई श्याम घन श्याम जय बोलो
+राम नाम बोलो साई नाम बोलो
+साई श्याम घन श्याम
 ## Meaning
 
 Chant the names of Lord Rama, Lord Krishna and Lord Sai.

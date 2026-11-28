@@ -29,6 +29,13 @@ Sai Krishna Govinda Parthi Pureeshwara Gopala
 Gopala Sai Gopala
 Gopi Manohara Gokula Bala Sai Murari
 
+## Lyrics (Devanagari)
+
+कृष्ण राम गोविंद गोकुल नंदन गोपाल
+राम कृष्ण गोविंद जय बृन्दावन गोपाल
+साई कृष्ण गोविंद पर्ती पुरीश्वर गोपाल
+गोपाल साई गोपाल
+गोपी मनोहर गोकुल बाल साई मुरारी
 ## Meaning
 
 Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the charming child of Gokula and Brindavan. Gopala, the favourite of the Gopikas, and the one who slayed the demon Mura, is the same as our Sai.

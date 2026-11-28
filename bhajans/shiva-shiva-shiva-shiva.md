@@ -32,6 +32,15 @@ Nachey Shankara Shiva Hara Hey
 Ghana Ghana Ghana Ghana Ghanta Baajey
 Nachey Shankara Shiva Hara Hey [ Shiva Hara Hey ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिव हर हे
+हर हर हर हर हर शिव हे
+शिव हर हे हर शिव हे
+धिम् धिम् बाजे वाद्य मृदंग
+नाचे शंकर शिव हर हे
+घन घन घन घन घंटा बाजे
+नाचे शंकर शिव हर हे [ शिव हर हे ... ]
 ## Meaning
 
 Glory to Thee O Lord Shiva, dance to the rhythm of the Mrudanga and the "Ghan Ghan" sound of the bell.

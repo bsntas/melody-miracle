@@ -30,6 +30,12 @@ Shiva Shiva Shankara Loka Pathey
 Paripalaya Maam Parthi Pureeshwara
 Sai Shiva Kailasa Pathey
 
+## Lyrics (Devanagari)
+
+हर हर शम्भो करुणा सिन्धो
+शिव शिव शंकर लोक पते
+परिपालय माम् पर्ती पुरीश्वर
+साई शिव कैलास पते
 ## Meaning
 
 Salutations to Lord Shiva, the ocean of compassion and the Lord of the world. O Sai, Lord of Parthi, please protect me. You are verily Lord Shiva, the Lord of Kailasa.

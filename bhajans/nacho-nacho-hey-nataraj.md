@@ -30,6 +30,13 @@ Vibhuti Sundara Hey Nataraj
 Bhavani Shankara Hey Nataraj
 Sai Manohara Hey Nataraj [ Jagadeeshwara ... ]
 
+## Lyrics (Devanagari)
+
+नाचो नाचो हे नटराज
+जगदीश्वर पर्तीश्वर साईश्वर [ नाचो नाचो ... ]
+विभूति सुंदर हे नटराज
+भवानी शंकर हे नटराज
+साई मनोहर हे नटराज [ जगदीश्वर ... ]
 ## Meaning
 
 O Lord Shiva, perform the cosmic dance. O Lord of the Universe, Sai, the Lord of Puttaparthi, You are verily Lord Shiva who is beautifully smeared with the holy ash and the consort of Bhavani (Parvathi). O Sai Shiva, our salutations to You.

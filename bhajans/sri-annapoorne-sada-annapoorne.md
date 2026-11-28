@@ -32,6 +32,16 @@ Parthi Pureeshwari Jaya Sai Janani
 
 (Amba) Sri Raja Rajeshwari (5)
 
+## Lyrics (Devanagari)
+
+श्री अन्नपूर्णे सदा अन्नपूर्णे
+श्री राज राजेश्वरी अम्बा श्री राज राजेश्वरी
+जय जगदम्बे ज्ञान प्रदायिनी
+जय बिम्बाधरी शांति प्रदायिनी
+माता माहेश्वरी मंगल दायिनी
+पर्ती पुरीश्वरी जय साई जननी
+
+(अम्बा) श्री राज राजेश्वरी (5)
 ## Meaning
 
 Praise be to the Divine Mother, the one who provides us with spiritual nourishment and sustenance. She rules over the entire universe, and grants knowledge, peace, and auspiciousness. Bearing the crescent moon, she is verily our Lord Sai residing in Puttaparthi.

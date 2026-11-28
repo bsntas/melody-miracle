@@ -27,6 +27,12 @@ Guru Deva Guru Deva
 Pankaja Charanam Sharanam Sharanam
 Sathya Sai Deva (2)
 
+## Lyrics (Devanagari)
+
+साई नाथ गुरु ब्रह्म नाथ गुरु सत्य साई देव
+गुरु देव गुरु देव
+पंकज चरणम शरणम शरणम
+सत्य साई देव (2)
 ## Meaning
 
 Salutations to Lord Sai Natha who is the divine Preceptor. Let us all surrender at His Lotus feet.

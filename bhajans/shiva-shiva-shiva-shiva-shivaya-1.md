@@ -30,6 +30,13 @@ Shivaya Namah Om Haraya Namah Om
 Hara Hara Hara Hara Haraya Namah Om
 Shivaya Namah Om Haraya Namah Om [ Hara Hara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शिव शिव शिवाय नमः ॐ
+हर हर हर हर हराय नमः ॐ [ शिव शिव ... ]
+शिवाय नमः ॐ हराय नमः ॐ
+हर हर हर हर हराय नमः ॐ
+शिवाय नमः ॐ हराय नमः ॐ [ हर हर ... ]
 ## Meaning
 
 Chant the name of Lord Shiva, the destroyer of sins and the cycle of birth and death.

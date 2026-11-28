@@ -28,6 +28,14 @@ Gaavata Veda Purana Pukari
 Nanda Ke Lal Yashoda Ke Bal
 Gopi Gopal Bala Jaya Vraja Lal
 
+## Lyrics (Devanagari)
+
+जय जय जय यदु वंश दुलारी
+लीला ललिता मनोहर प्यारी [ जय जय ... ]
+भुवन मोहन प्रभु संत सहायक
+गावत वेद पुराण पुकारी
+नंद के लाल यशोदा के बल
+गोपी गोपाल बाल जय व्रज लाल
 ## Meaning
 
 Sing in praise of the dear one of Yadu lineage, Lord Krishna, whose acrobats are lovely and enticing. Saints and Sages have sung in adoration of the Lord, who is the dear child of Nanda and Yashoda and the one whose name is chanted by the pundits who chant the Vedas and scriptures.

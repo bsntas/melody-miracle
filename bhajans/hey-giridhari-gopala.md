@@ -32,6 +32,15 @@ Antaryami Gopala
 Hrudaya Vihari Gopala
 Aao Pyaarey Muraliwale Darshan Do Prabhu Gopala
 
+## Lyrics (Devanagari)
+
+हे गिरिधारी गोपाल
+केशव माधव गोपाल [ हे गिरिधारी ... ]
+नंद मुकुंद गोपाल
+नवनीत चोर गोपाल
+अंतर्यामी गोपाल
+हृदय विहारी गोपाल
+आओ प्यारे मुरलीवाले दर्शन दो प्रभु गोपाल
 ## Meaning
 
 Oh Lord Gopala (Krishna) also known by names Giridhari, Keshava, Madhava, Mukunda, You are the indweller of our hearts. Oh loving Lord holding the Flute, give me Your vision, Oh Lord Gopala.

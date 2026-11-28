@@ -29,6 +29,13 @@ Akhilandeshwara Paramesha
 Karunakara Sayeesha
 Trinetra Dhari Shiva Shankara [ Partheesha Sai ... ]
 
+## Lyrics (Devanagari)
+
+चंद्रकला धर शम्भो देव
+पार्थीश साई जगदीश [ चंद्र कलाधर ... ]
+अखिलन्देश्वरि परमेष
+करुणाकर साईश
+त्रिनेत्र धरी शिव शंकर [ पार्थीश साई ... ]
 ## Meaning
 
 Salutations to Lord Sai who is none other than Lord Shiva, who is the Lord of the Universe adorning the crescent moon on His head, with the third eye in the forehead and who is the most compassionate one.

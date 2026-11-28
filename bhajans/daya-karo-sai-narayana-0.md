@@ -32,6 +32,15 @@ Paapa Vinashaka Prashanthi Vasa
 Parthipuri Sai Narayana
 Paramananda Narayana
 
+## Lyrics (Devanagari)
+
+दया करो साई नारायण
+करुणा सागर नारायण
+पंकज नयन पन्नग शयन
+श्री वासुदेव नारायण
+पाप विनाशक प्रशांति वास
+पर्तीपुरी साई नारायण
+परमानंद नारायण
 ## Meaning
 
 O Lord Narayana, show us Your mercy. You are the ocean of compassion, the lotus-eyed one reclining on the celestial serpent Adi Sesha. O Lord, You are the indweller of all the beings. You have incarnated in this Kali Yuga as Lord Sai who resides in Prashanthi Nilayam at Puttaparthi. You destroy our sins and You are the personification of Supreme Bliss.

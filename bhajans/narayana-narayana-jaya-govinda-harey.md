@@ -29,6 +29,12 @@ Narayana Narayana Jaya Gopala Harey
 Narayana Narayana Jaya Govinda Harey
 Narayana Narayana Jaya Gopala Harey
 
+## Lyrics (Devanagari)
+
+नारायण नारायण जय गोविंद हरे
+नारायण नारायण जय गोपाल हरे
+नारायण नारायण जय गोविंद हरे
+नारायण नारायण जय गोपाल हरे
 ## Meaning
 
 Victory to Lord Narayana and Lord Krishna also known as Govinda and Gopala.

@@ -30,6 +30,14 @@ Ram Rahim Tum Sare Jagat Ke
 Sune Mana Mey Vas Karo Tum
 Ghar Ghar Mey Bas Jao Baba (2)
 
+## Lyrics (Devanagari)
+
+आत्मा मे बस जाओ बाबा आत्मा मे बस जाओ बाबा
+तुम बिना सब मंदिर है सुने [ आत्मा मे ... ]
+परमात्मा तुम सरे जगत के
+राम रहीम तुम सरे जगत के
+सुने मन मे वस् करो तुम
+घर घर मे बस जाओ बाबा (2)
 ## Meaning
 
 Baba, please reside in our empty heart; the temple is empty without You. You are the Lord of the Universe, Rama and Rahim. Please stay in our home.

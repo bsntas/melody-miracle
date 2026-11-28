@@ -30,6 +30,12 @@ Allah Sai Maulah Sai [ Meherbaan Mera ... ]
 Tum Ho Yesu Buddha Sai
 Zohrashtra Mahavir Nanak (Vahey Guru) Sai
 
+## Lyrics (Devanagari)
+
+मेहरबान मेरा अल्लाह साई
+अल्लाह साई मौला साई [ मेहरबान मेरा ... ]
+तुम हो येसु बुद्ध साई
+ज़ोहराष्ट्र महावीर नानक (वाहे गुरु) साई
 ## Meaning
 
 O Lord Sai, You are the most compassionate Allah. You are Jesus, Buddha, Zohrashtra, Mahavira, Vahey Guru and Guru Nanak. Glory to Thee.

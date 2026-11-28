@@ -30,6 +30,13 @@ Jagadambe Jaya Ho Jagadambe Jaya Ho
 Hara Gangey Jaya Ho Hara Gangey Jaya Ho
 Hara Sathya Roopa Hara Sai Roopa Hara Gangey Jaya Ho
 
+## Lyrics (Devanagari)
+
+हर गंगे जय हो हर गंगे जय हो
+हर जटा जूटधर कालकूट हर गंगे जय हो
+जगदम्बे जय हो जगदम्बे जय हो
+हर गंगे जय हो हर गंगे जय हो
+हर सत्य रूप हर साई रूप हर गंगे जय हो
 ## Meaning
 
 Praise be to Mother Ganga, the Holy river. Lord Shiva bears Mother Ganga in the locks of His hair. Mother Ganga transcends human perception of time and space. She is the form of truth, now incarnated as our beloved Mother Sai.

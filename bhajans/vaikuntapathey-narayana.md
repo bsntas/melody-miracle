@@ -30,6 +30,13 @@ Vakshasthala Kaustubha Mani Bhooshita
 Shankha Chakra Peetambara Shobhita
 Narayana Hari (Sai) Narayana
 
+## Lyrics (Devanagari)
+
+वैकुंठपते नारायण
+वारिज नयन नारायण [ वैकुंठपते ... ]
+वक्षस्थल कौस्तुभ मणि भूषित
+शंख चक्र पीताम्बर शोभित
+नारायण हरि (साई) नारायण
 ## Meaning
 
 Glory to Lord Narayana, the one who resides in Vaikunta who has eyes the shape of a lotus, the one with the Kaustubha jewel on His chest and who is adorned with Shanka (Conch), Chakra (Disc) and who dons the auspicious yellow silk.

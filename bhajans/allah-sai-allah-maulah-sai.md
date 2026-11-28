@@ -29,6 +29,13 @@ Tum Hi Ram Rahim O Sai Tum Hi Yesu Mahaan
 Tum Hi Krishna Karim O Sai Tum Hi Mera Pran
 Tum Hi Mera Pran (2)
 
+## Lyrics (Devanagari)
+
+अल्लाह साई अल्लाह
+मौला साई मौला [ अल्लाह साई ... ]
+तुम ही राम रहीम ओ साई तुम ही येसु महान
+तुम ही कृष्ण करीम ओ साई तुम ही मेरा प्राण
+तुम ही मेरा प्राण (2)
 ## Meaning
 
 O Lord Sai, You are Allah and Maulah. You are Lord Rama, the merciful Lord (Rahim) and the great Lord Jesus Christ. You are Lord Krishna and the benevolent Lord (Karim). O Lord Sai, You are our life force.

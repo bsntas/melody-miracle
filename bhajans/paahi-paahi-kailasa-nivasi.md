@@ -30,6 +30,13 @@ Gangadhara Hara Gowri Manohara
 Haalaahala Dhara Natana Manohara
 Chinmaya (Vismaya) Roopa Sai Mahesha
 
+## Lyrics (Devanagari)
+
+पाहि पाहि कैलास निवासी
+जटा जूटधर पर्ती निवासी [ पाहि पाहि ... ]
+गंगाधर हर गौरी मनोहर
+हालाहल धर नटन मनोहर
+चिन्मय (विस्मय) रूप साई महेश
 ## Meaning
 
 We pray to Lord Shiva, the Lord of Kailasa, the magnificent haired Lord who has taken birth in Parthi as Lord Sathya Sai. He holds the holy Ganga in His hair, the beloved of Gowri. He is the one who drank the poison, haalaa-hala, to protect the worlds. He enchants our minds with His Cosmic Dance and Illusive Form. Glory to Lord Sai Shiva.

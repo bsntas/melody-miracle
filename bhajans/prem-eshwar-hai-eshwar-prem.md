@@ -31,6 +31,13 @@ Ram Rahim Krishna Karim
 Zohrashtra Yesu Nanak
 Koi Bhi Naam Japorey Manuva Eshwar Prem Hai (Manuva)
 
+## Lyrics (Devanagari)
+
+प्रेम ईश्वर है ईश्वर प्रेम है
+हर धड़कन मे साई सम है ईश्वर प्रेम है [ प्रेम ईश्वर ... ]
+राम रहीम कृष्ण करीम
+ज़ोहराष्ट्र येसु नानक
+कोई भी नाम जपो रे मनुवा ईश्वर प्रेम है (मनुवा)
 ## Meaning
 
 God is Love; Love is God. Lord Sai is the indweller of the heart and is the sustainer of each heart beat, which repeats that God is Love. Oh Mind! worship any name of the Lord - Rama or Krishna, Rahim, Zohrashtra, Jesus or Nanak, as all names and forms are love and only love.

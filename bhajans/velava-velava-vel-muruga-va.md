@@ -34,6 +34,15 @@ Vadi Velava Sharavana Muruga Muruga
 Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha
 Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha [ Shanmukha Sharavana ... ]
 
+## Lyrics (Tamil)
+
+வேலவா வேலவா வேல் முருக வ வ
+வேல் முருக வ வ (வ) வேல் முருக வ வ (வ) [ வேலவா வேலவா ... ]
+சூராதி சூரா ஸுப்ரஹ்மண்ய தேவா
+ஷண்முக சரவண முருக முருக
+வாடி வேலவா சரவண முருக முருக
+ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக
+ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக [ ஷண்முக சரவண ... ]
 ## Meaning
 
 We worship Lord Subrahmanya, who bears the golden spear (Vel). He leads the army of good against evil. We sing the praises of the Lord with six faces.

@@ -28,6 +28,12 @@ Adi Parashakthi Palaya Maam
 Sri Bhuvaneshwari Raja Rajeshwari
 Ananda Roopini Palaya Maam
 
+## Lyrics (Devanagari)
+
+अम्बा परमेश्वरी अखिलन्देश्वरि
+आदि पराशक्ति पालय माम्
+श्री भुवनेश्वरी राज राजेश्वरी
+आनंद रूपिणी पालय माम्
 ## Meaning
 
 O Divine Mother of the Universe (Bhuvaneshwari, Raja Rajeshwari) and the Consort of Lord Shiva, the all-powerful one, You are bliss personified, we pray to You to protect us.

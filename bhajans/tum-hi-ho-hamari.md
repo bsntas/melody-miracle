@@ -33,6 +33,16 @@ Tumhari Woh Karuna Sai Prem Tumhari
 Merey Dil Mey Aao Natha Mein Pukari
 Sai Dil Mey Aao Natha Mein Pukari [ Tum Hi Ho ... ]
 
+## Lyrics (Devanagari)
+
+तुम ही हो हमारी हे देवता श्री हरि
+साई हो हमारी हे देवता श्री हरि
+मेरे दिल मे आओ नाथ में पुकारी
+साई दिल मे आओ नाथ में पुकारी [ तुम ही हो ... ]
+जीवन आँगन मे जो ज्योति जलवे
+तुम्हारी वह करुणा साई प्रेम तुम्हारी
+मेरे दिल मे आओ नाथ में पुकारी
+साई दिल मे आओ नाथ में पुकारी [ तुम ही हो ... ]
 ## Meaning
 
 O Sai, You are my Deity Lord Hari. I pray ardently that You come to my heart. In life’s courtyard the light that is ignited, is in fact the light of Your Grace and Love. I pray, O Lord, that I always feel Your presence in my heart.

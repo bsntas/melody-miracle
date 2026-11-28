@@ -28,6 +28,11 @@ Sita Ram Naam Bhajo
 Madhura Madhura Sai Naam Bhajo
 Radhey Shyam Naam Bhajo [ Madhura Madhura ... ]
 
+## Lyrics (Devanagari)
+
+सीता राम नाम भजो
+मधुर मधुर साई नाम भजो
+राधे श्याम नाम भजो [ मधुर मधुर ... ]
 ## Meaning
 
 Sing the Name and Glory of Lord Rama (Sita Ram), Lord Krishna (Radhey Shyam) and Lord Sai whose names are the sweetest of all.

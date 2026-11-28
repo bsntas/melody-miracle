@@ -28,6 +28,12 @@ Swamiyey Sharanam Sharanam Ponnaiappa [ Sabari Giri ... ]
 Hari Hara Suthaney Sri Manikanta
 Swamiyey Sharanam Sharanam Ponnaiappa (2)
 
+## Lyrics (Tamil)
+
+சபரி கிரி வாச பரம தயாளா
+சுவாமியே சரணம் சரணம் பொன்னையப்ப [ சபரி கிரி ... ]
+ஹரி ஹர சுதனே ஸ்ரீ மணிகண்ட
+சுவாமியே சரணம் சரணம் பொன்னையப்ப (2)
 ## Meaning
 
 Take refuge in Lord Ayyappa adorned with a necklace of precious gems. He resides in the Sabari mountains and is the all-merciful son of Vishnu (in His Mohini form) and Shiva.

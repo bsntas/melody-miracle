@@ -32,6 +32,16 @@ Paahi Paahi Hey Gananatha
 Lambodhara Ganadhipa
 Vighna Harana Sai Vinayaka
 
+## Lyrics (Devanagari)
+
+एक दंत श्री गणनाथ
+ईश्वर प्रिय सुत विनायक
+प्रणव स्वरूप गणनाथ [ एक दंत श्री ... ]
+आदि पूज्य श्री गणनाथ
+पार्वती तनय विनायक
+पाहि पाहि हे गणनाथ
+लम्बोदर गणाधिप
+विघ्न हरण साई विनायक
 ## Meaning
 
 Pray to Lord Ganesha, Lord of the Ganaas (Shiva's hordes), the elephant-faced one with a single tusk. Pray to Him who removes obstacles, the beloved son of Shiva. Pray to Him who is the embodiment of the life-giving force, Pranava. Pray to Him, with whom all Holy rituals begin. Pray to the pot-bellied one, the son of Parvathi and the one who removes obstacles.

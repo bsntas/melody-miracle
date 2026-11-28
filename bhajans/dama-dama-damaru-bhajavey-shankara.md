@@ -32,6 +32,15 @@ Vamadeva Pashupathi Shiva (Sai) Shankara
 Sharanagatha Abhayankara Shankara
 Om Namah Shivaya Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+दम दम डमरू बजावे शंकर
+महादेव हे भोला शंकर [ दम दम ... ]
+गौरी नाथ सदाशिव शंकर
+नीलकंठ गंगाधर शंकर
+वामदेव पशुपति शिव (साई) शंकर
+शरणागतः अभयंकर शंकर
+ॐ नमः शिवाय शिवाय नमः ॐ (4)
 ## Meaning
 
 O Lord Shankara, beat the Damaru (drum) dama, dama. O Mahadeva, who is easy-to-please, You are the consort of Gowri (Parvathi), always granting auspiciousness, whose throat is blue (due to Haalaa-hala poison), the one who holds Ganga in His matted locked hair, the Lord of animals. Blessed devotees will free from fear who takes refuge in Him. Chant the mantra "Om Namah Shivaya".

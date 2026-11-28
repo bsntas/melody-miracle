@@ -30,6 +30,14 @@ Prana Dayini Durga Bhavani
 Jaya Ma Jaya Ma Jaya Ma
 Sai Ma Sai Ma Sai Ma
 
+## Lyrics (Devanagari)
+
+साई माँ साई माँ साई माँ (2)
+परम पावनि पर्ती निवासिनी
+प्रेम प्रदायिनी माँ
+प्राण दायिनी दुर्गा भवानी
+जय माँ जय माँ जय माँ
+साई माँ साई माँ साई माँ
 ## Meaning
 
 Praise be to Mother Sai, the supremely sacred one who resides in Puttaparthi. She grants love to all. She is Mother Durga, the bestower of vital force. Victory to Mother Sai.

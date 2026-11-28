@@ -32,6 +32,15 @@ Gopi Manohara Raasa Rachaiya
 Giridhari Nanda Kumara Kanhaiya (2)
 Giridhari Nanda Kumara Kanhaiya
 
+## Lyrics (Devanagari)
+
+मधुवन के मोहन मुरली बजैय
+गिरिधारी नंद कुमार कन्हैया
+आनंद धाम बलराम जी के भैया (2)
+गिरिधारी नंद कुमार कन्हैया
+गोपी मनोहर रास रचैय
+गिरिधारी नंद कुमार कन्हैया (2)
+गिरिधारी नंद कुमार कन्हैया
 ## Meaning
 
 O adorable Lord Krishna, You are the son of Nanda, the brother of Balaram, the one who gives bliss and the enchanting one who dances with the Gopikas.

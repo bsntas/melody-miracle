@@ -29,6 +29,13 @@ Maya Nataka Sutradhari (2)
 Maya Manusha Veshadhari
 Sai Murari Sathya Sai Murari
 
+## Lyrics (Devanagari)
+
+मुरलीधर मुकुंद मुरारी
+गोवर्धन गिरिधारी मुरारी
+माया नाटक सूत्रधारी (2)
+माया मनुष वेषधारी
+साई मुरारी सत्य साई मुरारी
 ## Meaning
 
 Oh Lord Krishna with the flute in one hand, you have lifted the Govardhana Mountain with the other, you have annihilated the demon Mura, you have assumed the illusory form of human being for directing and guiding humanity. You are none other than Sathya Sai.

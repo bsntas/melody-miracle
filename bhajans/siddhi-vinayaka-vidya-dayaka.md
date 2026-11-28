@@ -28,6 +28,13 @@ Shoka Vinashaka Duritha Nivaraka
 Lambodhara Gajavadana Vinayaka
 Sura Nara Sevitha Buddhi Pradayaka [ Sri Gowri ... ]
 
+## Lyrics (Devanagari)
+
+सिद्धि विनायक विद्या दायक
+श्री गौरी सुत विघ्न नाशक
+शोक विनाशक दुरित निवारक
+लम्बोदर गजवदन विनायक
+सुर नर सेवित बुद्धि प्रदायक [ श्री गौरी ... ]
 ## Meaning
 
 O Lord Vinayaka (Ganesha), You fulfill our wishes and bestow knowledge. O, son of Gowri (Parvathi) and remover of obstacles, You have a mighty body worshipped by Gods and humans alike, You provide intellect to the seekers.

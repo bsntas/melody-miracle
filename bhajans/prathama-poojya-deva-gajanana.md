@@ -18,6 +18,14 @@ Pranava Swaroopa Sai Gajanana
 Maya Vinashaka Mooshika Vahana
 Mangala Kara Hey Sai Gajanana
 
+## Lyrics (Devanagari)
+
+प्रथम पूज्य देव गजानन
+पर्ती पुरीश्वर साई गजानन [ प्रथम पूज्य ... ]
+पार्वती नंदन बाल गजानन
+प्रणव स्वरूप साई गजानन
+माया विनाशक मूषिक वाहन
+मंगल कर हे साई गजानन
 ## Meaning
 
 Offer worship primarily to Lord Ganesha, the elephant-faced one. He is verily Lord Sai, the Lord of Parthi. Glory to Lord Ganesha, the son of Mother Parvathi, the embodiment of the Pranava (Om). He destroys illusion and bestows good fortune.

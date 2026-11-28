@@ -31,6 +31,15 @@ Moksha Pradayaka Gajanana
 Mangala Dayaka Shubhanana
 Gajanana Shubhanana [ Gajanana Hey ... ]
 
+## Lyrics (Devanagari)
+
+गजवदन साई गजानन
+गजानन हे शुभानन [ गजवदन ... ]
+बुद्धि प्रदायक गजानन
+सिद्धि विनायक शुभानन
+मोक्ष प्रदायक गजानन
+मंगल दायक शुभानन
+गजानन शुभानन [ गजानन हे ... ]
 ## Meaning
 
 Oh Lord Ganesha, You bestow auspiciousness, intellect and liberation. Please fulfill our wishes.

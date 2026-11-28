@@ -28,6 +28,12 @@ Hara Hara Shambho Jagadeka Vibho [ Jai Jagadeesha ... ]
 Chandrashekara Kailasadhipathey
 Bhaava Gochara Bhavani Shankara
 
+## Lyrics (Devanagari)
+
+जय जगदीश हरे प्रभुवर
+हर हर शम्भो जगदेक विभो [ जय जगदीश ... ]
+चंद्रशेखर कैलासाधिपते
+भाव गोचर भवानी शंकर
 ## Meaning
 
 Sing the glory of the Sovereign Lord of the Universe, Shiva, the benevolent one. Lord Shankara bears the crescent moon on His head, is the Lord of Mount Kailasa, imperceptible to the senses and the consort of Mother Bhavani (Parvathi).

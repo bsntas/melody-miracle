@@ -28,6 +28,14 @@ Narayana Avatara Sai [ Krishna Kanhaiya ... ]
 Gopi Lola Gokula Bala
 Govardhanodhara Krishna Gopala
 
+## Lyrics (Devanagari)
+
+कृष्ण कन्हैया कृष्ण कन्हैया
+जय जय गोपाल भैया [ कृष्ण कन्हैया ... ]
+नंद कुमार नवनीत चोर
+नारायण अवतार साई [ कृष्ण कन्हैया ... ]
+गोपी लोल गोकुल बाल
+गोवर्धनोद्धार कृष्ण गोपाल
 ## Meaning
 
 Chant the name of Krishna and Gopala son of Nanda, who stole butter. He is the Incarnation of Narayana, beloved of Gopis and who lifted Govardhana mountain on the finger tips.

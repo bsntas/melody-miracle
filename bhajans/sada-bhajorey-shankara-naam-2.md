@@ -30,6 +30,13 @@ Samba Sadashiva Sai Maheshwara
 Sundara Roopa Hara Gangadhara
 Sada Bhajorey Sai Naam
 
+## Lyrics (Devanagari)
+
+सदा भजो रे शंकर नाम (2)
+सदा भजो रे साई नाम
+साम्ब सदाशिव साई महेश्वर
+सुंदर रूप हर गंगाधर
+सदा भजो रे साई नाम
 ## Meaning
 
 Always sing and chant the name of Lord Shankara (Shiva) who holds the Holy Ganges in His matted locks. May the beautiful form of the Lord Sai, who is embodiment of happiness and prosperity, be ever in our hearts.

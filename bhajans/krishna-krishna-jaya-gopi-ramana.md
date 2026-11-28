@@ -26,6 +26,11 @@ Krishna Krishna Jaya Gopi Ramana
 Bhaktha Vatsala Jeevana
 Radha Madhava Mohana (3)
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण जय गोपी रमन
+भक्त वत्सल जीवन
+राधा माधव मोहन (3)
 ## Meaning
 
 Glory to Lord Krishna, the Lord of the Gopis, the very life of His devotees and the one who is adored by Radha.

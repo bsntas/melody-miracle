@@ -29,6 +29,13 @@ Goparipala Gopala
 Gopala Sai Gopala
 Murali Manohara Shyama Gopala
 
+## Lyrics (Devanagari)
+
+मथुरा नाथ गोपाल
+गोकुल बाल गोपाल [ मथुरा नाथ ... ]
+गोपरिपाल गोपाल
+गोपाल साई गोपाल
+मुरली मनोहर श्याम गोपाल
 ## Meaning
 
 This song extols the attributes of Lord Krishna who is also called Gopala (protector of cows). He is described as the Lord of Mathura, the one who is dark complexioned, fond of flute and cares for the cows. He is none other than Lord Sai.

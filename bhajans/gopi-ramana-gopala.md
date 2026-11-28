@@ -28,6 +28,13 @@ Goparipala Gopala
 Govinda Govinda Gopala
 Gopala Sai Gopala (2)
 
+## Lyrics (Devanagari)
+
+गोपी रमन गोपाल
+गोपाल साई गोपाल (2)
+गोपरिपाल गोपाल
+गोविंद गोविंद गोपाल
+गोपाल साई गोपाल (2)
 ## Meaning
 
 Chant the name of Gopala the beloved of the Gopikas Chant the name of Sai Gopala who is the protector of cows. Chant the name of Govinda.

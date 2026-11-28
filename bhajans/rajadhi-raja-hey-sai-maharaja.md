@@ -31,6 +31,14 @@ Parthi Nivasi Sai Ram
 Harey Rama Rama Rama Rama
 Harey Krishna Krishna Krishna Krishna
 
+## Lyrics (Devanagari)
+
+राजाधि राज हे साई महाराज
+दीनों के नाथ भगवान
+देवादि देव हे साई महादेव
+पर्ती निवासी साई राम
+हरे राम राम राम राम
+हरे कृष्ण कृष्ण कृष्ण कृष्ण
 ## Meaning
 
 Chant the name of the King of Kings, the Supreme King, Lord Sai, the protector of the miserable and dejected. O the Lord of Lords, the resident of Parthi, Lord Sai, You are Lord Rama and Lord Krishna.

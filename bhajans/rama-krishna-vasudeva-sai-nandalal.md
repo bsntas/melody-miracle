@@ -29,6 +29,14 @@ Deena Bandhu Deena Natha Sai Nandalal
 Sai Nandalal Sai Nandalal
 Shirdi Vasa Srinivasa Sai Nandalal [ Sai Nandalal ]
 
+## Lyrics (Devanagari)
+
+राम कृष्ण वासुदेव साई नंदलाल
+हरे राम राम कृष्ण साई नंदलाल
+साई नंदलाल साई नंदलाल
+दीन बंधू दीन नाथ साई नंदलाल
+साई नंदलाल साई नंदलाल
+शिरडी वास श्रीनिवास साई नंदलाल [ साई नंदलाल ]
 ## Meaning
 
 Pray to Sai, who is Rama, Krishna, Vasudeva, son of Nanda. Glory to Rama, Krishna and Sai. Sai is the son of Nanda, born again. Refuge of the meek and the forlorn. He is Sai of Shirdi, Lord Srinivasa of Tirupati (Vishnu).

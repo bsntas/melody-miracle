@@ -31,6 +31,13 @@ Yesu Pitha Tum Ho Hey Ram Hey Ram
 Allah Eshwar Ho Allah Ho Akbar
 Shirdi Sai Tum Ho Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+राम कृष्ण तुम हो जय राम जय राम
+साई कृष्ण तुम हो साई राम साई राम
+येसु पिता तुम हो हे राम हे राम
+अल्लाह ईश्वर हो अल्लाह हो अकबर
+शिरडी साई तुम हो साई राम साई राम
 ## Meaning
 
 O Lord Sai You are everybody - Rama, Krishna, Jesus, Allah, Eshwar (Shiva) and Shirdi Sai.

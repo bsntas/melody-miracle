@@ -27,6 +27,11 @@ Akhila Loka Nayaki Devi Tripura Sundari
 Ananda Roopini Sai Jagadeeshwari
 Adi Mahakaali Lakshmi Vaagdevi Roopini [ Ananda Roopini ... ]
 
+## Lyrics (Devanagari)
+
+अखिल लोक नायकी देवी त्रिपुर सुंदरी
+आनंद रूपिणी साई जगदीश्वरी
+आदि महाकाली लक्ष्मी वाग्देवी रूपिणी [ आनंद रूपिणी ... ]
 ## Meaning
 
 O Supreme Mother, You are the Master of the universe, the most beautiful one in three worlds. You are the embodiment of bliss and is verily Mother Kaali, Lakshmi and Saraswathi personified.

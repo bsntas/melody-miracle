@@ -30,6 +30,14 @@ Bhava Bhaya Bhanjana Nithya Niranjana
 Siddhi Vinayaka Deva
 Mangala Dayaka Shambho Manohara [ Prathama Poojya ... ]
 
+## Lyrics (Devanagari)
+
+विघ्न विनाशक देवादि देव
+आदि सनातन देव
+प्रथम पूज्य गणनाथ
+भाव भय भंजन नित्य निरंजन
+सिद्धि विनायक देव
+मंगल दायक शम्भो मनोहर [ प्रथम पूज्य ... ]
 ## Meaning
 
 O Lord Ganesha, Lord of the Ganaas (the attendants of Lord Shiva), You are always offered the first prayers in any worship. O Lord of Lords, one who is eternal, ancient and destroyer of obstacles, You annihilate the fear of birth and death. You are the Lord of powers acquired through austerities, blemishless, who bestows auspiciousness and the dear son of Lord Shiva.

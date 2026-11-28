@@ -28,6 +28,13 @@ Trishoola Dhari Hey Shiva Shankara
 Deena Dayala Sayeeshwara
 Lingodhbhavakara Lingeshwara [ Parthi Vihara ... ]
 
+## Lyrics (Devanagari)
+
+शिव साई शंकर गंगाधर (हे)
+पर्ती विहार साईश्वर [ शिव साई ... ]
+त्रिशूल धरी हे शिव शंकर
+दीन दयाल साईश्वर
+लिंगोद्भवकर लिंगेश्वर [ पर्ती विहार ... ]
 ## Meaning
 
 This song extols the glory of Lord Sai who is none other than Lord Shiva with attributes like, Gangadhara (the one who holds mighty Ganges in His matted locks), Trishoola Dhari (armed with Trident) Deena Dayala (compassionate to downtrodden), Lingodhbhavakara (the one who manifests the sacred Lingam).

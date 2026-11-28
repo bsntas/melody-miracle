@@ -29,6 +29,12 @@ Daasharathey Hey Jaya Rama
 Atma Rama Aganita Guna Dhama
 Pavana Naama Parandhama
 
+## Lyrics (Devanagari)
+
+सीता राम श्री रघु राम
+दाशरथे हे जय राम
+आत्मा राम अगनित गुण धाम
+पावन नाम परंधाम
 ## Meaning
 
 Salutations to Lord Rama from Raghu dynasty, who is the consort of Mother Sita and the son of King Dasharatha. Lord Rama is the one with blemishless character, whose name is sacred and the one who is the supreme Lord.

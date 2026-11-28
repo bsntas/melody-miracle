@@ -29,6 +29,13 @@ Gopi Lola Gopala
 Gokula Bala Gopala
 Hey Nandalala Gopala [ Ghana Shyama ]
 
+## Lyrics (Devanagari)
+
+नंद नंदन हरि गोविंद गोपाल
+घन श्याम मन मोहन (2)
+गोपी लोल गोपाल
+गोकुल बाल गोपाल
+हे नंदलाल गोपाल [ घन श्याम ]
 ## Meaning
 
 The son of Nanda, Oh Vishnu! You are the protector of cows. You are the blue colored Lord resembling the clouds and the One who enchants the mind. You are the favorite of the devout cowherd girls. The cowherd boy who is the beloved child of the cowherd abode Gokula and the loving child of Nanda.

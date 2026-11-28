@@ -30,6 +30,14 @@ Yadavaya Madhavaya Govindaya Namah Om
 Paramatma Roopaya Hari Om
 Hari Om Hari Om [ Sayeeshwaraya ... ]
 
+## Lyrics (Devanagari)
+
+प्रणव स्वरूप हरि ॐ साई
+नारायण हरि ॐ
+साईश्वराय हरि ॐ (सत्य)
+यादवए मढ़वाय गोविन्दाय नमः ॐ
+परमात्मा रूपाय हरि ॐ
+हरि ॐ हरि ॐ [ साईश्वराय ... ]
 ## Meaning
 
 O Lord Sathya Sai, You are the very embodiment of the Primordial sound 'Om'. You are Lord Narayana, the indweller of all beings. You are Lord Krishna of the Yadava clan. You are the protector of all beings, Govinda. You are the embodiment of the Supreme soul. We pay our obeisance to You, O Lord Sai.

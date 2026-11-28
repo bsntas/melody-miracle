@@ -29,6 +29,12 @@ Madhura Madhura Smitha Vadana Savariya [ Ghana Ghana Neela ... ]
 Mora Mukuta Peetambara Gatiya
 Jhumaka Jhumaka Jhuma Baja Ghungharia
 
+## Lyrics (Devanagari)
+
+घन घन नील बंसी ाधारिय
+मधुर मधुर स्मित वदन सावरिय [ घन घन नील ... ]
+मोर मुकुट पीताम्बर गठिय
+झुमका झुमका झूमा बज घुंघरिआ
 ## Meaning
 
 Glory to Lord Krishna who has a beautiful form with a body of thick blue color, with the flute on His lips, gentle smile on His bluish face, adorning the peacock feather on His crown, wearing yellow silk and His anklets making pleasant sound.

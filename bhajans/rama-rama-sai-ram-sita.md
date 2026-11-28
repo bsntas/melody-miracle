@@ -29,6 +29,13 @@ Parthi Pureeshwara Sai Ram (2) [ Rama Rama ... ]
 Dasharatha Nandana Sita Ram Vasudeva Nandana Radhey Shyam
 Eshwaramba Nandana [ Parthi Pureeshwara ... ]
 
+## Lyrics (Devanagari)
+
+राम राम साई राम सीता राम राधे श्याम
+राम राम साई राम श्याम श्याम राधे श्याम
+पर्ती पुरीश्वर साई राम (2) [ राम राम ... ]
+दशरथ नंदन सीता राम वासुदेव नंदन राधे श्याम
+ईश्वराम्बा नंदन [ पर्ती पुरीश्वर ... ]
 ## Meaning
 
 Glory be to Lord Rama, son of Dasharatha and the consort of Mother Sita. Glory to Lord Krishna, the dark-hued son of Vasudeva and the beloved of Radha. Glory to the very embodiment of Rama and Krishna, Lord Sai of Puttaparthi, son of Mother Eshwaramba.

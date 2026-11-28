@@ -30,6 +30,13 @@ Neeraja Nayani Nikhiladharini
 Nigamagama Sancharini
 Naada Brahmamayi Sai Narayani
 
+## Lyrics (Devanagari)
+
+नट भैरवी नाद स्वरूपिणी
+नतजन पालिनी नारायणी
+नीरज नयनी निखिलाधारिणी
+निगमागम संचारिणी
+नाद ब्रह्ममयी साई नारायणी
 ## Meaning
 
 Glory to Divine Mother Bhairavi (Parvathi), the protector of the weak, the embodiment of music (sound) and the lotus-eyed one who supports the Universe. Glory to the author of the Vedas, the one who is verily Lord Sai, the Supreme Soul.

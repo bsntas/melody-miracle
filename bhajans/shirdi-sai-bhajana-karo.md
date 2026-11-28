@@ -29,6 +29,12 @@ Sathya Sai Bhajana Karo (2)
 Prema Sai Bhajana Karo
 Narayana Bhajana Karo
 
+## Lyrics (Devanagari)
+
+शिरडी साई भजन करो
+सत्य साई भजन करो (2)
+प्रेम साई भजन करो
+नारायण भजन करो
 ## Meaning
 
 Come one and all and sing the Glory of Lord Shirdi Sai, Lord Prema Sai, Lord Sathya Sai and Lord Narayana.

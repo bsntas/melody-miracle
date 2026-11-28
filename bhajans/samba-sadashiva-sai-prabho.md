@@ -26,6 +26,12 @@ Shambho Mahadeva Dehi Vibho
 Jaya Ganga Jatadhari Gowri Pathey
 Sathya Sai Mahadeva Parthi Pathey
 
+## Lyrics (Devanagari)
+
+साम्ब सदाशिव साई प्रभो
+शम्भो महादेव देहि विभो
+जय गंगा जटाधारी गौरी पते
+सत्य साई महादेव पर्ती पते
 ## Meaning
 
 O Lord Sathya Sai of Parthi, You are Lord Shiva, who supports the sacred river Ganga in Your matted hair. O Lord, we seek Your protection.

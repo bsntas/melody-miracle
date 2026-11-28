@@ -29,6 +29,13 @@ Tribhuvana Palini Ma Sai Ma [ Shiva Shakthi ]
 Moksha Pradayini Ma Janani Sai Ma Sathya Sai Ma
 Janani Ma ( Sai ) Janani Ma (2)
 
+## Lyrics (Devanagari)
+
+जय जगत जननी माँ देवी साई माँ सत्य साई माँ
+शिव शक्ति रूपिणी माँ साई माँ
+त्रिभुवन पालिनी माँ साई माँ [ शिव शक्ति ]
+मोक्ष प्रदायिनी माँ जननी साई माँ सत्य साई माँ
+जननी माँ ( साई ) जननी माँ (2)
 ## Meaning
 
 Glory to the Mother of Universe Sathya Sai, who is the Personification of Lord Shiva and Shakthi, who sustains the Three worlds and confers Liberation.

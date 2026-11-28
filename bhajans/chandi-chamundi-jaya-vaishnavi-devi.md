@@ -31,6 +31,14 @@ Bhava Bhaya Harini Pashupathi Mohini Jaya Jaya Lalitey Ma
 Jagadodharini Jaya Bhavadharini Jaya Jaya Devi Ma
 Trishoola Dharini Trinetra Dharini Jaya Jaya Durge Ma
 
+## Lyrics (Devanagari)
+
+चंडी चामुंडी जय वैष्णवी देवी माँ
+महिष संहारिणी मंगल रूपिणी जय महा काली माँ
+चंडी चामुंडी जय मंगल गौरी माँ
+भाव भय हरिणी पशुपति मोहिनी जय जय ललिते माँ
+जगदोद्धारिणी जय भवधारिणी जय जय देवी माँ
+त्रिशूल धारिणी त्रिनेत्र धारिणी जय जय दुर्गे माँ
 ## Meaning
 
 Victory to Mother Durga, Mother of the Universe who bestows auspiciousness and removes the fear of worldly existence. She is also Mother Kali who slew the demon Mahisha. She is the consort of Shiva and the one who fosters all beings. Victory to Mother Durga, the three-eyed one who holds the Trident.

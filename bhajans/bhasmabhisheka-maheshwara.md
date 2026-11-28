@@ -28,6 +28,14 @@ Hara Hara Hara Hara Hey Shiva Shankara
 Natavara Shashi Dhara Gowri Manohara
 Chandrashekara Jatadhara
 
+## Lyrics (Devanagari)
+
+भस्माभिषेक महेश्वर
+भस्म विभूषित सुंदर
+हर ॐ हर ॐ हालाहल धर
+हर हर हर हर हे शिव शंकर
+नटवर शशि धर गौरी मनोहर
+चंद्रशेखर जटाधर
 ## Meaning
 
 Worship the Lord Maheshwara who is bathed and smeared with sacred ashes all over the body looking beautiful. Oh Shiva Shankara you drank Haalaa-hala (poison) to save troubled world. You are the consort of Gowri who danced decorating with moon on head with huge flock of hair.

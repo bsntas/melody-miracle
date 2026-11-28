@@ -26,6 +26,12 @@ Nanda Nanda Mukunda Sai [ Naam Bina ... ]
 Gao Rey Guna Gao Rey
 Ganga Yamuna Teera Chalo Rey
 
+## Lyrics (Devanagari)
+
+नाम बिना प्राण नहीं
+नंद नंद मुकुंद साई [ नाम बिना ... ]
+गाओ रे गुण गाओ रे
+गंगा यमुना तीर चलो रे
 ## Meaning
 
 There is no life without chanting the name of adorable son of Nanda, of Lord Sai Mukunda. Sing His glory and His attributes, Go to the banks of the rivers Ganga and Yamuna.

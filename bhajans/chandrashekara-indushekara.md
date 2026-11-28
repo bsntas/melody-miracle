@@ -29,6 +29,13 @@ Hara Hara Mahadeva Hara Hara Mahadeva (2)
 Janana Marana Shoka Bhava Klesha Vidhura
 Chandra Chooda Chandra Vadana Chandrashekara [ Hara Hara ... ]
 
+## Lyrics (Devanagari)
+
+चंद्रशेखर इंदुशेखर
+सत्य धर्म शांति प्रेम साई शंकर
+हर हर महादेव हर हर महादेव (2)
+जनन मरण शोक भाव क्लेश विधुर
+चंद्र चूड चंद्र वदन चंद्रशेखर [ हर हर ... ]
 ## Meaning
 
 Chant the name the Lord of the Lords Mahadeva (Shiva), the one who frees us from the cycle of birth and death, the one who adorns the moon on His head and whose face is serene like the moon rays. He is verily Lord Sai who fosters truth, righteousness, peace and love.

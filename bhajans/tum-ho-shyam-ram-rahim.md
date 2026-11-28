@@ -30,6 +30,13 @@ Allah Yesu Buddha Mahavira
 Nanak Sai Zohrashtra Bhi Ho
 Sarva Dharma Priya Sai Narayana (Shankara)
 
+## Lyrics (Devanagari)
+
+तुम हो श्याम राम रहीम (बाबा)
+राम रहीम श्याम रहीम [ तुम हो ... ]
+अल्लाह येसु बुद्ध महावीर
+नानक साई ज़ोहराष्ट्र भी हो
+सर्व धर्म प्रिय साई नारायण (शंकर)
 ## Meaning
 
 You are the Lord of every religion, O Sai. Devotees adore You as Ram, Rahim, Allah, Yesu, Buddha, Mahavira, Nanak, Zohrashtra, Narayana and Shankara.

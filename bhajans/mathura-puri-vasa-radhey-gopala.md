@@ -28,6 +28,14 @@ Narayana Sai Narayana
 Krishna Mukunda Murari Gopala
 Parthi Puri Sai Narayana
 
+## Lyrics (Devanagari)
+
+मथुरा पूरी वास राधे गोपाल
+गोपी मनोहर गोपाल कृष्ण
+नंद कुमार नवनीत चोर
+नारायण साई नारायण
+कृष्ण मुकुंद मुरारी गोपाल
+पर्ती पूरी साई नारायण
 ## Meaning
 
 Salutations to Sai Narayana who in the form of Krishna, the beloved of Radha resides in Mathura. He is the son of Nanda and the stealer of butter. He is also called with several names like Mukunda, Murari, Gopala etc.

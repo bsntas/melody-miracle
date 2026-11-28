@@ -33,6 +33,16 @@ Ayodhya Vasi Ananda Chandha Patitha Pavana Ram
 Dasharatha Nandana Ram Dasha Mukha Mardhana Ram
 Dasharatha Nandana Dasha Mukha Mardhana Patitha Pavana Ram
 
+## Lyrics (Devanagari)
+
+कमल नयन राम विमल चरण राम
+कमल नयन विमल चरण पतित पावन राम
+पतित पावन राम जानकी जीवन राम
+पतित पावन जानकी जीवन पाप विमोचन राम
+अयोध्या वासी राम आनंद चंदा राम
+अयोध्या वासी आनंद चंदा पतित पावन राम
+दशरथ नंदन राम दश मुख मर्दन राम
+दशरथ नंदन दश मुख मर्दन पतित पावन राम
 ## Meaning
 
 We offer our salutations to Lord Rama, the lotus-eyed one, whose feet are pure and blemishless. He is the uplifter of the underprivileged, the remover of sins and the very life of Mother Janaki. Lord Rama is the King of Ayodhya and confers Bliss, is the son of King Dasharatha and the one who vanquished the ten-headed Ravana.

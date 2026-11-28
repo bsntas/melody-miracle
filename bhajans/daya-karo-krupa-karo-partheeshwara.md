@@ -29,6 +29,13 @@ Sai Nath Mahadeva
 Daya Karo Krupa Karo Partheeshwara Sai Deva
 Shirdeeshwara Sai Deva Partheeshwara Sai Deva
 
+## Lyrics (Devanagari)
+
+दया करो कृपा करो पर्तीश्वर साई देव
+जनम जनम तुम साथ राहोरी
+साई नाथ महादेव
+दया करो कृपा करो पर्तीश्वर साई देव
+शिरडीश्वर साई देव पर्तीश्वर साई देव
 ## Meaning
 
 O Lord Sai, the Lord of Parthi be compassionate and merciful towards us and accompany us from birth to birth. You are the Lord of the Lords and the resident of Shirdi and Parthi.

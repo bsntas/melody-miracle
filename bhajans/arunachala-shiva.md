@@ -31,6 +31,15 @@ Ganga Jatadhara Gowri Manohara
 Parthi Pureeshwara Sai Shankara
 Hara Hara Shankara Sai Shiva Shiva Shankara Sai
 
+## Lyrics (Devanagari)
+
+अरुणाचल शिव
+शिव शंकर साम्ब शिव
+हर शंकर साई शिव [ अरुणाचल शिव ]
+चन्द्रचूड मदनांतक हर शिव
+गंगा जटाधर गौरी मनोहर
+पर्ती पुरीश्वर साई शंकर
+हर हर शंकर साई शिव शिव शंकर साई
 ## Meaning
 
 Glory to Lord Shiva who resides in the Arunachala Hill, along with His consort, Mother Parvathi. The crescent moon adorns His locks of hair where He holds the Holy river Ganga. He is none other than our beloved Lord Sai, residing in Puttaparthi.

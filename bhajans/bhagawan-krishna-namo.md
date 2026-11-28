@@ -30,6 +30,13 @@ Ramachandra Namo [ Bhagawan Krishna ... ]
 Kaalatheethaya Shirdi Roopaya Sathya Sai Namo
 Antaryami Namo Sarvantaryami Namo
 
+## Lyrics (Devanagari)
+
+भगवान कृष्ण नमो भगवान कृष्ण नमो
+पतित पावन पतित पालन
+रामचंद्र नमो [ भगवान कृष्ण ... ]
+कालातीथय शिरडी रूपाय सत्य साई नमो
+अंतर्यामी नमो सर्वान्तर्यामी नमो
 ## Meaning
 
 Salutations to Lord Krishna and to Lord Rama, who is the saviour and uplifter of the afflicted and miserable. Salutations to Lord Sathya Sai who is above and beyond time and is the very embodiment of all virtues and success. Salutations to Lord Shiva who sustains the entire creation. Salutations to the omniscient Lord.

@@ -30,6 +30,12 @@ Parama Pavana Pandari Natha
 Paramatma Hey Purandara Vittala
 Sri Ranga (Sai) Natha Hrudayanta Ranga
 
+## Lyrics (Devanagari)
+
+जय मुरली माधव शौरी
+परम पावन पंढरी नाथ
+परमात्मा हे पुरंदर विट्टल
+श्री रंग (साई) नाथ हृदयंत रंग
 ## Meaning
 
 Chant the different names of the Lord Krishna, Madhava the valorous one, Murali with the Flute in His Hand, Pandari Natha the Lord of Pandharpur. He is Vittala, the Supreme Consciousness and the highly sacred one and Lord of Purandara and Ranganatha, the indweller of the Heart.

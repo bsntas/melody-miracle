@@ -30,6 +30,13 @@ Baktha Sakha Panduranga Deena Sakha Sai Ranga (2)
 Sri Hari Vittala Jaya Hari Vittala (3)
 Vittala Vittala Jaya Hari Vittala
 
+## Lyrics (Devanagari)
+
+शिरडी साई पंढरपुर पारथीपुर पंढरपुर
+परब्रह्म साक्षात है सत्य साई विट्टल विट्टल [ शिरडी साई ... ]
+बकत सखा पांडुरंग दीन सखा साई रंग (2)
+श्री हरि विट्टल जय हरि विट्टल (3)
+विट्टल विट्टल जय हरि विट्टल
 ## Meaning
 
 Lord Sai of Shirdi and Parthi is verily Lord Vittala of Pandharpur. O Lord Sathya Sai, You are the Supreme Lord, the sole protector of the devotees and the downtrodden. Victory to Lord Vittala.

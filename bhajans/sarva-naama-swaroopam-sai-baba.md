@@ -30,6 +30,13 @@ Sarva Daivatva Swaroopam Sai Baba
 Sarva Dharma Virajam Sai Baba
 Om Brahma Sanathana Sai Baba
 
+## Lyrics (Devanagari)
+
+सर्व नाम स्वरूपं साई बाबा
+सर्व हृदय निवासम साई बाबा [ सर्व नाम ... ]
+सर्व दैवत्व स्वरूपं साई बाबा
+सर्व धर्म विरजाम साई बाबा
+ॐ ब्रह्म सनातन साई बाबा
 ## Meaning
 
 O Lord Sai, You are the personification of all Names (of Gods), You live in everyone's hearts, You are the reflection of all pervading divinity, You are pure and You symbolize all faiths. O Lord Sai, You are the eternal Supreme Conscience.

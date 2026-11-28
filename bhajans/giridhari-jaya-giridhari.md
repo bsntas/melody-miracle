@@ -29,6 +29,12 @@ Sugandha Tulasi Dala Vanamali [ Giridhari ... ]
 Munijana Sevitha Madhava Murahara
 Murali (Gopa Gopi) Manohara Giridhari
 
+## Lyrics (Devanagari)
+
+गिरिधारी जय गिरिधारी
+सुगंध तुलसी दल वनमाली [ गिरिधारी ... ]
+मुनिजन सेवित माधव मुरहर
+मुरली (गोप गोपी) मनोहर गिरिधारी
 ## Meaning
 
 Victory to Lord Giridhari (Krishna, who lifted the Govardhana mountain), the one who wears the garland of fragrant basil leaves and the garland made of jungle flowers. Chant the name of Lord Madhava who is worshipped by the sages and saints and the one who destroyed the demon 'Mura'. Glory to the the beautiful flute player and the beloved of the Gopas and Gopikas.

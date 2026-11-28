@@ -30,6 +30,13 @@ Narayana Hari Narayana Hari
 Narayana Hari Veda Parayana Hari
 Narayana Hari Jai Jai Narayana Hari (2)
 
+## Lyrics (Devanagari)
+
+गोपाल गोविंद नारायण हरि
+नंदलाल मुकुंद नारायण हरि [ गोपाल गोविंद ... ]
+नारायण हरि नारायण हरि
+नारायण हरि वेद परायण हरि
+नारायण हरि जय जय नारायण हरि (2)
 ## Meaning
 
 Chant the divine names of Lord Narayana and Lord Krishna such as Gopala and Govinda, the beloved of Nanda and the one who bestows liberation to the devotees. O Lord, Your glory has been extolled in the Vedas. Victory to You, O Lord Narayana.

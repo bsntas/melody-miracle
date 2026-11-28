@@ -29,6 +29,15 @@ Kaliya Mardhana Gopala
 Govardhana Dhara Gopala
 Gopala Gopala Sai Gopala (2)
 
+## Lyrics (Devanagari)
+
+गोपाल गोपाल साई गोपाल
+राधा हृदय विहार बाल [ गोपाल गोपाल ... ]
+नंद किशोर गोपाल
+नवनीत चोर गोपाल
+कालिय मर्दन गोपाल
+गोवर्धन धर गोपाल
+गोपाल गोपाल साई गोपाल (2)
 ## Meaning
 
 Chant the name of Gopala also Sai Gopala who resides in the heart of Radha, the son of Nanda, stealer of butter and the one who subdued the Kaliya serpent dancing over its head and the one who also lifted the Govardhana mountain.

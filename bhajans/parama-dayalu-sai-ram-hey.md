@@ -31,6 +31,14 @@ Dwapara Yug Mey Murali Mohana
 Kali Yuga Mey Sai Narayana
 Ek Prabhu Anek Naam
 
+## Lyrics (Devanagari)
+
+परम दयालु साई राम (हे)
+भगवान भगवान [ (हे) परम दयालु ... ]
+त्रेता युग मे दशरथ नंदन
+द्वापर युग मे मुरली मोहन
+काली युग मे साई नारायण
+एक प्रभु अनेक नाम
 ## Meaning
 
 O Lord Sai, You are the most merciful Lord who incarnated as Rama, son of King Dasharatha in the Treta Age. In the age of Dwapara, You incarnated as the charming and enchanting Flutist, Krishna and in this present age of Kali, as Lord Sai Narayana. You are the One Lord assuming many names and forms.

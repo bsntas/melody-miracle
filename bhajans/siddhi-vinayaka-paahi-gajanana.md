@@ -29,6 +29,12 @@ Gowri Nandana Hey Jagavandana [ Siddhi Vinayaka ... ]
 Pashankusha Dhara Vighna Vinasha
 Buddhi Pradayaka Paapa Vinasha
 
+## Lyrics (Devanagari)
+
+सिद्धि विनायक पाहि गजानन
+गौरी नंदन हे जगवन्दन [ सिद्धि विनायक ... ]
+पाशांकुश धर विघ्न विनाश
+बुद्धि प्रदायक पाप विनाश
 ## Meaning
 
 Salutations to the elephant-faced son of Gowri, Lord Ganesha, bestower of auspiciousness and knowledge. He is the master of the universe who removes obstacles and destroys sins and who carries the noose and the hook.

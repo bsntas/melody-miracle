@@ -30,6 +30,12 @@ Parthi Vasa Sai Deva Shankaram Bhajey
 Sadgurum Bhajey Sadgurum Bhajey
 Satchidananda Guru Sadgurum Bhajey
 
+## Lyrics (Devanagari)
+
+शंकरम भजे शंकरम भजे
+पर्ती वास साई देव शंकरम भजे
+सद्गुरुम भजे सद्गुरुम भजे
+सत्चिदानंद गुरु सद्गुरुम भजे
 ## Meaning
 
 Chant the name of Lord Sai who resides at Parthi, who is none other than Lord Shankara (Shiva). Chant the name of the Universal Preceptor who is the very embodiment of bliss.

@@ -29,6 +29,13 @@ Premamaya Sai Prema Pradatha
 Eshwaramba Nandana Jagat Paripala
 Paapa Vinashaka Parama Krupala
 
+## Lyrics (Devanagari)
+
+शिरडी के साई पर्ती के बाबा
+तुम हो हमारे प्यारे साई बाबा [ शिरडी के ... ]
+प्रेममय साई प्रेम प्रदाता
+ईश्वराम्बा नंदन जगत परिपाल
+पाप विनाशक परम कृपाल
 ## Meaning
 
 O Lord Sai, Shirdi and Parthi are Your abodes. You are our loving Sai Baba. You are embodiment of Love and the bestower of Love. O the compassionate Son of Mother Eshwaramba, You are the sustainer of this entire Universe. O Lord, please annihilate our sins.

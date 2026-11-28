@@ -33,6 +33,15 @@ Brahma Vishnu Maheshwara Roopa (2)
 Maheshwara Roopa [ Brahma Vishnu ... ]
 Maya Lola Brahma Swaroopa
 
+## Lyrics (Devanagari)
+
+हे कमल वदन साई रंग
+कैवल्य पांडुरंग (2)
+साई गोपाल घन घन नील
+कुटिल कुन्तल त्रिभुवन पाल
+ब्रह्म विष्णु महेश्वर रूप (2)
+महेश्वर रूप [ ब्रह्म विष्णु ... ]
+माया लोल ब्रह्म स्वरूप
 ## Meaning
 
 Hail the lotus-faced Lord Ranga who is the Absolute reality. Sing in praise of Lord Gopala of the complexion of thick dark clouds, of curly hair and who is the sustainer of the three worlds. He is verily the Embodiment of the Trinity and who uses Illusion as His instrument to destroy the sinner.

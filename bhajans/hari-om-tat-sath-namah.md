@@ -34,6 +34,17 @@ Shiva Shiva Shivaya Namah Shivaya
 Hari Om Tat Sath Namah Shivaya
 Sai Om Tat Sath Namah Shivaya
 
+## Lyrics (Devanagari)
+
+हरि ॐ तत् सत् नमः शिवाय
+साई ॐ तत् सत् नमः शिवाय [ हरि ॐ ... ]
+शिव शिव शिवाय नमः शिवाय
+साई ॐ तत् सत् नमः शिवाय
+हरि ॐ तत् सत् नमः शिवाय
+साई ॐ तत् सत् नमः शिवाय
+शिव शिव शिवाय नमः शिवाय
+हरि ॐ तत् सत् नमः शिवाय
+साई ॐ तत् सत् नमः शिवाय
 ## Meaning
 
 Understand O Mind, the Mantra 'Namah Shivaya' is the embodiment of that Supreme Effulgent Consciousness. Lord Shiva Himself is the embodiment of that Supreme Effulgent Consciousness.

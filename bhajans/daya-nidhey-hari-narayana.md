@@ -30,6 +30,13 @@ Hari Hari Om Madhava Hari Om
 Giridhara Bal Madana Gopal
 Sundara Shyam Sai Gopal [ Hari Hari Om ... ]
 
+## Lyrics (Devanagari)
+
+दया निधे हरि नारायण
+कृपा निधे साई नारायण
+हरि हरि ॐ माधव हरि ॐ
+गिरिधर बल मदन गोपाल
+सुंदर श्याम साई गोपाल [ हरि हरि ॐ ... ]
 ## Meaning
 
 O Lord Narayana, You are the compassionate and sweet one who resounds with the primordial sound of Om. You are the charming one who lifted the mountain to save Your devotees. You are the most beautiful one who has incarnated as our Lord Sai.

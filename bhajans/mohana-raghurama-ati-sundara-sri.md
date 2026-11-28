@@ -31,6 +31,13 @@ Maruti Sevitha Rama
 Sri Rama Rama Jaya Rama (2)
 (Sri) Rama Rama Sai Rama
 
+## Lyrics (Devanagari)
+
+मोहन रघुराम
+अति सुंदर श्री राम
+मारुती सेवित राम
+श्री राम राम जय राम (2)
+(श्री) राम राम साई राम
 ## Meaning
 
 Chant the name of the enchanting Lord Rama of Raghu dynasty, the ever beautiful Sri Rama, who is served by Maruti (Hanuman). Victory to Thee, O Rama.

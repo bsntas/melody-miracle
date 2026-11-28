@@ -28,6 +28,12 @@ Savari Surath Muralidhari [ Sapney Mey ... ]
 Sab Ke Saajan Prabhu Giridhari
 Sadguru Sai Parthi Vihari
 
+## Lyrics (Devanagari)
+
+सपने मे आओ श्याम मुरारी
+सवारी सुरथ मुरलीधारी [ सपने मे ... ]
+सब के साजन प्रभु गिरिधारी
+सद्गुरु साई पर्ती विहारी
 ## Meaning
 
 Oh dark complexioned Lord Krishna, I invite You to come in my dreams. Oh Lord Sai who strolls in Parthi, You are the beloved companion of all.

@@ -28,6 +28,12 @@ Daya Karo Daya Karo Daya Karo Bhagawan [ Hey Vishwanath ... ]
 Deena Dayala Sai Ghana Shyama
 Patitha Pavana Hey Sai Rama [ Daya Karo ... ]
 
+## Lyrics (Devanagari)
+
+हे विश्वनाथ हे गौरी नाथ हे साई नाथ भगवान
+दया करो दया करो दया करो भगवान [ हे विश्वनाथ ... ]
+दीन दयाल साई घन श्याम
+पतित पावन हे साई राम [ दया करो ... ]
 ## Meaning
 
 Show mercy on us, Oh Lord of the Universe and of Mother Gowri. Lord Sai is the redeemer of the downtrodden and provides succor to the weak.

@@ -28,6 +28,13 @@ Giridhara Gopala Sai Ghana Shyam
 Krishna Rama Govinda Sai Ghana Shyam
 Sundara Roopa Sai Ghana Shyam [ Radha Krishna ]
 
+## Lyrics (Devanagari)
+
+हरे राम हरे राम कृष्ण कृष्ण राम
+राधा कृष्ण राम कृष्ण साई घन श्याम
+गिरिधर गोपाल साई घन श्याम
+कृष्ण राम गोविंद साई घन श्याम
+सुंदर रूप साई घन श्याम [ राधा कृष्ण ]
 ## Meaning
 
 Chant the name of Lord Narayana, the charming Prince of Vasudeva, the Lord of Radha. Madhava, who is infinite bliss.

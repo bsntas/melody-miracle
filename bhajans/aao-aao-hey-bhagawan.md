@@ -32,6 +32,14 @@ Tum Ho Guna Mandir Nata Naagara
 Tum Ho Sathya Sanathana Swami
 Ghat Ghat Vasi Antaryami
 
+## Lyrics (Devanagari)
+
+आओ आओ हे भगवान
+सर्व जीवन के कल्याण [ आओ आओ ... ]
+तुम हो परम कृपा के सागर
+तुम हो गुण मंदिर नट नागर
+तुम हो सत्य सनातन स्वामी
+घाट घाट वासी अंतर्यामी
 ## Meaning
 
 Welcome O Lord Sai. Bless and grant auspiciousness and peace. You are the ocean of compassion, the temple of virtues. You are the Truth and Eternal Bliss and the one who is omnipresent in every being.

@@ -31,6 +31,15 @@ Shooladhara Vibhuti Sundara
 Haalaahala Dhara Natana Manohara
 Aashritha Rakshaka Hey Tripurari
 
+## Lyrics (Devanagari)
+
+पाहि पाहि हे महेश
+माया रहित गौरी कंठ
+शिव शिव शंकर शम्भो शंकर
+गंगा जटाधर गौरी मनोहर
+शूलधार विभूति सुंदर
+हालाहल धर नटन मनोहर
+आश्रित रक्षक हे त्रिपुरारी
 ## Meaning
 
 Protect us, O Lord Shiva, the greatest Lord and the consort of Mother Gowri (Parvathi). You hold the holy river Ganges in Thy matted locks. You are besmeared with Vibhuthi - the Holy Ash. You wield the Trident. You are the one who is devoid of Maya (Illusion). You swallowed the Haalaahala poison for the sake of Your devotees. You are the enchanting Dancer who destroyed Tripura and is the Protector of Your devotees.

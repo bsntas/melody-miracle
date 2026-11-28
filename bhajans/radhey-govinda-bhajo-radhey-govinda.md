@@ -27,6 +27,12 @@ Radha Ramana Hari Radhey Govinda [ Radhey Govinda ]
 Radha Ramana Hari Radhey Govinda
 Radhey (4) Radhey (4) Radhey (4) Radhey Govinda
 
+## Lyrics (Devanagari)
+
+राधे गोविंद भजो राधे गोविंद
+राधा रमन हरि राधे गोविंद [ राधे गोविंद ]
+राधा रमन हरि राधे गोविंद
+राधे (4) राधे (4) राधे (4) राधे गोविंद
 ## Meaning
 
 Sing in praise of Radha and her beloved Govinda incessantly. Sing of Govinda who enthralls the heart of Radha. He is but the Lord Hari, the protector of all beings. Chant the holy name of Radhey, Radhey.

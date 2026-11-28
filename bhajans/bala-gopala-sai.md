@@ -30,6 +30,14 @@ Yashoda Nandana Gopala
 Nanda Gopala Ananda Gopala
 Sai Gopala Sathya Sai Gopala
 
+## Lyrics (Devanagari)
+
+बाल गोपाल साई बाल गोपाल
+देवकी नंदन गोपाल [ बाल गोपाल ... ]
+वासुदेव नंदन गोपाल
+यशोदा नंदन गोपाल
+नंद गोपाल आनंद गोपाल
+साई गोपाल सत्य साई गोपाल
 ## Meaning
 
 Chant the names of Lord Gopala (Krishna). Gopala is the dear son of Mother Devaki and Vasudeva and fostered by Mother Yashoda and Nanda. He is the one who confers bliss. He is verily Lord Sathya Sai.

@@ -21,6 +21,17 @@ Prema Swaroopa Paramananda
 Jai Jai Jai Jai Sadguru Deva
 Karuna Sagara Sathya Sai Deva
 
+## Lyrics (Devanagari)
+
+देव देव
+दया करो साई देव
+कृपा करो साई देव
+अंतर्यामी साई नाथ
+पारथीपुरीष हे परमेष
+दीन दयाल साई नाथ
+प्रेम स्वरूप परमानंद
+जय जय जय जय सद्गुरु देव
+करुणा सागर सत्य साई देव
 ## Meaning
 
 O Lord Sai, the indweller of heart, have mercy and shower Thy grace. O Embodiment of Love and Bliss who resides at Parthi, Thou art extremely kind to the miserable, afflicted and dejected.

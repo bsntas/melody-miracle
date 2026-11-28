@@ -29,6 +29,13 @@ Siddhi Vinayaka Shiva Nandana
 Ananda Dayaka Chitha Chandana
 Buddhi Pradayaka Jaga Vandana
 
+## Lyrics (Devanagari)
+
+भजो गणनायक गजवदन
+मंगल दायक शुभ चरण [ भजो गणनायक ... ]
+सिद्धि विनायक शिव नंदन
+आनंद दायक चित्त चंदन
+बुद्धि प्रदायक जग वंदन
 ## Meaning
 
 Worship the elephant-faced Lord Ganesh, son of Lord Shiva. He confers auspiciousness, liberation, bliss and intelligence.

@@ -32,6 +32,15 @@ Allah Sai Bolo Maulah Sai Bolo
 Prema Sai Shanthi Dayi Sathya Sai Bolo
 Govinda Bolo Gopala Bolo (3)
 
+## Lyrics (Devanagari)
+
+साई नाम बोलो गोविंद नाम बोलो
+महादेव बोलो जय पांडुरंग बोलो [ साई नाम ... ]
+राम कृष्ण बोलो जय बुद्ध साई बोलो
+ज़ोहराष्ट्र महावीर येसु साई बोलो
+अल्लाह साई बोलो मौला साई बोलो
+प्रेम साई शांति दायी सत्य साई बोलो
+गोविंद बोलो गोपाल बोलो (3)
 ## Meaning
 
 Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the name of Lord Mahadeva (Shiva) and Panduranga. Chant the name of Lord Rama, Krishna and Buddha. Chant the name of Lord Zohrashtra, Mahavira, Jesus Christ and Allah. Chant the name of Lord Sathya Sai who is the embodiment of Love and Peace.

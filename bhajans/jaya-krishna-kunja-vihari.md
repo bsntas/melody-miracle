@@ -31,6 +31,14 @@ Jaya Gopi Ke Hrudaya Vihari
 Jaya Madhava Raasa Vihari
 Jaya Sai Parthi Vihari
 
+## Lyrics (Devanagari)
+
+जय कृष्ण कुंज विहारी
+जय राधा हृदय विहारी
+जय यमुना तीर विहारी
+जय गोपी के हृदय विहारी
+जय माधव रास विहारी
+जय साई पर्ती विहारी
 ## Meaning
 
 Victory to Lord Krishna, the one who moves about through thick shrubs, on the banks of Yamuna river, the one who dwells in the hearts of Radha and the Gopis and with whom He performed the celestial dance. Victory to Lord Sai who dwells in Parthi.

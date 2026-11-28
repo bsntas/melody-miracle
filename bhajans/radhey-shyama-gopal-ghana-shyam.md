@@ -30,6 +30,13 @@ Brindavana Prabhu Krishna Gopal
 Meera Ke Prabhu Nanda Gopal (Mayi)
 Hum Bhakthon Ke Sathya Sai Gopal
 
+## Lyrics (Devanagari)
+
+राधे श्याम गोपाल घन श्याम गोपाल
+घन श्याम गोपाल गिरिधारी गोपाल [ राधे श्याम ... ]
+बृन्दावन प्रभु कृष्ण गोपाल
+मीरा के प्रभु नंद गोपाल (मयी)
+हम भक्तों के सत्य साई गोपाल
 ## Meaning
 
 Praises be to Lord Gopal, beloved of Radha, Of the color of dark blue clouds, To the Lord of Brindavan, Krishna Gopal, To the Lord of Meera, son of Nanda and To our dear Sathya Sai Gopal.

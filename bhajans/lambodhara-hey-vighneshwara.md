@@ -29,6 +29,12 @@ Shambhu Kumara Siddeshwara [ Lambodhara ... ]
 Ambika Tanaya Omkareshwara
 Heramba Sai Shirdeeshwara (Partheeshwara)
 
+## Lyrics (Devanagari)
+
+लम्बोदर हे विघ्नेश्वर
+शम्भू कुमार सिद्देश्वर [ लम्बोदर ... ]
+अम्बिका तनय ओंकारेश्वर
+हेरम्ब साई शिरडीश्वर (पर्तीश्वर)
 ## Meaning
 
 Sing the glory of Lord Ganesha who removes obstacles, the son of Shambho (Shiva) and Ambika (Parvathi) and who has a big stomach. He is the Lord of Yogis, the embodiment of Om, and is also known as Heramba. He is none other than Sai, the Lord of Shirdi and Parthi.

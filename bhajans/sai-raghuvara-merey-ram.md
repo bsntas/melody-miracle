@@ -31,6 +31,14 @@ Jagadeesha Srinivasa Partheesha Hrudaya Vasa
 Sai Ram Sai Ram Sai Ram Jai Sai Ram
 Sai Ram Jai Sai Ram (2)
 
+## Lyrics (Devanagari)
+
+साई रघुवर मेरे राम
+साई गिरिधर मेरे श्याम
+साई राम साई राम साई राम जय साई राम
+जगदीश श्रीनिवास पार्थीश हृदय वास
+साई राम साई राम साई राम जय साई राम
+साई राम जय साई राम (2)
 ## Meaning
 
 Victory to You O Lord Sai, You are my Rama (Raghuvara), Krishna (Giridhara), Lord Shiva and Lord Srinivasa (Narayana). You are the Lord of Parthi and the indweller of my heart.

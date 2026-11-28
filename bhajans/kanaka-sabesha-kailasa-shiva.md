@@ -27,6 +27,13 @@ Gnana Pradayaka Samba Shiva
 Narthana Sundara Natana Manohara
 Paahi Prabho Maam Parthi Pureeshwara
 
+## Lyrics (Devanagari)
+
+कनक सबेश कैलास शिव
+गंगाधर हर गौरी मनोहर [ कनक सबेश ... ]
+ज्ञान प्रदायक साम्ब शिव
+नर्तन सुंदर नटन मनोहर
+पाहि प्रभो माम् पर्ती पुरीश्वर
 ## Meaning
 
 The Lord of Kailasa mountains, One who holds the Ganges on His Head, delight of Mother Gowri. Protect me O Lord the One who confers Wisdom, whose dance is thrilling, is the Lord of Parthi.

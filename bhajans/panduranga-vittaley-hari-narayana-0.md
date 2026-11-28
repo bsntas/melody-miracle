@@ -27,6 +27,13 @@ Jaya Narayana Jaya Narayana [ Panduranga Vittaley ... ]
 Sai Ranga Vittaley Namo Narayana
 Parthi Ranga Vittaley Sathya Narayana (2)
 
+## Lyrics (Devanagari)
+
+पांडुरंग विट्ठले हरि नारायण
+श्री रंग विट्ठले हरि नारायण
+जय नारायण जय नारायण [ पांडुरंग विट्ठले ... ]
+साई रंग विट्ठले नमो नारायण
+पर्ती रंग विट्ठले सत्य नारायण (2)
 ## Meaning
 
 I bow to Lord Panduranga Vittala, who is verily Lord Narayana, the director of the drama of life. Victory to Narayana, I bow to Thee, who is none other than our Lord Sathya Narayana of Parthi.

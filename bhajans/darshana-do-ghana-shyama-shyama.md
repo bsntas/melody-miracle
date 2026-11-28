@@ -16,6 +16,12 @@ Radhey Govinda Radhey Govinda [ Darshana Do ... ]
 Mathura Natha Deena Dayala
 Parthipuri Ghana Shyama Shyama
 
+## Lyrics (Devanagari)
+
+दर्शन दो घन श्याम श्याम
+राधे गोविंद राधे गोविंद [ दर्शन दो ... ]
+मथुरा नाथ दीन दयाल
+पर्तीपुरी घन श्याम श्याम
 ## Meaning
 
 Glory to Lord Sai who is verily the dark-complexioned Lord Krishna, the Lord of Radha. O Krishna, You are the Lord of Mathura and the most compassionate one. O Lord Sai, the resident of Parthi, please grant us Your divine vision.

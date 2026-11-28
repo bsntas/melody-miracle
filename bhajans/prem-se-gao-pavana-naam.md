@@ -28,6 +28,12 @@ Rama Rama Raghu Nandana Rama [ Prem Se ... ]
 Jaya Jaya Rama Jaya Raghu Rama
 Jaya Sai Rama Jaya Sathya Naama
 
+## Lyrics (Devanagari)
+
+प्रेम से गाओ पावन नाम
+राम राम रघु नंदन राम [ प्रेम से ... ]
+जय जय राम जय रघु राम
+जय साई राम जय सत्य नाम
 ## Meaning
 
 With love and devotion, sing the purifying and uplifting name of Lord Rama of the Raghu Dynasty. Victory to Lord Rama. Victory to Lord Sathya Sai Baba.

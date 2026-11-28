@@ -31,6 +31,14 @@ Parthipuri Mey Sai Ram
 Rama Krishna Shiva Govinda Narahari
 Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+बृन्दावन मे राधे श्याम
+अवधपुरी मे जय सिय राम
+विंध्य हिमाचल मे शिव शंकर
+पर्तीपुरी मे साई राम
+राम कृष्ण शिव गोविंद नरहरि
+नारायण साई नारायण
 ## Meaning
 
 O Lord Sai, You are Lord Krishna of Brindavan, Lord Rama of Ayodhya, Lord Shiva residing in Himalaya mountains. You reside at Parthi as Sai Rama and You are verily Lord Narayana.

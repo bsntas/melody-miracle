@@ -28,6 +28,12 @@ Prema Sudha Baraso Shanthi Sudha Baraso [ Sathya Sai ... ]
 Kali Yuga Mey Tum Yuga Avatari
 Sathya Sai Rama Hey Ghana Shyama
 
+## Lyrics (Devanagari)
+
+सत्य साई राम हे घन श्याम
+प्रेम सुधा बरसो शांति सुधा बरसो [ सत्य साई ... ]
+काली युग मे तुम युग अवतारी
+सत्य साई राम हे घन श्याम
 ## Meaning
 
 O Lord Sathya Sai, the most venerable one, shower on us Your immense love and bestow peace upon us, O Lord of this Kali age.

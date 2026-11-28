@@ -30,6 +30,14 @@ Parabrahma Roopa Parathpara
 Trivikrama Narayana
 Brahma Vishnu Maheshwara
 
+## Lyrics (Devanagari)
+
+गुरु साई महेश्वर
+करुणाकर करुणामय
+प्रशांति साई सुंदर
+परब्रह्म रूप परात्पर
+त्रिविक्रम नारायण
+ब्रह्म विष्णु महेश्वर
 ## Meaning
 
 Worship Lord Sai, the Divine Preceptor who is the embodiment of kindness and mercy, having a delightful form and who is the resident of Prashanthi Nilayam in Puttaparthi. He is the embodiment of the Supreme Lord and is verily Lord Narayana, treading the three worlds (in the Vamana avatar). He is the Creator (Brahma), Sustainer (Vishnu) and the Destroyer (Shiva) of the Universe.

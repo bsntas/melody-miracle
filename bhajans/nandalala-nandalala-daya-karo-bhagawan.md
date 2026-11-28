@@ -29,6 +29,13 @@ Daya ( Sai Krupa ) Karo Bhagawan
 Tumharey Sharan Bin Anath Hai Hum
 Daya ( Sai Krupa ) Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+नंदलाल नंदलाल दया करो भगवान
+भाव सागर से पार उतारो
+दया ( साई कृपा ) करो भगवान
+तुम्हारे शरण बिन अनाथ है हम
+दया ( साई कृपा ) करो भगवान
 ## Meaning
 
 Oh child of Nanda! Oh Lord! Have compassion on me. Help me cross this Ocean of life. Have compassion on me. Have pity on me. Without (the shelter of) your feet, we are orphans Oh Lord! Have compassion towards me. Have pity on me Oh Lord Sai!

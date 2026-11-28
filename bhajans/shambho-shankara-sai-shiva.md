@@ -26,6 +26,12 @@ Samba Sadashiva Sarvesha
 Ganga Jatadhara Shashidhara Shankara
 Nithya Lola Kailasa Vasa
 
+## Lyrics (Devanagari)
+
+शम्भो शंकर साई शिव
+साम्ब सदाशिव सर्वेश
+गंगा जटाधर शशिधर शंकर
+नित्य लोल कैलास वास
 ## Meaning
 
 We pray to Lord Shambho Shankara who is also worshipped as Samba Sadashiva. We surrender to the one who holds the mighty Ganges in His matted locks, the one who holds the crescent Moon on His head, the one whose abode is mount Kailasa.

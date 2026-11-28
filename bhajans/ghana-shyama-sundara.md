@@ -32,6 +32,16 @@ Radha Hrudaya Nivasa Harey Krishna
 Madhusudhana Muralidhara
 Partheeshwara Sathya Sayeeshwara
 
+## Lyrics (Devanagari)
+
+घन श्याम सुंदर
+बंसीधर प्रभु कृष्ण कन्हैया
+तुम ही मेरे माँ बाप भैया [ घन श्याम ... ]
+देवकी तनय हे नंदलाल
+दीन बांधव द्वारका नाथ
+राधा हृदय निवास हरे कृष्ण
+मधुसूदन मुरलीधर
+पर्तीश्वर सत्य साईश्वर
 ## Meaning
 
 O beautiful Lord Krishna holding the flute and of blue color, You only are my mother, father and brother. O son of Devaki and the foster son of Nanda, O relative of the downtrodden and orphans and the Lord of Dwaraka, O Lord Krishna who dwells in the heart of Radha, O slayer of the demon Madhu, You are none other than Sathya Sayeeshwara, the Lord of Parthi.

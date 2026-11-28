@@ -26,6 +26,12 @@ Brindavana Sanchari (Amba)
 Characharamayi Sarva Shubhakari
 Yuga Yuga Avatari (Amba)
 
+## Lyrics (Devanagari)
+
+सत्य मनोहारी साई माहेश्वरी
+बृन्दावन संचारी (अम्बा)
+चराचरमायी सर्व शुभकारी
+युग युग अवतारी (अम्बा)
 ## Meaning
 
 Glory to Mother Sai who is ever enchanting and the embodiment of Truth and Wisdom, the one who is eternal and confers Her grace and auspiciousness upon one and all. She is the one who is present across all times and ages.

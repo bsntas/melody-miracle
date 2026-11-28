@@ -27,6 +27,12 @@ Dharani Pala Shiromani Rama [ Dasharatha Nandana ... ]
 Deena Dayala Ravikula Rama
 Daasharathey Sri Raghu Rama (2)
 
+## Lyrics (Devanagari)
+
+दशरथ नंदन दयाभी राम
+धरणी पाल शिरोमणि राम [ दशरथ नंदन ... ]
+दीन दयाल रविकुल राम
+दाशरथे श्री रघु राम (2)
 ## Meaning
 
 Glory be to the Son of Dasharatha, the compassionate Lord Rama, the supreme ruler and sustainer of the earth who is compassionate to weak and meek, the star of Surya clan, the prince of Dasharatha, Oh Raghu Rama.

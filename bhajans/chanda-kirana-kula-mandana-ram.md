@@ -32,6 +32,16 @@ Rama Rama Jaya Sita Ram
 Rama Rama Jaya Raja Ram
 Rama Rama Jaya Sai Ram
 
+## Lyrics (Devanagari)
+
+चंद किरान कुल मंडन राम
+श्रीमद दशरथ नंदन राम
+कौसल्या सुख वर्धन राम
+विश्वामित्र प्रिय धन राम
+राम राम जय राज राम
+राम राम जय सीता राम
+राम राम जय राज राम
+राम राम जय साई राम
 ## Meaning
 
 O beloved Prince of King Dasharatha, Lord Rama, You are the crown jewel of the Solar Dynasty, radiating bliss and happiness. You are the cause of Mother Kausalya's happiness and Sage Vishwamitra's beloved treasure. Victory to You, O King Rama, consort of Mother Sita.

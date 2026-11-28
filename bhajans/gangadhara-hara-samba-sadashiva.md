@@ -30,6 +30,14 @@ Prakat Huvey The Tum Shirdi Mey
 Prakat Huvey Ho Ab Parthi Mey
 Vibhuti Sundara Sai Ram [ Aao Aao ... ]
 
+## Lyrics (Devanagari)
+
+गंगाधर हर साम्ब सदाशिव
+साई नाम सुख दायी नाम
+आओ आओ हे भगवान
+प्रकट हुवे थे तुम शिरडी मे
+प्रकट हुवे हो अब पर्ती मे
+विभूति सुंदर साई राम [ आओ आओ ... ]
 ## Meaning
 
 Welcome O Lord Sai, whose Holy name bestows happiness on all. You are the Eternal Lord Shiva who holds the river Ganges on His matted locks. O Lord, You appeared in Shirdi and now You have appeared in Parthi. O divinely beautiful Lord Sai, please come and grant us the bliss of Your presence.

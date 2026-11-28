@@ -30,6 +30,13 @@ Neeraja Lochana Sai Narayana
 Bandha Vimochana Bhaktha Parayana
 Prana Sakha Merey Prabhu Sai Rama [ Saketa Ranjana ... ]
 
+## Lyrics (Devanagari)
+
+अयोध्या शिरोमणि दशरथ राम
+साकेत रंजन कैवल्य धाम [ अयोध्या शिरोमणि ... ]
+नीरज लोचन साई नारायण
+बंध विमोचन भक्त परायण
+प्राण सखा मेरे प्रभु साई राम [ साकेत रंजन ... ]
 ## Meaning
 
 Sing the glory of the lotus-eyed Lord Rama, the son of Dasharatha and the crown jewel of Ayodhya. O Lord Sai, You are verily Lord Rama. Free us from the bondage of life and death as You are our dearest companion and our ultimate abode.

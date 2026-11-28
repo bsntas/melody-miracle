@@ -30,6 +30,14 @@ Parama Niranjana Prashanthi Rama
 Sri Raghu Rama Sai Rama
 Rama Rama Ram (Sai)
 
+## Lyrics (Devanagari)
+
+युग अवतार साई राम
+राम राम राम (साई)
+राम राम राम सीता पते श्री राम (2) [ युग अवतार ... ]
+परम निरंजन प्रशांति राम
+श्री रघु राम साई राम
+राम राम राम (साई)
 ## Meaning
 
 O Lord Sai, You are the incarnation of this Kali age. You are verily Lord Rama, the consort of Sita. O Lord of Prashanthi, You are eternally pure. Glory to Lord Rama of the Raghu dynasty who is none other than Lord Sai.

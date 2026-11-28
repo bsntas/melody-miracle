@@ -31,6 +31,13 @@ Adi Shakthi Shiva Sai Ma Parashakthi Shiva Sai Ma
 Jai Jai Ma Jaya Sai Ma
 Parthi Pureeshwari Sai Ma
 
+## Lyrics (Devanagari)
+
+जय जय माँ जय जय माँ जय जगदीश्वरी साई माँ
+विश्वधारिणी साई माँ विश्व कारिणी साई माँ [ जय जय माँ ... ]
+आदि शक्ति शिव साई माँ पराशक्ति शिव साई माँ
+जय जय माँ जय साई माँ
+पर्ती पुरीश्वरी साई माँ
 ## Meaning
 
 Sing the glory of the Divine Mother, the Supreme Goddess who embodies creation, sustenance, and destruction of the Universe. She is the primordial energy, the source of divine power. Victory to the Divine Mother, who is none other than Mother Sai of Parthi.

@@ -25,6 +25,9 @@ Notes:S G2 M1 P D2 N2 SS N1 D2 P M1 G2 R2 G2 SIn the Key of C:C E F G A B C C B�
 
 Jaya Hanuman Jaya Hanuman (7)
 
+## Lyrics (Devanagari)
+
+जय हनुमान जय हनुमान (7)
 ## Meaning
 
 Victory to Lord Hanuman.

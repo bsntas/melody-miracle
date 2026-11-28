@@ -28,6 +28,12 @@ Megha Shyama Gopala Mana Mohana Sundara Sri Ranga [ Radhey ... ]
 Pandari Natha Gopala Panduranga Sri Ranga
 Parthi Pureesha Gopala Sai Ranga Sri Ranga
 
+## Lyrics (Devanagari)
+
+राधे श्याम गोपाल राधिका जीवन श्री रंग
+मेघ श्याम गोपाल मन मोहन सुंदर श्री रंग [ राधे ... ]
+पंढरी नाथ गोपाल पांडुरंग श्री रंग
+पर्ती पुरीश गोपाल साई रंग श्री रंग
 ## Meaning
 
 Pray to Lord Krishna (Ranga) , the beautiful cowherd boy with dark blue complexion like a cloud, who enchants our minds and who is the beloved of Radha. Pray to the Lord of Pandharpur, Panduranga (Vittala) who resides in Puttaparthi as Sai.

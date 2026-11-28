@@ -27,6 +27,13 @@ Bhujagendra Sai Vata Patra Sai
 Vata Patra Sai Sri Ranga Sai
 Sri Ranga Sai Namata Namami
 
+## Lyrics (Devanagari)
+
+साई श्री साई सत् चित्त साई
+सत् चित्त साई भुजगेन्द्र साई
+भुजगेन्द्र साई वट पत्र साई
+वट पत्र साई श्री रंग साई
+श्री रंग साई नमत नमामि
 ## Meaning
 
 This song praises the attributes of Lord Sri Ranganatha (Lord Vishnu) who is reclining on the Celestial Snake Adi Sesha, who is none other than Lord Krishna resting on Ficus leaf. (The child Krishna floating on ficus leaf in Hinduism is a symbolic representation of the first form of life on earth).

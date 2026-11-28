@@ -14,6 +14,10 @@
 Narayana Hari Narayana Bhajo Narayana Namo Narayana (2)
 Om Om Om Om Om Om Om Om Namo Narayana (Hari)
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण भजो नारायण नमो नारायण (2)
+ॐ ॐ ॐ ॐ ॐ ॐ ॐ ॐ नमो नारायण (हरि)
 ## Meaning
 
 Let us chant and worship Lord Narayana and Hari, The Primal Force.

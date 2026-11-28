@@ -29,6 +29,13 @@ Buddhi Pradayaka Paahi Gajananam
 Asura Nikhandana Paahi Gajananam
 Paahi Gajananam Paahi Gajananam [ Vighna Vinashaka ... ]
 
+## Lyrics (Devanagari)
+
+शरणम शरणम पाहि गजाननं
+विघ्न विनाशक गणनाथम्
+बुद्धि प्रदायक पाहि गजाननं
+असुर निखंडन पाहि गजाननं
+पाहि गजाननं पाहि गजाननं [ विघ्न विनाशक ... ]
 ## Meaning
 
 Surrender to Lord Gajanana, who removes and destroys all obstacles in our path to salvation, the one who bestows wisdom, the one who destroys all the demonic qualities within us.

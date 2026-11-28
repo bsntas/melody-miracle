@@ -27,6 +27,11 @@ Jai Santoshi Ma Jai Jai Sai Ma (3)
 Mangala Karini Ma Sai Sankata Harini Ma
 Triloka Palini Ma Sai Trishoola Dharini Ma
 
+## Lyrics (Devanagari)
+
+जय संतोषी माँ जय जय साई माँ (3)
+मंगल कारिणी माँ साई संकट हरिणी माँ
+त्रिलोक पालिनी माँ साई त्रिशूल धारिणी माँ
 ## Meaning
 
 Glory be to Mother Santoshi, who removes misfortune of Her devotees and promotes their welfare. She holds the mighty Trident in Her hand and sustains the three worlds.

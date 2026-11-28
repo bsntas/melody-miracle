@@ -30,6 +30,14 @@ Ayodhya Vasi Sri Raghu Rama
 Dasharatha Nandana Janaki Rama
 Parthi (Shirdi) Pureeshwara Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+नारायण हरि नाम भजो रे (3)
+कृष्ण जनार्धन जय पांडुरंग
+राधा रमन हरि नारायण
+अयोध्या वासी श्री रघु राम
+दशरथ नंदन जानकी राम
+पर्ती (शिरडी) पुरीश्वर श्री साई राम
 ## Meaning
 
 Chant the name of Lord Narayana. Sing the glory of Lord Krishna, the protector, also hailed as the loving deity Panduranga. Honor Radha's great God, Hari Narayana. Acknowledge Sri Rama, the prince of Ayodhya from the Raghu clan. He is son of the great King Dasharatha, and the beloved of Mother Sita. Pray to Lord Sai, the Lord of Shirdi and Parthi who is none other than Lord Rama.

@@ -32,6 +32,14 @@ Vittala Hari Vittala Pandhari Natha Vittala
 Vittala Vittala Vittala Panduranga Vittala
 Vittala Vittala Vittala Pandhari Natha Vittala
 
+## Lyrics (Devanagari)
+
+जय श्री राधे जय नंद नंदन
+जय श्री राधे जय यदु नंदन
+विट्टल हरि विट्टल पांडुरंग विट्टल
+विट्टल हरि विट्टल पंढरी नाथ विट्टल
+विट्टल विट्टल विट्टल पांडुरंग विट्टल
+विट्टल विट्टल विट्टल पंढरी नाथ विट्टल
 ## Meaning
 
 Victory to Lord Krishna, the Lord of Radha and the son of Nanda of the Yadu clan. Victory to the Lord Panduranga (Vittala) of Pandharpur.

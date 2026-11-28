@@ -32,6 +32,15 @@ Tum Shakthimayi Sai Dev
 Tum Premamayi Sai Dev
 Tum Krupamayi Sai Dev [ Sri Guru... ]
 
+## Lyrics (Devanagari)
+
+करुणा करो साई देव
+कल्याण करो साई देव
+श्री गुरु जय गुरु सत्य साई देव [ करुणा करो ... ]
+तुम मातृमयी साई देव
+तुम शक्तिमयी साई देव
+तुम प्रेममयी साई देव
+तुम कृपामयी साई देव [ श्री गुरु... ]
 ## Meaning
 
 Victory be to You O Lord Sathya Sai. Show mercy and let Your benedictions be upon us. You are verily our Mother and the embodiment of Energy, Love and Compassion.

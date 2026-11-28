@@ -28,6 +28,12 @@ Mathura Natha Madana Gopala
 Nanda Mukunda Shyama ( Sai ) Gopala
 Krishna Harey Jaya Krishna Harey Jaya Hari Govinda Krishna Harey (2)
 
+## Lyrics (Devanagari)
+
+हे कृष्ण माधव गोविंद गोपाल
+मथुरा नाथ मदन गोपाल
+नंद मुकुंद श्याम ( साई ) गोपाल
+कृष्ण हरे जय कृष्ण हरे जय हरि गोविंद कृष्ण हरे (2)
 ## Meaning
 
 Chant the various names of Gopala, Govinda, Krishna, Madhava, the One who gives delight and the one who is the Lord of Mathura. Glory be to Him.

@@ -30,6 +30,14 @@ Prema Mandira Sai Naama Keerthana
 Paramananda Brahmananda
 Sharana Sharana Sai Naama (2)
 
+## Lyrics (Devanagari)
+
+भजन सागर सत्य साई नाम
+शरण शरण साई नाम
+अखिल निवास साई नाम मधुर
+प्रेम मंदिर साई नाम कीर्तन
+परमानंद ब्रह्मानंद
+शरण शरण साई नाम (2)
 ## Meaning
 
 The name of Lord Sathya Sai itself gives rise to an entire ocean of Bhajans. In the refuge of that Name, we surrender ourselves completely. O Lord Sai, Your name dwells in everything in this universe, bringing sweetness to all. In the temple of love, the music of Your name resounds, evoking supreme joy, bliss, and happiness. We surrender to the one with the Holy Name, Lord Sai.

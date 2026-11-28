@@ -27,6 +27,12 @@ Samba Sadashiva Sai Shiva [ Shankara ... ]
 Chandramouli Sadashiva
 Sadguru Sathya Sai Shiva
 
+## Lyrics (Devanagari)
+
+शंकर शंकर साम्ब शिव
+साम्ब सदाशिव साई शिव [ शंकर ... ]
+चंद्रमौलि सदाशिव
+सद्गुरु सत्य साई शिव
 ## Meaning
 
 Salutations to You Oh Lord Shankara (also known as Samba Shiva) who is worshipped as Sadashiva and Chandramouli we offer our salutations to you Oh Lord and universal Preceptor Sathya Sai Shiva.

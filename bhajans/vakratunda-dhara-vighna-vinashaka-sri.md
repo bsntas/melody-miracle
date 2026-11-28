@@ -29,6 +29,12 @@ Siddhi Vinayaka Sumukha Gajanana Sri Ganesha Sri Ganesha
 Linga Supoojita Lambodara Prabhu Sri Ganesha Sri Ganesha
 Bhavani Nandana Bhaagawatha Priya Sri Ganesha Sri Ganesha
 
+## Lyrics (Devanagari)
+
+वक्रतुण्ड धर विघ्न विनाशक श्री गणेश श्री गणेश
+सिद्धि विनायक सुमुख गजानन श्री गणेश श्री गणेश
+लिंग सुपूजित लम्बोदर प्रभु श्री गणेश श्री गणेश
+भवानी नंदन भागवतः प्रिय श्री गणेश श्री गणेश
 ## Meaning
 
 Salutations to Lord Ganesha, who bears a curved tusk, and is the remover of all obstacles. He grants intellect and humility. His smile enchants all devotees. He worships the Shiva Linga (representation of the universal divinity). His large stomach symbolizes the repository of all knowledge. He is the dear son of Mother Parvathi. He wrote the holy scriptures, as dictated by sage Vyaasa, using one of His own tusks as a pencil.

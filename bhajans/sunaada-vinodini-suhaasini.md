@@ -26,6 +26,11 @@ Sunaada Vinodini Suhaasini
 Anatha Rakshaki Sri Bhuvaneshwari
 Abhaya Pradayini Ananda Roopini
 
+## Lyrics (Devanagari)
+
+सुनाद विनोदिनी सुहासिनी
+अनाथ रक्षकी श्री भुवनेश्वरी
+अभय प्रदायिनी आनंद रूपिणी
 ## Meaning
 
 The Divine Mother revels in sacred music, is bliss personified, protector of helpless and needy and the one who bestows solace to all.

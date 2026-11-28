@@ -30,6 +30,14 @@ Parthi Vasa Sai Deva Sharanam Sharanam Deva (Hey)
 Eshwar Hi Tum Allah Ho Tum Mahavir Nanak Tum Ho
 Sab Hi Tum Ho Deva Merey Sai Baba [ O Merey ] | Parthi Vasa |
 
+## Lyrics (Devanagari)
+
+साई देव सत्य स्वरूप तुम हो मेरे बाबा
+ओ मेरे साई बाबा
+सब धर्मों के दाता
+पर्ती वास साई देव शरणम शरणम देव (हे)
+ईश्वर ही तुम अल्लाह हो तुम महावीर नानक तुम हो
+सब ही तुम हो देव मेरे साई बाबा [ ओ मेरे ] | पर्ती वास |
 ## Meaning
 
 You are my Baba, O God, the embodiment of Truth. You are the Origin of all religions. I surrender to You, Sai Deva, the Lord of Parthi. You are Eshwar, Allah, Nanak and Mahavir. You are in all, All are in You, my dear Sai Baba.

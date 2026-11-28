@@ -26,6 +26,12 @@ Daya Karo Merey Atma Rama
 Sai Ram Hey Ghana Shyama
 Jagadodhara Sri Sai Rama [ Daya Karo ... ]
 
+## Lyrics (Devanagari)
+
+साई तेरे चरणों मे कोटि प्रणाम
+दया करो मेरे आत्मा राम
+साई राम हे घन श्याम
+जगदोद्धार श्री साई राम [ दया करो ... ]
 ## Meaning
 
 O Lord Sai, I offer million salutations at Thy Lotus feet. Please show mercy O my Lord Rama, the indweller of hearts. O Lord Sai, You are verily Lord Krishna and the redeemer of the world.

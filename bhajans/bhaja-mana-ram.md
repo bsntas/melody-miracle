@@ -30,6 +30,14 @@ Bhaja Mana Yadava Bhaja Mana Ram [ Panduranga Sri ... ]
 Bhaja Mana Mukunda Bhaja Mana Govinda
 Bhaja Mana Ananda Bhaja Mana Ram [ Panduranga Sri ... ]
 
+## Lyrics (Devanagari)
+
+भज मन राम भज मन राम
+पांडुरंग श्री रंग भज मन राम
+भज मन माधव भज मन केशव
+भज मन यादव भज मन राम [ पांडुरंग श्री ... ]
+भज मन मुकुंद भज मन गोविंद
+भज मन आनंद भज मन राम [ पांडुरंग श्री ... ]
 ## Meaning
 
 Worship and chant the Holy names Ram, Panduranga, Madhava, Keshava, Mukunda, Govinda.

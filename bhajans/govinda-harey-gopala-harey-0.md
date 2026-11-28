@@ -29,6 +29,14 @@ Gopala Gopala [ Govardhana ]
 Gopi Manohara Gopala
 Govinda Harey Gopala Harey (3)
 
+## Lyrics (Devanagari)
+
+गोविंद हरे गोपाल हरे
+गोविंद गोविंद गोपाल [ गोविंद ... ]
+गोवर्धनधारी गोपाल
+गोपाल गोपाल [ गोवर्धन ]
+गोपी मनोहर गोपाल
+गोविंद हरे गोपाल हरे (3)
 ## Meaning
 
 Chant the divine names of Govinda, Gopala, who lifted Govardhana mountain on his finger tips to save Gopis and Gopas of Gokula. He is the captivating Lord of them.

@@ -29,6 +29,12 @@ Harey Krishna Janardhana [ Hey Rama ... ]
 Nithyananda Brahmananda
 Krishna Madhusudhana [ Harey Krishna ... ]
 
+## Lyrics (Devanagari)
+
+हे राम नारायण
+हरे कृष्ण जनार्धन [ हे राम ... ]
+नित्यानंद ब्रह्मानंद
+कृष्ण मधुसूदन [ हरे कृष्ण ... ]
 ## Meaning
 
 Glory to Lord Rama and Krishna who are the incarnations of Lord Narayana. Lord Krishna is the motivator, personification of Supreme Bliss and the one who vanquished demon Madhu.

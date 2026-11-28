@@ -30,6 +30,13 @@ Mata Maheshwari Durga Bhavani
 Adi Parashakthi Sai Narayani
 Jagadodharini Bhava Bhaya Harini
 
+## Lyrics (Devanagari)
+
+सर्व मंगल साई जननी
+पर्ती निवासिनी परम शिवानी [ सर्व मंगल ... ]
+माता माहेश्वरी दुर्गा भवानी
+आदि पराशक्ति साई नारायणी
+जगदोद्धारिणी भाव भय हरिणी
 ## Meaning
 
 Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily Mother Parvathi, the consort of Lord Shiva. She is worshipped by names like Shivani, Durga, Maheshwari, and Parashakthi. She bestows liberation and destroys the fear of birth and death.

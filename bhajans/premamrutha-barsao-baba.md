@@ -31,6 +31,15 @@ Rom Rom Mey Basneywaale Ram
 Janana Marana Se Paar Utharo
 Daya Karo Bhagawan [ Krupa Karo ... ]
 
+## Lyrics (Devanagari)
+
+प्रेमामृत बरसाओ बाबा
+दया करो भगवान
+कृपा करो भगवान
+तुम्हारी दया बिन कैस जीवन
+रोम रोम मे बसनेवाले राम
+जनन मरण से पार उतारो
+दया करो भगवान [ कृपा करो ... ]
 ## Meaning
 
 Shower Your nectarine Love, Baba, have compassion on me. Shower Your Grace; this life is meaningless without Your compassion. You are the indweller, life force of my every nerve. Oh Compassionate One, please liberate me from this cycle of life and death.

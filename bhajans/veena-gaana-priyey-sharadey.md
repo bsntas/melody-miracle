@@ -28,6 +28,14 @@ Bhavalankruta Gaana Viloley
 Mukthi Pradayini Hey Jagat Janani
 Parthi Pureeshwari Hey Bhavani
 
+## Lyrics (Devanagari)
+
+वीणा गान प्रिये शारदे
+वेदकाल निलये सरस्वती [ वीणा गान प्रिये ... ]
+विद्या साहितय विमले कमली
+भवालंकृत गान विलोलेय
+मुक्ति प्रदायिनी हे जगत जननी
+पर्ती पुरीश्वरी हे भवानी
 ## Meaning
 
 Salutations to Goddess Sharada (Saraswathi), who is fond of the music of Veena, in whom all the knowledge and arts of the Vedas are enshrined, the Mother of the world who gives liberation, who is verily Mother Sai Bhavani of Parthi.

@@ -29,6 +29,12 @@ Namostuthey Namostuthey [ Namostuthey ... ]
 Hey Shiva Nandana Bala Gajanana
 Bala (Sai) Gajanana Namostuthey [ Namostuthey Namostuthey ... ]
 
+## Lyrics (Devanagari)
+
+नमोस्तुते गणपति गणराय
+नमोस्तुते नमोस्तुते [ नमोस्तुते ... ]
+हे शिव नंदन बाल गजानन
+बाल (साई) गजानन नमोस्तुते [ नमोस्तुते नमोस्तुते ... ]
 ## Meaning
 
 I bow down to You, Lord Ganapathi (Ganesha), the Lord of the Ganaas. Salutations to the son of Lord Shiva and the one who has the mouse as His vehicle. I repeatedly bow down to You, O Lord Sai, You are verily the elephant-faced Lord Ganesha.

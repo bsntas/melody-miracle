@@ -30,6 +30,14 @@ Allah Eshwara Terey Naam
 Sab Ko Sanmati Do Bhagawan
 Allah Eshwar Terey Naam Shirdi Sai Parthi Ram [ Jag Ke ... ]
 
+## Lyrics (Devanagari)
+
+युग युग के अवतार तुम ही हो
+मेरे राम मेरे श्याम शिरडी साई पर्ती राम
+जग के पालनहार तुम ही हो
+अल्लाह ईश्वर तेरे नाम
+सब को सन्मति दो भगवान
+अल्लाह ईश्वर तेरे नाम शिरडी साई पर्ती राम [ जग के ... ]
 ## Meaning
 
 O Lord Sai of Shirdi and Parthi, You have incarnated from age to age, You are my Lord Rama and my Lord Krishna. You are the protector of this Universe. You are hailed by many names such as Allah and Eshwar (Shiva). O Lord Sai Rama of Shirdi and Parthi, bless us all with wisdom.

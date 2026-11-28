@@ -26,6 +26,11 @@ Govinda Gopala Radha Ramana
 Govinda Govinda Gopala Radha Ramana
 Govinda Govinda Gopala Radha Ramana
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल राधा रमन
+गोविंद गोविंद गोपाल राधा रमन
+गोविंद गोविंद गोपाल राधा रमन
 ## Meaning
 
 Chant the name Govinda Gopala the beloved of Radha.

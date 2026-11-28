@@ -31,6 +31,14 @@ Bhasma Vibhushitha Sambha Shiva
 Om Hari Om Hari Om Hari Om
 Tandava Priyakara Sai Shiva [ Bhola Maheshwara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव शम्भो कैलास पते
+भोला महेश्वर साई शिव [ शिव शिव ... ]
+अलख निरंजन नटराज
+भस्म विभूषित संभ शिव
+ॐ हरि ॐ हरि ॐ हरि ॐ
+तांडव प्रियकर साई शिव [ भोला महेश्वर ... ]
 ## Meaning
 
 Glory to Thee, O Lord Shiva, the auspicious one who resides on Mount Kailasa. You are the Greatest God, the protector of the innocent. You are beyond attributes, one who is free of all blemishes. You are adorned with sacred ash and the one who loves the Tandava dance. You are none other than Lord Sai.

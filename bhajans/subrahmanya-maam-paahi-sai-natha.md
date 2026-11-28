@@ -28,6 +28,14 @@ Shiva Shiva Shiva Shiva Subrahmanyam Hara Hara Hara Hara Subrahmanyam
 Shiva Shiva Bala Subrahmanyam Hara Hara Bala Subrahmanyam
 Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
 
+## Lyrics (Devanagari)
+
+सुब्रह्मण्य माम् पाहि साई नाथ माम् पाहि
+शम्भू कुमार माम् पाहि शरवण भाव गुह माम् पाहि
+षण्मुख नाथ माम् पाहि साई नाथ माम् पाहि
+शिव शिव शिव शिव सुब्रह्मण्यम हर हर हर हर सुब्रह्मण्यम
+शिव शिव बाल सुब्रह्मण्यम हर हर बाल सुब्रह्मण्यम
+शिव शिव हर हर सुब्रह्मण्यम हर हर शिव शिव सुब्रह्मण्यम
 ## Meaning
 
 We take refuge in Lord Subrahmanya, son of Lord Shambhu (Lord Shiva) Praise Him as Sharavana.

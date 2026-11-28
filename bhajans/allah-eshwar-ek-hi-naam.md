@@ -31,6 +31,14 @@ Nanak Bolo Yeshu Bolo Bolo Sai Ram
 Gautama Buddha Mahavir Bolo Bolo Sai Ram
 Bolo Sai Ram Bolo Bolo Sai Ram
 
+## Lyrics (Devanagari)
+
+अल्लाह ईश्वर एक ही नाम
+भजरे मनुवा मोहम्मद (बाबा) नाम [ अल्लाह ईश्वर ... ]
+अल्लाह बोलो ईश्वर बोलो बोलो साई राम
+नानक बोलो येशु बोलो बोलो साई राम
+गौतम बुद्ध महावीर बोलो बोलो साई राम
+बोलो साई राम बोलो बोलो साई राम
 ## Meaning
 
 O mind, chant the names of Allah, Eshwar, Guru Nanak, Buddha, Jesus, Mahavira, and Sai. All are one and all are our saviors.

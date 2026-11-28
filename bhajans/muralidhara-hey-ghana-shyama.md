@@ -31,6 +31,14 @@ Meera Ke Giridhari
 Surdas Ke Krishna Murari
 Ghana Shyama Megha Shyama Sai Shyama [ Giridhari ... ]
 
+## Lyrics (Devanagari)
+
+मुरलीधर हे घन श्याम
+पर्तीश्वर साई श्याम
+गिरिधारी पर्ती विहारी
+मीरा के गिरिधारी
+सूरदास के कृष्ण मुरारी
+घन श्याम मेघ श्याम साई श्याम [ गिरिधारी ... ]
 ## Meaning
 
 Salutations to You Lord Sai, resident of Parthi. You are none other than Lord Krishna, the Lord of Meera and Surdas. You held the Govardhan Mountain to save the cowherds. Your complexion is that of dark clouds.

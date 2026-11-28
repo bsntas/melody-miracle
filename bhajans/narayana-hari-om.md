@@ -26,6 +26,12 @@ Sri Jagannatha Jyothi Swaroopa [ Narayana Hari ... ]
 Dharani Dhara Hey Damodara
 Vande Sri Ananda Nanda Kumara
 
+## Lyrics (Devanagari)
+
+नारायण हरि ॐ
+श्री जगन्नाथ ज्योति स्वरूप [ नारायण हरि ... ]
+धरणी धर हे दामोदर
+वन्दे श्री आनंद नंद कुमार
 ## Meaning
 
 O Lord Narayana, You are the ultimate destination for all beings. O Lord Vishnu, You are the Lord of the Universe. You are the divine light who holds the earth. I bow down to You, O Lord of Bliss. You are Lord Krishna, the son of Nanda.

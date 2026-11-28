@@ -30,6 +30,12 @@ Sri Hari Madhava Govinda Bol [ Radhey Krishna ... ]
 Nanda Ananda Shyama Govinda
 Pandari Natha Panduranga Bhajorey
 
+## Lyrics (Devanagari)
+
+राधे कृष्ण गोविंद बोल मनुवा
+श्री हरि माधव गोविंद बोल [ राधे कृष्ण ... ]
+नंद आनंद श्याम गोविंद
+पंढरी नाथ पांडुरंग भजो रे
 ## Meaning
 
 O Mind, chant the names of Krishna, the blissful, dark-hued son of Nanda. Chant the names of Govinda, Madhava and Hari, the Lord of Lakshmi and the name of Panduranga, the Lord of Pandharpur.

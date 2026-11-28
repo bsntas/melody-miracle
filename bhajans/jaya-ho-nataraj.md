@@ -30,6 +30,13 @@ Phaala Lochana Paahi Murari
 Haalaahala Dhara Hey Tripurari
 Jaya Ho Nataraj
 
+## Lyrics (Devanagari)
+
+जय हो नटराज (2)
+गंगाधर शम्भो हे नटराज
+फाल लोचन पाहि मुरारी
+हालाहल धर हे त्रिपुरारी
+जय हो नटराज
 ## Meaning
 
 Victory to the Lord of dance, Lord Shiva, who holds Mother Ganges in His matted locks, the one who has the third eye of wisdom. Protect me, O Lord, the one who destroyed the three cities created by the demons and the one who holds the poison in His throat.

@@ -29,6 +29,13 @@ Jagat Janani Shubha Karini
 Sai Jaganmata
 Sathya Sai Jaganmata
 
+## Lyrics (Devanagari)
+
+अम्बा मंद हास वदनी मनोहारी साई जगत जननी
+माता माता माता जगत जननी [ अम्बा मंद ... ]
+जगत जननी शुभ कारिणी
+साई जगन्माता
+सत्य साई जगन्माता
 ## Meaning
 
 Worship the auspicious Mother of the Universe, Mother Sai who has an enchanting face with a charming smile.

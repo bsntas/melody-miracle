@@ -28,6 +28,14 @@ Karunya Ranga Karunanta Ranga
 Kalyana Ranga Kamaneeya Ranga
 Sri Ranga Ranga Sri Sai Ranga
 
+## Lyrics (Devanagari)
+
+हे रंग पांडुरंग
+राकुमायी रंग विठोबा रंग [ हे रंग ... ]
+कावेरी रंग कस्तूरी रंग
+कारुण्य रंग करुणांत रंग
+कल्याण रंग कमनीय रंग
+श्री रंग रंग श्री साई रंग
 ## Meaning
 
 Sing the glory of Lord Ranga of Pandharpur, consort of Mother Rakumayi, who stands on a brick, the one with utmost compassion and benevolence to all. Lord Ranga is very charming, dwells by the river Kaveri.

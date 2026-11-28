@@ -30,6 +30,13 @@ Venu Vilolana Gopika Ranjana Yashoda Nandana
 Ananda Chandana
 Yashoda Nandana
 
+## Lyrics (Devanagari)
+
+श्री रंगन कृष्णन देवकी नंदन
+कमल नयन श्यामल वदन आनंद चंदन [ श्री रंगन ... ]
+वेणु विलोलन गोपिका रंजन यशोदा नंदन
+आनंद चंदन
+यशोदा नंदन
 ## Meaning
 
 Glory to Thee O Lord Ranganatha, Krishna, the son of Devaki. With Your lotus eyes, body of dark complexion, with the flute in Your hand, You are happiness personified, O son of Yashoda.

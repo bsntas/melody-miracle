@@ -29,6 +29,12 @@ Narayana Hari (Sai) Narayana [ Hari Om ... ]
 Triloka Palana Narayana
 Parthi Nivasa Narayana
 
+## Lyrics (Devanagari)
+
+हरि ॐ आनंद नारायण
+नारायण हरि (साई) नारायण [ हरि ॐ ... ]
+त्रिलोक पालन नारायण
+पर्ती निवास नारायण
 ## Meaning
 
 Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and the source of the Primordial sound 'Om'. He is none other than Lord Sai who dwells in Parthi.

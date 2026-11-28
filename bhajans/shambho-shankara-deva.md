@@ -29,6 +29,12 @@ Bholey (Sai) Baba Mahadeva
 Paahi Prabho Sharanam Deva (2) [ Bholey Baba ... ]
 Hara Hara Gangey Mahadeva (3)
 
+## Lyrics (Devanagari)
+
+शम्भो शंकर देव
+भोले (साई) बाबा महादेव
+पाहि प्रभो शरणम देव (2) [ भोले बाबा ... ]
+हर हर गंगे महादेव (3)
 ## Meaning
 
 Glory to Lord Shiva who bears the Holy river Ganga and who is the Lord of the Lords, Mahadeva. We offer our salutations and surrender to You, O Lord Sai Baba. You are verily the embodiment of Lord Shiva.

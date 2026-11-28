@@ -28,6 +28,13 @@ Hari Narayana Hari Narayana Hari Narayana Vittala
 Bhaja Narayana Bhaja Narayana Bhaja Narayana Vittala
 Narayana Hari Narayana Hari Narayana Hari Vittala [ Hari Narayana ... ]
 
+## Lyrics (Devanagari)
+
+पांडुरंग पांडुरंग पांडुरंग विट्टल
+पंढरी नाथ पंढरी नाथ पंढरी नाथ विट्टल [ पांडुरंग ... ]
+हरि नारायण हरि नारायण हरि नारायण विट्टल
+भज नारायण भज नारायण भज नारायण विट्टल
+नारायण हरि नारायण हरि नारायण हरि विट्टल [ हरि नारायण ... ]
 ## Meaning
 
 Sing the glory of Panduranga Vittala of Pandharpur. The Lord of Pandharpur is none other than Lord Narayana. Sing His glory, for your liberation.

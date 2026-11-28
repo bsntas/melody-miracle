@@ -28,6 +28,12 @@ Jaya Maruti Jaya Maruti Jaya Vayu Putra
 Jaya Maruti Jaya Maruti Jaya Mangala Daata
 Jaya Maruti Jaya Maruti Jaya Mahanubhava
 
+## Lyrics (Devanagari)
+
+जय मारुती जय मारुती जय राम दूत
+जय मारुती जय मारुती जय वायु पुत्र
+जय मारुती जय मारुती जय मंगल दाता
+जय मारुती जय मारुती जय महानुभाव
 ## Meaning
 
 Victory to Maruti to the messenger of Rama, son of Wind God, Supreme Being and the One who confers Auspiciousness.

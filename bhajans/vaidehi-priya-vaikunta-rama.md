@@ -29,6 +29,13 @@ Raghu Vara Janani Janaki Rama
 Lakshmana Sevitha Lavanya Rama
 Dasharatha Nandana Rama [ Raghu Vara ... ]
 
+## Lyrics (Devanagari)
+
+वैदेही प्रिय वैकुंठ राम
+अहल्योद्धारक राम
+रघु वर जननी जानकी राम
+लक्ष्मण सेवित लावण्य राम
+दशरथ नंदन राम [ रघु वर ... ]
 ## Meaning
 
 Salutations to You O Lord Rama of Vaikunta, beloved of Vaidehi / Janaki (other names of mother Sita). You are the liberator of Ahalya, You are worshipped by Lakshmana, son of Dasharatha and a blessing for the Raghu dynasty.

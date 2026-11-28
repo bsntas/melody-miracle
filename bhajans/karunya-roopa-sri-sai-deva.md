@@ -27,6 +27,13 @@ Nayana Manohara Sai Sundara
 Devadi Deva Sri Sathya Sai Deva
 Guru Deva Sai Deva
 
+## Lyrics (Devanagari)
+
+कारुण्य रूप श्री साई देव
+जय देव प्रभु देव
+नयन मनोहर साई सुंदर
+देवादि देव श्री सत्य साई देव
+गुरु देव साई देव
 ## Meaning
 
 Oh Lord! You are Our Divine preceptor Shri Sathya Sai, the embodiment of love and compassion, the One with a captivating form. You are a treat to the eyes Oh Lord of Lords.

@@ -28,6 +28,12 @@ Madhava Murahara Madana Gopal [ Rhum Jhum ... ]
 Radha Manohara Natavara Lal
 Govinda Giridhara Murali Gopal
 
+## Lyrics (Devanagari)
+
+रहम झूम नाचो नंद दुलार
+माधव मुरहर मदन गोपाल [ रहम झूम ... ]
+राधा मनोहर नटवर लाल
+गोविंद गिरिधर मुरली गोपाल
 ## Meaning
 
 Chant the many names of Lord Krishna - Madhava, Natavara, Gopala and Govinda. Pray to the Divine Dancer, the beloved child of Nanda. Glory to the Lord of Radha, the destroyer of demon, Mura and the mischievous enchanter with the flute who protected His devotees by lifting the mountain.

@@ -29,6 +29,13 @@ Gnana Shakthi Vignanamayi
 Premamayi Kalyanamayi
 Shubha Dey Mata Devi Jagadamba
 
+## Lyrics (Devanagari)
+
+जय जय जय देवी जगदम्बा
+संकट हरिणी मंगल कारिणी [ जय जय ... ]
+ज्ञान शक्ति विगणनामयी
+प्रेममयी कल्याणमयी
+शुभ दे माता देवी जगदम्बा
 ## Meaning
 
 Glory be to Universal Mother, destroyer of sorrows and promoter of the well being of her devotees. Confer your grace upon us Oh Mother the personification of Integrated awareness, Supreme wisdom, Supreme Love and Auspiciousness.

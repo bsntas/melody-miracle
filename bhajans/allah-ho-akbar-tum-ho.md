@@ -31,6 +31,14 @@ Tum Ho Sab Ka Jeevan Ka Aadhaar
 Daya Karo Merey Baba
 Tum Ho Antaryami (Baba)
 
+## Lyrics (Devanagari)
+
+अल्लाह हो अकबर तुम हो साई
+तुम हो अंतर्यामी (बाबा)
+तुम ही सार हो गीता क़ुरान
+तुम हो सब का जीवन का आधार
+दया करो मेरे बाबा
+तुम हो अंतर्यामी (बाबा)
 ## Meaning
 
 O Lord Sathya Sai, You are the most merciful and benevolent Allah, the supreme sovereign. O Baba, You are the indweller of our hearts. You are the quintessence of the Bhagawad Geeta and the Holy Quran. You are the saviour and sustainer of all life. O Lord, please have mercy and compassion for us.

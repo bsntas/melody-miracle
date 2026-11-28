@@ -26,6 +26,11 @@ Chandramouleeshwari Shankari Shankari
 Mangala Pradayini Madana Koti Sundari
 Madhava Hari Sodari Sai Jaganmohini
 
+## Lyrics (Devanagari)
+
+चंद्रमौळीश्वरी शंकरी शंकरी
+मंगल प्रदायिनी मदन कोटि सुंदरी
+माधव हरि सोदरी साई जगन्मोहिनी
 ## Meaning
 
 Glory to Mother Parvathi, the consort of Shiva who is adorned with crescent moon on His matted hair. The goddess Shankari bestows auspiciousness. Her beauty is equivalent to crores of Madanas (God of Love). She is the sister of Madhava (Krishna) who is captivating to the whole world. She is none other than Sai of Parthi.

@@ -27,6 +27,13 @@ Jaya Partheeshwara Premalaya (2)
 Karunalaya Sathya Dharmalaya
 Prashanthi Nilaya Dayamaya
 
+## Lyrics (Devanagari)
+
+जय गौरी वर सुगुणालय
+जय जगदीश्वर निरामय [ जय गौरी ... ]
+जय पर्तीश्वर प्रेमलय (2)
+करुणालय सत्य धर्मालय
+प्रशांति निलय दयामय
 ## Meaning
 
 Victory to the Lord of the Universe, Lord Shiva, the beloved of Mother Gowri, is a paragon of virtues and is blemishless. He is none of than Lord Sai, compassionate one, the embodiment of Truth and Righteousness who has Prashanthi Nilayam as His Abode.

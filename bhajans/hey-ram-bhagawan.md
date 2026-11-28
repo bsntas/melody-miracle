@@ -33,6 +33,15 @@ Daya (Mujhey Krupa) Karo Bhagawan
 Hey Janaki Jeevana Ram
 Hey Parthi Pureeshwara Ram [ Hey Deena Bandhu ... ]
 
+## Lyrics (Devanagari)
+
+हे राम भगवान
+हे करुणा सिंधु राम
+हे दीन बंधू साई राम
+भक्त प्रेमी ओ करुणा करो
+दया (मुझे कृपा) करो भगवान
+हे जानकी जीवन राम
+हे पर्ती पुरीश्वर राम [ हे दीन बंधू ... ]
 ## Meaning
 
 Let Your benedictions be on us devotees, O Lord Rama. You are the ocean of compassion and refuge of the forlorn. Please shower Your grace on us, O merciful one. You are the very life of Mother Janaki. You are none other than Lord Sai, the Lord of Parthi.

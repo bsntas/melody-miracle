@@ -32,6 +32,15 @@ Yadu Kula Tilaka Gopala
 Radha Lola Gopala
 Raasa Vilola Gopala
 
+## Lyrics (Devanagari)
+
+मन मे मेरे गोपाल श्याम राधे नंदलाल
+श्याम गोपाल साई गोपाल
+बृन्दावन के नंदलाल बृन्दावन के नंदलाल
+यशोदा तनय गोपाल
+यदु कुल तिलक गोपाल
+राधा लोल गोपाल
+रास विलोल गोपाल
 ## Meaning
 
 O Lord Krishna, the dark-hued son of Nanda and Yashoda, You are enshrined in my heart. You are the star of Yadu clan, the beloved of Radha. You are the one who dances the Raasa Leela with the Gopikas in Brindavan.

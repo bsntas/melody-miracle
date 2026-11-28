@@ -29,6 +29,12 @@ Sakala Shastra Vikasini [ Sai Saraswathi ... ]
 Bhaava Raga Laya Tala Vinodini (3)
 Parthi Nivasini Bharati Brahmani
 
+## Lyrics (Devanagari)
+
+साई सरस्वती कलावती (सत्य)
+सकल शास्त्र विकासिनि [ साई सरस्वती ... ]
+भाव राग लय ताल विनोदिनी (3)
+पर्ती निवासिनी भारती ब्राह्मणी
 ## Meaning
 
 Lord Sai who is residing in Parthi is none other than Goddess Saraswathi, the one who is personification of all types of Arts and the one who enjoys the Art of Music.

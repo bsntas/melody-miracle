@@ -33,6 +33,17 @@ Dattatreyam Deiva Swaroopam [ Bhaja Sai Natham ... ]
 Sathya Swaroopam Sadguru Charanam Samba Shivoham Sarthaka Naamam
 Jyothi Swaroopam Preeti Swabhavam Parthi Nivasam Paapa Vinasham
 
+## Lyrics (Devanagari)
+
+भज साई नाथम भज साई नाथम साई नाथम भजरे मानस
+पर्ती पुरीशम् प्रशांति निलयम परम पवित्रम परमात्मा रूपम
+शिरडी निवासम शिव साईशम्
+शांत स्वभावं शंकर रूपम [ भज साई नाथम ... ]
+चिन्मयानन्दम चित्रावती तीराम चित्त परिहाराम चिन्नी साई नाथम
+नील मन्दराम दिव्य स्वभावं
+दत्तात्रेयं देव स्वरूपं [ भज साई नाथम ... ]
+सत्य स्वरूपं सद्गुरु चरणम साम्ब शिवोहम सार्थक नामं
+ज्योति स्वरूपं प्रीती स्वभावं पर्ती निवासम पाप विनाशं
 ## Meaning
 
 O mind, chant the name of Lord Sai who is the sacred form of supreme Lord residing at Prashanthi Nilayam. He resides in Shirdi as Shiva Sai. He is the embodiment of peace, auspiciousness and bliss, dwelling at the shores of Chitravathi river sanctifying us. He is Lord Dattatreya. His form is Truth. He is the Divine Preceptor under whose lotus feet let us reside. His form is effulgent, lovable and which destroys sins.

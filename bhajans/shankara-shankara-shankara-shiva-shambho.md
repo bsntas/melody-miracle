@@ -26,6 +26,10 @@ Notes:* showing details for NatabhairaviThis Raga is similar to the Asavari thaa
 Shankara Shankara Shankara Shiva Shambho (4)
 Shiva Shambho Shiva Shambho Shiva Shambho Shiva Shambho (2)
 
+## Lyrics (Devanagari)
+
+शंकर शंकर शंकर शिव शम्भो (4)
+शिव शम्भो शिव शम्भो शिव शम्भो शिव शम्भो (2)
 ## Meaning
 
 This song is in praise of Lord Shiva, who is the verily auspiciousness.

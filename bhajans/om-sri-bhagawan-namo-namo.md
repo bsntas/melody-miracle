@@ -28,6 +28,12 @@ Deena Dayala Parama Krupala [ Om Sri ... ]
 Namo Narayana Prashanthi Vasa
 Mahaanubhava Devadi Deva
 
+## Lyrics (Devanagari)
+
+ॐ श्री भगवान नमो नमो
+दीन दयाल परम कृपाल [ ॐ श्री ... ]
+नमो नारायण प्रशांति वास
+महानुभाव देवादि देव
 ## Meaning
 
 We offer prayerful salutations to Lord Sathya Sai, who is compassionate to the downtrodden and who showers His grace on us. He is greatest of great celestial beings, verily the Lord Narayana, who has come as the Lord of Parthi.

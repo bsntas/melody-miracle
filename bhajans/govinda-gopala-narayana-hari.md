@@ -32,6 +32,15 @@ Parthi Pureesha Narayana Hari [ Narayana Hari ... ]
 Narayana Hari Jai Jai Narayana Hari (2)
 (Jai Jai) Narayana Hari (2)
 
+## Lyrics (Devanagari)
+
+गोविंद गोपाल नारायण हरि
+नारायण हरि नारायण हरि (2) [ गोविंद गोपाल ... ]
+जगदोद्धार नारायण हरि
+भक्त उद्धार नारायण हरि
+पर्ती पुरीश नारायण हरि [ नारायण हरि ... ]
+नारायण हरि जय जय नारायण हरि (2)
+(जय जय) नारायण हरि (2)
 ## Meaning
 
 Chant the names of Lord Krishna - Govinda, Gopala and Lord Narayana, the sustainer of the universe, the one who is the redeemer of devotees' sufferings. Glory to You O Lord of Parthi, You are verily Lord Narayana.

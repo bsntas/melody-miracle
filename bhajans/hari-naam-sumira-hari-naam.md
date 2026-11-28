@@ -27,6 +27,11 @@ Hari Naam Sumira Hari Naam Sumira Hari Naam Sumira Bhajorey
 Tribhuvana Nayaka Sab Sukha Dayaka
 Vinati Sahayaka Naam Japorey
 
+## Lyrics (Devanagari)
+
+हरि नाम सुमिर हरि नाम सुमिर हरि नाम सुमिर भजो रे
+त्रिभुवन नायक सब सुख दायक
+विनती सहायक नाम जपो रे
 ## Meaning
 
 Chant and remember the name of Lord Hari (Narayana), the Lord of the Universe who bestows goodness and happiness. Chant the name of the Lord who helps the devotees who surrender to Him.

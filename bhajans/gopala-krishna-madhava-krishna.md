@@ -28,6 +28,12 @@ Govinda Madhava Gopala Krishna [ Gopala Madhava ... ]
 Madhava Murali Gopala Krishna
 Mukunda Madhava Gopala Krishna
 
+## Lyrics (Devanagari)
+
+गोपाल कृष्ण माधव कृष्ण
+गोविंद माधव गोपाल कृष्ण [ गोपाल माधव ... ]
+माधव मुरली गोपाल कृष्ण
+मुकुंद माधव गोपाल कृष्ण
 ## Meaning
 
 Let us chant the divine names of Krishna, Gopala, Madhava, Murali and Govinda.

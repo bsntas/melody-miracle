@@ -31,6 +31,14 @@ Tu Merey Bandhu Tu Merey Daata
 Tu Merey Malik Mein Tera Balak
 Daya Karo Merey Sai Natha
 
+## Lyrics (Devanagari)
+
+ओ मेरे स्वामी अंतर्यामी
+अंतर ज्योति जलाओ साई
+तू मेरे पिता तू है मेरी माता
+तू मेरे बंधू तू मेरे दाता
+तू मेरे मालिक में तेरा बालक
+दया करो मेरे साई नाथ
 ## Meaning
 
 Kindle the light of wisdom in my heart, O Lord Sai, the indweller of hearts. You are my father, mother, kith and kin, master and my sustainer. I am Thine, O Lord, please be compassionate towards me.

@@ -28,6 +28,14 @@ Kamaneeyanana Sri Sathya Sai [ Sri Ranga ... ]
 Jaya Jaya Govinda Govardhana Sai
 Jaya Jaya Gopala Vanditha Sai
 
+## Lyrics (Devanagari)
+
+श्री रंग साई शेष साई
+सेवित मोहन श्री सत्य साई [ श्री रंग ... ]
+करुणालय श्री रंग साई
+कमनीयानान श्री सत्य साई [ श्री रंग ... ]
+जय जय गोविंद गोवर्धन साई
+जय जय गोपाल वन्दित साई
 ## Meaning
 
 Sri Ranga is all charming and Lord Sai is resting on serpent "Sesha". He is all compassionate and worshipped in different forms as Sri Ranga, Govinda, holder of Govardhana mountain, Mother Sai and Gopala. He is all attractive, charming Lord Sai.

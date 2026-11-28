@@ -25,6 +25,11 @@ Lakshmi Saranga Dhara Sita Pathi Raghuveera Radhey Govinda
 Rakumayi Panduranga
 Sathya Sai Panduranga
 
+## Lyrics (Devanagari)
+
+लक्ष्मी सारंग धर सीता पति रघुवीर राधे गोविंद
+राकुमायी पांडुरंग
+सत्य साई पांडुरंग
 ## Meaning
 
 The valiant one of Raghu dynasty, Lord Rama, who holds the bow, is the Lord of Sita, the incarnation of Goddess Lakshmi. Chant the names of Govinda, the Lord of Radha and Panduranga, the Lord of Rakumayi. Lord Sathya Sai is none other than Lord Panduranga.

@@ -29,6 +29,13 @@ Araj Suno Merey Shyama Gopala
 Shyama Gopala Sai Gopala (2) [ Araj Suno ... ]
 Brindavan Ke Nandalala
 
+## Lyrics (Devanagari)
+
+दर्शन दो प्रभु साई नाथ
+दर्श दिखाओ साई नाथ [ दर्शन दो ... ]
+अरज सुनो मेरे श्याम गोपाल
+श्याम गोपाल साई गोपाल (2) [ अरज सुनो ... ]
+बृन्दावन के नंदलाल
 ## Meaning
 
 O Lord Sai, bless us with the vision of Your divine form. O Lord Gopal (Krishna), the beloved of Gopi and Gopas of Brindavan, please listen to our earnest prayer.

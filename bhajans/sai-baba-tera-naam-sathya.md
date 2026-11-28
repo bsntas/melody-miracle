@@ -35,6 +35,18 @@ Allah Sai Tera Naam Maulah Sai Tera Naam
 Yesu Sai Tera Naam Buddha Sai Tera Naam
 Sai Baba Tera Naam Sai Rama Tera Naam
 
+## Lyrics (Devanagari)
+
+साई बाबा तेरा नाम सत्य साई बाबा तेरा नाम
+तुम हो ब्रह्म तुम हो विष्णु
+तुम हो नानक तुम हो येसु
+तुम हो बुद्ध तुम ज़ोहराष्ट्र
+तुम हो अल्लाह तुम महावीर
+सब है साई भगवान (2)
+साई राम साई राम साई बाबा तेरा नाम
+अल्लाह साई तेरा नाम मौला साई तेरा नाम
+येसु साई तेरा नाम बुद्ध साई तेरा नाम
+साई बाबा तेरा नाम साई राम तेरा नाम
 ## Meaning
 
 You are called Sai Baba, Sathya Sai Baba! You are Brahma (Creator) and Vishnu (Sustainer). You are Guru Nanak, Jesus Christ, Buddha, Zohrashtra, Allah and Mahavir. All are Sai Bhagawan. Your name is Sai Baba; Your Name is Allah Sai & Maulah Sai; Your name is Jesus Sai & Buddha Sai; Your name is Sai Baba and Sai Rama.

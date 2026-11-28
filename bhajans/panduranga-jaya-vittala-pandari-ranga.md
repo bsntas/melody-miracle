@@ -16,6 +16,12 @@ Bhaktha Rakshaka Mukthi Pradayaka Nithya Niranjana Hari ...
 ... Vittala [ Panduranga Jaya ... ]
 Anatha Natha Deena Dayalo Gaana Vilola Hari Vittala
 
+## Lyrics (Devanagari)
+
+पांडुरंग जय विट्टल पंढरी रंग हरि विट्टल
+भक्त रक्षक मुक्ति प्रदायक नित्य निरंजन हरि ...
+... विट्टल [ पांडुरंग जय ... ]
+अनाथ नाथ दीन डायलो गान विलोल हरि विट्टल
 ## Meaning
 
 Victory to Lord Panduranga (Lord Vittala) of Pandharpur! The ever pure Lord protects and gives liberation to the destitute and friendless.

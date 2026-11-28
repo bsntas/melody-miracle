@@ -30,6 +30,14 @@ Janana Marana Bhava Shoka Vidhura
 Niraadhaar Ke Aadhaar
 Deena Dayala Parama Krupala [ Daya Karo ... ]
 
+## Lyrics (Devanagari)
+
+हे भगवान हे भगवान
+दया करो भगवान
+दीन नाथ अनाथ के नाथ [ हे भगवान ... ]
+जनन मरण भाव शोक विधुर
+निराधार के आधार
+दीन दयाल परम कृपाल [ दया करो ... ]
 ## Meaning
 
 Salutations to You O Lord Sai, the Lord of Puttaparthi, please have compassion on us and deliver us from the fear of life and death. O the all compassionate Lord who has come as a savior of the less privileged and deprived, I bow down to You.

@@ -28,6 +28,13 @@ Parvathi Ramana Parameshwara
 Parameshwara Parameshwara [ Parvathi Ramana ... ]
 Parthi Pureesha Prabhu Sayeesha
 
+## Lyrics (Devanagari)
+
+शम्भो शंकर सदाशिव
+चंद्रकलाधर हर गंगाधर [ शम्भो शंकर ... ]
+पार्वती रमन परमेश्वर
+परमेश्वर परमेश्वर [ पार्वती रमन ... ]
+पर्ती पुरीश प्रभु साईश
 ## Meaning
 
 Salutations to Lord Sai of Parthi who is none other than Lord Shiva (Shambho, Shankara, Sadashiva). Salutations to the one who holds the crescent Moon on His head and the mighty Ganges in His matted Locks, to the consort of mother Parvathi and to the Lord of the Universe.

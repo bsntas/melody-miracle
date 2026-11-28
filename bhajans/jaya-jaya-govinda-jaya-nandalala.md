@@ -31,6 +31,14 @@ Surdas Prabhu Karuna Sagara
 Meera Ke Prabhu Giridhara Naagara
 Bhaktha Sakha Bhagawan Gopala
 
+## Lyrics (Devanagari)
+
+जय जय गोविंद जय नंदलाल
+राधा लोल रास विलोल
+त्रिभुवन परिपाल दीन दयाल [ जय जय गोविंद ... ]
+सूरदास प्रभु करुणा सागर
+मीरा के प्रभु गिरिधर नागर
+भक्त सखा भगवान गोपाल
 ## Meaning
 
 Victory to Lord Govinda (Krishna), the son of Nanda, and who is dear to Radha. Victory to the one who did the celestial dance with the Gopis (Raasa Leela), who nurtures the three worlds and who is compassionate towards the helpless. Lord Gopala is a friend to His devotees and is the Lord of devotees Surdas and Meera.

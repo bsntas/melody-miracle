@@ -32,6 +32,15 @@ Asathoma Sadgamaya
 Thamasoma Jyothirgamaya
 Mruthyorma Amruthamgamaya [ Bhava Paar ... ]
 
+## Lyrics (Devanagari)
+
+साई आओ मेरे भगवान
+मुझे दर्शन दो भगवान
+भाव पार करो भगवान
+मेरे आवाज़ सुनो साई राम [ साई आओ ... ]
+असतोम सद्गमय
+थमसोम ज्योतिर्गमय
+मृत्योर्म अमृतंगमय [ भाव पार ... ]
 ## Meaning
 
 Beloved Lord Sai, please come and give Your Darshan. Help me cross this ocean of life's miseries. Hear my plea, O Sai Ram. Lead me from untruth to truth, from darkness to light, from death to immortality. Help me overcome this cycle of life and death.

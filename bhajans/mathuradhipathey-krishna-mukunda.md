@@ -30,6 +30,13 @@ Venu Vilolana Parthi Ramana
 Yadu Kula Bhooshana Rajeeva Lochana
 Parthi Pureeshwara Jaya Mana Mohana [ Madhusudhana ... ]
 
+## Lyrics (Devanagari)
+
+मथुराधिपते कृष्ण मुकुंद
+मधुसूदन घन श्याम मुकुंद
+वेणु विलोलन पर्ती रमन
+यदु कुल भूषण राजीव लोचन
+पर्ती पुरीश्वर जय मन मोहन [ मधुसूदन ... ]
 ## Meaning
 
 Glory to the Lord of Mathura, Lord Krishna, also known as Mukunda and Madhusudhana (the slayer of demon Madhu). He has a dark complexion, plays enchanting music on the Flute, the crown jewel of the Yadava clan and is lotus-eyed. Victory to Lord Sai, Lord of Parthi, who fills our minds with bliss. He is verily Lord Krishna.

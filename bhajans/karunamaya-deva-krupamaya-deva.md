@@ -30,6 +30,13 @@ Hari Mera Jeevan Ka Sahara
 Hari Mera Aadhaar
 Krupamaya Deva
 
+## Lyrics (Devanagari)
+
+करुणामय देव कृपामय देव
+हरि ॐ हरि ॐ
+हरि मेरा जीवन का सहारा
+हरि मेरा आधार
+कृपामय देव
 ## Meaning
 
 We chant Your Glory, O compassionate Lord Hari. You are the most merciful one and the basis and support of my life.

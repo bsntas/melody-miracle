@@ -36,6 +36,20 @@ Dhim Dhim Dhimi Natana Shiva Om Namah Shivaya
 
 Om Namah Shivaya (4)
 
+## Lyrics (Devanagari)
+
+अगरव सर्व मंगल ॐ नमः शिवाय
+किशोर चंद्रशेखर ॐ नमः शिवाय
+भुजंग राज शोभित ॐ नमः शिवाय
+मृदंग तुंग मंगल ॐ नमः शिवाय
+धरधरेन्द्र वन्दित ॐ नमः शिवाय
+प्रचंड तांडव शिव ॐ नमः शिवाय
+
+घन घन घन घण्टारव ॐ नमः शिवाय
+दम दम दम डमरूधर ॐ नमः शिवाय
+धिम् धिम् धिमि नटन शिव ॐ नमः शिवाय
+
+ॐ नमः शिवाय (4)
 ## Meaning
 
 O Lord Shiva, salutations to Thee. You are the embodiment of primordial sound Om, the one who exhibits humility and bestows auspiciousness. You adorn the crescent moon and the mighty serpent, dancing to the rhythm of drums during creation. All Gods and eminent people worship You, O Lord Shiva. May the bells and drums resonate "Om Namah Shivaya" while You perform the Cosmic Dance.

@@ -31,6 +31,13 @@ Madhava Madhusudhana
 Hrudayanta Ranga Sri Sai Ranga
 Sri Ranga Ranga Puttaparthi Ranga [ Madhava ... ]
 
+## Lyrics (Devanagari)
+
+मधुसूदन मुरलीधर
+मधुर मधुर हे गिरिधर बाल
+माधव मधुसूदन
+हृदयंत रंग श्री साई रंग
+श्री रंग रंग पुट्टपर्ती रंग [ माधव ... ]
 ## Meaning
 
 Glory to Lord Krishna, the slayer of demon Madhu and the one who holds the flute. The child who lifted the Govardhan hill who is the very embodiment of sweetness, lures the minds of everyone. He is also Lord Ranga residing in our hearts and is verily Lord Sai residing at Parthi.

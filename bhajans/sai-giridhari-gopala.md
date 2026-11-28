@@ -26,6 +26,12 @@ Krishna Murari Gopala [ Sai Giridhari ... ]
 Bhaktha Samrakshaka Gopala
 Parthi Pureeshwara Sai Gopala
 
+## Lyrics (Devanagari)
+
+साई गिरिधारी गोपाल
+कृष्ण मुरारी गोपाल [ साई गिरिधारी ... ]
+भक्त संरक्षक गोपाल
+पर्ती पुरीश्वर साई गोपाल
 ## Meaning
 
 Glory to Lord Sai Gopala the One who lifted the mountain to protect His devotees. He is Krishna, the slayer of demon Mura. The One who is the protector of His devotees. Our salutations, Oh Lord of Parthi.

@@ -18,6 +18,14 @@ Hey Gananatha Gowri Nandana
 Parama Niranjana Paahi Gajanana
 Paahi Gajanana Parama Niranjana
 
+## Lyrics (Devanagari)
+
+लम्बोदर जय मूषिक वाहन
+पशुपति नंदन भाव भय भंजन [ लम्बोदर जय ... ]
+विघ्न विनाश विजय विजय गजानन
+हे गणनाथ गौरी नंदन
+परम निरंजन पाहि गजानन
+पाहि गजानन परम निरंजन
 ## Meaning
 
 Glory to Lord Ganesha, the pot-bellied son of Lord Shiva, who removes the fear of our worldly existence and life's obstacles, and bestows successes. The son of Mother Gowri, Lord Ganesha, is supremely pure and merciful.

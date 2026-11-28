@@ -29,6 +29,12 @@ Smarami Sai Naamamrutham
 Bhajami Sai Charanambhujam
 Karomi Sai Sankeertanam
 
+## Lyrics (Devanagari)
+
+नमामि साई पद पंकजम
+स्मरामि साई नाममृतं
+भजामि साई चरणामभुजाम
+करोमि साई संकीर्तनम
 ## Meaning
 
 Let us worship the Lotus Feet of Lord Sai, meditate upon the nectar of His Name, sing the glory of His Divine Lotus Feet and perform the singing of His glory.

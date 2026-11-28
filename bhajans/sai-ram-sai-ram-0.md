@@ -31,6 +31,15 @@ Koi Kahey Tujhe Janaki Rama
 Koi Pukarey Radhey Shyama
 Hamarey Liye Tum Sai Bhagawan [ Gaayen Geet ... ]
 
+## Lyrics (Devanagari)
+
+साई राम साई राम
+गायें गीत सदा सुबह और श्याम
+हर एक पल मे हर एक क्षण मे
+भजे हम सदा तेरो नाम [ गायें गीत ... ]
+कोई कही तुझे जानकी राम
+कोई पुकारे राधे श्याम
+हमारे लिए तुम साई भगवान [ गायें गीत ... ]
 ## Meaning
 
 O Lord Sai Ram, we sing forever Your glory from dawn to dusk. We sing Your glory with every breath, every second and forever. O Sai, some call You Rama, some others prefer to call You Shyama (Krishna), but You will remain as Sai Bhagawan for us.

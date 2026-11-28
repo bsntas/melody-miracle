@@ -28,6 +28,12 @@ Govinda Murari Gopala Murari [ Bhajan Karo ... ]
 Mathura Natha Hey Giridhari
 Radha Madhava Hey Giridhari (2)
 
+## Lyrics (Devanagari)
+
+भजन करो मनुवा गोविंद हरे
+गोविंद मुरारी गोपाल मुरारी [ भजन करो ... ]
+मथुरा नाथ हे गिरिधारी
+राधा माधव हे गिरिधारी (2)
 ## Meaning
 
 O mind, worship Lord Krishna, known by many names - Govinda, Murari, Gopala, the Lord of Mathura, Giridhari, the Lord of Radha.

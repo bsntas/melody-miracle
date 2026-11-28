@@ -32,6 +32,16 @@ Parama Dayalo Sadguru Om
 Hara Shiva Murthy Sadguru Om
 Bhavani Shankara Sadguru Om
 
+## Lyrics (Devanagari)
+
+सद्गुरु ॐ सद्गुरु ॐ
+शिव शिव साई सद्गुरु ॐ
+शिरडी पुरीश्वर सद्गुरु ॐ
+श्री साई देव सद्गुरु ॐ
+पर्ती पुरीश्वर सद्गुरु ॐ
+परम डायलो सद्गुरु ॐ
+हर शिव मूर्ति सद्गुरु ॐ
+भवानी शंकर सद्गुरु ॐ
 ## Meaning
 
 Chant the name of the Universal Guru, Lord Sai, who is the embodiment of 'Om'. He is the Lord of Shirdi and Parthi, the most compassionate one who is verily Lord Shiva and Mother Parvathi.

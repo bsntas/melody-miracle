@@ -29,6 +29,13 @@ Trayee Brindavana Shyama (Sai) Gopala
 Sri Madhusudhana Sai Gopala
 Jaya Muralidhara Hey Vraja Bala
 
+## Lyrics (Devanagari)
+
+यादव कुल दीप हे नंदलाल
+हे नंदलाल साई गोपाल [ यादव कुल ... ]
+ट्राई बृन्दावन श्याम (साई) गोपाल
+श्री मधुसूदन साई गोपाल
+जय मुरलीधर हे व्रज बाल
 ## Meaning
 
 O Lord Gopala (Krishna), You are the light of Yadu Dynasty, You are the one who annihilated the demon Madhu. With the Flute, You played about in Brindavana. You are verily Lord Sai of Trayee Brindavan. Victory to Thee, O Lord.

@@ -28,6 +28,13 @@ Kailash Ke Tum Ho Nivasi [ Shankara Shiva ... ]
 Shankara Roop Se Tum Ne Aaya Gangadhari Tum Ho Swami
 Gangadhari Tum Ho Sai
 
+## Lyrics (Devanagari)
+
+शंकर शिव शंकर शिव शंकर साई शंकर
+पर्ती के तुम हो निवासी
+कैलाश के तुम हो निवासी [ शंकर शिव ... ]
+शंकर रूप से तुम ने आय गंगाधरी तुम हो स्वामी
+गंगाधरी तुम हो साई
 ## Meaning
 
 O Lord Sai, Your Divine abodes are Puttaparthi and Kailasa, You are the Form of Lord Shiva (Shankara) who holds the river Ganges on Your head. Glory be to Thee O Lord Sai.

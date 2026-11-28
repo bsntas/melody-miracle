@@ -31,6 +31,15 @@ Gaana Manohara Madhava Sai
 Madhava Sai Hey Madhava (Raghava) Sai
 Buddhi Pradayaka Sambhava Sai
 
+## Lyrics (Devanagari)
+
+साईश शरणम शरणम साईश
+सत्य शिवात्मक सुंदर ईश [ साईश ... ]
+तांडव रुद्र सदाशिव साई
+करुणा सागर राघव साई
+गान मनोहर माधव साई
+माधव साई हे माधव (राघव) साई
+बुद्धि प्रदायक संभव साई
 ## Meaning
 
 O Lord Sai, we surrender at Your Lotus Feet. You are the most beautiful and eternal one, the embodiment of all that is good and true. You are verily the most enchanting Cosmic Dancer Shiva, the most compassionate Rama as well as Krishna, the embodiment and connoisseur of all music. O Lord Sai, You are the one who bestows wisdom.

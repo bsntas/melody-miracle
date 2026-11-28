@@ -31,6 +31,14 @@ Bala Gopala Hey Giridhara Gopala
 Bala Gopala Giridhara Gopala
 Sai Mohana Gopala
 
+## Lyrics (Devanagari)
+
+माधव गोपाल मन मोहन गोपाल
+साई मोहन गोपाल
+यशोदा के बाल यदु नंदन गोपाल
+बाल गोपाल हे गिरिधर गोपाल
+बाल गोपाल गिरिधर गोपाल
+साई मोहन गोपाल
 ## Meaning
 
 Glory to Lord Gopala (Krishna), the protector of cows who is hailed as Madhava. Glory to the enchanting son of Yashoda of the Yadu clan. Glory to the one who lifted the Govardana mountain to protect His devotees. The most beautiful Lord Sai is none other than Lord Gopala.

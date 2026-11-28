@@ -32,6 +32,16 @@ Vinayaka (Sai) Vinayaka (2)
 Jai Jai Jai Jai Vinayaka (3)
 Vinayaka Sai Vinayaka
 
+## Lyrics (Devanagari)
+
+जय जय जय जय विनायक
+विनायक विनायक [ जय जय ... ]
+सिंदूर वदन जगत परिपाल
+संकट हरण विनायक
+विनायक (साई) विनायक (2)
+
+जय जय जय जय विनायक (3)
+विनायक साई विनायक
 ## Meaning
 
 Victory to the vermillion-hued Lord Ganesha who sustains the universe. Lord Ganesha removes obstacles and difficulties. Victory to Lord Sai who is verily Lord Ganesha.

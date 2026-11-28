@@ -30,6 +30,14 @@ Ati Sukumara Namo
 Abhaya Pradatha Jagat Paripala
 Kali Yuga Varada Namo [ Krishna Mukunda ... ]
 
+## Lyrics (Devanagari)
+
+मोहन साई मुरलीधर
+कृष्ण मुकुंद मधुसूदन [ मोहन साई ... ]
+अरविन्डक्श अलंकृत केश
+अति सुकुमार नमो
+अभय प्रदाता जगत परिपाल
+काली युग वरद नमो [ कृष्ण मुकुंद ... ]
 ## Meaning
 
 Salutations to You, O enchanting Lord Sai, with the flute in Your hands, You are none other than Lord Krishna also called Mukunda, Madhusudhana, the lotus-eyed one with the decorated hair. O extremely tender and gentle one, the destroyer of fear, the ruler of the Universe and the blessing of the Kaliyuga (age of Kali), our salutations to You.

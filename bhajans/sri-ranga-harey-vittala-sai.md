@@ -28,6 +28,11 @@ Sri Ranga Harey Vittala Sai Ranga Harey Vittala
 Hey Daya Nidhey Vittala Hey Krupa Nidhey Vittala
 Hey Sai Prabho Vittala Sathya Sai Prabho Vittala
 
+## Lyrics (Devanagari)
+
+श्री रंग हरे विट्टल साई रंग हरे विट्टल
+हे दया निधे विट्टल हे कृपा निधे विट्टल
+हे साई प्रभो विट्टल सत्य साई प्रभो विट्टल
 ## Meaning
 
 Glory to Lord Vittala who is all compassionate and merciful. Salutations to Lord Sathya Sai who is verily Lord Vittala.

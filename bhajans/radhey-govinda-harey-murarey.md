@@ -28,6 +28,12 @@ Shyama Mukunda Harey Murarey [ Radhey Govinda ... ]
 Krishna Govinda Harey Murarey
 Sai Mukunda Harey Murarey
 
+## Lyrics (Devanagari)
+
+राधे गोविंद हरे मुरारे
+श्याम मुकुंद हरे मुरारे [ राधे गोविंद ... ]
+कृष्ण गोविंद हरे मुरारे
+साई मुकुंद हरे मुरारे
 ## Meaning
 
 Chant the many names of Lord Krishna, the one who destroys the miseries of life, the protector of cows, the dark complexioned liberator, the Lord of Radha and the slayer of demon Mura.

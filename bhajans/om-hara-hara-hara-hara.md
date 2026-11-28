@@ -29,6 +29,14 @@ Sayeeshwara Namah Om
 Shiva Shaktheeshwaraya Namah Om
 Om Namah Shivaya Shivaya Namah Om (4)
 
+## Lyrics (Devanagari)
+
+ॐ हर हर हर हर उमा महेश्वर
+गौरी शंकर नमः ॐ
+क्षीराभिषेक प्रिय शिव शिव शम्भो
+साईश्वर नमः ॐ
+शिव शक्तीश्वराय नमः ॐ
+ॐ नमः शिवाय शिवाय नमः ॐ (4)
 ## Meaning
 
 I pray to the Lord Shiva, Lord of Uma (Parvathi). He is the bestower of auspiciousness and good, the Lord of Gowri. The Lord Shiva who loves to be bathed in milk (abhisheka), Who has now taken the form of Lord Sai, the embodiment of Shiva and Shakthi.

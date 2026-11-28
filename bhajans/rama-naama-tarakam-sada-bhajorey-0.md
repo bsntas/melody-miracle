@@ -30,6 +30,13 @@ Rama Rama Rama Jaya Kodanda Rama
 Rama Rama Rama Jaya Pattabhi Rama
 Rama Rama Rama Jaya Kalyana Rama
 
+## Lyrics (Devanagari)
+
+राम नाम तारकम सदा भजो रे
+सदा भजो रे सदा जपो रे [ राम नाम ... ]
+राम राम राम जय कोदंड राम
+राम राम राम जय पट्टाभि राम
+राम राम राम जय कल्याण राम
 ## Meaning
 
 Incessantly worship Lord Rama who helps attain liberation. Victory to Lord Rama, who wields the 'Kodanda' bow. Victory to Lord Rama, the crowned King. Victory to Lord Rama, the bestower of auspiciousness.

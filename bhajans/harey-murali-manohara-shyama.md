@@ -31,6 +31,13 @@ Harey Devaki Nandana Shyama
 Nandana Shyama Nandana Shyama [ Harey Devaki ... ]
 Harey Vasuki Shayana Shyama
 
+## Lyrics (Devanagari)
+
+हरे मुरली मनोहर श्याम
+हरे गोपी मनोहर श्याम [ हरे मुरली ... ]
+हरे देवकी नंदन श्याम
+नंदन श्याम नंदन श्याम [ हरे देवकी ... ]
+हरे वासुकि शयन श्याम
 ## Meaning
 
 Glory to Lord Krishna who has an enchanting form with the flute in His hands, who is dear to the Gopis, who is the son of Devaki and the one who reclines on the serpent Vasuki.

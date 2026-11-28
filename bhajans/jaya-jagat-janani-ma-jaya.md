@@ -29,6 +29,13 @@ Jagadodharini Ma Jaya Ma
 Hey Shiva Shankari Hey Parameshwari
 Sai Bhavani Ma Jaya Ma [ Jagadodharini Ma ... ]
 
+## Lyrics (Devanagari)
+
+जय जगत जननी माँ जय माँ
+माँ जय माँ [ जय जगत ... ]
+जगदोद्धारिणी माँ जय माँ
+हे शिव शंकरी हे परमेश्वरी
+साई भवानी माँ जय माँ [ जगदोद्धारिणी माँ ... ]
 ## Meaning
 
 Victory to Mother Sathya Sai the sustainer the Universe, who is the Supreme Goddess also known as Bhavani and Shankari, the consort of Lord Shiva.

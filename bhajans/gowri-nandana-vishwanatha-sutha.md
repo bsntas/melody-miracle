@@ -29,6 +29,13 @@ Mooshika Sevitha Vakratunda
 Lambodara Sri Vighna Nashaka
 Prashanthi Nilaya Dwara Palaka
 
+## Lyrics (Devanagari)
+
+गौरी नंदन विश्वनाथ सुत
+स्कन्दाग्रज श्री गणनाथ
+मूषिक सेवित वक्रतुण्ड
+लम्बोदर श्री विघ्न नाशक
+प्रशांति निलय द्वार पालक
 ## Meaning
 
 O Lord Ganesha, son of Parvathi and Shiva and elder brother of Skanda (Karthikeya), You have a curved tusk and a large stomach and You are worshipped by the mouse (Mooshika). You are the gatekeeper at the entrance of Lord Sathya Sai's ashram, Prasanthi Nilayam.

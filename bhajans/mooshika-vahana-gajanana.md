@@ -32,6 +32,16 @@ Parthi Pureeshwara Shubha Dayaka
 Jai Gananayaka Siddhi Vinayaka (3)
 Mangala Dayaka Buddhi Pradayaka
 
+## Lyrics (Devanagari)
+
+मूषिक वाहन गजानन
+पार्वती नंदन सिद्धि विनायक
+बुद्धि प्रदायक जय गणनायक
+संकट हरण पाप विनाशक
+पर्ती पुरीश्वर शुभ दायक
+
+जय गणनायक सिद्धि विनायक (3)
+मंगल दायक बुद्धि प्रदायक
 ## Meaning
 
 Glory to Lord Ganesha, the elephant-faced one who rides on Mooshika, the divine mouse. Hail the son of Parvathi and the one who bestows intelligence and Divine Power. Glory to the leader of the Ganas (Gananayaka), the destroyer of sins and the one who prevails over good things. Chant the name of Lord Sai who resides in Parthi, who bestows auspiciousness.

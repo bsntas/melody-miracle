@@ -29,6 +29,13 @@ Bhajo Shirdi Narayanam
 Bhajo Sai Narayanam
 Sathya Sai Narayanam
 
+## Lyrics (Devanagari)
+
+भजो बद्री नारायणं
+भजो पर्ती नारायणं
+भजो शिरडी नारायणं
+भजो साई नारायणं
+सत्य साई नारायणं
 ## Meaning
 
 Chant the divine names of Badri Narayana, Parthi Narayana, Shirdi Narayana, Sai Narayana and Sathya Sai Narayana.

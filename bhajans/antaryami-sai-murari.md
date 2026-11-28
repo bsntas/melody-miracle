@@ -30,6 +30,13 @@ Sai Naam Ke Mahima Bhaari
 Bhava Sagar Se Paar Utharo
 Sai Ram Sai Ram Sai Ram Gao
 
+## Lyrics (Devanagari)
+
+अंतर्यामी साई मुरारी
+दीन दुखियों के तुम हितकारी [ अंतर्यामी साई ... ]
+साई नाम के महिमा भारी
+भाव सागर से पार उतारो
+साई राम साई राम साई राम गाओ
 ## Meaning
 
 Oh Lord Sai Murari! You are the Indweller of the heart and benefactor to those distressed. Mysterious is the power of the name "Sai" which helps us cross the ocean of life and death.

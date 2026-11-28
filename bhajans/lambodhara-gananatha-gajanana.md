@@ -30,6 +30,14 @@ Pranavakaara Shambho Nandana
 Parthi Pureesha Paahi Gajanana
 Hey Shiva Nandana Shubhanana
 
+## Lyrics (Devanagari)
+
+लम्बोदर गणनाथ गजानन
+पार्वती नंदन शुभानन
+पशुपति तनय सिद्धि विनायक
+प्रणवाकार शम्भो नंदन
+पर्ती पुरीश पाहि गजानन
+हे शिव नंदन शुभानन
 ## Meaning
 
 Protect me Lord Ganesha, the Lord of Ganaas, who has an elephant head and is the big bellied son of Mother Parvathi and Lord Shiva. You are the one who embodies the sacred Om and who is verily Sai, the Lord of Parthi.

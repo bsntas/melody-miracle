@@ -22,6 +22,18 @@ Om Enruyir Moochanava Va Va
 Thimmakudi Natarajare Va Va
 Anbunarvanava Va Va, Natamadi Va Va Va, Nardhanamadi Va Va Va, Natanamadi Va Va Va [ Emmai Alum ... ]
 
+## Lyrics (Tamil)
+
+எம்மை ஆலும் இறைவனவா வ வ
+அண்டமெல்லாம் நிறைவனவா வ வ
+சிந்தை முழுதும் புகுந்தனவா வ வ
+நித்தியா நடமிட்டுடலை ஆட்கொள்ள வ வ வ [ எம்மை ஆலும் ... ]
+
+உயிரின் உள்ளே கலந்தனவா வ வ
+உணர்வில் உயர்வை மிளிர்ந்தனவா வ வ
+ஓம் என்ருயிற் மூச்சானவா வ வ
+திம்மக்குடி நடராஜர் வ வ
+அன்புணர்வானவ வ வ, நடமாடி வ வ வ, நர்தனமாடி வ வ வ, நடனமாடி வ வ வ [ எம்மை ஆலும் ... ]
 ## Meaning
 
 Come, O Lord who rules us, who permeates the whole Universe and who occupies my mind. Come, O Lord, to rule our bodies by Your eternal Cosmic dance. Come, O Lord and become one with the soul and shine high in consciousness. Come, O Lord who is verily Om, the source of life. Come, O Lord Nataraja of Thimmakudi. O the embodiment of Love, please come beautifully dancing.

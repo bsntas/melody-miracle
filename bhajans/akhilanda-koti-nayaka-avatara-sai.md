@@ -31,6 +31,14 @@ Adi Shesha Sai Veda Saara Sai
 Avatara Sai Paramatma Sai
 Atma Linga Sai Antaranga Sai
 
+## Lyrics (Devanagari)
+
+अखिलांड कोटि नायक अवतार साई
+अवतार साई अन्तरंग साई [ अखिलांड कोटि ... ]
+अगनित गुण शील आनंद साई
+आदि शेष साई वेद सार साई
+अवतार साई परमात्मा साई
+आत्मा लिंग साई अन्तरंग साई
 ## Meaning
 
 O Sai, the supreme leader of all gods and the worlds; who descended on earth and who is the indweller of hearts; who is the reserve of immeasurable good qualities and bliss personified. You are the one who reclines on the Adi Sesha (multi-headed serpent), You are the essence of the Vedas and who has incarnated for the sake of His devotees.

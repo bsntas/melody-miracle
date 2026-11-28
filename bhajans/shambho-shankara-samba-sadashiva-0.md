@@ -31,6 +31,14 @@ Parthi Pureeshwara Sai Shankara
 Shiva Shiva Shiva Shiva Shivaya Namah Om
 Hara Hara Hara Hara Haraya Namah Om
 
+## Lyrics (Devanagari)
+
+शम्भो शंकर साम्ब सदाशिव
+हर हर शंकर भोला महेश्वर [ शम्भो शंकर … ]
+गंगा जटाधर नटन मनोहर
+पर्ती पुरीश्वर साई शंकर
+शिव शिव शिव शिव शिवाय नमः ॐ
+हर हर हर हर हराय नमः ॐ
 ## Meaning
 
 Glory to Lord Shankara (Shiva), the auspicious one who confers prosperity, the one who is eternally blissful, the consort of Amba (Parvathi) and the destroyer of evil traits. Glory to the greatest God who holds the sacred river Ganga in His matted locks and the one who pleased by dance. Salutations to the Lord of Parthi, Lord Sai, who is the verily Lord Shiva.

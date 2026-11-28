@@ -26,6 +26,12 @@ Pavana Para Shiva Jaya Hey [ Jaya Hey Shankara ... ]
 Atmodharaka Ananda Dayaka
 Adi Mahadeva Jaya Hey [ Pavana Para ... ]
 
+## Lyrics (Devanagari)
+
+जय हे शंकर जय हे
+पावन पर शिव जय हे [ जय हे शंकर ... ]
+आत्मोद्धारक आनंद दायक
+आदि महादेव जय हे [ पावन पर ... ]
 ## Meaning
 
 Oh Lord Shankara, victory be to You. You are Purity personified. You are the one who causes emancipation of souls and confers Bliss.

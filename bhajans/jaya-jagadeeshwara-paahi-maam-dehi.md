@@ -26,6 +26,11 @@ Jaya Jagadeeshwara Paahi Maam Dehi Maam
 Anga Vibhuti Harey Shiva Shankara
 Amaradeeshwara Hara Hara Shankara
 
+## Lyrics (Devanagari)
+
+जय जगदीश्वर पाहि माम् देहि माम्
+अंग विभूति हरे शिव शंकर
+अमरदीश्वर हर हर शंकर
 ## Meaning
 
 Protect me Oh Lord of the Universe, Shankara, who has smeared Vibhuti (Sacred ash) on His Body and who is the Lord of the immortals.

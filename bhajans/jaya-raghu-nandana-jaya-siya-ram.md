@@ -33,6 +33,16 @@ Mandara Giridhari Hey Ghana Shyam
 Mandasmitha Mukha Radhey Shyam
 Mahima Avatara Sai Ram
 
+## Lyrics (Devanagari)
+
+जय रघु नंदन जय सिय राम
+जय जय राम जय साई राम [ जय रघु नंदन ... ]
+जानकी वल्लभ सीता राम
+भक्त उद्धरण साई राम [ जय रघु नंदन ... ]
+मयी मीरा प्रभु राधे श्याम
+मंदार गिरिधारी हे घन श्याम
+मन्दस्मितः मुख राधे श्याम
+महिमा अवतार साई राम
 ## Meaning
 
 Victory to Lord Rama who belongs to the Raghu clan and who is the consort of Mother Janaki and who redeems devotees. Lord Krishna (Shyam) always has a smiling countenance and is also the Lord of Meera and the one who held high Mountain Mandara to protect tribesmen from the wrath of torrential rain. He is our own Sai Rama of untainted reputation.

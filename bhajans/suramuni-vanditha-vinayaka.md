@@ -30,6 +30,13 @@ Hey Shiva Nandana Shubhanana
 Sai Ganesha Vinayaka
 Sai Ganesha Sai Ganesha Sai Ganesha Vinayaka (2)
 
+## Lyrics (Devanagari)
+
+सुरमुनि वन्दित विनायक
+आनंद दायक विनायक
+हे शिव नंदन शुभानन
+साई गणेश विनायक
+साई गणेश साई गणेश साई गणेश विनायक (2)
 ## Meaning
 
 Salutations to Lord Sai who is none other than Lord Vinayaka (Ganesha), son of Lord Shiva. O Lord, You are worshipped by all gods and sages and You bestow happiness to all.

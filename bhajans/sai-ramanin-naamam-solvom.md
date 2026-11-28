@@ -31,6 +31,15 @@ Siddiyum Perave Arul Purivaye
 Shirdi Parthi Baba Sai
 Sai Ram Sathya Sai Ram (3)
 
+## Lyrics (Tamil)
+
+சாய் ராமனின் நாமம் சொல்வோம்
+பிணிகளும் வினைகளும் நீங்கிடுமே [ சத்ய சாய் ... ]
+சத்ய தர்மமும் ஷாந்தி ப்ரேமையும்
+நித்தமும் மனதில் நிலை பெற வேண்டும்
+சிட்டியும் பெறவே அருள் புரிவாய்
+ஷீர்டி பர்த்தி பாபா சாய்
+சாய் ராம் சத்ய சாய் ராம் (3)
 ## Meaning
 
 Let us chant the name of Sai Ram, so all our ills and troubles will pass. May truth, righteousness, peace, and love prevail in our minds forever. Grace us with Your blessings, O Lord of Shirdi and Parthi.

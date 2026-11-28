@@ -31,6 +31,14 @@ Nirvikara Sadguru Omkara Sadguru [ Sai Natha ... ]
 Mata Pitha Sadguru Sakala Tum Hi Sadguru
 Sakala Tum Hi Sadguru Sakala Tum Hi Sadguru
 
+## Lyrics (Devanagari)
+
+साई नाथ दीन नाथ ब्रह्म रूप सद्गुरु
+निराकार हे एकर सत्य साई सद्गुरु [ साई नाथ ... ]
+ओमकार सद्गुरु निर्विकार सद्गुरु
+निर्विकार सद्गुरु ओमकार सद्गुरु [ साई नाथ ... ]
+माता पिता सद्गुरु सकल तुम ही सद्गुरु
+सकल तुम ही सद्गुरु सकल तुम ही सद्गुरु
 ## Meaning
 
 Salutations to You, O Lord Sai, the Supreme Guru, who is the protector of the weak and the downtrodden, who is the very embodiment of Brahman. You are the Formless One that has taken the Form of Lord Sai. Glory to You O Lord, the unperturbed one, who is present in the primordial sound "Om". Glory to You, O Divine Preceptor Sai, You are our mother, father and our everything.

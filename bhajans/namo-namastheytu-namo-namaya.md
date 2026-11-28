@@ -27,6 +27,12 @@ Namo Namastheytu Manonmanaya
 Namo Namastheytu Niramayaya
 Tubhyam Sada Bhakthi Krupa Karaya
 
+## Lyrics (Devanagari)
+
+नमो नमस्तेतु नमो नामय
+नमो नमस्तेतु मनोनमनाय
+नमो नमस्तेतु निरामयाय
+तुभ्यं सदा भक्ति कृपा कराय
 ## Meaning
 
 I bow down to you, my Lord, One who is the Lord of the Mind, One who is blemishless. I constantly offer my devotion towards you, who shows me compassion.

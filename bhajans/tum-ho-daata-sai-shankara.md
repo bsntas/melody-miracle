@@ -29,6 +29,12 @@ Hum Ko Deejo Ananda Baba [ Tum Ho Daata ... ]
 Aao Shankara Anatha Natha
 Deejo Darshana Deena Natha
 
+## Lyrics (Devanagari)
+
+तुम हो दाता साई शंकर
+हम को दीजो आनंद बाबा [ तुम हो दाता ... ]
+आओ शंकर अनाथ नाथ
+दीजो दर्शन दीन नाथ
 ## Meaning
 
 O Lord Sai who is verily Lord Shiva, You are the one who bestows everything. We pray that You give us the eternal bliss. Please come and give Your Darshan. You are the Lord and savior of the helpless and the downtrodden.

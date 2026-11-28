@@ -30,6 +30,13 @@ Shyamala Komala Vaidehi Mohana Karuna Sagara Ram
 Bandha Vimochana Bhava Bhaya Bhanjana Bhaava Priya Sai Ram
 Sri Raghu Nandana Parama Niranjana Maruthi Sevita Ram
 
+## Lyrics (Devanagari)
+
+अरविंद लोचन आर्त जनावन पर्ती पुरीश्वर राम
+सुगुण मनोहर सुरुचिर रूप सुंदर नयनभी राम
+श्यामल कोमल वैदेही मोहन करुणा सागर राम
+बंध विमोचन भाव भय भंजन भाव प्रिय साई राम
+श्री रघु नंदन परम निरंजन मारुति सवित राम
 ## Meaning
 
 Lord Sai Ram, with eyes shaped like lotus petals, is the uplifter of the downtrodden in this world. His qualities, like His beautiful eyes, are bewitching to all. He is soft, dark-hued, the enchanter of Vaidehi (Sita), and is the ocean of compassion. Lord Sai Ram relieves us from all bondages to the world, removes fear and ignorance, and is the lover of His devotees. Glory to Lord Ram of the Raghu dynasty, the supremely pure one constantly worshipped by Maruthi (Hanuman).

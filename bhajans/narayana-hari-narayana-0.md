@@ -30,6 +30,12 @@ Nanda Govinda Ananda Narayana
 Narayana Hari Narayana
 Nanda Govinda Ananda Narayana (2)
 
+## Lyrics (Devanagari)
+
+नारायण हरि नारायण
+नंद गोविंद आनंद नारायण
+नारायण हरि नारायण
+नंद गोविंद आनंद नारायण (2)
 ## Meaning
 
 Glory to Lord Narayana, the abode of all beings. O Lord, You are Lord Hari, and Lord Krishna, the son of Nanda and the Lord of the cowherds. You are the Lord of bliss.

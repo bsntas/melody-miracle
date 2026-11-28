@@ -29,6 +29,13 @@ Pampa Teera Vasa Sharanam Ayyappa
 Parthi Puri Vasa Sharanam Ayyappa
 Swamiyey Sharanam Sharanam Ayyappa
 
+## Lyrics (Devanagari)
+
+भक्त जन लोल शरणम अय्यप्प
+मोहिनी बाल शरणम अय्यप्प [ भक्त जन ]
+पाम्प तीर वास शरणम अय्यप्प
+पर्ती पूरी वास शरणम अय्यप्प
+स्वामिये शरणम शरणम अय्यप्प
 ## Meaning
 
 I surrender to you Ayyappa the beloved of devotees and son of Mohini dwelling at shores of Pampa river. You are also Sai Baba of Parthi. O lord, I bow to you.

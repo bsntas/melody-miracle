@@ -17,6 +17,13 @@ Vighna Harana Dukha Harana Omkar Swaroopa
 Sri Ganesha Deva Sathya Sai Deva
 Mangala Kara Mangala Kara Sri Ganesha Deva
 
+## Lyrics (Devanagari)
+
+श्री गणेश जय गणेश सत्य साई देव
+सद्गुरु साई देव जगत गुरु देव [ श्री गणेश ... ]
+विघ्न हरण दुख हरण ओमकार स्वरूप
+श्री गणेश देव सत्य साई देव
+मंगल कर मंगल कर श्री गणेश देव
 ## Meaning
 
 Glory to Lord Ganesh, and Lord Sai, the true and Universal Guru. He removes obstacles and sorrows. He bestows good fortune and is the embodiment of the life-force (om)

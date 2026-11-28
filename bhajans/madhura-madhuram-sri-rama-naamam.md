@@ -31,6 +31,14 @@ Om Namo Partheeshwaraya
 Shirdeesha Naamam Partheesha Naamam
 Sri Rama Naamam Madhurathi Madhuram
 
+## Lyrics (Telugu)
+
+మధుర మధురం శ్రీ రామ నామం
+మరపురాని మధుర గీతం [ మధుర మధురం ... ]
+ఓం నమో షిర్దీశ్వరాయ
+ఓం నమో పార్వతీశ్వరాయ
+షిరిడీశ నామం పర్తీశ నామం
+శ్రీ రామ నామం మధురాతి మధురం
 ## Meaning
 
 Chant the name of Lord Rama which is sweetness personified. Songs on His glory are unforgettably sweet. Salutations to Lord Sai, Lord of Shirdi and Puttaparthi. The name of Sai and the name of Rama are the sweetest of all.

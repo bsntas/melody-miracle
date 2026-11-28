@@ -18,6 +18,14 @@ Antaryami Antaryami
 Karuna Karo Baba Deena Janon Ki
 Jariba Kari Baba Bhakthon Ko [ Sathya Sai ... ]
 
+## Lyrics (Devanagari)
+
+सत्य साई बाबा मुझे चरणों मे लो
+चरणों मे लो बाबा चरणोमे लो [ सत्य साई ... ]
+पर्ती के तुम हो स्वामी
+अंतर्यामी अंतर्यामी
+करुणा करो बाबा दीन जनों की
+जरीब करि बाबा भक्तों को [ सत्य साई ... ]
 ## Meaning
 
 Lord Sathya Sai, the indweller and the Lord of Parthi, please receive me at Your lotus feet and kindly show me mercy.

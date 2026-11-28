@@ -30,6 +30,14 @@ Allah Malik Sai Ram Bhajo
 Buddha Mahavir Sai Ram Bhajo
 Yesu Pitha Prabhu Sai Ram Bhajo [ Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+साई राम साई राम साई राम भजो
+सद्गुरु साई राम नाम भजो
+साई राम साई राम साई राम भजो [ साई राम ... ]
+अल्लाह मालिक साई राम भजो
+बुद्ध महावीर साई राम भजो
+येसु पिता प्रभु साई राम भजो [ साई राम ... ]
 ## Meaning
 
 Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Buddha, Mahavir and Jesus.

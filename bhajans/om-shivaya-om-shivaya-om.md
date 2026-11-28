@@ -31,6 +31,15 @@ Ghana Ghana Ghana Ghana Ghanta Bajey
 Jhanaka Jhanaka Jhan Payal Baajey Kailasa Vasa Uma Pathey
 Trishoola Uma Pathey Trinetra Gowri Pathey (2)
 
+## Lyrics (Devanagari)
+
+ॐ शिवाय ॐ शिवाय ॐ शिवाय
+शम्भो शंकर साम्ब सदाशिव हर हर शंकर जय हे
+हर हर शंकर जय हे [ ॐ शिवाय ... ]
+दम दम दम दम डमरू बाजे
+घन घन घन घन घंटा बजे
+झनक झनक जहां पायल बाजे कैलास वास उमा पते
+त्रिशूल उमा पते त्रिनेत्र गौरी पते (2)
 ## Meaning
 
 Chant the mantra " Om Shivaya". Chant the name of the Lord of Uma, Resident of Kailasa (pure hearts), Holder of the Trishoola (Trident), the Three-Eyed One, Lord Shiva. Lord Shiva, who enjoys the cosmic dance along with the rhythm of the Damaru (small drum) and the sound of bells.

@@ -28,6 +28,12 @@ Patitha Pavana Rama Harey Jaya Raghava Sundara Ram
 Deenodharana Rama Harey Jaya Maruti Sevitha Ram
 Jaya Jaya Ram Jaya Raghu Ram Janaki Jeevana Ram
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम जय जय राम जानकी जीवन राम
+पतित पावन राम हरे जय राघव सुंदर राम
+दीनोद्धारण राम हरे जय मारुती सेवित राम
+जय जय राम जय रघु राम जानकी जीवन राम
 ## Meaning
 
 Victory to Lord Rama, the embodiment of auspiciousness, the very life of Janaki (Sita) the uplifter of downtrodden, the beautiful one from Raghu dynasty, who sanctifies the sinners and the one who is worshipped by Maruti (Hanuman).

@@ -27,6 +27,13 @@ Ahalyodharaka Rama Sri Rama
 Maruti Sevitha Rama Sri Rama
 Sri Rama Jaya Rama Jaya Jaya Rama (3)
 
+## Lyrics (Devanagari)
+
+कौसल्या राम कारुण्य धाम
+रावण मर्दन राम श्री राम [ कौसल्या ... ]
+अहल्योद्धारक राम श्री राम
+मारुती सेवित राम श्री राम
+श्री राम जय राम जय जय राम (3)
 ## Meaning
 
 Oh Rama! the abode of compassion, You are the beloved of Kausalya, slayer of Ravana, redeemer of Ahalya from her curse. Victory to You Rama, who is served by Maruti (monkey God).

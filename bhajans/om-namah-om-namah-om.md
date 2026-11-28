@@ -32,6 +32,16 @@ Madanaantaka Hey Namah Om
 Om Namah Om Namah Om (3)
 Madanaantaka Hey Namah Om
 
+## Lyrics (Devanagari)
+
+ॐ नमः ॐ नमः ॐ मदनांतक हे नमः ॐ
+ॐ नमः ॐ नमः ॐ करुणाकर हे नमः ॐ
+ॐ नमः ॐ नमः ॐ गंगाधर हे नमः ॐ
+ॐ नमः ॐ नमः ॐ जगदीश्वर हे नमः ॐ
+मदनांतक हे नमः ॐ
+
+ॐ नमः ॐ नमः ॐ (3)
+मदनांतक हे नमः ॐ
 ## Meaning
 
 Chant the name of Lord Shiva, the one who is synonymous with the primordial and cosmically resonant sound of “Om.” Bearing the Ganges in His matted locks, He is the destroyer of desires, the embodiment of compassion, and the Lord of the entire Universe.

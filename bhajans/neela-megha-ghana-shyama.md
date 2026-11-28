@@ -20,6 +20,16 @@ Sai Prabho He Nandalala
 Surdas Ke Giridhari
 Gopi Mohana Nandalala
 
+## Lyrics (Devanagari)
+
+नील मेघ घन श्याम
+मुरली लोल घन श्याम
+राधा माधव श्याम
+मीरा के प्रभु श्याम
+साई कृष्ण हे गिरिधारी
+साई प्रभो हे नंदलाल
+सूरदास के गिरिधारी
+गोपी मोहन नंदलाल
 ## Meaning
 
 Sai is the dark-hued Lord Krishna, the divine flute player, Lord of Radha and Meera, the darling son of Nanda, Lord of Sudras (a devotee), and the delight of Gopis.

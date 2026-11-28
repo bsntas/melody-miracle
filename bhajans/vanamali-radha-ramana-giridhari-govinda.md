@@ -32,6 +32,15 @@ Narayana Govinda (6)
 Narayana Narayana Narayana Govinda
 Narayana Govinda (3)
 
+## Lyrics (Devanagari)
+
+वनमाली राधा रमन गिरिधारी गोविंद
+नील मेघ सुंदर नारायण गोविंद [ वनमाली राधा ... ]
+भक्त हृदय मंदार भानु कोटि सुंदर
+नंद नंद गोप वृंद नारायण गोविंद
+नारायण गोविंद (6)
+नारायण नारायण नारायण गोविंद
+नारायण गोविंद (3)
 ## Meaning
 
 Chant the name of Lord Govinda (Krishna) who wears a garland of forest flowers, who lifted the Govardhana hill and the beloved of Radha. He is beautiful with dark-blue complexion and is none other than Lord Narayana. He is like the Mandara flower in the hearts of His devotees, effulgent like a million Suns, the son of Nanda and one among the cowherds of Brindavan.

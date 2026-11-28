@@ -29,6 +29,12 @@ Sharanagatha Palana Jaya Jagadodharana [ Jaya Jaya ... ]
 Rajeeva Dala Lochana Jaya Jagadanandana
 Rajadhi Raja Ramachandra Sai Jaga Vandana
 
+## Lyrics (Devanagari)
+
+जय जय रघु नंदन जय जानकी जीवन
+शरणागतः पालन जय जगदोद्धारण [ जय जय ... ]
+राजीव दल लोचन जय जगदानन्दन
+राजाधि राज रामचंद्र साई जग वंदन
 ## Meaning
 
 Extol the lotus-eyed son of Raghu clan, Lord Rama, the very life of Mother Janaki, the sustainer of Universe and protector of those who surrender to Him. He is the king of kings who is the source of delight to the Universe. He is verily Lord Sai who is worshipped by all.

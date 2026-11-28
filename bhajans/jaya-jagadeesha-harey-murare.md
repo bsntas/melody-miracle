@@ -29,6 +29,12 @@ Jaya Jagannatha Janardhana [ Jaya Jagadeesha ... ]
 Jaya Vanamali Jaya Giridhari
 Jaya Jaya Sri Hari Sai Murari
 
+## Lyrics (Devanagari)
+
+जय जगदीश हरे मुरारे
+जय जगन्नाथ जनार्धन [ जय जगदीश ... ]
+जय वनमाली जय गिरिधारी
+जय जय श्री हरि साई मुरारी
 ## Meaning
 
 Victory to the Lord of the Universe, Lord Krishna, who is the inner motivator of all, who wears a garland of jungle flowers and who annihilated demon Mura.

@@ -27,6 +27,11 @@ Mana Mohana Murali Gopala Jaya Govinda Radhey Gopala
 Pandari Natha Jaya Hari Vittala
 Govardhana Giridhari Gopala
 
+## Lyrics (Devanagari)
+
+मन मोहन मुरली गोपाल जय गोविंद राधे गोपाल
+पंढरी नाथ जय हरि विट्टल
+गोवर्धन गिरिधारी गोपाल
 ## Meaning
 
 Gopala with the flute in His hands has a bewitching form, which lures the mind, one who lifted the Govardhan hill to save His devotees is also Lord Vittala of Pandharpur.

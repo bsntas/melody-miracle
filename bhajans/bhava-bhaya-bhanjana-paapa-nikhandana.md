@@ -36,6 +36,19 @@ Pranava Swaroopa Sai Narayana
 Sai Ko Pehchaan
 Sai Pavana Naam
 
+## Lyrics (Devanagari)
+
+भाव भय भंजन पाप निखंडन
+साई तेरो नाम
+साई पावन नाम
+पुट्टपर्ती पावन त्रिवेणी
+साई दर्श स्नान
+साई पावन नाम
+भजन कीर्तन नाम स्मरण
+साई पावन नाम
+प्रणव स्वरूप साई नारायण
+साई को पहचान
+साई पावन नाम
 ## Meaning
 
 O Lord Sai, Your sacred name when chanted redeems one from fear of worldly miseries and destroys the sins. Your abode Puttaparthi is sacred. Your darshan, worship, bhajan everything is sacred. O Lord Sai Narayana, You are the embodiment of the primordial sound Om (Pranava). Let it be known that Sai is the Supreme Lord.

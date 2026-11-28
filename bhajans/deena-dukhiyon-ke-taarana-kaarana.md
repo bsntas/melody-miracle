@@ -31,6 +31,14 @@ Adi Narayana Sai
 Alakh Niranjan Bhava Bhaya Bhanjana
 Parthi Narayana Sai (2)
 
+## Lyrics (Devanagari)
+
+दीन दुखियों के तारण कारण
+तुम हो ईस मसीह ओ साई बाबा [ दीन दुखियों ... ]
+धर्म उद्धरण भक्त परायण
+आदि नारायण साई
+अलख निरंजन भाव भय भंजन
+पर्ती नारायण साई (2)
 ## Meaning
 
 O Lord Sai Baba, You are the destroyer of the miseries and pain of the destitute, You are the Supreme Lord descended for the revival or upliftment of righteousness and for guiding the devotees. O Lord Sai, You are the imperceptible and faultless and are the destroyer of the fear of the cycle of birth and death. O Sai, resident of Parthi, You are verily Lord Narayana.

@@ -25,6 +25,10 @@ S R1 G1 M2 P D1 N2 SS N2 D1 P M2 G1 R1 SIn the Key of C:C C# E♭ F# G G# B C C 
 Om Namah Shivaya Shivaya Namah Om (2)
 Shivaya Namah Om Namah Shivaya (2)
 
+## Lyrics (Devanagari)
+
+ॐ नमः शिवाय शिवाय नमः ॐ (2)
+शिवाय नमः ॐ नमः शिवाय (2)
 ## Meaning
 
 Chant the mantra 'Om Namah Shivaya' - I bow down to Lord Shiva, the bestower of Liberation.

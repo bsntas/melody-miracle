@@ -29,6 +29,12 @@ Omkara Rama Prashanthi Rama
 Parabrahma Sathya Sai Rama
 Kamalesha Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+करुणांत रंग करिराज वरद कमलेश श्री साई राम
+ओमकार राम प्रशांति राम
+परब्रह्म सत्य साई राम
+कमलेश श्री साई राम
 ## Meaning
 
 Glory to the lotus-eyed and compassionate Lord Sai Rama, the one who saved the elephant king Gajendra, as Lord Narayana. He is the embodiment of Om and the Supreme Lord whose abode is Prashanthi Nilayam at Puttaparthi.

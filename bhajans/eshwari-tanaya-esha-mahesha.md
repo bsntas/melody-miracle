@@ -28,6 +28,13 @@ Parthi Pureesha Hey Paramesha
 Sharanam Sharanam Partheeshwara
 Sharanam Sharanam Sayeeshwara (2)
 
+## Lyrics (Devanagari)
+
+ईश्वरी तनय ईश महेश
+शम्भो शंकर सदाशिव
+पर्ती पुरीश हे परमेष
+शरणम शरणम पर्तीश्वर
+शरणम शरणम साईश्वर (2)
 ## Meaning
 
 O Lord Mahesha (Shiva), You have incarnated as Sai, the son of mother Eshwaramba. O Lord, You are the embodiment of bliss and auspiciousness. You are the supreme Lord of Parthi. We surrender unto Your lotus feet, O Lord Sai.

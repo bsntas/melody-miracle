@@ -29,6 +29,14 @@ Paapa Vimochana Shashi Shekara
 Lingodhbhavakara Sai Shankara
 Parthi Puri Shankara Shambho Shankara (2)
 
+## Lyrics (Devanagari)
+
+शंकर शंकर चंद्रशेखर
+चंद्रमौलि शंकर शम्भो शंकर (2)
+गंगा जटाधर गौरी शंकर
+पाप विमोचन शशि शेखर
+लिंगोद्भवकर साई शंकर
+पर्ती पूरी शंकर शम्भो शंकर (2)
 ## Meaning
 
 Salutations to Lord Shankara (also known as Chandramouli and Shambho) the one who holds the Ganges in His Locks, the one who is worshipped as the consort of Mother Gowri, the one who holds the crescent Moon on His head and to the Sai Shankara who creates the sacred Lingam.

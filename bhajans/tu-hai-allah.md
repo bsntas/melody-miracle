@@ -30,6 +30,13 @@ Jab Bhi Pukaara, Tu Chala Aaya, Jo Naam Chaha, Vaisa Hi Paaya
 Har Ek Dil Ne, Tumko Hi Gaaya
 (Narayana Narayana Narayana)
 
+## Lyrics (Devanagari)
+
+तू है अल्लाह, तू है मौला, तू यहोवाह, महावीर
+तू अहुर, तू है बुद्ध, नानक कृष्ण, नारायण (नारायण) [ तू है अल्लाह ... ]
+जब भी पुकार, तू चल आय, जो नाम चाह, वैस ही पाय
+हर एक दिल ने, तुमको ही गाय
+(नारायण नारायण नारायण)
 ## Meaning
 
 O Lord, You are verily Allah, Maulah, Jehovah, Mahavira, Ahura Mazda, Buddha, Guru Nanak, Krishna, and Narayana. You came whenever I called, and whatever name I call, You come to me! Your glory is sung in every heart.

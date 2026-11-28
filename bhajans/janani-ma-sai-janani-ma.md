@@ -30,6 +30,13 @@ Dharma Vahini Ma Dhyana Vahini Ma
 Prashanthi Vahini Chira Sukha Dayini
 Jaya Jaya Sai Ma
 
+## Lyrics (Devanagari)
+
+जननी माँ साई जननी माँ (3)
+प्रेम वाहिनी माँ ज्ञान वाहिनी माँ
+धर्म वाहिनी माँ ध्यान वाहिनी माँ
+प्रशांति वाहिनी चीर सुख दायिनी
+जय जय साई माँ
 ## Meaning
 
 O Mother Sai, You are verily the free flowing rivers of Love, Wisdom, Righteousness, Meditation and Supreme Peace reaching out to the far corners of the world and conferring long lasting Happiness on Everyone. Glory to Thee, O Mother.

@@ -26,6 +26,12 @@ Sai Charanam Sada Smarami [ Sadguru Charanam ]
 Shankara Charanam Sada Smarami
 Pankaja Charanam Pranamamyaham
 
+## Lyrics (Devanagari)
+
+सद्गुरु चरणम सदा स्मरामि
+साई चरणम सदा स्मरामि [ सद्गुरु चरणम ]
+शंकर चरणम सदा स्मरामि
+पंकज चरणम प्रणमाम्यहम
 ## Meaning
 
 Meditate upon the Lotus Feet of Divine Master. I offer obeisance by prostrating at the auspicious Lotus Feet of Lord Sai. Oh Shankara, I constantly meditate on Your Lotus Feet and offer my obeisance.

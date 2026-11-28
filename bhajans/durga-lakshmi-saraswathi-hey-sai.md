@@ -26,6 +26,12 @@ Sai Jaganmata Mata Sai Jaganmata [ Durga Lakshmi ... ]
 Veena Vadini Saraswathi Hey Sai Jaganmata
 Durga Lakshmi Amba Bhavani Sai Jaganmata [ Sai Jaganmata ]
 
+## Lyrics (Devanagari)
+
+दुर्गा लक्ष्मी सरस्वती हे साई जगन्माता
+साई जगन्माता माता साई जगन्माता [ दुर्गा लक्ष्मी ... ]
+वीणा वादिनी सरस्वती हे साई जगन्माता
+दुर्गा लक्ष्मी अम्बा भवानी साई जगन्माता [ साई जगन्माता ]
 ## Meaning
 
 Hey Sai, the universal mother. You are goddess Durga, Lakshmi and Saraswathi who plays the divine Veena.

@@ -16,6 +16,12 @@ Govardhanodhara Govinda Krishna
 Meera Ke Prabhu Mohana Krishna
 Parthipureeshwara Sri Sai Krishna
 
+## Lyrics (Devanagari)
+
+गोकुल बाल गोपाल कृष्ण
+गोवर्धनोद्धार गोविंद कृष्ण
+मीरा के प्रभु मोहन कृष्ण
+पारथीपुरीश्वर श्री साई कृष्ण
 ## Meaning
 
 In Gokula, you were Gopala Krishna. For Mira, you were Lord Mohana Krishna, the captivating Lord playing your flute. You lifted the Govardhana mountain. In Puttaparthi, you are Lord Sai Krishna.

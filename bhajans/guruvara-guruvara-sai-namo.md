@@ -28,6 +28,12 @@ Sadguru Satchidananda Namo [ Guruvara ... ]
 Veda Gamanutha Sai Namo
 Naada Priya Shiva Baba Namo
 
+## Lyrics (Devanagari)
+
+गुरुवर गुरुवर साई नमो
+सद्गुरु सत्चिदानंद नमो [ गुरुवर ... ]
+वेद गमनथ साई नमो
+नाद प्रिय शिव बाबा नमो
 ## Meaning
 
 Salutations to Sai, our guru (preceptor) who grants us boons. He is the embodiment of existence, awareness and bliss, the essence of Vedas, lover of divine music and the primordial sound Om.

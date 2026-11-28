@@ -33,6 +33,16 @@ Nacherey Nacherey Shiva Raja
 Nacherey Nacherey Nataraja
 Nacherey Nacherey Sai Bhola
 
+## Lyrics (Devanagari)
+
+घनन घनन घंटा बाजे पायलिया
+धिमिता धिमिता धिम् धिम् नाचे साई शिव [ घनन घनन ... ]
+मृदंग वीणा डमरू बाजे
+तांडव नाचे घुंगरू बाजे
+नाचे रे नाचे रे नटराज
+नाचे रे नाचे रे शिव राज
+नाचे रे नाचे रे नटराज
+नाचे रे नाचे रे साई भोला
 ## Meaning
 
 The bells in the Temple and the anklets on Lord Shiva's feet resound as He dances. All musical instruments such as the Mridangam, Veena and Damaru resound in the glory of His name. O Lord of dance, dance the Tandava (cosmic dance). Lord Sai is verily Lord Shiva, the Lord of the innocent.

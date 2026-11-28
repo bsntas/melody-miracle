@@ -29,6 +29,12 @@ Gowri Tanaya Gajanana [ Gajavadana ... ]
 Jai Jai Jai Jai Gajanana (3)
 Devadi Deva Gajanana [ Gowri Tanaya ... ]
 
+## Lyrics (Devanagari)
+
+गजवदन गजानन
+गौरी तनय गजानन [ गजवदन ... ]
+जय जय जय जय गजानन (3)
+देवादि देव गजानन [ गौरी तनय ... ]
 ## Meaning
 
 Victory to the Lords of Lords, Lord Gajanana, the elephant-faced Lord, the beloved son of Mother Gowri. Chant the different names of Lord Ganesha.

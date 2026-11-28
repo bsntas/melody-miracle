@@ -27,6 +27,13 @@ Rama Rama Ravikula Soma
 Ravikula Soma Ravikula Soma [ Rama Rama Ravikula ... ]
 Ravana Samhara Ranadheera
 
+## Lyrics (Devanagari)
+
+राम राघव
+रंजीत रूप हे राजीव लोचन [ राम राघव ... ]
+राम राम रविकुल सोम
+रविकुल सोम रविकुल सोम [ राम राम रविकुल ... ]
+रावण संहार रणधीर
 ## Meaning
 
 Rama, otherwise known as Raghava, attracts all with His Form, the lotus eyed One. The doyen of Ravi lineage, the indomitable warrior who annihilated the demon Ravana.

@@ -27,6 +27,13 @@ Ananda Nanda Gopi Ranjana Niranjana
 Sri Rama Raghu Nandana
 Ghana Shyama Yadu Nandana
 
+## Lyrics (Devanagari)
+
+श्री राम रघु नंदन घन श्याम यदु नंदन
+श्री रंग नंद नंदन श्री रंग नंद नंदन
+आनंद नंद गोपी रंजन निरंजन
+श्री राम रघु नंदन
+घन श्याम यदु नंदन
 ## Meaning
 
 Chant the holy name of Sri Rama who is of Raghu dynasty. He is none other than Ghana Shyama, Yadu Nandana, Sri Ranga (All names of Vishnu and Krishna) bestowing bliss and the one who is adored by Gopikas.

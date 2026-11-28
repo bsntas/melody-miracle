@@ -29,6 +29,13 @@ Gananatha Gananatha
 Pranava Swaroopa Gananatha
 Parthi Pureeshwara Gananatha [ Gajanana Hey ... ]
 
+## Lyrics (Devanagari)
+
+विघ्न विनाशक गणनाथ
+गजानन हे गजवदन
+गणनाथ गणनाथ
+प्रणव स्वरूप गणनाथ
+पर्ती पुरीश्वर गणनाथ [ गजानन हे ... ]
 ## Meaning
 
 The elephant faced Lord Ganesha is the leader of ganaas (the attendants of Lord Shiva) and the destroyer of all obstacles. He is the embodiment of primordial sound "Om". He is verily Lord Sai who resides in Parthi.

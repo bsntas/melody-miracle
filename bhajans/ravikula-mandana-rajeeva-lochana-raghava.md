@@ -30,6 +30,12 @@ Vasudeva Nandana Bandha Vimochana Keshava [ Ravikula Mandana ... ]
 Karuna Niketana Krishna Janardhana Yadava
 Sri Madhusudhana Murali Mohana Madhava
 
+## Lyrics (Devanagari)
+
+रविकुल मंडन राजीव लोचन राघव
+वासुदेव नंदन बंध विमोचन केशव [ रविकुल मंडन ... ]
+करुणा निकेतन कृष्ण जनार्धन यादव
+श्री मधुसूदन मुरली मोहन माधव
 ## Meaning
 
 Lord Sai took the form of Lord Rama of Raghu dynasty. In Dwapara age, He was the son of Vasudeva, as Krishna, who liberates us from bondage. He is the abode of compassion, the protector of all, the one who conquered the demon Madhu and the one who enchants all with the melody from His flute.

@@ -31,6 +31,14 @@ Godavari Thata Vasi Hey Sai Rama
 Prema Sai Natha Avatara Sai Rama
 Sarvatma Swaroopa Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा प्रिय नंदन हे साई राम
+इक्ष्वाकु वंश दीप हे साई राम
+देवगिरि सुत साई शिरडी साई राम
+गोदावरी तत वासी हे साई राम
+प्रेम साई नाथ अवतार साई राम
+सर्वात्म स्वरूप सत्य साई राम
 ## Meaning
 
 Glory to Lord Sai, the darling son of Mother Eshwaramba who incarnated as Lord Rama, the radiant lamp of the Ishvaku lineage, who is verily Lord Sai of Shirdi, the son of Devagiri amma. Glory to the one who resides on the banks of river Godavari, who is the very incarnation of Love, who is the embodiment of every soul, Lord Sathya Sai Rama.

@@ -30,6 +30,13 @@ Sundaraya Namah Om Sura Vandithaya Namah Om [ Om Namo ... ]
 Kaaranaya Namah Om Narayanaya Namah Om
 Eshwaraya Namah Om Sayeeshwaraya Namah Om
 
+## Lyrics (Devanagari)
+
+ॐ नमो नमः ॐ नमः ॐ नमः ॐ
+अच्युताय नमः ॐ अनन्थय नमः ॐ
+सुन्दराय नमः ॐ सुर वन्दिताय नमः ॐ [ ॐ नमो ... ]
+कारणाय नमः ॐ नारायणाय नमः ॐ
+ऐश्वर्य नमः ॐ साईश्वराय नमः ॐ
 ## Meaning
 
 Bow to Lord Narayana in reverence and humility, revere Him as He is the source of beauty, the undecaying, infinite one who is adored by the pious. He is the primal cause of creation and the indweller of all beings. Prayerful salutations to Lord Sai, the very incarnation of Lord Narayana.

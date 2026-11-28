@@ -32,6 +32,16 @@ Kahin Teerath Mey Kahin Moorat Mey
 Parthi Puri Ke Prabhu Sai Bhagawan
 Darshan Do Darshan Do [ Darsha Dikhao ... ]
 
+## Lyrics (Devanagari)
+
+कहाँ मैं ढूँढूँ हे भगवान
+दर्शन दो दर्शन दो
+दर्श दिखाओ मेरे साई भगवान
+कहीं मंदिर मे कहीं मस्जिद मे
+अपने हृदय मे है भगवान
+कहीं तीरथ मे कहीं मूरत मे
+पर्ती पूरी के प्रभु साई भगवान
+दर्शन दो दर्शन दो [ दर्श दिखाओ ... ]
 ## Meaning
 
 Where shall I search for You, Oh Sai Bhagawan? Grant us Your Divine Darshan. The Lord is not only found in the deities of temples, mosques or holy places but also within our hearts. Grant us Your Darshan Oh Sai Bhagawan.

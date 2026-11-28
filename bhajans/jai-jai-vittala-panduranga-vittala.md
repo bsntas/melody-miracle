@@ -28,6 +28,11 @@ Jai Jai Vittala Panduranga Vittala
 Pundarika Varada Panduranga Vittala
 Jai Jai Vittala Panduranga Vittala [ Pundarika ... ]
 
+## Lyrics (Devanagari)
+
+जय जय विट्टल पांडुरंग विट्टल
+पुण्डरीक वरद पांडुरंग विट्टल
+जय जय विट्टल पांडुरंग विट्टल [ पुण्डरीक ... ]
 ## Meaning
 
 Sing the praises of Lord Vittala, standing on a brick. Victory to Lord Panduranga Vittala who blessed His devotee Pundarika.

@@ -28,6 +28,14 @@ Yuga Avatari Leeladhari (2)
 Parthi Pureeshwara Prabhu Giridhari
 Narahari Roopa Sai Giridhari
 
+## Lyrics (Devanagari)
+
+श्रवण करो मनन करो
+साई महिमा साई महिमा
+त्रिखंड नाचे साई महिमा से (2) [ श्रवण करो ... ]
+युग अवतारी लीलाधारी (2)
+पर्ती पुरीश्वर प्रभु गिरिधारी
+नरहरि रूप साई गिरिधारी
 ## Meaning
 
 Listen and meditate on the glory of the Avatar of this Age, Lord Sai, residing in Parthi, who is none other than Lord Krishna in human form. The three worlds dance to His melody. (As per Indian Mythology the three worlds are Sky, Earth and the sub-terrain below the ocean).

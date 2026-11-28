@@ -29,6 +29,12 @@ Pandari Ranga Harey Vittala [ Purandara Ranga ... ]
 Narahari Ranga Harey Vittala
 Murahara Ranga Harey Vittala
 
+## Lyrics (Devanagari)
+
+पुरंदर रंग हरे विट्टल
+पंढरी रंग हरे विट्टल [ पुरंदर रंग ... ]
+नरहरि रंग हरे विट्टल
+मुरहर रंग हरे विट्टल
 ## Meaning
 
 Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the Lord of Pandharpur, Murahara Ranga, the glorious one who slayed the demon Mura. Chant the name of Lord Hari, who has taken human form.

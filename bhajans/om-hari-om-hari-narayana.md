@@ -30,6 +30,14 @@ Hey Madhusudhana Hari Narayana
 Keshava Madhava Sathya Narayana (2)
 Hari Om Sai Hari Om
 
+## Lyrics (Devanagari)
+
+ॐ हरि ॐ हरि नारायण
+नारायण सत्य नारायण
+हरि ॐ साई हरि ॐ [ ॐ हरि ॐ ... ]
+हे मधुसूदन हरि नारायण
+केशव माधव सत्य नारायण (2)
+हरि ॐ साई हरि ॐ
 ## Meaning
 
 Sing the glory of Lord Narayana also hailed as Hari and Sathya Narayana. Glory to the one worshipped as Madhusudhana, Keshava and Madhava, who has incarnated as Lord Sai.

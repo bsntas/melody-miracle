@@ -30,6 +30,14 @@ O Merey Sai Bhagawan
 Hrudaya Mandir Mey Aao Sai Merey
 Deejo Krupa Vardaan [ Tum Ho ... ]
 
+## Lyrics (Devanagari)
+
+हे अनाथ नाथ साई तुम हो अंतर्यामी
+तुम हो मेरे भगवान
+दीन दुख भंजन सहारा दो मुझे
+ओ मेरे साई भगवान
+हृदय मंदिर मे आओ साई मेरे
+दीजो कृपा वरदान [ तुम हो ... ]
 ## Meaning
 
 Oh Sai! You are verily my Lord, for You are the indweller and champion of distraught and helpless. Oh Lord! Take up my cause for You are the one who destroys the sorrows of the forlorn. Enter the temple of my heart and shower Your blessings.

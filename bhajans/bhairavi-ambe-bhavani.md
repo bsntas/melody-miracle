@@ -30,6 +30,12 @@ Jagadambe Ma Jagat Janani [ Amba Bhairavi ... ]
 Narayani Patitha Pavani
 Parthi Purandari Sai Janani
 
+## Lyrics (Devanagari)
+
+भैरवी अम्बे भवानी (अम्बा)
+जगदम्बे माँ जगत जननी [ अम्बा भैरवी ... ]
+नारायणी पतित पावनि
+पर्ती पुरंदरी साई जननी
 ## Meaning
 
 Glory be to Lord Sai of Puttaparthi, the Mother Goddess, who is the source, support and mother of the Universe. She is the savior of the fallen.

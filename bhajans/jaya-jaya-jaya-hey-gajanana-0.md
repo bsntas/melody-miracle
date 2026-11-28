@@ -29,6 +29,13 @@ Parvathi Nandana Gajanana
 Pashupathi Tanaya Gajanana
 Adi Poojya Deva Gajanana
 
+## Lyrics (Devanagari)
+
+जय जय जय हे गजानन
+गजानन हे गजवदन [ जय जय जय हे ... ]
+पार्वती नंदन गजानन
+पशुपति तनय गजानन
+आदि पूज्य देव गजानन
 ## Meaning
 
 Glory to the elephant-faced Lord Ganesha, the son of Mother Parvathi and Lord Shiva, and the one who is offered the foremost prayers.

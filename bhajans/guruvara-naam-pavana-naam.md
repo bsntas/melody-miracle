@@ -30,6 +30,13 @@ Guruvara Naam Pavana Naam
 Sadguru Sai Baba Naam
 Jai Guru Sadguru Nanak Naam Jai Bolo Sai Baba Naam
 
+## Lyrics (Devanagari)
+
+गुरुवर नाम पावन नाम
+सद्गुरु नाम गुरु नानक नाम
+गुरुवर नाम पावन नाम
+सद्गुरु साई बाबा नाम
+जय गुरु सद्गुरु नानक नाम जय बोलो साई बाबा नाम
 ## Meaning
 
 Sing the names of the Guru - Guru Nanak and Sai Baba; these names purify one's heart.

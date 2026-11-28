@@ -27,6 +27,12 @@ Parthi Pureeshwara Sai Gajanana [ Gajanana ... ]
 Parvathi Nandana Varada Gajanana
 Parama Dayakara Sai Gajanana
 
+## Lyrics (Devanagari)
+
+गजानन गजानन
+पर्ती पुरीश्वर साई गजानन [ गजानन ... ]
+पार्वती नंदन वरद गजानन
+परम दयाकर साई गजानन
 ## Meaning
 
 O Lord Ganesha, elephant-faced one, You are verily Lord Sai, the Lord of Parthi. O Son of Mother Parvathi, You are the conferrer of boons and are supremely compassionate.

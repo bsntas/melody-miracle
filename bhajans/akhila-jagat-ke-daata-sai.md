@@ -32,6 +32,15 @@ Karuna Nidhey Shirdi Vasa (Parthi Vasa)
 Deena Janavana Parthi Mahesha
 Shirdi Nivasi Bhagawan [ Darshan Do ... ]
 
+## Lyrics (Devanagari)
+
+अखिल जगत के दाता साई
+शिरडी निवासी भगवान
+दर्शन दो भगवान (साई)
+कलिमल भंजन परम दयाघन
+करुणा निधे शिरडी वास (पर्ती वास)
+दीन जनावन पर्ती महेश
+शिरडी निवासी भगवान [ दर्शन दो ... ]
 ## Meaning
 
 O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are the supreme reserve of compassion and kindness. Annihilate our acquired impurities. O Lord of Parthi, You are the refuge of the forlorn.

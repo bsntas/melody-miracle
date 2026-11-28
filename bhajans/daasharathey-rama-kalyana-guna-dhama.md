@@ -28,6 +28,12 @@ Rama Sri Rama Rameshwara Rama [ Daasharathey Rama ... ]
 Bhadrachala Rama Patitha Pavana Rama
 Ahalyodharaka Rama Puttaparthi Sai Rama
 
+## Lyrics (Devanagari)
+
+दाशरथे राम कल्याण गुण धाम
+राम श्री राम रामेश्वर राम [ दाशरथे राम ... ]
+भद्राचल राम पतित पावन राम
+अहल्योद्धारक राम पुट्टपर्ती साई राम
 ## Meaning
 
 O Lord Rama, son of Dasharatha, You are the abode of all virtues and auspiciousness, saviour and up-lifter of afflicted. You freed Ahalya from her curse. You reside in Rameshwaram, Bhadrachalam and in Puttaparthi as Lord Sai Rama.

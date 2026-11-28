@@ -29,6 +29,12 @@ Kamakoti Nilayey Kamakshi [ Madura Puri ... ]
 Kashi Puradheeshwari Vishweshwari
 Parthi Puradheeshwari Sayeeshwari
 
+## Lyrics (Devanagari)
+
+मदुरै पूरी निलये मिनाक्षी
+कामकोटि निलये कामाक्षी [ मदुरै पूरी ... ]
+काशी पुराधीश्वरी विश्वेश्वरि
+पर्ती पुराधीश्वरी साईश्वरी
 ## Meaning
 
 Goddess Meenakshi has Her Abode in Madurai while Kamakshi has Her Abode in Kancheepuram, Vishweshwari has Her Abode in Kashi and Sayeeshwari has Her Abode in Parthi.

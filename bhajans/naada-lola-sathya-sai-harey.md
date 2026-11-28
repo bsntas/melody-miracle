@@ -26,6 +26,12 @@ Nagabharana Sai Harey [ Naada Lola ]
 Nandi Vahana Sai Harey
 Namo Namo Shiva (Sathya) Sai Harey
 
+## Lyrics (Devanagari)
+
+नाद लोल सत्य साई हरे
+नागभरण साई हरे [ नाद लोल ]
+नंदी वाहन साई हरे
+नमो नमो शिव (सत्य) साई हरे
 ## Meaning
 
 I bow to the lover of music, Sathya Sai One who adorns the snake as an ornament The one who rides on the bull - Nandi. I bow down to that Shiva, who is none other than Sathya Sai.

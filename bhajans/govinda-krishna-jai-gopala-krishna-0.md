@@ -29,6 +29,12 @@ Krishna Krishna Radha Krishna Govinda Krishna Gopala Krishna [ Govinda ... ]
 Keshava Madhava Sai Narayana Govinda Govinda Narayana
 Nandalala Vraja Bala Hey Sai Narayana Krishna Krishna
 
+## Lyrics (Devanagari)
+
+गोविंद कृष्ण जय गोपाल कृष्ण जय गोविंद गोविंद गोविंद गोपाल जय
+कृष्ण कृष्ण राधा कृष्ण गोविंद कृष्ण गोपाल कृष्ण [ गोविंद ... ]
+केशव माधव साई नारायण गोविंद गोविंद नारायण
+नंदलाल व्रज बाल हे साई नारायण कृष्ण कृष्ण
 ## Meaning
 
 Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to the son of Nanda and the darling child of Vraja.

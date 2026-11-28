@@ -27,6 +27,12 @@ Bhajorey Sai Ram Ram Ram
 Mangala Naama Bhajorey Manuva
 Mayi Sita Ram Ram Ram
 
+## Lyrics (Devanagari)
+
+भजो मन राम भजो मन राम
+भजो रे साई राम राम राम
+मंगल नाम भजो रे मनुवा
+मयी सीता राम राम राम
 ## Meaning
 
 O Mind! Chant the auspiciousness name of Lord Ram and Lord Sai Ram. Worship Lord Ram, the Lord of Mother Sita.

@@ -28,6 +28,12 @@ Nis Din Barsat Nayan Hamarey [ Man Mandir ... ]
 Surdas Ke Shyama Murari
 Akhiyan Terey Darsha Ke Pyaasi (2)
 
+## Lyrics (Devanagari)
+
+मन मंदिर मे आओ गिरिधारी
+निस दिन बरसात नयन हमारे [ मन मंदिर ... ]
+सूरदास के श्याम मुरारी
+अखियां तेरे दर्श के प्यासी (2)
 ## Meaning
 
 O Lord Krishna, the one who lifted the Govardhana hill, please be seated in our minds, our eyes are shedding tears everyday because of separation from You. O Lord of Surdas, our eyes are pining to have Your Darshan.

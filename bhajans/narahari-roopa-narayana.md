@@ -28,6 +28,13 @@ Parthi Pureesha Narayana
 Paapa Vimochana Narayana
 Narayana Hari Narayana (4)
 
+## Lyrics (Devanagari)
+
+नरहरि रूप नारायण
+नाद स्वरूप नारायण
+पर्ती पुरीश नारायण
+पाप विमोचन नारायण
+नारायण हरि नारायण (4)
 ## Meaning
 
 Oh Lord Narayana! You are the abode of all beings; the form of Lion-faced Lord Narasimha! Oh Lord! You are the embodiment of divine music! Oh Lord of Puttaparthi! You are the Lord Who washes away our sins! Oh Lord Narayana, You are the ultimate refuge of all beings!

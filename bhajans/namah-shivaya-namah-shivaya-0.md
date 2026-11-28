@@ -29,6 +29,15 @@ Sai Nathaya Namah Om (Sathya)
 Vibhuti Sundara Jagadeka Esha
 Esha Sayeesha Shirdeesha (2)
 
+## Lyrics (Devanagari)
+
+नमः शिवाय नमः शिवाय
+शेकराय नमः ॐ (शशि)
+ताण्डवाय नमः ॐ
+लिंगेश्वराय लिंगोद्भवकर
+साई नाथाय नमः ॐ (सत्य)
+विभूति सुंदर जगदेक ईश
+ईश साईश शिरडीश (2)
 ## Meaning
 
 Prostrations to Shiva, One who has the moon on his crown of hair, One who is the great dancer of the Tandava (cosmic dance), who as Sathya Sai creates the divine Linga, Prostrations to that Sai Natha, Smeared in beautiful vibhuti, The one and only Lord, He is Sai of Shirdi.

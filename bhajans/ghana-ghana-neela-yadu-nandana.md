@@ -29,6 +29,12 @@ Ghana Shyama Sundara Mana Mohana
 Natavara Giridhara Gopalana
 Murali Manohara Madhusudhana
 
+## Lyrics (Devanagari)
+
+घन घन नील यदु नंदन
+घन श्याम सुंदर मन मोहन
+नटवर गिरिधर गोपालन
+मुरली मनोहर मधुसूदन
 ## Meaning
 
 Glory to Lord Krishna of the Yadu dynasty, the beautiful dark blue colored one who enchants the mind, the one who lifted the Govardhana mountain, the supreme dancer who fosters cows, the one holding the flute and the one who slayed the demon Madhu.

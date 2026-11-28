@@ -28,6 +28,12 @@ Jaya Jagadeesha Harey Jaya Jaya Sai Harey
 Keshava Roopa Sai Shareera Jaya Jagadeesha Harey
 Jaya Jagadeesha Harey Jaya Jaya Sai Harey (2)
 
+## Lyrics (Devanagari)
+
+जय जगदीश जय परमेष
+जय जगदीश हरे जय जय साई हरे
+केशव रूप साई शरीर जय जगदीश हरे
+जय जगदीश हरे जय जय साई हरे (2)
 ## Meaning
 
 Victory to the Sovereign Lord and Lord of the Universe Esha (Shiva) who Himself is Keshava and Sai.

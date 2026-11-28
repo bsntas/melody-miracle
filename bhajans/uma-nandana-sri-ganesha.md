@@ -19,6 +19,15 @@ Prema Pradatha Vighna Vinasha
 Ananda Dayaka Sai Ganesha
 Atmabhi Bodhaka Jai Sri Ganesha
 
+## Lyrics (Devanagari)
+
+उमा नंदन श्री गणेश
+गणेश गणेश गणेश
+बुद्धि प्रदाता साई गणेश
+पाहि प्रभो माम् साई गणेश
+प्रेम प्रदाता विघ्न विनाश
+आनंद दायक साई गणेश
+आत्माभि बोधक जय श्री गणेश
 ## Meaning
 
 Victory to Lord Ganesha, son of Mother Uma (Parvathi) who bestows intellect, love, bliss, and self-realization. Glory to Lord Ganesha, the remover of obstacles and protector of His devotees.

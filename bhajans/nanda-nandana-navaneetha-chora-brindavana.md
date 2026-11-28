@@ -28,6 +28,11 @@ Nanda Nandana Navaneetha Chora Brindavana Murari
 Shyam Sundara Madana Mohana Brindavana Murari
 Karuna Sagara Kamala Nayana Brindavana Murari  [ Shyama Sundara ... ]
 
+## Lyrics (Devanagari)
+
+नंद नंदन नवनीत चोर बृन्दावन मुरारी
+श्याम सुंदर मदन मोहन बृन्दावन मुरारी
+करुणा सागर कमल नयन बृन्दावन मुरारी  [ श्याम सुंदर ... ]
 ## Meaning
 
 Glory to the son of Nanda, Lord Krishna, the one who stole butter and who played in Brindavan. O Lord, You are the dark complexioned one with a beautiful and enchanting form and the one who resides in Brindavan. Glory to the the lotus-eyed one who is an ocean of compassion.

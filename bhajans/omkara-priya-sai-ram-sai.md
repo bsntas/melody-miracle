@@ -30,6 +30,14 @@ Ahalyodharaka Karunya Rama
 Atmabhi Rama Ananda Rama
 Jaya Jaya Rama Jai Sai Rama (5)
 
+## Lyrics (Devanagari)
+
+ओमकार प्रिय साई राम साई राम
+रघुकुल भूषण रामेति राम [ ओमकार ... ]
+श्री रघु नंदन सीता राम
+अहल्योद्धारक कारुण्य राम
+आत्माभि राम आनंद राम
+जय जय राम जय साई राम (5)
 ## Meaning
 
 Sai Ram, the embodiment of Omkara is, the same Rama who was the jewel of the lineage of Raghu. He is the compassionate Lord of Sita, who liberated the devotee Ahalya, The indweller who is always in Divine Bliss. Victory to that Ram, who is our Sai Ram.

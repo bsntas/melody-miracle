@@ -30,6 +30,13 @@ Mata Bhi Tum Pitha Bhi Tum
 Aao Bhagawan Deejo Darshan
 Basjao Sai Man Mandir Mey [ Sai Bina ... ]
 
+## Lyrics (Devanagari)
+
+साई चरण सुख दायी मन
+साई बिना जीन क्या है (2) [ साई चरण ... ]
+माता भी तुम पिता भी तुम
+आओ भगवान दीजो दर्शन
+बसजाओ साई मन मंदिर मे [ साई बिना ... ]
 ## Meaning
 
 Know O Mind, there is no greater peace and bliss than when you surrender at the Feet of Sai. What is life without You, O Sai? Sai, You are our Mother and our Father. Please show us Your darshan and install Yourself in our hearts, for what is life without You?

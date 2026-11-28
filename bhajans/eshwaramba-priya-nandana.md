@@ -32,6 +32,15 @@ Narayana Hari Narayana
 Narayana Sai Narayana
 Narayana Hari Narayana (3) (Narayana Sai Narayana)
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा प्रिय नंदन
+साई जय जग वंदन (2) [ ईश्वराम्बा ... ]
+रत्नाकर कुल भूषण
+राजीव नयन नारायण
+नारायण हरि नारायण
+नारायण साई नारायण
+नारायण हरि नारायण (3) (नारायण साई नारायण)
 ## Meaning
 
 O Lord Sai, You are the beloved son of Mother Eshwaramba. You are worshipped by the whole world. You are the jewel of the Ratnakara clan. You have beautiful eyes. O Lord Sai, You are verily Lord Hari, Narayana.

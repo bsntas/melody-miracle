@@ -30,6 +30,12 @@ Mathuradhipathey Radhey Shyama
 Surdas Prabhu Hey Giridhari
 Meera Ke Prabhu Hrudaya Vihari
 
+## Lyrics (Devanagari)
+
+मधुर मधुर मुरली घन श्याम
+मथुराधिपते राधे श्याम
+सूरदास प्रभु हे गिरिधारी
+मीरा के प्रभु हृदय विहारी
 ## Meaning
 
 Glory to the dark-complexioned Krishna, Lord of Mathura, the one who resides in everyone's heart and the Lord of Surdas and Meera.

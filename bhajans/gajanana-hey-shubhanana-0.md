@@ -29,6 +29,13 @@ Vakratunda Dhara Vighna Vinasha
 Pranava Swaroopa Parthi Pureesha
 Siddhi Vinayaka Paahi Gajanana [ Parama Niranjana ... ]
 
+## Lyrics (Devanagari)
+
+गजानन हे शुभानन
+परम निरंजन गजवदन
+वक्रतुण्ड धर विघ्न विनाश
+प्रणव स्वरूप पर्ती पुरीश
+सिद्धि विनायक पाहि गजानन [ परम निरंजन ... ]
 ## Meaning
 
 Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely pure, Oh the one with a curved trunk, the destroyer of all the obstacles, grant us victory. Oh Lord, Your form is that of the primordial Om (Pranava) and You are none other than the Lord of Parthi. Oh the all powerful one, protect us Your devotees.

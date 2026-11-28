@@ -31,6 +31,13 @@ Alakh Niranjan Bhava Bhaya Bhanjana Dattatreya Guru
 Dattatreya Guru
 Sai Nath Guru
 
+## Lyrics (Devanagari)
+
+दत्त गुरु दत्त गुरु दत्तात्रेय गुरु
+साई नाथ दीन नाथ ब्रह्म रूप गुरु [ दत्त गुरु ... ]
+अलख निरंजन भाव भय भंजन दत्तात्रेय गुरु
+दत्तात्रेय गुरु
+साई नाथ गुरु
 ## Meaning
 
 Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the ever pure and spotless names of the Noble Teacher Lord Dattatreya and Lord Sainath, destroys the fear of the bondage of birth and death.

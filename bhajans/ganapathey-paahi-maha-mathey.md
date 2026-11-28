@@ -31,6 +31,14 @@ Mangala Kara Hey Krupa Nidhey
 Sapta Swarapathi Vidya Pathey
 Sayeeshwara Twam Suguna Nidhey
 
+## Lyrics (Devanagari)
+
+गणपते पाहि महा माथे
+ज्ञान स्वरूप नमोस्तुते
+पंकज चरण दया निधे
+मंगल कर हे कृपा निधे
+सप्त स्वरपाठी विद्या पते
+साईश्वर त्वम् सुगुण निधे
 ## Meaning
 
 O Lord Ganapathi (Ganesha), the highly intellectual one, protect us. Salutations to Thee, the embodiment of knowledge. You are the treasure house of compassion with a lotus feet. You are the master of all forms of knowledge and music. O Lord Sai, who is verily Lord Ganesha, You are the reserve of divine qualities.

@@ -29,6 +29,13 @@ Bhaktha Janon Ke Mangala Karini
 Mangala Karo Janani (Ma)
 Tum Ho Prema Dayini (Ma) [ Sab Ko Krupa ... ]
 
+## Lyrics (Devanagari)
+
+जय माँ आनंदमयी जननी
+सब को कृपा करो जननी
+भक्त जनों के मंगल कारिणी
+मंगल करो जननी (माँ)
+तुम हो प्रेम दायिनी (माँ) [ सब को कृपा ... ]
 ## Meaning
 
 Victory to Thee, O Mother Sai, You are Bliss personified. Bless us all dear Mother, You bestow auspiciousness and Supreme Love on Your devotees.

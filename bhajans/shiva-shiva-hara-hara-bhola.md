@@ -29,6 +29,12 @@ Ganga Jatadhara Gowri Manohara Shambho Shankara [ Shiva Shiva ... ]
 Vyagrambaradhara Chandrakaladhara Shambho Shankara
 Haalaahala Dhara Shaila Girishwara Shambho Shankara [ Ganga Jatadhara ... ]
 
+## Lyrics (Devanagari)
+
+शिव शिव हर हर भोला महेश्वर शम्भो शंकर
+गंगा जटाधर गौरी मनोहर शम्भो शंकर [ शिव शिव ... ]
+व्याग्राम्बरधर चंद्रकलाधर शम्भो शंकर
+हालाहल धर शैल गिरीश्वर शम्भो शंकर [ गंगा जटाधर ... ]
 ## Meaning
 
 Salutations to Lord Shiva who is also known by other names such as Hara, Bhola Maheshwara and Shambho Shankara. He supports the sacred river Ganga on His matted hair. He is the Consort of Gowri (Parvathi) and wears tiger skin, adorns the crescent shaped moon on His head and lives in mount Kailasa. He is the one who swallowed the poison to save Gods (during the conflict between the Gods and Demons. That is why Lord Shiva is called haalaa-hala dhara or Neelakanta - blue throated).

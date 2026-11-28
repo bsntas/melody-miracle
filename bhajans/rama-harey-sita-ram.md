@@ -29,6 +29,13 @@ Sita Vallabha Sundara Ram
 Murali Manohara Radhey Shyam
 Parthi Pureeshwara Ram
 
+## Lyrics (Devanagari)
+
+राम हरे सीता राम
+श्याम हरे राधे श्याम
+सीता वल्लभ सुंदर राम
+मुरली मनोहर राधे श्याम
+पर्ती पुरीश्वर राम
 ## Meaning
 
 Chant the name of Lord Rama, the Lord of Sita, Radhey Shyam, the Lord of Radha. Chant the name of Rama, the handsome consort of Sita, Radhey Shyam, the enchanting Flute Player. They are none other than our Lord of Parthi, Sai Ram.

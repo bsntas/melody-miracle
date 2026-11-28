@@ -30,6 +30,13 @@ Hara Hara Bham Bham Bhola Maheshwara
 Dama Dama Damaru Natana Manohara
 Sathyam Shivam Sai Sundara
 
+## Lyrics (Devanagari)
+
+शिव शिव शम्भो तांडव प्रियकर
+भाव भाव भैरव भवानी शंकर [ शिव शिव ... ]
+हर हर भं भं भोला महेश्वर
+दम दम डमरू नटन मनोहर
+सत्यम शिवम् साई सुंदर
 ## Meaning
 
 This song extols the attributes associated with Lord Sai who is none other than Lord Shiva. He is described as the one who loves Cosmic dance (Tandava Priyakara), simple in nature (Bhola) and personification of Truth (Sathyam), Goodness (Shivam) and Beauty (Sundaram).

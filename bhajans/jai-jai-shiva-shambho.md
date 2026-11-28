@@ -32,6 +32,15 @@ Shiva Shiva Shiva Shambho Hara Hara Shiva Shambho [ Bholey Nath ... ]
 Jai Jai Shiva Shambho Jai Jai Shiva Shambho
 Jai Jai Shiva Shambho (3)
 
+## Lyrics (Devanagari)
+
+जय जय शिव शम्भो जय जय शिव शम्भो
+महादेव शम्भो महादेव शम्भो
+भोले नाथ शम्भो साई नाथ शम्भो [ जय जय ... ]
+शिव शिव शिव शम्भो हर हर शिव शम्भो [ भोले नाथ ... ]
+
+जय जय शिव शम्भो जय जय शिव शम्भो
+जय जय शिव शम्भो (3)
 ## Meaning
 
 Victory to Lord Shiva, the embodiment of auspiciousness. He is the Lord of the Lords and the Lord of the innocent. Glory to Lord Sathya Sai who is none other than Lord Shiva.

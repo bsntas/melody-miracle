@@ -29,6 +29,12 @@ Sathya Narayana Narayana [ Sai Narayana ... ]
 Gaana Lola Prabhu Narayana
 Deena Pala Jaya Narayana
 
+## Lyrics (Devanagari)
+
+साई नारायण नारायण
+सत्य नारायण नारायण [ साई नारायण ... ]
+गान लोल प्रभु नारायण
+दीन पाल जय नारायण
 ## Meaning
 
 Chant the name of the merciful and omniscient Lord Sai Narayana, who rejoices when the divine glory is sung. Victory to Lord Narayana who is the protector of the meek.

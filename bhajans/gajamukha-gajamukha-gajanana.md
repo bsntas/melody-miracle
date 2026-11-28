@@ -26,6 +26,12 @@ Gowri Nandana Gajanana [ Gajamukha ... ]
 Girija Nandana Gajanana
 Girisha Nandana Gajanana
 
+## Lyrics (Devanagari)
+
+गजमुख गजमुख गजानन
+गौरी नंदन गजानन [ गजमुख ... ]
+गिरिजा नंदन गजानन
+गिरीश नंदन गजानन
 ## Meaning
 
 Sing the glory of Gajamukha (elephant headed) god, the son of Gowri, the beloved of Girija and Shiva who is the Lord of the mountains.

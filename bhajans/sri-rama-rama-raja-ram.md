@@ -16,6 +16,12 @@ Jaya Jaya Jaya Ram Jaya Sai Ram
 Sri Rama Ram Sita Ram [ Jaya Jaya ... ]
 Sri Rama Ram Janaki Ram [ Jaya Jaya ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम राम राज राम
+जय जय जय राम जय साई राम
+श्री राम राम सीता राम [ जय जय ... ]
+श्री राम राम जानकी राम [ जय जय ... ]
 ## Meaning
 
 Glory be to Lord Rama, Lord of Janaki, and to Lord Sai.

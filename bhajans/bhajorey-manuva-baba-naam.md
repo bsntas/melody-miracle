@@ -28,6 +28,13 @@ Prema Pradayaka Bhagawan
 Bhagawan Bhagawan [ Prema Pradayaka ... ]
 Parthi Pureeshwara Bhagawan
 
+## Lyrics (Devanagari)
+
+भजो रे मनुवा बाबा नाम
+भक्त जनों के भगवान [ भजो रे मनुवा ... ]
+प्रेम प्रदायक भगवान
+भगवान भगवान [ प्रेम प्रदायक ... ]
+पर्ती पुरीश्वर भगवान
 ## Meaning
 
 O Mind! Worship and chant the name of Lord Sai Baba, the beloved Lord of devotees and the Lord of Parthi. He always showers love on all.

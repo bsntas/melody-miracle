@@ -33,6 +33,16 @@ Sai Ante Soukyamu Kalugunu
 Baba Anarada Marokka Sari Baba Anarada
 Baba Ante Badhalu Theeranu
 
+## Lyrics (Telugu)
+
+రామ నారద మరొక్క సరి రామ నారద
+రామ అంటే రాగము తొలగును
+కృష్ణ నారద మరొక్క సరి కృష్ణ నారద
+కృష్ణ అంటే కష్టము తొలగును
+సాయి నారద మరొక్క సరి సాయి నారద
+సాయి అంటే సౌఖ్యము కలుగును
+బాబా నారద మరొక్క సరి బాబా నారద
+బాబా అంటే బాధలు తీరును
 ## Meaning
 
 Chanting the name of Rama removes all diseases. Chanting the name of Krishna removes all pains. Chanting the name of Sai grants bliss to all. Chanting the name of Baba removes all difficulties.

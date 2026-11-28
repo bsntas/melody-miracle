@@ -29,6 +29,12 @@ Ambe Bhavani Ma Sai Bhavani Ma [ Jai Jai Bhavani ... ]
 Shirdi Nivasi Ma Parthi Nivasi Ma
 Hrudaya Nivasi Ma Ambe (Sai) Bhavani Ma
 
+## Lyrics (Devanagari)
+
+जय जय भवानी माँ अम्बे भवानी माँ
+अम्बे भवानी माँ साई भवानी माँ [ जय जय भवानी ... ]
+शिरडी निवासी माँ पर्ती निवासी माँ
+हृदय निवासी माँ अम्बे (साई) भवानी माँ
 ## Meaning
 
 Victory to Divine Mother Parvathi who is hailed as Ambe and Bhavani and who is the indweller of the heart. She is none other than Lord Sai who dwells in Shirdi and Parthi.

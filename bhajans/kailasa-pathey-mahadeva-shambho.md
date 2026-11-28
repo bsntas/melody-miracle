@@ -32,6 +32,15 @@ Hey Pralayankara Hara Hara Shankara Om Namah Shivaya
 Om Namah Shivaya Sai Om Namah Shivaya (2)
 Shivaya Namah Om Namah Shivaya
 
+## Lyrics (Devanagari)
+
+कैलास पते महादेव शम्भो
+हरि ॐ नमः शिवाय (2)
+हे शिव शंकर साई शंकर ॐ नमः शिवाय
+हे त्रिपुरारी भाव भय हारी ॐ नमः शिवाय
+हे प्रलयंकर हर हर शंकर ॐ नमः शिवाय
+ॐ नमः शिवाय साई ॐ नमः शिवाय (2)
+शिवाय नमः ॐ नमः शिवाय
 ## Meaning
 
 Praise be to Lord Shiva, the Lord of Lords, the dweller of Mount Kailasa and the bestower of auspiciousness. Chant the mantra 'Om Nama Shivaya' repeatedly. Shankara who is also Lord Sai bestows welfare, the destroyer of Tripura and who negates the fear of rebirth, the one who causes the final delusion.

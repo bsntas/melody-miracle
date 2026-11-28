@@ -23,6 +23,13 @@ Hey Mangala Pavana Naam Sai Ram Sai Ram Sai Ram
 Man Mandir Hey Tera Dham Sai Ram Sai Ram Sai Ram
 Sai Ram Sai Ram Sai Ram (4)
 
+## Lyrics (Devanagari)
+
+शत कोटि प्रणाम साई राम साई राम साई राम साई राम
+पाप विमोचन राम साई राम साई राम साई राम
+हे मंगल पावन नाम साई राम साई राम साई राम
+मन मंदिर हे तेरा धाम साई राम साई राम साई राम
+साई राम साई राम साई राम (4)
 ## Meaning
 
 We offer our million salutations to You, O Lord Sai, You are the one who destroys all our sins, whose name is the most beautiful and auspicious. Lord Sai resides in our hearts.

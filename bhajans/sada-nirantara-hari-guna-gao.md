@@ -30,6 +30,13 @@ Sai Nath Ke Charanon Mey Aao
 Man Mandir Mey Deep Jalao
 Jeevan Naiya Paar Lagao
 
+## Lyrics (Devanagari)
+
+सदा निरंतर हरि गुण गाओ
+प्रेम भक्ति से भजन सुनाओ [ सदा निरंतर ... ]
+साई नाथ के चरणों मे आओ
+मन मंदिर मे दीप जलाओ
+जीवन नैया पार लगाओ
 ## Meaning
 
 Always sing the glory of our Lord; Let them resound with love and devotion; Come to the lotus feet of our Lord Sai; In your heart's temple, light the lamp of love; He will take you across the ocean of life.

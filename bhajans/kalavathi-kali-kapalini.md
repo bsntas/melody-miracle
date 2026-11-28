@@ -29,6 +29,12 @@ Devi Saraswathi Veda Narayani [ Kalavathi Kali ... ]
 Mangala Gowri Mata Maheshwari
 Jagadodharini Durga Bhavani
 
+## Lyrics (Devanagari)
+
+कलावती काली कपालिनी
+देवी सरस्वती वेद नारायणी [ कलावती काली ... ]
+मंगल गौरी माता माहेश्वरी
+जगदोद्धारिणी दुर्गा भवानी
 ## Meaning
 
 Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship Mother Saraswathi, Goddess of knowledge and wisdom, from whom the Vedas emanated; Worship the Supreme Mother Gowri, who confers auspiciousness and is the savior of the Universe.

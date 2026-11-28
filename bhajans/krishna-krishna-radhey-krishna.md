@@ -21,6 +21,13 @@ Baandhey Payaliya Radha Aayey
 Nachey Sangh Sangh Krishna Kanhayi
 Gopi Raasa Rachaye
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण राधे कृष्ण
+राधे कृष्ण राधे कृष्ण राधे राधे राधे [ कृष्ण कृष्ण … ]
+बांधे पायलिया राधा आये
+नाचे संघ संघ कृष्ण कन्हाई
+गोपी रास रचाये
 ## Meaning
 
 Chant the name of Lord Krishna, to whom Radha came with other gopis, anklets tied to her feet, to perform the Raasa dance.

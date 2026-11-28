@@ -29,6 +29,13 @@ Guru Brahma Guru Vishnu Mahesha
 Sadguru Sai Parthi Pureesha
 Charana Namostuthey Sai Mahesha
 
+## Lyrics (Devanagari)
+
+साक्षात परब्रह्म साई गुरु वंदन सत्य साई
+गुरु पद रंजन गुरु परमेष
+गुरु ब्रह्म गुरु विष्णु महेश
+सद्गुरु साई पर्ती पुरीश
+चरण नमोस्तुते साई महेश
 ## Meaning
 
 Our salutations at Your divine Lotus feet, Oh Lord Sai. You are our divine preceptor, the Supreme God, and the unified form of the Trinity (Brahma, Vishnu and Shiva).

@@ -31,6 +31,14 @@ Shirdi Ke Sai Natha Sadguru Natha
 Parthi Ke Sai Deva Sadguru Deva
 Gurudev Gurudev Gurudev Gurudev (4)
 
+## Lyrics (Devanagari)
+
+शिरडी महादेव देव शिरडी महादेव
+शांति प्रेम सद्गुरु नाथ
+शिरडी पूरी नाथ (वास) देव
+शिरडी के साई नाथ सद्गुरु नाथ
+पर्ती के साई देव सद्गुरु देव
+गुरुदेव गुरुदेव गुरुदेव गुरुदेव (4)
 ## Meaning
 
 Glory to the Divine Preceptor Sai of Shirdi and Puttaparthi, who is the Supreme Lord and is the very embodiment of Love and Peace.

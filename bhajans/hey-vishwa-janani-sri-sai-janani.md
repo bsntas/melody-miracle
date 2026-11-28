@@ -30,6 +30,13 @@ Tribhuvana Palini Hey Karunamayi
 Uma Sharadamba (2)
 Raksha Karo Sai Ma
 
+## Lyrics (Devanagari)
+
+हे विश्व जननी श्री साई जननी
+भवानी जगदम्बे माँ (2)
+त्रिभुवन पालिनी हे करुणामयी
+उमा शारदाम्ब (2)
+रक्षा करो साई माँ
 ## Meaning
 
 Protect us O Mother Sai, You are the creator of this Earth, the sustainer of the three worlds and the personification of compassion. O Mother, You are known by the names such as Bhavani, Uma and Sharada.

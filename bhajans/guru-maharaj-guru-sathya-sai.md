@@ -23,6 +23,9 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 Guru Maharaj Guru Sathya Sai Natha Sadguru (3)
 
+## Lyrics (Devanagari)
+
+गुरु महाराज गुरु सत्य साई नाथ सद्गुरु (3)
 ## Meaning
 
 Chant the name of Sathya Sainath, who is our great guru (preceptor), who blesses all.

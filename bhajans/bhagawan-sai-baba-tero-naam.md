@@ -28,6 +28,14 @@ Nanak Buddha Mahavir Digambara
 Premavatara Sai Ram Sai Ram
 Sai Baba Tero Naam
 
+## Lyrics (Devanagari)
+
+भगवान भगवान साई बाबा तेरो नाम
+कोई कहत है अल्लाह हो अकबर
+कोई कहत है येसु साई शंकर
+नानक बुद्ध महावीर दिगम्बर
+प्रेमावतार साई राम साई राम
+साई बाबा तेरो नाम
 ## Meaning
 
 O Lord, O Lord, You are Sai Baba, some call you Allah, Yesu, Shankara, Nanak, Buddha, Mahavir, Digambara. The avatar of God filled with love has the name of Sai Baba.

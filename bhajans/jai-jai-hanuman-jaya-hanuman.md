@@ -32,6 +32,16 @@ Anjana Putra Jaya Hanuman
 Ati Balavanta Jaya Hanuman
 Sri Rama Dootha (Bhaktha) Jaya Hanuman
 
+## Lyrics (Devanagari)
+
+जय जय हनुमान जय हनुमान (2)
+मारुती राया जय हनुमान
+महानुभाव जय हनुमान
+वायु कुमार जय हनुमान
+वानर वीर जय हनुमान
+अंजन पुत्र जय हनुमान
+अति बलवंत जय हनुमान
+श्री राम दूत (भक्त) जय हनुमान
 ## Meaning
 
 Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has the authority and wisdom, one of extraordinary strength, a warrior, messenger an ardent devotee of Lord Rama.

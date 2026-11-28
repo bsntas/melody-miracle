@@ -30,6 +30,14 @@ Ravana Samhara Kodanda Rama
 Ayodhya Rama Pattabhi Rama
 Nava Nava Komala Sri Sai Rama [ Sita Pathey ... ]
 
+## Lyrics (Devanagari)
+
+रामचंद्र प्रभु रघु वंश राम
+सीता पते जय जानकी राम [ रामचंद्र ... ]
+अहल्योद्धारक सुगुणभि राम
+रावण संहार कोदंड राम
+अयोध्या राम पट्टाभि राम
+नव नव कोमल श्री साई राम [ सीता पते ... ]
 ## Meaning
 
 Oh Lord Rama! In the Raghu Dynasty You have incarnated as Lord Ramachandra, the husband of Sita, the Lord of Janaki (Sita). Oh Most virtuous Lord Rama! You liberated Ahalya (devotee), destroyed the demon Ravana, as you wielded the Kodanda bow. Oh Lord of Ayodhya (city in the North of India), the crowned King, Lord Ram! You have incarnated as Lord Sai Ram, the ever new and tender embodiment of Love!

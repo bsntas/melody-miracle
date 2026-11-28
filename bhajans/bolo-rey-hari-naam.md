@@ -27,6 +27,13 @@ Bhaktha Janon Ke Baba Naam
 Sai Naam Sai Baba Naam [ Bhaktha Janon ]
 Parthi Pureeshwara Sai Ram
 
+## Lyrics (Devanagari)
+
+बोलो रे हरि नाम
+बोलो रे शिव नाम [ बोलो रे ... ]
+भक्त जनों के बाबा नाम
+साई नाम साई बाबा नाम [ भक्त जनों ]
+पर्ती पुरीश्वर साई राम
 ## Meaning
 
 Chant the name of Hari, Lord Vishnu and Chant the name of Lord Shiva, the bestower of prosperity. Chant the name of Sai Baba, who belongs to the devotees, the Lord Sairam, who resides in the abode of Parthi.

@@ -28,6 +28,10 @@ Lowest Note: P / GHighest Note: G2 / E (higher octave)* Western notes are in the
 Ganesha Charanam Sharanam Ganesha (4)
 Sayeesha Charanam Sharanam Sayeesha (4)
 
+## Lyrics (Devanagari)
+
+गणेश चरणम शरणम गणेश (4)
+साईश चरणम शरणम साईश (4)
 ## Meaning
 
 Surrender to the Lotus Feet of Lord Ganesh. Surrender to the Lotus Feet of Lord Sai.

@@ -25,6 +25,11 @@ Daasharathey Ram Jaya Jaya Jaya Jaya (2)
 Pavana Naama Megha Shyama
 Manmata Shata Guna Dhama Rama
 
+## Lyrics (Devanagari)
+
+दाशरथे राम जय जय जय जय (2)
+पावन नाम मेघ श्याम
+मंमत शत गुण धाम राम
 ## Meaning
 
 Victory unto You Oh Rama the son of Dasharatha. You liberate the sufferings of Your devotees and Your complexion is blue like the clouds. You are verily beautiful with a reserve of abundant virtues.

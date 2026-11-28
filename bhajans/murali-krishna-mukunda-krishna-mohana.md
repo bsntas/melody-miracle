@@ -29,6 +29,12 @@ Gopi Krishna Gopala Krishna Govardhanadhara Krishna Krishna
 Radha Krishna Bala Krishna Raasa Vilola Krishna Krishna
 Shirdi Krishna Parthi Krishna Sri Sathya Sai Krishna Krishna
 
+## Lyrics (Devanagari)
+
+मुरली कृष्ण मुकुंद कृष्ण मोहन कृष्ण कृष्ण कृष्ण
+गोपी कृष्ण गोपाल कृष्ण गोवर्धनधर कृष्ण कृष्ण
+राधा कृष्ण बाल कृष्ण रास विलोल कृष्ण कृष्ण
+शिरडी कृष्ण पर्ती कृष्ण श्री सत्य साई कृष्ण कृष्ण
 ## Meaning
 
 This song extols Lord Krishna's beauty and glory by chanting His various names and attributes.

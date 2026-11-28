@@ -28,6 +28,12 @@ Hara Hara Hara Hara Mahadeva
 Hara Hara Hara Hara Mahadeva Shambho
 Parvathi Ramana Sadashiva [ Hara Hara ]
 
+## Lyrics (Devanagari)
+
+अम्बा सहित साम्ब सदाशिव
+हर हर हर हर महादेव
+हर हर हर हर महादेव शम्भो
+पार्वती रमन सदाशिव [ हर हर ]
 ## Meaning
 
 We Pray to Shiva, who is accompanied by Mother Parvathi. We chant the names of Mahadeva, the divine consort of Parvathi.

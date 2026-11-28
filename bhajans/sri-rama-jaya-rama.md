@@ -30,6 +30,12 @@ Hey Bhaava Priya Sai Rama (2)
 Sathya Priya Dharma Priya
 Shanthi Priya Prema Priya [ Hey Bhaava Priya ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम जय राम
+हे भाव प्रिय साई राम (2)
+सत्य प्रिय धर्म प्रिय
+शांति प्रिय प्रेम प्रिय [ हे भाव प्रिय ... ]
 ## Meaning
 
 Victory to Sri Rama who responds to a devotee's yearning. You are Sai Rama of Prashanthi Nilayam, the one who is fond of truth, righteousness, peace and divine love.

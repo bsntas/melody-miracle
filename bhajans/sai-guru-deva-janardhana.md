@@ -28,6 +28,12 @@ Anantha Shayana Narayana
 Bhava Bhaya Bhanjana Madhusudhana
 Mangala Pavana Sai Guru Charana [ Anantha Shayana ... ]
 
+## Lyrics (Devanagari)
+
+साई गुरु देव जनार्धन
+अनंत शयन नारायण
+भाव भय भंजन मधुसूदन
+मंगल पावन साई गुरु चरण [ अनंत शयन ... ]
 ## Meaning
 
 Glory to Lord Sai, the Divine Preceptor, who is none other than Lord Krishna (Janardhana), who is reclining on the serpent Adi Sesha as Lord Narayana. O slayer of the demon Madhu, You are the destroyer of the cycle of birth and death. Praise be to Lord Sai who is our Guru, we bow at His Feet.

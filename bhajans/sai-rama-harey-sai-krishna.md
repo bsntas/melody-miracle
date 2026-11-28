@@ -30,6 +30,13 @@ Rajeeva Lochana Rama Harey
 Sai Rama Harey Sai Krishna Harey
 Parthi Pureeshwara Sai Harey
 
+## Lyrics (Devanagari)
+
+साई राम हरे साई कृष्ण हरे (3)
+रघुपति राघव राम हरे
+राजीव लोचन राम हरे
+साई राम हरे साई कृष्ण हरे
+पर्ती पुरीश्वर साई हरे
 ## Meaning
 
 Salutations to You, Lord Sai, residing in Parthi. You are verily Lord Rama, the one with beautiful Lotus shaped eyes and the noblest of the Raghu Dynasty. You are verily Lord Krishna.

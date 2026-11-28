@@ -31,6 +31,13 @@ Nis Din Dhyan Karoon Mein Tera
 Janam Janam Ka Mitey Andhera
 Parabrahma Parameshwara Roopa (Deva) [ Parama Krupalu ... ]
 
+## Lyrics (Devanagari)
+
+भजो रे मनुवा सद्गुरु देव
+परम कृपालु साई महादेव [ भजो रे मनुवा ... ]
+निस दिन ध्यान करूँ में तेरा
+जनम जनम का मिटे अँधेरा
+परब्रह्म परमेश्वर रूप (देव) [ परम कृपालु ... ]
 ## Meaning
 
 O Mind, chant and worship Lord Sai who is the supreme God and preceptor. O Lord, from the day I started meditating on You, the ignorance accumulated from several births is vanished. You are the Supreme God.

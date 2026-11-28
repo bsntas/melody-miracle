@@ -31,6 +31,13 @@ Gopi Manasa Gopala Krishna
 Gopala Krishna Gopala Krishna [ Gopi Manasa ... ]
 Govinda Govinda Sai Krishna
 
+## Lyrics (Devanagari)
+
+तुलसी माला धरी कृष्ण
+तुंग तीर विहारी कृष्ण [ तुलसी माला धरी ... ]
+गोपी मानस गोपाल कृष्ण
+गोपाल कृष्ण गोपाल कृष्ण [ गोपी मानस ... ]
+गोविंद गोविंद साई कृष्ण
 ## Meaning
 
 Chant the names of the Lord Gopala Krishna, Govinda Krishna, the one who wears the Tulasi garland and has installed Himself on the banks of River Tunga and has captured the minds of the Gopikas.

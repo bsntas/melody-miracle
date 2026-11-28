@@ -29,6 +29,13 @@ Mathura Natha Harey Krishna Gopala
 Shyama Gopala Sai Gopala
 Vanamali Giridhari Shyama Gopala [ Gokula Bala ]
 
+## Lyrics (Devanagari)
+
+नंद नंदन नवनीत चोर
+गोकुल बाल वेणु गोपाल [ नंद नंदन ... ]
+मथुरा नाथ हरे कृष्ण गोपाल
+श्याम गोपाल साई गोपाल
+वनमाली गिरिधारी श्याम गोपाल [ गोकुल बाल ]
 ## Meaning
 
 The son of Nanda Who stole butter. The child of the cowherd land Gokula, the One playing the flute. The Lord of Mathura, Oh Lord Krishna, the protector of cows. The blue colored cowherd boy Krishna, wearing the garland (Vanamali) and the One who lifted the mountain Govardhana (Giridhari).

@@ -30,6 +30,14 @@ Hey Keshava Hey Madhava
 Govinda Rama Hari Hari
 Hey Keshava Hey Madhava [ Govinda Rama ... ]
 
+## Lyrics (Devanagari)
+
+हरि नारायण हरि हरि
+साई नारायण हरि हरि
+हरि नारायण भजो नारायण [ साई नारायण ... ]
+हे केशव हे माधव
+गोविंद राम हरि हरि
+हे केशव हे माधव [ गोविंद राम ... ]
 ## Meaning
 
 Salutations to Lord Narayana who is also known as Keshava, Govinda, Hari, Rama and Madhava.

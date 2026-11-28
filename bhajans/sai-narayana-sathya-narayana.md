@@ -31,6 +31,13 @@ Deena Natha Harey Harey Sai Natha Harey
 Deena Natha Harey Sai Natha Harey
 Deena Nath Sai Nath Sai Natha Harey
 
+## Lyrics (Devanagari)
+
+साई नारायण सत्य नारायण
+त्रिभुवन वन्दित देव
+दीन नाथ हरे हरे साई नाथ हरे
+दीन नाथ हरे साई नाथ हरे
+दीन नाथ साई नाथ साई नाथ हरे
 ## Meaning
 
 O Lord Sathya Sai Narayana, the three worlds pay obeisance to Thee. You are the upholder of Vedas. O Lord Sai, the destroyer of sins and miseries, You are the Lord and Savior of the dejected and miserable. Chant the name of Lord Sai Narayana, Sathya Narayana who is worshipped by all the Gods across the three worlds. Glory to Lord Sai who is the Lord and the protector of the poor and the downtrodden.

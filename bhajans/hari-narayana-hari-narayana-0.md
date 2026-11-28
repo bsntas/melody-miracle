@@ -30,6 +30,12 @@ Nithya Niranjana Sai Narayana
 Narahari Roopa Namo Narayana
 Rajeeva Lochana Sai Narayana
 
+## Lyrics (Devanagari)
+
+हरि नारायण हरि नारायण
+नित्य निरंजन साई नारायण
+नरहरि रूप नमो नारायण
+राजीव लोचन साई नारायण
 ## Meaning
 
 Glory to Lord Narayana, the eternally pure one who incarnated as Lord Narasimha. Salutations to the lotus-eyed Lord Sai who is verily Lord Narayana.

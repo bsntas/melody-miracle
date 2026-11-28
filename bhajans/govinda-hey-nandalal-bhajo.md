@@ -29,6 +29,12 @@ Shyam Brindavana Bal Bhajo [ Govinda Hey ... ]
 Shyama Gopala Radhey (Sai) Gopala
 Radhey Jai Radhey Jai Radhey Gopala (Jai Jai Sai Gopala)
 
+## Lyrics (Devanagari)
+
+गोविंद हे नंदलाल भजो
+श्याम बृन्दावन बल भजो [ गोविंद हे ... ]
+श्याम गोपाल राधे (साई) गोपाल
+राधे जय राधे जय राधे गोपाल (जय जय साई गोपाल)
 ## Meaning
 
 Chant and glorify the beloved of Nanda, who is the little Shyam of Brindavan and the beloved of Radha. Victory to the Lord of Radha who is none other than our beloved Lord Sai.

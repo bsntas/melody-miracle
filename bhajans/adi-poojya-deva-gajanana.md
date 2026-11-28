@@ -28,6 +28,12 @@ Gowrivara Tanaya Shubhanana [ Adi Poojya ... ]
 Vighna Vinashaka Siddhi Vinayaka
 Jaya Jagavandana Tava Charanam
 
+## Lyrics (Devanagari)
+
+आदि पूज्य देव गजानन
+गौरीवार तनय शुभानन [ आदि पूज्य ... ]
+विघ्न विनाशक सिद्धि विनायक
+जय जगवन्दन तव चरणम
 ## Meaning
 
 At the outset, worship Lord Ganesha, son of Mother Gowri who bestows good fortune. He destroys difficulties and grants success. The entire Universe worships His Feet.

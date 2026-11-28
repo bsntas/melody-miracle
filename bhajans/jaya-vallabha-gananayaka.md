@@ -30,6 +30,13 @@ Jaya Hey Eshwari Nandana
 Jaya Vara Dayaka Namostuthey
 Jaya Partheeshwara Namostuthey
 
+## Lyrics (Devanagari)
+
+जय वल्लभ गणनायक
+जय गुह सोदर शुभ दाता
+जय हे ईश्वरी नंदन
+जय वर दायक नमोस्तुते
+जय पर्तीश्वर नमोस्तुते
 ## Meaning
 
 Glory to the Lord of Ganaas, Lord Ganesha, the brother of Guha (Lord Subrahmanya). Glory to the son of Eshwari (Parvathi) who bestows auspiciousness. Salutations to the one who confers boons, who is none other than Sai, the Lord of Parthi.

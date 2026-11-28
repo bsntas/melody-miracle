@@ -28,6 +28,14 @@ Vamesri Poorneshri Parameshwari [ Kamakshi Kalyani ... ]
 Maadhasthi Matangi Maheshwari
 Jagadamba Bhagawathi Rageshwari (Sayeeshwari)
 
+## Lyrics (Devanagari)
+
+कामाक्षी कल्याणी कादंबरी
+कात्यायनी गौरी कनकम्बरी
+वागेसरी नित्येश्वरी पंचाक्षरी
+वामेसरी पूरनेशरी परमेश्वरी [ कामाक्षी कल्याणी ... ]
+माधास्थि मातंगी माहेश्वरी
+जगदम्बा भगवती रागेश्वरी (साईश्वरी)
 ## Meaning
 
 This song extols Goddess Parvathi who is known by several names.

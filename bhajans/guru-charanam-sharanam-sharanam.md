@@ -18,6 +18,14 @@ Bhaktha Janashraya Guru Charanam
 Bhakthi Mukthi Pradayaka Charanam
 Bhaktha Sannuta Sathya Sai Charanam
 
+## Lyrics (Devanagari)
+
+गुरु चरणम शरणम शरणम
+सद्गुरु चरणम मम शरणम [ गुरु चरणम ... ]
+नित्य निर्मल गुरु चरणम
+भक्त जनाश्रय गुरु चरणम
+भक्ति मुक्ति प्रदायक चरणम
+भक्त सन्नुत सत्य साई चरणम
 ## Meaning
 
 Surrender and take refuge at the ever pure feet of Lord Sai, the Supreme Guru. His holy feet provide devotion, protection and liberation to all devotees.

@@ -30,6 +30,13 @@ Meera Ke Prabhu Giridhara Naagara
 Natavara Sundara Shyama Murari
 Charana Kamala Balihaari Murari
 
+## Lyrics (Devanagari)
+
+तुम हो प्रभु घन श्याम ओ साई
+पर्ती विहारी श्याम मुरारी [ तुम हो ... ]
+मीरा के प्रभु गिरिधर नागर
+नटवर सुंदर श्याम मुरारी
+चरण कमल बलिहारी मुरारी
 ## Meaning
 
 O Lord Sai, You are verily Lord Krishna, the one with the dark complexion of a rain cloud, who slayed the demon Mura. You reside at Puttaparthi. You are the supreme actor, the most beautiful Lord who lifted the Govardhana hill. You are the Lord of Meera. We surrender at Thy Lotus feet, O Lord.

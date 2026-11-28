@@ -30,6 +30,16 @@ Shravan Mey Aao Shirdeeshwara
 Shirdeeshwara Puttapartheeshwara [ Shravana Mey ... ]
 Saath Raho Sathya Sayeeshwara
 
+## Lyrics (Devanagari)
+
+प्रेम से आओ प्रभुजी
+हृदय मंदिर मे सदा रहो [ प्रेम से ... ]
+नयन मे आओ नारायण
+नारायण साई नारायण [ नयन मे ... ]
+नाचत नाचत नंदलाल [ प्रेम से ... ]
+श्रवण मे आओ शिरडीश्वर
+शिरडीश्वर पुट्टपर्तीश्वर [ श्रवण मे ... ]
+साथ रहो सत्य साईश्वर
 ## Meaning
 
 O Lord, please come and decorate our heart with Your presence with Love. O Lord Narayana, let our eyes be filled with Your enchanting form as the dancing Nandalala (Krishna). O Sai, Lord of Shirdi and Parthi, let our ears listen to absorbing stories of Your plays. May we ever remain absorbed in Your presence.

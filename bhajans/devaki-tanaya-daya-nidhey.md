@@ -29,6 +29,12 @@ Daya Nidhey Krupa Nidhey [ Devaki Tanaya ... ]
 Darshan Deejo Deva (Sai) Deva
 Deena Natha Sai Natha
 
+## Lyrics (Devanagari)
+
+देवकी तनय दया निधे
+दया निधे कृपा निधे [ देवकी तनय ... ]
+दर्शन दीजो देव (साई) देव
+दीन नाथ साई नाथ
 ## Meaning
 
 Worship the merciful and compassionate Son of Mother Devaki, Lord Krishna. O Lord, You are the treasure house of compassion and mercy. O Lord of Lords, Sai, the up-lifter of the forlorn, please grant us Your Darshan, the view of Your Divine Form.

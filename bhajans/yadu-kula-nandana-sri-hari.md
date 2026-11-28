@@ -28,6 +28,11 @@ Yadu Kula Nandana Sri Hari Madhava Govinda Gopala Krishna Krishna
 Krishna Krishna Radha Krishna
 Krishna Krishna Sai Krishna Krishna
 
+## Lyrics (Devanagari)
+
+यदु कुल नंदन श्री हरि माधव गोविंद गोपाल कृष्ण कृष्ण
+कृष्ण कृष्ण राधा कृष्ण
+कृष्ण कृष्ण साई कृष्ण कृष्ण
 ## Meaning
 
 O Lord Krishna of the Yadava clan, You are also known by different names as Madhava, Govinda, Gopala, Madhusudhana and Mohana. You are adored by Radha.

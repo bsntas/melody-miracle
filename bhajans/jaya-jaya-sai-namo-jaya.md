@@ -30,6 +30,13 @@ Abhaya Pradatha Vishwa Vidhata
 Jagadodhara Namo
 Jaya Shirdeesha Jaya Partheesha Jaya Paramesha Namo
 
+## Lyrics (Devanagari)
+
+जय जय साई नमो जय शुभ दायी नमो
+जय गोविंद जय गोपाल जय महादेव नमो [ जय जय साई ... ]
+अभय प्रदाता विश्व विधाता
+जगदोद्धार नमो
+जय शिरडीश जय पार्थीश जय परमेष नमो
 ## Meaning
 
 Victory to Lord Sai who confers all that is auspicious. Victory to Govinda, Gopala (names of Lord Krishna) and Mahadeva (Lord Shiva). Salutations to the one who grants freedom from fear and who is the Lord of the Universe. Prostrations to the Supreme consciousness who is the Lord of Shirdi and Parthi.

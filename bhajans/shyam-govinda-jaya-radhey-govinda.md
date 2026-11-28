@@ -31,6 +31,15 @@ Bhajo Sadguru Naam
 Harey Krishna Harey Ram
 Paahi (Sai) Paada Pallava
 
+## Lyrics (Devanagari)
+
+श्याम गोविंद जय राधे गोविंद जय
+साई गोविंद जय माधव
+गोपाल कृष्ण जय गोपी मनोहर जय
+मदन मोहन केशव
+भजो सद्गुरु नाम
+हरे कृष्ण हरे राम
+पाहि (साई) पाद पल्लव
 ## Meaning
 
 Victory to the enchantingly beautiful Lord Govinda (Krishna) who is also glorified as Shyama, Madhava, Gopala and Keshava. He is Lord of Radha and the Gopikas. Sing the names of the Divine Preceptor Sai, Lord Krishna and Lord Rama. Surrender to the Lotus Feet of Lord Sai who is verily Lord Krishna.

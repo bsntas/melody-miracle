@@ -33,6 +33,15 @@ Mangala Kaarini Manjula Bhaashini
 Gnana Dayini Sai Ma
 Sai Ma (Sathya) Sai Ma
 
+## Lyrics (Devanagari)
+
+शंकरी भक्त वशंकरि माँ
+संकट हारिणी साई माँ
+प्रणव स्वरूपिणी प्रेम दायिनी
+पर्ती पुरीश्वरी पालय माम्
+मंगल कारिणी मंजुल भाषिणी
+ज्ञान दायिनी साई माँ
+साई माँ (सत्य) साई माँ
 ## Meaning
 
 Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who is verily Mother Sai, the embodiment of the Primordial Sound Om. Protect us O Lord of Parthi, the bestower of love, wisdom and auspiciousness.

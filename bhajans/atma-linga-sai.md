@@ -26,6 +26,12 @@ Amrutha Linga Sai Sai Sathya Sai
 Jyothir Linga Sai Sai Sathya Sai
 Netra Linga Sai Sai Sathya Sai
 
+## Lyrics (Devanagari)
+
+आत्मा लिंग साई साई सत्य साई
+अमृत लिंग साई साई सत्य साई
+ज्योथिर लिंग साई साई सत्य साई
+नेत्र लिंग साई साई सत्य साई
 ## Meaning
 
 O Lord Sathya Sai, You in the form of Atma Linga (created by You from within), in the form of Amrutha Linga (immortal symbol), Jyothir Linga (the effulgent one) and Netra Linga (the symbol with eyes).

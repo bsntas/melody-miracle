@@ -29,6 +29,13 @@ Parthi Purandara Narayana (2)
 Madhava Sri Hari Mandara Giridhari
 Govinda Murahara Narayana (Harey) [ Parthi Purandara ...) ]
 
+## Lyrics (Devanagari)
+
+कृष्ण मुकुंद गोविंद गिरिधर
+मुरली मोहन नारायण
+पर्ती पुरंदर नारायण (2)
+माधव श्री हरि मंदार गिरिधारी
+गोविंद मुरहर नारायण (हरे) [ पर्ती पुरंदर ...) ]
 ## Meaning
 
 Chant the names of Lord Krishna, Mukunda, Govinda, Giridhara, Murali, Narayana, Madhava, Hari, Murahara. Lord Sai is none other than Lord Krishna.

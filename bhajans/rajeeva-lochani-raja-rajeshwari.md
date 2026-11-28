@@ -30,6 +30,13 @@ Sankata Harini Sai Narayani
 Prashanthi Vasini Paapa Vinashini
 Prema Swaroopini Sai Bhavani
 
+## Lyrics (Devanagari)
+
+राजीव लोचनि राज राजेश्वरी
+मंगल कारिणी माता माहेश्वरी [ राजीव लोचनि ... ]
+संकट हरिणी साई नारायणी
+प्रशांति वासिनी पाप विनाशिनी
+प्रेम स्वरूपिणी साई भवानी
 ## Meaning
 
 The Goddess of the Emperors, the Lotus eyed, Bestower of auspiciousness, Mother Sai Narayani, the sovereign ruler of this entire creation. She is the remover of sorrows, Destroyer of sins, who lives in Prashanthi Nilayam, The very embodiment of Love, Sai Bhavani.

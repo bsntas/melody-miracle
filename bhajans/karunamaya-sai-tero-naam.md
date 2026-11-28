@@ -31,6 +31,13 @@ Sundara Roopa Sulabha Prasanna
 Siddhi Pradatha Sri Sai Natha
 Sharanam Sharanam Sadguru Deva
 
+## Lyrics (Devanagari)
+
+करुणामय साई तेरो नाम
+प्रेममय साई पावन नाम
+सुंदर रूप सुलभ प्रसन्न
+सिद्धि प्रदाता श्री साई नाथ
+शरणम शरणम सद्गुरु देव
 ## Meaning
 
 O Lord Sai, Your name is filled with compassion, love and purity. You are endowed with a beautiful form and You are easily pleased. You bestow spiritual success, O revered Lord Sai. We seek refuge in You, O true Guru.

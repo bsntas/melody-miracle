@@ -30,6 +30,14 @@ Kali Yuga Avatara Sai
 Hara Shiva Shankara Sai Shiva Shiva Shankara Sai
 Chandrashekara Sai Parthi Shankara Sai
 
+## Lyrics (Devanagari)
+
+शंकर शंकर
+साई शंकर
+नाद शरीर वेदोधर
+काली युग अवतार साई
+हर शिव शंकर साई शिव शिव शंकर साई
+चंद्रशेखर साई पर्ती शंकर साई
 ## Meaning
 
 Glory to Lord Sai Shankara who is the embodiment of Music and the Vedas and who has taken the form of Sai in this age of Kali. O Lord Sai, we hail victory to You and offer our salutations to You.

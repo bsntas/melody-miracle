@@ -29,6 +29,13 @@ Allah Eshwar Yesu Sai
 Buddha Zohrashtra Mahavira Sai
 Natana Sutradhari Jagannatha Sai [ Sai Mahadeva ... ]
 
+## Lyrics (Devanagari)
+
+प्रणाम स्वीकार करो साई महादेव
+साई महादेव साई महादेव [ प्रणाम स्वीकार ... ]
+अल्लाह ईश्वर येसु साई
+बुद्ध ज़ोहराष्ट्र महावीर साई
+नटन सूत्रधारी जगन्नाथ साई [ साई महादेव ... ]
 ## Meaning
 
 Accept our salutations O Sai, the Lord of Gods, You are verily the Supreme One, be it Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavira. You are the supreme Director and Lord of the world.

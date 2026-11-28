@@ -32,6 +32,15 @@ Ahalyodharaka Rama Charan
 Prashanthi Niketana Rama Charan
 Rama Charan Sada Bhajo
 
+## Lyrics (Devanagari)
+
+कौसल्यात्मज राम चरण
+वैदेही प्रिय राम चरण
+मारुती सेवित राम चरण
+भारतारचित श्री राम चरण
+अहल्योद्धारक राम चरण
+प्रशांति निकेतन राम चरण
+राम चरण सदा भजो
 ## Meaning
 
 Worship the Holy Feet of Lord Rama, the son of Kausalya and the enchanter of Vaidehi (Sita). The Holy Feet of Lord Rama confers supreme peace, were worshipped by Maruti (Hanuman) and Bharata and liberated Ahalya from her curse. Sing the glory of the Holy Feet of Lord Sai Rama whose abode is Prashanthi Nilayam.

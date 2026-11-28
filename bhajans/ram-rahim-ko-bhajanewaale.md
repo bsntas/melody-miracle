@@ -30,6 +30,12 @@ Tera Naam Ek Sahara (3)
 Tum Hi Ho Geeta Tum Hi Ramayan
 Tum Hi Ho Veda Quran [ Tera Naam ... ]
 
+## Lyrics (Devanagari)
+
+राम रहीम को भेजनेवाले तेरे पुजारी बाबा
+तेरा नाम एक सहारा (3)
+तुम ही हो गीता तुम ही रामायण
+तुम ही हो वेद क़ुरान [ तेरा नाम ... ]
 ## Meaning
 
 O Lord Sai Baba, for the devotees of Lord Rama (Hindus) and of Rahim (Islam), Your name is the only refuge. You are the very Form of the teachings of Holy scriptures, Bhagawad Gita, Ramayana, the four Vedas and the Quran.

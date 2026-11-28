@@ -31,6 +31,14 @@ Sai Parameshwara Omkara
 Sai Paramananda Mukunda
 (Sathya) Sayeesha Mangala Naam
 
+## Lyrics (Devanagari)
+
+साई नारायण नारायण मंगल नाम
+सत्य नारायण नारायण मंगल नाम [ साई नारायण ... ]
+साई ब्रह्म साई विष्णु
+साई परमेश्वर ओमकार
+साई परमानंद मुकुंद
+(सत्य) साईश मंगल नाम
 ## Meaning
 
 The divine names of Sai Narayana and Sathya Narayana are most auspicious. Lord Sai is verily Brahma, Vishnu, Shiva, the supremely blissful Krishna and the divine sound Om. Chant the name of Lord Sai that bestows auspiciousness.

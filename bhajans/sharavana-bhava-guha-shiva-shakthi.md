@@ -28,6 +28,12 @@ Shanmukha Natha Vadivela
 Kanda Kumara Karthikeya
 Subrahmanya Deva Sai Bhagawan
 
+## Lyrics (Tamil)
+
+சரவண பாவ குஹா சிவ ஷக்தி பால
+ஷண்முக நாத வடிவேலா
+கந்தா குமார கார்த்திகேய
+ஸுப்ரஹ்மண்ய தேவா சாய் பகவான்
 ## Meaning
 
 Sharavana is another name for Shiva and Parvathi's son who is also called, Shanmukha, Muruga, Kanda, Kumara, Karthikeya and Subrahmanya Deva. He is none other than Lord Sai.

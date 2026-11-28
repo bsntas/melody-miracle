@@ -56,6 +56,19 @@ const PITCH_OPTIONS = [
   { combined:'7 Madhyam / E',    indian:'7 Madhyam',   western:'E',  series:'Madhyam' },
 ];
 
+// lyrics_script values (scripts/transliterate-lyrics.py) → switch label, written
+// in the script itself, and the lang attribute for the native lyrics
+const LYRICS_SCRIPTS = {
+  Devanagari: { label: 'देवनागरी', lang: 'hi' },
+  Tamil:      { label: 'தமிழ்', lang: 'ta' },
+  Telugu:     { label: 'తెలుగు', lang: 'te' },
+  Kannada:    { label: 'ಕನ್ನಡ', lang: 'kn' },
+  Malayalam:  { label: 'മലയാളം', lang: 'ml' },
+  Bengali:    { label: 'বাংলা', lang: 'bn' },
+  Gurmukhi:   { label: 'ਗੁਰਮੁਖੀ', lang: 'pa' },
+  Gujarati:   { label: 'ગુજરાતી', lang: 'gu' },
+};
+
 function pitchByIndian(indian)   { return PITCH_OPTIONS.find(p => p.indian   === indian)   || null; }
 function pitchByCombined(combined) { return PITCH_OPTIONS.find(p => p.combined === combined) || null; }
 
@@ -2627,9 +2640,7 @@ class App {
       ${pitchHTML ? `<div class="bd-pitch-grid">${pitchHTML}</div>` : ''}
       ${b.lyrics || b.meaning ? `
         <section class="bd-text-card">
-          ${b.lyrics ? `
-            <div class="bd-card-label">Lyrics</div>
-            <div class="bhajan-lyrics">${escHtml(b.lyrics)}</div>` : ''}
+          ${b.lyrics ? this._lyricsHTML(b) : ''}
           ${b.meaning ? `
             <details class="bd-meaning">
               <summary>Meaning</summary>
@@ -2662,6 +2673,7 @@ class App {
         `<p class="text-muted text-small">Not recorded in any session yet</p>`}
     `;
 
+    this._bindLyricsScript(document.getElementById('mbhajan-body'));
     this._bindAudioPlayers(document.getElementById('mbhajan-body'), b);
     this._updateFavButton(id);
     this._openModal('modal-bhajan');
@@ -2679,6 +2691,38 @@ class App {
       a.removeAttribute('src');
       a.load();
     });
+  }
+
+  // Lyrics in Roman letters, plus the native script (lyrics_native, from
+  // scripts/transliterate-lyrics.py) behind a Roman / native switch. The last
+  // pick is remembered across bhajans.
+  _lyricsHTML(b) {
+    const native = b.lyrics_native && LYRICS_SCRIPTS[b.lyrics_script];
+    if (!native) return `
+      <div class="bd-card-label">Lyrics</div>
+      <div class="bhajan-lyrics">${escHtml(b.lyrics)}</div>`;
+    let pick = 'roman';
+    try { pick = localStorage.getItem('mm-lyrics-script') === 'native' ? 'native' : 'roman'; } catch {}
+    return `
+      <div class="bd-lyrics-head">
+        <div class="bd-card-label">Lyrics</div>
+        <div class="bd-script" role="group" aria-label="Lyrics script">
+          <button type="button" class="bd-script-btn" data-script="roman" aria-pressed="${pick === 'roman'}">Roman</button>
+          <button type="button" class="bd-script-btn" data-script="native" lang="${native.lang}"
+                  aria-pressed="${pick === 'native'}" title="${escHtml(b.lyrics_script)}">${native.label}</button>
+        </div>
+      </div>
+      <div class="bhajan-lyrics" data-script="roman"${pick === 'roman' ? '' : ' hidden'}>${escHtml(b.lyrics)}</div>
+      <div class="bhajan-lyrics bhajan-lyrics-native" data-script="native" lang="${native.lang}"${pick === 'native' ? '' : ' hidden'}>${escHtml(b.lyrics_native)}</div>`;
+  }
+
+  _bindLyricsScript(root) {
+    root.querySelectorAll('.bd-script-btn').forEach(btn => btn.addEventListener('click', () => {
+      const pick = btn.dataset.script;
+      root.querySelectorAll('.bd-script-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+      root.querySelectorAll('.bhajan-lyrics[data-script]').forEach(el => { el.hidden = el.dataset.script !== pick; });
+      try { localStorage.setItem('mm-lyrics-script', pick); } catch {}
+    }));
   }
 
   // Every recording on the bhajan (Sai Rhythms' audio rows) in one player.

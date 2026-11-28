@@ -34,6 +34,18 @@ Karuna Sagara Sai Ram
 Prema Sagara Sai Ram
 Deena Bandho Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+जय जय राम जय रघु राम (3)
+दीन बन्धो सत्य साई राम
+भक्त संरक्षक दयाभी राम
+पंकज लोचन नयनभी राम
+दया सागर करुणा सागर
+दीन बन्धो सत्य साई राम
+दया सागर साई राम
+करुणा सागर साई राम
+प्रेम सागर साई राम
+दीन बन्धो सत्य साई राम
 ## Meaning
 
 Rama is the friend of the forlorn and takes care of His devotees. He is lotus eyed, the occean of compassion and is verily Lord Sathya Sai who is Ocean of Supreme Love.

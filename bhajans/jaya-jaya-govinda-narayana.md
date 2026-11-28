@@ -30,6 +30,13 @@ Mathuradhipathey Mandara Giridhara
 Murali Manohara Narayana
 Narayana Namo (Sai) Narayana (3)
 
+## Lyrics (Devanagari)
+
+जय जय गोविंद नारायण
+जय हरि गोविंद नारायण [ जय जय ... ]
+मथुराधिपते मंदार गिरिधर
+मुरली मनोहर नारायण
+नारायण नमो (साई) नारायण (3)
 ## Meaning
 
 Prostrations to Lord Narayana, who incarnated as Govinda (Krishna), who is the Lord of Mathura and the one who lifted the Mandara mountain and played soulful music with His Flute.

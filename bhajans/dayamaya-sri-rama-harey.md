@@ -30,6 +30,13 @@ Dharma Swaroopa Rama Harey
 Prema Swaroopa Sai Harey
 Sathya Dharma Shanthi Daata Sathya Sai Baba Harey
 
+## Lyrics (Devanagari)
+
+दयामय श्री राम हरे
+कृपामय श्री साई हरे
+धर्म स्वरूप राम हरे
+प्रेम स्वरूप साई हरे
+सत्य धर्म शांति दाता सत्य साई बाबा हरे
 ## Meaning
 
 Chant the name of Rama, the compassionate one and Sai, who is highly merciful. Rama is the embodiment of righteousness. Sai is the embodiment of love and the one who bestows truth, righteousness and peace.

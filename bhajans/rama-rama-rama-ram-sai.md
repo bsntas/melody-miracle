@@ -26,6 +26,12 @@ Karunya Rama Sri Sai Rama [ Rama Rama ... ]
 Vaidehi Ram Sai Ram (Rama)
 Sai Ram Sai Ram Sai Ram (Sathya)
 
+## Lyrics (Devanagari)
+
+राम राम राम राम साई राम
+कारुण्य राम श्री साई राम [ राम राम ... ]
+वैदेही राम साई राम (राम)
+साई राम साई राम साई राम (सत्य)
 ## Meaning
 
 Sing of Rama, who has come as Sai Ram. The compassionate Rama, Lord Rama The consort of Vaidehi (Sita), Lord Rama. Sing of Sai Rama, Sathya Sai Rama.

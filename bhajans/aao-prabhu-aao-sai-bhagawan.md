@@ -31,6 +31,14 @@ Nithya Nirmala Jeevan Daata
 Jagadodharana Bhaktha Parayana
 Aao (Sai) Narayana Bhakthon Ke Pran
 
+## Lyrics (Devanagari)
+
+आओ प्रभु आओ साई भगवान
+सत्य साई भगवान [ आओ प्रभु ... ]
+सत्य धर्म शांति प्रेम प्रदाता
+नित्य निर्मल जीवन दाता
+जगदोद्धारण भक्त परायण
+आओ (साई) नारायण भक्तों के प्राण
 ## Meaning
 
 Welcome, O Lord Sathya Sai, You endow everyone with purity of life, truth, righteousness, bliss and love. O Lord Sai Narayana! You are the saviour of entire creation and the very life breath of Your devotees.

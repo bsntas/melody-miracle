@@ -27,6 +27,12 @@ Sada Sath Swaroopam Smarami Ganesham
 Parabrahma Roopam Paramatma Roopam
 Bhajami Mahesham Namami Suresham
 
+## Lyrics (Devanagari)
+
+निराकार रूपम निरन्तं गणेशं
+सदा सत् स्वरूपं स्मरामि गणेशं
+परब्रह्म रूपम परमात्मा रूपम
+भजामि महेशं नमामि सुरेशं
 ## Meaning
 
 We offer prayers to the infinite, formless Lord Ganesha. We contemplate on Him as He represents the ultimate Truth. He is the Supreme Brahman and the Supreme Soul. We pray to the master of celestial entities and sing His glory at all times.

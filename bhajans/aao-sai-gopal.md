@@ -30,6 +30,13 @@ Aao Hey Prabhu Parama Dayal
 Aao Natavara Lal
 Aao Shankara Aao Abhayankara Aao Shiva Shankara Sai
 
+## Lyrics (Devanagari)
+
+आओ साई गोपाल
+आओ गोपाल आओ गोपाल आओ साई गोपाल [ आओ साई ... ]
+आओ हे प्रभु परम दयाल
+आओ नटवर लाल
+आओ शंकर आओ अभयंकर आओ शिव शंकर साई
 ## Meaning
 
 Welcome O Sai Gopal, the most merciful Lord who is who is the form of Lord Shiva and the protector of the Universe.

@@ -29,6 +29,13 @@ Adi Anantha Hari Avinashi
 Sada Nirantara Ghat Ghat Vasi
 Deena Dayala Sada Krupala (2)
 
+## Lyrics (Devanagari)
+
+दया करो हे दया निधे हे भगवान
+तन मन धन सब शरण तुम्हारे [ दया करो ... ]
+आदि अनंत हरि अविनाशी
+सदा निरंतर घाट घाट वासी
+दीन दयाल सदा कृपाल (2)
 ## Meaning
 
 Oh Bhagawan, the treasure house of mercy, have mercy on us. This body, mind and money (all the material possessions) are all Yours. Oh infinite and the primal one, You are all pervading; Oh the saviour of destitute, You are ever compassionate.

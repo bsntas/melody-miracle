@@ -30,6 +30,13 @@ Nanda Ananda Mukunda Harey (2)
 Brindavana Sai Baba Harey
 Baba Harey Sai Baba Harey (3)
 
+## Lyrics (Devanagari)
+
+नाम भजो हरि नाम भजो
+नारायण साई नारायण [ नाम भजो ... ]
+नंद आनंद मुकुंद हरे (2)
+बृन्दावन साई बाबा हरे
+बाबा हरे साई बाबा हरे (3)
 ## Meaning
 
 Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son of Nanda in Brindavan. Lord Sai Baba is none other than Lord Hari.

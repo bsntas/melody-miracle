@@ -30,6 +30,14 @@ Mukthi Daata Sathya Sai Deva [ Sathya Narayana ... ]
 Guru Deva Prabhu Deva
 Sathya Deva Sathya Sai Deva
 
+## Lyrics (Devanagari)
+
+सत्य नारायण गुरु देव
+भक्त परायण प्रभु देव
+सत्य नाथ सत्य साई देव
+मुक्ति दाता सत्य साई देव [ सत्य नारायण ... ]
+गुरु देव प्रभु देव
+सत्य देव सत्य साई देव
 ## Meaning
 
 Glory to Lord Sathya Narayana, the Divine Preceptor whose glory is sung by His devotees. He is none other than Lord Sai of Puttaparthi who grants liberation.

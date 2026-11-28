@@ -30,6 +30,14 @@ Sai Ram Sai Ram Sai Ram Sai Ram
 Hindu Muslim Isai Aatey Hai Terey Dwarey
 Milte Hai Terey Dwarey [ Sai Ram Sai Ram ... ]
 
+## Lyrics (Devanagari)
+
+सर्व धर्म स्वरूप साई
+शिरडी के (पर्ती के) अवतार
+मेरे बाबा मेरे साई
+साई राम साई राम साई राम साई राम
+हिन्दू मुस्लिम ईसा आते है तेरे द्वारे
+मिलते है तेरे द्वारे [ साई राम साई राम ... ]
 ## Meaning
 
 Glory to Lord Sai of Shirdi and Parthi who is the embodiment of all religions and faiths and who draws all to His presence.

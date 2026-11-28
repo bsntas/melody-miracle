@@ -31,6 +31,15 @@ Parthipuri Parameshwara Roopa
 Deena Dayala Hey Jagannatha [ Parthipuri Parameshwara ... ]
 Charan Mey Lelo Prabhu Sai Ram [ Megha Shyam ... ]
 
+## Lyrics (Devanagari)
+
+मन मंदिर मे साई राम
+मेघ श्याम राधे श्याम सत्य साई राम
+श्री राम जय राम
+जनम जनम का तुम से नात
+पर्तीपुरी परमेश्वर रूप
+दीन दयाल हे जगन्नाथ [ पर्तीपुरी परमेश्वर ... ]
+चरण मे लेलो प्रभु साई राम [ मेघ श्याम ... ]
 ## Meaning
 
 The dark complexioned Lord Krishna, Radha's consort is the same as Lord Sathya Sai Ram dwelling in everyone's heart. O Lord, accept me in Your fold, O the refuge of the forlorn. May we be bonded with You in all our lives.

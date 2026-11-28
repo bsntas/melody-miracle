@@ -27,6 +27,12 @@ Shirdi Parthi Prema Sai
 Vishwa Kalyana Karana Sai
 Shashwata Ananda Dayi Sai
 
+## Lyrics (Devanagari)
+
+ईश्वराम्बा नंदन साई
+शिरडी पर्ती प्रेम साई
+विश्व कल्याण करण साई
+शाश्वत आनंद दायी साई
 ## Meaning
 
 Oh Sai, you are the darling of Eshwaramba. You are the beloved of the people of Shirdi and Parthi. You are the cause of universal welfare and goodness. You are the bestower of perpetual bliss.

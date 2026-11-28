@@ -29,6 +29,12 @@ Jaya Nanda Mukunda Nanda Govinda Radhey Gopala [ Govinda Madhava ... ]
 Giridhari Giridhari Jaya Radhey Gopala
 Ghana Shyama Shyama Shyama Jaya Jaya Radhey (Sai) Gopala [ Jaya Nanda ... ]
 
+## Lyrics (Devanagari)
+
+गोविंद माधव गोपाल केशव
+जय नंद मुकुंद नंद गोविंद राधे गोपाल [ गोविंद माधव ... ]
+गिरिधारी गिरिधारी जय राधे गोपाल
+घन श्याम श्याम श्याम जय जय राधे (साई) गोपाल [ जय नंद ... ]
 ## Meaning
 
 Chant the divine names of Govinda and Madhava (names of Lord Krishna) who protects cowherds and who slayed the demon Keshi. Victory to the beloved of Nanda and the one who confers liberation to the devotees. O Lord You are adored as the beloved of Radha, as Giridhari, (the one who lifted the Govardhana mountain), the dark-hued one who has now incarnated as Lord Sai of Parthi.

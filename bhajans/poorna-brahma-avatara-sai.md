@@ -30,6 +30,14 @@ Buddha Mahavir Nanak Sai
 Hum Bhakthon Ke Baba Sai
 Sarva Dharma Avatara Sai
 
+## Lyrics (Devanagari)
+
+पूर्ण ब्रह्म अवतार साई
+सकल जगत आधार साई [ पूर्ण ब्रह्म ]
+अल्लाह येसु राम साई
+बुद्ध महावीर नानक साई
+हम भक्तों के बाबा साई
+सर्व धर्म अवतार साई
 ## Meaning
 
 Chant the name of Lord Sai, the incarnation of the Supreme Lord. He is the sustainer of all the worlds. Sai is one with Allah, Jesus, Rama, Buddha, Mahavira and Guru Nanak. He is the beloved of us devotees. Lord Sai has incarnated to preach the oneness of all religions.

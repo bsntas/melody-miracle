@@ -29,6 +29,12 @@ Murali Manohara Maya Vilola
 Natavara Sundara Shyama Gopala
 Radha Madhava Sai Gopala
 
+## Lyrics (Devanagari)
+
+दीन दयाल त्रिभुवन पाल गिरिधर बाल नंदलाल
+मुरली मनोहर माया विलोल
+नटवर सुंदर श्याम गोपाल
+राधा माधव साई गोपाल
 ## Meaning
 
 O Giridhara (Krishna), darling son of Nanda, You are the protector of three worlds, compassionate towards weak and meek. You are captivating and enchanting with the flute in Your hands. You play tricks on devotees with Your illusion (Maya). You danced on the serpent Kalinga. You are the Lord of Radha. You are none other than Lord Sai.

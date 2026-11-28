@@ -29,6 +29,12 @@ O Ma O Ma O Ma [ Mata Bhavani ... ]
 Shakthi Pradayini Ananda Roopini
 Katyayani Karuna Sadani [ O Ma ... ]
 
+## Lyrics (Devanagari)
+
+माता भवानी जगदम्बे माँ
+ओ माँ ओ माँ ओ माँ [ माता भवानी ... ]
+शक्ति प्रदायिनी आनंद रूपिणी
+कात्यायनी करुणा सदनी [ ओ माँ ... ]
 ## Meaning
 
 Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower of Power, the embodiment of bliss and the very abode of compassion.

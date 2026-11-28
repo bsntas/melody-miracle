@@ -29,6 +29,12 @@ Krishna Rama Govinda Narayana
 Sai Rama Govinda Sai Shyama Gopala
 Sai Krishna Govinda Narayana (Harey)
 
+## Lyrics (Devanagari)
+
+कृष्ण कृष्ण गोविंद नारायण
+कृष्ण राम गोविंद नारायण
+साई राम गोविंद साई श्याम गोपाल
+साई कृष्ण गोविंद नारायण (हरे)
 ## Meaning
 
 Chant the Name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krishna to the delight of everyone.

@@ -29,6 +29,13 @@ Giridhari Giridhari Govardhanadhara Giridhari (2)
 Madhava Madhusudhana
 Murali Gaana Vilola
 
+## Lyrics (Devanagari)
+
+मंदार गिरिधर मदन मनोहर
+मीरा के प्रभु गिरिधर नागर
+गिरिधारी गिरिधारी गोवर्धनधर गिरिधारी (2)
+माधव मधुसूदन
+मुरली गान विलोल
 ## Meaning
 
 Glory to Lord Krishna who lifted the Govardhana mountain, which was earlier known as Mandara mountains, to save the people from the wrath of Indra. Glory to the Lord of Meera and to the slayer of demon Madhu. Glory to the one who loves playing the flute.

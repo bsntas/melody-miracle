@@ -28,6 +28,12 @@ Parthi Nivasini Trishoola Dharini [ Jaya Jagat ... ]
 Shwetambarini Ambe Bhavani
 Shakthi Roopa Durga Mata (2) [ Parthi Nivasini ... ]
 
+## Lyrics (Devanagari)
+
+जय जगत जननी माता
+पर्ती निवासिनी त्रिशूल धारिणी [ जय जगत ... ]
+श्वेताम्बरिनि अम्बे भवानी
+शक्ति रूप दुर्गा माता (2) [ पर्ती निवासिनी ... ]
 ## Meaning
 
 Victory to Mother Sai, the Mother of the Universe, who holds the Trident and dwells in Parthi. She is dressed in white and is glorified as Amba, Bhavani and Durga. She is the very personification of Divine Energy.

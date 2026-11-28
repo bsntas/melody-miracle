@@ -29,6 +29,12 @@ Jaya Shirdeesha Partheesha Ram Jaya Prashanthi Sayeesha Ram [ Jaya Kausalya ... 
 Mangala Pavana Naam Jaya Sundara Vaidehi Ram
 Sundara Sayeesha Ram ( Jaya )
 
+## Lyrics (Devanagari)
+
+जय कौसल्या नंदन राम परमानंद आनंद राम
+जय शिरडीश पार्थीश राम जय प्रशांति साईश राम [ जय कौसल्या ... ]
+मंगल पावन नाम जय सुंदर वैदेही राम
+सुंदर साईश राम ( जय )
 ## Meaning
 
 Glory to the son of Kausalya, One of Supreme Bliss, who dwells in Shirdi and Prashanthi Nilayam in Parthi. The Name 'Ram' is supremely Auspicious and He is the beloved of Mother Vaidehi (Sita).

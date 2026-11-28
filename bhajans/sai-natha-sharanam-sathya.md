@@ -27,6 +27,13 @@ Sharavana Bhava Guha Shanmukha Natha
 Shiva Guru Raja Prashanthi Vasa
 PranavaKaara Gnana Prakasha
 
+## Lyrics (Devanagari)
+
+साई नाथ शरणम (सत्य)
+शिव साई नाथ शरणम
+शरवण भाव गुह षण्मुख नाथ
+शिव गुरु राज प्रशांति वास
+प्रणवाकार ज्ञान प्रकाश
 ## Meaning
 
 Surrender to Lord Sathya Sai who resides in Prashanthi, who is also the Lord Shanmukha (Son of Shiva).

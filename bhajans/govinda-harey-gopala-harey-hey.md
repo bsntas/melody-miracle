@@ -28,6 +28,12 @@ Govinda Harey Gopala Harey Hey Murali Gaana Lola
 Govinda Harey Gopala Harey Hey Radha Ramana Lola
 Govinda Harey Gopala Harey Hey Nanda Gopa Bala
 
+## Lyrics (Devanagari)
+
+गोविंद हरे गोपाल हरे हे गोपी गोप बाल
+गोविंद हरे गोपाल हरे हे मुरली गान लोल
+गोविंद हरे गोपाल हरे हे राधा रमन लोल
+गोविंद हरे गोपाल हरे हे नंद गोप बाल
 ## Meaning
 
 Glory to Lord Govinda and Gopala (names of Krishna), the one who enchants with His flute, the one who is the Lord of Radha and the one who is the son of Nanda.

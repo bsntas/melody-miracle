@@ -27,6 +27,12 @@ Mangala Charana Jaga Vandana (Shubha)
 Sita Pathey Ramachandra
 Raghava Raghu Nandana
 
+## Lyrics (Devanagari)
+
+सीता राम जय राधे श्याम जय
+मंगल चरण जग वंदन (शुभ)
+सीता पते रामचंद्र
+राघव रघु नंदन
 ## Meaning
 
 Salutations to You, Lord Rama from Raghu dynasty and the consort of Mother Sita. You are the same as the dark-complexioned Krishna. You bestow auspiciousness and the whole world prostrates at Your feet.

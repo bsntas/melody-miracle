@@ -28,6 +28,14 @@ Shravanam Madhuram Smaranam Madhuram
 Sathyam Madhuram Sai Madhuram
 Sarvam Madhuram Seva Madhuram [ ( Sai ) Madhava ... ]
 
+## Lyrics (Devanagari)
+
+मधुरं मधुरं मधुरं (अति)
+मंगल नामं मधुरं मधुरं
+माधव नामं मधुरं ( साई ) [ अति मधुरं ... ]
+श्रवणम मधुरं स्मरणम मधुरं
+सत्यम मधुरं साई मधुरं
+सर्वं मधुरं सेवा मधुरं [ ( साई ) माधव ... ]
 ## Meaning
 
 The Lord is sweetness personified and hence everything about Him is sweet. His name, speech and thought. Service done to Him is sweet too.

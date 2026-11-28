@@ -18,6 +18,14 @@ Sathya Dharma Ka Raaha Dikhaya
 Man Mandir Me Deep Jalaya
 Paavan Kiya Tune Jeevan Mera
 
+## Lyrics (Devanagari)
+
+बहुत दिया तूने आनंद बाबा
+दुख को सुख किया जीवन में मेरा [ बहुत दिया ... ]
+तुमने मुझको प्रेम सिखाय
+सत्य धर्म का राहा दिखाय
+मन मंदिर में दीप जलाय
+पावन किया तूने जीवन मेरा
 ## Meaning
 
 Baba, You gave me immense happiness and changed my life of sorrow into bliss. You taught me how to be loving and showed me path of truth and right living. You lit the flame of knowledge in me and made my life holy.

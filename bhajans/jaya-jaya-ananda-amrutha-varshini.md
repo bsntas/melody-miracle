@@ -26,6 +26,12 @@ Parthi Nivasini Palaya Maam
 Jaya Jaya Hey Himadri Suthey
 Palaya Maam Amba Rakshaya Maam
 
+## Lyrics (Devanagari)
+
+जय जय आनंद अमृत वर्षिणी
+पर्ती निवासिनी पालय माम्
+जय जय हे हिमाद्रि सुठय
+पालय माम् अम्बा रक्षय माम्
 ## Meaning
 
 Protect me, O Mother Sai, the dweller at Parthi who confers Grace and Bliss in a downpour. Confer Your Grace O Amba, the daughter of Himalaya mountain.

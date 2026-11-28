@@ -31,6 +31,13 @@ Tum Bin Kaun Saharey (Baba)
 Tum Bin Kaun Saharey Aao Sai Pyaarey
 Sai Hamarey Aao (3)
 
+## Lyrics (Devanagari)
+
+आओ प्यारे नयन हमारे साई हमारे आओ
+तुम बिन कोई नहीं रखवाली
+तुम बिन कौन सहारे (बाबा)
+तुम बिन कौन सहारे आओ साई प्यारे
+साई हमारे आओ (3)
 ## Meaning
 
 Welcome, O Beloved Lord Sai, You are our protector. Without You, there is no one to protect and support us.

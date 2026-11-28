@@ -28,6 +28,12 @@ Gajanana Sadaya Jaya Jaya
 Varada Ganesha Duritha Vinasha
 Pranavakaara Natha Sadaya [ Gajanana Sadaya ... ]
 
+## Lyrics (Devanagari)
+
+शम्भू कुमार गौरी तनय
+गजानन सदय जय जय
+वरद गणेश दुरित विनाश
+प्रणवाकार नाथ सदय [ गजानन सदय ... ]
 ## Meaning
 
 Salutations to Lord Ganesha, the son of Lord Shiva (Shambhu) and Mother Parvathi (Gowri), the one who grants boons, destroys obstacles and who is personification of the Primordial sound "Om".

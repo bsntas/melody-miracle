@@ -30,6 +30,13 @@ Guruvayur Pura Narayanam
 Kali Yuga Avatara Narayanam
 Govinda Govinda Narayanam (2)
 
+## Lyrics (Devanagari)
+
+कस्तूरी तिलकम नारायणं
+कमल नयनम नारायणं [ कस्तूरी ... ]
+गुरुवायुर पुर नारायणं
+काली युग अवतार नारायणं
+गोविंद गोविंद नारायणं (2)
 ## Meaning
 
 Glory to the lotus-eyed Lord Narayana adorning the scented vermillion who is the presiding deity at Guruvayur. He is also the cowherd boy Krishna who has incarnated in this Kali age as Lord Sai.

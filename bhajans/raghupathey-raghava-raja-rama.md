@@ -33,6 +33,15 @@ Jai Jai Ram Jai Jai Ram
 Jai Jai Ram Jai Jai Ram Jai Jai Rama Rama Raja Ram
 Patitha Pavana Sita Pathey Rama
 
+## Lyrics (Devanagari)
+
+रघुपते राघव राज राम
+ओ राज (साई) राम [ रघुपते ... ]
+दशरथ नंदन राज राम कौसल्यात्मज सुंदर राम
+राम राम जय राज राम राघव मोहन मेघ श्याम
+जय जय राम जय जय राम
+जय जय राम जय जय राम जय जय राम राम राज राम
+पतित पावन सीता पते राम
 ## Meaning
 
 Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and Mother Kausalya. Victory to Lord Rama, the Saviour of the downtrodden and the Lord of Sita. Victory be to You, O Raghava, the Lord of Raghu dynasty, the one with a captivating form and of dark complexion.

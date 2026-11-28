@@ -30,6 +30,14 @@ Gautama Buddha Mahavir Ho
 Zohrashtra Guru Grantha Nanak Tum Ho
 Ram Rahim Sai Krishna Karim
 
+## Lyrics (Devanagari)
+
+ओमकार रूप श्री साई नाथ
+सद्गुरु श्री सत्य साई हरे
+अल्लाह येसु ईश्वर तुम हो
+गौतम बुद्ध महावीर हो
+ज़ोहराष्ट्र गुरु ग्रंथ नानक तुम हो
+राम रहीम साई कृष्ण करीम
 ## Meaning
 
 Pray to Lord Sathya Sai who is the embodiment of Omkara; who is the True Guru, the one who removes darkness and gives enlightenment; He is verily Allah, Yesu, Eshwar, Buddha, Mahavir, Zohrashtra, Guru Nanak, Ram, Rahim and Krishna.

@@ -29,6 +29,12 @@ Deena Bandhu Sai Karuna Sindhu Sai [ Antaranga Sai ... ]
 Rama Krishna Shiva Shakthi Prema Roopa Sai
 Yuga Avatara Baba Sri Sathya Sai
 
+## Lyrics (Devanagari)
+
+अन्तरंग साई अनाथ नाथ साई
+दीन बंधू साई करुणा सिंधु साई [ अन्तरंग साई ... ]
+राम कृष्ण शिव शक्ति प्रेम रूप साई
+युग अवतार बाबा श्री सत्य साई
 ## Meaning
 
 O Lord Sai, You are love and bliss personified, repository of compassion and kindness and hope of the downtrodden. You are verily Rama, Krishna and the incarnation of Supreme Love in the modern era.

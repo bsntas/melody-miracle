@@ -29,6 +29,12 @@ Narayana Gopala Harey [ Narayana Govinda ... ]
 Shanthakara Bhujanga Shayana
 Narayana Veda Parayana
 
+## Lyrics (Devanagari)
+
+नारायण गोविंद हरे
+नारायण गोपाल हरे [ नारायण गोविंद ... ]
+शांतकार भुजंग शयन
+नारायण वेद परायण
 ## Meaning
 
 O Lord Narayana, the refuge of all beings, You are the protector of cows (meek). O Krishna, the cowherd Lord, You are the one who is the embodiment of peace, You are the one who reclines on the serpent Adi Sesha.

@@ -32,6 +32,15 @@ Bhaja Mana Sita Ram Ram Bhaja Mana Sita Ram
 Bhaja Mana Radhey Shyam Shyam Bhaja Mana Radhey Shyam
 Bhaja Mana Sai Ram Ram Bhaja Mana Sai Ram
 
+## Lyrics (Devanagari)
+
+राम सुमिर मन राम सुमिर मन
+राम सुमिर मन राम
+जानकी वल्लभ दशरथ नंदन
+रामचंद्र श्री राम
+भज मन सीता राम राम भज मन सीता राम
+भज मन राधे श्याम श्याम भज मन राधे श्याम
+भज मन साई राम राम भज मन साई राम
 ## Meaning
 
 O mind, chant the name of Lord Rama, the beloved of Sita and the son of King Dasharatha. Worship, O mind, Lord Rama, Lord Krishna and Lord Sai.

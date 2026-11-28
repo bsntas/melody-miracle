@@ -30,6 +30,13 @@ Bhaashpavaari Paripoorna Lochanam
 Maruthim Bhajey Ram Ram Ram Sita Ram Ram Ram Raja Ram Ram Ram
 Bhaktha Jana Priya Sai Ram Sathya Sai Ram Parthi Sai Ram
 
+## Lyrics (Devanagari)
+
+अपार करुणा सिन्धो कृपा सिन्धो दया सिन्धो
+अगनित गुनगन धाम आत्मा राम आनंद राम
+भाष्पवारी परिपूर्ण लोचनं
+मरुथिम भजे राम राम राम सीता राम राम राम राज राम राम राम
+भक्त जन प्रिय साई राम सत्य साई राम पर्ती साई राम
 ## Meaning
 
 Lord Sathya Sai is the boundless ocean of mercy. Lord Sai's attributes are beyond perception. Lord Sai's eyes are infinitely beautiful. As Hanuman worships the holy name of Rama, we too worship Lord Sai Rama. Lord Sathya Sai who resides at Puttaparthi is worshipped by all of His dear devotees.

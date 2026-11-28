@@ -29,6 +29,13 @@ Hrudaya Mandir Mey Aao Sai
 Lelo Hum Ko Charano Mey Sai
 Deejo Hum Ko Charan Tumharey
 
+## Lyrics (Devanagari)
+
+विनती करूँ मैं बार बार साई
+दर्शन दो मुझे एक बार साई [ विनती करूँ ... ]
+हृदय मंदिर मे आओ साई
+लेलो हम को चरणों मे साई
+दीजो हम को चरण तुम्हारे
 ## Meaning
 
 O Lord Sai, I plead with You time and again, to give me Darshan at least once and enshrine Yourself in my heart. I prostrate at Your Feet. Please accept me into Your fold.

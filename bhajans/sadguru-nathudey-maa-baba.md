@@ -31,6 +31,12 @@ Satchidanandudey Maa Baba
 Sarva Dayaludey Maa Baba
 Sathya Sai Nathudey Maa Baba
 
+## Lyrics (Telugu)
+
+సద్గురు నాథుడే మా బాబా
+సత్చిదానందుడేయ్ మా బాబా
+సర్వ దయాళుడవై మా బాబా
+సత్య సాయి నాథుడే మా బాబా
 ## Meaning
 
 Baba is our sacred preceptor, the very personification of Truth, Awareness and Bliss. He is compassionate towards all and who is known as Lord Sathya Sai.

@@ -28,6 +28,12 @@ Tribhuvana Dharaka Maheshwara [ Jaya Jaya ... ]
 Gangadhari Kailasa Vasi
 Vibhuti Sundara Parthi Nivasi
 
+## Lyrics (Devanagari)
+
+जय जय शंकर साम्ब शिव
+त्रिभुवन द्वारक महेश्वर [ जय जय ... ]
+गंगाधरी कैलास वासी
+विभूति सुंदर पर्ती निवासी
 ## Meaning
 
 Victory to Lord Shankara (Shiva), consort of Amba (Parvathi). Victory to the one who bears the three worlds, who holds the Holy Ganges on His head, who dwells in Kailasa and who has smeared Holy Ash all over His body. He is verily Lord Sai, the resident of Parthi.

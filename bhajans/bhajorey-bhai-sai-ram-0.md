@@ -30,6 +30,13 @@ Dwarakamayi Sai Ram
 Sada Sukha Dayi Sai Ram
 Shirdi (Parthi) Pureesha Sai Ram
 
+## Lyrics (Devanagari)
+
+भजो रे भाई साई राम
+शिरडी (पर्ती) पुरीश साई राम [ भजो रे भाई ... ]
+द्वारकामाई साई राम
+सदा सुख दायी साई राम
+शिरडी (पर्ती) पुरीश साई राम
 ## Meaning
 
 Worship Lord Sai, the Lord of Puttaparthi and Shirdi where He lived in Dwarakamayi. He is always granting happiness to all.

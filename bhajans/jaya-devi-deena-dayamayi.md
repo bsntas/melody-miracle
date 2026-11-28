@@ -27,6 +27,13 @@ Jai Jai Sai Sangeeta Vinodini
 Janani (San)Geeta Vinodini [ Jai Jai Sai Sangeeta ]
 Jaya Partheeshwari Jaya Bhuvaneshwari
 
+## Lyrics (Devanagari)
+
+जय देवी दीन दयामयी
+जगत जननी दुर्गा भवानी [ जय देवी ... ]
+जय जय साई संगीत विनोदिनी
+जननी (सं)गीता विनोदिनी [ जय जय साई संगीत ]
+जय पर्तीश्वरी जय भुवनेश्वरी
 ## Meaning
 
 Glory to Durga Bhavani who is the Mother of the Universe, compassionate towards the needy. Glory be to Mother Partheeshwari who is the Sovereign Mother who revels in soulful and classical Music.

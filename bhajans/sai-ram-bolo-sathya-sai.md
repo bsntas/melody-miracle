@@ -30,6 +30,14 @@ Atmabhi Rama Ananda Rama
 Ahalyodharaka Karunya Rama
 Maruthi Sevitha Hrudayanta Rama
 
+## Lyrics (Devanagari)
+
+साई राम बोलो सत्य साई राम बोलो
+सीता वल्लभ तुलसी राम लक्ष्मण सेवित राम
+[ साई राम...]
+आत्माभि राम आनंद राम
+अहल्योद्धारक कारुण्य राम
+मारुति सेवित हृदयंत राम
 ## Meaning
 
 Sing the glory of Lord Rama and Lord Sathya Sai who is verily Lord Rama. Glory be to Lord Rama, the consort of Mother Sita and the one served by Lakshmana. Sing the praises of the indweller, eternally blissful, compassionate Lord who liberated Ahalya. He is the one residing in our hearts, the one served by Hanuman.

@@ -31,6 +31,14 @@ Bhakthoddhara Bala Gopala Giridhara Gopala [ Hey Giridhara Gopala ... ]
 Murali Lola Munijana Pala Radha Hrudaya Vihara
 Navaneetha Chora Nanda Kumara Giridhara Gopala [ Hey Giridhara Gopala ... ]
 
+## Lyrics (Devanagari)
+
+माधव मुरहर मधुर मनोहर गिरिधर गोपाल
+हे गिरिधर गोपाल हे गिरिधर गोपाल हे गिरिधर गोपाल
+नंद कुमार नवनीत चोर बृन्दावन संचार
+भक्तोद्धार बाल गोपाल गिरिधर गोपाल [ हे गिरिधर गोपाल ... ]
+मुरली लोल मुनिजन पाल राधा हृदय विहार
+नवनीत चोर नंद कुमार गिरिधर गोपाल [ हे गिरिधर गोपाल ... ]
 ## Meaning
 
 Sing continuously the glories of Lord Krishna, the one who lifted the Govardhan Hill to protect His tribesmen from the wrath of Lord Indra in the form of downpour of rain. He is the son of Nanda, with a bewitching form, who moves about in Brindavan and who liberates His devotees. He loves playing the Flute and is the protector of sages. He is adorned with garlands of 'Kausthubha' jewel and pearls. He is the protector of cows and is dear to the Gopis. He resides in the heart of Radha. He is the one who stole butter (hearts) from the Gopis.

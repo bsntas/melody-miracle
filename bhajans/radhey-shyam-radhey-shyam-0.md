@@ -32,6 +32,18 @@ Nanda Gokula Megha Shyam
 Sridhara Madhava Yadava Nandana
 Gokula Krishna Radhey Shyam
 
+## Lyrics (Devanagari)
+
+राधे श्याम राधे श्याम
+राधा माधव मेघ श्याम
+यशोदा बाल राधे श्याम
+मुरली कृष्ण मेघ श्याम
+कर्ण कुण्डल कस्तूरी तिलक
+कौस्तुभ अभरन राधे श्याम [ राधे श्याम ... ]
+सुंदर वदन राधे श्याम
+नंद गोकुल मेघ श्याम
+श्रीधर माधव यादव नंदन
+गोकुल कृष्ण राधे श्याम
 ## Meaning
 
 Chant the name of Lord Krishna, the dark hued Lord of Radha. He is the son of Mother Yashoda and an enchanter with the flute. With ornaments on His ears and vermillion mark of the musk on His forehead, He is adorned with the jewel, Koustubha. Glory to the handsome, cloud complexioned son of the Gokula chief, Nanda. Glory to Lord Krishna of Gokula, the Lord of wealth and the darling of Yadavas.

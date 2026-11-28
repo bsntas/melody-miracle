@@ -28,6 +28,13 @@ Ranga Vittala Hari Narayana
 Narayana Narayana [ Ranga Vittala ]
 Ramaneeya Roopa Narayana (2)
 
+## Lyrics (Devanagari)
+
+राम कृष्ण गोविंद नारायण
+राजीव नयन नारायण
+रंग विट्टल हरि नारायण
+नारायण नारायण [ रंग विट्टल ]
+रमणीय रूप नारायण (2)
 ## Meaning
 
 Sing of Lord Narayana the Lotus eyed and the charming One, who has incarnated as Rama, Krishna, Govinda and Panduranga Vittala.

@@ -31,6 +31,15 @@ Jaya Ma Jaya Ma
 Jaya Jagat Janani Ma
 Jaya Ma Jaya Ma [ Jaya Jagat ]
 
+## Lyrics (Devanagari)
+
+जय माँ जगन माँ सत्य साई माँ
+जगदोद्धारिणी प्रेम साई माँ [ जय माँ ... ]
+संकट हरिणी संतोषी माँ
+शाश्वत आनंद दायिनी माँ
+जय माँ जय माँ
+जय जगत जननी माँ
+जय माँ जय माँ [ जय जगत ]
 ## Meaning
 
 Bless everyone Oh Universal Mother and Redeemer of the Universe. You are Mother Santoshi who destroys sorrow and grant permanent Bliss.

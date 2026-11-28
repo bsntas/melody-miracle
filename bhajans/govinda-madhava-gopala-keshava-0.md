@@ -30,6 +30,13 @@ Krishna Krishna Gopala
 Gokula Bala Gopi Ramana
 Mana Mohana Madhusudhana Jaya Madhava Jaya Keshava
 
+## Lyrics (Devanagari)
+
+गोविंद माधव गोपाल केशव (3)
+कृष्ण कृष्ण साई कृष्ण
+कृष्ण कृष्ण गोपाल
+गोकुल बाल गोपी रमन
+मन मोहन मधुसूदन जय माधव जय केशव
 ## Meaning
 
 Glory to Thee O Lord Krishna who is known by many names - Govinda, Madhava, Gopala and Keshava. You are the adorable child of Gokula and the Lord of Gopis. You are the one who enchants and attracts, the slayer of demon Madhu. Victory to Lord Sai who is none other than Lord Krishna.

@@ -29,6 +29,13 @@ Murali Vinodana Madhuvana Sanchari
 Sai Murari Sai Murari
 Sharan Mey Lelo Prabhu Charana Tumhari
 
+## Lyrics (Devanagari)
+
+माधव मोहन श्याम मुरारी
+राधा वल्लभ हृदय विहारी [ माधव मोहन ... ]
+मुरली विनोदन मधुवन संचारी
+साई मुरारी साई मुरारी
+शरण मे लेलो प्रभु चरण तुम्हारी
 ## Meaning
 
 Chant the names of Krishna who is the consort of Radha and who is the indweller of the heart, He delights in playing the Flute and moves about in the forests of Madhu. Oh Lord Sai, You are none other than Krishna. I bow at Your feet, please accept me into Your fold.

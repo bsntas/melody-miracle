@@ -18,6 +18,14 @@ Sai Baba Tumhey Pranam
 Tumhey Pranam Baba Tumhey Pranam (3)
 Sai Baba Tumhey Pranam
 
+## Lyrics (Devanagari)
+
+ओ साई मेरा साई
+मेरा साई प्यारा साई
+साई बाबा साई बाबा
+साई बाबा तुम्हे प्रणाम
+तुम्हे प्रणाम बाबा तुम्हे प्रणाम (3)
+साई बाबा तुम्हे प्रणाम
 ## Meaning
 
 Salutations to my beloved Sai. I offer obeisance to Thee.

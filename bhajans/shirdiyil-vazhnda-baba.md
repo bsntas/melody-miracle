@@ -28,6 +28,12 @@ Prashanthi Nilaya Baba Trayee Brindavana Baba
 Shivashakti Vadivame Baba Brahma Sattiyame Ni Baba
 Kaliyuga Deivame Va Va Ennai Kattarulvai Ni Baba (2)
 
+## Lyrics (Tamil)
+
+ஷிர்டியில் வாழ்ந்த பாபா புட்டபர்த்தியில் பிறந்த பாபா
+பிரசாந்தி நிலைய பாபா ட்ராய் பிரிந்தவன பாபா
+சிவசக்தி வடிவமே பாபா பிரம்ம சாத்தியமே நீ பாபா
+கலியுக தெய்வமே வ வ என்னை காத்தருள்வாய் நீ பாபா (2)
 ## Meaning
 
 Baba, who lived in Shirdi, born now in Parthi as incarnation of Shiva and Shakti, is the embodiment of Truth. Please grace us, O Lord of Kali age.

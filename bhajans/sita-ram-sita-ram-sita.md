@@ -30,6 +30,12 @@ Dasharatha Nandana Janaki Jeevana
 Raghukula Bhooshana Jaya Jaya Ram
 Jaya Jaya Ram (Ram) Jaya Sai Ram
 
+## Lyrics (Devanagari)
+
+सीता राम सीता राम सीता राम राधे श्याम राधे श्याम राधे श्याम
+दशरथ नंदन जानकी जीवन
+रघुकुल भूषण जय जय राम
+जय जय राम (राम) जय साई राम
 ## Meaning
 
 Victory to Lord Rama, who is the crown jewel of Raghu Dynasty, who is the consort of Sita and the son of Dasharatha.

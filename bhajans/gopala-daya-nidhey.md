@@ -29,6 +29,11 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F (higher octave)* Western n
 Sri Parthi Krupa Nidhey Sai Rama [ Gopala Daya ... ]
 Nanda Mukunda Govinda Nithyananda
 
+## Lyrics (Devanagari)
+
+(बाल) गोपाल दया निधे
+श्री पर्ती कृपा निधे साई राम [ गोपाल दया ... ]
+नंद मुकुंद गोविंद नित्यानंद
 ## Meaning
 
 Sing the glory of Lord Gopala (Krishna), the treasure house of compassion who is none other than Lord Sai Rama, the most compassionate one residing at Parthi. Glory to the son of Nanda, Lord Govinda (Krishna), who is ever blissful and who grants liberation.

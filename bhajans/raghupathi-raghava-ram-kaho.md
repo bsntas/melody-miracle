@@ -26,6 +26,12 @@ Rajeeva Lochana Ram Kaho
 Ram Kaho Sai Ram Kaho
 Ram Ram Sai Ram Kaho
 
+## Lyrics (Devanagari)
+
+रघुपति राघव राम कहो
+राजीव लोचन राम कहो
+राम कहो साई राम कहो
+राम राम साई राम कहो
 ## Meaning
 
 Worship the Lotus - Eyed Lord Rama of the Raghu Dynasty. Chant the name of Lord Sai Rama. Chant, 'Ram Ram Sai Ram'.

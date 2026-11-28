@@ -29,6 +29,15 @@ Eshwari Nandana Sai Bhagawan
 Janam Liya Prabhu Sai Bhagawan
 Narahari Narayana Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+बार बार प्रभु जनम लिया
+श्री मधुसूदन जनम लिया [ बार बार ... ]
+कौसल्या नंदन श्री रघु राम
+देवकी नंदन हे घन श्याम
+ईश्वरी नंदन साई भगवान
+जनम लिया प्रभु साई भगवान
+नरहरि नारायण साई भगवान
 ## Meaning
 
 O Lord Narayana! You incarnated as Rama, the beloved son of Kausalya, as Krishna, the son of Devaki and as Sai, the son of Mother Eshwaramba. Chant the names of Lord Rama, Krishna and Sai.

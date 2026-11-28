@@ -26,6 +26,12 @@ Surya Koti Sama Prabha
 Jaya Shubha Dayaka Vishwa Vidhata
 Parameshwara Sutha (Parthi Pureeshwara) Palaya Maam
 
+## Lyrics (Devanagari)
+
+पार्वती तनय बाल गजानन
+सूर्य कोटि सम प्रभ
+जय शुभ दायक विश्व विधाता
+परमेश्वर सुत (पर्ती पुरीश्वर) पालय माम्
 ## Meaning
 
 Chant the name of darling son of Parvathi - Lord Gajanana, whose face shines with the effulgence of a million suns. Victory to the bestower of auspiciousness, who grants boons to all the world's denizens. The darling son of the Supreme Lord who is verily Lord Sai, protect me and grant me spiritual knowledge.

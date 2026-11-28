@@ -30,6 +30,13 @@ Megha Varna Hari Narayana
 Vaikunta Vasa Narayana
 Prasanthi Vasa Narayana
 
+## Lyrics (Devanagari)
+
+कमल नयन नारायण
+क्षीराब्धि शयन नारायण
+मेघ वर्ण हरि नारायण
+वैकुंठ वास नारायण
+प्रसंती वास नारायण
 ## Meaning
 
 Glory to Lord Narayana, the lotus-eyed one who reclines on the Ocean of Milk, the one who is dark-hued like the rain cloud, the one who has Vaikunta as His abode. He is verily Lord Sai whose abode is Prashanthi Nilayam at Puttaparthi.

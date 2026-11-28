@@ -29,6 +29,13 @@ Tum Ho Prema Swaroopini Ma
 Daya Karo Sathya Sai Ma
 Janani Prema Dayini Ma
 
+## Lyrics (Devanagari)
+
+जननी साई देवी दयामयी
+जननी माँ कृपालिनी माँ
+तुम हो प्रेम स्वरूपिणी माँ
+दया करो सत्य साई माँ
+जननी प्रेम दायिनी माँ
 ## Meaning
 
 Oh Mother Sathya Sai You are the One of compassion and personification of Love. Shower your Grace on us.

@@ -31,6 +31,14 @@ Madhuvana Sanchari Shyama Bhajo
 Hrudaya Nivasi Shyama Bhajo
 (Sarva) Antaryami Sai Bhajo
 
+## Lyrics (Devanagari)
+
+घन श्याम भजो गिरिधारी भजो
+मन मोहन मुरलीधारी भजो [ घन श्याम ... ]
+बृंद विहारी श्याम भजो
+मधुवन संचारी श्याम भजो
+हृदय निवासी श्याम भजो
+(सर्व) अंतर्यामी साई भजो
 ## Meaning
 
 Chant the name and sing the glory of Lord Krishna, the dark-complexioned one who lifted the Govardhana mountain to protect His devotees. Chant the name of the Divine Flutist who enchants our mind, who resides in Brindavana and who moves about the forest inhabited by the demon Madhu. Chant the name of Lord Shyama (Krishna), the indweller of the heart who is verily the omniscient Lord Sai of Parthi.

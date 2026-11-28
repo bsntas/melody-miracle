@@ -30,6 +30,13 @@ Venu Vilolana Paapa Vinashana [ Madhava Harey ... ]
 Radhika Jeevana Rajeeva Nayana
 Nanda Sunandana Gopi Ramana [ Venu Vilolana ... ]
 
+## Lyrics (Devanagari)
+
+माधव हरे कृष्ण मधुर मोहन
+गोकुल बलान देवकी नंदन
+वेणु विलोलन पाप विनाशन [ माधव हरे ... ]
+राधिका जीवन राजीव नयन
+नंद सुनन्दान गोपी रमन [ वेणु विलोलन ... ]
 ## Meaning
 
 Sing the glory of Lord Krishna, the son of Devaki and the dear child of Gokula, who plays the flute and destroys our sins. He is the lotus-eyed lord who is the very life of Radha and the ever joyful lord of Gopis.

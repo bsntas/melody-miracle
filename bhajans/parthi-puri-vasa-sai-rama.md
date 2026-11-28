@@ -26,6 +26,12 @@ Prashanthi Nilaya Sai Rama
 Padmadala Netra Sai Rama
 Pavana Naama Sai Rama
 
+## Lyrics (Devanagari)
+
+पर्ती पूरी वास साई राम
+प्रशांति निलय साई राम
+पद्मदल नेत्र साई राम
+पावन नाम साई राम
 ## Meaning
 
 Chant the name of Sai Rama who resides in Parthi. Sing of Sai Rama of Prashanthi Nilayam. The Sai Rama - with eyes like Lotus petals. Chant the blessed name - Sai Rama.

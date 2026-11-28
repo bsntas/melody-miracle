@@ -30,6 +30,14 @@ Dehi Sharanam Hari Narayani
 Dehi Sharanam Brahma Sanathani
 Dehi Sharanam Sai Narayani
 
+## Lyrics (Devanagari)
+
+देहि शरणम सिंह वाहिनी
+देहि शरणम असुर विनाशिनी
+देहि शरणम भाव भय हारिणी
+देहि शरणम हरि नारायणी
+देहि शरणम ब्रह्म सनातनी
+देहि शरणम साई नारायणी
 ## Meaning
 
 Grant me protection, oh Goddess Durga, who rides the lion. Oh Sai Narayani, the destroyer of demons and of fear of the cycle of birth and death, the consort of Lord Narayana, the eternal infinite one, grant me protection.

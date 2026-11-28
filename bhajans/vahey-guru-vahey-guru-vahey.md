@@ -36,6 +36,19 @@ Radha Ramana Hari Govinda Jai Jai
 Govinda Jai Jai Gopala Jai Jai
 Radha Ramana Hari Govinda Jai Jai
 
+## Lyrics (Devanagari)
+
+वाहे गुरु वाहे गुरु वाहे गुरु जी बोलो
+सत्य नाम सत्य नाम सत्य नाम जी बोलो
+नित्य नित्य जपिये तेरे नाम जी बोलो [ सत्य नाम ... ]
+Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ji Bolo
+नित्य नित्य जपिये राम नाम जी बोलो
+कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण जी बोलो
+नित्य नित्य जपिये कृष्ण नाम जी बोलो
+गोविंद जय जय गोपाल जय जय
+राधा रमन हरि गोविंद जय जय
+गोविंद जय जय गोपाल जय जय
+राधा रमन हरि गोविंद जय जय
 ## Meaning
 
 Always chant the names of the Divine Preceptor Vahey Guru, Lords Rama, Krishna, Shiva, Dattatreya and Govinda who is the beloved of Radha. Victory to Lord Govinda  and Gopala (names of Lord Krishna).

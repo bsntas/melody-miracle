@@ -29,6 +29,13 @@ Gangadhara Hara Pannaga Bhooshana
 Sri Nilaya Hari Kaustubha Dhari
 Hari Hara Roopa Sri Venkatesha
 
+## Lyrics (Devanagari)
+
+तिरुमलेश रमन गोविंद
+पर्ती पूरी रमन साईश [ तिरुमलेश रमन ... ]
+गंगाधर हर पन्नग भूषण
+श्री निलय हरि कौस्तुभ धरी
+हरि हर रूप श्री वेंकटेश
 ## Meaning
 
 Glory to Lord Sai, the Lord of Parthi. O Sai, You are verily Lord Govinda, the beloved Lord of Tirumala and Lord Shankara (Shiva) who holds the river Ganges on His matted hair and who adorns the serpent as an ornament. You are the one who wears the Kaustubha jewel and You are verily Lord Venkatesha who is the embodiment of Hari (Vishnu) and Hara (Shiva).

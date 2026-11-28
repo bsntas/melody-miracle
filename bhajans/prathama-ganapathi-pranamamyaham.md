@@ -31,6 +31,14 @@ Parthi Vinayaka Paahi Gajanana
 Bhaktha Priyam Bhava Bhaya Nashanam
 Vande Aham Gana Nayakam
 
+## Lyrics (Devanagari)
+
+प्रथम गणपति प्रणमाम्यहम
+पार्वती प्रिय सुत भजाम्यहम
+ाश्वतः मूल वास देवादि देव
+पर्ती विनायक पाहि गजानन
+भक्त प्रियं भाव भय नाशनम
+वन्दे अहम् गण नायकम
 ## Meaning
 
 Let us offer our primary worship and sing the praises of Lord Ganesha, the beloved son of Mother Parvathi. He is the source of all and the Lord of Lords. He is verily Lord Sai, the Lord of Parthi who protects His devotees. He protects and removes their worldly fears and obstacles. Salutations to the Lord of the Ganas.

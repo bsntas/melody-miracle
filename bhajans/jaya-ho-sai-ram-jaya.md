@@ -29,6 +29,13 @@ Treta Yug Mey Ram Sai Dwapara Yug Mey Shyam
 Ram Tum Hi Rehman Sai Sab Ka Hey Bhagawan
 Kali Yug Ke Avatar Sai Parthi Pureeshwara Ram
 
+## Lyrics (Devanagari)
+
+जय हो साई राम जय हो साई राम
+करुणा सिंधु राम साई पर्ती पुरीश्वर राम [ जय हो साई राम ... ]
+त्रेता युग मे राम साई द्वापर युग मे श्याम
+राम तुम ही रेहमान साई सब का हे भगवान
+काली युग के अवतार साई पर्ती पुरीश्वर राम
 ## Meaning
 
 Glory to Sai Ram who is an ocean of compassion and Lord of Parthi. He had incarnated as Lord Ram in the Treta age and Shyam in the Dwapara age, has come down as Sai in this Kali age. Oh Lord! You are worshipped by people of all faiths.

@@ -27,6 +27,13 @@ Radhey Radhey
 Madhusudhana Madhava Shyama Harey
 Ghana Shyam Ghana Shyam Jaya Sai Harey (2)
 
+## Lyrics (Devanagari)
+
+मन मोहन मुरलीधारी
+कृष्ण कृष्ण
+राधे राधे
+मधुसूदन माधव श्याम हरे
+घन श्याम घन श्याम जय साई हरे (2)
 ## Meaning
 
 Chant the name of Lord Krishna, the one who attracts the mind, who holds the Flute and who is adored by Radha. Lord Krishna's complexion is that of dark thick clouds and He is the one who slayed the demon Madhu. Victory to Lord Sai who is verily Lord Krishna.

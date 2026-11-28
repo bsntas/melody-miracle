@@ -26,6 +26,12 @@ Ananda Roopini Abhaya Pradayini [ Sai Mahalakshmi ... ]
 Mangala Roopini Sowbhagya Dayini
 Shiva Shakthi Roopini Narayani Sai Narayani
 
+## Lyrics (Devanagari)
+
+साई महालक्ष्मी नारायणी
+आनंद रूपिणी अभय प्रदायिनी [ साई महालक्ष्मी ... ]
+मंगल रूपिणी सौभाग्य दायिनी
+शिव शक्ति रूपिणी नारायणी साई नारायणी
 ## Meaning
 
 Salutations to the auspicious Mother Sai, who is the embodiment of bliss, who dispels darkness and fear, the one who is the very embodiment of auspiciousness and who bestows prosperity. Mother Sai is verily the embodiment of Shiva and Shakthi.

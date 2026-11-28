@@ -29,6 +29,12 @@ Raja Marthaanda Raja Kumara
 Raavo Raavo Gaana Manohara
 Pankaja Lochana Parthi Vihara
 
+## Lyrics (Telugu)
+
+రాజాధి రాజా రాజా గంభీర
+రాజా మారతాందా రాజా కుమార
+రావో రావో గాన మనోహర
+పంకజ లోచన పర్తి విహార
 ## Meaning
 
 O Lord Sai, the King of Kings, with the prestige and dignity of a King, please come. O Lover of music, the lotus-eyed one who lives in Parthi, we lovingly beckon You to come.

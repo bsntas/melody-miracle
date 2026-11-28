@@ -30,6 +30,13 @@ Gaana Vinodini Janani Ma
 Ananda Dayini Janani Ma
 Janani Ma Partheeshwari Ma (2)
 
+## Lyrics (Devanagari)
+
+ओमकार रूपिणी जननी माँ
+मंगल कारिणी जननी माँ [ ओमकार रूपिणी ... ]
+गान विनोदिनी जननी माँ
+आनंद दायिनी जननी माँ
+जननी माँ पर्तीश्वरी माँ (2)
 ## Meaning
 
 O Mother Sai residing in Parthi, You are the personification of the Primordial Sound Om. You bestow auspiciousness and happiness to one and all and You are enchanted by music.

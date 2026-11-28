@@ -34,6 +34,17 @@ Ranga Panduranga Vittala
 Vittala Vittala Panduranga Vittala
 Vittala Vittala Parthi Ranga Vittala
 
+## Lyrics (Devanagari)
+
+मंदिर मे आओ माधव
+माधव केशव [ मंदिर मे ... ]
+आदि नारायण अनंत साई
+आओ आओ हृदय निवासी
+राधा लोल राकुमायी विट्टल
+रंग पांडुरंग विट्टल
+
+विट्टल विट्टल पांडुरंग विट्टल
+विट्टल विट्टल पर्ती रंग विट्टल
 ## Meaning
 
 I invite You in the temple of my heart, O Madhava, Keshava (names of Lord Krishna), You are the primordial, infinite Sai, the indweller of my heart. You are the same as Lord Vitthala, the beloved of Radha and Rakumayi.

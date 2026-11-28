@@ -31,6 +31,15 @@ Hey Karuna Sindhu Ram
 Hey Raghupathi Raghava Ram
 Hey Patitha Pavana Ram [ Bolo Ram ... ]
 
+## Lyrics (Devanagari)
+
+प्रेम से बोलो एक बार साई राम
+बोलो राम साई राम [ प्रेम से ... ]
+मधुर मनोहर राम
+हे मोहन मूरत राम
+हे करुणा सिंधु राम
+हे रघुपति राघव राम
+हे पतित पावन राम [ बोलो राम ... ]
 ## Meaning
 
 Chant the Holy name of Lord Sai Ram with love. Chant the name of Lord Rama, of the Raghu dynasty who is charming and pleasing, the ocean of mercy and the saviour of the miserable and fallen.

@@ -29,6 +29,13 @@ Dukhiyon Ke Daata Sai Rama
 Premavatara Sai Rama
 Shantha Swaroopa Sai Rama [ Hey Jaya ... ]
 
+## Lyrics (Devanagari)
+
+जय साई राम जय रघु राम
+हे जय साई राम जय रघु राम [ जय साई ... ]
+दुखियों के दाता साई राम
+प्रेमावतार साई राम
+शांत स्वरूप साई राम [ हे जय ... ]
 ## Meaning
 
 Sing the glory of Lord Sai and the scion of Raghu Clan, Lord Rama. Sai Rama is a champion of the downtrodden, the incarnation of Supreme Love and is the embodiment of Peace.

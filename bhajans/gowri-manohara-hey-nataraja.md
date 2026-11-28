@@ -29,6 +29,13 @@ Pavana Charitha Paahi Mahesha
 Paahi Mahesha Hey Jagadeesha
 Karunamaya Prabho Hey Jagadeesha
 
+## Lyrics (Devanagari)
+
+गौरी मनोहर हे नटराज
+शिव शिव शंकर हे शिव राज
+पावन चरित पाहि महेश
+पाहि महेश हे जगदीश
+करुणामय प्रभो हे जगदीश
 ## Meaning
 
 Glory to Thee, Lord Nataraja (dancing Shiva), the beloved of Gowri, You are the supreme God who grants us auspiciousness. Those who extol You merge in divinity. Protect us, oh Lord Mahesha, the compassionate Lord of the universe.

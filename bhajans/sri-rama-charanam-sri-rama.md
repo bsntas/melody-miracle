@@ -30,6 +30,13 @@ Bhoopala Choodamani
 Atmabhi Ramam Prabhu Sai Ramam
 Sri (Sathya Sai) Rama Charanam Bhajey (3)
 
+## Lyrics (Devanagari)
+
+श्री राम चरणम श्री राम चरणम श्री राम चरणम भजे (2)
+वैदेही रामम वैकुंठ धमम
+भूपाल चूड़ामणि
+आत्माभि रामम प्रभु साई रामम
+श्री (सत्य साई) राम चरणम भजे (3)
 ## Meaning
 
 Worship the feet of Lord Sri Rama, Lord of Vaidehi, whose abode is Vaikunta. Like the Choodamani, which is the best among the jewels worn on the head, Sri Rama is the Crown Jewel among the kings who have ruled this world. He is the Atma (Higher self or Higher conscience) Rama, Sathya Sai Rama.

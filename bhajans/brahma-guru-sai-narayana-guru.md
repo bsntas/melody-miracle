@@ -31,6 +31,15 @@ Parama Guru Sathya Sai Guru
 Nithyananda Guru Deva
 Rama Guru Sri Krishna Guru Jaya [ Atma Linga ... ]
 
+## Lyrics (Devanagari)
+
+ब्रह्म गुरु साई नारायण गुरु
+ब्रह्म गुरु महादेव
+सद्गुरु साई ध्यान करे नित्य
+आत्मा लिंग गुरु देव (साई)
+परम गुरु सत्य साई गुरु
+नित्यानंद गुरु देव
+राम गुरु श्री कृष्ण गुरु जय [ आत्मा लिंग ... ]
 ## Meaning
 
 Always worship the Divine Preceptor Lord Sathya Sai, who is also Brahma, Vishnu, Shiva, Rama, Krishna.

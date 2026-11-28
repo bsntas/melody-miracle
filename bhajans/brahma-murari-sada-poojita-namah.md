@@ -31,6 +31,14 @@ Bhasmoddhoolita Tejo Vigraha Namah Shivaya Namah Shivaya
 Lingodhbhavakara Sai Maheshwara Namah Shivaya Namah Shivaya
 Namah Shivaya Namah Shivaya (Om)
 
+## Lyrics (Devanagari)
+
+ब्रह्म मुरारी सदा पूजित नमः शिवाय नमः शिवाय
+बिल्वार्चन प्रिय भवानी शंकर नमः शिवाय नमः शिवाय
+मृत्युंजय महादेव महेश्वर नमः शिवाय नमः शिवाय
+भस्मोद्धूलित तेजो विग्रह नमः शिवाय नमः शिवाय
+लिंगोद्भवकर साई महेश्वर नमः शिवाय नमः शिवाय
+नमः शिवाय नमः शिवाय (ॐ)
 ## Meaning
 
 Glory to Lord Shiva who is worshipped by Brahma and Lord Vishnu. Lord Shiva is fond of being worshipped by Bilva leaves. He is the Lord of Lords and the conqueror of death. We bow to Lord Sathya Sai who manifests the Lingam and brings forth from within himself. We bow to the Supreme Lord, who is the conqueror of death. We bow to Lord Sai, the embodiment of Lord Shiva who has sacred ashes emanating from Him and whose Light illumines the Universe. We bow to the Lord who is fond of the 8 versed hymn, Lingashtakam. Chant the mantra, "Om Namah Shivaya". We bow to Thee, O Lord Shiva.

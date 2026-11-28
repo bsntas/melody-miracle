@@ -29,6 +29,12 @@ Madhava Keshava Hari Narayana [ Krishna Rama ... ]
 Sri Venu Gopala Krishna
 Madhava Madhusudhana Narayana
 
+## Lyrics (Devanagari)
+
+कृष्ण राम गोविंद नारायण
+माधव केशव हरि नारायण [ कृष्ण राम ... ]
+श्री वेणु गोपाल कृष्ण
+माधव मधुसूदन नारायण
 ## Meaning
 
 Glory to Lord Narayana, the one who resides in the heart of Nara (man) who is also Rama and Krishna, the one bearing the flute in His Hands and the  slayer of demon Madhu.

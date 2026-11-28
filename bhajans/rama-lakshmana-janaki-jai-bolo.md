@@ -31,6 +31,14 @@ Vayu Kumara Balabheema Vanara Veera Balabheema [ Balabheem ... ]
 Parthi Pureesha Sai Rama Pavana Purusha Sai Rama
 Sai Ram (6) Sai Rama
 
+## Lyrics (Devanagari)
+
+राम लक्ष्मण जानकी जय बोलो हनुमान की
+अंजनी पुत्र बलभीम आंजनेय बलभीम
+बलभीम (6) बलभीम
+वायु कुमार बलभीम वानर वीर बलभीम [ बलभीम ... ]
+पर्ती पुरीश साई राम पावन पुरुष साई राम
+साई राम (6) साई राम
 ## Meaning
 
 Victory to Lord Rama, Lakshmana, Sita and Hanuman. Victory to the mighty son of Anjana and Vayu (God of wind). Victory to the valorous one of the monkey clan. Bow to the Lord of Parthi, Lord Sai Rama, the pure and blemishless one.

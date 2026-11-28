@@ -28,6 +28,14 @@ Ravana Mardhana Raghava
 Dwaparadhi Hari Dharmapaksha Prati
 Kaurava Nashana Keshava O Leela Madhava Keshava
 
+## Lyrics (Devanagari)
+
+जानकी जीवन राघव
+राधिका जीवन केशव
+त्रेता युगाधि सीता अपहरणधी
+रावण मर्दन राघव
+द्वापराधी हरि धर्मपक्ष प्रति
+कौरव नाशन केशव ओ लीला माधव केशव
 ## Meaning
 
 Lord Raghava is the life force of Mother Janaki (Sita). He vanquished Ravana who abducted Mother Sita during the Treta Era. Lord Keshava is the life force of Radha. He rooted out the Kaurava race and installed Righteousness during the Dwapara Era.

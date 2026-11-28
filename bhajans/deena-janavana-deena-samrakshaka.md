@@ -30,6 +30,14 @@ Jagadodharana Sai Narayana
 Jyothi Swaroopa Prema Swaroopa
 Prashanthi Swaroopa Devadi Deva
 
+## Lyrics (Devanagari)
+
+दीन जनावन दीन संरक्षक
+सनातन सारथी देवादि देव
+आदि सनातन नित्य निरंजन
+जगदोद्धारण साई नारायण
+ज्योति स्वरूप प्रेम स्वरूप
+प्रशांति स्वरूप देवादि देव
 ## Meaning
 
 O God of Gods, Sai Narayana, You are the protector and refuge of the destitute. You are the eternal charioteer. Your supreme state is eternal. You are spotless and unaffected by the world. You are the upholder and sustainer of the universe, the embodiment of effulgence, love and Supreme Peace.

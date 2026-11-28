@@ -31,6 +31,14 @@ Bhakthon Ka Uddhaar Kiya
 Patitha Pavana Pavana Naam [ Kamala Nayana ... ]
 Jai Jai Ram Ram Ram Sai Ram Ram Ram
 
+## Lyrics (Devanagari)
+
+सुन्दर सुन्दर साई सुन्दर
+कमल नयन साई राम (2) [ सुन्दर सुन्दर … ]
+पर्तीपुरी मे जनम लिया
+भक्तों का उद्धार किया
+पतित पावन पावन नाम [ कमल नयन ... ]
+जय जय राम राम राम साई राम राम राम
 ## Meaning
 
 Salutations to the most beautiful Lord Sai Ram, the one with lotus-petal eyes who incarnated in Puttaparthi to liberate the devotees. Chant the Holy name of Lord Sai, the sole refuge of the downtrodden.

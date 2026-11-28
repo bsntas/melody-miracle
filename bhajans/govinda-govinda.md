@@ -30,6 +30,12 @@ Mukunda Madhava Govinda
 Gopala Sai Gopala [ Mukunda Madhava ... ]
 Jai Jai Govinda Jai Jai Gopala (4)
 
+## Lyrics (Devanagari)
+
+गोविंद गोविंद
+मुकुंद माधव गोविंद
+गोपाल साई गोपाल [ मुकुंद माधव ... ]
+जय जय गोविंद जय जय गोपाल (4)
 ## Meaning
 
 Chant the name of Lord Krishna, Govinda (foster of cow herd) who gives liberation to devotees. Victory to Govinda who is also Sai Gopala.

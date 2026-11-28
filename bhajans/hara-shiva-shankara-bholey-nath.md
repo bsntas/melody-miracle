@@ -30,6 +30,13 @@ Phani Bhooshana Shiva Gowri Nath
 Parama Sumangala Sai Nath
 Girija Ramana Paramananda Samadhipriya Ganga Nath
 
+## Lyrics (Devanagari)
+
+हर शिव शंकर भोले नाथ शिरडी पुरीश्वर साई नाथ
+शिव शिव शंकर भोले नाथ पर्ती पुरीश्वर साई नाथ
+फणि भूषण शिव गौरी नाथ
+परम सुमंगल साई नाथ
+गिरिजा रमन परमानंद समाधिप्रिय गंगा नाथ
 ## Meaning
 
 Chant the name of Lord Shiva who is none other than Lord Sai of Parthi. The Lord of Gowri is adorned with a cobra, is always blissful and is the delight of Girija (Parvathi). He bears the river Ganges, bestows auspiciousness and rejoices in the bliss of meditation.

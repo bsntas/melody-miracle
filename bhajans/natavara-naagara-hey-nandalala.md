@@ -29,6 +29,13 @@ Murali Lola Munijana Pala
 Meera Ke Prabhu Giridhara Bala
 Giridhara Bala Sai Gopala
 
+## Lyrics (Devanagari)
+
+नटवर नागर हे नंदलाल
+राधा लोल रास विलोल [ नटवर नागर ... ]
+मुरली लोल मुनिजन पाल
+मीरा के प्रभु गिरिधर बाल
+गिरिधर बाल साई गोपाल
 ## Meaning
 
 The darling son of Nanda, You are the one who enchants with Your mischief. O the soul of Radha, You are the one who enticed all Gopis with Your dance. You are the one who enthralls with Your flute, the saviour of the Sages. You are the Lord of Meera. You are the child who lifted the mountain. You are Sai Gopala.

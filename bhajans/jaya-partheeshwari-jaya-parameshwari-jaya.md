@@ -28,6 +28,14 @@ Ananda Dayini Sai Ma
 Akhilandeshwari Sai Ma
 Ananda Roopini Mata
 
+## Lyrics (Devanagari)
+
+जय पर्तीश्वरी जय परमेश्वरी जय सर्वेश्वरी माता
+मंगल दायिनी मोक्ष प्रदायिनी पर्ती पुरीश्वरी माता [ जय पर्तीश्वरी ... ]
+अभय प्रदायिनी साई माँ
+आनंद दायिनी साई माँ
+अखिलन्देश्वरि साई माँ
+आनंद रूपिणी माता
 ## Meaning
 
 Glory to the Supreme Mother of all, Mother Sai, who confers benevolence and Liberation and who dwells in Parthi. Mother Sai frees us from fear and grants Bliss. She is the Mother of the Universe and the very personification of Bliss.

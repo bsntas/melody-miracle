@@ -29,6 +29,13 @@ Daya Karo Mujhey Hey Sai Shyama
 Sharan Lagalo Mujhey Krishna Kanhaiya
 Hey Anatha Natha Sri Sai Natha
 
+## Lyrics (Devanagari)
+
+जीवन ज्योति जलाओ कन्हैया
+जो कुछ मेरा सब है तेरा [ जीवन ज्योति ... ]
+दया करो मुझे हे साई श्याम
+शरण लागलो मुझे कृष्ण कन्हैया
+हे अनाथ नाथ श्री साई नाथ
 ## Meaning
 
 Light the Lamp of my Life, O Young Krishna, I owe everything to You. O Lord, accept me into Your fold and bless me with Your Grace. You are none other than Lord Sai, the refuge of the forlorn.

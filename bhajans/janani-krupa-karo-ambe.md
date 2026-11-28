@@ -32,6 +32,15 @@ Mangala Karini Tripureshwari Jagadambe
 Abhaya Dayini Amrutha Bhaashini Ambe
 Sai Janani Jaya Jagadambe [ Janani Janani ... ]
 
+## Lyrics (Devanagari)
+
+जननी कृपा करो अम्बे
+साई जननी जय जगदम्बे
+जननी जननी जननी जननी [ जननी कृपा ... ]
+माता माहेश्वरी मंगल कारिणी अम्बे
+मंगल कारिणी त्रिपुरेश्वरी जगदम्बे
+अभय दायिनी अमृत भाषिणी अम्बे
+साई जननी जय जगदम्बे [ जननी जननी ... ]
 ## Meaning
 
 Shower Your choicest blessings on us, O Mother Sai. You are the Sovereign Mother of the three worlds, who blesses all with good fortune. O Mother Sai, You are the one of nectarine words who grants freedom from fear.

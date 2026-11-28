@@ -29,6 +29,13 @@ Hara Om Hara Om Hara Om Hara Om
 Hara Om Hara Om Sadashiva
 Adi Kaarana Ananda Lola
 
+## Lyrics (Devanagari)
+
+जय जय शंकर हर हर शंकर
+जय जय शंकर महादेव
+हर ॐ हर ॐ हर ॐ हर ॐ
+हर ॐ हर ॐ सदाशिव
+आदि कारण आनंद लोल
 ## Meaning
 
 Victory to Lord Shiva who is known by the names Shankara, Mahadeva and Sadashiva. Chant the mantra 'Hara Om'. Glory to the one who is the Primary Source of everything and who relishes to be in Bliss.

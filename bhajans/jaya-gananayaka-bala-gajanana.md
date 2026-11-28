@@ -30,6 +30,13 @@ Prathama Poojya Sri Natha Gajanana
 Mooshika Vahana Hey Shubhanana
 Yuga Yuga Vanditha Paahi Gajanana
 
+## Lyrics (Devanagari)
+
+जय गणनायक बाल गजानन
+हे शिव नंदन पाहि गजानन [ जय गणनायक ... ]
+प्रथम पूज्य श्री नाथ गजानन
+मूषिक वाहन हे शुभानन
+युग युग वन्दित पाहि गजानन
 ## Meaning
 
 Victory to Lord Ganesh, the leader of the Shiva's army (Ganas). Protect us O Lord Gajanana, the son of Lord Shiva. Riding on the Mouse, You are the auspicious one who is worshipped first and who has been worshipped for eons.

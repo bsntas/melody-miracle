@@ -28,6 +28,11 @@ Namami Brahma Namami Vishnu Namami Maheshwara
 Smarami Brahma Smarami Vishnu
 Smarami Sayeeshwara (2)
 
+## Lyrics (Devanagari)
+
+नमामि ब्रह्म नमामि विष्णु नमामि महेश्वर
+स्मरामि ब्रह्म स्मरामि विष्णु
+स्मरामि साईश्वर (2)
 ## Meaning
 
 I salute Brahma, the God of Creation, prostrate to Lord Vishnu, the God of sustenance and worship Lord Shiva, the Lord of Destruction. I meditate on Brahma, contemplate on Vishnu and dwell upon Lord Sai.

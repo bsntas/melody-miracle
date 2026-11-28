@@ -27,6 +27,12 @@ Shantha Swaroopini Namo Namo
 Sai Maheshwari Namo Namo (Sathya)
 Namo Namo Namo Namo (2)
 
+## Lyrics (Devanagari)
+
+शाम्भवी शंकरी नमो नमो
+शांत स्वरूपिणी नमो नमो
+साई माहेश्वरी नमो नमो (सत्य)
+नमो नमो नमो नमो (2)
 ## Meaning
 
 Salutations to Mother Sambhavi Shankari (Goddess Parvathi), who is embodiment of peace, who is none other than mother Sai.

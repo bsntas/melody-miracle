@@ -30,6 +30,13 @@ Ashta Vinayaka Sumukha Gajanana
 Gajanana Hey Gajavadana
 Parthi Pureeshwara Palaya Maam (2)
 
+## Lyrics (Devanagari)
+
+गजवदन हे गणनाथ
+पार्वती तनय गजानन
+अष्ट विनायक सुमुख गजानन
+गजानन हे गजवदन
+पर्ती पुरीश्वर पालय माम् (2)
 ## Meaning
 
 Glory to the Lord of the Ganas, Lord Ganesha, the elephant-faced one, the beloved son of Mother Parvathi. We revere You, O pleasant-faced one who bestows auspiciousness. You are none other than Lord Sai, Lord of Parthi. Protect us, O Lord.

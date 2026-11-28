@@ -27,6 +27,13 @@ Munijana Vanditha Mohana Ramam
 Janaki Ramam Jagadabhi Ramam
 Taraka Naamam Sathya Sai Naamam [ Sundara Rama ... ]
 
+## Lyrics (Devanagari)
+
+श्री राम नामं रमणीय नामं
+सुंदर रामम सुगुणभि रामम [ श्री राम ... ]
+मुनिजन वन्दित मोहन रामम
+जानकी रामम जगदाभी रामम
+तारक नामं सत्य साई नामं [ सुंदर राम ... ]
 ## Meaning
 
 Oh Lord Rama, your name is as enchanting as your form. You are beautiful and full of divine qualities worshipped by sages and pious people You are the Consort of Janaki and the Lord of Universe Sai Rama! Your name provides deliverance from sins. (Taraka Naamam)

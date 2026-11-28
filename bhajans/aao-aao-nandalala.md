@@ -31,6 +31,14 @@ Ayodhya Pathi Sita Rama
 Parthi Baba Karuna Nidhan
 Maakhan Chora Yashoda Bala
 
+## Lyrics (Devanagari)
+
+आओ आओ नंदलाल
+सुंदर श्याम गोपाल [ आओ आओ ... ]
+तुम ही हो बंसीधारी श्याम
+अयोध्या पति सीता राम
+पर्ती बाबा करुणा निधन
+माखन चोर यशोदा बाल
 ## Meaning
 
 Welcome O Nandalala (Krishna), You are the beautiful, dark-hued one with the divine flute. You are Lord Rama of Ayodhya, the Lord of Sita. You are Lord Sai of Parthi, the compassionate one. You are also the butter-stealing son of Mother Yashoda.

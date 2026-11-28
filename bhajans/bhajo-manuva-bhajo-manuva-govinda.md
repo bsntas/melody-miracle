@@ -18,6 +18,14 @@ Ramaya Narayana
 Krishnaya Narayana
 Sri Sai Narayana [ Sai Gopala ... ]
 
+## Lyrics (Devanagari)
+
+भजो मनुवा भजो मनुवा गोविंद नारायण
+गोविंद नारायण गोपाल नारायण
+साई गोपाल नारायण [ भजो मनुवा ... ]
+रामय नारायण
+कृष्णाय नारायण
+श्री साई नारायण [ साई गोपाल ... ]
 ## Meaning
 
 O mind, chant the different names of lord Sai: Govinda, Narayana, Rama and Krishna.

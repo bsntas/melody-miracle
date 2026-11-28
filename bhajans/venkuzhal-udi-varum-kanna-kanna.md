@@ -32,6 +32,15 @@ Yuga Yugamai Thondri Nirkkum Avatarame
 Kamalakkanna Karmega Vanna
 Azhi Mazhai Kanna Maale Manivanna
 
+## Lyrics (Tamil)
+
+வெண்குழல் ஊதி வரும் கண்ணா கண்ணா
+மாயா லீலை செய்பவனே மதுசூதன் [ வெண்குழல் ஊதி ... ]
+கஜராஜன் துயர் தீர்த்த ஆதி மூலமே
+கலியுகத்தை காத்துநிற்கும் சாய் தெய்வமே
+யுகா யுகமாய் தோன்றி நிற்கும் அவதாரமே
+கமலக்கண்ண கார்மேக வண்ண
+அழி மழை கண்ணா மாலே மணிவண்ணா
 ## Meaning
 
 O Sai, You are Lord Krishna playing the flute. Your divine play happens through Your Maya. You are the primal source who ended the suffering of the helpless elephant Gajendra. Lord Sai, You are the protector of Kali age and You incarnate in every age. You are Krishna with dark complexion and lotus eyes.

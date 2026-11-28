@@ -28,6 +28,12 @@ Bhagawan Bhagawan
 Hey Sai Nath Bhagawan
 Hey Krupa Nidhey Bhagawan
 
+## Lyrics (Devanagari)
+
+दया करो भगवान कृपा करो भगवान (2)
+भगवान भगवान
+हे साई नाथ भगवान
+हे कृपा निधे भगवान
 ## Meaning
 
 Oh Lord, bestow on us your compassion and mercy, Oh Lord Sai, who is the treasure house of compassion.

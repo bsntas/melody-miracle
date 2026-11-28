@@ -30,6 +30,13 @@ Meera Ke Prabhu Giridhara Naagara
 Giridhara Naagara Giridhara Naagara [ Meera Ke ... ]
 Murali Manohara Shyama Murari
 
+## Lyrics (Devanagari)
+
+भज मन श्याम सुंदर गिरिधारी
+मोर मुकुट पीताम्बर धरी [ भज मन श्याम ... ]
+मीरा के प्रभु गिरिधर नागर
+गिरिधर नागर गिरिधर नागर [ मीरा के ... ]
+मुरली मनोहर श्याम मुरारी
 ## Meaning
 
 O Mind, chant the name of Lord Krishna, the beautiful, dark-complexioned Lord who lifted the Govardhana mountain with His little finger, who adorns a crown of peacock feathers and is draped in yellow silk. Glory to the one who plays the Divine Flute and to the Lord of Meera.

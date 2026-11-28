@@ -30,6 +30,13 @@ Vijaya Pradayaka Vighna Nasha
 Gajavadana Jaya Namosthuthey
 (Shubha) Mangala Dayaka Namosthuthey
 
+## Lyrics (Devanagari)
+
+गजवदन जय नमोस्तुते
+नगज नंदन नमोस्तुते
+विजय प्रदायक विघ्न नाश
+गजवदन जय नमोस्तुते
+(शुभ) मंगल दायक नमोस्तुते
 ## Meaning
 
 Salutations to Lord Ganesha, the elephant-faced one, the son of Mother Parvathi. Victory to Thee, O Lord, You are the one who bestows victory, destroys obstacles and blesses all with auspiciousness.

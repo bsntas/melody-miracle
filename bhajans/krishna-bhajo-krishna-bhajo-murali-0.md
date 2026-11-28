@@ -22,6 +22,12 @@ Radhey Govinda Bhajo Radhey Gopal
 Nandatmaja Nanda Navaneetha Chora
 Ghana Shyama Radha Karuna Kataksha [ Radhey Govinda ... ]
 
+## Lyrics (Devanagari)
+
+कृष्ण भजो कृष्ण भजो मुरली गोपाल
+राधे गोविंद भजो राधे गोपाल
+नन्दात्मज नंद नवनीत चोर
+घन श्याम राधा करुणा कटाक्ष [ राधे गोविंद ... ]
 ## Meaning
 
 Chant the name of Lord Krishna who plays the enchanting flute, who fosters cows and people. He is Govinda with dark blue-complexion and the compassionate beloved of Radha. He is the son of Nanda and the stealer of butter.

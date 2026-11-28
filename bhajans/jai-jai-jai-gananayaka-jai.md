@@ -30,6 +30,12 @@ Jaya Shubha Mangala Dayaka Vidya Buddhi Pradayaka
 Gajavadana Gowri Nandana (2)
 Gangadhara Shiva Shambho Nandana
 
+## Lyrics (Devanagari)
+
+जय जय जय गणनायक जय जय विघ्न विनाशक
+जय शुभ मंगल दायक विद्या बुद्धि प्रदायक
+गजवदन गौरी नंदन (2)
+गंगाधर शिव शम्भो नंदन
 ## Meaning
 
 Let us sing the glory of Lord Ganesha, the leader of Ganaas (Shiva's army) and the destroyer of all obstacles in the path of spiritual practices. Sing the glory of the bestower of all that is auspicious, intelligence and knowledge. The elephant-headed Lord is the son of Gowri and Shiva who is also known as Gangadhara.

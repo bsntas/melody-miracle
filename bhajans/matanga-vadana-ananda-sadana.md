@@ -29,6 +29,13 @@ Maya Vinashaka Mooshika Vahana
 Mata Maheshwari Bhavani Nandana
 Maha Ganapathey Mangala Charana (2)
 
+## Lyrics (Devanagari)
+
+मतंग वदन आनंद सदन
+महादेव शिव शम्भो नंदन [ मतंग वदन ... ]
+माया विनाशक मूषिक वाहन
+माता माहेश्वरी भवानी नंदन
+महा गणपते मंगल चरण (2)
 ## Meaning
 
 Salutations to Lord Ganesha, the one with the face of elephant (Matanga), who is the abode of bliss (Ananda), the loving son of Lord Mahadeva (Shiva) the remover of Maya (illusion, ignorance), who rides on the mouse (Mooshika), the beloved son of Goddess Maheshwari (Parvathi), we bow to the Lotus Feet of the Great Lord Ganapathi.

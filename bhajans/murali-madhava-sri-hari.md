@@ -26,6 +26,12 @@ Mukunda Govinda Harey Giridhari [ Murali Madhava ... ]
 Govardhanodhara Gopi Gopala
 Radha Ke Pyaara Hey Yamuna Vihara [ Mukunda Govinda ... ]
 
+## Lyrics (Devanagari)
+
+मुरली माधव श्री हरि
+मुकुंद गोविंद हरे गिरिधारी [ मुरली माधव ... ]
+गोवर्धनोद्धार गोपी गोपाल
+राधा के प्यारा हे यमुना विहार [ मुकुंद गोविंद ... ]
 ## Meaning
 
 This song extols Lord Krishna's beauty and glory by chanting His various names and attributes.

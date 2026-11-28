@@ -32,6 +32,15 @@ Vittala Vittala Vittala Jai Jai (3)
 Vittala Jai Jai Panduranga Jai Jai
 Vittala Vittala Vittala Jai Jai
 
+## Lyrics (Devanagari)
+
+राम सीता कृष्ण राधा विट्ठल राकुमायी जय जय विट्टल राकुमायी (2)
+सूरदास प्रभु करुणा सागर विट्टल राकुमायी
+मीरा के प्रभु गिरिधर नागर विट्टल राकुमायी
+साई नाथ प्रभु गान मनोहर विट्टल राकुमायी जय जय विट्टल राकुमायी
+विट्टल विट्टल विट्टल जय जय (3)
+विट्टल जय जय पांडुरंग जय जय
+विट्टल विट्टल विट्टल जय जय
 ## Meaning
 
 Victory to Lords Rama, Krishna and Vitthala whose praises were sung by Surdas and Meera. Victory to Lord Sai who is pleased with music and who is none other than Vitthala.

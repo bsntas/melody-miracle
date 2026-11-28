@@ -35,6 +35,19 @@ Bhaktha Janavana Patitha Pavana
 Kailasa Vasa Sai Shankara
 Shambho Shambho Shambho Shambho
 
+## Lyrics (Devanagari)
+
+हर हर हर शम्भो शम्भो
+ॐ नमः शिवाय शिवाय नमः ॐ (3) [ हर हर ... ]
+गंगा जटाधर गौरी शिव
+पाप विनाशक परम शिव
+माया मनुष वेष शिव
+पर्तीपुरी परमेष शिव [ हर हर ... ]
+पन्नग भूषण फाल लोचन
+नंदी वाहन नागभरण
+भक्त जनावन पतित पावन
+कैलास वास साई शंकर
+शम्भो शम्भो शम्भो शम्भो
 ## Meaning
 
 Glory to Lord Shiva, the resident of Kailasa who holds the Holy Ganges in His matted locks, the consort of Mother Parvathi, the Supreme Lord who destroys our sins, who disguises in human form, who is adorned with the cobra, who has the third eye in His forehead, who has the divine bull Nandi as His vehicle, who protects His devotees and who is the saviour of the downtrodden. He is verily Lord Sai who resides at Parthi.

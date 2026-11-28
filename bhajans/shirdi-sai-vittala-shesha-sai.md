@@ -26,6 +26,12 @@ Sri Ranga Vittala Rakumayi Vittala
 Jaya Jaya Vittala Jaya Sai Vittala
 Hey Ranga Vittala Panduranga Vittala
 
+## Lyrics (Devanagari)
+
+शिरडी साई विट्टल शेष साई विट्टल
+श्री रंग विट्टल राकुमायी विट्टल
+जय जय विट्टल जय साई विट्टल
+हे रंग विट्टल पांडुरंग विट्टल
 ## Meaning
 
 This song extols the Glory and the attributes of Lord Panduranga Vittala (another name for Lord Krishna) of Pandharpur. He is none other than the Shirdi Sai who as Vishnu was reclining on the celestial Serpent Adi Sesha. Lord Vittala's consort is Rakumayi.

@@ -27,6 +27,13 @@ Sai Ram Ram Sai Ram Ram Sai Rama Bhajo
 Sai Ram Ram Ram Sai Ram Ram Ram Sai Rama Bhajo
 Radhey Shyam Radhey Shyam Radhey Shyama Bhajo
 
+## Lyrics (Devanagari)
+
+साई राम साई राम साई राम भजो
+सीता राम सीता राम सीता राम भजो
+साई राम राम साई राम राम साई राम भजो
+साई राम राम राम साई राम राम राम साई राम भजो
+राधे श्याम राधे श्याम राधे श्याम भजो
 ## Meaning
 
 Sing the Glory of Lord Sai Rama and Sita Rama. Sing the Glory of Lord Sai Rama and Radhey Shyam.

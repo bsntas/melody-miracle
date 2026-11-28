@@ -30,6 +30,14 @@ Aganita Guna Gana Ati Balavanta
 Sri Rama Dootha Sritha Jana Pala
 Sri Rama Bhaktha Abhaya Pradatha
 
+## Lyrics (Devanagari)
+
+अनील कुमार हनुमंत
+अंजनी पुत्र श्री आंजनेय [ अनील कुमार ... ]
+वानर सेवित वायु कुमार
+अगनित गुण गण अति बलवंत
+श्री राम दूत सरित जन पाल
+श्री राम भक्त अभय प्रदाता
 ## Meaning
 
 Glory to Hanuman, the son of the wind God, Vayu and Anjani. He is the most powerful leader of the monkey army with innumerable qualities. He is the foremost devotee and messenger of Lord Rama who protects the pious and the holy people. Glory to the most powerful protector.

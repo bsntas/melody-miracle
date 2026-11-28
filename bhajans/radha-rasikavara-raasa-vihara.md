@@ -30,6 +30,13 @@ Raasa Vilola Ramya Susheela [ Radha Krishna ... ]
 Mohana Murali Gaana Vilola [ Radha Krishna ... ]
 Mukunda Madhava Jaya Ghana Shyama [ Radha Krishna ... ]
 
+## Lyrics (Devanagari)
+
+राधा रसिकवर रास विहार
+राधा कृष्ण राधा कृष्ण राधा कृष्ण राधा कृष्ण
+रास विलोल रम्य सुशील [ राधा कृष्ण ... ]
+मोहन मुरली गान विलोल [ राधा कृष्ण ... ]
+मुकुंद माधव जय घन श्याम [ राधा कृष्ण ... ]
 ## Meaning
 
 Praise be to Lord Krishna and His Divine Consort, Radha, who are engrossed in the Raasa Dance. Glory to the one who is the embodiment of virtuous character and the one who plays enchanting music on His flute. Victory to Lord Madhava and Lord Mukunda who grants liberation.

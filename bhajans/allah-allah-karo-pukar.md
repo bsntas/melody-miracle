@@ -31,6 +31,14 @@ Mahavir Ki Jai Jai Kaar
 Zohrashtra Ki Jai Jai Kaar
 Sarva Dharma Ki Jai Jai Kaar
 
+## Lyrics (Devanagari)
+
+अल्लाह अल्लाह करो पुकार
+सत्य साई की जय जय कार
+येसु पिता की जय जय कार
+महावीर की जय जय कार
+ज़ोहराष्ट्र की जय जय कार
+सर्व धर्म की जय जय कार
 ## Meaning
 
 Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embodiment of all religions.

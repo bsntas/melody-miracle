@@ -30,6 +30,14 @@ Apad Bandhava Govinda Sai
 Eshwaramba Priya Sutha Sai
 Sathya Sai Ki Jai Bolo Sathya Sai Ki Jai
 
+## Lyrics (Devanagari)
+
+भोला जय भोला जय सत्य साई की जय बोलो सत्य साई की जय
+राम कृष्ण की जय पावन पुरुष जय बोलो नारायण की जय [ भोला जय ... ]
+सनातन धर्म उद्धारक साई
+आपद् बांधव गोविंद साई
+ईश्वराम्बा प्रिय सुत साई
+सत्य साई की जय बोलो सत्य साई की जय
 ## Meaning
 
 Victory to Lord Sathya Sai who can be pleased easily. Victory to Rama, Krishna, Supreme Lord and Narayana. Victory to Lord Sai, the upholder of ancient Dharma (faith), the caretaker of the afflicted and the beloved son of Mother Eshwaramba.

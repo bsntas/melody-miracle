@@ -26,6 +26,12 @@ Jaya Jaya Deva Jagadeesha
 Sadguru Brahma Sanathana
 Sadashiva Sai Narayana
 
+## Lyrics (Devanagari)
+
+जनार्धन जगन्नाथ
+जय जय देव जगदीश
+सद्गुरु ब्रह्म सनातन
+सदाशिव साई नारायण
 ## Meaning
 
 Victory to the Lord of the Universe and loved by people. You are our sacred Preceptor who is Eternal. You are Shiva as well as Narayana.

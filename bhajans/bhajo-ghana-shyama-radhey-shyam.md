@@ -28,6 +28,14 @@ Govinda Gopala Giridhara Shyam
 Kunja Vihari Sundara Shyam
 Sai Murari Sundara Shyam
 
+## Lyrics (Devanagari)
+
+भजो घन श्याम राधे श्याम
+नयनभी राम नटवर श्याम [ भजो घन ]
+मुकुंद माधव मुरहर श्याम
+गोविंद गोपाल गिरिधर श्याम
+कुंज विहारी सुंदर श्याम
+साई मुरारी सुंदर श्याम
 ## Meaning
 
 Worship Ghana Shyam, Radhey Shyam, Mukunda, Madhava, Govinda, Gopala, Giridhara, Sai Murari.

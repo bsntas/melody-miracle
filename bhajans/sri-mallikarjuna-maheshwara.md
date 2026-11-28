@@ -30,6 +30,13 @@ Srisaila Vasa Sureshwara
 Sri Bhramaramba Hrudayeshwara
 Parvathi Ramana Parameshwara
 
+## Lyrics (Devanagari)
+
+श्री मल्लिकार्जुन महेश्वर
+शिव साई शम्भो विश्वेश्वर [ श्री मल्लिकार्जुन ... ]
+श्रीसेल वास सुरेश्वर
+श्री भ्रमराम्ब हृदयेश्वर
+पार्वती रमन परमेश्वर
 ## Meaning
 
 This song praises Lord Shiva, the presiding deity in Srisailam, in Andhra Pradesh State in India, who is the Consort of Parvathi, with various names and attributes such as, Mallikarjuna, Vishweshwara, Sri Shaila Vasa, the one who resides in the heart of Bhramaramba (Parvathi's name in Srisailam).

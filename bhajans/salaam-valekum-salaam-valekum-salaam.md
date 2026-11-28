@@ -28,6 +28,12 @@ Allah Ho Allah Ho Allah Ho Akbar [ Salaam Valekum ... ]
 Buddha Zohrashtra Yesu Mahavir
 Nanak (Sai Nath) Ji Ki Jai Jaikar Ho
 
+## Lyrics (Devanagari)
+
+सलाम वालेकुम सलाम वालेकुम सलाम वालेकुम सलाम
+अल्लाह हो अल्लाह हो अल्लाह हो अकबर [ सलाम वालेकुम ... ]
+बुद्ध ज़ोहराष्ट्र येसु महावीर
+नानक (साई नाथ) जी की जय जैकार हो
 ## Meaning
 
 God is great, peace be upon you. Victory to Allah, Buddha, Zohrashtra, Yesu, Mahavir and Nanak.

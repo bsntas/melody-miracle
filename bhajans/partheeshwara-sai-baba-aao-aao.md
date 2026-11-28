@@ -29,6 +29,12 @@ Jagadeesha Daya Sagara
 Paramesha Krupa Sagara
 Jai Jai Sai Ram, Bolo Jai Jai Sai Ram (4)
 
+## Lyrics (Devanagari)
+
+पर्तीश्वर साई बाबा आओ आओ साई नंदलाल
+जगदीश दया सागर
+परमेष कृपा सागर
+जय जय साई राम, बोलो जय जय साई राम (4)
 ## Meaning
 
 O Sai Nandalala of Puttaparthi, come into our hearts. You are the Lord of the Universe, the ocean of compassion and mercy. All praise be unto Thee, O Lord Sai Ram.

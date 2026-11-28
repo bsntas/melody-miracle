@@ -29,6 +29,13 @@ Sathya Sanathani Shanthi Pradayini Darshan Do Mata
 Parthi Pureeshwari Prema Pradayini Darshan Do Mata
 Darshan Do Mata (4)
 
+## Lyrics (Devanagari)
+
+देवी जननी साई जननी दर्शन दो माता
+दानव मर्दिनी धर्म स्वरूपिणी दर्शन दो माता
+सत्य सनातनी शांति प्रदायिनी दर्शन दो माता
+पर्ती पुरीश्वरी प्रेम प्रदायिनी दर्शन दो माता
+दर्शन दो माता (4)
 ## Meaning
 
 O Universal Mother Sai, bestow on us the vision of Your divine form. You are the destroyer of demons and the embodiment of righteousness. You are the eternal truth and the goddess of Parthi who bestows peace and love.

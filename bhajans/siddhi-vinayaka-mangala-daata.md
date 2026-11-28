@@ -29,6 +29,13 @@ Vighna Harana Prabhu Vighneshwara Tum
 Gowri Nandana Hey Jaga Vandana
 Namostuthey Namostuthey
 
+## Lyrics (Devanagari)
+
+सिद्धि विनायक मंगल दाता
+बुद्धि प्रदायक गणनाथ [ सिद्धि विनायक ... ]
+विघ्न हरण प्रभु विघ्नेश्वर तुम
+गौरी नंदन हे जग वंदन
+नमोस्तुते नमोस्तुते
 ## Meaning
 
 Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousness. You bestow knowledge to all, Oh Lord of Ganaas, You destroy the obstacles in our lives. Oh son of Goddess Gowri (Parvathi), You are worshipped by the entire Universe. Salutations to You, Oh Lord Vighneshwara.

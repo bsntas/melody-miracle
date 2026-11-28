@@ -28,6 +28,12 @@ Jaya Jagadambe Devi Bhavani
 Devi Saraswathi Durga Lakshmi
 Mahishasura Samhaarini Mata
 
+## Lyrics (Devanagari)
+
+जगन्माते जगत जननी
+जय जगदम्बे देवी भवानी
+देवी सरस्वती दुर्गा लक्ष्मी
+महिषासुर संहारिणी माता
 ## Meaning
 
 Victory to the Divine Mother who nourishes the entire Universe. You are verily Mother Saraswathi, Durga and Lakshmi and the one who removed demon Mahishasura from the face of the Earth.

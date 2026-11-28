@@ -28,6 +28,12 @@ Mohana Muralidhara Shyama Gopala [ Hey Govinda ... ]
 Mandara Giridhari Harey Natavara Lala
 Madhava Keshava Madana Gopala
 
+## Lyrics (Devanagari)
+
+हे गोविंद हे आनंद नंद गोपाल
+मोहन मुरलीधर श्याम गोपाल [ हे गोविंद ... ]
+मंदार गिरिधारी हरे नटवर लाला
+माधव केशव मदन गोपाल
 ## Meaning
 
 Glory to the Lord Gopala (Krishna), son of Nanda. He is ever blissful, having an enchanting form. Glory be to the one who holds the Flute in His hands, absolute pretender, who lifted the Mandara mountain in order to save the Yadavas from the wrath of the Rain God.

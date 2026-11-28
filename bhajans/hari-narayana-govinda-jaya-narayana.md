@@ -27,6 +27,11 @@ Hari Narayana Govinda Jaya Narayana Govinda
 Hari Narayana Jaya Narayana
 Jaya Govinda Govinda
 
+## Lyrics (Devanagari)
+
+हरि नारायण गोविंद जय नारायण गोविंद
+हरि नारायण जय नारायण
+जय गोविंद गोविंद
 ## Meaning
 
 Chant continuously the names of Narayana, Govinda and Hari. Let victory be to them.

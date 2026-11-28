@@ -27,6 +27,13 @@ Bhaktha Jana Priya Bhakthon Ke Pran Hai Sai Natha Shiva Om
 Jai Jai Jai Shiva Om
 Shanthi Pradayaka Prema Pradayaka Sai Natha Shiva Om [ Jai Jai ]
 
+## Lyrics (Devanagari)
+
+शिव ॐ शिव ॐ शिव ॐ शिव ॐ
+शिव ॐ शिव ॐ शिव ॐ साई ॐ
+भक्त जन प्रिय भक्तों के प्राण है साई नाथ शिव ॐ
+जय जय जय शिव ॐ
+शांति प्रदायक प्रेम प्रदायक साई नाथ शिव ॐ [ जय जय ]
 ## Meaning
 
 Salutations to Lord Shiva who is the embodiment of Primordial Sound, "Om" and who is the protector of His Devotees, who bestows peace and love among all beings.

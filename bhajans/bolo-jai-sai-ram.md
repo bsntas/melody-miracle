@@ -32,6 +32,16 @@ Girjaghar Mey Sai Ram [ Bolo Jai Sathya ... ]
 
 Bolo Jai Sai Ram Bolo Jai Sai Ram (5)
 
+## Lyrics (Devanagari)
+
+बोलो जय साई राम बोलो जय साई राम
+बोलो जय सत्य साई राम (2)
+मंदिर मे साई राम
+मस्जिद मे साई राम
+गुरूद्वारे मे साई राम
+गिरजाघर मे साई राम [ बोलो जय सत्य ... ]
+
+बोलो जय साई राम बोलो जय साई राम (5)
 ## Meaning
 
 Chant victory to Lord Sai Rama whose form is Truth and who is the dweller of Temples (for Hindus), Masjids (for Muslims), Gurudwaras (for Sikhs) and Girjaghars (Churches for Christians or Synagogues for Jews).

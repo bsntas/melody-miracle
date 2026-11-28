@@ -27,6 +27,12 @@ Madhura Sudha Rasa Murali Gopal
 Murali Gopal Murali Gopal
 Radha Manohara Radhey Gopal
 
+## Lyrics (Devanagari)
+
+मधुर मनोहर मदन गोपाल
+मधुर सुधा रस मुरली गोपाल
+मुरली गोपाल मुरली गोपाल
+राधा मनोहर राधे गोपाल
 ## Meaning
 
 Sing the glory of Lord Gopal (Krishna) whose vision delights everyone, who is the essence of Sweetness, the one who delights Radha and the Lord with the Flute.

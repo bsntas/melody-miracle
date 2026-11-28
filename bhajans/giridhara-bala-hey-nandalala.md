@@ -30,6 +30,13 @@ Keshava Madhava Shyama Gopala
 Shyama Gopala Shyama Gopala
 Bansidhara Hey Sai Gopala
 
+## Lyrics (Devanagari)
+
+गिरिधर बाल हे नंदलाल
+देवकी नंदन श्याम गोपाल [ गिरिधर ... ]
+केशव माधव श्याम गोपाल
+श्याम गोपाल श्याम गोपाल
+बंसीधर हे साई गोपाल
 ## Meaning
 
 Lord Krishna is extolled with different names as the one who lifted the Govardhana mountain, the son of Devaki, the Lord of Radha, the one who danced with the Gopikas, the one with the flute and He is none other than our Lord Sai.

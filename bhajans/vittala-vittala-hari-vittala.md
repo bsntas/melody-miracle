@@ -31,6 +31,13 @@ Panduranga Vittala Vittala Vittala Naam
 Vittala Vittala Naama Bhajo Hari Vittala
 Vittala Vittala Hari (Sai) Vittala
 
+## Lyrics (Devanagari)
+
+विट्टल विट्टल हरि विट्टल
+विट्टल विट्टल नाम भजो हरि विट्टल
+पांडुरंग विट्टल विट्टल विट्टल नाम
+विट्टल विट्टल नाम भजो हरि विट्टल
+विट्टल विट्टल हरि (साई) विट्टल
 ## Meaning
 
 Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who is verily Lord Vittala.

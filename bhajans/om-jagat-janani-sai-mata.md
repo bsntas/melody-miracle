@@ -29,6 +29,13 @@ Abhaya Pradayini Sai Mata
 Sai Mata Sathya Sai Mata [ Abhaya Pradayini ]
 Anatha Rakshaki Sai Mata (2)
 
+## Lyrics (Devanagari)
+
+ॐ जगत जननी साई माता
+ओमकार रूपिणी साई माता [ ॐ जग ... ]
+अभय प्रदायिनी साई माता
+साई माता सत्य साई माता [ अभय प्रदायिनी ]
+अनाथ रक्षकी साई माता (2)
 ## Meaning
 
 Oh Mother of the Universe, Sai. Your form is the Pranava, Mother Sai. You are the destroyer of fear and the protector of the forlorn. Mother of the Universe Sai, we offer our prayers to you who grants universal protection to the underprivileged, destitute and deprived.

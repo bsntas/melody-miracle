@@ -31,6 +31,14 @@ Tum Bina Prema Koi Nahin Denewaale
 Tum Ho Merey Atma Ram Baba
 Bhagawan ( Sai Ram ) Tumhara Naam
 
+## Lyrics (Devanagari)
+
+साई राम घन श्याम भगवान तुम्हारा नाम
+तुम बिना कोई नहीं रखवाली
+तुम बिना कोई नहीं आपद् सहारे
+तुम बिना प्रेम कोई नहीं देनेवाले
+तुम हो मेरे आत्मा राम बाबा
+भगवान ( साई राम ) तुम्हारा नाम
 ## Meaning
 
 O Lord Sai, You are verily Lord Rama and Krishna. We do not have any one other than You to protect us, to save us from all adversities and to give us unconditional love. O Lord Sai, You are the in-dweller of our hearts.

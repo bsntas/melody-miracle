@@ -26,6 +26,12 @@ Gopi Vallabha Giridhari
 Hrudaya Vihari Leeladhari
 Parthi Vihari Sai Murari
 
+## Lyrics (Devanagari)
+
+कृष्ण मुरारी मुरलीधारी
+गोपी वल्लभ गिरिधारी
+हृदय विहारी लीलाधारी
+पर्ती विहारी साई मुरारी
 ## Meaning
 
 Lord Krishna who holds the flute in hand, held the mountain high, is dear to the Gopikas. Krishna who is ever playful, resides in the hearts of beings, is Sai Murari residing at Parthi.

@@ -30,6 +30,14 @@ Buddha Zohrashtra Mahavir Tum Ho
 Sab Ka Malik Baba Tum Ho
 Parama Guru Sai Pavana Tum Ho
 
+## Lyrics (Devanagari)
+
+जय गुरु ओमकार
+सद्गुरु ओमकार [ जय गुरु ... ]
+अल्लाह तुम हो येशु तुम हो
+बुद्ध ज़ोहराष्ट्र महावीर तुम हो
+सब का मालिक बाबा तुम हो
+परम गुरु साई पावन तुम हो
 ## Meaning
 
 Victory to Sadguru Sai, the embodiment of the sacred sound Pranava. You are the verily the Lords Allah, Jesus, Buddha, Zohrashtra and Mahavir. You are the Master and the Supreme Preceptor of all of us.

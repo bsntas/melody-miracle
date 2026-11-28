@@ -29,6 +29,12 @@ Radhey Gopala Radhey (Sai) Gopala [ Giridhara Merey ... ]
 Nanda Kishora Maakhan Chora
 Yashoda Bala Gopala [ Radhey Gopala ... ]
 
+## Lyrics (Devanagari)
+
+गिरिधर मेरे गोपाल
+राधे गोपाल राधे (साई) गोपाल [ गिरिधर मेरे ... ]
+नंद किशोर माखन चोर
+यशोदा बाल गोपाल [ राधे गोपाल ... ]
 ## Meaning
 
 Chant the name my Lord Gopala, the one who lifted the hill, the Lord of Radha, the beloved son of Nanda and Yashoda, and the one who steals butter.

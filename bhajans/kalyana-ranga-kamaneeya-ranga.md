@@ -30,6 +30,13 @@ Hrudayanta Ranga Karunanta Ranga
 Rakumayi Ranga Sayeesha Ranga
 Shirdeesha Ranga Partheesha Ranga [ Ananda Ranga ... ]
 
+## Lyrics (Devanagari)
+
+कल्याण रंग कमनीय रंग
+आनंद रंग सदानंद रंग
+हृदयंत रंग करुणांत रंग
+राकुमायी रंग साईश रंग
+शिरडीश रंग पार्थीश रंग [ आनंद रंग ... ]
 ## Meaning
 
 Glory to Lord Ranga (Panduranga/Narayana), the one who bestows welfare, one of Everlasting Bliss, of compassion, Lord of Rakumayi. He is verily Lord Sai, who dwells at Shirdi and Parthi.

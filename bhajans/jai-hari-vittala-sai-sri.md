@@ -27,6 +27,12 @@ Govinda Gopala Radhey Jai Hari Vittala
 Baba Vittala Parthi Sai Vittala [ Govinda Gopala ]
 Savari Vittala Sathya Sai Vittala [ Govinda Gopala ]
 
+## Lyrics (Devanagari)
+
+जय हरि विट्टल साई श्री हरि विट्टल
+गोविंद गोपाल राधे जय हरि विट्टल
+बाबा विट्टल पर्ती साई विट्टल [ गोविंद गोपाल ]
+सवारी विट्टल सत्य साई विट्टल [ गोविंद गोपाल ]
 ## Meaning
 
 Sing the Glory of Vittala, Hari, Govinda, Radhey, Gopala who is none else than our dear Sathya Sai Vittala.

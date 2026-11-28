@@ -30,6 +30,13 @@ Shiva Charana Ati Taruna Guru Charana Sharanam
 Sathya Charanam Sai Charanam Sathya Sai Charanam
 Sathya Sai Charanam Nith Nith Bhajey Hum
 
+## Lyrics (Devanagari)
+
+शिव चरण अति तरुण नित नित भजे हम
+नित नित भजे हम गुरु चरणम वन्दे [ शिव चरण ... ]
+शिव चरण अति तरुण गुरु चरण शरणम
+सत्य चरणम साई चरणम सत्य साई चरणम
+सत्य साई चरणम नित नित भजे हम
 ## Meaning
 
 We offer our Salutations at the divine feet of Lord Sai who is none other than Lord Shiva. We offer our obeisance at His feet by singing His glory incessantly.

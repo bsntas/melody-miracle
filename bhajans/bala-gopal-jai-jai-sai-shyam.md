@@ -31,6 +31,15 @@ Tumharey Jagat Mey Bada Pyaara Pyaara Naam
 Sangh Raho Har Dum Hamarey Sai Ram
 Sangh Raho Hamarey Sai Ram
 
+## Lyrics (Devanagari)
+
+बाल गोपाल जय जय साई श्याम
+प्रेम भरो दिल मे हमारे साई राम
+हमारे साई राम बड़े प्यारे साई राम [ प्रेम भरो... ]
+हम भक्तों के तुम एक साई राम
+तुम्हारे जगत मे बड़ा प्यारा प्यारा नाम
+संघ रहो हर डम हमारे साई राम
+संघ रहो हमारे साई राम
 ## Meaning
 
 Victory to Sai Shyama, the Infant Gopala, our Beloved Lord. Saturate our hearts with Divine Love and be with us in every moment of our life. Your dear name and glory engulfs the entire world.

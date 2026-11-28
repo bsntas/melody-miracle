@@ -30,6 +30,13 @@ Bhava Bhaya Harana Narayana
 Pavana Charana Narayana
 Narayana Hari (Sai) Narayana (3)
 
+## Lyrics (Devanagari)
+
+हे शेष शयन नारायण
+वेद भरन नारायण
+भाव भय हरण नारायण
+पावन चरण नारायण
+नारायण हरि (साई) नारायण (3)
 ## Meaning
 
 Glory to Lord Narayana who reclines on the serpent Adi Sesha and the one who fosters Vedas. Repeat the Holy name of Narayana whose sacred feet dispels the fear of repetitive births.

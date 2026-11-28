@@ -31,6 +31,13 @@ Brindavan Ke Jaya Gopal
 Murali Manohara Jaya Gopal
 Jaya Gopal Jaya Gopal (4)
 
+## Lyrics (Devanagari)
+
+राधा प्यारे जय गोपाल
+राधा माधव जय गोपाल
+बृन्दावन के जय गोपाल
+मुरली मनोहर जय गोपाल
+जय गोपाल जय गोपाल (4)
 ## Meaning
 
 Victory to Lord Krishna, the universal Protector and the beloved of Radha. Victory to Lord Gopal of Brindavan, the one who enchants with the Divine Flute.

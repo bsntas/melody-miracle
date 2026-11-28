@@ -28,6 +28,14 @@ Sayeeshwara
 Sayeeshwara Sathya Sayeeshwara [ Chandrashekara ]
 Sharanam Sharanam Shiva Shaktheeshwara
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव गंगाधर
+हर हर शंकर सदाशिव [ शम्भो महादेव ... ]
+चंद्रशेखर साईश्वर
+साईश्वर
+साईश्वर सत्य साईश्वर [ चंद्रशेखर ]
+शरणम शरणम शिव शक्तीश्वर
 ## Meaning
 
 Chant the names Lord Shiva (Also called Shambho, Mahadeva, Shankara and Sadashiva) - the One who adorns the crescent moon on His head and the sacred river Ganges in His Matted Locks. He is none other than the Lord Sai of Parthi.

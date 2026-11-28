@@ -29,6 +29,12 @@ Rajeeva Lochana Ram
 Eshwaramba Sutha Jaya Jaga Vandana
 Ratnakara Kula Deepa (3)
 
+## Lyrics (Devanagari)
+
+राम राम जय रघुकुल तिलक
+राजीव लोचन राम
+ईश्वराम्बा सुत जय जग वंदन
+रत्नाकर कुल दीप (3)
 ## Meaning
 
 Worship the lotus-eyed Lord Rama, who is the auspicious symbol of the Raghu dynasty. He is verily Lord Sathya Sai, the son of Mother Eshwaramba and is the glory of the Ratnakara dynasty.

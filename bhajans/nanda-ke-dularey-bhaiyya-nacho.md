@@ -31,6 +31,15 @@ Aao Merey Nayanon Mey Aao Merey Bhajanon Mey
 Sundara Sundara Gopala Shyama Sundara Sai Gopala
 Antaryami Gopala Hrudaya Nivasi Gopala
 
+## Lyrics (Devanagari)
+
+नंद के दुलारे भैया नाचो नाचो नाचो
+मुरली घन श्याम मोर मुकुट धाम
+नाचो नाचो नाचो नाचो नंदलाल
+स्वागतम कृष्ण कृष्ण शरणागतम कृष्ण
+आओ मेरे नयनों मे आओ मेरे भजनों मे
+सुंदर सुंदर गोपाल श्याम सुंदर साई गोपाल
+अंतर्यामी गोपाल हृदय निवासी गोपाल
 ## Meaning
 
 Perform the Divine dance, O Lord Krishna, the darling son of Nanda. You play divine melody with the flute, You are the one as dark as the rain cloud, the one who adorns the peacock feathered crown. Perform the divine dance, O Lord. I welcome you, Lord Krishna. I surrender to You. Be ever in my vision, be ever in my devotional songs. O beautiful Lord of the Gopas, the dark-hued one, You are none other than our Sai,  the indweller of our heart.

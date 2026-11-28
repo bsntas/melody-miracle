@@ -32,6 +32,15 @@ Atmanandam Swami Dhyanam
 Anandam Paramanandam
 Swami (Sai) Sevanam Anandam
 
+## Lyrics (Devanagari)
+
+ब्रह्मानंदम स्वामी नामं
+नेत्रानन्दम स्वामी रूपम [ ब्रह्मानंदम ... ]
+नित्यानन्दम स्वामी गीतम
+हृदयानन्दम स्वामी रूपम
+आत्मानंदम स्वामी ध्यानम
+आनंदम परमानन्दं
+स्वामी (साई) सेवनं आनंदम
 ## Meaning
 
 We derive Supreme Bliss by chanting the name of Lord Sai. His Form is delightful to the eyes. Singing His glory gives us everlasting peace. His Form is charming to our hearts. One gets Atmic bliss by meditating on Him and being in the service of Lord Sai gives us Supreme Bliss.

@@ -30,6 +30,12 @@ Govinda Govinda Gopala (2) [ Radhey Govinda ... ]
 Krishna Madhusudhana Madhusudhana Krishna
 Govinda Govinda Gopala (Sai)
 
+## Lyrics (Devanagari)
+
+राधे गोविंद गोपाल जय गोविंद राधे गोपाल
+गोविंद गोविंद गोपाल (2) [ राधे गोविंद ... ]
+कृष्ण मधुसूदन मधुसूदन कृष्ण
+गोविंद गोविंद गोपाल (साई)
 ## Meaning
 
 Chant the names of Lord Gopala (Krishna), the one who tends to cows, Lord of Radha (devotee). Repeat the names incessantly of Lord Krishna, who slayed the demon Madhu.

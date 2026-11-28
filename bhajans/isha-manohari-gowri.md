@@ -16,6 +16,12 @@ Kailasadhipa Ranjani Gowri
 Uma Maheshwari Mangala Gowri
 Sai Janani Kedara Gowri
 
+## Lyrics (Devanagari)
+
+ईश मनोहारी गौरी
+कैलासाधिप रंजनी गौरी
+उमा माहेश्वरी मंगल गौरी
+साई जननी केदार गौरी
 ## Meaning
 
 Mother Gowri enchants and delights Lord Shiva, Lord of Kailas. She is Mother Uma, and Mother Sai of Kedara mountain, who grants auspiciousness.

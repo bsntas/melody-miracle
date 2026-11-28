@@ -28,6 +28,12 @@ Danava Bhanjana Karunabhi Rama [ Dasharatha Rama ... ]
 Deenodharana Manobhi Rama
 Taraka Naama Sugunabhi Rama (2)
 
+## Lyrics (Devanagari)
+
+दशरथ राम दयाभी राम
+दानव भंजन करुणाभी राम [ दशरथ राम ... ]
+दीनोद्धारण मनोभी राम
+तारक नाम सुगुणभि राम (2)
 ## Meaning
 
 O Rama, son of Dasharatha, You are merciful and compassionate, annihilator of demons, uplifter of the destitute, embodiment of noble virtues. Your name, when chanted, releases one from the miseries of the world.

@@ -30,6 +30,13 @@ Sita Shoka Vinasha Kaaraka Rama Dootha Jaya Hanuman
 Sakala Mangala Moola Kaarana Sarva Mangala Jaya Hanuman
 Jai Jai Hanuman Jaya Hanuman Jai Jai Hanuman Jaya Hanuman (2)
 
+## Lyrics (Devanagari)
+
+मंगल मूर्ति मारुती राया राघव प्रिय जय हनुमान
+अंजनी पुत्र आंजनेय वायु कुमार जय हनुमान
+सीता शोक विनाश कारक राम दूत जय हनुमान
+सकल मंगल मूल कारण सर्व मंगल जय हनुमान
+जय जय हनुमान जय हनुमान जय जय हनुमान जय हनुमान (2)
 ## Meaning
 
 Victory to Hanuman, the embodiment of auspiciousness who is also known as Maruti Raya (King of Monkeys), who adores Lord Rama and is the son of Anjani and Vayu (Wind god). He is the one who removed the sorrow of Sita, the messenger of Rama and the one who bestows auspiciousness.

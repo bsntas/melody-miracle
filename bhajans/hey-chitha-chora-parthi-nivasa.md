@@ -27,6 +27,12 @@ Indu Vadana Sri Sayeesha
 Gopi Vallabha Gokula Nandana
 Govardhanadhara Gopala ( Sai )
 
+## Lyrics (Devanagari)
+
+हे चित्त चोर पर्ती निवास
+इंदु वदन श्री साईश
+गोपी वल्लभ गोकुल नंदन
+गोवर्धनधर गोपाल ( साई )
 ## Meaning
 
 Our Salutations to Sayeesha, the stealer of our Hearts, who has the countenance of the cool Moon. He is the same Lord Gopala who had earlier incarnated at Gokula as the Lord of the Gopis and the one who held aloft the Govardhana mountain.

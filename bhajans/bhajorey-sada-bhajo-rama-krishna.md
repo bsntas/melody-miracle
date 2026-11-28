@@ -28,6 +28,11 @@ Bhajorey Sada Bhajo Rama Krishna Govinda
 Bhajo Hari Deena Bandhu Krishna Rama Govinda
 Bhajorey Anatha Natha Sai Rama Govinda [ Bhajo Hari ... ]
 
+## Lyrics (Devanagari)
+
+भजो रे सदा भजो राम कृष्ण गोविंद
+भजो हरि दीन बंधू कृष्ण राम गोविंद
+भजो रे अनाथ नाथ साई राम गोविंद [ भजो हरि ... ]
 ## Meaning
 
 Always chant the name of Lord Rama, Krishna Govinda and Sai Ram. The Lord's name support and shelter the meek and is the friend of the weak.

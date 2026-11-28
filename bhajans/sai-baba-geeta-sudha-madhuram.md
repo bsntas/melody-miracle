@@ -27,6 +27,10 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 Sai Baba Geeta Sudha Madhuram Madhuram Anandam (3)
 Shirdi (Parthi) Baba Geeta Sudha Madhuram Madhuram Anandam
 
+## Lyrics (Devanagari)
+
+साई बाबा गीता सुधा मधुरं मधुरं आनंदम (3)
+शिरडी (पर्ती) बाबा गीता सुधा मधुरं मधुरं आनंदम
 ## Meaning
 
 The nectarine words of wisdom and the melodies that flow from Lord Sai Baba confer infinite supreme bliss. Sai Baba is the song, which is sweet and gives bliss. Lord of Parthi is the song, which is sweet and gives bliss. Lord of Shirdi is the song, which is sweet and gives bliss.

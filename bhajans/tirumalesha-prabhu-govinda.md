@@ -30,6 +30,14 @@ Govinda Sai Govinda (Hey)
 
 Govinda Hari (Sai) Govinda (2)
 
+## Lyrics (Devanagari)
+
+तिरुमलेश प्रभु गोविंद
+वेंकट रमन गोविंद [ (हे) तिरुमलेश प्रभु ... ]
+संकट हरण पर्ती विहार
+गोविंद साई गोविंद (हे)
+
+गोविंद हरि (साई) गोविंद (2)
 ## Meaning
 
 O Lord Govinda, You are the beloved Lord of the mountains of Tirumala. O beloved Lord Venkata, You remove all our distress. You are verily Lord Sathya Sai residing in Puttaparthi.

@@ -28,6 +28,12 @@ Ram Rahim Sai Krishna Karim Sai
 Parthi Vihara Sai Bhaktha Janon Ke Sai
 Deena Dayalu Sai Parama Krupalu Sai
 
+## Lyrics (Devanagari)
+
+अल्लाह तेरो नाम साई मौला तेरो नाम
+राम रहीम साई कृष्ण करीम साई
+पर्ती विहार साई भक्त जनों के साई
+दीन दयालु साई परम कृपालु साई
 ## Meaning
 
 O compassionate and kind Lord Sai residing in Parthi, You incarnated for the sake of Your devotees, You are none other than Allah, Rama and Krishna.

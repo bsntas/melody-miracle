@@ -28,6 +28,14 @@ Gopi Vallabha Gopala
 Gopala Gopala
 Gopala Nanda Gopala
 
+## Lyrics (Devanagari)
+
+मोहन मुरली गान विलोल
+जय बृन्दावन लोल [ मोहन मुरली ... ]
+यशोदा तनय नंदलाल
+गोपी वल्लभ गोपाल
+गोपाल गोपाल
+गोपाल नंद गोपाल
 ## Meaning
 
 He who enchants with his songs on the flute, victory to the regaler of Brindavan, child of Yashoda and darling of Nanda, beloved of the Gopis, He is Gopala (Krishna).

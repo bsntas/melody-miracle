@@ -33,6 +33,15 @@ Dama Dama Dama Dama Damaru Bajaa
 Goonj Utao Om Namah Shivaya
 Om Namah Shivaya (3)
 
+## Lyrics (Devanagari)
+
+बोलो बोलो सब मिल बोलो ॐ नमः शिवाय
+ॐ नमः शिवाय ॐ नमः शिवाय [ बोलो बोलो ... ]
+जूट जटा मे गंगाधरी
+त्रिशूल धरी डमरू बजावे
+दम दम दम दम डमरू बजा
+गूँज उठाओ ॐ नमः शिवाय
+ॐ नमः शिवाय (3)
 ## Meaning
 
 Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the bestower of all prosperity. He holds the Holy Ganges in His matted locks of hair. He holds the Trishoola (the trident) and plays on the Damaru (kettle-drum). Let us all play the Damaru in a rhythmic fashion. Let the chanting "Om Namah Shivaya" resonate.

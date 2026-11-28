@@ -31,6 +31,14 @@ Meera Daasi Bhaja Govindam
 Hari Bin Jeevan Kaisa Jeevan
 Hari Charanan Mey Arpan Kar Man
 
+## Lyrics (Devanagari)
+
+हरि हरि सुमिरन हरि हरि भजो मन
+हरि ही तेरो तन मन और धन [ हरि हरि ... ]
+तुलसीदास भजे रामम रामम
+मीरा दासी भज गोविंदम्
+हरि बिन जीवन कैस जीवन
+हरि चरनन मे अर्पण कर मन
 ## Meaning
 
 O Mind, meditate upon the name of Lord Hari, who is your body, mind and wealth. Lord Hari's devotees Tulasidas sang Rama's name and Meera sang Govinda's name (Krishna). This life without Hari is not worth it. O Mind, surrender at the feet of Hari.

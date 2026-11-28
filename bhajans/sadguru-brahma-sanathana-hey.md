@@ -33,6 +33,15 @@ Sai Krishna Janardhana Hey
 Janardhana Hey Janardhana Hey [ Sai Krishna ...  ]
 Bhava Bhaya Jaladhi Taarana Hey
 
+## Lyrics (Devanagari)
+
+सद्गुरु ब्रह्म सनातन हे
+परम दयाघन पावन हे
+जन्मज दुख विनाशन हे
+जगदोद्धारण करण हे
+साई कृष्ण जनार्धन हे
+जनार्धन हे जनार्धन हे [ साई कृष्ण ...  ]
+भाव भय जलधि तारण हे
 ## Meaning
 
 Worship the most merciful Divine Preceptor, Lord Sai, who is the Supreme Soul (Brahman). He is the saviour of the world and is verily Lord Krishna. O Lord, You are the one who helps overcome sorrows and the fear of crossing the ocean of life and death.

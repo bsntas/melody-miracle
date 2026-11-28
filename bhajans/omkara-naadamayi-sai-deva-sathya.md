@@ -29,6 +29,12 @@ Saakara Shiva Sai Devadi Deva [ Omkara Naadamayi ... ]
 Tava Naama Smaranam Bhava Paapa Haranam
 Tava Paada Sparshanam Sarva Paapa Nashanam
 
+## Lyrics (Devanagari)
+
+ओमकार नादमयी साई देव सत्य साई देव
+साकार शिव साई देवादि देव [ ओमकार नादमयी ... ]
+तव नाम स्मरणम भाव पाप हरणम्
+तव पाद स्पर्शनं सर्व पाप नाशनम
 ## Meaning
 
 Lord Sathya Sai is the embodiment of the Omkara. Pranava, the primal sound, represents the Almighty. That very sound realized in Truth has taken the form of our dear Lord Sathya Sai. Continuous chanting of His name destroys ill effects of all sins committed by us. The touch of his Lotus Feet redeems us to lead a spiritual and purposeful life and become an example.

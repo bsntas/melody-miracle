@@ -28,6 +28,12 @@ Garuda Gamana Hari Narayana (2)
 Nigamagama Nutha Nirupama Sannuta
 Nirupama Guna Sathya Narayana (2)
 
+## Lyrics (Devanagari)
+
+खगपति वाहन जगत परिपालन
+गरुड गमन हरि नारायण (2)
+निगमागम नूठ निरुपम सन्नुत
+निरुपम गुण सत्य नारायण (2)
 ## Meaning
 
 Our Salutations to you Oh Lord Narayana, you are the ruler of this Universe riding on Garuda (The king of Birds), the one who is praised by Vedas, the one who is supreme in virtues, Oh Lord Sathya Narayana.

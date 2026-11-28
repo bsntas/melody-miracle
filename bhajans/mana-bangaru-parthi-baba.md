@@ -28,6 +28,12 @@ Mana Shringara Vadana Sai [ Mana Bangaru ... ]
 Antaryami Baba
 Sarva Antaryami Sai (Mana)
 
+## Lyrics (Telugu)
+
+మన బంగారు పర్తి బాబా
+మన శృంగార వదన సాయి [ మన బంగారు ... ]
+అంతర్యామి బాబా
+సర్వ అంతర్యామి సాయి (మన)
 ## Meaning
 
 Our dearest Baba of Parthi, the indweller of all beings, has a charming face and a golden heart.

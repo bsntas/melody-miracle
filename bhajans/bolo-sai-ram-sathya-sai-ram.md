@@ -26,6 +26,12 @@ Prashanthi Vasa Sathya Sai Ram [ Bolo Sai Ram ... ]
 Tan Man Lekey Man Mey Basaake
 Sai Ram Bolo Sathya Sai Rama
 
+## Lyrics (Devanagari)
+
+बोलो साई राम सत्य साई राम
+प्रशांति वास सत्य साई राम [ बोलो साई राम ... ]
+तन मन लेके मन मे बसाके
+साई राम बोलो सत्य साई राम
 ## Meaning
 
 Let us chant the name Sai Ram whose form is truth and whose dwelling is in Prashanthi Nilayam. Install His form in the heart after surrendering physically and mentally.

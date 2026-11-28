@@ -28,6 +28,14 @@ Mruthyunjaya Gananayaka Nayaka
 Uma Pathey Shiva Shankara Shankara
 Gangadhara Jagadeeshwara Eshwara
 
+## Lyrics (Devanagari)
+
+जय जय शंकर जय अभयंकर
+पार्वती शंकर श्री साई शंकर
+सृष्टि स्थिति लय करण करण
+मृत्युंजय गणनायक नायक
+उमा पते शिव शंकर शंकर
+गंगाधर जगदीश्वर ईश्वर
 ## Meaning
 
 Victory to Lord Shankara (Shiva), the consort of Parvathi and the one who protects us from fear. He is responsible for creation, sustenance and destruction of the Universe, the one who has won over death, the Lord of the Ganaas, the Lord of Uma, the one who holds Mother Ganges on His head and the Lord of the Universe. He is none other than Lord Sai.

@@ -28,6 +28,12 @@ Natana Manohara Gopala
 Nithya Niranjana Hrudaya Sanjeevana
 Deena Janavana Gopala [ Natana Manohara ... ]
 
+## Lyrics (Devanagari)
+
+मुरली विनोदन मुनिजन मोहन
+नटन मनोहर गोपाल
+नित्य निरंजन हृदय संजीवन
+दीन जनावन गोपाल [ नटन मनोहर ... ]
 ## Meaning
 
 Oh Krishna, You play the flute, You are charmer of the minds of sages, enchanting dancer, ever new and able to resurrect the heart and who is compassionate towards the afflicted.

@@ -28,6 +28,12 @@ Matanga Mukha Namostuthey [ Maha Ganapathey ... ]
 Himadrija Sutha Namostuthey
 Omkareshwara Namostuthey ( Sai )
 
+## Lyrics (Devanagari)
+
+महा गणपते नमोस्तुते
+मतंग मुख नमोस्तुते [ महा गणपते ... ]
+हिमाद्रिज सुत नमोस्तुते
+ओंकारेश्वर नमोस्तुते ( साई )
 ## Meaning
 
 Salutations to the great Lord of Ganaas, Ganesha, the elephant headed son of Parvathi, born of Himalaya mountains and the very embodiment of sacred syllable Om.

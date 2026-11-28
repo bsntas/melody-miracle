@@ -34,6 +34,16 @@ Mathura Se Aao Ya Ayodhya Se Aao
 Mecca Se Aao Ya Madina Se Aao
 O Merey Baba (Maulah) O Merey Sai Tum Kahin Se Bhi Aao [ Aana Hi Padega ... ]
 
+## Lyrics (Devanagari)
+
+भक्तों ने है आज पुकारा
+हम ने पुकारा बाबा सब ने पुकारा
+दीजो दीजो हम को सहारा
+आना ही पड़ेग बाबा आना ही पड़ेग
+शिरडी से आओ चाहे पर्ती से आओ
+मथुरा से आओ य अयोध्या से आओ
+मेक्क से आओ य मदीन से आओ
+ओ मेरे बाबा (मौला) ओ मेरे साई तुम कहीं से भी आओ [ आना ही पड़ेग ... ]
 ## Meaning
 
 O Lord Baba, I personally appeal and all devotees also appeal to You earnestly. Please grant us solace. You must come without fail from wherever You are - from Shirdi, Parthi, Mathura, Ayodhya, Mecca or Madina.

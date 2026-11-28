@@ -31,6 +31,14 @@ Krupa Nidhey Deenon Ke Pran
 Lelo Prabhu Mujhey Sharan Lagalo
 Mujhey Daya (Krupa) Karo Bhagawan
 
+## Lyrics (Devanagari)
+
+आनंदमय भगवान हे प्रेममय भगवान
+ओ भगवान साई भगवान [ आनंदमय भगवान ... ]
+हे करुणा निधे प्रभु साई राम
+कृपा निधे दीनों के प्राण
+लेलो प्रभु मुझे शरण लागलो
+मुझे दया (कृपा) करो भगवान
 ## Meaning
 
 O Lord Sai, You are love and bliss personified, repository of compassion and kindness and hope of the downtrodden. Kindly accept us at Your Lotus Feet.

@@ -29,6 +29,13 @@ Dama Dama Dama Dama Damaruka Natha
 Dhimithaka Dhimithaka Natana Manohara
 Tandava Priya Shankara
 
+## Lyrics (Devanagari)
+
+पाहि पाहि परमेश्वर
+जय गौरी वर सुंदर [ पाहि पाहि ... ]
+दम दम दम दम डमरुक नाथ
+धिमिथक धिमिथक नटन मनोहर
+तांडव प्रिय शंकर
 ## Meaning
 
 Oh Lord Shiva, the Supreme one, we pray to You to protect us. You are the enchanting partner of the divine mother, Gowri. You love the celestial dance - Shiva Tandava - and confer bliss, with the enchanting subtle movements enhanced by the beats of your hand-held drum, Damaru.

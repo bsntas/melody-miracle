@@ -29,6 +29,12 @@ Govinda Govinda Narayana (2)
 Narayana Sai Narayana
 Parthi Purandara Narayana [ Govinda Govinda ... ]
 
+## Lyrics (Devanagari)
+
+सत्य सनातन नित्य निरंजन भक्त परायण नारायण
+गोविंद गोविंद नारायण (2)
+नारायण साई नारायण
+पर्ती पुरंदर नारायण [ गोविंद गोविंद ... ]
 ## Meaning
 
 Glory to You, O Lord Sai of Parthi, You are verily Lord Narayana. You are the indweller of Your devotees who chant Your name at all times. You are the personification of Truth and Purity.

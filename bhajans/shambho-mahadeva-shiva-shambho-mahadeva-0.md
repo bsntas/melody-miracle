@@ -28,6 +28,12 @@ Samba Sadashiva Sai Shankara Shambho Mahadeva
 Hara Hara Hara Shambho Bhava Bhaya Hara Hara Shambho
 Shiva Shiva Shiva Shambho Sathya Sayeeshwara Shambho
 
+## Lyrics (Devanagari)
+
+शम्भो महादेव शिव शम्भो महादेव
+साम्ब सदाशिव साई शंकर शम्भो महादेव
+हर हर हर शम्भो भाव भय हर हर शम्भो
+शिव शिव शिव शम्भो सत्य साईश्वर शम्भो
 ## Meaning
 
 Sing the glory of the Lord who is worshipped in the form of Lord Shambho, Mahadeva, Shiva and Shankara.

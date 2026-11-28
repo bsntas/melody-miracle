@@ -29,6 +29,12 @@ Lambodhara Vighneshwara
 Mayureshwara Siddeshwara
 Namo Namo Gananatha Gajanana Lambodhara
 
+## Lyrics (Devanagari)
+
+लम्बोदर गणनाथ (2)
+लम्बोदर विघ्नेश्वर
+मयूरेश्वर सिद्देश्वर
+नमो नमो गणनाथ गजानन लम्बोदर
 ## Meaning
 
 Salutations to Lord Ganesha, the large-bellied leader of the Ganas, the remover of obstacles. Sing the glory of the elephant-faced Lord who is worshipped as Mayureshwara (Lord of the peacocks) and Siddheshwara (Lord of all powers). Glory to Lord Ganesha who blesses His devotees with wisdom, prosperity, and success.

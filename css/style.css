@@ -661,6 +661,27 @@ img { max-width: 100%; }
   font-size: 0.66rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
   opacity: 0.6; margin-bottom: 0.3rem;
 }
+/* Roman / native-script switch beside the Lyrics label — a compact take on the
+   player's recording-source switch */
+.bd-lyrics-head { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.4rem; }
+.bd-lyrics-head .bd-card-label { margin-bottom: 0; }
+.bd-script {
+  display: inline-flex; padding: 2px; gap: 2px; flex-shrink: 0;
+  background: color-mix(in srgb, currentColor 10%, transparent); border-radius: 999px;
+}
+.bd-script-btn {
+  height: 1.75rem; padding: 0 0.75rem; border: none; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.75rem; font-weight: 600;
+  background: transparent; color: inherit; opacity: 0.7;
+  transition: background .15s ease, opacity .15s ease, box-shadow .15s ease;
+}
+.bd-script-btn:hover { opacity: 1; }
+.bd-script-btn[aria-pressed="true"] {
+  background: var(--surface); color: var(--saffron); opacity: 1; box-shadow: var(--shadow);
+}
+.bd-script-btn:focus-visible { outline: 2px solid var(--saffron); outline-offset: 1px; }
+.bhajan-lyrics-native { font-size: 1.08rem; line-height: 1.9; }
+
 /* Meaning collapses behind a toggle at the foot of the card — tap to expand */
 .bd-meaning { margin-top: 0.6rem; padding-top: 0.55rem; border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
 .bd-text-card > .bd-meaning:first-child { margin-top: 0; padding-top: 0; border-top: none; }

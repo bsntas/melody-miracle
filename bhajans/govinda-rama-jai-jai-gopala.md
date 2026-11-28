@@ -29,6 +29,12 @@ Madhava Rama Jai Jai Keshava Rama [ Govinda Rama ... ]
 Durlabha Rama Jai Jai Sulabha Rama
 Ek Tu Rama Jai Jai Anek Tu Rama
 
+## Lyrics (Devanagari)
+
+गोविंद राम जय जय गोपाल राम
+माधव राम जय जय केशव राम [ गोविंद राम ... ]
+दुर्लभ राम जय जय सुलभ राम
+एक तू राम जय जय अनेक तू राम
 ## Meaning
 
 Victory to Lord Rama who is difficult to attain when sought externally but easily attained when sought within. He is the same Lord who incarnated as Krishna (Gopala, Madhava and Keshava). Victory to Lord Rama, You are the one Lord who has manifested in many forms.

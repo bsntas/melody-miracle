@@ -27,6 +27,12 @@ Mathura Natha Sundara Shyama
 Natavara Naagara Megha Shyama
 Nayana Manohara Sri Sai Rama
 
+## Lyrics (Devanagari)
+
+मन मोहन हे गिरिधारी श्याम
+मथुरा नाथ सुंदर श्याम
+नटवर नागर मेघ श्याम
+नयन मनोहर श्री साई राम
 ## Meaning
 
 Krishna otherwise known as Shyama is the charmer of Minds, the one who held aloft the mountain, is the Lord of Mathura and ever Handsome. Krishna is an absolute pretender and has dubious ways, a treat to the eyes who is none other than Sri Sai Rama.

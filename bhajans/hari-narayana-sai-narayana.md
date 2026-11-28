@@ -29,6 +29,13 @@ Naman Karo Hari Naam Hari Naam
 Smarana Karo Sai Naam Sai Naam
 Narayana Hari Narayana
 
+## Lyrics (Devanagari)
+
+हरि नारायण साई नारायण
+नाम बिना सुख शांति नहीं
+नमन करो हरि नाम हरि नाम
+स्मरण करो साई नाम साई नाम
+नारायण हरि नारायण
 ## Meaning
 
 Understand Oh Mind! There is no peace and security bereft of the Lord's name Hari and Narayana. Bow down in reverence to the Name Hari. Keep chanting the name of Lord Sai.

@@ -31,6 +31,14 @@ Ati Balavantha Hanumantha
 Anjani Putra Veeranjaneya
 Niranjana Vijayee Bhava (Bolo) (2)
 
+## Lyrics (Devanagari)
+
+जय विजयी भाव जय विजयी भाव
+भाव भय नाश हनुमंत
+पावन कुमार पावन वीर
+अति बलवंत हनुमंत
+अंजनी पुत्र वीरांजनेय
+निरंजन विजयी भाव (बोलो) (2)
 ## Meaning
 
 Victory to the Lord Hanuman, the one who removes the fear of repetitive Births. The son of Pavana and Anjana is blemishless and is of extraordinary strength.

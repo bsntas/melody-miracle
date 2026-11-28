@@ -20,6 +20,12 @@ Jaya Madhava Jaya Keshava Jaya Murali Gaana Lola [ Sai Shyam ... ]
 Pandari Natha Panduranga
 Parthi Nivasa Sai Deva [ Jaya Madhava ... ]
 
+## Lyrics (Devanagari)
+
+साई श्याम साई श्याम साई गोपाल
+जय माधव जय केशव जय मुरली गान लोल [ साई श्याम ... ]
+पंढरी नाथ पांडुरंग
+पर्ती निवास साई देव [ जय माधव ... ]
 ## Meaning
 
 This song is in praise of Lord Sai Krishna whose abode is Parthi, who is also known as Shyam, Gopala, Madhava, Keshava and Panduranga.

@@ -17,6 +17,13 @@ Bhaktha Janon Ke Prana Dhari
 Daya Karo Mujhey Mohana Pyaarey
 Parthi Vihari Sai Murari
 
+## Lyrics (Devanagari)
+
+आराधन सुनो प्रभु गिरिधारी
+राधा माधव कुंज विहारी [ आराधन सुनो ... ]
+भक्त जनों के प्राण धरी
+दया करो मुझे मोहन प्यारे
+पर्ती विहारी साई मुरारी
 ## Meaning
 
 Worship Lord Krishna who held the Govardhana mountain up. He walked the garden (in Brindavan). He is the life sustainer of devotees. Lord Sai, of Parthi, please bestow mercy on us.

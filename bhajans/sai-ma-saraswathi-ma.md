@@ -31,6 +31,14 @@ Mahakara Omkara Roopini Ma
 Janani Ma Saudamini Ma
 Brahmamayi Sai Devi (Mata)
 
+## Lyrics (Devanagari)
+
+साई माँ सरस्वती माँ ज्ञानमयी
+अम्बिका चंडी माँ
+विद्यामयी साई देवी (माता) [ साई माँ सरस्वती माँ ... ]
+महाकार ओमकार रूपिणी माँ
+जननी माँ सौदामिनी माँ
+ब्रह्ममयी साई देवी (माता)
 ## Meaning
 
 Glory to Mother Saraswathi, the bestower of Divine knowledge, who is none other than our Mother Sai. The counterpart of Goddesses Parvathi and Durga, Mother Saraswathi's form is the supreme manifestation of the primordial sound Om. She is bright and effulgent as lightning. Mother Sai is verily the Supreme Spirit.

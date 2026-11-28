@@ -26,6 +26,11 @@ Murali Gaana Vilola Merey Prana Gopala
 Murahara Madhava Maya Vesha
 Meera Ke Prabhu Giridhara Naagara
 
+## Lyrics (Devanagari)
+
+मुरली गान विलोल मेरे प्राण गोपाल
+मुरहर माधव माया वेष
+मीरा के प्रभु गिरिधर नागर
 ## Meaning
 
 Salutations to you Oh Lord Krishna who is fond of music on the flute, you are my life Oh Lord Gopala, you are the Lord of Meera.

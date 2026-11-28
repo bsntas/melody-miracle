@@ -30,6 +30,13 @@ Nanda Ananda Radhey Govinda
 Radhey Govinda Sai Govinda
 Sathya Sai Mukunda Murari
 
+## Lyrics (Devanagari)
+
+राधे गोविंद कृष्ण मुरारी
+जय (सत्य) साई मुकुंद मुरारी [ राधे गोविंद ... ]
+नंद आनंद राधे गोविंद
+राधे गोविंद साई गोविंद
+सत्य साई मुकुंद मुरारी
 ## Meaning
 
 O blue-complexioned Lord Krishna, beloved of Radha, You are the destroyer of the demon Mura. Victory to You Lord Sai, You are verily Lord Krishna, the one who bestows liberation. Victory to the blissful son of Nanda, Lord Govinda, the protector of all beings.

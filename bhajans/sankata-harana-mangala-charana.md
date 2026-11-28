@@ -20,6 +20,16 @@ Mohana Roopa Manasa Ranjana
 Shirdeeshwara Sai Deva Deva
 Partheeshwara Sai Deva Deva
 
+## Lyrics (Devanagari)
+
+संकट हरण मंगल चरण
+शिरडीश्वर साई देव देव
+पर्तीश्वर साई देव
+भाव प्रिय साई भाव भय भंजन
+युग अवतार जय जग वंदन
+मोहन रूप मानस रंजन
+शिरडीश्वर साई देव देव
+पर्तीश्वर साई देव देव
 ## Meaning
 
 The holy feet of Sai destroys woes. Incarnations of this age and worshipped by all, both Parthi Sai and Shirdi Sai who are fond of their devotees' reverential feelings, remove their fears of existence. Both the avatars are delightful and beautiful to behold.

@@ -31,6 +31,14 @@ Shirdi Baba Parthi Baba
 Reham Nazar Karo Sai Baba
 Daya Karo Sai Krupa Karo
 
+## Lyrics (Devanagari)
+
+बेड पार करो मेरे साई
+उद्धार करो मेरे बाबा [ बेड पार ... ]
+अल्लाह ईश्वर साई बाबा
+शिरडी बाबा पर्ती बाबा
+रेहम नज़र करो साई बाबा
+दया करो साई कृपा करो
 ## Meaning
 
 O Lord Sai, uplift and help us cross the ocean of life and death. You are Allah, Eshwar and Shirdi Baba. Shower Your mercy, Compassion and Grace on us.

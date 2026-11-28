@@ -28,6 +28,12 @@ Nanda Mukunda Natavara Lala [ Radha Madhava ... ]
 Mathura Natha Deena Dayala
 Sai Govinda Giridhara Bala
 
+## Lyrics (Devanagari)
+
+राधा माधव मदन गोपाल
+नंद मुकुंद नटवर लाला [ राधा माधव ... ]
+मथुरा नाथ दीन दयाल
+साई गोविंद गिरिधर बाल
 ## Meaning
 
 Sing the glory of Lord Krishna - Madhava, Gopala, Govinda, beloved of Radha. He is the beloved son of Nanda who liberates us with His divine dance. He is the Lord of Mathura, so full of compassion for the meek. Sai is none other than the boy who held up the mountain to save his devotees.

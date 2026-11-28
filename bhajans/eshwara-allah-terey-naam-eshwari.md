@@ -28,6 +28,12 @@ Krishna Christhu Terey Naam Karuna Sagara Sai Ram
 Rama Raghava Terey Naam Shirdi Pureeshwara Sai Ram
 Krishna Keshava Terey Naam Karuna Sagara Sai Shyam
 
+## Lyrics (Devanagari)
+
+ईश्वर अल्लाह तेरे नाम ईश्वरी नंदन साई राम
+कृष्ण क्रिस्तु तेरे नाम करुणा सागर साई राम
+राम राघव तेरे नाम शिरडी पुरीश्वर साई राम
+कृष्ण केशव तेरे नाम करुणा सागर साई श्याम
 ## Meaning
 
 O Lord Sai, You are adored as Lord Shiva and Allah. You are Sai Ram, the son of mother Eshwaramba. You are none other than Lord Krishna, Jesus Christ, Lord Rama and Lord Sai of Shirdi. You are also known by Keshava and Shyama (names of Lord Krishna) and You are an ocean of compassion.

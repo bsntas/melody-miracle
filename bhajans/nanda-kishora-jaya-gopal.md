@@ -30,6 +30,12 @@ Navaneetha Chora Shyama Gopal
 Meera Ke Nath Prabhu Giridhara Gopal
 Raasa Vilola Radhey Gopal
 
+## Lyrics (Devanagari)
+
+नंद किशोर जय गोपाल
+नवनीत चोर श्याम गोपाल
+मीरा के नाथ प्रभु गिरिधर गोपाल
+रास विलोल राधे गोपाल
 ## Meaning
 
 Victory be to the beloved son of Nanda, the dark-hued Lord Krishna, the one who stole butter (analogy for a devotee's heart) and the one who lifted the Govardhana hill. He is the Lord of Meera and Radha and the one who performed the Raasa Leela dance with the Gopikas.

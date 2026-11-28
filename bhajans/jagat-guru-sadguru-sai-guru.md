@@ -26,6 +26,12 @@ Sarva Janashraya Mama Guru Deva [ Jagat Guru ... ]
 Sanathana Sarathey Sayeesha Deva
 Pranamamyaham Koti Pranamamyaham (2)
 
+## Lyrics (Devanagari)
+
+जगत गुरु सद्गुरु साई गुरु देव
+सर्व जनाश्रय मम गुरु देव [ जगत गुरु ... ]
+सनातन सारथी साईश देव
+प्रणमाम्यहम कोटि प्रणमाम्यहम (2)
 ## Meaning
 
 Our Sacred and Universal Preceptor Sai is adored by everyone. Countless prostrations to Lord Sayeesha the Eternal charioteer.

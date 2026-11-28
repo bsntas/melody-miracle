@@ -26,6 +26,12 @@ Sai Gopala Radhey Nandalala [ Bhajorey ... ]
 Akhileshwara Ko Abhinandana Hai
 Sai Nath Morey Tan Man Dhan Hai
 
+## Lyrics (Devanagari)
+
+भजो रे मनुवा साई गोपाल
+साई गोपाल राधे नंदलाल [ भजो रे ... ]
+अखिलेश्वर को अभिनन्दन है
+साई नाथ मोरे तन मन धन है
 ## Meaning
 
 O mind, adore Lord Gopala (Krishna) who is dearest to Radha and the son of Nanda. O Lord Krishna, You are none other than Lord Sai, the Supreme Lord of the Universe. Salutation unto You. My body, mind and wealth is entirely Yours.

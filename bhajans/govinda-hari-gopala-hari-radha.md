@@ -31,6 +31,13 @@ Nithyananda Govinda Nigamoddhara Govinda
 
 Govinda Jaya Govinda (4)
 
+## Lyrics (Devanagari)
+
+गोविंद हरि गोपाल हरि राधा रमन हरि गोविंद (3)
+नंद मुकुंद गोविंद नवनीत चोर गोविंद
+नित्यानंद गोविंद निगमोद्धार गोविंद
+
+गोविंद जय गोविंद (4)
 ## Meaning
 
 Praise be to Lord Krishna, the protector of the cows and the beloved of Radha. He is the son of Nanda and the stealer of butter (devotees' hearts). He is the very embodiment of infinite bliss who liberated the Vedas. Victory to Lord Govinda.

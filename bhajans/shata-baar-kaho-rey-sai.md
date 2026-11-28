@@ -29,6 +29,13 @@ Hey Shirdi Ke Bhagawan Hey Prashanthi Nilaya Ram
 Shata Koti Namana Sai Ram
 Sai Ram Sai Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+शत बार कहो रे साई राम साई राम साई राम साई राम
+हे मंगल नयन राम हे गोपी जीवन श्याम
+हे शिरडी के भगवान हे प्रशांति निलय राम
+शत कोटि नमन साई राम
+साई राम साई राम साई राम
 ## Meaning
 
 Our innumerable salutations to Lord Sai Ram, the one whose look is the most auspicious and the one who is the very life of the Gopikas. He is the Lord of Shirdi and the one who resides at Prashanthi Nilayam in Puttaparthi. Let us chant His name million times.

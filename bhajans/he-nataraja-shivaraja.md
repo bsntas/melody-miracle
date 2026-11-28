@@ -18,6 +18,14 @@ Ananda Tandava Shivaraja
 Shakthi Mahesha Nataraja (Shiva)
 Sai Manohara Shivaraja ( Sai )
 
+## Lyrics (Devanagari)
+
+हे नटराज शिवराज
+नट शिव सुंदर नटराज
+अम्बुज लोचन नटराज
+आनंद तांडव शिवराज
+शक्ति महेश नटराज (शिव)
+साई मनोहर शिवराज ( साई )
 ## Meaning
 
 Lord Shiva, the divine dancer with lotus-shaped eyes who blissfully dances the cosmic dance is Lord of Shakthi (Parvathi) and the captivating Lord Sai.

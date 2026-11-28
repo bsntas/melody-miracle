@@ -29,6 +29,12 @@ Murali Manohara Shyama Gopala [ Karuna Sagara ... ]
 Giridhara Naagara Sai Gopala
 Meera Ke Prabhu Shyama Gopala
 
+## Lyrics (Devanagari)
+
+करुणा सागर हे नंदलाल
+मुरली मनोहर श्याम गोपाल [ करुणा सागर ... ]
+गिरिधर नागर साई गोपाल
+मीरा के प्रभु श्याम गोपाल
 ## Meaning
 
 Glory to the son of Nanda, Lord Krishna (Gopala), who is an ocean of mercy, plays lilting tunes with the Flute, dark-complexioned, the one who lifted the Govardhana mountain and the Lord of Meera.

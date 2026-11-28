@@ -29,6 +29,12 @@ Prem Se Bolo Jo Bhi Naam Bolo [ Allah Sai ... ]
 Zohrashtra Mahavir Buddha Naam Bolo
 Sathya Dharma Shanthi Prema Roopa Sai Bolo
 
+## Lyrics (Devanagari)
+
+अल्लाह साई बोलो मौला साई बोलो
+प्रेम से बोलो जो भी नाम बोलो [ अल्लाह साई ... ]
+ज़ोहराष्ट्र महावीर बुद्ध नाम बोलो
+सत्य धर्म शांति प्रेम रूप साई बोलो
 ## Meaning
 
 Chant the name of Lord Sai who is verily Allah. Chant with love the name of any God. Chant the name of Lord Zohrashtra, Mahavira and Buddha. Chant the name of Lord Sathya Sai who is the embodiment of Truth, Righteousness, Peace and Love.

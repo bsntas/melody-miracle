@@ -31,6 +31,14 @@ Varada Abhayakara Ananda Dayaka
 Shiva Shakthi Nandana Om
 Ganapathi Hari Om Guna Nidhey Hari Om [ Hari Om ... ]
 
+## Lyrics (Devanagari)
+
+श्री गणपति हरि ॐ
+गणपति हरि ॐ गुण निधे हरि ॐ
+हरि ॐ गणपति हरि ॐ
+वरद अभयकार आनंद दायक
+शिव शक्ति नंदन ॐ
+गणपति हरि ॐ गुण निधे हरि ॐ [ हरि ॐ ... ]
 ## Meaning
 
 Salutations to Lord Ganapath (Ganesha), the virtuous one, the one who destroys fears and bestows happiness, the son of Lord Shiva and Goddess Shakthi (Parvathi).

@@ -29,6 +29,12 @@ Sri Guru Charanam Sadguru Charanam [ Bandho Sri ... ]
 Sri Sai Charanam Sadguru Charanam
 Sab Dukha Haranam Sadguru Charanam
 
+## Lyrics (Devanagari)
+
+बन्दों श्री गुरु सद्गुरु चरणम
+श्री गुरु चरणम सद्गुरु चरणम [ बन्धो श्री ... ]
+श्री साई चरणम सद्गुरु चरणम
+सब दुख हरणम् सद्गुरु चरणम
 ## Meaning
 
 Let us bow down at the Lotus Feet of Lord Sai, our Divine Preceptor who removes all sorrows and afflictions and takes us across the ocean of worldly existence.

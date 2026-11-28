@@ -29,6 +29,13 @@ Muralidhara Hari Nanda Mukunda [ Gopala ... ]
 Radha Madhava Shyama (Sai) Gopala
 Darshan Dey Dey Madana Gopala
 
+## Lyrics (Devanagari)
+
+गोपाल दर्शन दे नंदलाल
+मधुसूदन नील बाल गोविंद
+मुरलीधर हरि नंद मुकुंद [ गोपाल ... ]
+राधा माधव श्याम (साई) गोपाल
+दर्शन दे दे मदन गोपाल
 ## Meaning
 
 O Lord Gopala, the son of Nanda, grant us Your Darshan. You are the blue-hued boy who destroyed the demon Madhu. You are the one who plays divine music with the flute. You are verily Lord Hari (Vishnu) and the one who grants us liberation. You are the dark-hued Gopala who is adored by Radha. Please give us Your Darshan, O extraordinarily handsome Gopala.

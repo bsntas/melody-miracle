@@ -32,6 +32,14 @@ Jaya Sayeesha Namo
 Karuna Sagara Hey Paramesha
 Jaya Sayeesha Namo
 
+## Lyrics (Devanagari)
+
+जय पार्थीश जय परमेष
+जय साईश नमो
+अभय प्रदाता प्रेम प्रदाता
+जय साईश नमो
+करुणा सागर हे परमेष
+जय साईश नमो
 ## Meaning
 
 Victory to the Lord of Parthi, Lord Sathya Sai, the Supreme Lord. Salutations to the one who gives protection and Divine Love. Salutations to the ocean of compassion, Lord Sai

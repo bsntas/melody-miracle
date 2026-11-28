@@ -30,6 +30,13 @@ Manava Seva Madhava Seva Sab Ko Seva Karo
 Bhajan Bina Sukh Shanthi Nahin Sai Bhajan Karo
 Prem Se Sab Ko Seva Karo Sai Bhajan Karo
 
+## Lyrics (Devanagari)
+
+सब का मालिक एक है साई तुम हो भगवान
+सर्व धर्म प्रिय राम पर्ती पुरीश्वर राम
+मनव सेवा माधव सेवा सब को सेवा करो
+भजन बिना सुख शांति नहीं साई भजन करो
+प्रेम से सब को सेवा करो साई भजन करो
 ## Meaning
 
 O Lord Sai, You are the Lord of all. You foster all religions, O Lord of Puttaparthi. Service to mankind is service to God, so serve everyone. There is no happiness or peace without singing the glory of God. Serve all with love and sing the glory of Lord Sai.

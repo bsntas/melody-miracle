@@ -28,6 +28,13 @@ Tum Ho Baba Antaryami
 Tum Ho Sab Ke Jeevan Swami
 Prem Baras Deejo Sai Ghana Shyam [ Karuna Sindho ... ]
 
+## Lyrics (Devanagari)
+
+हे दीन दयालु घन साई घन श्याम
+करुणा सिंधु करो कल्याण
+तुम हो बाबा अंतर्यामी
+तुम हो सब के जीवन स्वामी
+प्रेम बरस दीजो साई घन श्याम [ करुणा सिन्धो ... ]
 ## Meaning
 
 Shower Your love on us, O the dark-complexioned Lord of the forlorn. O Sai, You are the indweller, the ocean of compassion and the lifeline of everyone.

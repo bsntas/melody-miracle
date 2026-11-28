@@ -28,6 +28,12 @@ Sai Harey Shiva Sai Harey Sathya Sai Harey Shiva Sai Harey [ Mangala ... ]
 Shantha Brahmamaya Parama Dayaghana
 Sai Harey Shiva Sai Harey Sathya Sai Harey Shiva Sai Harey
 
+## Lyrics (Devanagari)
+
+मंगल नाम भजो मन पतित पावन
+साई हरे शिव साई हरे सत्य साई हरे शिव साई हरे [ मंगल ... ]
+शांत ब्रह्ममय परम दयाघन
+साई हरे शिव साई हरे सत्य साई हरे शिव साई हरे
 ## Meaning
 
 O Mind, chant the auspicious, purifying, and uplifting name of Lord Sathya Sai Baba. Chant the name of the most merciful one, the embodiment of Supreme Peace.

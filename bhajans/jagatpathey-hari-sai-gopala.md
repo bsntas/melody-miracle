@@ -31,6 +31,14 @@ Madhura Madhura Hey Gaana Vilola
 Jagadodhara Sai Nandalala
 Sai Nandalala Jai Jai Gopala (3)
 
+## Lyrics (Devanagari)
+
+जगत्पते हरि साई गोपाल
+जगदोद्धार साई नंदलाल
+मथुराधिपते कृष्ण गोपाल
+मधुर मधुर हे गान विलोल
+जगदोद्धार साई नंदलाल
+साई नंदलाल जय जय गोपाल (3)
 ## Meaning
 
 Glory to Lord Gopala (Krishna), the Lord and sustainer of the Universe. Victory to Lord Krishna, the King of Mathura, the patron of sweet music and the son of Nanda. Victory to Lord Sai who is verily Lord Krishna.

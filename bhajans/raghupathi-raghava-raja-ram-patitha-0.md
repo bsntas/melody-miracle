@@ -30,6 +30,13 @@ Eshwara Allah Terey Naam Sab Ko Sanmati Dey Bhagawan
 (Hey Bhagawan Hey Bhagawan Sab Ko Sanmati Dey Bhagawan)
 (Sri Ram Jaya Ram Jaya Jaya Ram Sita Ram Jaya Sita Ram)
 
+## Lyrics (Devanagari)
+
+रघुपति राघव राज राम पतित पावन सीता राम
+सीता राम जय सीता राम भज प्यारे तू सीता राम
+ईश्वर अल्लाह तेरे नाम सब को सन्मति दे भगवान
+(हे भगवान हे भगवान सब को सन्मति दे भगवान)
+(श्री राम जय राम जय जय राम सीता राम जय सीता राम)
 ## Meaning
 
 Victory to You, Lord Rama, king of the Raghu dynasty, and the Lord of Sita, the protector of the poor and helpless. Sing praises to our beloved Lord Sita Ram, known also as Ishwara and Allah. O Lord, please endow us with intelligence.

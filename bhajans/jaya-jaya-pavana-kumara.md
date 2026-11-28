@@ -31,6 +31,15 @@ Jai Jai Jai Jai Pavana Kumara
 Jai Jai Jai Jai Hanumantha Veera
 Sankata Mochana Vayu Kumara
 
+## Lyrics (Devanagari)
+
+जय जय पावन कुमार
+जय जय हनुमंत वीर
+संकट मोचन वायु कुमार
+
+जय जय जय जय पावन कुमार
+जय जय जय जय हनुमंत वीर
+संकट मोचन वायु कुमार
 ## Meaning
 
 Victory to the valorous Lord Hanuman, the son of Wind God. Victory to the one who liberates us from wordly afflictions.

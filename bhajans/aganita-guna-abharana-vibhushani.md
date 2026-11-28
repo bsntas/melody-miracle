@@ -28,6 +28,12 @@ Adi Parashakthi Devi Namo
 Sakala Charachara Srishti Samrakshini
 Jagadeeshwari Jaganmata Namo
 
+## Lyrics (Devanagari)
+
+अगनित गुण अभरन विभूषणी
+आदि पराशक्ति देवी नमो
+सकल चराचर सृष्टि संरक्षिणी
+जगदीश्वरी जगन्माता नमो
 ## Meaning
 
 O Supreme Goddess Shakthi (Parvathi), salutations to Thee, who has immeasurable good qualities as Your ornaments and who protects and sustains both animate and inanimate things of this creation. O Goddess of the universe, salutations to Thee.

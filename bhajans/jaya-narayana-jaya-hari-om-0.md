@@ -30,6 +30,13 @@ Brahma Shivaarchita Jaya Hari Om
 Paapa Vinashaka Jaya Hari Om
 Jaya Hari Om (Om) Jaya Hari Om
 
+## Lyrics (Devanagari)
+
+जय नारायण जय हरि ॐ
+साई नारायण जय हरि ॐ [ जय नारायण ... ]
+ब्रह्म शिवार्चित जय हरि ॐ
+पाप विनाशक जय हरि ॐ
+जय हरि ॐ (ॐ) जय हरि ॐ
 ## Meaning
 
 Victory to Lord Narayana (Hari) who is worshipped by even the Lord of creation Brahma and the Lord of dissolution Shiva. Chant the holy names of Lord Narayana and Lord Sai that destroys sins.

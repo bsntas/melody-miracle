@@ -32,6 +32,14 @@ Damaru Boley Hara Hara Hara Om
 Veena Boley Sai Ram Sai Ram
 Nachey Bhola Nath (4)
 
+## Lyrics (Devanagari)
+
+धिमिता धिमिता धिम् धिमिता धिमिता धिम् नाचे भोला नाथ
+नाचे भोला नाथ (4)
+मृदंग बोले शिव शिव शिव ॐ
+डमरू बोले हर हर हर ॐ
+वीणा बोले साई राम साई राम
+नाचे भोला नाथ (4)
 ## Meaning
 
 Lord Shiva dances in ecstacy with the tune, "Dhimita Dhimita Dhim". The Mrudanga (musical instrumental) chants the auspicious name of, "Shiva Shiva Shiva". Along with it, the drum vibrates with the sound, "Hara Hara Hara Om" and the Veena (musical instrument) chants "Sai Ram".

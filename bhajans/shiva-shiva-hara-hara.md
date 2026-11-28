@@ -30,6 +30,13 @@ Shiva Shiva Shiva Shiva Shivaya Namah Om
 Hara Hara Hara Hara Haraya Namah Om
 Om Namah Shivaya Shivaya Namah Om
 
+## Lyrics (Devanagari)
+
+शिव शिव हर हर
+शिव शिव शंकर साम्ब सदाशिव [ शिव शिव ... ]
+शिव शिव शिव शिव शिवाय नमः ॐ
+हर हर हर हर हराय नमः ॐ
+ॐ नमः शिवाय शिवाय नमः ॐ
 ## Meaning
 
 Chant the name of Lord Shiva who is also known as Lord Shankara and Samba Sadashiva.

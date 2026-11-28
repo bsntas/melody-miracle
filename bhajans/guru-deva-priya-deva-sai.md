@@ -32,6 +32,14 @@ Gokula Nandana Sai Gopala
 Raghukula Bhooshana Sai Rama
 Hey Madanaantaka Daya Karo (2)
 
+## Lyrics (Devanagari)
+
+गुरु देव प्रिय देव साई देव दयामय
+विभूति सुंदर शशांक शेखर
+साई शंकर दया करो (2) [ गुरु देव ... ]
+गोकुल नंदन साई गोपाल
+रघुकुल भूषण साई राम
+हे मदनांतक दया करो (2)
 ## Meaning
 
 Lord Sai is the merciful and enchanting Guru who is verily Lord Shiva, adorned with Vibhuti and crescent moon on the head. O Sai, You are Shankara, who is merciful, You are Gopala who delights people of Gokula, You are Rama the jewel of Raghu dynasty.

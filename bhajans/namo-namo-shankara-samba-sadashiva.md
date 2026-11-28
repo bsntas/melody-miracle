@@ -28,6 +28,14 @@ Parvathi Priyakara Sri Vishweshwara
 Kailasa Vasa Kanaka Sabesha
 Namo Namo Shankara Samba Sadashiva
 
+## Lyrics (Devanagari)
+
+नमो नमो शंकर साम्ब सदाशिव
+साम्ब सदाशिव शंकर सदाशिव [ नमो नमो ]
+गंगा जटाधर गौरी मनोहर
+पार्वती प्रियकर श्री विश्वेश्वर
+कैलास वास कनक सबेश
+नमो नमो शंकर साम्ब सदाशिव
 ## Meaning
 
 Chant the name of Lord Shiva who supports sacred river Ganges in His matted hair, the Lord of the Universe and the Consort of Goddess Parvathi, residing in Kailash. Salutations to Lord Shiva.

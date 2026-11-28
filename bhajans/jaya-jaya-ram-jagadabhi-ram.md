@@ -32,6 +32,15 @@ Dayamaya Krupamaya
 Alakha Niranjana Asura Nikhandana
 Deena Bandhu Sai Ram (Hey) [ Jai Jai Ram ... ]
 
+## Lyrics (Devanagari)
+
+जय जय राम जगदाभी राम
+दीन बंधू साई राम (हे)
+जय जय राम जय राम साई राम
+दानव भंजन दयामय
+दयामय कृपामय
+अलख निरंजन असुर निखंडन
+दीन बंधू साई राम (हे) [ जय जय राम ... ]
 ## Meaning
 
 Sing the glory of Lord Rama, the friend of the afflicted and the Lord of the World. Victory to Lord Rama who rooted out demonic forces from the face of the Earth, who is blemishless and extremely compassionate.

@@ -26,6 +26,12 @@ Sundara Krishna Mana Mohana Krishna
 Dheera Krishna Damodara Krishna
 Krishna Krishna Krupa Karo Krishna
 
+## Lyrics (Devanagari)
+
+हरे कृष्ण यदुवर कृष्ण
+सुंदर कृष्ण मन मोहन कृष्ण
+धीर कृष्ण दामोदर कृष्ण
+कृष्ण कृष्ण कृपा करो कृष्ण
 ## Meaning
 
 Oh Mind! Worship and chant the name of the Lord Hari, Sai Ram, Mukunda, Madhava, Govinda and Gopala.

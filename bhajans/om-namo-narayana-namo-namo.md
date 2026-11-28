@@ -28,6 +28,12 @@ Namo Namo Narayana Namo Lakshmi Narayana
 Namo Lakshmi Narayana Namo Sathya Narayana
 Namo Sathya Narayana Namo Sai Narayana
 
+## Lyrics (Devanagari)
+
+ॐ नमो नारायण नमो नमो नारायण
+नमो नमो नारायण नमो लक्ष्मी नारायण
+नमो लक्ष्मी नारायण नमो सत्य नारायण
+नमो सत्य नारायण नमो साई नारायण
 ## Meaning
 
 That supreme is offered prayers as Lakshmi Narayana (Lord of Lakshmi) as well as Sathya Narayana (The Absolute Reality).

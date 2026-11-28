@@ -30,6 +30,14 @@ Bhava Hara Shiva Nataraja Shekhara
 Shaileshwara Mahadeva Shankara
 Bhaja Mana Shiva Shambho
 
+## Lyrics (Devanagari)
+
+शम्भो शिव शम्भो हर शम्भो नमः ॐ
+अरुणाचल विहार करुणा धर नमः ॐ
+शम्भो नटन शम्भो त्रिपुर शम्भो नमः ॐ
+भाव हर शिव नटराज शेखर
+शैलेश्वर महादेव शंकर
+भज मन शिव शम्भो
 ## Meaning
 
 Chant the name of Lord Shiva, who is also known as Shambho, Shekhara, and Hara. Dancing in the Arunachala hill, Shiva is the Lord of the mountains and all three worlds, and He bestows compassion upon all. O Mind, chant the name of Shiva, the Lord of all Lords.

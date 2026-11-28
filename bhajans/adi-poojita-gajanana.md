@@ -30,6 +30,13 @@ Ambika Tanaya Gajanana
 Amba Bhavani Shiva Shambho Kumara
 Jaya Jaya Jaya Hey Gajanana
 
+## Lyrics (Devanagari)
+
+आदि पूजित गजानन
+मंगल करि महा गणाधिप [ आदि पूजित ... ]
+अम्बिका तनय गजानन
+अम्बा भवानी शिव शम्भो कुमार
+जय जय जय हे गजानन
 ## Meaning
 
 O the elephant-faced Lord Ganesha, You are worshipped as the foremost deity. You are the bestower of auspiciousness and the leader of the Ganaas (group of demigods). Victory to Thee, the son of Lord Shiva and Mother Parvathi (also known as Bhavani and Ambika).

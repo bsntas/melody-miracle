@@ -29,6 +29,13 @@ Himagiri Nandini Bhava Bhaya Bhanjani
 Jaya Jagat Janani Devi Bhavani
 Parthi Pureeshwari Sai Janani
 
+## Lyrics (Devanagari)
+
+अभय प्रदायिनी आनंद रूपिणी
+साई माता सत्य साई माता
+हिमगिरि नंदिनी भाव भय भंजनी
+जय जगत जननी देवी भवानी
+पर्ती पुरीश्वरी साई जननी
 ## Meaning
 
 Mother Sai is the embodiment of Truth, the one who bestows protection from fear and bliss personified. She is verily Mother Parvathi, the daughter of Daksha (Ice Mountain) and destroyer of worldly miseries. Victory to this Universal Mother Bhavani, the Goddess of Parthi.

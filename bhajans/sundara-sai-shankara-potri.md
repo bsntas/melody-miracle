@@ -18,6 +18,14 @@ Unmai Porule Shiva Shiva Potri
 Adi Andam Illa Ishane Potri
 Ambalattadum Iraivane Potri
 
+## Lyrics (Tamil)
+
+சுந்தர சாய் சங்கர போற்றி
+நன்கு வேதத்தின் நாதனே போற்றி [ சுந்தர சாய் ... ]
+உமா மகேச ஹர ஹர போற்றி
+உண்மை பொருளே சிவ சிவ போற்றி
+ஆதி அண்டம் இல்ல இஷான் போற்றி
+அம்பலத்தாடும் இறைவனே போற்றி
 ## Meaning
 
 Glory be unto Lord Shankara (Shiva), the Lord of the four Vedas, the Lord of Uma, the only existing reality, without a beginning or end. Lord Sai embodies Shiva who dances in the temple of our hearts.

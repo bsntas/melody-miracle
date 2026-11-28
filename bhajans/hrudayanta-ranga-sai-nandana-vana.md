@@ -25,6 +25,10 @@ S G2 M2 D2 N2 SS N2 D2 N2 D2 M2 G2 R1 SIn the Key of C:C E F# A B C C B A B A F#
 Hrudayanta Ranga Sai Nandana Vana Vihari
 Jaya Yadu Nandana Jaya Ghana Shyam (2)
 
+## Lyrics (Devanagari)
+
+हृदयंत रंग साई नंदन वन विहारी
+जय यदु नंदन जय घन श्याम (2)
 ## Meaning
 
 Victory to Lord Sai, the indweller of the heart, who is verily Lord Krishna, the deep blue complexioned son of Yadu lineage, the one who dwells in the Nandana Forest.

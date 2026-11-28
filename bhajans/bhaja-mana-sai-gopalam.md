@@ -28,6 +28,14 @@ Bhaja Bhaja Brindavana Sancharam [ Bhaja Mana Sai ... ]
 Bhaja Mana Gaana Kala Priya Devam
 Bhaja Bhaja Partheeshwara Sayeesham
 
+## Lyrics (Devanagari)
+
+भज मन साई गोपालं
+भज भज गोपरिपलाम वरं [ भज मन साई ... ]
+भज मन गोपी मानस चन्द्रम
+भज भज बृन्दावन संचरं [ भज मन साई ... ]
+भज मन गान कल प्रिय देवम
+भज भज पर्तीश्वर साईशम्
 ## Meaning
 
 O mind, chant the name of Lord Gopala (Krishna) who fosters the cowherd, who grants boons and who delights the mind of the Gopis. Chant the name of the one who moves about in Brindavan and who loves art and music. He is none other than the Lord of Parthi, Lord Sai.

@@ -29,6 +29,12 @@ Jaya Ma Jaya Ma Jaya Ma Janani
 Prema Vilasini Ma Prana Nivasini Ma
 Jaya Ma Jaya Ma Jaya Ma Janani (2)
 
+## Lyrics (Devanagari)
+
+भाव विनोदिनी माँ साई जय जय माँ जननी
+जय माँ जय माँ जय माँ जननी
+प्रेम विलासिनी माँ प्राण निवासिनी माँ
+जय माँ जय माँ जय माँ जननी (2)
 ## Meaning
 
 Victory to our Divine Mother who rejoices in the devoted, heartfelt emotion of Her devotees. Glory to the Goddess who is the very basis of existence, the Cosmic Feminine Energy whose love is unconditional and ever-childlike.

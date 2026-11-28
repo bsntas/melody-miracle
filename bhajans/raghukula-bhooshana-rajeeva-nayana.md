@@ -31,6 +31,14 @@ Nirupama Sundara Sugunabhi Rama
 Prashanthi Nilaya Pavana Naama
 Jaya Jaya Rama Prabhu Sai Rama
 
+## Lyrics (Devanagari)
+
+रघुकुल भूषण राजीव नयन
+ईश्वराम्बा नंदन सत्य साई राम
+जानकी वल्लभ लावण्य राम
+निरुपम सुंदर सुगुणभि राम
+प्रशांति निलय पावन नाम
+जय जय राम प्रभु साई राम
 ## Meaning
 
 Glory to the jewel of the Raghu dynasty, the lotus-eyed Lord Rama. He is none other than the darling son of Mother Eshwaramba, Lord Sathya Sai. The beloved of Janaki (Sita), the exquisitely handsome Lord Rama, is beautifully-complexioned and the most virtuous. Victory to Lord Rama, who is verily our Lord Sai Rama, of the Holy abode, Prashanthi Nilayam.

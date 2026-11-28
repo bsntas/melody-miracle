@@ -30,6 +30,13 @@ Gowri Ramana Sadashiva
 Hara Hara Gangey Mahadeva (2)
 Hara Hara Gangey Mahadeva (3)
 
+## Lyrics (Devanagari)
+
+नाद ब्रह्म साईश्वर
+हर हर शिव शिव शंकर
+गौरी रमन सदाशिव
+हर हर गंगे महादेव (2)
+हर हर गंगे महादेव (3)
 ## Meaning
 
 Glory to Lord Sai, the Lord of divine Music, the very embodiment of Lord Shiva, the one reveling in the cosmic dance, the Lord of Goddess Parvathi, the Eternal Lord holding the Holy river Ganga in His hair locks! Glory to the great Lord Sai Shiva.

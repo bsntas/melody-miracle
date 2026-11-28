@@ -30,6 +30,13 @@ Parthi Pureesham Suswagatham [ Swagatham Swagatham ... ]
 Sathya Swaroopam Sadguru Natham
 Dharma Swaroopam Suswagatham
 
+## Lyrics (Devanagari)
+
+स्वागतम स्वागतम श्री सत्य साई सुस्वागतम
+प्रशांति निलयम परमात्मा रूपम
+पर्ती पुरीशम् सुस्वागतम [ स्वागतम स्वागतम ... ]
+सत्य स्वरूपं सद्गुरु नाथम
+धर्म स्वरूपं सुस्वागतम
 ## Meaning
 
 Welcome, O Lord Sathya Sai, Lord of Prashanthi Nilayam, You are the very embodiment of the Supreme Consciousness. Welcome, O Divine Preceptor, You are the personification of Truth and Righteousness. Glory to Thee, O Lord.

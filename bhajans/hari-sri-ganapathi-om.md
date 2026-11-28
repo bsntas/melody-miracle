@@ -32,6 +32,14 @@ Veera Ganapathi Om
 Harey Ganapathi Om
 Veera Ganapathi Om Om Om
 
+## Lyrics (Devanagari)
+
+हरि श्री गणपति ॐ
+हरे गणपति ॐ
+विश्वधर विघ्न विनाशक
+वीर गणपति ॐ
+हरे गणपति ॐ
+वीर गणपति ॐ ॐ ॐ
 ## Meaning
 
 Glory to the Lord of Ganaas (Lord Shiva's army), Lord Ganesha, the valiant one who is the very basis of the universe and who is the remover of obstacles.

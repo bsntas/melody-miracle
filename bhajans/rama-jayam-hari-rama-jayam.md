@@ -31,6 +31,14 @@ Prema Niguna Gana Seva Niranthram
 Rama Dayapara Parama Pavitram
 Raghukula Dasharatha Suthamutha Mitram
 
+## Lyrics (Devanagari)
+
+राम जायँ रघु राम जायँ
+राघव ध्यानमे प्रेममयं [ राम जायँ ... ]
+राम सीता पति राघव मंत्रम
+प्रेम निगुण गण सेवा निरन्तरं
+राम डायपर परम पवित्रम
+रघुकुल दशरथ झूठमूठ मित्रं
 ## Meaning
 
 Glory to Lord Rama of Raghu lineage. The entire world meditates on Rama, the dear son of Dasharatha of the Solar Dynasty. Chant the name of Raghava, the Lord of Sita, and immerse ourselves ever in extolling His Divine qualities and in His service. Glory be to Rama who shows immense compassion towards the pure and the good ones.

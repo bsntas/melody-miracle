@@ -28,6 +28,13 @@ Durga Saraswathi Lakshmi Narayani
 Brahma Sanathani Palaya Maam
 Parthi Nivasini Rakshaya Maam
 
+## Lyrics (Devanagari)
+
+जय जय आनंद अमृत वर्षिणी
+राज राजेश्वरी रक्षय माम्
+दुर्गा सरस्वती लक्ष्मी नारायणी
+ब्रह्म सनातनी पालय माम्
+पर्ती निवासिनी रक्षय माम्
 ## Meaning
 
 Sing the Glory of the Divine Mother who sheds Love in the form of a downpour. Protect me the Queen of Goddesses. You are the incarnation of the three energy principles, the Eternal and is verily Mother Sai who dwells in Parthi.

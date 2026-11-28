@@ -28,6 +28,13 @@ Lalita Manohara Laya Pada Mrudukara
 Hey Sai Shankara Pranamamyaham
 Shiva Sai Shankara Pranamamyaham
 
+## Lyrics (Devanagari)
+
+िन्दुवदनाधार इन्द्रदृ प्रियकर
+चंद्रकलाधर हे शिव शंकर
+ललिता मनोहर लय पद मृदुकर
+हे साई शंकर प्रणमाम्यहम
+शिव साई शंकर प्रणमाम्यहम
 ## Meaning
 
 Shankara has the face that of the Moon, dear to Lord Indra, bears the crescent Moon on His Head. My prostrations are to that Sai Shankara whose feet are soft and has a charming disposition.

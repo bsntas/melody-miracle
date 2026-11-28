@@ -27,6 +27,12 @@ Parthi Puri Ke Sai Prabhu Ka [ Sumiran Kar ]
 Kamal Nayana Prabhu Sundara Shyama
 Karley Sumiran Sai Rama
 
+## Lyrics (Devanagari)
+
+सुमिरन कर मन नाम प्रभु का
+पर्ती पूरी के साई प्रभु का [ सुमिरन कर ]
+कमल नयन प्रभु सुंदर श्याम
+करले सुमिरन साई राम
 ## Meaning
 
 Oh Mind meditate upon the form of Lord Sai of Parthi, He is none other than the Lotus eyed Lord Krishna. Meditate upon the form of Lord Sai Rama.

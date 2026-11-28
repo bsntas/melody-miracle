@@ -27,6 +27,11 @@ Om Sri Ram Jai Ram Jai Jai Ram (4)
 Sita Ram Sita Ram Sita Ram
 Radhey Shyam Radhey Shyam Radhey Shyam
 
+## Lyrics (Devanagari)
+
+ॐ श्री राम जय राम जय जय राम (4)
+सीता राम सीता राम सीता राम
+राधे श्याम राधे श्याम राधे श्याम
 ## Meaning
 
 Victory to Lord Rama, the Lord of Sita and Shyam, the beloved of Radha. Chant the name of the Lord Sri Rama, Sita Ram and Radhey Shyam.

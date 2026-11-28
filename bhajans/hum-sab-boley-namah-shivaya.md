@@ -31,6 +31,14 @@ Tum Hi Badey Dayalu Ho Shankar Tum Hi Badey Krupalu
 Sathya Sai Hai Naam Tumhara Jag Ke Tum Rakhwaley Ho [ Hara Hara ... ]
 Namah Shivaya Namah Shivaya (8)
 
+## Lyrics (Devanagari)
+
+हम सब बोले नमः शिवाय हर हर हर हर महादेव, हर हर हर हर महादेव
+तेरे ध्यान मे खोएं हम सब निस दिन तेरा भजन करूँ
+हर हर हर हर महादेव, हर हर हर हर महादेव
+तुम ही बड़े दयालु हो शंकर तुम ही बड़े कृपालु
+सत्य साई है नाम तुम्हारा जग के तुम रखवाली हो [ हर हर ... ]
+नमः शिवाय नमः शिवाय (8)
 ## Meaning
 
 Let us all chant the Holy mantra "Om Namah Shivaya", the name of the Supreme Lord Shiva. O Lord, let us lose ourselves meditating on You and sing Your praises ceaselessly. You are verily Lord Sathya Sai, the embodiment of compassion and the protector of the entire universe.

@@ -29,6 +29,12 @@ Santoshi Mata Darshana Dey [ Mangala Kara ... ]
 Sundara Roopini Suguna Manohari
 Shanthi Pradayini Santoshi Ma (2)
 
+## Lyrics (Devanagari)
+
+मंगल कर हे संतोषी माँ
+संतोषी माता दर्शन दे [ मंगल कर ... ]
+सुंदर रूपिणी सुगुण मनोहारी
+शांति प्रदायिनी संतोषी माँ (2)
 ## Meaning
 
 Glory to Mother Santoshi, the bestower of auspiciousness. O Mother Sai who is verily Mother Santoshi, please give Your vision. O the most beautiful one full of virtues, You bestow peace on the entire Universe.

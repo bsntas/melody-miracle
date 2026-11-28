@@ -29,6 +29,12 @@ Hey Paramesha Paapa Vinasha Sathyam Shivam Sundaram
 Trinethra Dhari Jaya Shiva Om Trishoola Dhari Jaya Shiva Om
 Bhava Bhaya Haari Bhakthoddhari Raksha Karo Shiva Om
 
+## Lyrics (Devanagari)
+
+सत्यम शिवम् सुंदरम सत्यम शिवम् सुंदरम
+हे परमेष पाप विनाश सत्यम शिवम् सुंदरम
+त्रिनेत्र धरी जय शिव ॐ त्रिशूल धरी जय शिव ॐ
+भाव भय हारी भक्तोद्धारि रक्षा करो शिव ॐ
 ## Meaning
 
 Glory to Lord Shiva, the embodiment of Truth, Goodness and Beauty, the Supreme Lord who removes our sins. Victory to the three-eyed one who wields the Trident, the one who destroys the fear of birth and death and uplifts His devotees. Protect us, O Lord.

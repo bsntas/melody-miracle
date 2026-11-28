@@ -30,6 +30,14 @@ Pralayankara Hey Maheshwara
 Partheesha Sai Sundara
 Karunakara Hey Maheshwara
 
+## Lyrics (Devanagari)
+
+शम्भो शिव शिव सुंदर
+कैलास वास शंकर
+परमेश्वर परात्पर
+प्रलयंकर हे महेश्वर
+पार्थीश साई सुंदर
+करुणाकर हे महेश्वर
 ## Meaning
 
 Glory to the beautiful Lord Shiva, who resides on Mount Kailasa. He is the Lord of all the cosmos, the Supreme Being who is worshipped as the destroyer. The Lord of compassion, He is none other than our Lord Sathya Sai of Puttaparthi.

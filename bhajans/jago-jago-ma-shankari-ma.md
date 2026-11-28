@@ -29,6 +29,14 @@ Devi Daya Karo Shiva Ramana
 Janani Triloka Palini
 Jai Jai Bhavani Ma
 
+## Lyrics (Devanagari)
+
+जागो जागो माँ शंकरी माँ
+शंकरी माँ अभयंकरी माँ [ जागो जागो ... ]
+माता माहेश्वरी पार्वती माँ
+देवी दया करो शिव रमन
+जननी त्रिलोक पालिनी
+जय जय भवानी माँ
 ## Meaning
 
 Oh Mother Shankari, wake us up to the reality of the soul, the one who assures total protection. Victory be to you Maheshwari, Bhavani, Janani, the delight of Lord Shiva and sustainer of the three worlds.

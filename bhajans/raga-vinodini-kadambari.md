@@ -30,6 +30,14 @@ Veda Vilasini Shastra Vikasini
 Saraswathi Devi Sai Avatarini
 Mata Kalavathi
 
+## Lyrics (Devanagari)
+
+राग विनोदिनी कादंबरी
+माता माता कलावती
+वीणा वादिनी ब्रह्म सनातनी
+वेद विलासिनी शास्त्र विकासिनि
+सरस्वती देवी साई अवतारिणी
+माता कलावती
 ## Meaning
 
 Salutations to the Mother of all arts, Saraswathi, the consort of Lord Brahma. The goddess Saraswathi who plays the veena (string instrument) is the shining exponent of all vedas and scriptures. She has incarnated as Lord Sathya Sai.

@@ -17,6 +17,13 @@ Vinayaka Vinayaka
 Jaya Vighneshwara Vinayaka
 Jaya Sayeeshwara Vinayaka
 
+## Lyrics (Devanagari)
+
+ओंकारेश्वर विनायक
+जय विघ्नेश्वर विनायक
+विनायक विनायक
+जय विघ्नेश्वर विनायक
+जय साईश्वर विनायक
 ## Meaning
 
 Glory be to the Lord of divine powers, Lord of Om, and remover of obstacles, Lord Ganesha, and Lord Sai.

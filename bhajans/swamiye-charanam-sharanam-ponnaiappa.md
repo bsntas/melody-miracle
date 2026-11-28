@@ -32,6 +32,16 @@ Sabari Girishane Sharanam Ponnaiappa
 Akhilandeshwara Sharanam Ponnaiappa
 Ananda Roopa Sharanam Ponnaiappa
 
+## Lyrics (Tamil)
+
+ஸ்வாமியே சரணம் சரணம் பொன்னையப்ப
+சுவாமி இல்லாதோரு சரணம் இல்லையப்பா
+மோஹினி சுடனே சரணம் பொன்னையப்ப
+மோஹன ரூப சரணம் பொன்னையப்ப
+சத்குரு நாதனே சரணம் பொன்னையப்ப
+சபரி கிருஷனே சரணம் பொன்னையப்ப
+அஃகிலாண்டேஸ்வர சரணம் பொன்னையப்ப
+ஆனந்த ரூப சரணம் பொன்னையப்ப
 ## Meaning
 
 Our only refuge are the holy feet of blissful Lord Ayyappa, the true Guru, resident of Sabari mountain, the Lord of the Universe and the beautiful son of Mohini.

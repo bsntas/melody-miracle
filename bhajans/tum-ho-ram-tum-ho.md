@@ -28,6 +28,12 @@ Bhakthon Ke Pran Bhagawan Sai Ram
 Sita Ram Radhey Shyam
 Ek Prabhu Bhagawan Sai Ram [ Bhakthon Ke ... ]
 
+## Lyrics (Devanagari)
+
+तुम हो राम तुम हो श्याम
+भक्तों के प्राण भगवान साई राम
+सीता राम राधे श्याम
+एक प्रभु भगवान साई राम [ भक्तों के ... ]
 ## Meaning
 
 O Lord Sai, You are the very life of Your devotees, all forms blended in one, though known as Rama, the consort of Sita and Shyama (Krishna, the Lord of Radha).

@@ -30,6 +30,13 @@ Rajeeva Lochani Raja Rajeshwari
 Adi Parashakthi Sri Parameshwari
 Ananda Roopini Hey (Sai) Shiva Shankari
 
+## Lyrics (Devanagari)
+
+मंगल शुभकारी माता माहेश्वरी
+अम्बे भवानी अखिलन्देश्वरि [ मंगल शुभकारी ... ]
+राजीव लोचनि राज राजेश्वरी
+आदि पराशक्ति श्री परमेश्वरी
+आनंद रूपिणी हे (साई) शिव शंकरी
 ## Meaning
 
 I propitiate Mother Maheshwari (Parvathi), who bestows auspiciousness, Mother Bhavani, the mother of the universe, the lotus-eyed Raja Rajeshwari and Shiva Shankari who is the personification of the primordial energy and eternal bliss. Glory to Lord Sai who is verily the Divine Mother.

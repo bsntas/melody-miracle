@@ -30,6 +30,12 @@ Brindavana Sanchara
 Hey Shesha Shayana Hey Garuda Gamana
 Aravinda Nayana Gopalana
 
+## Lyrics (Devanagari)
+
+नंद किशोर नवनीत चोर
+बृन्दावन संचार
+हे शेष शयन हे गरुड गमन
+अरविंद नयन गोपालन
 ## Meaning
 
 Sing the glory of Lord Krishna, beloved son of Nanda and stealer of butter (devotees' hearts). Glory to the one who wandered about in Brindavana, who is verily Lord Vishnu resting on the celestial serpent Adi Shesha and who rides on Garuda. Glory to the lotus-eyed Lord Gopala.

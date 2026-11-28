@@ -31,6 +31,14 @@ Parthi Pureeshwara Namo Namo
 Jagadeeshwaraya Namo Namo
 Prashanthi Eshwara Namo Namo
 
+## Lyrics (Devanagari)
+
+गुरु देवाय नमो नमो
+हे परमेश्वर नमो नमो [ गुरु देवाय ... ]
+ोंकराय नमो नमो
+पर्ती पुरीश्वर नमो नमो
+जगदीश्वराय नमो नमो
+प्रशांति ईश्वर नमो नमो
 ## Meaning
 
 Salutations to the Supreme Noble Teacher, Lord Sai, the Supreme Lord, the Lord whose form is Om, the Lord of Prashanthi Nilayam at Puttaparthi and the Lord of the Universe.

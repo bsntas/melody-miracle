@@ -30,6 +30,13 @@ Kamala Netra Kamalasana
 Kamala Vallabha Kamala Nabha
 Narayana Narayana Narayana Narayana (2)
 
+## Lyrics (Devanagari)
+
+करुणाकर नारायण
+कमल चरण शरणम शरणम [ करुणाकर ... ]
+कमल नेत्र कमलासन
+कमल वल्लभ कमल नाभ
+नारायण नारायण नारायण नारायण (2)
 ## Meaning
 
 I surrender myself at the Lotus Feet of Lord Narayana, the compassionate one. He is lotus-eyed, seated on a Lotus, the consort of Kamala (Goddess Lakshmi) and from whose Navel arises a Lotus of Creation.

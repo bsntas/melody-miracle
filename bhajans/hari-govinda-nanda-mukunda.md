@@ -30,6 +30,15 @@ Sri Hari Narayana
 Parthi Narayana Hari Narayana
 Govinda Narayana Paramananda Narayana
 
+## Lyrics (Devanagari)
+
+हरि गोविंद नंद मुकुंद
+केशव नारायण
+माधव नारायण
+श्रीधर नारायण
+श्री हरि नारायण
+पर्ती नारायण हरि नारायण
+गोविंद नारायण परमानंद नारायण
 ## Meaning
 
 Chant the different names of Lord Narayana, Hari, Govinda, Madhava, Sridhara. Glory to the one who is supreme Bliss, the one who dwells in Parthi as Lord Sai.

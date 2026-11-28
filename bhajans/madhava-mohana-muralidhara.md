@@ -27,6 +27,13 @@ Yadava Sai Narayana
 Nanda Mukunda Narayana
 Navaneetha Chora Narayana [ Nanda Mukunda ]
 
+## Lyrics (Devanagari)
+
+माधव मोहन मुरलीधर
+मुरलीधर मुरलीधर [ माधव मोहन ]
+यादव साई नारायण
+नंद मुकुंद नारायण
+नवनीत चोर नारायण [ नंद मुकुंद ]
 ## Meaning
 
 Oh Lord Narayana you have taken birth in the Yadava clan as the son of Nanda, one who steals the butter (of worldly desires) from the hearts of your devotees, holds the flute and charms everyone around.

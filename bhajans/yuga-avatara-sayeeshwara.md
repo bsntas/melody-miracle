@@ -28,6 +28,13 @@ Sundara Shubha Kara Sridhara
 Madhava Keshava
 Mangala Sai Gopala
 
+## Lyrics (Devanagari)
+
+युग अवतार साईश्वर
+यादव यदु कुल नंदन
+सुंदर शुभ कर श्रीधर
+माधव केशव
+मंगल साई गोपाल
 ## Meaning
 
 You are the incarnation of this Kali age Oh Lord Sai, You bestow auspiciousness, You are verily Krishna, the beautiful and sweet son of Yadu clan and  Lord Vishnu the consort of Goddess Lakshmi.

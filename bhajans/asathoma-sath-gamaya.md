@@ -35,6 +35,20 @@ From Darkness, Lead Me To The Light
 From Death, Lead Me To Immortality
 Aum Peace, Peace, Peace
 
+## Lyrics (Devanagari)
+
+असतोम सत् गमय
+थमसोम ज्योथिर गमय
+मृत्योर्म अमृतं गमय
+ॐ शांति शांति शाँतिहि
+
+
+
+English version
+From The Unreal, Lead Me To The Real
+From Darkness, Lead Me To The Light
+From Death, Lead Me To Immortality
+Aum Peace, Peace, Peace
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/asathoma-sath-gamaya_1.mp3)

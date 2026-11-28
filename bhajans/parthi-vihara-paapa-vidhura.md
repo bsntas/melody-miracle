@@ -32,6 +32,16 @@ Tum Ho Baba Antaryami
 Sab Bhakton Ke Palanhaarey
 Kaliyuga Avatara Sai Narayana
 
+## Lyrics (Devanagari)
+
+पर्ती विहार पाप विधुर
+पावन चरण साई नारायण
+अल्लाह तुम हो येशु तुम हो
+सब का मालिक साई तुम हो
+बुद्ध ज़ोहराष्ट्र नानक तुम हो
+तुम हो बाबा अंतर्यामी
+सब भक्तों के पालनहारे
+कलियुग अवतार साई नारायण
 ## Meaning
 
 O Lord Sai who resides at Parthi, the very surrender to Thy Feet destroys our sins. You are verily Narayana, Allah, Jesus, Buddha, Zoharashtra and Guru Nanak. You are the omnicient Lord who incarnated in this Kali age to protect all devotees.

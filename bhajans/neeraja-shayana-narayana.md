@@ -28,6 +28,14 @@ Padmadala Dhara Narayana
 Hey Shesha Shayana Narayana
 Narayana Sai Narayana
 
+## Lyrics (Devanagari)
+
+नीरज शयन नारायण
+नील वर्ण हरि नारायण
+शंख चक्र हरि नारायण
+पद्मदल धर नारायण
+हे शेष शयन नारायण
+नारायण साई नारायण
 ## Meaning
 
 Offering prayers to Narayana, who reclines on the Lotus, He is Hari and Narayana with enchanting blue hue. He holds the Conch and Sudarshan (wheel of liberation) Disc to protect his devotees. Lotus garlands enhance his glory, resting on the snake Sesha. We bow to Sai, who is Narayana.

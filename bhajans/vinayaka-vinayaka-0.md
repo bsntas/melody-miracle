@@ -32,6 +32,14 @@ Parvathi Nandana Gajanana
 Mooshika Vahana Gajanana
 Modaka Hasta Gajanana
 
+## Lyrics (Devanagari)
+
+विनायक विनायक
+विघ्न विनाशक विनायक
+गौरी नंदन हे शिव नंदन
+पार्वती नंदन गजानन
+मूषिक वाहन गजानन
+मोदक हस्त गजानन
 ## Meaning
 
 Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles, the elephant-faced son of Parvathi and Shiva, the one who rides on the mouse and the one who has Modaka (a type of sweet) in His hand.

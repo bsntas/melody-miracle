@@ -34,6 +34,18 @@ Sai Hai Jeevan Jeevan Jyothi
 O Merey Sai Merey Baba
 Shirdi Vasi Sai Baba
 
+## Lyrics (Devanagari)
+
+शिरडी वासी साई बाबा पर्ती वासी साई बाबा
+ओ मेरे साई मेरे प्राण नाथ
+तेरे दर पेय आये है हम
+दर्शन दे दर्शन दे
+ओ मेरे साई मेरे बाबा
+शिरडी वासी साई बाबा
+सब का मालिक एक है साई
+साई है जीवन जीवन ज्योति
+ओ मेरे साई मेरे बाबा
+शिरडी वासी साई बाबा
 ## Meaning
 
 O Sai Baba, residing in Shirdi and Parthi, You are my Lord, the one who carries the vital force of life. We have come to Your doorstep, O Lord, please give us a glimpse of Your Divine Form. Sai, You are the Lord of all, and You are the light of life and life itself.

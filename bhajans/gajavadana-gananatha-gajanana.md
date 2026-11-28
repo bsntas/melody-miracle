@@ -17,6 +17,13 @@ Gajavadana Hey Gajanana
 Mukthi Pradatha Shakthi Pradatha
 Sharanam Sharanam Gajanana (2)
 
+## Lyrics (Devanagari)
+
+गजवदन गणनाथ गजानन
+हे शिव नंदन पाहि गजानन
+गजवदन हे गजानन
+मुक्ति प्रदाता शक्ति प्रदाता
+शरणम शरणम गजानन (2)
 ## Meaning
 
 I take refuge in Lord Ganesha the elephant-faced son of Lord Shiva who bestows strength and liberation.

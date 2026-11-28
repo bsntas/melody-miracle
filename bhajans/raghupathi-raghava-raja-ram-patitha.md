@@ -27,6 +27,12 @@ Eshwar Allah Tero Naam Sab Ko Sanmati Do Bhagawan [ Raghupathi ... ]
 Nanak Yesu Gautam Ram Sri Ram Jaya Ram Jaya Jaya Ram
 Sri Ram Jaya Ram Jaya Jaya Ram Sri Ram Jaya Ram Sathya Sai Ram
 
+## Lyrics (Devanagari)
+
+रघुपति राघव राज राम पतित पावन सीता राम
+ईश्वर अल्लाह तेरो नाम सब को सन्मति दो भगवान [ रघुपति ... ]
+नानक येसु गौतम राम श्री राम जय राम जय जय राम
+श्री राम जय राम जय जय राम श्री राम जय राम सत्य साई राम
 ## Meaning
 
 Victory to Lord and King Sri Ram of Raghu lineage, the redeemer of the downtrodden, Lord of Mother Sita. Oh Lord! Bless us with wisdom. You are the very same God known by different names as Eshwar, Allah, Nanak, Yesu and Gautam. Victory to the personification of all forms, Sathya Sai Ram.

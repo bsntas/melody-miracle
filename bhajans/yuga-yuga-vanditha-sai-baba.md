@@ -28,6 +28,14 @@ Dwapara Yug Mey Tum Ho Krishna Baba
 Kali Yug Mey Tum Ho Sathya Sai Baba [ Sharanam Sharanam ]
 Sai Ram Sai Ram (3)
 
+## Lyrics (Devanagari)
+
+युग युग वन्दित साई बाबा
+शरणम शरणम शत कोटि शरणम
+त्रेता युग मे तुम हो राम बाबा
+द्वापर युग मे तुम हो कृष्ण बाबा
+काली युग मे तुम हो सत्य साई बाबा [ शरणम शरणम ]
+साई राम साई राम (3)
 ## Meaning
 
 Oh Baba, Millions surrendered at your feet during the past several eons. In the age of TRETA you were Rama, In the age of DWAPARA you were Krishna and in this age of KALI you are Sathya Sai Baba Oh my Sai Ram.

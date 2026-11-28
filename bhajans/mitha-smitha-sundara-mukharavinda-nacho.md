@@ -30,6 +30,12 @@ Nacho Nandalala Nandalala (3)
 Meera Ke Prabhu Lala Nandalala (3)
 Nacho Nandalala Nandalala
 
+## Lyrics (Devanagari)
+
+मीठ स्मित सुंदर मुखारविंद नाचो नंदलाल
+नाचो नंदलाल नंदलाल (3)
+मीरा के प्रभु लाला नंदलाल (3)
+नाचो नंदलाल नंदलाल
 ## Meaning
 
 Dance on in ecstacy, O the gentle, smiling, beautiful lotus-faced Lord Krishna, the darling son of Nanda and the Lord of Meera.

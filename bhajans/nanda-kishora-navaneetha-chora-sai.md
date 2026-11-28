@@ -29,6 +29,13 @@ Nandalala Nandalala
 Goparipala Gokula Bala Giridhara Gopala
 Murali Lola Munijana Pala Hey Nandalala [ Nandalala ... ]
 
+## Lyrics (Devanagari)
+
+नंद किशोर नवनीत चोर साई गोपाल
+गोवर्धन गिरिधारी मुरारी हे नंदलाल
+नंदलाल नंदलाल
+गोपरिपाल गोकुल बाल गिरिधर गोपाल
+मुरली लोल मुनिजन पाल हे नंदलाल [ नंदलाल ... ]
 ## Meaning
 
 Glory to Lord Krishna, the son of Nanda and the one who stole butter. Oh Lord of the cowherds, You are the one who lifted the mountain Govardhana, the one who killed the demon Mura; You revel in playing the flute. You are the one who protects the saintly. You are verily Sai.

@@ -31,6 +31,14 @@ Sharavana Sevitha Ganapathi
 Tava Pada Sharanam Sharanam Gajanana
 Ganapathi Om Sai Om (2)
 
+## Lyrics (Devanagari)
+
+जय गणपति ॐ जय गणपति
+मूषिक वाहन गणपति
+पार्वती नंदन बाल गजानन
+शरवण सेवित गणपति
+तव पद शरणम शरणम गजानन
+गणपति ॐ साई ॐ (2)
 ## Meaning
 
 Victory to the Lord of Ganaas, Lord Ganesha, the son of Mother Parvathi. Victory to the one who rides on the mouse. Just as His brother, Lord Subrahmanya, worships Him, we too surrender at the feet of Lord Ganesha.

@@ -28,6 +28,12 @@ Hrudaya Sarathi Sathya Sanatana  [ Sai Jayanti ... ]
 Sumadhura Gambhira Naama Sankeertana
 Bhaktha Vrinda Karey Ananda Narthana
 
+## Lyrics (Devanagari)
+
+साई जयंती प्रशांति निकेतन
+हृदय सारथी सत्य सनातन  [ साई जयंती ... ]
+सुमधुर गंभीर नाम संकीर्तन
+भक्त वृंद करे आनंद नर्तन
 ## Meaning
 
 Victory to Lord Sathya Sai whose abode is Prashanthi Nilayam at Puttaparthi. Glory to the one who is the eternal charioteer of our hearts and who is the very embodiment of Truth. O Lord, dance blissfully in the Vrindavana of the devotee's heart while the supremely sweet melody of Your name is being sung.

@@ -24,6 +24,9 @@ S R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B C C B 
 
 Rama Rama Rama Sita Rama Raghu Rama (4)
 
+## Lyrics (Devanagari)
+
+राम राम राम सीता राम रघु राम (4)
 ## Meaning
 
 Chant incessantly the name of Rama, the consort of Sita, the Scion of Raghu dynasty.

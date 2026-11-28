@@ -26,6 +26,18 @@ Sarva Devatha Athitha Jai Sai Ram
 Jai Sai Ram Jai Jai Sai Ram
 Jai Sai Ram Jai Jai Sai Ram (3)
 
+## Lyrics (Devanagari)
+
+हरि हरि श्री नारायण जय साई राम
+अल्लाह हो अकबर रहीम साई राम
+साई राम साई राम
+हलिलुय येसु प्रभु जय साई राम
+शरणम शरणम बुद्ध जय साई राम
+ज़ोहराष्ट्र महावीर जय साई राम
+सतश्री अकाल वाहे गुरु जय साई राम
+सर्व देवता अथिथ जय साई राम
+जय साई राम जय जय साई राम
+जय साई राम जय जय साई राम (3)
 ## Meaning
 
 Victory be to Sairam and praises be to Him who is the embodiment of all faiths Narayana, Allah, Yesu, Buddha, Mahavir, Zohrashtra and Guru Nanak.

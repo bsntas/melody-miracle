@@ -30,6 +30,14 @@ Niye Vinai Tirkkum Vishweshwari
 Unaye Sharanadainden Karunakari
 Arulvaye Ananda Lahari Gowri
 
+## Lyrics (Tamil)
+
+ஜெகதாம்பிகே ஜய ஜெகதீஸ்வரி
+தாயே பராசக்தி பரமேஸ்வரி [ ஜெகதாம்பிகே ஜய ... ]
+மயே மகா சாய் மஹேஸ்வரி
+நீயே வினை தீர்க்கும் விஷுவெஸ்வரி
+உனையே சரணடைந்தேன் கருணாகர
+அருள்வாயே ஆனந்த லஹரி கௌரி
 ## Meaning
 
 Glory be to the Mother of the Universe, Mother of Lord Ganesh and Subrahmanya; Glory to the Mother worshipped as Uma, Durga, Shakti and the consort of Lord Shiva. O Lord Sai, the Mother of all, grant us as our wishes.

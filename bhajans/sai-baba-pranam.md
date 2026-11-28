@@ -34,6 +34,16 @@ Sab Ke Ghar Sai Ram
 Pooran Karo Merey Kaam
 Hey Parama Shanthi Priya Ram
 
+## Lyrics (Devanagari)
+
+साई बाबा प्रणाम
+शिरडी बाबा प्रणाम
+ओ मेरे आत्मा राम
+लेलो मेरे प्रणाम
+ईश्वर अल्लाह राम
+सब के घर साई राम
+पूर्ण करो मेरे काम
+हे परम शांति प्रिय राम
 ## Meaning
 
 Kindly accept my offering of salutations, O indweller of my heart, Lord Sai Baba of Shirdi and Parthi. Chant the name of Eshwar, Allah and Ram. Sai belongs to all. O Lord who loves eternal peace, please bless me for successful completion of all my works.

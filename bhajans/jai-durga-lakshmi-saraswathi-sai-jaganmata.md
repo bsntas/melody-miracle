@@ -28,6 +28,10 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 Jai Durga Lakshmi Saraswathi Sai Jaganmata
 Sai Jaganmata Maam Paahi Jaganmata (2)
 
+## Lyrics (Devanagari)
+
+जय दुर्गा लक्ष्मी सरस्वती साई जगन्माता
+साई जगन्माता माम् पाहि जगन्माता (2)
 ## Meaning
 
 Glory to Goddesses Durga, Lakshmi, Saraswathi and Mother Sai, the Divine Mother of the Universe, O Mother Sai, please protect me.

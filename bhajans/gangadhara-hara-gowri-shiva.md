@@ -28,6 +28,13 @@ Brahma Vishnu Parameshwara Roopa
 Bhaktha Jana Priya Sai Krupala
 Samba Shiva Sai Shiva (2)
 
+## Lyrics (Devanagari)
+
+गंगाधर हर गौरी शिव
+शम्भो शंकर साम्ब शिव
+ब्रह्म विष्णु परमेश्वर रूप
+भक्त जन प्रिय साई कृपाल
+साम्ब शिव साई शिव (2)
 ## Meaning
 
 Glory to the Lord Sathya Sai, who is the very form and embodiment of the Trinity - Brahma, Vishnu and Shiva. He is verily Lord Shiva who bears the Ganges on His head and the consort of Mother Parvathi. Lord Sai is the most compassionate one who confers happiness and prosperity and is very dear to all His devotees.

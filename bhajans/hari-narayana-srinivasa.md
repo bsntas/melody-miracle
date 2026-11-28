@@ -32,6 +32,15 @@ Mangala Dayaka Manusha Vesha
 Maha Teertha Sri Tirumalai Vasa
 Balaji Sai Parthi Nivasa
 
+## Lyrics (Devanagari)
+
+हरि नारायण श्रीनिवास
+जय गोविंद श्री वेंकटेश
+पद्म लक्ष्मी हृदय निवास [ हरि नारायण ... ]
+धरणी नायक पाप विनाश
+मंगल दायक मनुष वेष
+महा तीर्थ श्री तिरुमलै वास
+बालाजी साई पर्ती निवास
 ## Meaning
 
 The bestower of Auspiciousness, the Lord of the Earth, destroyer of Sins has come down in human form as Lord Srinivasa at the Holy place Tirumala and who has Mother Lakshmi in His Heart. Lord Srinivasa is also known as Govinda, Venkatesha and Balaji has now incarnated in Parthi as Lord Sai.

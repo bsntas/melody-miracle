@@ -29,6 +29,12 @@ Hari Bolo Harey Krishna Naam
 Hari Bolo Sathya Sai Ram
 Hari Bolo Harey Rama Naam
 
+## Lyrics (Devanagari)
+
+हरि बोलो हरे राम नाम
+हरि बोलो हरे कृष्ण नाम
+हरि बोलो सत्य साई राम
+हरि बोलो हरे राम नाम
 ## Meaning
 
 Chant the many names of the Lord Hari, Rama, Krishna and Sathya Sai.

@@ -29,6 +29,13 @@ Suguna Manohari Sai Bhavani
 Devi Jagadambe Janani Dayamayi
 Vande Bhagawathi Mata Bhavani
 
+## Lyrics (Devanagari)
+
+देवी दुर्गा कल्याणी
+महा शक्ति भवानी शिवानी [ देवी दुर्गा ]
+सुगुण मनोहारी साई भवानी
+देवी जगदम्बे जननी दयामयी
+वन्दे भगवती माता भवानी
 ## Meaning
 
 Oh goddess Durga, who confers auspiciousness. You are Bhavani with tremendous power, who is the consort of Shiva. You are the captivating Sai Bhavani with virtuous qualities. Oh divine mother of the universe, who is highly compassionate. Oh mother who is adored as Bhagawathi and Bhavani, we bow to you.

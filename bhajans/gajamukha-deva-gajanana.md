@@ -18,6 +18,14 @@ Naga Yagnopadhara Lambodhara
 Vamana Roopa Varana Deva
 Vighna Harana Deva Gajanana
 
+## Lyrics (Devanagari)
+
+गजमुख देव गजानन
+गणनाथ गजानन
+कर्ण चामर भूषित नाथ
+नाग यगनोपधार लम्बोदर
+वामन रूप वरन देव
+विघ्न हरण देव गजानन
 ## Meaning
 
 Glory to the elephant-faced Lord Ganesha, of short stature, leader of the Ganaas, with fan-like ears wearing a serpent for a sacred thread, who protects His devotees and removes obstacles.

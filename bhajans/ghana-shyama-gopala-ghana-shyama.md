@@ -30,6 +30,13 @@ Yadu Nandana Gopal
 Gopala Gopala Shyama Gopala
 Gopala Gopala Sai Gopala
 
+## Lyrics (Devanagari)
+
+घन श्याम गोपाल घन श्याम गोपाल
+मन मोहन जगन्मोहन
+यदु नंदन गोपाल
+गोपाल गोपाल श्याम गोपाल
+गोपाल गोपाल साई गोपाल
 ## Meaning
 
 Glory to Lord Gopala, the dark complexioned one who captivates the mind and the whole Universe. He is the little child of the Yadava clan and is verily Lord Sai of Parthi.

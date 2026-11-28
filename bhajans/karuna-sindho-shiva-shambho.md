@@ -27,6 +27,13 @@ Kali Yuga Deva Deena Bandho
 Kalimala Bhanjana Sai Shambho
 Shambho Shiva Shambho (3)
 
+## Lyrics (Devanagari)
+
+करुणा सिन्धो शिव शम्भो
+कमल नयन साई शिव शम्भो
+काली युग देव दीन बन्धो
+कलिमल भंजन साई शम्भो
+शम्भो शिव शम्भो (3)
 ## Meaning
 
 The eternally Auspicious Shiva with Mother Amba (Parvathi), is the same as Lord Sai, the lotus eyed, embodiment of compassion and is verily the Lord of the Kali age who destroys its evil effects. Chant 'Shiva Shambho' repeatedly.

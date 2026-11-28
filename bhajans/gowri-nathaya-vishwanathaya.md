@@ -32,6 +32,15 @@ Kaala Roopaya Namah Shivaya
 Prema Roopaya Parthi Vasaya [ Sai Nathaya ... ]
 Om Namah Shivaya Sai Shivaya (4)
 
+## Lyrics (Devanagari)
+
+गौरी नाथाय विश्वनाथय
+साई नाथाय नमः शिवाय
+गुनाथीथाय गणधराय [ साई नाथाय ... ]
+काल कालय कालातीथय
+काल रूपाय नमः शिवाय
+प्रेम रूपाय पर्ती वासाय [ साई नाथाय ... ]
+ॐ नमः शिवाय साई शिवाय (4)
 ## Meaning
 
 Obeisance to Lord Shiva, who is the consort of Gowri and the Lord of the universe. You are Sai Natha who embodies all attributes yet attributeless. You are the embodiment of time, beyond time and the Lord of time. You are the resident of Parthi whose form is Love.

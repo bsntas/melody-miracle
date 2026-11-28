@@ -29,6 +29,13 @@ Aao Aao Ananda Sai [ Aao Gopala ... ]
 Aao Aao Hrudaya Nivasi
 Aao Aao (Pra) Shanthi Nivasi
 
+## Lyrics (Devanagari)
+
+आओ गोपाल गिरिधारी
+आओ आओ अंतर्यामी
+आओ आओ आनंद साई [ आओ गोपाल ... ]
+आओ आओ हृदय निवासी
+आओ आओ (प्र) शांति निवासी
 ## Meaning
 
 Welcome Lord Gopala (Krishna), the one who lifted the Govardhana hill, the indweller of our hearts. Welcome, O blissful Lord Sai, Lord of Prasanthi, You are verily Lord Krishna.

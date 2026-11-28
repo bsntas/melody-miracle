@@ -30,6 +30,14 @@ Deejo Merey Prabhu Shanthi Mukthi
 Sikhao Prabhu Mujhey Prem Aur Bhakthi
 Shirdi Roopa Baba (Parthi Pureeshwara) Hey Bhagawan [ Tum Ho ... ]
 
+## Lyrics (Devanagari)
+
+साई शंकर
+नारायण भगवान
+तुम हो मेरे प्राण (बाबा) (2)
+दीजो मेरे प्रभु शांति मुक्ति
+सिखाओ प्रभु मुझे प्रेम और भक्ति
+शिरडी रूप बाबा (पर्ती पुरीश्वर) हे भगवान [ तुम हो ... ]
 ## Meaning
 
 O Lord Sai of Parthi and Shirdi, You are Lord Shankara and Lord Narayana, You are my life. O Lord, bestow me with Peace and Liberation and teach me Love and Devotion.

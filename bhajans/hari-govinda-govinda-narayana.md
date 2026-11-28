@@ -30,6 +30,13 @@ Satchidananda Ananda Narayana
 Paramananda Ananda Narayana
 Hari Narayana Sai Narayana (5)
 
+## Lyrics (Devanagari)
+
+हरि गोविंद गोविंद नारायण
+हरि गोपाल गोपाल नारायण [ हरि गोविंद ... ]
+सत्चिदानंद आनंद नारायण
+परमानंद आनंद नारायण
+हरि नारायण साई नारायण (5)
 ## Meaning
 
 Chant the different names of the Lord Narayana - Govinda, Gopala and Hari. Lord Narayana is the personification of Truth, Awareness and Supreme Bliss. Glory to Lord Sai who is verily Lord Narayana.

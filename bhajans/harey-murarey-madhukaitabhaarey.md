@@ -31,6 +31,14 @@ Mukunda Madhava Narayana [ Harey Murarey ... ]
 Devaki Tanaya Gopika Ramana
 Bhaktha Uddharana Trivikrama
 
+## Lyrics (Devanagari)
+
+हरे मुरारे मधुकैटभारी
+गोविंद गोपाल मुकुंद शौरी
+अनंत श्रीधर गोविंद केशव
+मुकुंद माधव नारायण [ हरे मुरारे ... ]
+देवकी तनय गोपिका रमन
+भक्त उद्धरण त्रिविक्रम
 ## Meaning
 
 Sing the Glory of the Lord Krishna by chanting His names - Govinda, Gopala, Sridhara, Keshava, Mukunda, Madhava. Glory to the son of Devaki, the one who is dear to the Gopikas and the one who annihilated the demons Madhu and Kaitabha.

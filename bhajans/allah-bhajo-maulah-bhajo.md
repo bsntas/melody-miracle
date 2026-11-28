@@ -31,6 +31,14 @@ Yesu Bhajo Zohrashtra Bhajo Hey Mahavir Bhagawan
 Sai Bhajo Shirdi Sai Bhajo Hey Shirdi Sai Bhagawan
 Sathya Bhajo Sathya Sai Bhajo Hey Sathya Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+अल्लाह भजो मौला भजो हे अल्लाह साई भगवान
+राम भजो हे कृष्ण भजो हे राम कृष्ण भगवान
+नानक भजो गौतम भजो हे बुद्ध साई भगवान
+येसु भजो ज़ोहराष्ट्र भजो हे महावीर भगवान
+साई भजो शिरडी साई भजो हे शिरडी साई भगवान
+सत्य भजो सत्य साई भजो हे सत्य साई भगवान
 ## Meaning
 
 Chant the divine names of the Lord - Allah, Rama, Krishna, Guru Nanak, Buddha, Zohrashtra, Mahavir, Shirdi Sai and Sathya Sai.

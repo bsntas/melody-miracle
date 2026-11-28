@@ -30,6 +30,14 @@ Jag Ka Vidhata Sai Kaho
 Mandir Mey Kabhi Masjid Mey
 Apna Hrudaya Mey Sai Bhagawan
 
+## Lyrics (Devanagari)
+
+राम कहो साई राम कहो
+श्याम कहो घन श्याम कहो
+येसु कहो ज़ोहराष्ट्र कहो
+जग का विधाता साई कहो
+मंदिर मे कभी मस्जिद मे
+अपना हृदय मे साई भगवान
 ## Meaning
 
 Call Him by any name be it Rama, Sai Ram, Shyam, Yesu, Zohrashtra, sometimes He is in a temple or mosque, but the Creator of this Universe, Lord Sai, lives in our Heart.

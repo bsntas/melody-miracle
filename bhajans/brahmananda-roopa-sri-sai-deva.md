@@ -30,6 +30,13 @@ Nithyananda Atmananda Keshava Govinda
 Govinda Gopala Jaya Ananda Mukunda
 Govinda Gopala Jaya Ananda Mukunda (4)
 
+## Lyrics (Devanagari)
+
+ब्रह्मानंद रूप श्री साई देव
+बृंद विहार आनंद चंदा [ ब्रह्मानंद रूप ... ]
+नित्यानंद आत्मानंद केशव गोविंद
+गोविंद गोपाल जय आनंद मुकुंद
+गोविंद गोपाल जय आनंद मुकुंद (4)
 ## Meaning
 
 Glory to Lord Sai, the very embodiment of Supreme Bliss. In the incarnation as Lord Krishna, he was the resident of Brindavan who bestowed bliss on all. Chant the names of Keshava and Govinda, who is ever blissful and immersed in the Self. Victory to Lord Govinda, Gopala and Mukunda.

@@ -30,6 +30,13 @@ Sri Ram Jaya Ram
 Sri Ram Ram Ram Jaya Ram
 Sai Ram Ram Ram Sai Ram
 
+## Lyrics (Devanagari)
+
+प्रशांति निलय राम हे पर्ती पूरी भगवान
+अहल्योद्धारक राम दाशरथे रघु राम
+श्री राम जय राम
+श्री राम राम राम जय राम
+साई राम राम राम साई राम
 ## Meaning
 
 Glory to Lord Sai Rama of Puttaparthi, the Lord of Prashanthi Nilayam. Glory to the beloved Prince of King Dasharatha, Lord Rama, the saviour of Ahalya. Victory to Thee, O Lord Sai Rama of Prashanthi, salutations to You.
