@@ -25,7 +25,7 @@ Pooran Hota Man Ki Kamna [ Japte Manabhi ... ]
 सीतापति रामचंद्र
 दशरथ प्रिय नंदन
 हनुमत श्री चरण वंदन
-पूर्ण होत मन की कामन [ जपते मनभी ... ]
+पूर्ण होत मन की कामना [ जपते मनभी ... ]
 ## Meaning
 
 Chanting in our minds the name of Lord Rama, the consort of Sita and Dasaratha's favorite son, and at whose Feet Hanuman served, will fulfill our desires and wishes.

@@ -28,7 +28,7 @@ Radha Madhava Mohana (3)
 
 ## Lyrics (Devanagari)
 
-कृष्ण कृष्ण जय गोपी रमन
+कृष्ण कृष्ण जय गोपी रमण
 भक्त वत्सल जीवन
 राधा माधव मोहन (3)
 ## Meaning

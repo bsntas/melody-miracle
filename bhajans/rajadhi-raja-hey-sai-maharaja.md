@@ -33,7 +33,7 @@ Harey Krishna Krishna Krishna Krishna
 
 ## Lyrics (Devanagari)
 
-राजाधि राज हे साई महाराज
+राजाधि राजा हे साई महाराज
 दीनों के नाथ भगवान
 देवादि देव हे साई महादेव
 पर्ती निवासी साई राम

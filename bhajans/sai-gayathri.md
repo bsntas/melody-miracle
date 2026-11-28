@@ -16,9 +16,9 @@ Thannah Sarvah Prachodayaat
 
 ## Lyrics (Devanagari)
 
-ॐ साईश्वराय विधमहे
+ॐ साईश्वराय विद्महे
 सत्य देवाय धीमहि
-थाननः सर्वाः प्रचोदयात
+तन्नः सर्वः प्रचोदयात्
 ## Meaning
 
 We know this Sai as supreme divinity incarnate

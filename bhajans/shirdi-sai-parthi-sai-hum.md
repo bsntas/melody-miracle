@@ -33,7 +33,7 @@ Ganamrutha Mey Bhaav Bhi Deejo Prema Sai Bhagawan Prema Sai Bhagawan
 
 शिरडी साई पर्ती साई हम को दीजो प्रेमामृत धर प्रेमामृत धर
 तव सेवा की अवसर दीजो सत्य साई महादेव
-गनमृत मे भाव भी दीजो प्रेम साई भगवान प्रेम साई भगवान
+गानामृत मे भाव भी दीजो प्रेम साई भगवान प्रेम साई भगवान
 ## Meaning
 
 O Lord Sai of Shirdi and Puttaparthi, please let the perennial stream of Love flow from You to us, O Lord Sathya Sai, please provide us the opportunity to serve You, O Lord Prema Sai, please instill the devotion and Love whenever we sing Your  Glorious Name.

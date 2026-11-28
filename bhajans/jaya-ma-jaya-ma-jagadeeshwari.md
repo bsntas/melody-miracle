@@ -32,9 +32,9 @@ Jagadeeshwari Maheshwari Sayeeshwari Sai Ma (2)
 ## Lyrics (Devanagari)
 
 जय माँ जय माँ जगदीश्वरी साई माँ
-जगदीश्वरी माहेश्वरी साईश्वरी साई माँ
+जगदीश्वरी महेश्वरी साईश्वरी साई माँ
 जय माँ जय माँ, जगदीश्वरी साई माँ
-जगदीश्वरी माहेश्वरी साईश्वरी साई माँ (2)
+जगदीश्वरी महेश्वरी साईश्वरी साई माँ (2)
 ## Meaning
 
 Victory to Mother Sai who is the Goddess of the Universe. She is the Supreme One and is known as Mother Sayeeshwari.

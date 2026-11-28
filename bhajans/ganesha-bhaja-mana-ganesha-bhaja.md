@@ -17,9 +17,9 @@ Deva Ganesha Bhaja Manarey (2)
 
 ## Lyrics (Devanagari)
 
-गणेश भज मन गणेश भज मन गणेश भज मनरे
+गणेश भज मन गणेश भज मन गणेश भज मन रे
 पार्वती नंदन पशुपति रंजन
-देव गणेश भज मनरे (2)
+देव गणेश भज मन रे (2)
 ## Meaning
 
 O mind, pray to the name of Lord Ganesha. He is the son of Goddess Parvathi and the one who pleases Lord Shiva, the lord of all beings.

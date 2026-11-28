@@ -32,10 +32,10 @@ Mandaradri Dhara Mukunda Indiresha Sri Hari
 
 राम कृष्ण हरि मुकुंद मुरारी
 पांडुरंग पांडुरंग पांडुरंग हरि
-मकर कुण्डल धरी भक्त बंधू शौरी
-मुक्ति दाता शक्ति दाता विट्टल नरहरि [ राम कृष्ण ... ]
+मकर कुण्डल धारी भक्त बंधु शौरि
+मुक्ति दाता शक्ति दाता विट्ठल नरहरि [ राम कृष्ण ... ]
 तुलसी धर कन्धर भक्त हृदय मंदिर
-मंदरादरी धर मुकुंद इंदिरेश श्री हरि
+मंदराद्रि धर मुकुंद इंदिरेश श्री हरि
 ## Meaning
 
 Chant the names of the Lord Rama, Krishna, Hari, Mukunda, Murari. He is also Lord Panduranga of Pandharpur, who wears fish shaped earrings. He is the near and dear of the forlorn devotee. He is Vittala, who bestows liberation and power. Decorated by a garland of Tulasi leaves, He resides in the temple of the heart. He is the one who supported Mount Mandara, He is the one who liberates, Lord of Indra and is the Supreme Lord, Sri Hari.

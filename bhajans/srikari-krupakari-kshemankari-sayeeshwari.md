@@ -33,8 +33,8 @@ Sarveshwari Sundari Dayakari Maheshwari
 
 श्रीकरी कृपाकरी क्षेमंकरी साईश्वरी
 शंकरी अभयंकरी शुभंकरी साईश्वरी [ श्रीकरी कृपाकरी ... ]
-तांडवकेलि प्रियकारी भैरवी प्रलयंकारी
-सर्वेश्वरी सुंदरी दयाकरी माहेश्वरी
+तांडवकेलि प्रियकारी भैरवी प्रलयंकरी
+सर्वेश्वरी सुंदरी दयाकरी महेश्वरी
 ## Meaning
 
 Glory be to the beautiful, compassionate and all pervading goddess Parvathi, the consort of Shankara (Shiva), the one who bestows auspiciousness, who looks after the welfare of devotees, who bestows fearlessness and who is fond of the 'Tandava' dance.

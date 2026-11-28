@@ -34,9 +34,9 @@ Satchidananda Guru Sai Deva
 शरणम गुरु देव
 शरणम साई देव [ शरणम ... ]
 माता पिता गुरु देव
-बंधू सखा साई देव
+बंधु सखा साई देव
 सब का मालिक साई देव
-सत्चिदानंद गुरु साई देव
+सच्चिदानंद गुरु साई देव
 ## Meaning
 
 Surrender to Sai who is our Preceptor, Mother, Father, Friend and Relation. He is the Lord of all Faiths, He is Being (Sath), Awareness (Chith) and Bliss (Ananda).

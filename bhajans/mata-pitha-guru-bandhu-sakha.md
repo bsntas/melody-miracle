@@ -31,10 +31,10 @@ Lakshmi Ramana Narayana
 
 ## Lyrics (Devanagari)
 
-माता पिता गुरु बंधू सखा हरि
+माता पिता गुरु बंधु सखा हरि
 नारायण हरि (साई) नारायण
 जानकी जीवन सीता मोहन
-लक्ष्मी रमन नारायण
+लक्ष्मी रमण नारायण
 ## Meaning
 
 O Lord Narayana, You are my mother, father, preceptor, kith and kin. You are Lord Rama, the very life of Mother Janaki. You are the consort of Lakshmi and is none other than Lord Sai.

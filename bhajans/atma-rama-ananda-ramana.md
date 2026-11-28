@@ -33,12 +33,12 @@ Satchidananda Sathya ( Sai ) Narayana
 
 ## Lyrics (Devanagari)
 
-आत्मा राम आनंद रमन
+आत्मा राम आनंद रमण
 अच्युत केशव हरि नारायण
 भाव भय हरण वन्दित चरण
 रघुकुल भूषण राजीव नयन
 आदि नारायण अनंत शयन
-सत्चिदानंद सत्य ( साई ) नारायण
+सच्चिदानंद सत्य ( साई ) नारायण
 ## Meaning
 
 O Lord Rama! You are indweller of hearts and You are the embodiment of bliss. Chant the names of Keshava, Narayana and Sai, the remover of worldly fears. O Lotus eyed jewel of the Raghu dynasty, the embodiment of truth, awareness and bliss, we bow down to Your lotus feet.

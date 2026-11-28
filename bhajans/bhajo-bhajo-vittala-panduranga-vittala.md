@@ -31,11 +31,11 @@ Rakumayi Vittala Ranga Sai Vittala
 
 ## Lyrics (Devanagari)
 
-भजो भजो विट्टल पांडुरंग विट्टल
-पंढरी नाथ पांडुरंग भजो मन विट्टल [ भजो भजो ... ]
-पर्तीश्वर साई नाथ विट्टल
-परमेश्वर सत्य साई विट्टल
-राकुमायी विट्टल रंग साई विट्टल
+भजो भजो विट्ठल पांडुरंग विट्ठल
+पंढरी नाथ पांडुरंग भजो मन विट्ठल [ भजो भजो ... ]
+पर्तीश्वर साई नाथ विट्ठल
+परमेश्वर सत्य साई विट्ठल
+राकुमायी विट्ठल रंग साई विट्ठल
 ## Meaning
 
 Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lord of the Universe and Lord of Rakumayi.

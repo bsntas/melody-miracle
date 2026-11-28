@@ -34,7 +34,7 @@ Partheesha Paramesha Paahi Prabho
 शम्भो शिव शंकर
 गंगाधर हर गौरी शिव [ शम्भो शिव ... ]
 हर हर महादेव कैलास वास
-पार्थीश परमेष पाहि प्रभो
+पर्तीश परमेश पाहि प्रभो
 ## Meaning
 
 Glory to Thee O Lord Sai of Parthi, You are none other than Lord Shiva. You hold the Holy river Ganga on Your matted locks. You are the greatest of Gods and the consort of Mother Gowri (Parvathi). O Supreme Lord whose Holy abode is Mount Kailasa, please protect us.

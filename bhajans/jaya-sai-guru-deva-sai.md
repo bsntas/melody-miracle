@@ -35,7 +35,7 @@ Sathya Swaroopa Raaha Dikhao Sai Guru Deva [ Guru Seva ... ]
 जय साई गुरु देव साई गुरु देव
 गुरु सेवा बिना निर्वाण नहीं जय साई गुरु देव [ जय साई ... ]
 तुम ही हो माता पिता तुम ही हो साई गुरु देव
-सत्य स्वरूप राहा दिखाओ साई गुरु देव [ गुरु सेवा ... ]
+सत्य स्वरूप राह दिखाओ साई गुरु देव [ गुरु सेवा ... ]
 ## Meaning
 
 There is no salvation without Your Service, O Preceptor Sai. Grace me with Your advice. You are the embodiment of Truth, my Mother, Father and Preceptor.

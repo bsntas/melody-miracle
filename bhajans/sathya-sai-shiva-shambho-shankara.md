@@ -34,10 +34,10 @@ Sadguru Satchidananda
 
 सत्य साई शिव शम्भो शंकर
 नीलकंठ साई तेजोमय रूप
-सद्गुरु सत्चिदानंद
+सद्गुरु सच्चिदानंद
 गौरी वर हर मृत्युंजय शिव
 सत्य सनातन मंगल दायक
-सद्गुरु सत्चिदानंद
+सद्गुरु सच्चिदानंद
 ## Meaning
 
 Oh Lord Sathya Sai, You are Lord Shiva (also called, Shambho, Shankara, Neelakanta) and the personification of radiant effulgence. You bestow auspiciousness.

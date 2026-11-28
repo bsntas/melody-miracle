@@ -32,9 +32,9 @@ Matangi Madura Puri Meenakshi
 ## Lyrics (Devanagari)
 
 साईश्वरी अम्बा जगदीश्वरी
-कल्याणी कैंची पूरी कामाक्षी [ साईश्वरी अम्बा ... ]
+कल्याणी कांची पुरी कामाक्षी [ साईश्वरी अम्बा ... ]
 पर्तीश्वरी अम्बा परमेश्वरी
-मातंगी मदुरै पूरी मिनाक्षी
+मातंगी मदुरा पुरी मीनाक्षी
 ## Meaning
 
 Salutations to Mother Sai whose abode is Parthi, who is the mother to this entire universe. She is also the presiding deity in Kanchi (by name Kamakshi) and Madurai (by name Meenakshi).

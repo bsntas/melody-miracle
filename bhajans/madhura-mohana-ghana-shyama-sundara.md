@@ -45,13 +45,13 @@ Ninu Piluvani Ninu Thalavani Jihvamela Jeevamela (2) [ Madhura Mohana… ]
 నీవే న మాట పిత భ్రాత వె సదా
 సఖుడవు గురు దైవము మరి అంత నీవే గ
 నీదే తనువూ నీదే మనసు అంత నీదే గ
-అణువణువునా కణకణమున నిండి ఉన్న సాధయ హృదయ (2) [ మధుర మోహన… ]
+అణువణువునా కణకణమున నిండి ఉన్న సదయ హృదయ (2) [ మధుర మోహన… ]
 
-నిన్నే పూజించలేని ఈ కారములేలనో
-నిన్నే ధ్యానించలేని ఈ దేహమెలానో
-కాను విందుగా నిను చూడని కన్నులేలనో
-నిన్నే మరిచి నింతలంచాని జన్మమేలనో
-నిను పిలువని నిను తలవని జిహ్వమెలా జీవమేల (2) [ మధుర మోహన… ]
+నిన్నే పూజించలేని ఈ కరములేలనో
+నిన్నే ధ్యానించలేని ఈ దేహమేలనో
+కను విందుగా నిను చూడని కన్నులేలనో
+నిన్నే మరిచి నిన్ తలంచని జన్మమేలనో
+నిను పిలువని నిను తలవని జిహ్వమేల జీవమేల (2) [ మధుర మోహన… ]
 ## Meaning
 
 Oh, sweet Lord Shyama (Krishna)! Oh, beautiful Lord Sai! You are the giver of bliss. You are the beautiful one. You are my Mother, Father, and Sibling. Forever You are my Friend, Guru, and God. This body is Yours, and so is this mind. You are present in every atom and every cell. What for are these hands when they are not worshipping You? What for is this body when it is not meditating upon You? What for are these eyes when they are not feasting on Your Divine form? What for is this birth when it forgets You and does not think of You? What for is this life and tongue when it is not chanting Your name daily?

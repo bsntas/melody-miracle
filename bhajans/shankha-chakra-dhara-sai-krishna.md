@@ -33,8 +33,8 @@ Vittala Vittala Sai Ranga Vittala (2)
 शंख चक्र धर साई कृष्ण
 श्यामल कोमल मुरली कृष्ण [ शंख ... ]
 राधा लोल रास विलोल
-रंग रंग रंग विट्टल
-विट्टल विट्टल साई रंग विट्टल (2)
+रंग रंग रंग विट्ठल
+विट्ठल विट्ठल साई रंग विट्ठल (2)
 ## Meaning
 
 Salutations to Lord Krishna who is the beloved of Radha. He is dark complexioned and soft natured, with a Conch and Disc in each hand. He is none other than Sai who is also Vittala.

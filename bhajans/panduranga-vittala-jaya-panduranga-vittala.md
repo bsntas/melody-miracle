@@ -31,11 +31,11 @@ Partheesha Ranga Vittala Jaya Sai Ranga Vittala
 
 ## Lyrics (Devanagari)
 
-पांडुरंग विट्टल जय पांडुरंग विट्टल
-कस्तूरी रंग विट्टल कमनीय रंग विट्टल [ पांडुरंग ... ]
-गोविंद रंग विट्टल गोपाल रंग विट्टल
-कल्याण रंग विट्टल करुणांत रंग विट्टल
-पार्थीश रंग विट्टल जय साई रंग विट्टल
+पांडुरंग विट्ठल जय पांडुरंग विट्ठल
+कस्तूरी रंग विट्ठल कमनीय रंग विट्ठल [ पांडुरंग ... ]
+गोविंद रंग विट्ठल गोपाल रंग विट्ठल
+कल्याण रंग विट्ठल करुणांत रंग विट्ठल
+पर्तीश रंग विट्ठल जय साई रंग विट्ठल
 ## Meaning
 
 Victory to the Lord Panduranga Vittala, the shining one who attracts like the fragrance of musk. He is the protector of all beings who is full of mercy. He is the Lord of Parthi, Sai, the director of the play of life.

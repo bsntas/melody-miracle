@@ -32,11 +32,11 @@ Raghupathi Raghava Raja Rama [ Madhura Manohara ... ]
 
 ## Lyrics (Devanagari)
 
-दयाभी राम जानकी राम
+दयाभि राम जानकी राम
 मधुर मनोहर प्रभु साई राम
-आत्मा राम नयनभी राम
+आत्मा राम नयनाभि राम
 कोदंड राम पट्टाभि राम
-रघुपति राघव राज राम [ मधुर मनोहर ... ]
+रघुपति राघव राजा राम [ मधुर मनोहर ... ]
 ## Meaning
 
 O Lord Rama, who resides in the heart of devotees and holder of the Kodanda bow, You are merciful and beautiful to behold. Chant the name of the King Rama of the Raghu dynasty and the beautiful and enchanting Lord Sai who is verily Lord Rama.

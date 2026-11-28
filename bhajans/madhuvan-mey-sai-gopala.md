@@ -36,9 +36,9 @@ Mathuradipathey Akhilam Madhuram
 मधुवन मे साई गोपाल हरे
 मथुरा के कृष्ण गोपाल हरे
 शिरडी (पर्ती) के साई बाबा हरे [ मधुवन मे ... ]
-मधुरं चरिथम साई चरिथम
+मधुरं चरितम् साई चरितम्
 मधुरं वचनं साई वचनं
-मथुरादीपाठय अखिलं मधुरं
+मथुराधिपते अखिलं मधुरं
 ## Meaning
 
 Glory to Lord Sai who is verily Lord Krishna, the Lord of Mathura who moves about in the forest inhabited by demon Madhu. Glory to Lord Sai Baba of Shirdi and Parthi. Lord Sai's character and speech are nectarine. Glory to the one who is the very personification of sweetness.

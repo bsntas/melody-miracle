@@ -40,7 +40,7 @@ Sathya Sai Narayana Krishna (Vittala) Hari
 द्वारका कृष्ण राम हरि
 शिरडी राम कृष्ण हरि
 पर्ती कृष्ण राम हरि
-सत्य साई नारायण कृष्ण (विट्टल) हरि
+सत्य साई नारायण कृष्ण (विट्ठल) हरि
 ## Meaning
 
 Chant the names of Rama of Ayodhya, Krishna of Dwaraka, Hari, Vittala and Sai of Shirdi and Sathya Sai of Parthi.

@@ -37,7 +37,7 @@ Peetambara Dhari Murari
 गोवर्धन गिरिधारी मुरारी गोपी मन संचारी
 मुरारी गोपी मन संचारी
 बृन्दावन के तुलसी माला
-पीताम्बर धरी मुरारी
+पीताम्बर धारी मुरारी
 ## Meaning
 
 We bow to the enchanting form of Krishna born to redeem the world of its negative afflictions, who subdued the poisonous serpent Kalinga by dancing on it. Krishna lifted the Govardhan mountains to protect the devotees from the wrath of Indra, has captured the hearts of Gopis, the slayer of demon Mura. Our Salutations to the One who adorns the Tulasi garland and the Yellow cloth.

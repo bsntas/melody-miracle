@@ -31,7 +31,7 @@ Eshwara Lingam Bhajorey Sayeeshwara (Partheeshwara) Lingam Bhajorey
 ## Lyrics (Devanagari)
 
 आत्मा लिंगम भजो रे अति अद्भुत लिंगम भजो रे
-नाग लिंगम नवमनी लिंगम
+नाग लिंगम नवमणि लिंगम
 नाभि कमल उद्भव लिंगम
 ईश्वर लिंगम भजो रे साईश्वर (पर्तीश्वर) लिंगम भजो रे
 ## Meaning

@@ -29,11 +29,11 @@ Omkara Roopini Ma (2)
 
 ## Lyrics (Devanagari)
 
-पर्ती पुरीश्वरी माँ जय साई माहेश्वरी माँ
+पर्ती पुरीश्वरी माँ जय साई महेश्वरी माँ
 दुख निवारणी भाव भय हरिणी
 अभय प्रदायिनी माँ ( साई )
 जय माँ साई माँ (3)
-ओमकार रूपिणी माँ (2)
+ओंकार रूपिणी माँ (2)
 ## Meaning
 
 Victory to the mother of Parthi, who is the incarnation of Mother Eshwari. She removes the afflictions of worldly sorrow and fear; And grants us fearlessness. Victory to that Mother Sai, who is the embodiment of Omkara.

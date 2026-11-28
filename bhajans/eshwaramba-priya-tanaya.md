@@ -25,7 +25,7 @@ Satatamu Ni Nama Smaranamu Make (2)
 వినిన చదివిన ఆనందము
 దయామయా సాయి కరుణామయ (2)
 కరుణామయ కరుణించి వయ్యా
-సతతము ని నమ స్మరణము మాక్ (2)
+సతతము ని నమ స్మరణము మాకు (2)
 ## Meaning
 
 The darling Son of mother Eshwaramba, Lord Sri Sathya Sai. Your Divine Story, the one who reads or listens. the one who listens or reads is blissful. He is full of compassion and merciful. Oh Lord with Compassion, show the mercy. We need the chanting of your name always.

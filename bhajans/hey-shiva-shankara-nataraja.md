@@ -29,9 +29,9 @@ Sai Manohara Shiva Raja
 ## Lyrics (Devanagari)
 
 हे शिव शंकर नटराज
-भवानी शंकर शिव राज [ हे शिव ... ]
+भवानी शंकर शिव राजा [ हे शिव ... ]
 नटन मनोहर हे नटराज
-साई मनोहर शिव राज
+साई मनोहर शिव राजा
 ## Meaning
 
 Lord Shiva confers Auspiciousness and is the Lord of enticing Dance and the beloved of Mother Bhavani.

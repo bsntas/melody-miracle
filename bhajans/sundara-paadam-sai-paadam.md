@@ -37,8 +37,8 @@ Jagadodharanam Sai Paadam
 பங்கஜா சரணம் பாப விமோச்சனம் [ சுந்தர பாடம் ... ]
 நடராஜ நடனம் சாய் பாடம்
 ஸ்ரீ கிருஷ்ண நர்த்தனம் சாய் பாடம்
-பாவ டுகா காரணம் சாய் பாடம்
-ஜகடோதராணம் சாய் பாடம்
+பாவ துக்க ஹரணம் சாய் பாடம்
+ஜகதோத்தாரணம் சாய் பாடம்
 ## Meaning
 
 The feet of Sai are beautiful. The feet, which are soft like Lotus petals relieves us from our sins. The feet of Sai are the dancing feet of Lord Shiva and that of Lord Krishna. The feet of Sai provide solace from the trials and tribulations in our lives and they are the feet that uplift the world from miseries and calamities.

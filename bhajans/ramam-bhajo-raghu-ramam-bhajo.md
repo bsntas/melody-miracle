@@ -34,7 +34,7 @@ Dashamukha Mardhana Ramam Bhajo
 रामम भजो रघु रामम भजो
 रघुकुल तिलकम रामम भजो [ रामम भजो ... ]
 दशरथ नंदन रामम भजो
-देशमुख मर्दन रामम भजो
+दशमुख मर्दन रामम भजो
 ## Meaning
 
 Sing the name of Rama, who is the star of the Raghu clan, who is beloved son of Dasharatha and who slayed the ten-headed demon, Ravana.

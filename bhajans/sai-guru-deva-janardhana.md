@@ -30,7 +30,7 @@ Mangala Pavana Sai Guru Charana [ Anantha Shayana ... ]
 
 ## Lyrics (Devanagari)
 
-साई गुरु देव जनार्धन
+साई गुरु देव जनार्दन
 अनंत शयन नारायण
 भाव भय भंजन मधुसूदन
 मंगल पावन साई गुरु चरण [ अनंत शयन ... ]

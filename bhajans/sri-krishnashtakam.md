@@ -82,7 +82,7 @@ Kōṭi janma kṛtaṃ pāpaṃ smaraṇēna vinaśyati ॥
 कृष्णाष्टकमिदं पुण्यं प्रातरुत्थाय यः पठेत्
 कोटि जन्म कृतं पापं स्मरणेन विनश्यति ॥
 
---------- कृष्णष्टकम ---------
+--------- कृष्णाष्टकम् ---------
 ## Meaning
 
 1. The Lord, the Son of Vasudeva and the vanquisher of Kamsa and Chanura. The supreme bliss of Devaki, salutations to Krishna, the Universal Preceptor. 

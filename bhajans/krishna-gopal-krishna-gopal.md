@@ -34,7 +34,7 @@ Parthi Puri Ke Sai Gopal [ Darshana Do ... ]
 दर्शन दो मेरे साई नंदलाल
 मीरा के प्रभु गिरिधर बल
 राधा माधव श्याम गोपाल
-पर्ती पूरी के साई गोपाल [ दर्शन दो ... ]
+पर्ती पुरी के साई गोपाल [ दर्शन दो ... ]
 ## Meaning
 
 Grant me Your Vision, O Lord Krishna, the dark complexioned son of Nanda, the Lord of Meera and Radha. You are none other than Lord Sai, the Lord of Parthi.

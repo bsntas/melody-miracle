@@ -32,11 +32,11 @@ Prem Dakshina Sweekaro Bhagawan Parthi Puri Sai Deva
 
 ## Lyrics (Devanagari)
 
-तुम्हे नमस्कार साई बाबा तुम्हे नमस्कार साई बाबा
-प्रणाम मेरा स्वीकारो भगवान पर्ती पूरी साई देव [ तुम्हे नमस्कार ... ]
-हे शिव लिंग धरी बाबा हे आनंद दायी बाबा [ प्रणाम मेरा ... ]
+तुम्हें नमस्कार साई बाबा तुम्हें नमस्कार साई बाबा
+प्रणाम मेरा स्वीकारो भगवान पर्ती पुरी साई देव [ तुम्हें नमस्कार ... ]
+हे शिव लिंग धारी बाबा हे आनंद दायी बाबा [ प्रणाम मेरा ... ]
 हे विभूति सुंदर बाबा तुम अति सुंदर साई बाबा (2)
-प्रेम दक्षिण स्वीकारो भगवान पर्ती पूरी साई देव
+प्रेम दक्षिण स्वीकारो भगवान पर्ती पुरी साई देव
 ## Meaning
 
 Accept our prayerful obeisance O Lord Sai Baba, the Lord of Parthi. You are the one who bears the Shiva Linga and the bestower of supreme bliss. You smear Yourself with Vibhuti (Holy Ash) and You are the most beautiful Sai. O Lord, please accept our offering of love.

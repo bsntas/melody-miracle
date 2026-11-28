@@ -30,9 +30,9 @@ Smarami Nithyam Gajavadanam
 
 ## Lyrics (Devanagari)
 
-नमामि नित्यं गणनाथम् स्मरामि नित्यं गजवदनाम
+नमामि नित्यं गणनाथम् स्मरामि नित्यं गजवदनम्
 नमामि नित्यं गणनाथम्
-स्मरामि नित्यं गजवदनाम
+स्मरामि नित्यं गजवदनम्
 ## Meaning
 
 I worship Lord Ganesha every moment. He is the Lord of the Ganaas or the attendants of Lord Shiva. I meditate daily upon Lord Ganapathi, who has the face of an elephant.

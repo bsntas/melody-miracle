@@ -35,10 +35,10 @@ Jaya Parthipuri Vasa [ Jaya Vittala ... ]
 
 जय पंढरी नाथ पांडुरंग पुंडलिक वरद
 जय पर्ती पुरीश पावन नाम प्रशांति साईश
-जय विट्टल विट्टल पाहि जय विठोबा राकुमायी
+जय विट्ठल विट्ठल पाहि जय विठोबा राकुमायी
 श्री निकेतन श्रीनिवास श्रित जन परिपाल
 परमानंद विग्रह आनंद लोल पंढरी पुर वास
-जय पर्तीपुरी वास [ जय विट्टल ... ]
+जय पर्तीपुरी वास [ जय विट्ठल ... ]
 ## Meaning
 
 Victory to Lord Panduranga, the Lord of Pandari, the one who blessed Pundalika. Victory to the Lord of Parthi, Lord Sai, whose very name is sacred and who resides at Prashanthi Nilayam. Protect us O Lord Vittala, the consort of Rakhumayi. O Lord, You are Lord Srinivasa (Vishnu) in whom Mother Lakshmi (Sri) resides. You are the protector of Your devotees. You are ever blissful in Your beautiful form at Pandari. Victory to Thee who is none other than Lord Sai whose abode is Parthi.

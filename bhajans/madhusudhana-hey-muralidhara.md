@@ -36,7 +36,7 @@ Bhuvana Bharana Vanditha Charana
 माधव केशव देवादि देव [ मधुसूदन हे ... ]
 मन मोहन हे नारायण
 नारायण साई नारायण [ मन मोहन हे ... ]
-भुवन भरन वन्दित चरण
+भुवन भरण वन्दित चरण
 ## Meaning
 
 Madhusudhana, Muralidhara, Madhava, Keshava, Mana Mohana are different names of the same Lord Krishna, the incarnation of Lord Narayana. Lord Sai is verily Lord Narayana and is the bestower of Auspiciousness, jewel of the Earth and whose Holy Feet are worthy of obeisance.

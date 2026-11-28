@@ -35,10 +35,10 @@ Vittala Ranga Jaya Sai Ranga
 
 गरुड गमन पांडुरंग
 कमल वदन पांडुरंग
-विट्टल रंग पांडुरंग
-विट्टल रंग जय साई रंग [ गरुड गमन ... ]
-माया लोल पांडुरंग (3) [ विट्टल रंग ... ]
-विट्टल रंग जय साई रंग
+विट्ठल रंग पांडुरंग
+विट्ठल रंग जय साई रंग [ गरुड गमन ... ]
+माया लोल पांडुरंग (3) [ विट्ठल रंग ... ]
+विट्ठल रंग जय साई रंग
 ## Meaning
 
 Victory to the lotus-faced Lord Panduranga (Vittala), who rides on the Garuda, who likes to play illusive tricks. He is none other than Lord Sai.

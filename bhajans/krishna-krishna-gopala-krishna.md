@@ -32,7 +32,7 @@ Satchidananda Sri Sayeesha Krishna
 कृष्ण कृष्ण गोपाल कृष्ण
 मुकुंद माधव गोपाल कृष्ण [ कृष्ण कृष्ण ... ]
 नंद आनंद गोपाल कृष्ण
-सत्चिदानंद श्री साईश कृष्ण
+सच्चिदानंद श्री साईश कृष्ण
 ## Meaning
 
 Chant the glorious name Krishna whose other names are Govinda, Mukunda (one who liberates), Madhava (one who is having Lakshmi on the chest), beloved of Nanda of Gokula and embodiment of existence- awareness-bliss.

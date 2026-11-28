@@ -29,7 +29,7 @@ Shantha Swaroopa Prema Swaroopa (Pra) [ Sadguru Deva ]
 
 ## Lyrics (Devanagari)
 
-जय गुरु ओमकार जय गुरु ओमकार
+जय गुरु ओंकार जय गुरु ओंकार
 सद्गुरु देव साई महादेव [ जय गुरु ]
 सत्य स्वरूप साई महादेव
 धर्म बोधक साई गुरु देव

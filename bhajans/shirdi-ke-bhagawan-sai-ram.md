@@ -35,7 +35,7 @@ Bhakthon Ke Rakhwaley Gopala
 पर्ती मे तुम जनम लियो रे [ शिरडी के ... ]
 मंदिर मंदिर घंटा बाजे
 तेरे ही नाम की महिमा गायें
-भक्तों के रखवाली गोपाल
+भक्तों के रखवाले गोपाल
 ## Meaning
 
 Oh Lord of Shirdi, you have incarnated in Parthi. Every temple and religious place is ringing the bells in praise of you and your name, Oh Lord Gopala you are the protector of the devotees.

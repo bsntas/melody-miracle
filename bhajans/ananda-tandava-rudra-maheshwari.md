@@ -28,10 +28,10 @@ Anandeshwari Sai Maheshwari
 
 ## Lyrics (Devanagari)
 
-आनंद तांडव रुद्र माहेश्वरी
-आर्त सामरक्षाकी अभिनव सुंदरी
+आनंद तांडव रुद्र महेश्वरी
+आर्त संरक्षकी अभिनव सुंदरी
 ज्ञान विश्वेश्वरि आनंद भैरवी
-आनन्देश्वरी साई माहेश्वरी
+आनन्देश्वरी साई महेश्वरी
 ## Meaning
 
 O Goddess Maheshwari (Parvathi), You are so blissful during the cosmic dance (creation), You are the protector of distressed devotees. You are the blissful and beautiful universal Goddess Bhairavi who bestows knowledge. You are verily Mother Sai of Parthi.

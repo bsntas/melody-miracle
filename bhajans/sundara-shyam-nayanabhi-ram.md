@@ -32,11 +32,11 @@ Sai Shyam Nayanabhi Ram
 
 ## Lyrics (Devanagari)
 
-सुंदर श्याम नयनभी राम
-हे घन श्याम नयनभी राम
-नटवर श्याम नयनभी राम
-राधे श्याम नयनभी राम
-साई श्याम नयनभी राम
+सुंदर श्याम नयनाभि राम
+हे घन श्याम नयनाभि राम
+नटवर श्याम नयनाभि राम
+राधे श्याम नयनाभि राम
+साई श्याम नयनाभि राम
 ## Meaning
 
 This song extols Lord Krishna as the blue, dark complexioned Shyama, the supreme dancer and actor, the Lord of Radha who is very beautiful and enchanting for the eyes.

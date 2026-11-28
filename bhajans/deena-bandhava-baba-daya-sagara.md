@@ -33,7 +33,7 @@ Jeevan Ka Aadhaar Sai Janam Janam Bandhu Sai [ Patitha Pavana ... ]
 दीन बांधव बाबा दया सागर
 पतित पावन साई करुणाकर [ दीन बांधव ... ]
 सत्य साई प्रेम साई शांति धर्म सिंधु साई
-जीवन का आधार साई जनम जनम बंधू साई [ पतित पावन ... ]
+जीवन का आधार साई जनम जनम बंधु साई [ पतित पावन ... ]
 ## Meaning
 
 O Baba, the ocean of compassion, You are the kinsman to destitute, uplifter of afflicted. You are Sathya Sai whose form is Truth and Righteousness, refuge of all lives, father, mother and perpetual companion from birth to birth.

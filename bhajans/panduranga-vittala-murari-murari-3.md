@@ -27,8 +27,8 @@ Vittala Murari Ranga Vittala Murari (2)
 
 ## Lyrics (Devanagari)
 
-पांडुरंग विट्टल मुरारी मुरारी (3)
-विट्टल मुरारी रंग विट्टल मुरारी (2)
+पांडुरंग विट्ठल मुरारी मुरारी (3)
+विट्ठल मुरारी रंग विट्ठल मुरारी (2)
 ## Meaning
 
 Sing the glory of Lord Panduranga Vittala, who is none other than Lord Krishna, the slayer of demon Mura.

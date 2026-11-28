@@ -29,7 +29,7 @@ Sri Chakra Dhari Nilayey Amba Moksha Dayini [ Shiva Shankari ... ]
 
 मंगल प्रदायिनी साई शंकरी
 शिव शंकरी साईश्वरी शिव शक्ति रूपिणी [ मंगल प्रदायिनी ... ]
-श्री चक्र धरी निलये अम्बा मोक्ष दायिनी [ शिव शंकरी ... ]
+श्री चक्र धारी निलये अम्बा मोक्ष दायिनी [ शिव शंकरी ... ]
 ## Meaning
 
 Glory to Mother Sai who is verily Goddess Shankari (Parvathi) who bestows auspiciousness. Mother Sai is the embodiment of Shiva and Shakti, the one who resides in the Sri Chakra and the one who bestows liberation.

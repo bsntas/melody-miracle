@@ -20,7 +20,7 @@ Shiva Shakthi Roopini Sai Narayani [ Sai Saraswathi ... ]
 
 ## Lyrics (Devanagari)
 
-विण पुस्तक माला धारिणी
+विना पुस्तक माला धारिणी
 साई सरस्वती श्वेताम्बरी
 साईश्वरी पतित पावनि
 पर्तीश्वरी परमेश्वरी

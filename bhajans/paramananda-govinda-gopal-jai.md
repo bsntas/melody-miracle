@@ -38,7 +38,7 @@ Satchidananda Govinda Gopal Jai [ Sai Nanda ... ]
 साई कृष्ण हरे साई राम हरे
 साई केशव माधव मोहन हरे [ परमानंद गोविंद ... ]
 मुखारविंद गोपाल जय
-सत्चिदानंद गोविंद गोपाल जय [ साई नंद ... ]
+सच्चिदानंद गोविंद गोपाल जय [ साई नंद ... ]
 ## Meaning
 
 Glory to the supremely blissful Lord Govinda, Gopala, Mukunda, Keshava, Madhava, Krishna and Rama. Glory to the lotus-faced Gopala (protector of all beings) who is the very embodiment of Truth, Awareness and Bliss and who is verily Lord Sai.

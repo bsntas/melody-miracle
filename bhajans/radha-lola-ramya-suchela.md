@@ -32,9 +32,9 @@ Vedagama Moola Gopala
 ## Lyrics (Devanagari)
 
 राधा लोल रम्य सुचेल
-रजिथ वनमाला गोपाल
+राजित वनमाला गोपाल
 वेणु विलोल विजय गोपाल
-वेडगम मूल गोपाल
+वेदागम मूल गोपाल
 ## Meaning
 
 O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who adored by Radha, You are embellished with a garland of flowers from the vines of the forest. You are the beautiful player of the flute, the victorious Gopala and You are the origin of the Vedas.

@@ -29,9 +29,9 @@ Sita Shoka Vinashakaram
 
 ## Lyrics (Devanagari)
 
-अंजन नंद विराम अशोक वन संचरं
-वन्दे लंका भयंकराम
-सीता शोक विनाशकाराम
+अंजन नंद वीरम् अशोक वन संचरं
+वन्दे लंका भयंकरम्
+सीता शोक विनाशकरम्
 ## Meaning
 
 Salutation to thee, O son of mother Anjana, the valorous and powerful. You wandered the Ashoka vana (forest) and instilled fear among the demons to redeem Mother Sita from distress.

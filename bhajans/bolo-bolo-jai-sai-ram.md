@@ -33,10 +33,10 @@ Parthi Puri Ke Sai Ram
 
 बोलो बोलो जय साई राम
 जय बोलो बोलो साई राम [ बोलो बोलो ]
-दीन बंधू दीन दयाल
+दीन बंधु दीन दयाल
 करुणा सिंधु साई कृपाल
 मीरा के प्रभु श्याम गोपाल
-पर्ती पूरी के साई राम
+पर्ती पुरी के साई राम
 ## Meaning
 
 Chant the name Jai Sai Ram who is support and compassionate to meek, embodiment of kindness and merci. You are Shyam Gopala the Lord of Meera. Also you are Sai Ram of Parthi Puri.

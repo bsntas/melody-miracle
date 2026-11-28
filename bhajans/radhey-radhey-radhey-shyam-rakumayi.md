@@ -31,10 +31,10 @@ Purandara Vittala Pundarikaaksha Vittala
 
 ## Lyrics (Devanagari)
 
-राधे राधे राधे श्याम राकुमायी विट्टल
-जय हरि श्री हरि साई हरि विट्टल [ राधे राधे ... ]
-पांडुरंग विट्टल पंढरी नाथ विट्टल
-पुरंदर विट्टल पुण्डरीकाक्ष विट्टल
+राधे राधे राधे श्याम राकुमायी विट्ठल
+जय हरि श्री हरि साई हरि विट्ठल [ राधे राधे ... ]
+पांडुरंग विट्ठल पंढरी नाथ विट्ठल
+पुरंदर विट्ठल पुण्डरीकाक्ष विट्ठल
 ## Meaning
 
 Sing the name of Vittala, beloved of Radha and Rukmini. Victory to Lord Hari, Lord Sai, Lord Panduranga Vittala of Pandharpur. He is the Lord of Saint Purandara Dasa and the liberator of devotee Pundarika.

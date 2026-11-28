@@ -31,8 +31,8 @@ Harey Rama Harey Krishna Sita Rama Raghava [ Radhika Ramana ... ]
 ## Lyrics (Devanagari)
 
 राम कृष्ण गोविंद नारायण केशव
-राधिका रमन माधव जय रंग देव
-हरे राम हरे कृष्ण सीता राम राघव [ राधिका रमन ... ]
+राधिका रमण माधव जय रंग देव
+हरे राम हरे कृष्ण सीता राम राघव [ राधिका रमण ... ]
 ## Meaning
 
 Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava (names of Krishna), the one adored by Radhika (Radha). Victory to You, the Lord of the stage (world). Glory to Lord Rama and Lord Krishna.

@@ -30,11 +30,11 @@ Raja Gopala Radhika Manohara (2) [ Deena Lola ... ]
 
 ## Lyrics (Devanagari)
 
-राज गोपाल राधिका मनोहर
+राजा गोपाल राधिका मनोहर
 दीन लोल गोकुल के बाल
 नंद किशोर नवनीत चोर (2)
 पन्नग शयन परम दयाल
-राज गोपाल राधिका मनोहर (2) [ दीन लोल ... ]
+राजा गोपाल राधिका मनोहर (2) [ दीन लोल ... ]
 ## Meaning
 
 Glory to Lord Gopala (Krishna), the King of Mathura and the beloved of Radha. He is the dear child of Gokula, ever ready to shower His Grace on the forlorn. He is the child of Nanda who stole the hearts of one and all,  the one reclining on the great serpent Adi Sesha and the supreme benefactor of the needy.

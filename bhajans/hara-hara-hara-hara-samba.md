@@ -35,8 +35,8 @@ Parthi Puri Paramesha Shiva [ Vibhuti Sundara ... ]
 हर हर हर हर साम्ब शिव
 विभूति सुंदर साई शिव
 गंगाधर हर गौरी शिव
-त्रिशूल धरी त्रिनेत्र शिव
-पर्ती पूरी परमेष शिव [ विभूति सुंदर ... ]
+त्रिशूल धारी त्रिनेत्र शिव
+पर्ती पुरी परमेश शिव [ विभूति सुंदर ... ]
 ## Meaning
 
 Chant the name of Shiva the three-eyed destroyer of evil. He bears the Ganges and the trident; chant the name of Sai Shiva of Parthi Who is adorned with holy ash.

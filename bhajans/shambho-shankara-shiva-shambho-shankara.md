@@ -32,7 +32,7 @@ Parthi Nayaka Paramesha Paahi Maam (2) [ Shambho Shankara ... ]
 
 शम्भो शंकर शिव शम्भो शंकर
 शम्भो शंकर साम्ब सदाशिव शम्भो शंकर
-पर्ती नायक परमेष पाहि माम् (2) [ शम्भो शंकर ... ]
+पर्ती नायक परमेश पाहि माम् (2) [ शम्भो शंकर ... ]
 ## Meaning
 
 Salutations to Lord Sai, the Lord of Puttaparthi, who is none other than Lord Shiva also glorified as Shambho, Shankara, Sadashiva and Paramesha.

@@ -33,7 +33,7 @@ Parthi Pureeshwara Sai Ram [ Raghupathi Raghava ... ]
 ## Lyrics (Devanagari)
 
 श्री राम जय राम जय जय राम
-रघुपति राघव राज राम
+रघुपति राघव राजा राम
 दशरथ नंदन श्री रघु राम
 पर्ती पुरीश्वर साई राम [ रघुपति राघव ... ]
 ## Meaning

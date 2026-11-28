@@ -39,7 +39,7 @@ Sakshathkara Namo Namo (2)
 जगदोद्धार नमो नमो
 प्रणवाकार नमो नमो
 शांतकार नमो नमो
-साक्षातकार नमो नमो (2)
+साक्षात्कार नमो नमो (2)
 ## Meaning
 
 Chant the names of Sai Rama, Sai Krishna, the one residing in Shirdi and in Parthi, the one who is the upholder of this Universe, the one who is the personification of the Primordial sound "OM", the one who is always at Peace and who can appear before the devotee at will.

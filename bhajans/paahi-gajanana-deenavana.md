@@ -35,7 +35,7 @@ Aganita Guna Gana Ananda Dayaka
 पाहि गजानन दीनावन
 सिंदूर वदन श्रित जन पालन [ पाहि गजानन ... ]
 अम्बिका तनय अमराधीश्वर
-अगनित गुण गण आनंद दायक
+अगणित गुण गण आनंद दायक
 ## Meaning
 
 We pray to Lord Ganesha to protect us - the unprotected. O Lord, with Your shining face You bestow welfare on those who surrender and the downtrodden. O the beloved child of Ambika, You are praised by the celestial beings and there is no one parallel to You in granting bliss.

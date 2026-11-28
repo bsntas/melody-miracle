@@ -32,7 +32,7 @@ Shanmukha Natha Shanmukha Natha, Shanmukha Natha Shanmukha Natha
 ## Lyrics (Devanagari)
 
 षण्मुख नाथ षण्मुख नाथ, षण्मुख नाथ षण्मुख नाथ (2)
-ॐ सरवान भाव षण्मुख नाथ गुरु सरवान भाव षण्मुख नाथ
+ॐ शरवण भाव षण्मुख नाथ गुरु शरवण भाव षण्मुख नाथ
 षण्मुख नाथ षण्मुख नाथ, षण्मुख नाथ षण्मुख नाथ
 ## Meaning
 

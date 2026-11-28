@@ -40,7 +40,7 @@ Panduranga Pandari Natha Sai Natha Vittala (Hey) (2)
 शिव शक्ति रूप साई रंग
 पुण्डरीक वरद पांडुरंग
 भक्त जनाश्रय साई रंग
-पांडुरंग पंढरी नाथ साई नाथ विट्टल (हे) (2)
+पांडुरंग पंढरी नाथ साई नाथ विट्ठल (हे) (2)
 ## Meaning
 
 Puttaparthi is my Pandarpur and Lord Sai is verily Lord Panduranga from whom the devotees seek solace. He is the embodiment of Lord Shiva and Shakthi (Parvathi) as well as Lord Hari, the one who blessed His devotee Pundarika. Lord Sai is the same as Lord Vitthala, the Lord of Pandarpur.

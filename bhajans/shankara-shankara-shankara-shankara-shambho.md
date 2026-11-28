@@ -36,7 +36,7 @@ Trishoola Dhari Trinetra Dhari [ Shiva Shambho ... ]
 शिव शम्भो हर शम्भो शिव शिव हर शम्भो
 शिव शम्भो हर शम्भो
 शम्भो शंकर साईश
-त्रिशूल धरी त्रिनेत्र धरी [ शिव शम्भो ... ]
+त्रिशूल धारी त्रिनेत्र धारी [ शिव शम्भो ... ]
 ## Meaning
 
 Salutations to Lord Sai who is none other than Lord Shiva (Shankara), the one who is armed with the Trident and with the third eye on His forehead.

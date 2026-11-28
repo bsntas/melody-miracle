@@ -29,10 +29,10 @@ Savari Vittala Sathya Sai Vittala [ Govinda Gopala ]
 
 ## Lyrics (Devanagari)
 
-जय हरि विट्टल साई श्री हरि विट्टल
-गोविंद गोपाल राधे जय हरि विट्टल
-बाबा विट्टल पर्ती साई विट्टल [ गोविंद गोपाल ]
-सवारी विट्टल सत्य साई विट्टल [ गोविंद गोपाल ]
+जय हरि विट्ठल साई श्री हरि विट्ठल
+गोविंद गोपाल राधे जय हरि विट्ठल
+बाबा विट्ठल पर्ती साई विट्ठल [ गोविंद गोपाल ]
+सवारी विट्ठल सत्य साई विट्ठल [ गोविंद गोपाल ]
 ## Meaning
 
 Sing the Glory of Vittala, Hari, Govinda, Radhey, Gopala who is none else than our dear Sathya Sai Vittala.

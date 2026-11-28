@@ -30,7 +30,7 @@ Tubhyam Sada Bhakthi Krupa Karaya
 ## Lyrics (Devanagari)
 
 नमो नमस्तेतु नमो नामय
-नमो नमस्तेतु मनोनमनाय
+नमो नमस्तेतु मनोन्मनाय
 नमो नमस्तेतु निरामयाय
 तुभ्यं सदा भक्ति कृपा कराय
 ## Meaning

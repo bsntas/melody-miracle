@@ -17,7 +17,7 @@ Parama Purusha Parthi Nivasa Sathya Sai Shankara
 
 ## Lyrics (Devanagari)
 
-दीन बंधू दीन नाथ पाहि साई शंकर
+दीन बंधु दीन नाथ पाहि साई शंकर
 हे त्रिनेत्र हे पवित्र विमल चरित रक्षा माम्
 परम पुरुष पर्ती निवास सत्य साई शंकर
 ## Meaning

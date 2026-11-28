@@ -30,10 +30,10 @@ Shiva Raja Shankara
 
 ## Lyrics (Devanagari)
 
-हे इंदुशेखर राज शिव राज शंकर
-हे इंदुशेखर शम्भो शिव राज शंकर
-ॐ हर हर शिव शिव पिनाक वैभव राज शंकर
-शिव राज शंकर
+हे इंदुशेखर राजा शिव राजा शंकर
+हे इंदुशेखर शम्भो शिव राजा शंकर
+ॐ हर हर शिव शिव पिनाक वैभव राजा शंकर
+शिव राजा शंकर
 ## Meaning
 
 Sing the Glory of Sovereign Lord Shankara (Shiva) who adorns the crescent moon on His head. He is the most auspicious one who holds the Pinaka Bow in His hands.

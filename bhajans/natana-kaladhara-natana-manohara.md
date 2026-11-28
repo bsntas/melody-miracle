@@ -30,8 +30,8 @@ Shiva Sai Shankara Shiva Raja
 
 नटन कलाधर नटन मनोहर
 नर्तन सुंदर नटराज
-शिवकामी सुंदर शिव राज
-शिव साई शंकर शिव राज
+शिवकामी सुंदर शिव राजा
+शिव साई शंकर शिव राजा
 ## Meaning
 
 We pray to Shiva who is the source of all dance forms, heartthrob of Parvathi. His dance form enchants one and all. Beautiful Shiva is none other than Sai who also used to dance charmingly giving joy to his devotees.

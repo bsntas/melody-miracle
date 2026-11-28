@@ -27,9 +27,9 @@ Jayatu Vittala Jaya Vittala [ Rakumayi Vittala ... ]
 
 ## Lyrics (Devanagari)
 
-जयतु विट्टल जय विट्टल
-राकुमायी विट्टल रंग विट्टल [ जयतु विट्टल ... ]
-जयतु विट्टल जय विट्टल [ राकुमायी विट्टल ... ]
+जयतु विट्ठल जय विट्ठल
+राकुमायी विट्ठल रंग विट्ठल [ जयतु विट्ठल ... ]
+जयतु विट्ठल जय विट्ठल [ राकुमायी विट्ठल ... ]
 ## Meaning
 
 Sing the Glory of Vittala, Ranga Vittala and His consort Rakumayi continuously.

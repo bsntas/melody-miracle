@@ -31,7 +31,7 @@ Bhajorey Anatha Natha Sai Rama Govinda [ Bhajo Hari ... ]
 ## Lyrics (Devanagari)
 
 भजो रे सदा भजो राम कृष्ण गोविंद
-भजो हरि दीन बंधू कृष्ण राम गोविंद
+भजो हरि दीन बंधु कृष्ण राम गोविंद
 भजो रे अनाथ नाथ साई राम गोविंद [ भजो हरि ... ]
 ## Meaning
 

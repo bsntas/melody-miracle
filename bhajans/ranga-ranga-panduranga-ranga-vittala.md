@@ -30,12 +30,12 @@ Vittala Krishna Vittala [ Vittala Sai ... ]
 
 ## Lyrics (Devanagari)
 
-रंग रंग पांडुरंग रंग विट्टल
-विट्टल कृष्ण विट्टल
-विट्टल साई विट्टल [ रंग रंग ... ]
+रंग रंग पांडुरंग रंग विट्ठल
+विट्ठल कृष्ण विट्ठल
+विट्ठल साई विट्ठल [ रंग रंग ... ]
 रुक्मिणी समेत पंढरी नाथ
-पर्ती रंग विट्टल दीन बंधू विट्टल
-विट्टल कृष्ण विट्टल [ विट्टल साई ... ]
+पर्ती रंग विट्ठल दीन बंधु विट्ठल
+विट्ठल कृष्ण विट्ठल [ विट्ठल साई ... ]
 ## Meaning
 
 Chant the name of Lord Panduranga, Vittala and Sai. He is Lord Krishna, installed along with Rukmini as the Lord of Pandharpur. He is our Sai Vittala of Parthi, the saviour of the meek.

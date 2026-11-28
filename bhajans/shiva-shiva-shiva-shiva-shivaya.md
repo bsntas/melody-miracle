@@ -38,7 +38,7 @@ Partheeshwaraya (Sathya Sayeeshwaraya) Namah Om
 अलख निरंजन भाव भय भंजन
 साईश्वराय नमः ॐ
 प्रणव स्वरूप परमेश्वर
-पार्थेष्वरय (सत्य साईश्वराय) नमः ॐ
+पर्तीश्वराय (सत्य साईश्वराय) नमः ॐ
 ## Meaning
 
 Worship Lord Shiva with the mantra "Shivaya Namah Om Haraya Namah Om". Pray to Lord Shiva who is ever pure, who dispels the fear of this materialistic world, who is the personification of the Primordial "Om". He is none other than Lord Sai, Lord of Parthi.

@@ -38,14 +38,14 @@ Har Pal Jeevan Dhyan [ Sundarawa Brija Mohana ... ]
 ## Lyrics (Devanagari)
 
 दर्शन दो मोरे श्याम
-सुंदरव बृज मोहन राधे श्याम
+सुंदरवा बृज मोहन राधे श्याम
 मुरलीधर घन श्याम
 चामर केश सुमधुर भाष
-पीट वासन घन श्याम [ सुंदरव बृज मोहन ... ]
+पीत वसन घन श्याम [ सुंदरवा बृज मोहन ... ]
 कृष्ण अवतार पर्ती विहार
 भजो ह्रदय हरि गुण गान
 भजो हरे कृष्ण नाम भजो रे साई राम
-हर पल जीवन ध्यान [ सुंदरव बृज मोहन ... ]
+हर पल जीवन ध्यान [ सुंदरवा बृज मोहन ... ]
 ## Meaning
 
 Grant Your Divine Darshan, O the most beautiful Lord Krishna of Brija (Brindavan), the Lord of Radha. You are the dark complexioned one playing the Flute. You are the curly haired one draped in yellow silk whose words are nectarine. You have incarnated as Lord Sai at Parthi. Chant the name and sing the glory of the Lord, O Heart! Sing the name and meditate on Lord Krishna and Sai every moment of life.

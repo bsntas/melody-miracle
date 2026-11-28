@@ -43,9 +43,9 @@ Mana Mohana Govardhana Dhari [ Vande Keshavam ... ]
 जय मुरली गान विलोल
 जय राधे श्याम गोपाल
 नंद नंदन श्यामल वदन [ वन्दे केशवम् ... ]
-कमल नयन पीतमबर धरी
+कमल नयन पीताम्बर धारी
 चक्र सुदर्शन भाव भय हारी
-मन मोहन गोवर्धन धरी [ वन्दे केशवम् ... ]
+मन मोहन गोवर्धन धारी [ वन्दे केशवम् ... ]
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

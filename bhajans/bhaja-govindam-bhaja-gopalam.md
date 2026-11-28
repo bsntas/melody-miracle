@@ -34,9 +34,9 @@ Poorna Avataram Sai Bhajo
 भज गोविंदम् भज गोपालं
 परमानन्दं श्याम भजो
 नित्यानन्दम ब्रह्मानंदम
-सत्चिदानन्दम श्याम भजो
+सच्चिदानंदम् श्याम भजो
 प्रेम स्वरूपं दीन दयालं
-पूर्ण अवतराम साई भजो
+पूर्ण अवतारम् साई भजो
 ## Meaning
 
 Oh Eternally blissful Lord Shyam, we sing and dwell on Your divine names of Govinda and Gopala. You are the embodiment of truth, awareness and bliss. You are the embodiment of love and compassion. We adore You as the complete incarnation Sai.

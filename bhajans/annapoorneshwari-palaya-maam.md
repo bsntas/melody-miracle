@@ -40,9 +40,9 @@ Chira Sukha Dayini Palaya
 श्री भुवनेश्वरी पालय माम्
 श्री जगदीश्वरी पालय
 पर्ती पुरीश्वरी पालय माम्
-पाहि माहेश्वरी पालय
-सुंदर रूपी पालय माम्
-चीर सुख दायिनी पालय
+पाहि महेश्वरी पालय
+सुंदर रूपे पालय माम्
+चिर सुख दायिनी पालय
 ## Meaning
 
 O Mother, You are the nourisher, sustainer and protector of the universe. O Mother Sai, You are beauty personified and the one who gives wealth and comforts.

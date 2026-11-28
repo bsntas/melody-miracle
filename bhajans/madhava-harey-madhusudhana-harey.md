@@ -35,8 +35,8 @@ Sai Satchidananda Harey
 माधव हरे मधुसूदन हरे
 यादव हरे यदु नंदन हरे
 केशव हरे राधा कृष्ण हरे
-जनार्धन मन मोहन हरे
-साई सत्चिदानंद हरे
+जनार्दन मन मोहन हरे
+साई सच्चिदानंद हरे
 ## Meaning
 
 Chant the different names of Lord Krishna, of Yadava lineage, Madhava, Madhusudhana, the charmer of the minds and hearts of devotees and the very embodiment of Truth, Awareness and Bliss.

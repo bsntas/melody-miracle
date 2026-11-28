@@ -119,7 +119,7 @@ Namō namaḥ śrīguru pādukābhyām ||
 बोध प्रदाभ्यां डरत मोक्षदाभ्यां
 नमो नमः श्रीगुरु पादुकाभ्याम् ॥
 
---------- गुरु पादुक स्तोत्रम ---------
+--------- गुरु पादुका स्तोत्रम ---------
 ## Meaning
 
 1. It helps to cross the endless ocean of samsara (worldly existence), becoming a boat, and it confers devotion to the Guru. Worshipping them, one reaches the dominion of renunciation itself. Salutations again and again unto the holy Padukas (sandals) of the Guru.

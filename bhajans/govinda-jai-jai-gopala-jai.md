@@ -30,9 +30,9 @@ Radha Ramana Hari Govinda Jai Jai (2)
 ## Lyrics (Devanagari)
 
 गोविंद जय जय गोपाल जय जय
-राधा रमन हरि गोविंद जय जय
+राधा रमण हरि गोविंद जय जय
 गोविंद जय जय गोपाल जय जय (3)
-राधा रमन हरि गोविंद जय जय (2)
+राधा रमण हरि गोविंद जय जय (2)
 ## Meaning
 
 Victory and salutations to Govinda Gopala who is the Lord of Radha.

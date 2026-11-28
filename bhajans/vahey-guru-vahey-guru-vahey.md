@@ -46,9 +46,9 @@ Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ji Bolo
 कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण जी बोलो
 नित्य नित्य जपिये कृष्ण नाम जी बोलो
 गोविंद जय जय गोपाल जय जय
-राधा रमन हरि गोविंद जय जय
+राधा रमण हरि गोविंद जय जय
 गोविंद जय जय गोपाल जय जय
-राधा रमन हरि गोविंद जय जय
+राधा रमण हरि गोविंद जय जय
 ## Meaning
 
 Always chant the names of the Divine Preceptor Vahey Guru, Lords Rama, Krishna, Shiva, Dattatreya and Govinda who is the beloved of Radha. Victory to Lord Govinda  and Gopala (names of Lord Krishna).

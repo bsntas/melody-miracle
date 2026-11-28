@@ -29,7 +29,7 @@ Parameshwara Sutha (Parthi Pureeshwara) Palaya Maam
 ## Lyrics (Devanagari)
 
 पार्वती तनय बाल गजानन
-सूर्य कोटि सम प्रभ
+सूर्य कोटि सम प्रभा
 जय शुभ दायक विश्व विधाता
 परमेश्वर सुत (पर्ती पुरीश्वर) पालय माम्
 ## Meaning

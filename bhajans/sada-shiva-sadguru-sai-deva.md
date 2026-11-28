@@ -33,7 +33,7 @@ Satchidananda Guru Sai Deva
 ज़ोहराष्ट्र बुद्ध अल्लाह गुरु देव
 गुरु नानक येशु नाथ गुरु देव
 सत्य साई सद्गुरु साई देव
-सत्चिदानंद गुरु साई देव
+सच्चिदानंद गुरु साई देव
 ## Meaning
 
 Take refuge at the feet of the true Guru, Sathya Sai, who is none other than Brahma, Vishnu, Shiva, Zoroaster, Buddha, Allah, Jesus, Guru Nanak and the embodiment of truth, awareness and bliss.

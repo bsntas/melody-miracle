@@ -22,8 +22,8 @@ Parameshwaraya Parama Pavitraya [ Gangadharaya Sai ... ]
 लिंगोद्भवकर साई शिवोम (2)
 गङ्गाधराय साई शिवोम [ लिंगोद्भवकर साई ... ]
 प्रेम स्वरूपाय भुवनेश्वराय
-प्राणवकाराय साई शिवोम
-परमेश्वराय परम पवित्रय [ गङ्गाधराय साई ... ]
+प्रणवाकाराय साई शिवोम
+परमेश्वराय परम पवित्राय [ गङ्गाधराय साई ... ]
 ## Meaning
 
 Sing the Glory of Lord Sai who is none other than Lord Shiva supporting the Ganges. Lord Sai is the source of the Lingam (creative power). He is the Lord of the Universe, the personification of Love and the form of the Primeval Sound Om. Glory to the Supremely Sacred Lord Sai.

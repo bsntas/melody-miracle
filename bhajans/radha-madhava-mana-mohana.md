@@ -35,7 +35,7 @@ Madhuvana Sanchari Janardhana
 श्याम मुकुंद मधुसूदन [ राधा माधव ... ]
 कृष्ण मुरारी यदु नंदन
 मंदार गिरिधारी गोपालन
-मधुवन संचारी जनार्धन
+मधुवन संचारी जनार्दन
 ## Meaning
 
 Sing the praises of Lord Madhava (Krishna) who regales the mind of devotees, the dark complexioned Lord of the Yadu clan, the slayer of demons Mura and Madhu. He is the protector who held aloft the Mandara mountain and moves about in the forests of Madhu (Madhuvan - Brindavan).

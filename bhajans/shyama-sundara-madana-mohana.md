@@ -31,7 +31,7 @@ Madhava Hari Madhava Hari Madhava Giridhari
 ## Lyrics (Devanagari)
 
 श्याम सुंदर मदन मोहन
-मोर मकुट धरी
+मोर मकुट धारी
 माधव हरि माधव हरि माधव गिरिधारी
 ## Meaning
 

@@ -34,11 +34,11 @@ Panduranga Panduranga Panduranga Panduranga (3) [Vittala Jaya ...]
 ## Lyrics (Devanagari)
 
 हे कृष्ण हे कृष्ण
-विट्टल जय पांडुरंग पांडुरंग
+विट्ठल जय पांडुरंग पांडुरंग
 नंद किशोर श्याम गोपाल
 श्याम गोपाल मदन गोपाल (2)
-विट्टल जय पांडुरंग पांडुरंग
-पांडुरंग पांडुरंग पांडुरंग पांडुरंग (3) [विट्टल जय ...]
+विट्ठल जय पांडुरंग पांडुरंग
+पांडुरंग पांडुरंग पांडुरंग पांडुरंग (3) [विट्ठल जय ...]
 ## Meaning
 
 Chant the names of Panduranga, Vittala, and of the dark complexioned, enchanting Gopala who is the son of Nanda.
