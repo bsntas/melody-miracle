@@ -32,7 +32,7 @@ Hara Trishoola Dhari Hey Tripurari Sai Murari Namah Shivaya
 ## Lyrics (Devanagari)
 
 हर त्रिशूल धारी हे त्रिपुरारी गंगाधरी नमः शिवाय (2)
-दम दम दम दम डम डम डमरू बाजे
+डम डम डम डम डम डम डमरू बाजे
 घन घन घन घन घंटा घंटा बाजे
 हर त्रिशूल धारी हे त्रिपुरारी साई मुरारी नमः शिवाय
 ## Meaning
