@@ -26,7 +26,7 @@ Lowest Note: G1 / E♭Highest Note: M1 / F (higher octave)* Western notes are in
 ## Lyrics
 
 Aao Aao Hey Bhagawan
-Sab Jeevan Ke Karo Kalyan [ Aao Aao ... ]
+Sarva Jeevan Ke Kalyan [ Aao Aao ... ]
 Tum Ho Parama Krupa Ke Sagar
 Tum Ho Guna Mandir Nata Naagara
 Tum Ho Sathya Sanathana Swami

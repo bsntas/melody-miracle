@@ -27,7 +27,7 @@ Bhaja Mana Krishna Gopal
 Bhaja Krishna Gopal Bhajo Manarey [ Bhaja Mana ... ]
 Yadu Nanda Gopal Bhajorey
 Mukunda Gopal Bhajorey
-Bhaja Govindam Bhaja Govindam Bhaja Govindam Bhajarey (2)
+Bhaja Govindam Bhaja Govindam Bhaja Govindam Bhajorey (2)
 
 ## Meaning
 

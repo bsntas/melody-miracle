@@ -26,9 +26,9 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 Jaya Pandari Natha Panduranga Pundalika Varada
 Jaya Parthi Pureesha Pavana Naama Prashanthi Sayeesha
-Jaya Vittala Vittala Paahi Jaya Vithoba Rakhumayi
+Jaya Vittala Vittala Paahi Jaya Vithoba Rakumayi
 Sri Nikethana Srinivasa Shritha Jana Paripala
-Paramanda Vigraha Ananda Lola Pandari Pura Vasa
+Paramananda Vigraha Ananda Lola Pandari Pura Vasa
 Jaya Parthipuri Vasa [ Jaya Vittala ... ]
 
 ## Meaning

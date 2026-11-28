@@ -28,7 +28,7 @@ Eshwaramba Nandana Sai Prabho [ Partheeshwara Sri ]
 Eshwar Allah Sri Sai Rama Naam
 Buddha Zohrashtra Sai Krishna Naam
 Madhava Mohana Sai Narayana
-Prema Avatara Prabhu Sai Rama
+Prema Avatara Prabhu Sai Rama Naam
 
 ## Meaning
 

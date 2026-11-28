@@ -24,10 +24,10 @@ Lowest Note: p / G (lower octave)Highest Note: R1 / C# (higher octave)* Western 
 
 ## Lyrics
 
-Hum Sab Boley&nbsp;Namah Shivaya&nbsp;Hara Hara Hara Hara Mahadeva, Hara Hara Hara Hara Mahadeva
+Hum Sab Boley Namah Shivaya Hara Hara Hara Hara Mahadeva, Hara Hara Hara Hara Mahadeva
 Terey Dhyan Mey Khoyen Hum Sab Nis Din Tera Bhajan Karoon
 Hara Hara Hara Hara Mahadeva, Hara Hara Hara Hara Mahadeva
-Tum Hi Badey Dayalu Ho Shankar Tum Hi Badey&nbsp;Krupalu
+Tum Hi Badey Dayalu Ho Shankar Tum Hi Badey Krupalu
 Sathya Sai Hai Naam Tumhara Jag Ke Tum Rakhwaley Ho [ Hara Hara ... ]
 Namah Shivaya Namah Shivaya (8)
 

@@ -25,7 +25,7 @@ Notes:S G2 P N2 D2 SS N2 D2 P G2 P G2 R2 G2 SIn the Key of C:C E G B A C C B A G
 
 Jagadodharini Mata Durga Jagadodharini Ma
 Jago Jago Ma Jago Jago Ma Jago Jago Ma Janani
-Hey Gowri Devi Rana Chandi Devi
+Hey Durga Devi Rana Chandi Devi
 Hey Shiva Ramana Jago Ma (2)
 Jago Jagadodharini Ma
 

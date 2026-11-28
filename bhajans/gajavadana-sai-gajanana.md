@@ -26,7 +26,7 @@ Notes:S R2 G2 P N2 SS N2 P G2 R2 SIn the Key of C:C D E G B C C B G E D C
 Gajavadana Sai Gajanana
 Gajanana Hey Shubhanana [ Gajavadana ... ]
 Buddhi Pradayaka Gajanana
-Siddhi Vinayaka Gajanana
+Siddhi Vinayaka Shubhanana
 Moksha Pradayaka Gajanana
 Mangala Dayaka Shubhanana
 Gajanana Shubhanana [ Gajanana Hey ... ]

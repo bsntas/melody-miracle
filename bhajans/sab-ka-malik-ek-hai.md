@@ -26,7 +26,7 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 
 Sab Ka Malik Ek Hai Sai Tum Ho Bhagawan
 Sarva Dharma Priya Ram Parthi Pureeshwara Ram
-Manava Seva Madhava Sab Ko Seva Karo
+Manava Seva Madhava Seva Sab Ko Seva Karo
 Bhajan Bina Sukh Shanthi Nahin Sai Bhajan Karo
 Prem Se Sab Ko Seva Karo Sai Bhajan Karo
 

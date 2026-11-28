@@ -30,7 +30,7 @@ Devar Muvar Potrum Veda Nayaka
 Devadi Devane Vinayaka
 Valvinaigal Neekkum Parthi Nayaka
 Vendum Varam Thandhidum Vinayaka
-Mounathin Muzhu Porule Nayaka
+Monathin Muzhu Porule Nayaka
 Mukkannan Maindhane Vinayaka
 
 ## Meaning

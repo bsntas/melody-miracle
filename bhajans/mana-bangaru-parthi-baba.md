@@ -24,7 +24,7 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 ## Lyrics
 
 Mana Bangaru Parthi Baba
-Mana Shringara Vadana Sai [ Mana Bangaru ]
+Mana Shringara Vadana Sai [ Mana Bangaru ... ]
 Antaryami Baba
 Sarva Antaryami Sai (Mana)
 

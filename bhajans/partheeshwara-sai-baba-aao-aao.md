@@ -27,7 +27,7 @@ Lowest Note: d1 / G# (lower octave)Highest Note: N1 / B♭* Western notes are in
 Partheeshwara Sai Baba Aao Aao Sai Nandalala
 Jagadeesha Daya Sagara
 Paramesha Krupa Sagara
-Jai Jai Sai Ram, Bolo Jai Jai Sai Ram
+Jai Jai Sai Ram, Bolo Jai Jai Sai Ram (4)
 
 ## Meaning
 
