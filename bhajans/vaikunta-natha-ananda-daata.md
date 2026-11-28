@@ -25,7 +25,7 @@ Lowest Note: S / CHighest Note: P / G (higher octave)* Western notes are in the 
 ## Lyrics
 
 Vaikunta Natha Ananda Daata
-Alakha Niranjana Sai 
+Alakha Niranjana Sai
 Sathya Swaroopa Sai Mahesha
 Dharma Swaroopa Sai Mahesha
 Shanthi Swaroopa Sai Mahesha

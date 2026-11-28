@@ -28,8 +28,8 @@ Raghava Raghuvara Rama Bhajo
 Mandara Giridhara Shyama Bhajo [ Raghava Raghuvara ... ]
 Tulasidas Prabho Rama Bhajo
 Meera Mohana Shyam Bhajo
-Raghupathi Raghava Rama Bhajo Murali Mohana Shyama Bhajo
-Nanda Nandana Shyama Bhajo Dasharatha Nandana Rama Bhajo 
+Raghupathi Raghava Rama Bhajo Murali Madhava Shyama Bhajo
+Nanda Nandana Shyama Bhajo Dasharatha Nandana Rama Bhajo
 Sai Sundara Naama Bhajo
 
 ## Meaning

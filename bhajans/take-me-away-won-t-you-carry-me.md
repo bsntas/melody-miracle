@@ -29,6 +29,8 @@ Take me away, won’t You carry me
 Let me rest in Your arms for a while
 Take me away, won't You carry me
 Let me bathe in the sweetness of Your smile
+
+O Baba (O Swami), take me away
 Sai Baba (O Swami) take me away
 
 ## Audio

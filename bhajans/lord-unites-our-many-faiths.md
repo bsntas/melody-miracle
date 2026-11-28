@@ -25,11 +25,11 @@ Notes:* showing details for Mohanam / BhoopS R2 G2 P D2 SS D2 P G2 R2 SIn the Ke
 ## Lyrics
 
 The Lord unites our many faiths
- Sai brings us together
- Allah Jesus Buddha and Nanak
- You are Zoroastra and Mahavir
- You are Rama, You are Krishna
- You are everything to me (2)
+Sai brings us together
+Allah Jesus Buddha and Nanak
+You are Zoroastra and Mahavir
+You are Rama, You are Krishna
+You are everything to me (2)
 
 ## Audio
 

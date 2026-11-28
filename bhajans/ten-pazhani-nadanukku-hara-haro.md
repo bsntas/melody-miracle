@@ -30,8 +30,8 @@ Hara Haro Hara Muruga Hara Haro Hara
 Hara Haro Hara Shanmuga Hara Haro Hara
 Swamimalai Nadanukku Hara Haro Hara
 Thiruchendur Velanukku Hara Haro Hara
-Parthipuri Nadanukku Hara Haro Hara 
-Shakthi Vadivelanukku Hara Haro Hara 
+Parthipuri Nadanukku Hara Haro Hara
+Shakthi Vadivelanukku Hara Haro Hara
 Hara Haro Hara Muruga Hara Haro Hara
 Hara Haro Hara Shanmuga Hara Haro Hara
 

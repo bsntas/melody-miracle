@@ -28,12 +28,18 @@ The Lord gave the world such a beautiful sound
 Om, Om, Om, Hari Om
 The Lord gave the world such a beautiful sound
 Om, Om, Om, Hari Om
+
+Hari Om, Hari Om, Hari Om, Hari Om
 Om, Om, Om, Hari Om
 Hari Om, Hari Om, Hari Om, Hari Om
 Om, Om, Om, Hari Om
+
+From the silence of nothing the Lord gave the Word
 Om, Om, Om, Hari Om
 From the sound of God came this beautiful world
 Om, Om, Om, Hari Om
+
+Hari Om, Hari Om, Hari Om, Hari Om
 Om, Om, Om, Hari Om
 Hari Om, Hari Om, Hari Om, Hari Om
 Om, Om, Om, Hari Om

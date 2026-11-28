@@ -26,14 +26,20 @@ S R2 G2 P D2 SS D2 P G2 R2 SIn the Key of C:C D E G A C C A G E D C
 ## Lyrics
 
 The Grace Of The Lord
+
+Felt a love so strong, a truth so real,
 I awoke to be reborn, my purpose revealed,
 Time stood still, the day I turned toward,
 The sweet love of God and, beheld the Grace of the Lord.
+
+The Grace of the Lord, (Grace of the Lord)
 The Grace of the Lord, (Grace of the Lord)
 I cry when I feel the Grace of the Lord,
 The Grace of the Lord, (Grace of the Lord)
 The Grace of the Lord, (Grace of the Lord)
 I'm a child in the Grace, the Grace of the Lord.
+
+And the lighting cracked, the thunder rolled,
 Angels wept tears of joy, the day Jesus rose,
 And perfect peace, that sacred reward,
 Filled my soul with the Grace, the Grace of the Lord.

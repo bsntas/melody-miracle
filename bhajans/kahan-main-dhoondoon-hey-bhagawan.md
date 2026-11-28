@@ -27,7 +27,7 @@ Kahan Main Dhoondoon Hey Bhagawan
 Darshan Do Darshan Do
 Darsha Dikhao Merey Sai Bhagawan
 Kahin Mandir Mey Kahin Masjid Mey
-Apna Hrudaya Mey Hai Bhagawan
+Apney Hrudaya Mey Hai Bhagawan
 Kahin Teerath Mey Kahin Moorat Mey
 Parthi Puri Ke Prabhu Sai Bhagawan
 Darshan Do Darshan Do [ Darsha Dikhao ... ]

@@ -27,13 +27,29 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 ## Lyrics
 
 We Are One
+
+Sai Baba I feel Your love in my heart (2x)
 Let Your love shine from my heart to all (2x)
+
+Sai Baba a shining star, a light to guide the way (2x)
 We are one, Sai Baba, Sai Baba we are one (2x)
+
+Sai Baba Your love embrace in my life (2x)
 Fills me with the sweetest love and light (2x)
+
+Sai Baba this is a dream, Your grace will help me wait (2x)
 We are one, Sai Baba, Sai Baba we are one (2x)
+
+Sai Baba I feel Your love in my heart
 Let your love shine from my heart to all
+
+Sai Baba a shining star, a light to guide the way (2x)
 We are one, Sai Baba, Sai Baba we are one
+
+Sai Baba Your love embrace in my life
 Fills me with the sweetest love and light
+
+Sai Baba this is a dream, Your grace will help me wait
 We are one, Sai Baba, Sai Baba we are one (3x)
 
 ## Audio

@@ -29,6 +29,8 @@ Open My Eyes to You
 Let Me Remember You
 Lord Draw Me Near To You
 
+Om Sai Ram Jai Om Sai Ram (4)
+
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/we-need-worship-you.mp3)

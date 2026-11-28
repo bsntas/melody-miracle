@@ -24,10 +24,10 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G1 / E♭ (higher octave)* We
 
 ## Lyrics
 
-Rama Sita Krishna Radha Vitthala Rakhumayi Jai Jai Vittala Rakhumayi (2)
-Surdas Prabhu Karuna Sagara Vittala Rakhumayi
-Meera Ke Prabhu Giridhara Naagara Vittala Rakhumayi
-Sai Natha Prabhu Gaana Manohara Vittala Rakhumayi Jai Jai Vittala Rakhumayi
+Rama Sita Krishna Radha Vitthala Rakumayi Jai Jai Vittala Rakumayi (2)
+Surdas Prabhu Karuna Sagara Vittala Rakumayi
+Meera Ke Prabhu Giridhara Naagara Vittala Rakumayi
+Sai Natha Prabhu Gaana Manohara Vittala Rakumayi Jai Jai Vittala Rakumayi
 Vittala Vittala Vittala Jai Jai (3)
 Vittala Jai Jai Panduranga Jai Jai
 Vittala Vittala Vittala Jai Jai

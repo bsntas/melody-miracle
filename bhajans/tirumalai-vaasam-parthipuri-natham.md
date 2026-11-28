@@ -28,6 +28,8 @@ Saptagiri Vaasam Shankha Chakra Dharam
 Gada Padma Charanam Shubham
 Parthipuri Natham Bhajey
 Narayana Sai Harey
+
+Govinda Govinda Venkata Ramana Govinda
 Govinda Govinda Narayana Hari Govinda (2)
 Govinda Govinda Parthi Pureesha Govinda
 

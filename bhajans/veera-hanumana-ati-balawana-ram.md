@@ -25,6 +25,8 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 Veera Hanumana Ati Balawana Ram Naam Rasiyarey
 Hey Prabhu Mana (Ho Tapovana) Basiyarey [ Veera Hanumana ... ]
+
+Rama Lakshmana Janaki Jai Bolo Hanuman Ki (2)  [ Veera Hanumana ... ]
 Sita Ram Jai Sita Ram Radhey Shyam Jai Radhey Shyam (2) [ Veera Hanumana ... ]
 Raghupathi Raghava Raja Ram Patitha Pavana Sita Ram (2) [ Veera Hanumana ... ]
 

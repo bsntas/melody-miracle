@@ -23,7 +23,7 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 ## Lyrics
 
-Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey (2) 
+Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey (2)
 (Bhajorey) Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey
 
 ## Meaning

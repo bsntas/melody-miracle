@@ -26,6 +26,8 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 ## Lyrics
 
 To The One
+
+Baba my Lord, when I feel there's one to love me
 I see Your eyes full of compassion and love looking at me
 When I feel all alone and there’s no one to help me
 I find Your hands everywhere ready to hold and uplift me

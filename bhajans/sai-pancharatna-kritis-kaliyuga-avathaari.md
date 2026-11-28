@@ -30,7 +30,7 @@ Kaliyuga Avathaari Bhagawan Sri Sathya Sai
 Paalithajana Mangalakaari Paavana Chitraa Thata Vihaari
 (Anupallavi)
 
-Prema Sudhaapooram Sevaa Soundarya Bhaasitham 
+Prema Sudhaapooram Sevaa Soundarya Bhaasitham
 (Charanam)
 
 1. Darahaasa Vilasitha Vadana Sarojam
@@ -45,7 +45,7 @@ Sathya Sankalpa Paramaardhamo
 Parulu Parule Kaadhu Paramaathmaroopulana
 Bruhath Sevaa Pradaayakaa
 
-4. Ganga Jatadhara Kataaksha Veekshanamuna Upponge Sai Ganga 
+4. Ganga Jatadhara Kataaksha Veekshanamuna Upponge Sai Ganga
 Sujala Pathakamanaga Daahaarthula Aarthi Deerpanga
 
 5. Divya Bhishagvarudu Adbhutha Bhavaroga Nivaarana Samardhudu

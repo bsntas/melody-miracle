@@ -28,6 +28,8 @@ Pazhani Giri Vasa Parvathi Nandana
 Pranavakaara Shiva Subrahmanya
 Skanda Kumara Valli Nayaka
 Deena Janavana Parthi Nayaka
+
+Vel Vel Muruga Vetrivel Muruga
 Vel Vel Muruga Vadivel Muruga
 Vel Vel Muruga Vetrivel Muruga
 

@@ -29,8 +29,12 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 You mean everything to me Lord, You are everything I see
 You are the sun, You are the moon
 You are the love in my heart
+
+You mean everything to me Lord, You are everything I see
 You are the Earth, You are the sea
 You are the truth in my heart
+
+You mean everything to me Lord, You are everything I see
 You are the fruit, You are the tree
 You are the God in my heart
 

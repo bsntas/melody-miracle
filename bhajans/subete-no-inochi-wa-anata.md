@@ -31,6 +31,8 @@ Nani yori mo Tsuyoku, Tamashi he to Hibiku
 Sathya Sai Baba, Sathya Sai Baba
 Warera wo Michibikita mou Sathya Sai Baba no Ai
 
+Sathya Sai Baba, Sathya Sai Baba
+
 ## Meaning
 
 O Lord Sathya Sai, everything in this world was born for You. Everything is God, Everything is Love. Any word You speak is sweet. You give me the strength to return to You. Sathya Sai Baba, Your love has guided us.

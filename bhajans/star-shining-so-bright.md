@@ -24,15 +24,15 @@ Notes:* showing details for Shankarabharanam / BilawalS R2 G2 M1 P D2 N2 SS N2 D
 ## Lyrics
 
 The star is shining so bright
- Everything is going to be alright
- Remember the Lord within
- And everything is going to be alright
- When you have no one to turn to
- Surrender yourself at His Feet
- Loving Jesus will be by your side
- Our Savior is by our side
- The star is shining so bright
- Everything is going to be alright
+Everything is going to be alright
+Remember the Lord within
+And everything is going to be alright
+When you have no one to turn to
+Surrender yourself at His Feet
+Loving Jesus will be by your side
+Our Savior is by our side
+The star is shining so bright
+Everything is going to be alright
 
 ## Audio
 

@@ -29,6 +29,8 @@ There’s only One Light ... only One Light
 There’s only One Light in this world
 The Truth is we’re part of the very same Heart
 And there’s only One Light in this world
+
+We are all part of One Heart
 All Spirit in kind
 We are all part of One Heart
 Part of a Love Divine

@@ -26,12 +26,18 @@ S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C B A G 
 ## Lyrics
 
 You Are Alive In Our Hearts
+
+Sri Sathya Sai Baba
 You are alive in our hearts
 You are there to give us comfort
 When we come to You in prayer
+
+Make us worthy of Your guidance
 Your grace, Your blessings, and Your truth
 You will always be our refuge
 When we give our all to You
+
+Sri Sathya Sai Baba
 We sing Your name up high
 Sri Sathya Sai Baba
 You live always in our hearts

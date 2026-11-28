@@ -27,9 +27,13 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 
 Thank you Sai, thank you Sai, for being so good to us
 Thank you Sai, thank you Sai, You bless us with Your love
+
+When we are thirsty You fill our cup
 When we are lonely You give us love
 When we are drowning You part the sea
 When we get angry You give us peace [ Thank you Sai ... ]
+
+No other Avatar has ever done like this
 You're counseling the masses filling them with bliss
 You're all we'll ever need till the horizon skies
 Swami give us the future You want with Your eyes [ Thank you Sai ... ]

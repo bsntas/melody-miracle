@@ -35,10 +35,14 @@ and that is what creation is made up of
 Sathya Sai, Sathya Sai, Sathya Sai Babaji (2x)
 Shirdi Sai, Sathya Sai, Prema Sai Babaji
 Sathya Sai, You and I, Sathya Sai Babaji
+
+And every evening when the sun goes down,
 In its same bright orange dress
 I feel the touch of Sathya Sai,
 His love, His tenderness
 As He enters the temple of my loving heart
+
+[ He is Love ... You and I, Sathya Sai Babaji ]
 
 ## Audio
 

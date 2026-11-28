@@ -29,8 +29,12 @@ There is love all around, only love to be found (3x)
 There is Sai all around, only Sai to be found (3x)
 There is joy all around, only joy to be found (3x)
 There is God all around, only God to be found (3x)
+
+There is love all around, only love to be found
 There is Sai all around, only Sai to be found
 There is joy all around, only joy to be found
+
+There is God all around, only God to be found (2x)
 There is God
 
 ## Audio

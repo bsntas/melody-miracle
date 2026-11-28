@@ -24,13 +24,13 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 ## Lyrics
 
-Rama Anarada Marokka Sari Rama Anarada 
-Rama Ante Ragamu Tolagunu 
-Krishna Anarada Marokka Sari Krishna Anarada 
-Krishna Ante Kashtamu Tolagunu 
-Sai Anarada Marokka Sari Sai Anarada 
-Sai Ante Soukyamu Kalugunu 
-Baba Anarada Marokka Sari Baba Anarada 
+Rama Anarada Marokka Sari Rama Anarada
+Rama Ante Ragamu Tolagunu
+Krishna Anarada Marokka Sari Krishna Anarada
+Krishna Ante Kashtamu Tolagunu
+Sai Anarada Marokka Sari Sai Anarada
+Sai Ante Soukyamu Kalugunu
+Baba Anarada Marokka Sari Baba Anarada
 Baba Ante Badhalu Theeranu
 
 ## Meaning

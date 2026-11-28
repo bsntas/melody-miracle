@@ -25,7 +25,7 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Jhule Mey Jhule Merey Sai Ram
-Sathya Sai Ram Merey Bhagawan [ Jhulana Jhule ... ]
+Sathya Sai Ram Merey Bhagawan [ Jhule Mey ... ]
 Eshwaramba Nandana Jaya Jaya Ram
 Man Mandir Mey Jhule Sai Ram [ Sathya Sai ... ]
 

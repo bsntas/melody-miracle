@@ -31,11 +31,15 @@ Round Yon Virgin, Mother And Child
 Holy Infant, Tender And Mild
 Sleep In Heavenly Peace,
 Sleep In Heavenly Peace.
+
+Silent Night, Holy Night
 Son Of God, Love's Pure Light
 Radiant Beams From Thy Holy Face
 With The Dawn Of Redeeming Grace,
 Jesus, Lord At Thy Birth
 Jesus, Lord At Thy Birth.
+
+Silent Night, Holy Night
 Shepherds Quake, At The Sight
 Glories Stream From Heaven Above
 Heavenly, Hosts Sing Hallelujah.

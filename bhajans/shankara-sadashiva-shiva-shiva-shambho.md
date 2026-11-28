@@ -28,6 +28,8 @@ Bala Shashi Vibhushana Hara Hara Shambho
 Omkara Roopa Sai Shiva Shiva Shambho
 Om Namah Shivaya Hara Hara Shambho
 
+Om Namah Shivaya (4)
+
 ## Meaning
 
 Chant the name of Lord Shiva, who is adorned with sacred ash and has crescent of moon on His head, who is the Primordial "Om" personified.

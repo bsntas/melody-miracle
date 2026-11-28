@@ -27,14 +27,30 @@ S R2 G1 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B♭ C C
 ## Lyrics
 
 The name most sacred
+
+CHORUS
 The name most sacred, Sai Baba (2x)
 Sai Baba, Sai Baba, Sai Baba, Sai Baba
+
+The way to freedom, Sai Baba  (2x)
 The Holy of all Holies, Sai Baba  (2x)
 The guru of all gurus, Sai Baba  (2x)
+
+(CHORUS)
+
+The living Ganges, Sai Baba  (2x)
 The walking Gayatri, Sai Baba
+The breathing Himalayas, Sai Baba  (2x)
+
+(CHORUS)
+
 The breathing Himalayas, Sai Baba  (2x)
 The living God, Sai Baba  (2x)
 The heart of the universe, Sai Baba  (2x)
+
+(CHORUS)
+
+Sai Baba, Sai Baba, Sai Baba, Sai Baba
 The name most sacred, Sai Baba
 
 ## Audio

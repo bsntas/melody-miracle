@@ -31,10 +31,14 @@ Service is peace, service is joy, service is God indeed
 Sathya Sai, soham
 Divine Mother, soham
 Divine Father, soham
+
+Love is service, love is truth, love is God
 Love is peace, love is compassion, love is God indeed
 Jesus Christ, soham
 Divine Mother, soham
 Divine Father, soham
+
+Truth is love, truth is peace, truth is God
 Truth is service, truth is dharma, truth is God indeed
 Shirdi Baba, soham
 Divine Mother, soham

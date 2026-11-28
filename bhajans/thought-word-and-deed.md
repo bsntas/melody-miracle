@@ -17,6 +17,8 @@ In thought, word, and deed.
 Life is not so easy,
 But if we're to be free;
 We must create unity, between the following three.
+
+Think good, speak good, do good,
 This should be our creed.
 Serving others as we should,
 In thought, word, and deed.

@@ -27,7 +27,7 @@ Paramam Pavithram Baba Vibhuthim
 Paramam Vichithram Leela Vibhuthim
 Paramartha Ishtartha Moksha Pradanam
 Baba Vibhuthim Idham Ashrayami (Sai)
-&nbsp;
+
 * The Vibhuti Mantra was originally sung as a bhajan (devotional song). The 3rd line was composed as 'Paramartha Ishtartha Moksha Pradatham'. Please see video for details.
 
 

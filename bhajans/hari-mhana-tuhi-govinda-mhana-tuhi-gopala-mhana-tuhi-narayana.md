@@ -30,6 +30,9 @@ Shyama Mhana Radha Shyama Mhana Radha Shyama Mhana Sai Shyama Mhana
 Shyama Mhana Ghanashyama Mhana Megha Shyama Mhana Sai Shyama Mhana
 Esha Mhana Sarvesha Mhana Partheesha Mhana Sayeesha Mhana
 Govinda Gopala Hari Narayana (3)
+Vitthala Vitthala Panduranga Vitthala
+Vitthala Vitthala Parthi Ranga Vitthala
+Vitthala Vitthala Sai Ranga Vitthala
 
 ## Meaning
 

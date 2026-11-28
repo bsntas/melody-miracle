@@ -25,10 +25,10 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 We bow to Him who removes all obstacles,
- We bow to Ganapathi Sai Ganesh
- We bow to Him who can do all miracles,
- We bow to Ganapathi Sai Ganesh
- Ganapathi Deva, Ganapathi Deva, Ganapathi Deva Sai Ganesh (2)
+We bow to Ganapathi Sai Ganesh
+We bow to Him who can do all miracles,
+We bow to Ganapathi Sai Ganesh
+Ganapathi Deva, Ganapathi Deva, Ganapathi Deva Sai Ganesh (2)
 
 ## Audio
 
