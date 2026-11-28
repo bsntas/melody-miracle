@@ -25,7 +25,7 @@ Tum Ho Karuna Nidhan (Baba) [ Darshan Do ... ]
 तुम्ही हो माता पिता तुम्ही हो
 तुम हो दीन दयाल (बाबा) [ दर्शन दो ... ]
 दुखी जानो के भक्त जानो के
-तुम हो करुणा निधन (बाबा) [ दर्शन दो ... ]
+तुम हो करुणा निधान (बाबा) [ दर्शन दो ... ]
 ## Meaning
 
 O Lord Sai, please grant us the vision of Your Divine Form. O merciful Lord Baba, You are our Protector, Father, and Mother. You are the treasure house of compassion for the afflicted devotees.
