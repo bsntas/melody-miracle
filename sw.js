@@ -1,6 +1,6 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261129.3';
+const CACHE = 'melody-miracle-20261129.4'; // index.html: Funds rupee icon redrawn as a stroke icon
 
 // Per-file version strings — must match exactly what index.html and app.js request.
 const V_APP        = '20261129.1'; // app.js (UI refresh: calendar-tile session cards, quiet raga/beat line in bhajan list)
