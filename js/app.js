@@ -5385,6 +5385,19 @@ class App {
     const initials = canonName.split(/\s+/).map(w => w[0] || '').slice(0, 2).join('').toUpperCase() || '?';
     const pitchShort = usualPitch ? (usualPitch.split(' / ')[1] || usualPitch.split(' ')[0]) : null;
 
+    // Variety: when each bhajan first entered the singer's repertoire. "New" =
+    // first sung in the last 90 days — surfaced to nudge fresh picks over repeats.
+    const NEW_WINDOW_DAYS = 90;
+    const firstSung = {};
+    for (const e of bhajans) {
+      const d = e.sessionDate || '';
+      if (d && (!firstSung[e.bhajan_id] || d < firstSung[e.bhajan_id])) firstSung[e.bhajan_id] = d;
+    }
+    const cutoff = new Date(Date.now() - NEW_WINDOW_DAYS * 86400000).toISOString().slice(0, 10);
+    const isNew = id => (firstSung[id] || '') >= cutoff;
+    const newCount = uniqueBhajans.filter(b => isNew(b.id)).length;
+    const repeatCount = bhajans.length - uniqueBhajans.length;
+
     document.getElementById('singer-content').innerHTML = `
       <div class="singer-header">
         <div class="singer-big-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,30%)">${initials}</div>
@@ -5394,6 +5407,8 @@ class App {
           <div class="singer-stats-row">
             <span class="singer-stat-pill">${sessions.length} session${sessions.length !== 1 ? 's' : ''}</span>
             <span class="singer-stat-pill">${bhajans.length} sung</span>
+            <span class="singer-stat-pill">${uniqueBhajans.length} unique</span>
+            ${newCount ? `<span class="singer-stat-pill new-pill" title="First sung in the last 3 months">${newCount} new</span>` : ''}
             ${pitchShort ? `<span class="singer-stat-pill pitch-pill">Key: ${escHtml(pitchShort)}</span>` : ''}
           </div>
         </div>
@@ -5431,15 +5446,20 @@ class App {
 
       <div class="section-header section-header-spaced">
         <h3 class="section-title">Bhajans Sung</h3>
-        <span class="section-count">${uniqueBhajans.length} unique</span>
+        <span class="section-count">${uniqueBhajans.length} unique · ${newCount} new</span>
       </div>
+      ${uniqueBhajans.length ? `<p class="singer-variety-note">${newCount
+        ? `${newCount} new bhajan${newCount !== 1 ? 's' : ''} added in the last 3 months`
+        : 'No new bhajans in the last 3 months'}${repeatCount > 0
+        ? ` · ${repeatCount} repeat${repeatCount !== 1 ? 's' : ''} overall`
+        : ''}. Try something new next time!</p>` : ''}
 
       ${uniqueBhajans.length
         ? `<div class="bhajan-list">
             ${uniqueBhajans.map(b => `
               <div class="singer-bhajan-item" data-bhajan-id="${b.id}">
                 <div class="bhajan-item-main">
-                  <div class="bhajan-item-title">${escHtml(b.title || b.id)}</div>
+                  <div class="bhajan-item-title">${escHtml(b.title || b.id)}${isNew(b.id) ? ' <span class="singer-new-tag">New</span>' : ''}</div>
                   ${b.lastPitch ? `<div class="bhajan-item-meta">Last key: ${escHtml(b.lastPitch.split(' / ')[1] || b.lastPitch)}</div>` : ''}
                 </div>
                 <span class="singer-bhajan-count">${b.count}×</span>
