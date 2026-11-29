@@ -1564,6 +1564,12 @@ a.rank-name:hover { color: var(--saffron); }
 .singer-bhajan-item:hover { background: color-mix(in srgb, var(--saffron-bg) 70%, var(--surface)); }
 .singer-bhajan-item:active { background: var(--saffron-bg); }
 .singer-bhajan-item .bhajan-item-main { flex: 1; min-width: 0; }
+.singer-new-tag {
+  display: inline-block; vertical-align: middle; margin-left: 0.3rem;
+  font-size: 0.62rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase;
+  padding: 0.05rem 0.4rem; border-radius: 999px;
+  background: var(--green-light); color: var(--green);
+}
 .singer-bhajan-count {
   font-size: 0.72rem; font-weight: 700; color: var(--saffron-dark);
   background: var(--saffron-bg); padding: 0.15rem 0.5rem;
@@ -2042,6 +2048,8 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   background: var(--surface-2); color: var(--text-2); font-weight: 500;
 }
 .pitch-pill { background: var(--saffron-bg); color: var(--saffron-dark); }
+.new-pill { background: var(--green-light); color: var(--green); }
+.singer-variety-note { font-size: 0.8rem; color: var(--text-2); margin: -0.25rem 0 0.6rem; }
 .singer-big-avatar {
   width: 64px; height: 64px; border-radius: 50%; display: flex;
   align-items: center; justify-content: center;
