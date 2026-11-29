@@ -1819,25 +1819,37 @@ class App {
       ? `<span class="session-card-badge badge-live">LIVE</span>`
       : s.isBackdated
       ? `<span class="session-card-badge badge-backdated">Backdated</span>`
-      : `<span class="session-card-badge badge-completed">${bCount} bhajans</span>`;
+      : '';
 
     const singerLinks = singers.slice(0, 3)
       .map(n => `<a href="#singer/${encodeURIComponent(this._canonName(n))}" class="singer-link">${escHtml(n)}</a>`)
       .join(', ');
     const singerExtra = singers.length > 3 ? ` +${singers.length - 3}` : '';
 
+    // Calendar tile: weekday / day / month, with the year only when it isn't this year
+    const d = s.date ? new Date(s.date + 'T00:00:00') : null;
+    const valid = d && !isNaN(d);
+    const dateTile = valid
+      ? `<div class="session-card-cal" aria-hidden="true">
+          <span class="scc-dow">${d.toLocaleDateString('en-IN', { weekday: 'short' })}</span>
+          <span class="scc-day">${d.getDate()}</span>
+          <span class="scc-mon">${d.toLocaleDateString('en-IN', { month: 'short' })}${d.getFullYear() !== new Date().getFullYear() ? ` ’${String(d.getFullYear()).slice(2)}` : ''}</span>
+        </div>`
+      : '';
+
     return `<div class="session-card" data-id="${s.id}">
-      <div class="session-card-header">
-        <div>
-          <div class="session-card-date">${formatDate(s.date)}</div>
+      ${dateTile}
+      <div class="session-card-body">
+        <div class="session-card-header">
           <div class="session-card-label">${escHtml(s.label || 'Bhajan Session')}</div>
+          ${badge}
         </div>
-        ${badge}
-      </div>
-      <div class="session-card-meta">
-        ${singerLinks ? `<span class="session-meta-item session-meta-singers">${ICONS.persons} ${singerLinks}${singerExtra}</span>` : ''}
-        <span class="session-meta-item">${ICONS.music} ${bCount} bhajan${bCount !== 1 ? 's' : ''}</span>
-        ${s.duration ? `<span class="session-meta-item">${ICONS.clock} ${this._formatDuration(s.duration)}</span>` : ''}
+        <span class="sr-only">${formatDate(s.date)}</span>
+        <div class="session-card-meta">
+          <span class="session-meta-item">${ICONS.music} ${bCount} bhajan${bCount !== 1 ? 's' : ''}</span>
+          ${s.duration ? `<span class="session-meta-item">${ICONS.clock} ${this._formatDuration(s.duration)}</span>` : ''}
+        </div>
+        ${singerLinks ? `<div class="session-card-singers session-meta-singers">${ICONS.persons}<span>${singerLinks}${singerExtra}</span></div>` : ''}
       </div>
     </div>`;
   }
@@ -2375,10 +2387,9 @@ class App {
       <div class="bhajan-item-tags">
         ${b.tempo ? `<span class="bhajan-tag ${tempoClass}">${escHtml(b.tempo)}</span>` : ''}
         ${b.level ? `<span class="bhajan-tag ${levelClass}">${escHtml(b.level)}</span>` : ''}
-        ${b.raga ? `<span class="bhajan-tag">${escHtml(b.raga.split('/')[0].trim())}</span>` : ''}
-        ${b.beat ? `<span class="bhajan-tag">${escHtml(b.beat)}</span>` : ''}
         ${sungCount ? `<span class="bhajan-tag bhajan-tag-sung">${sungCount}× sung</span>` : ''}
       </div>
+      ${b.raga || b.beat ? `<div class="bhajan-item-meta">${[b.raga ? b.raga.split('/')[0].replace(/^~\s*/, '').trim() : '', b.beat || ''].filter(Boolean).map(escHtml).join('<span aria-hidden="true"> · </span>')}</div>` : ''}
     </div>`;
   }
 
