@@ -1640,6 +1640,9 @@ select.form-input {
 .modal-add-bhajan-box { max-height: 85dvh; display: flex; flex-direction: column; }
 .modal-add-bhajan-box .modal-body { overflow-y: auto; flex: 1; min-height: 0; padding: 0.75rem 1.25rem 0.5rem; overscroll-behavior: contain; scroll-padding-bottom: 1rem; display: flex; flex-direction: column; }
 #mab-step-search { display: flex; flex-direction: column; flex: 1; min-height: 0; }
+/* .search-input has flex: 1 for the Browse row; in this column it would let the
+   input shrink to a sliver when the keyboard squeezes the sheet */
+#mab-search { flex: none; width: 100%; box-shadow: none; }
 .mab-results { flex: 1; min-height: 0; overflow-y: auto; margin-top: 0.5rem; }
 .mab-selected-bhajan {
   background: var(--saffron-bg); border: 1.5px solid var(--saffron-light);
