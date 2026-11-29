@@ -34,11 +34,11 @@ Daya (Krupa) Karo Bhagawan [ Jagadodhara ... ]
 ## Lyrics (Devanagari)
 
 साई (पूर्ण) अवतार पर्ती पुरीश
-जगदोद्धार नमो
+जगदुद्धार नमो
 ईश्वराम्बा नंदन प्रेमावतार
 तुम हो मेरे प्राण (बाबा)
 पर्तीपुरी (शिरडीपुरी) भगवान
-दया (कृपा) करो भगवान [ जगदोद्धार ... ]
+दया (कृपा) करो भगवान [ जगदुद्धार ... ]
 ## Meaning
 
 Salutations to Lord Sai, Lord of Parthi who has incarnated with all the divine attributes. Salutations to the redeemer of the world, an incarnation of love who is the beloved son of Eshwaramba. O Lord who resides at Shirdi and Puttaparthi, You are my very life. Shower Thy mercy on us, O Lord.

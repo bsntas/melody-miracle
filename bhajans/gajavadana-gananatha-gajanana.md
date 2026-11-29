@@ -23,7 +23,7 @@ Sharanam Sharanam Gajanana (2)
 हे शिव नंदन पाहि गजानन
 गजवदन हे गजानन
 मुक्ति प्रदाता शक्ति प्रदाता
-शरणम शरणम गजानन (2)
+शरणम् शरणम् गजानन (2)
 ## Meaning
 
 I take refuge in Lord Ganesha the elephant-faced son of Lord Shiva who bestows strength and liberation.

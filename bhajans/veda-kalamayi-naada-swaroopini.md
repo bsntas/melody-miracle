@@ -34,7 +34,7 @@ Nanabharana Bhooshani Ranjani
 वेद कलामयी नाद स्वरूपिणी
 कदम्ब प्रिय करुणा सागरी
 वीणा वेणु मृदंग विनोदिनी
-ननभरन भूषणी रंजनी
+नानाभरण भूषणी रंजनी
 ## Meaning
 
 Salutations to Mother Saraswathi, the Mother of Vedas and arts. She is the very personification of sound, the one who adorned with various jewels and flowers, the one who loves music, and the one who rejoices in Veena, Flute and Mrudangam (Indian percussion instrument).

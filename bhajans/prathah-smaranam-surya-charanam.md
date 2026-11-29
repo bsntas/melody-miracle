@@ -30,10 +30,10 @@ Aditya Madhuram Shanthi Sadanam
 
 ## Lyrics (Devanagari)
 
-प्रातः स्मरणम सूर्य चरणम
-भानु किरणम् सदा स्मरणम
+प्रातः स्मरणम् सूर्य चरणम्
+भानु किरणम् सदा स्मरणम्
 मालिन्य हरणम् ज्योति भरणं
-आदित्य मधुरं शांति सदनम
+आदित्य मधुरं शांति सदनम्
 ## Meaning
 
 In the early morning, remember and worship the feet of Surya, the Sun God, who shines upon us His brilliant rays. He swiftly removes the blanket of darkness and sweetly provides light that illuminates our world, creating an abode of Divine Peace.

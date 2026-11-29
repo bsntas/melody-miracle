@@ -31,7 +31,7 @@ Nandi Vahana Nagabharana
 त्रिलोचन हे त्रिपुरारी
 गंगा जटाधर गौरी शंकर [ त्रिलोचन ... ]
 पाहि मुरारी जय पर्तीश
-नंदी वाहन नागभरण
+नंदी वाहन नागाभरण
 ## Meaning
 
 O Lord Sai, Lord of Parthi, protect us, You are none other than Lord Shankara who is the Consort of Mother Gowri and the Lord of the three worlds. You are the three-eyed Lord Shankara who adorns the snake as an ornament and who rides on a Bull (Nandi).

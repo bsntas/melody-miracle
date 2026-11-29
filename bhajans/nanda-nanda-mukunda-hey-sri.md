@@ -32,7 +32,7 @@ Sundarakara Sayeesha Sri Hari
 नंद नंद मुकुंद हे श्री हरि
 इंदिरेश यदु नंदन हरि
 मंद हास मधुसूदन हरि
-सुंदरकार साईश श्री हरि
+सुन्दराकार साईश श्री हरि
 ## Meaning
 
 O Lord Krishna, the son and joy of Nanda, You are the child of the Yadavas and the bestower of liberation. You are the Lord of Indra. You are the one with a pleasant smile and the one who killed the demon Madhu. You are the one who has taken the beautiful form of Lord Sai.

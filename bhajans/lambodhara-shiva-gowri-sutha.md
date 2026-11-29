@@ -23,7 +23,7 @@ Shambhu Kumara Gajanana (2)
 हे शिव नंदन बाल गजानन
 गजानन शुभानन [ लम्बोदर शिव ... ]
 हे शिव नंदन भव भय भंजन
-शम्भू कुमार गजानन (2)
+शम्भु कुमार गजानन (2)
 ## Meaning
 
 Chant the name of pot-bellied son of Lord Shiva and Mother Gowri, Lord Gajanana, who destroys the fears of worldly existence and bestows good fortune and auspiciousness.

@@ -30,10 +30,10 @@ Pashupathey Priya Sri Ganesha [ Sharanam Sharanam ... ]
 ## Lyrics (Devanagari)
 
 श्री गणनाथ जय गणनाथ
-शरणम शरणम गणनाथ (2) [ श्री गणनाथ ... ]
+शरणम् शरणम् गणनाथ (2) [ श्री गणनाथ ... ]
 पार्वती नंदन बाल गजानन
 पर्ती पुरीश्वर साई गजानन
-पशुपते प्रिय श्री गणेश [ शरणम शरणम ... ]
+पशुपते प्रिय श्री गणेश [ शरणम् शरणम् ... ]
 ## Meaning
 
 I surrender to You, O Lord Ganesha the leader of ganaas (attendants of Lord Shiva). O son of Parvathi and the dear son of Lord Shiva, You are none other than Sai Gajanana residing in Parthi. I surrender to You.

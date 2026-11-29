@@ -32,11 +32,11 @@ Pranamamyaham Karunakaram
 
 ## Lyrics (Devanagari)
 
-प्रणमाम्यहम गणनायकम (2)
-प्रणमाम्यहम गौरी सुतं
-प्रणमाम्यहम शिव नन्दनम
-प्रणमाम्यहम श्री प्रथम गुरुम
-प्रणमाम्यहम करुणाकरं
+प्रणमाम्यहम् गणनायकम् (2)
+प्रणमाम्यहम् गौरी सुतं
+प्रणमाम्यहम् शिव नन्दनम्
+प्रणमाम्यहम् श्री प्रथम गुरुम
+प्रणमाम्यहम् करुणाकरं
 ## Meaning
 
 We offer ourselves at the Lotus Feet of Lord Ganesha. Ganesha is the son of Mother Gowri (Parvathi) and Lord Shiva. We first worship Lord Ganesha, as He is the embodiment of compassion.

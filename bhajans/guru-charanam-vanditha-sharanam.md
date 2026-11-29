@@ -33,12 +33,12 @@ Namami Divyam Sai Charanam
 
 ## Lyrics (Devanagari)
 
-गुरु चरणम वन्दित शरणम
-साई चरणम वन्दित शरणम [ गुरु चरणम ... ]
+गुरु चरणम् वन्दित शरणम्
+साई चरणम् वन्दित शरणम् [ गुरु चरणम् ... ]
 भक्ति प्रदातम् ज्ञान प्रदातम्
 प्रेम प्रदातम् मोक्ष प्रदातम्
 त्रिलोकेश्वर साई वेद पुरुषं
-नमामि दिव्यम साई चरणम
+नमामि दिव्यम् साई चरणम्
 ## Meaning
 
 Let us worship and surrender at the Lotus feet of our Guru Sai. Lord Sai grants us Devotion, Knowledge, Love and Liberation. O Lord Sai, You are the Lord of the Universe. Our prostrations at Thy lotus feet.

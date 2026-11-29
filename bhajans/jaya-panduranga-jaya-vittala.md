@@ -32,7 +32,7 @@ Purandara Vittala Parama Dayala
 ## Lyrics (Devanagari)
 
 जय पांडुरंग जय विट्ठल
-जगदोद्धार हरि विट्ठल
+जगदुद्धार हरि विट्ठल
 पंढरी नाथ जय हरि विट्ठल
 पुरंदर विट्ठल परम दयाल
 ## Meaning

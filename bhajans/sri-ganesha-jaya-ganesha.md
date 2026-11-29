@@ -34,8 +34,8 @@ Subrahmanyam Subrahmanyam Sai Natha Subrahmanyam
 श्री गणेश जय गणेश, सद्गुरु देव साई गणेश
 पार्वती शंकर हे परमेश
 राम कृष्ण हरि गोविंद विट्ठल
-सुब्रह्मण्यम सुब्रह्मण्यम षण्मुख नाथ सुब्रह्मण्यम
-सुब्रह्मण्यम सुब्रह्मण्यम साई नाथ सुब्रह्मण्यम
+सुब्रह्मण्यम् सुब्रह्मण्यम् षण्मुख नाथ सुब्रह्मण्यम्
+सुब्रह्मण्यम् सुब्रह्मण्यम् साई नाथ सुब्रह्मण्यम्
 ## Meaning
 
 Glory to Lord Ganesha, son of Mother Parvathi and Lord Shiva. O Lord Ganesha, You are none other than Lord Sai. Chant the names of Rama, Krishna, Hari, Govinda, Vittala, Subrahmanya and Lord Sai.

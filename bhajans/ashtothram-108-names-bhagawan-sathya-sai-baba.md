@@ -465,7 +465,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 6. ॐ श्री साई सत्य गुणात्मने नमः
 7. ॐ श्री साई साधु वर्धनाय नमः
 8. ॐ श्री साई साधु जन पोषणाय नमः
-9. ॐ श्री साई सर्व जन्य नमः
+9. ॐ श्री साई सर्वज्ञाय नमः
 10. ॐ श्री साई सर्व जन प्रियाय नमः
 
 11. ॐ श्री साई सर्व शक्ति मूर्तये नमः
@@ -484,9 +484,9 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 23. ॐ श्री साई अपान्तरात्मने नमः
 24. ॐ श्री साई अवतार मूर्तये नमः
 25. ॐ श्री साई सर्व भय निवारिणे नमः
-26. ॐ श्री साई आपस्तंभ सुत्राय नमः
+26. ॐ श्री साई आपस्तंभ सूत्राय नमः
 27. ॐ श्री साई अभय प्रदाय नमः
-28. ॐ श्री साई रत्नाकर वंशोद् भवाय नमः
+28. ॐ श्री साई रत्नाकर वंशोद्भवाय नमः
 29. ॐ श्री साई शिरडी साई अभेद शक्त्यवताराय नमः
 30. ॐ श्री साई शंकराय नमः
 
@@ -496,7 +496,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 34. ॐ श्री साई शक्ति प्रदाय नमः
 35. ॐ श्री साई शरणागत त्राणाय नमः
 36. ॐ श्री साई आनंदाय नमः
-37. ॐ श्री साई आनंद दया नमः
+37. ॐ श्री साई आनंद दाय नमः
 38. ॐ श्री साई आर्त त्राण परायणाय नमः
 39. ॐ श्री साई अनाथ नाथाय नमः
 40. ॐ श्री साई असहाय सहायाय नमः
@@ -507,7 +507,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 44. ॐ श्री साई दीन जन पोषणाय नमः
 45. ॐ श्री साई मूर्ति त्रय स्वरूपाय नमः
 46. ॐ श्री साई मुक्ति प्रदाय नमः
-47. ॐ श्री साई कलुष विदुराय नमः
+47. ॐ श्री साई कलुष विदूराय नमः
 48. ॐ श्री साई करुणा कराय नमः
 49. ॐ श्री साई सर्वाधाराय नमः
 50. ॐ श्री साई सर्व हृद वासिने नमः
@@ -516,7 +516,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 52. ॐ श्री साई सर्व पाप क्षय कराय नमः
 53. ॐ श्री साई सर्व रोग निवारिणे नमः
 54. ॐ श्री साई सर्व बाधा हराय नमः
-55. ॐ श्री साई अनंत नुत कार्टृन नमः
+55. ॐ श्री साई अनंत नुत कर्तृणे नमः
 56. ॐ श्री साई आदि पुरुषाय नमः
 57. ॐ श्री साई आदि शक्तये नमः
 58. ॐ श्री साई अपरूप शक्तिने नमः
@@ -524,7 +524,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 60. ॐ श्री साई काम क्रोध ध्वंसिने नमः
 
 61. ॐ श्री साई कनकाम्बर धारिणे नमः
-62. ॐ श्री साई अद्भुत चार्याय नमः
+62. ॐ श्री साई अद्भुत चर्याय नमः
 63. ॐ श्री साई आपद् बान्धवाय नमः
 64. ॐ श्री साई प्रेमात्मने नमः
 65. ॐ श्री साई प्रेम मूर्तये नमः
@@ -541,7 +541,7 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 75. ॐ श्री साई सुज्ञान मार्ग दर्शकाय नमः
 76. ॐ श्री साई ज्ञान स्वरूपाय नमः
 77. ॐ श्री साई गीता बोधकाय नमः
-78. ॐ श्री साई ज्ञान सिद्धि दया नमः
+78. ॐ श्री साई ज्ञान सिद्धि दाय नमः
 79. ॐ श्री साई सुंदर रूपाय नमः
 80. ॐ श्री साई पुण्य पुरुषाय नमः
 
@@ -553,16 +553,16 @@ Let us bow down to Bhagawan Sri Sathya Sai Baba (the True Divine Mother and Fath
 86. ॐ श्री साई सिद्धि रूपाय नमः
 87. ॐ श्री साई सिद्ध संकल्पाय नमः
 88. ॐ श्री साई आरोग्य प्रदाय नमः
-89. ॐ श्री साई अन्न वस्त्र दया नमः
+89. ॐ श्री साई अन्न वस्त्र दाय नमः
 90. ॐ श्री साई संसार दुख क्षय कराय नमः
 
-91. ॐ श्री साई सर्वा भिस्त प्रदाय नमः
+91. ॐ श्री साई सर्वाभीष्ट प्रदाय नमः
 92. ॐ श्री साई कल्याण गुणाय नमः
 93. ॐ श्री साई कर्म ध्वंसिने नमः
 94. ॐ श्री साई साधु मानस शोभिताय नमः
 95. ॐ श्री साई सर्व माता सम्मताय नमः
 96. ॐ श्री साई साधु मानस परिशोधकाय नमः
-97. ॐ श्री साई साधक अनुग्रह वट वृक्ष प्रतिस्थापकाय नमः
+97. ॐ श्री साई साधक अनुग्रह वट वृक्ष प्रतिष्ठापकाय नमः
 98. ॐ श्री साई सकल संशय हराय नमः
 99. ॐ श्री साई सकल तत्व बोधकाय नमः
 100. ॐ श्री साई योगीश्वराय नमः
@@ -600,7 +600,7 @@ Who promotes the quality of piety, righteousness
 8. ॐ श्री साई साधु जन पोषणाय नमः
 Who sustains and shelters virtuous persons
 
-9. ॐ श्री साई सर्व जन्य नमः
+9. ॐ श्री साई सर्वज्ञाय नमः
 Who is omniscient
 
 10. ॐ श्री साई सर्व जन प्रियाय नमः
@@ -651,13 +651,13 @@ Who is embodiment of Incarnation
 25. ॐ श्री साई सर्व भय निवारिणे नमः
 Who removes all fears
 
-26. ॐ श्री साई आपस्तंभ सुत्राय नमः
+26. ॐ श्री साई आपस्तंभ सूत्राय नमः
 Who is born in the lineage of Sage Apastambha
 
 27. ॐ श्री साई अभय प्रदाय नमः
 Who bestows freedom from fear and anxiety
 
-28. ॐ श्री साई रत्नाकर वंशोद् भवाय नमः
+28. ॐ श्री साई रत्नाकर वंशोद्भवाय नमः
 Who is born in the dynasty of Ratnakar (gems among men)
 
 29. ॐ श्री साई शिरडी साई अभेद शक्त्यवताराय नमः
@@ -684,7 +684,7 @@ Who is the Savior of those who surrender
 36. ॐ श्री साई आनंदाय नमः
 Who is Bliss personified
 
-37. ॐ श्री साई आनंद दया नमः
+37. ॐ श्री साई आनंद दाय नमः
 Who grants Bliss
 
 38. ॐ श्री साई आर्त त्राण परायणाय नमः
@@ -714,7 +714,7 @@ Who is verily the embodiment of the Trinity: Brahama; Vishnu and Maheshwara
 46. ॐ श्री साई मुक्ति प्रदाय नमः
 Who grants liberation
 
-47. ॐ श्री साई कलुष विदुराय नमः
+47. ॐ श्री साई कलुष विदूराय नमः
 Who is the remover of defects and faults
 
 48. ॐ श्री साई करुणा कराय नमः
@@ -738,7 +738,7 @@ Who is the remover of all diseases
 54. ॐ श्री साई सर्व बाधा हराय नमः
 Who removes all sufferings and impediments
 
-55. ॐ श्री साई अनंत नुत कार्टृन नमः
+55. ॐ श्री साई अनंत नुत कर्तृणे नमः
 Who is the creator and is praised endlessly
 
 56. ॐ श्री साई आदि पुरुषाय नमः
@@ -759,7 +759,7 @@ Who destroys desire and anger
 61. ॐ श्री साई कनकाम्बर धारिणे नमः
 Who wears golden (orange) colored robe
 
-62. ॐ श्री साई अद्भुत चार्याय नमः
+62. ॐ श्री साई अद्भुत चर्याय नमः
 Who performs astonishing, unprecedented deeds
 
 63. ॐ श्री साई आपद् बान्धवाय नमः
@@ -807,7 +807,7 @@ Who is the Embodiment of All Knowledge
 77. ॐ श्री साई गीता बोधकाय नमः
 Who is the giver and teacher of the Holy Bhagavad Geeta
 
-78. ॐ श्री साई ज्ञान सिद्धि दया नमः
+78. ॐ श्री साई ज्ञान सिद्धि दाय नमः
 Who grants the attainment of wisdom
 
 79. ॐ श्री साई सुंदर रूपाय नमः
@@ -840,13 +840,13 @@ Whose Will is immediately effective
 88. ॐ श्री साई आरोग्य प्रदाय नमः
 Who grants good health
 
-89. ॐ श्री साई अन्न वस्त्र दया नमः
+89. ॐ श्री साई अन्न वस्त्र दाय नमः
 Who is the Sustainer of all Beings, by providing food, shelter and clothing
 
 90. ॐ श्री साई संसार दुख क्षय कराय नमः
 Who is the destroyer of sorrows and sufferings of the objective world
 
-91. ॐ श्री साई सर्वा भिस्त प्रदाय नमः
+91. ॐ श्री साई सर्वाभीष्ट प्रदाय नमः
 Who grants all desirable objects
 
 92. ॐ श्री साई कल्याण गुणाय नमः
@@ -864,7 +864,7 @@ Who accepts all faiths
 96. ॐ श्री साई साधु मानस परिशोधकाय नमः
 Who purifies the mind of spiritual aspirants
 
-97. ॐ श्री साई साधक अनुग्रह वट वृक्ष प्रतिस्थापकाय नमः
+97. ॐ श्री साई साधक अनुग्रह वट वृक्ष प्रतिष्ठापकाय नमः
 Who planted a banyan tree as a boon to spiritual aspirants
 
 98. ॐ श्री साई सकल संशय हराय नमः

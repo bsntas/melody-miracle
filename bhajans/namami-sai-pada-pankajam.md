@@ -31,10 +31,10 @@ Karomi Sai Sankeertanam
 
 ## Lyrics (Devanagari)
 
-नमामि साई पद पंकजम
+नमामि साई पद पंकजम्
 स्मरामि साई नामामृतम्
 भजामि साई चरणाम्बुजम्
-करोमि साई संकीर्तनम
+करोमि साई संकीर्तनम्
 ## Meaning
 
 Let us worship the Lotus Feet of Lord Sai, meditate upon the nectar of His Name, sing the glory of His Divine Lotus Feet and perform the singing of His glory.

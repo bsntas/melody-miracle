@@ -29,9 +29,9 @@ Kali Yuga Sai Krishna Gopala
 ## Lyrics (Devanagari)
 
 राधा जीवन रास विलोल
-राकुमायी विट्ठल विट्ठल बाल
+रखुमाई विट्ठल विट्ठल बाल
 गोपी वल्लभ गोकुल बाल (2)
-काली युग साई कृष्ण गोपाल
+कलियुग साई कृष्ण गोपाल
 ## Meaning
 
 Glory to Lord Gopala (Krishna), the very life of Radha and the one who performed the celestial dance with the cowherds. Glory to the consort of Rakhumayi, Lord Vittala. Glory to the beloved cowherd boy of Gokula. Glory to Lord Sai who has incarnated in the present Kali age and who is verily Lord Krishna.

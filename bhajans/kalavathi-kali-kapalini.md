@@ -34,7 +34,7 @@ Jagadodharini Durga Bhavani
 कलावती काली कपालिनी
 देवी सरस्वती वेद नारायणी [ कलावती काली ... ]
 मंगल गौरी माता महेश्वरी
-जगदोद्धारिणी दुर्गा भवानी
+जगदुद्धारिणी दुर्गा भवानी
 ## Meaning
 
 Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship Mother Saraswathi, Goddess of knowledge and wisdom, from whom the Vedas emanated; Worship the Supreme Mother Gowri, who confers auspiciousness and is the savior of the Universe.

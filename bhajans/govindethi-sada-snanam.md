@@ -33,8 +33,8 @@ Sada Govinda Keertanam
 
 गोविन्देति सदा स्नानं
 गोविन्देति सदा जपं
-गोविन्देति सदा ध्यानम
-सदा गोविंद कीर्तनम
+गोविन्देति सदा ध्यानम्
+सदा गोविंद कीर्तनम्
 ## Meaning
 
 Always immerse (wash sins away) yourself in the name of Lord Govinda. Always chant, meditate and sing on the name of Govinda.

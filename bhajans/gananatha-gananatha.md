@@ -34,10 +34,10 @@ Jagadodhara Jaya Gananatha [ Sharanam ... ]
 
 गणनाथ गणनाथ
 मूषिक वाहन जय गणनाथ
-शरणम शरणम गणनाथ [ गणनाथ ... ]
+शरणम् शरणम् गणनाथ [ गणनाथ ... ]
 सिद्धि विनायक गणनाथ
 बुद्धि प्रदायक गणनाथ
-जगदोद्धार जय गणनाथ [ शरणम ... ]
+जगदुद्धार जय गणनाथ [ शरणम् ... ]
 ## Meaning
 
 Oh Lord of the Lords, Ganesha, victory to Thee whose vehicle is a mouse. You are the bestower of all powers, success and intellectual prowess. Oh Lord, the sustainer of the entire creation, we surrender at Your Lotus Feet.

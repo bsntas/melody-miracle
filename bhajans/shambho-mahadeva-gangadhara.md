@@ -35,7 +35,7 @@ Sharanam Sharanam Shiva Shaktheeshwara
 चंद्रशेखर साईश्वर
 साईश्वर
 साईश्वर सत्य साईश्वर [ चंद्रशेखर ]
-शरणम शरणम शिव शक्तीश्वर
+शरणम् शरणम् शिव शक्तीश्वर
 ## Meaning
 
 Chant the names Lord Shiva (Also called Shambho, Mahadeva, Shankara and Sadashiva) - the One who adorns the crescent moon on His head and the sacred river Ganges in His Matted Locks. He is none other than the Lord Sai of Parthi.

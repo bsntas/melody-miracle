@@ -37,7 +37,7 @@ Kali Yuga Varada Namo [ Krishna Mukunda ... ]
 अरविन्दाक्ष अलंकृत केश
 अति सुकुमार नमो
 अभय प्रदाता जगत परिपाल
-काली युग वरद नमो [ कृष्ण मुकुंद ... ]
+कलियुग वरद नमो [ कृष्ण मुकुंद ... ]
 ## Meaning
 
 Salutations to You, O enchanting Lord Sai, with the flute in Your hands, You are none other than Lord Krishna also called Mukunda, Madhusudhana, the lotus-eyed one with the decorated hair. O extremely tender and gentle one, the destroyer of fear, the ruler of the Universe and the blessing of the Kaliyuga (age of Kali), our salutations to You.

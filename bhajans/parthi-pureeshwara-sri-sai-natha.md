@@ -37,7 +37,7 @@ Sundara Nayanabhi Ram [ Sita Ram... ]
 दीनोद्धारण भव भय हरण
 जानकी जीवन राम
 अलख निरंजन असुर निखंडन
-सुंदर नयनाभि राम [ सीता राम... ]
+सुंदर नयनाभिराम [ सीता राम... ]
 ## Meaning
 
 Oh Lord of Parthi! You are extremely merciful. Victory to Lord Rama, the Lord of Sita. You are the saviour of the meek, the destroyer of the fear, bondage of the birth and death. You are the very life of Janaki (Sita). Victory to the Lord who is unknowable and blemishless, who destroyed the demonic hordes and the one with the beautiful eyes.

@@ -34,7 +34,7 @@ Sri Rama Rama Rama Sharanam Tava Rama Ram
 श्री राम राम राम रघुवीर राम राम
 श्री राम राम राम भरताग्रज राम राम
 श्री राम राम राम रणधीर राम राम
-श्री राम राम राम शरणम तव राम राम
+श्री राम राम राम शरणम् तव राम राम
 ## Meaning
 
 I surrender to Thee, O valorous Lord Rama of the Raghu Dynasty, the one who is the elder brother of Bharata.

@@ -35,7 +35,7 @@ Govardhanodhari Gopala
 गिरिधर बाल गोपाल (हरे)
 गोविंद गोविंद गोपाल [ गिरिधर बाल ... ]
 गोपी लोल गोपाल
-गोवर्धनधारी गोपाल
+गोवर्धनोद्धारी गोपाल
 ## Meaning
 
 Glory to Lord Krishna, the cowherd boy who danced with the Gopis and the one who lifted the Govardhana mountain.

@@ -30,9 +30,9 @@ Parthi Nayaka Prashanthi Dayaka, Ayyappa Sharaname Swami Ayyappa Sharaname
 
 ## Lyrics (Tamil)
 
-அய்யப்ப ஷரணமே (3) சுவாமி அய்யப்ப ஷரணமே (2)
-சபரிநாயக ஷாந்தி தாயக, அய்யப்ப ஷரணமே சுவாமி அய்யப்ப ஷரணமே
-பர்த்தி நாயக பிரசாந்தி தாயக, அய்யப்ப ஷரணமே சுவாமி அய்யப்ப ஷரணமே
+அய்யப்ப சரணமே (3) சுவாமி அய்யப்ப சரணமே (2)
+சபரிநாயக சாந்தி தாயக, அய்யப்ப சரணமே சுவாமி அய்யப்ப சரணமே
+பர்த்தி நாயக பிரசாந்தி தாயக, அய்யப்ப சரணமே சுவாமி அய்யப்ப சரணமே
 ## Meaning
 
 Take refuge in Ayyappa, the Lord of Sabari mountain and Puttaparthi, who bestows supreme peace.

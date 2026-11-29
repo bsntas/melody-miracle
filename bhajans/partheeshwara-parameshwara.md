@@ -33,7 +33,7 @@ Jagadodhara Jatadhara [ Pavana Naama ... ]
 पर्तीश्वर परमेश्वर
 पावन नाम साईश्वर
 जगदीश्वर हृदयेश्वर
-जगदोद्धार जटाधर [ पावन नाम ... ]
+जगदुद्धार जटाधर [ पावन नाम ... ]
 ## Meaning
 
 Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sing the beautiful name of He who is the Lord of the Universe and the one who resides in our hearts, the Sustainer of Creation, the long-tressed Lord with the glorious name.

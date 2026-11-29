@@ -33,8 +33,8 @@ Sundara Naama Sugunabhi Rama
 
 आत्मा राम आनंद नाम
 आनंद मोहन श्री परंधाम [ आत्मा राम ... ]
-मयाभी राम मानस प्रेम
-सुंदर नाम सुगुणभि राम
+मायाभिराम मानस प्रेम
+सुंदर नाम सुगुणाभिराम
 ## Meaning
 
 O Lord Rama, the indweller of hearts, Your form gives happiness, bliss and love. You are the embodiment of virtues who assumed an illusive form of a human being.

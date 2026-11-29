@@ -35,7 +35,7 @@ Dhimithaka Dhimithaka Digambaresha
 (हे) सदा निरंजन भव भय भंजन शिव शिव साईश [ भज मोह ... ]
 डम डम डम डम डमरू महेश
 धिमिथक धिमिथक दिगम्बरेश
-(हे) शांतकार सगुण प्रसन्न शिव शिव साईश
+(हे) शान्ताकार सगुण प्रसन्न शिव शिव साईश
 ## Meaning
 
 Let the praises flow passionately to Sai Shiva, the Lord of Puttaparthi, who is the supremely sacred one. Always without blemishes, Lord Sai Shiva is the remover of fear and ignorance in this world. He dances rhythmically to the beat of the drum. Lord Sai Shiva is the embodiment of peace, happiness, and all the good qualities in this world.

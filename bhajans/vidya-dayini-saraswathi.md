@@ -36,7 +36,7 @@ Moukta Haari Bhagawathi
 वेद माता भगवती
 वाग्विलासिनी वीणा वादिनी
 विद्या धारी भगवती
-मूकत हारी भगवती
+मुक्ता हारी भगवती
 ## Meaning
 
 Salutations to the Goddess Saraswathi, the Mother of the Vedas. She is the Goddess of speech who plays the Veena. Glory to Mother Saraswathi, the source of wisdom, who wears a necklace of pearls.

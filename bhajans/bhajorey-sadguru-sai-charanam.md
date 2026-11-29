@@ -29,10 +29,10 @@ Paapa Vinashaka Partheesha Charanam
 
 ## Lyrics (Devanagari)
 
-भजो रे सद्गुरु साई चरणम
-पावन चरणम पद्मदल चरणम [ भजो रे सद्गुरु ... ]
-मुक्ति दायक मोहन चरणम
-पाप विनाशक पर्तीश चरणम
+भजो रे सद्गुरु साई चरणम्
+पावन चरणम् पद्मदल चरणम् [ भजो रे सद्गुरु ... ]
+मुक्ति दायक मोहन चरणम्
+पाप विनाशक पर्तीश चरणम्
 ## Meaning
 
 O Mind, worship the Lotus Feet of Divine Preceptor Sai, the sacred and beautiful Feet of Lord Sai, which takes you to liberation and destroys all sins.

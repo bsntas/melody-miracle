@@ -31,8 +31,8 @@ Ananda Sada Adbhuta Ramam
 
 राम राम जय जय राम
 रघुवीरम् रणधीरम् [ राम राम ... ]
-आत्मा रामम अखण्ड रामम
-आनंद सदा अद्भुत रामम
+आत्मा रामम् अखण्ड रामम्
+आनंद सदा अद्भुत रामम्
 ## Meaning
 
 Victory to Lord Rama, the hero of the Raghu dynasty, the illustrious warrior. He is the indwelling Atma, the unique one. He is the wonderful Rama who bestows eternal bliss.

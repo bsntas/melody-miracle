@@ -34,10 +34,10 @@ Shakthi Roopa Shankara Sai
 
 மாதா நீயே மங்கள சாய்
 கீதையும் நீயே கோவிந்த சாய் [ மாதா நீயே … ]
-தண்டையும் நீயே பிரம்ம சாய்
+தந்தையும் நீயே பிரம்ம சாய்
 பிள்ளையும் நீயே பிரேம சாய்
 சுற்றமும் நீயே சுந்தர சாய்
-ஷக்தி ரூப சங்கர சாய்
+சக்தி ரூப சங்கர சாய்
 ## Meaning
 
 O Auspicious Lord Sai, You are our Mother, You are Lord Govinda (Krishna) and You are the Bhagwad Geeta. You are our Father, O Supreme Lord. You are also our child and kin, O loving and beautiful Lord Sai. You are the embodiment of Shakthi (Parvathi) and is verily Lord Shankara (Shiva).

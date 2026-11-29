@@ -31,11 +31,11 @@ Shanmukha Natha Sharavana Deva Subrahmanyam Bol [ Bolo Hara Hara ... ]
 
 ## Lyrics (Devanagari)
 
-सुब्रह्मण्यम बोल हर हर सुब्रह्मण्यम बोल
-बोलो हर हर बोलो शिव शिव सुब्रह्मण्यम बोल
-कंद कुमार वेल मुरुगा सुब्रह्मण्यम बोल [ बोलो हर हर ... ]
-सुब्रह्मण्यम बोल हर हर (शिव शिव) सुब्रह्मण्यम बोल
-षण्मुख नाथ शरवण देव सुब्रह्मण्यम बोल [ बोलो हर हर ... ]
+सुब्रह्मण्यम् बोल हर हर सुब्रह्मण्यम् बोल
+बोलो हर हर बोलो शिव शिव सुब्रह्मण्यम् बोल
+कंद कुमार वेला मुरुगा सुब्रह्मण्यम् बोल [ बोलो हर हर ... ]
+सुब्रह्मण्यम् बोल हर हर (शिव शिव) सुब्रह्मण्यम् बोल
+षण्मुख नाथ शरवण देव सुब्रह्मण्यम् बोल [ बोलो हर हर ... ]
 ## Meaning
 
 Sing the name of Lord Subrahmanya, son of Lord Shiva. He is also praised as Lord Kanda, Shanmukha, and Sharavana. He is the six-faced one who bears the golden spear (Vel).

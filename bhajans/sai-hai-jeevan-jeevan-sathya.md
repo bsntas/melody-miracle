@@ -36,7 +36,7 @@ Charan Lagalo Mujhey Sai Kanhaiya
 साई मेरा जीवन सहारा [ साई है ... ]
 तेरे बिना साई सब है अँधेरा
 पार करो मेरे जीवन नैया
-चरण लागलो मुझे साई कन्हैया
+चरण लगालो मुझे साई कन्हैया
 ## Meaning
 
 O Lord Sathya Sai, You are my life. You are the constant companion and the support in my life. Without Thee there is darkness (ignorance) in my life. Kindly help me to cross the ocean of life and death. O Lord Sai Krishna, accept me at Your Lotus Feet.

@@ -30,12 +30,12 @@ Bhaktha Kanshepa Pradakaram
 
 ## Lyrics (Devanagari)
 
-सदा भजामि गणेश्वरम
-नित्य स्मरामि सर्वेश्वरम [ सदा भजामि ... ]
-धीरम् दया सागरम
+सदा भजामि गणेश्वरम्
+नित्य स्मरामि सर्वेश्वरम् [ सदा भजामि ... ]
+धीरम् दया सागरम्
 भव दूरम् गुह सोदरं
 कारुण्य जलधरम्
-भक्त कंषेप प्रदाकरम्
+भक्त कंषेप प्रदकरम्
 ## Meaning
 
 Chant the name of Lord Ganesha always and constantly remember the Lord of all, the one of valor and the ocean of compassion who removes the fear of birth and death. Glory to the brother of Lord Guha (Lord Subrahmanya), who is an ocean of compassion to His devotees.

@@ -32,9 +32,9 @@ Gnana Pradayaka Sadguru Deva [ Charanam ... ]
 ## Lyrics (Devanagari)
 
 गुरु देव जय देव
-चरणम शरणम साई देव देव
+चरणम् शरणम् साई देव देव
 प्रणव स्वरूप देवादि देव
-ज्ञान प्रदायक सद्गुरु देव [ चरणम ... ]
+ज्ञान प्रदायक सद्गुरु देव [ चरणम् ... ]
 ## Meaning
 
 Victory to our Divine Preceptor and God of Gods, Lord Sai. We surrender to Thee, O Lord, who is the embodiment of Om, the Lord of the Universe and the bestower of wisdom.

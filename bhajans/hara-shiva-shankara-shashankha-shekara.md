@@ -31,7 +31,7 @@ Hara Shiva Shankara Shashankha Shekara Hara Bham Hara Bham Bham Bham Bolo [ Bhav
 ## Lyrics (Devanagari)
 
 हर शिव शंकर शशांक शेखर हर बम हर बम बम बम बोलो
-भव भयंकर गिरिजा शंकर धिमि धिमि धिमि थक नर्तन केलो
+भव भयंकर गिरिजा शंकर धिमि धिमि धिमि तक नर्तन केलो
 हर शिव शंकर शशांक शेखर हर बम हर बम बम बम बोलो [ भव भयंकर ... ]
 ## Meaning
 

@@ -23,9 +23,9 @@ Kanupincha Vayya Na Sai Natha
 పాలింప వయ్యా పర్తీశ్వర
 కరుణింపవే స్వామి కరుణామయ [ పాలింప వయ్యా ... ]
 తల్లియు నీవే తండ్రియు నీవే
-దిక్కులేని వారికీ దైవము నీవే
-ని పదము నమ్మితి ననుబ్రోవ వయ్యా
-కనిపించ వయ్యా న సాయి నాథ
+దిక్కులేని వారికి దైవము నీవే
+నీ పదము నమ్మితి ననుబ్రోవ వయ్యా
+కనుపించ వయ్యా నా సాయి నాథ
 ## Meaning
 
 Shower grace, O Lord of Parthi. You are our mother, father and refuge for the homeless. Let me have Your darshan.

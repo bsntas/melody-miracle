@@ -38,8 +38,8 @@ Sharanam Sharanam Shambhu Kumara (3)
 हिमगिरि नंदिनी प्रिय कुमार
 इह पर सुख दायी भव भय हर
 शरणागत प्रिय षण्मुख नाथ
-शरणम शरणम शम्भू कुमार
-शरणम शरणम शम्भू कुमार (3)
+शरणम् शरणम् शम्भु कुमार
+शरणम् शरणम् शम्भु कुमार (3)
 ## Meaning
 
 Karthikeya is epitome of compassion and the One who grants Liberation. The dear son of Himavan's daughter, confers welfare here and hereafter, destroys the vicious cycle of Births. Oh son of Shambho, I surrender myself to thee.

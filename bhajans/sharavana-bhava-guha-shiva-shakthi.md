@@ -30,10 +30,10 @@ Subrahmanya Deva Sai Bhagawan
 
 ## Lyrics (Tamil)
 
-சரவண பவ குஹா சிவ ஷக்தி பால
-ஷண்முக நாத வடிவேலா
+சரவண பவ குஹா சிவ சக்தி பால
+சண்முக நாத வடிவேலா
 கந்தா குமார கார்த்திகேய
-ஸுப்ரஹ்மண்ய தேவா சாய் பகவான்
+சுப்ரமண்ய தேவா சாய் பகவான்
 ## Meaning
 
 Sharavana is another name for Shiva and Parvathi's son who is also called, Shanmukha, Muruga, Kanda, Kumara, Karthikeya and Subrahmanya Deva. He is none other than Lord Sai.

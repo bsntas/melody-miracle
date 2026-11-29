@@ -40,7 +40,7 @@ Shiva Shakthi Roopane Va Va Va [ Sathya Sayi ... ]
 சத்ய சாயி நாதனே வா வா வா
 ஷிர்டிபுரி வாசனே வா வா வா
 பர்த்திபுரி வாசனே வா வா வா
-சிவ ஷக்தி ரூபனே வா வா வா [ சத்ய சாயி ... ]
+சிவ சக்தி ரூபனே வா வா வா [ சத்ய சாயி ... ]
 ## Meaning
 
 O come, our Divine Preceptor Lord Sathya Sai, the embodiment of true bliss, merciful incarnation of Shiva and Shakthi, and Lord of Shirdi and Parthi.

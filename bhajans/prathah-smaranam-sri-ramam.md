@@ -32,11 +32,11 @@ Bhaja Mana Sai Ramam Ramam
 
 ## Lyrics (Devanagari)
 
-प्रातः स्मरणम श्री रामम
-मुनिजन सेवित श्री रामम [ प्रातः स्मरणम ... ]
-आनंद दायक श्री रामम
-मोक्ष प्रदायक श्री रामम
-भज मन साई रामम रामम
+प्रातः स्मरणम् श्री रामम्
+मुनिजन सेवित श्री रामम् [ प्रातः स्मरणम् ... ]
+आनंद दायक श्री रामम्
+मोक्ष प्रदायक श्री रामम्
+भज मन साई रामम् रामम्
 ## Meaning
 
 Chant the name of Lord Rama in the dawn, the Lord who is worshipped by the sages and noble souls, who bestows happiness and liberation. Chant the name of Lord Sai who is none other than Lord Rama.

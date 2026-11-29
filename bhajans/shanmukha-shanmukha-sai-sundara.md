@@ -33,7 +33,7 @@ Parthi Vihari Pranavakaari [ Shiva (Guru) ... ]
 षण्मुख षण्मुख साई सुंदर
 शिव (गुरु) शरवण भव ॐ
 मंगल गौरी शंकर नंदन [ शिव (गुरु) ... ]
-पर्ती विहारी प्राणवकारी [ शिव (गुरु) ... ]
+पर्ती विहारी प्रणवाकारी [ शिव (गुरु) ... ]
 ## Meaning
 
 Glory to Lord Sai who resides in Parthi and who is the personification of the primordial sound "Om", who is worshipped as Lord Shanmukha and as the Guru, who is the blessed son of Mother Gowri and Lord Shankara.

@@ -36,9 +36,9 @@ Sharanam Sharanam Hey Sai Rama
 साई राम हे घन श्याम
 परम दयाघन आत्मा राम [ साई राम ... ]
 शांत सगुण हरि हर परमात्मा
-भक्त संरक्षक दयाभि राम
+भक्त संरक्षक दयाभिराम
 पतित पावन सत्य साई राम
-शरणम शरणम हे साई राम
+शरणम् शरणम् हे साई राम
 ## Meaning
 
 Salutations to Lord Sai Rama, You are the most compassionate, the virtuous one who safeguards the devotees and the one who uplifts the downtrodden. O Lord, we seek Your protection.

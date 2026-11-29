@@ -33,13 +33,13 @@ Guru Nada Sai Guru Nada
 
 ## Lyrics (Tamil)
 
-அருள் தாரா வருவாய் குரு நாத
+அருள் தாரா வருவாய் குரு நாதா
 பர்த்தி புரீச சாய் மகேச [ அருள் தாரா ... ]
-அன்னையும் நீயே தண்டையும் நீயே
+அன்னையும் நீயே தந்தையும் நீயே
 அருளும் நீயே அனைத்தும் நீயே
 கதி நீயே என சரணமடைந்தோம்
-பரிந்தமை காப்பாய் பர்த்தி புரீச
-குரு நாத சாய் குரு நாத
+பரிந்தெமை காப்பாய் பர்த்தி புரீச
+குரு நாதா சாய் குரு நாதா
 ## Meaning
 
 Grace us with Your presence, our guru Lord Sai. You are full of mercy. You are our mother, father and our all; We surrender to You, our only refuge. Save us Guru Sai, O compassionate one.

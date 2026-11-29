@@ -28,8 +28,8 @@ Karunya Lavanya Akhilandeshwara
 ## Lyrics (Devanagari)
 
 विघ्न विनाशक विनायक (3)
-अम्बा भवानी शिव शम्भू कुमार
-कारुण्य लावण्य अखिलांडेश्वर
+अम्बा भवानी शिव शम्भु कुमार
+कारुण्य लावण्य अखिलाण्डेश्वर
 ## Meaning
 
 Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles in life, who is the son of Lord Shiva and Parvathi (Amba Bhavani), who is compassionate and beautiful and who is the Lord of the Universe.

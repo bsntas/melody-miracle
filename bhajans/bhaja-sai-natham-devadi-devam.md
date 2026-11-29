@@ -32,13 +32,13 @@ Sathya Sai Natham Sadananda Roopam
 
 ## Lyrics (Devanagari)
 
-भज साई नाथम देवादि देवम
-देवादि देवम श्रित जन पालम [ भज साई ... ]
-परम पवित्रम पावन रूपम
+भज साई नाथम् देवादि देवम्
+देवादि देवम् श्रित जन पालम [ भज साई ... ]
+परम पवित्रम् पावन रूपम्
 मंगल दायक मूर्ति स्वरूपं
-जनन मरण विमोचक रूपम
-श्री साई साई नाथम आनंद रूपम
-सत्य साई नाथम सदानंद रूपम
+जनन मरण विमोचक रूपम्
+श्री साई साई नाथम् आनंद रूपम्
+सत्य साई नाथम् सदानंद रूपम्
 ## Meaning
 
 Chant the name of Lord Sai who is the God of gods protecting His devotees. His form is highly sacred and divine which grants auspiciousness. His blissful form redeems one from the cycle of birth and death.

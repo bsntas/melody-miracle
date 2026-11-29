@@ -32,7 +32,7 @@ Bhaja Rakumayi Ranga Vittala [ Panduranga Harey ... ]
 भज रंग हरे विट्ठल
 पांडुरंग हरे विट्ठल
 साई रंग हरे पांडुरंग हरे
-भज राकुमायी रंग विट्ठल [ पांडुरंग हरे ... ]
+भज रखुमाई रंग विट्ठल [ पांडुरंग हरे ... ]
 ## Meaning
 
 Chant the Holy name of Lord Vittala. Glory to Lord Panduranga, the consort of Rakumayi. Sing the glory of Lord Sai who is none other than Lord Vittala.

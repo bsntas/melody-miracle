@@ -31,11 +31,11 @@ Punarapi Janani Jathare Shayanam
 
 ## Lyrics (Devanagari)
 
-गोविंदम् भज मूढ़ माथे (भज)
+गोविंदम् भज मूढ़ मते (भज)
 सम्प्राप्ते सन्निहिते काले
 नहीं नहीं रक्षति डुकृञ् करने [ गोविंदम् भज ... ]
-पुनरपि जननं पुनरपि मरणम
-पुनरपि जननी जठरे शयनम
+पुनरपि जननं पुनरपि मरणम्
+पुनरपि जननी जठरे शयनम्
 ## Meaning
 
 O mind pray to Govinda (Krishna), the protector of cows. O mind, when the time comes, the grammar and recitation of grammar will not help. Again and again we have to take births in the mother's womb, and die, so please remember the name of the Lord Govinda.

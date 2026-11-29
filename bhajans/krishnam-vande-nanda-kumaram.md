@@ -30,10 +30,10 @@ Sita Vallabha Raghukula Tilakam
 
 ## Lyrics (Devanagari)
 
-कृष्णम वन्दे नंद कुमारम्
-राधा वल्लभ नवनीत चोरम
-रामम वन्दे दशरथ तनयम्
-सीता वल्लभ रघुकुल तिलकम
+कृष्णम् वन्दे नंद कुमारम्
+राधा वल्लभ नवनीत चोरम्
+रामम् वन्दे दशरथ तनयम्
+सीता वल्लभ रघुकुल तिलकम्
 ## Meaning
 
 I bow to the little Krishna, the son of Nanda and the consort of Radha and the one who stole butter. I bow to Lord Rama, the son of Dasharatha, consort of Sita and the shining star of Raghu dynasty.

@@ -33,7 +33,7 @@ Jaya Jagavandana Tava Charanam
 आदि पूज्य देव गजानन
 गौरीवर तनय शुभानन [ आदि पूज्य ... ]
 विघ्न विनाशक सिद्धि विनायक
-जय जगवन्दन तव चरणम
+जय जगवन्दन तव चरणम्
 ## Meaning
 
 At the outset, worship Lord Ganesha, son of Mother Gowri who bestows good fortune. He destroys difficulties and grants success. The entire Universe worships His Feet.

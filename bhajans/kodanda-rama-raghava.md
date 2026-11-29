@@ -34,7 +34,7 @@ Dasharatha Nandana Sita Manohara Danava Samhara Daya Nidhey
 
 कोदंड राम राघव जय कल्याण कृष्ण केशव
 गोविंद माधव गोपाल केशव
-नरसिम्ह अच्युत नारायण
+नरसिंह अच्युत नारायण
 दशरथ नंदन सीता मनोहर दानव संहार दया निधे
 ## Meaning
 

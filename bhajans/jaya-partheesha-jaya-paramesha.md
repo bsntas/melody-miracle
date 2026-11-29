@@ -34,8 +34,8 @@ Sharanam Dehi
 जय पर्तीश जय परमेश
 जय गौरीश जय गंगाधर
 जटाधर जय साई शंकर
-विजयी भव तव शरणम देहि
-शरणम देहि
+विजयी भव तव शरणम् देहि
+शरणम् देहि
 ## Meaning
 
 Victory to Lord Shiva, Lord of Gowri, who bears Mother Ganges in His matted locks, who is the personification of Supreme Consciousness, who is Sai Shankara, the Lord of Parthi. O Lord, I sing Your praises and seek Your protection.

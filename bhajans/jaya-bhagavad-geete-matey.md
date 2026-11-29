@@ -31,7 +31,7 @@ Dasha Keshava Nuta Hrdaya Viharini
 मुक्ति दायिनी शक्ति कारिणी
 भक्ति प्रचोदिनी जननी जननी [ जय भगवद ... ]
 आशा महा स्वार्थ संहारिणी
-दश केशव नुत ह्रदय विहारिणी
+दश केशव नुत हृदय विहारिणी
 ## Meaning
 
 Glory to Mother Bhagawad-Gita documented by sage Vyasa. Gita, whose true nature is peace and truth, bestows good luck and fortune in this, and the next life. She is full of good qualities, removes fears, grants strength and liberation, destroys desires of the senses and ego, and extols the Lord, the indweller.

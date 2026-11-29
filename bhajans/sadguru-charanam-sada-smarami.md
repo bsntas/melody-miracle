@@ -28,10 +28,10 @@ Pankaja Charanam Pranamamyaham
 
 ## Lyrics (Devanagari)
 
-सद्गुरु चरणम सदा स्मरामि
-साई चरणम सदा स्मरामि [ सद्गुरु चरणम ]
-शंकर चरणम सदा स्मरामि
-पंकज चरणम प्रणमाम्यहम
+सद्गुरु चरणम् सदा स्मरामि
+साई चरणम् सदा स्मरामि [ सद्गुरु चरणम् ]
+शंकर चरणम् सदा स्मरामि
+पंकज चरणम् प्रणमाम्यहम्
 ## Meaning
 
 Meditate upon the Lotus Feet of Divine Master. I offer obeisance by prostrating at the auspicious Lotus Feet of Lord Sai. Oh Shankara, I constantly meditate on Your Lotus Feet and offer my obeisance.

@@ -35,7 +35,7 @@ Yuga Yuga Manduna Kaguroopa Dariyai
 త్రేతా యుగమున సీత రాముడై
 ద్వాపర యుగమున రాధ లోలుడై
 గీతను ద్రాపిన తారక నాముడై
-యుగ యుగ మందున కాగురూప దారియై
+యుగ యుగ మందున కాగురూప ధరియై
 ## Meaning
 
 Welcome O Lord Krishna, Nanda's Son, the beloved of Radha. In the Age of Treta, You incarnated as Rama. In the Age of Dwapara, You enchanted Radha and taught the Sacred Hymn of Bhagavad Geetha. You are the liberator of humanity and in every Age You are the most beautiful one to look at.

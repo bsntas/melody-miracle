@@ -31,7 +31,7 @@ Pavana Naama Sri Sai Rama
 రావో రావో శ్రీ రఘు రామ్
 కావో ఈ మమ్ము కోదండ రామ [ రావో రావో ... ]
 భవ నాశక భద్రాచల రామ (x2)
-పవన నామ శ్రీ సాయి రామ
+పావన నామ శ్రీ సాయి రామ
 ## Meaning
 
 Oh Sri Rama! Won't you come to us and protect us? O Rama of the Bhadrachala temple, the destroyer of the cycle of birth and death, help us. Protect me, Oh Rama, who bears the Bow and Arrow (Kodanda). Oh Lord Sri Sai Rama - the one with the holy name.

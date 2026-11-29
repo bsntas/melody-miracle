@@ -32,10 +32,10 @@ Unnai Nadi Vandome Emmai Kattarulvaye
 ## Lyrics (Tamil)
 
 சத்ய தெய்வமே புட்டபர்த்தி நாதனே
-எங்கள் வாழ்வில் உண்டான் அன்பை தந்தருள்வாயே
-சாயி உன்னை நினைந்து நெஞ்சில் த்யானம் செய்ந்தோமே
+எங்கள் வாழ்வில் உந்தன் அன்பை தந்தருள்வாயே
+சாயி உன்னை நினைந்து நெஞ்சில் த்யானம் செய்தோமே
 உன்னை நாடி வந்தோமே எம்மை காத்தருள்வாயே
-(சத்ய) சாயி உண்டான் புகழை படி ஷரணடைந்தோமே [ எங்கள் ... ]
+(சத்ய) சாயி உந்தன் புகழை பாடி சரணடைந்தோமே [ எங்கள் ... ]
 ## Meaning
 
 Lord of Truth, Lord of Parthi, bless our lives with Your love; we meditate on You in our hearts, and humbly approach You, singing Your glory. Protect us O Lord, we surrender unto You.

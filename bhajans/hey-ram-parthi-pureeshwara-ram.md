@@ -40,7 +40,7 @@ Pavana Putra Priya Ram (Hey) [ Patitha Pavana ... ]
 मणिमय भूषण राम
 कौसल्यात्मज राम
 रावण मर्दन राम
-पावन पुत्र प्रिय राम (हे) [ पतित पावन ... ]
+पवनपुत्र प्रिय राम (हे) [ पतित पावन ... ]
 ## Meaning
 
 Lord Rama, You are the loving prince of Mother Kausalya and beloved Sita. You look handsome adorned with precious gems and jewels. O Slayer of demon King Ravana, You are the redeemer of the downtrodden and worshipped by Hanuman.

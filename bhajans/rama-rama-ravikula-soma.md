@@ -32,7 +32,7 @@ Jaya Jaya Rama Janaki Rama
 ## Lyrics (Devanagari)
 
 राम राम रविकुल सोम
-कोदंड राम पट्टाभि राम
+कोदंड राम पट्टाभिराम
 साई राम साकेत राम
 जय जय राम जानकी राम
 ## Meaning

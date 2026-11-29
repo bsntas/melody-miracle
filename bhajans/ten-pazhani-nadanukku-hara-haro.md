@@ -38,15 +38,15 @@ Hara Haro Hara Shanmuga Hara Haro Hara
 ## Lyrics (Tamil)
 
 தென் பழனி நாதனுக்கு ஹர ஹரோ ஹர
-இரு மயில் வேலனுக்கு ஹர ஹரோ ஹர
+ஏறு மயில் வேலனுக்கு ஹர ஹரோ ஹர
 ஹர ஹரோ ஹர முருக ஹர ஹரோ ஹர
-ஹர ஹரோ ஹர ஷண்முக ஹர ஹரோ ஹர
+ஹர ஹரோ ஹர சண்முக ஹர ஹரோ ஹர
 சுவாமிமலை நாதனுக்கு ஹர ஹரோ ஹர
 திருச்செந்தூர் வேலனுக்கு ஹர ஹரோ ஹர
 பர்த்திபுரி நாதனுக்கு ஹர ஹரோ ஹர
-ஷக்தி வடிவேலனுக்கு ஹர ஹரோ ஹர
+சக்தி வடிவேலனுக்கு ஹர ஹரோ ஹர
 ஹர ஹரோ ஹர முருக ஹர ஹரோ ஹர
-ஹர ஹரோ ஹர ஷண்முக ஹர ஹரோ ஹர
+ஹர ஹரோ ஹர சண்முக ஹர ஹரோ ஹர
 ## Meaning
 
 Glory be to the Lord of Pazhani (Lord Subrahmanya), the one who rides on the peacock, the Lord of holy places Swamimalai and Thiruchendur, and to Lord Sai of Parthi who is none other than Lord Subrahmanya.

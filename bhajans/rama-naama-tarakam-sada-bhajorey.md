@@ -28,10 +28,10 @@ Sai Sparshanam Moksha Dayakam
 
 ## Lyrics (Devanagari)
 
-राम नाम तारकम सदा भजो रे
-राम नाम तारकम सदा जपो रे [ राम नाम ... ]
-साई दर्शनम पाप नाशनम
-साई स्पर्शनं मोक्ष दायकम
+राम नाम तारकम् सदा भजो रे
+राम नाम तारकम् सदा जपो रे [ राम नाम ... ]
+साई दर्शनम् पाप नाशनम्
+साई स्पर्शनं मोक्ष दायकम्
 ## Meaning
 
 Always worship Lord Rama who helps to liberate oneself. Incessantly chant the liberating name of Rama. The darshan (sight) of Sai liberates one from all sins. The touch of Sai bestows enlightenment.

@@ -38,7 +38,7 @@ Shiva Nandanam Bhajorey Gananatham Bhajorey
 बुद्धि प्रदायक पाप विनाशक
 विघ्नेशं भजो रे
 अभय प्रदायक आनंद दायक
-शिव नन्दनम भजो रे गणनाथम् भजो रे
+शिव नन्दनम् भजो रे गणनाथम् भजो रे
 ## Meaning
 
 Chant the name of Lord Ganesha, the son of Shiva who bestows intellect, destroys sins and removes obstacles, protects from fear and grants joy.

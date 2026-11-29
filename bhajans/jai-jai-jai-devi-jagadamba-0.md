@@ -36,10 +36,10 @@ Sharanam Sharanam Sharanam Jagadamba
 सिंह वाहिनी साईश्वरी अम्बा [ जय जय ... ]
 शीतलाम्बिके देवी पराशक्ति
 श्रीकरी शंकरी त्रिपुर सुंदरी अम्बा जय
-कांची कामाक्षी मदुरै मीनाक्षी काशी विशालाक्षी करुणा कटाक्ष
+कांची कामाक्षी मदुरै मीनाक्षी काशी विशालाक्षी करुणा कटाक्षी
 पर्ती पुरीश्वरी परम दयाकरी दुर्गा लक्ष्मी सरस्वती
 दुर्गा लक्ष्मी सरस्वती (3)
-शरणम शरणम शरणम जगदम्बा
+शरणम् शरणम् शरणम् जगदम्बा
 ## Meaning
 
 Sing the Glory of the Universal Mother riding the Lion, the Energy Principle, causing Auspiciousness, the consort of Shankara and the most beautiful of all the three worlds. Oh Mother, You dwell at Kanchi as Kamakshi, as Meenakshi in Madurai and as Vishalakshi in Kashi. Your Eyes are full of compassion. We offer ourselves at Your feet for You are verily Saraswathi (Knowledge), Wealth (Lakshmi) and Supreme Energy (Durga).

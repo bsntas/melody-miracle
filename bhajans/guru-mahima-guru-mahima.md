@@ -18,8 +18,8 @@ Satchidanadam Guru Mahima Patitha Pavanam Guru Mahima [ Guru Mahima ... ]
 ## Lyrics (Devanagari)
 
 गुरु महिमा गुरु महिमा अपार महिमा गुरु महिमा
-किम् वचनियम गुरु महिमा कीम वचनियम गुरु महिमा [ गुरु महिमा ... ]
-सचिदनदं गुरु महिमा पतित पावनम् गुरु महिमा [ गुरु महिमा ... ]
+किम् वचनियम् गुरु महिमा किम् वचनियम् गुरु महिमा [ गुरु महिमा ... ]
+सच्चिदानन्दं गुरु महिमा पतित पावनम् गुरु महिमा [ गुरु महिमा ... ]
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

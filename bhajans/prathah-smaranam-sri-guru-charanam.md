@@ -30,10 +30,10 @@ Sharanam Sharanam Sayeesha Charanam
 
 ## Lyrics (Devanagari)
 
-प्रातः स्मरणम श्री गुरु चरणम
-साईश चरणम श्री गुरु चरणम [ प्रातः स्मरणम ... ]
-ब्रह्मानंद प्रदायक चरणम
-शरणम शरणम साईश चरणम
+प्रातः स्मरणम् श्री गुरु चरणम्
+साईश चरणम् श्री गुरु चरणम् [ प्रातः स्मरणम् ... ]
+ब्रह्मानंद प्रदायक चरणम्
+शरणम् शरणम् साईश चरणम्
 ## Meaning
 
 Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Meditate on the holy feet of the Sadguru Sayeesha, the dispeller of ignorance. Surrender to the Lotus Feet of Lord Sai, who confers infinite happiness and heavenly bliss. We take refuge at your Lotus Feet, Oh Sainatha.

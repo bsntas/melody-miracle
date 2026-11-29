@@ -34,11 +34,11 @@ Sai Natha Baba Parameshwara
 ## Lyrics (Devanagari)
 
 ब्रह्मानंद गुरु प्रेमानंद गुरु
-साई गुरु देव शरणम
-भज शंकर हरि हर शरणम
+साई गुरु देव शरणम्
+भज शंकर हरि हर शरणम्
 विश्वनाथ देव गौरी मनोहर
 साई नाथ बाबा परमेश्वर
-(भजो) शिव शम्भो शिव शरणम
+(भजो) शिव शम्भो शिव शरणम्
 ## Meaning
 
 Surrender to our Divine Preceptor, Lord Sai, who is the embodiment of love and bliss. Chant the name of Lord Shiva, consort of Gowri and the lord of the universe, Sai Baba.

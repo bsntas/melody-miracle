@@ -36,7 +36,7 @@ Bharatarchita Sri Rama Parthi Pureeshwara Rama
 राजीव लोचन राम
 युग अवतार परमेश्वर राम
 असुर निखंडन कोदंड राम
-भारतारचित श्री राम पर्ती पुरीश्वर राम
+भरतार्चित श्री राम पर्ती पुरीश्वर राम
 ## Meaning
 
 The lotus-eyed Lord Rama, son of Kausalya and enchanter of Vaidehi (Sita) is the incarnation of the Treta age. Salutations to the bow-wielding Rama who was worshipped by His brother Bharata. Lord Rama, the uprooter of the demon clan, now dwells at Parthi as Sai.

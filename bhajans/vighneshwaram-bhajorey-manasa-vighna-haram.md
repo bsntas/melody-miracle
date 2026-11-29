@@ -28,8 +28,8 @@ Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey (2)
 
 ## Lyrics (Devanagari)
 
-विघ्नेश्वरम भजो रे मानस विघ्न हरम् भजो रे (2)
-(भजो रे) विघ्नेश्वरम भजो रे मानस विघ्न हरम् भजो रे
+विघ्नेश्वरम् भजो रे मानस विघ्न हरम् भजो रे (2)
+(भजो रे) विघ्नेश्वरम् भजो रे मानस विघ्न हरम् भजो रे
 ## Meaning
 
 Oh Mind! Sing the praises of Lord Vighneshwara (Lord Ganesha) who removes all obstacles and destroys them.

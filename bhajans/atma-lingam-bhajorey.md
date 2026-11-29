@@ -30,10 +30,10 @@ Eshwara Lingam Bhajorey Sayeeshwara (Partheeshwara) Lingam Bhajorey
 
 ## Lyrics (Devanagari)
 
-आत्मा लिंगम भजो रे अति अद्भुत लिंगम भजो रे
-नाग लिंगम नवमणि लिंगम
-नाभि कमल उद्भव लिंगम
-ईश्वर लिंगम भजो रे साईश्वर (पर्तीश्वर) लिंगम भजो रे
+आत्मा लिंगम् भजो रे अति अद्भुत लिंगम् भजो रे
+नाग लिंगम् नवमणि लिंगम्
+नाभि कमल उद्भव लिंगम्
+ईश्वर लिंगम् भजो रे साईश्वर (पर्तीश्वर) लिंगम् भजो रे
 ## Meaning
 
 Sing in praise of the Atma Lingam, the auspicious and astonishing divine form of Lord Shiva, the Naga Lingam studded with nine precious stones that has emerged out of the navel of Shiva. Sing in praise of the Eshwara Lingam and Sayeeshwara Lingam.

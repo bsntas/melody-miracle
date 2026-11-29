@@ -34,7 +34,7 @@ Madath Karo Raksha Karo Sai Natha Hey [ Sai Nath ... ]
 साई नाथ साई नाथ पर्ती पुरी साई नाथ
 प्रेम सुधा सागर तुम साई भगवान
 दीन बंधु दीन सखा साई भगवान
-मदत करो रक्षा करो साई नाथ हे [ साई नाथ ... ]
+मदद करो रक्षा करो साई नाथ हे [ साई नाथ ... ]
 ## Meaning
 
 O Lord Sai, help me to reach the other end through the boat of Life, O the Lord of Parthi. O Sai Bhagawan, protect me, for You are verily the Ocean of Supreme Love, the refuge of the forlorn and the deserted.

@@ -18,10 +18,10 @@ Partisha Svayam Prakasha Lingam
 
 ## Lyrics (Devanagari)
 
-साई लिंगम स्मरामि सततं
-नाम रूप प्रपंचातीतम
-आगम सार आत्मा लिंगम
-पर्तीश स्वयं प्रकाश लिंगम
+साई लिंगम् स्मरामि सततं
+नाम रूप प्रपंचातीतम्
+आगम सार आत्मा लिंगम्
+पर्तीश स्वयं प्रकाश लिंगम्
 ## Meaning
 
 Let me always meditate on Sai Lingam. His name and form transcend the phenomenal Universe. The self-effulgent Lingam is the essence of creation and life.

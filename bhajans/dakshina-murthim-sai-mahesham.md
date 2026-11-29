@@ -33,10 +33,10 @@ Sanakaadi Yogi Jana Vanditha Sri Gurum [ Sathyam ... Sundaram ]
 ## Lyrics (Devanagari)
 
 दक्षिण मूर्तिम् साई महेशं
-सत्यम शिवम् सुंदरम
-सुंदरम सुंदरम
-चिन्मय मुद्रम चिदानंद रूपम
-सनकादि योगी जन वन्दित श्री गुरुम [ सत्यम ... सुंदरम ]
+सत्यम् शिवम् सुंदरम्
+सुंदरम् सुंदरम्
+चिन्मय मुद्रं चिदानंद रूपम्
+सनकादि योगी जन वन्दित श्री गुरुम [ सत्यम् ... सुंदरम् ]
 ## Meaning
 
 O Lord Sai, You are Dakshinamurthy (God of silence), the embodiment of truth, awareness, beauty. You are the Lord with blissful form sitting in the posture Chinmudra facing south. You are worshipped by yogis like Sanaka etc.

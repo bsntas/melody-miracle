@@ -35,7 +35,7 @@ Sharanam Prabho Sathya Sai Deva
 दया सागर देवादि देव [ दीन बांधव ... ]
 पाहि प्रभो साईश्वर
 देहि विभो जगदीश्वर
-शरणम प्रभो सत्य साई देव
+शरणम् प्रभो सत्य साई देव
 ## Meaning
 
 Oh Lord Sai, You are the kinsman of the destitute and the afflicted. Oh Lord of Lords, you are a ocean of compassion. Oh Lord Sayeeshwara, kindly protect me. O Lord of the universe, grant yourself to me Oh Sai deva, I surrender to thee.
