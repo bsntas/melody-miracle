@@ -19,7 +19,7 @@ Shyama Gopala Sai Gopala Gopala Gopala Gopala Gopala (2)
 
 ## Lyrics (Devanagari)
 
-गोपाल गोपाल ह्रदय विहार गिरिधर गोपाल
+गोपाल गोपाल हृदय विहार गिरिधर गोपाल
 श्याम मुकुंद गोपाल
 कृष्ण मुकुंद साई गोपाल
 नंद किशोर नटवर लाला

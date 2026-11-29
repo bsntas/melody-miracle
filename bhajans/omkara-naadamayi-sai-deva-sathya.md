@@ -33,8 +33,8 @@ Tava Paada Sparshanam Sarva Paapa Nashanam
 
 ओंकार नादमयी साई देव सत्य साई देव
 साकार शिव साई देवादि देव [ ओंकार नादमयी ... ]
-तव नाम स्मरणम भव पाप हरणम्
-तव पाद स्पर्शनं सर्व पाप नाशनम
+तव नाम स्मरणम् भव पाप हरणम्
+तव पाद स्पर्शनं सर्व पाप नाशनम्
 ## Meaning
 
 Lord Sathya Sai is the embodiment of the Omkara. Pranava, the primal sound, represents the Almighty. That very sound realized in Truth has taken the form of our dear Lord Sathya Sai. Continuous chanting of His name destroys ill effects of all sins committed by us. The touch of his Lotus Feet redeems us to lead a spiritual and purposeful life and become an example.

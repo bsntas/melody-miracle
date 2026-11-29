@@ -35,10 +35,10 @@ Charanam Sharanam Samrajya Dayini
 
 भवतारिणी पर्तीश्वरी
 सुख दायिनी साईश्वरी [ भवतारिणी ... ]
-बंध मोचनि प्रशांति ईश्वरी
+बंध मोचनी प्रशांति ईश्वरी
 जननी देवी लीला विनोदिनी
 शिव वाम भागे साईश्वरी
-चरणम शरणम साम्राज्य दायिनी
+चरणम् शरणम् साम्राज्य दायिनी
 ## Meaning
 
 O Mother Sai, residing in Parthi, You help us cross the worldly existence. O Sai Mother, You grant us all the pleasures and comfort. O Mother, Goddess of Parthi, You free us from bondage and bestow joy upon us. O Eshwari, the consort of Lord Shiva and the one capable of bestowing kingdom, we surrender at Your feet.

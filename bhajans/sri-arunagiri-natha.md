@@ -44,9 +44,9 @@ Subrahmanya Sharanam Sharanam Parthi Pureesha Sai Sharanam (2)
 पर्ती पुरीश्वर पावन चरण
 शिव शिव हर हर हर हर शिव शिव सुब्रह्मण्य
 
-सुब्रह्मण्य शरणम शरणम षण्मुख नाथ शरणम शरणम
-सुब्रह्मण्य शरणम शरणम स्कन्द कुमार स्वामी शरणम
-सुब्रह्मण्य शरणम शरणम पर्ती पुरीश साई शरणम (2)
+सुब्रह्मण्य शरणम् शरणम् षण्मुख नाथ शरणम् शरणम्
+सुब्रह्मण्य शरणम् शरणम् स्कन्द कुमार स्वामी शरणम्
+सुब्रह्मण्य शरणम् शरणम् पर्ती पुरीश साई शरणम् (2)
 ## Meaning
 
 Salutations to the holy feet of Lord Sai residing in Puttaparthi who is verily Lord Subrahmanya. Also known as Karthikeya, He is the son of Shiva (who resides in the Arunchala hill) and the Lord of Valli. He is the ocean of mercy, sustainer of His devotees, and the refuge of the impoverished. Surrender to Lord Subrahmanya.

@@ -33,11 +33,11 @@ Anandam Hrude Bhajo Govindam
 ## Lyrics (Devanagari)
 
 गोविंदम् साई गीता मधुरं
-तुम जगदीशम करुणा अपाराम [ गोविंदम् साई ... ]
-भक्त जनार्दन श्री हरि रूपम
-प्रशांति पालक सद्गुरु नाथम
+तुम जगदीशम् करुणा अपारम् [ गोविंदम् साई ... ]
+भक्त जनार्दन श्री हरि रूपम्
+प्रशांति पालक सद्गुरु नाथम्
 हरि नारायण ॐ, साई नारायण ॐ
-आनंदम हृदे भजो गोविंदम्
+आनंदम् हृदे भजो गोविंदम्
 ## Meaning
 
 Lord Sai is my Lord Govinda (Narayana). Singing His name is sweet as nectar. O Lord, You are the Lord of the Universe and have an abundance of compassion for us. You are the very embodiment of Lord Hari who protects the devotees. You are the Lord and the sustainer of Prashanthi Nilayam. With all the joy in my heart I sing for You, O Lord Narayana Sai.

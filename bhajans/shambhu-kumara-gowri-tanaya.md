@@ -30,7 +30,7 @@ Pranavakaara Natha Sadaya [ Gajanana Sadaya ... ]
 
 ## Lyrics (Devanagari)
 
-शम्भू कुमार गौरी तनय
+शम्भु कुमार गौरी तनय
 गजानन सदय जय जय
 वरद गणेश दुरित विनाश
 प्रणवाकार नाथ सदय [ गजानन सदय ... ]

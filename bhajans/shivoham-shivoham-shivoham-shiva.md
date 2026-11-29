@@ -30,9 +30,9 @@ Shivoham Shivoham Shivoham Shiva [ Satchidananda ... ]
 
 ## Lyrics (Devanagari)
 
-शिवोहम शिवोहम शिवोहम शिव
-सच्चिदानंद रूपम शिवोहम शिव
-शिवोहम शिवोहम शिवोहम शिव [ सच्चिदानंद ... ]
+शिवोऽहम् शिवोऽहम् शिवोऽहम् शिव
+सच्चिदानंद रूपम् शिवोऽहम् शिव
+शिवोऽहम् शिवोऽहम् शिवोऽहम् शिव [ सच्चिदानंद ... ]
 ## Meaning
 
 I am Shiva (Shivoham, which is a primary chant of Shaivism, which means Shiva I am {Shiva-Aham }) the embodiment of Being (Sath), Awareness (Chith) and Bliss (Ananda).

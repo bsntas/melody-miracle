@@ -36,7 +36,7 @@ Sathyam Shivam Sai Sundara
 भव भव भैरव भवानी शंकर [ शिव शिव ... ]
 हर हर बम बम भोला महेश्वर
 डम डम डमरू नटन मनोहर
-सत्यम शिवम् साई सुंदर
+सत्यम् शिवम् साई सुंदर
 ## Meaning
 
 This song extols the attributes associated with Lord Sai who is none other than Lord Shiva. He is described as the one who loves Cosmic dance (Tandava Priyakara), simple in nature (Bhola) and personification of Truth (Sathyam), Goodness (Shivam) and Beauty (Sundaram).

@@ -37,7 +37,7 @@ Jagadodharini Ma
 दशभुजाधारिणी भैरवी माँ
 पाप विनाशिनी पार्वती माँ
 जय भुवनेश्वरी जय पर्तीश्वरी
-जगदोद्धारिणी माँ
+जगदुद्धारिणी माँ
 ## Meaning
 
 Extol the Glories of Mother Uma, the origin of Auspiciousness and destroyer of misfortune. She is known as Bhairavi, when she bears ten Hands, negates the effects of sin and the Mother of Humanity, who dwells in Parthi.

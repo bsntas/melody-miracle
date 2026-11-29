@@ -33,11 +33,11 @@ Sharanam Sharanam Vinayaka (2)
 ## Lyrics (Devanagari)
 
 विघ्नेश्वर विनायक
-विश्वधर नमोस्तुते
-नमोस्तुते नमोस्तुते [ विश्वधर ... ]
+विश्वाधार नमोस्तुते
+नमोस्तुते नमोस्तुते [ विश्वाधार ... ]
 सुरमुनि वन्दित विनायक
 भव भय नाश विनायक
-शरणम शरणम विनायक (2)
+शरणम् शरणम् विनायक (2)
 ## Meaning
 
 Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Universe, who is worshipped by pious sages and the one who destroys the fear of this world.

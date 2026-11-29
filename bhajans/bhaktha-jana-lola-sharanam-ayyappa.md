@@ -31,11 +31,11 @@ Swamiyey Sharanam Sharanam Ayyappa
 
 ## Lyrics (Devanagari)
 
-भक्त जन लोल शरणम अय्यप्पा
-मोहिनी बाल शरणम अय्यप्पा [ भक्त जन ]
-पम्पा तीर वास शरणम अय्यप्पा
-पर्ती पुरी वास शरणम अय्यप्पा
-स्वामिये शरणम शरणम अय्यप्पा
+भक्त जन लोल शरणम् अय्यप्पा
+मोहिनी बाल शरणम् अय्यप्पा [ भक्त जन ]
+पम्पा तीर वास शरणम् अय्यप्पा
+पर्ती पुरी वास शरणम् अय्यप्पा
+स्वामिये शरणम् शरणम् अय्यप्पा
 ## Meaning
 
 I surrender to you Ayyappa the beloved of devotees and son of Mohini dwelling at shores of Pampa river. You are also Sai Baba of Parthi. O lord, I bow to you.

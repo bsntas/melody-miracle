@@ -41,7 +41,7 @@ Guruvayur Pathey Krishna Paahi Maam Vibho
 जय जनार्दन कृष्ण राधिका पते
 नंद नंदन कृष्ण रुक्मिणी पते
 गरुड वाहन कृष्ण गोपिका पते
-सरणू मोहन कृष्ण प्रभो सद्गते
+शरणु मोहन कृष्ण प्रभो सद्गते
 पाहि केशव कृष्ण पाहि माधव
 पाहि मुकुंद कृष्ण पाहि गोविंद
 पाहि सुरेश कृष्ण पाहि महेश
@@ -49,7 +49,7 @@ Guruvayur Pathey Krishna Paahi Maam Vibho
 पाहि परेश कृष्ण पाहि माम् प्रभो
 पाहि पावन कृष्ण रक्षा माम् विभो
 पाहि श्रीधर कृष्ण पाहि माम् प्रभो
-गुरुवायुर पते कृष्ण पाहि माम् विभो
+गुरुवायूर पते कृष्ण पाहि माम् विभो
 ## Meaning
 
 Victory be to the Krishna, who is the consort of Radhika. Krishna is also called Janardhana, son of Nanda, consort of Rukmini. As Lord Narayana, His vehicle is Garuda. Protect us oh Krishna who is also known by various names such as Keshava, Mukunda, Suresha, Mahesha, Sridhara, and Govinda. Master of Guruvayur, and Vaikunta, please protect us.

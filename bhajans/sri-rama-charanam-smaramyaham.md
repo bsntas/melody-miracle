@@ -29,10 +29,10 @@ Srikara Shubha Kara Parthi Charanam
 
 ## Lyrics (Devanagari)
 
-श्री राम चरणम स्मराम्यहम
-स्थिर सुख दायक साई चरणम [ श्री राम ... ]
-श्रित जन पालक शिरडी चरणम
-श्रीकर शुभ कर पर्ती चरणम
+श्री राम चरणम् स्मराम्यहम्
+स्थिर सुख दायक साई चरणम् [ श्री राम ... ]
+श्रित जन पालक शिरडी चरणम्
+श्रीकर शुभ कर पर्ती चरणम्
 ## Meaning
 
 Worship the feet of Sri Rama, which bestows eternal bliss, the feet of Shirdi Sai, which bestows austerity to those who worship them and the feet of Sai of Puttaparthi, which bestows wealth and prosperity.

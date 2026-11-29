@@ -32,9 +32,9 @@ Suramuni Vanditha Sri Ganesha [ Vishwadhara Vinayaka ... ]
 ## Lyrics (Devanagari)
 
 विनायक विनायक
-विश्वधर विनायक (हे) [ विनायक विनायक ... ]
+विश्वाधार विनायक (हे) [ विनायक विनायक ... ]
 सिद्धि विनायक भव भय नाश
-सुरमुनि वन्दित श्री गणेश [ विश्वधर विनायक ... ]
+सुरमुनि वन्दित श्री गणेश [ विश्वाधार विनायक ... ]
 ## Meaning
 
 Salutations to Lord Vinayaka (Lord Ganesha) who gives sustenance to the Universe, who fulfills the wishes of everyone, the one who destroys fear and the one who is worshipped by all sages and noble souls.

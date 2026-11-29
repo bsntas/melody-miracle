@@ -32,11 +32,11 @@ Pankaja Lochana Prabhu Sita (Sai) Ramam
 
 ## Lyrics (Devanagari)
 
-भज मन रामम श्री रामम
-श्यामल कोमल नयनाभि रामम [ भज मन ... ]
-भरत लक्ष्मण प्रमुदित रामम
-मारुति सेवित मनोभि रामम
-पंकज लोचन प्रभु सीता (साई) रामम
+भज मन रामम् श्री रामम्
+श्यामल कोमल नयनाभिरामम् [ भज मन ... ]
+भरत लक्ष्मण प्रमुदित रामम्
+मारुति सेवित मनोभिरामम्
+पंकज लोचन प्रभु सीता (साई) रामम्
 ## Meaning
 
 O Mind, chant the Holy name of Lord Rama, the one with soft, beautiful eyes, the one who was the source of joy for His brothers Bharata and Lakshmana and the one who was served by Hanuman. Glory to the lotus-eyed one, the consort of Mother Sita. Glory to Lord Sai who is none other than Lord Rama.

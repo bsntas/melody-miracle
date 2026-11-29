@@ -32,11 +32,11 @@ Neela Varna Ghana Natajana Palana [ Jagadodharana Krishna ... ]
 
 ## Lyrics (Devanagari)
 
-साई नाम कीर्तन काली युग साधना
-जगदोद्धारण कृष्ण जनार्दन [ साई नाम ... ]
+साई नाम कीर्तन कलियुग साधना
+जगदुद्धारण कृष्ण जनार्दन [ साई नाम ... ]
 साई मुरारी श्री मधुसूदन
 मयूर मुकुटधर माधव मोहन
-नील वर्ण घन नतजन पालन [ जगदोद्धारण कृष्ण ... ]
+नील वर्ण घन नतजन पालन [ जगदुद्धारण कृष्ण ... ]
 ## Meaning
 
 Singing the glory of Lord Sai is the penance for Kali Yuga. He is verily Lord Krishna, the redeemer of the universe. He is the one who slayed the demons Mura and Madhu. He is the enchanter with the peacock feather onHis crown. He is the dark blue-hued one who is the savior of all and who is the mischievous darling son of Nanda.

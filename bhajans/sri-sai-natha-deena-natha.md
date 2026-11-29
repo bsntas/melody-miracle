@@ -38,7 +38,7 @@ Mangala Nayanabhi Ram
 शांत स्वरूप प्रेमावतार
 करुणा स्वरूप भगवान
 राजीव लोचन आनंद राम
-मंगल नयनाभि राम
+मंगल नयनाभिराम
 ## Meaning
 
 Salutations to the Lord of Parthi, the compassionate Lord of the needy and downtrodden, the personification of Peace, Mercy, the one with lotus eyes, which bestow auspiciousness.

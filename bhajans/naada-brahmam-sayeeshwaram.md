@@ -34,12 +34,12 @@ Sadguru Natham Sayeeshwaram
 
 ## Lyrics (Devanagari)
 
-नाद ब्रह्मम साईश्वरम
-नित्य निर्मल साईश्वरम [ नाद ब्रह्मम … ]
-ओंकार रूपम साईश्वरम
-प्रेम प्रडतम साईश्वरम
-सच्चिदानंदम् साईश्वरम
-सद्गुरु नाथम साईश्वरम
+नाद ब्रह्मम् साईश्वरम्
+नित्य निर्मल साईश्वरम् [ नाद ब्रह्मम् … ]
+ओंकार रूपम् साईश्वरम्
+प्रेम प्रदातम् साईश्वरम्
+सच्चिदानंदम् साईश्वरम्
+सद्गुरु नाथम् साईश्वरम्
 ## Meaning
 
 Glory to Lord Sai, the Lord of divine music, the one who is eternally pure, the embodiment of Om, the bestower of divine love, the embodiment of truth, consciousness and bliss. Salutations to the divine Preceptor, Lord Sai.

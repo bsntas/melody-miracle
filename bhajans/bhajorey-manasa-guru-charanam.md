@@ -31,11 +31,11 @@ Premananda Guru Charanam
 
 ## Lyrics (Devanagari)
 
-भजो रे मानस गुरु चरणम, गुरु चरणम, सद्गुरु चरणम
-भजो भजो गुरु, भजो भजो गुरु, भजो भजो गुरु चरणम (मानस)
-ब्रह्मानंद गुरु चरणम
-प्रेमानंद गुरु चरणम
-(सत्य) साई देव गुरु चरणम [ भजो भजो गुरु ... ]
+भजो रे मानस गुरु चरणम्, गुरु चरणम्, सद्गुरु चरणम्
+भजो भजो गुरु, भजो भजो गुरु, भजो भजो गुरु चरणम् (मानस)
+ब्रह्मानंद गुरु चरणम्
+प्रेमानंद गुरु चरणम्
+(सत्य) साई देव गुरु चरणम् [ भजो भजो गुरु ... ]
 ## Meaning
 
 O mind, sing the glories of the Lotus Feet of the Preceptor that bestow the supreme Bliss of Divine Love. Contemplate and sing the glories of the Lotus Feet of Lord Sathya Sai.

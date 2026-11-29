@@ -30,10 +30,10 @@ Shanthi Nivasam Guru Deva Sharanam (Pra)
 
 ## Lyrics (Devanagari)
 
-शरणम शरणम साईश शरणम
-श्री गुरु मम गुरु सद्गुरु साई गुरु [ शरणम शरणम ... ]
+शरणम् शरणम् साईश शरणम्
+श्री गुरु मम गुरु सद्गुरु साई गुरु [ शरणम् शरणम् ... ]
 पर्ती पुरीश्वर साई गोपालं
-शांति निवासम गुरु देव शरणम (प्र)
+शांति निवासम् गुरु देव शरणम् (प्र)
 ## Meaning
 
 Surrender to our Lord Sai who is our Divine Preceptor and whose abode is Prashanthi Nilayam in Parthi.

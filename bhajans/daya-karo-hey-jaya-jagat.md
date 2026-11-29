@@ -35,7 +35,7 @@ Sharanam Sharanam Sharanam Bhavani
 कृपा करो हे दुर्गा भवानी [ दया करो ... ]
 प्रणव स्वरूपिणी हे कल्याणी
 माता महेश्वरी दुर्गा भवानी
-शरणम शरणम शरणम भवानी
+शरणम् शरणम् शरणम् भवानी
 ## Meaning
 
 Oh mother of the Universe Bhavani, show compassion and mercy on us. You are the personification of the primordial sound "OM", Oh mother Durga we surrender at your feet.

@@ -28,10 +28,10 @@ Karunya Sheela Shritha Paripala
 
 ## Lyrics (Tamil)
 
-ஸ்ரீங்கார வேல சிவ ஷக்தி பால
-தேவாதி தேவா தீன தயாளா [ ஸ்ரீங்கார வேல ... ]
-கந்தா குமார கதிர்காம வேல
-காருண்ய ஷீலா ஸ்ரீத பரிபால
+சிருங்கார வேலா சிவ சக்தி பால
+தேவாதி தேவா தீன தயாளா [ சிருங்கார வேலா ... ]
+கந்தா குமார கதிர்காம வேலா
+காருண்ய ஷீலா ஸ்ரித பரிபால
 ## Meaning
 
 Chant name of Lord Subrahmanya, beautiful and compassionate son of Shiva and Shakthi, who is also called by the name Kanda and Kumara. He is none other than Lord Sathya Sayeesha who protects those who surrender to Him.

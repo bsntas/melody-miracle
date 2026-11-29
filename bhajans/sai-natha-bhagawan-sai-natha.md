@@ -35,11 +35,11 @@ Sayeesha Sharanam Gachchami (Sathya)
 ## Lyrics (Devanagari)
 
 साई नाथ भगवान साई नाथ भगवान
-सत्यम शिवम् सुंदरम साई नाथ भगवान [ साई नाथ ... ]
-बुद्धम शरणम गच्छामि
-धम्मं शरणम गच्छामि
-संघम शरणम गच्छामि
-साईश शरणम गच्छामि (सत्य)
+सत्यम् शिवम् सुंदरम् साई नाथ भगवान [ साई नाथ ... ]
+बुद्धम् शरणम् गच्छामि
+धम्मं शरणम् गच्छामि
+संघम् शरणम् गच्छामि
+साईश शरणम् गच्छामि (सत्य)
 ## Meaning
 
 O Lord Sai, You are the Truth, Auspiciousness and Beauty. I take refuge in Buddha (the enlightened one); I take refuge in Dhamma (the ultimate Truth); I take refuge in Sangham (the holy community). To Lord God Sai, I surrender all.

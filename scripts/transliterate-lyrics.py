@@ -133,8 +133,8 @@ def is_english(text):
 
 # IAST (Ēkadantaṃ mahākāyaṃ …) is an exact scheme, so the few stotrams written in
 # it are converted letter by letter rather than through the word dictionary.
-IAST_MARKS = re.compile('[āīūṛṝḷṃṁḥṅñṭḍṇśṣēō]', re.I)
-IAST_VOWELS = [('ai', 'ऐ', 'ै'), ('au', 'औ', 'ौ'), ('ā', 'आ', 'ा'), ('ī', 'ई', 'ी'), ('ū', 'ऊ', 'ू'),
+IAST_MARKS = re.compile('[āīūṛṝḷṃṁḥṅñṭḍṇśṣēō\u0325]', re.I)
+IAST_VOWELS = [('ai', 'ऐ', 'ै'), ('au', 'औ', 'ौ'), ('ou', 'औ', 'ौ'), ('ā', 'आ', 'ा'), ('ī', 'ई', 'ी'), ('ū', 'ऊ', 'ू'),
                ('ṝ', 'ॠ', 'ॄ'), ('ṛ', 'ऋ', 'ृ'), ('ḷ', 'ऌ', 'ॢ'), ('ē', 'ए', 'े'), ('ō', 'ओ', 'ो'),
                ('a', 'अ', ''), ('i', 'इ', 'ि'), ('u', 'उ', 'ु'), ('e', 'ए', 'े'), ('o', 'ओ', 'ो')]
 IAST_CONSONANTS = [('kh', 'ख'), ('gh', 'घ'), ('ch', 'छ'), ('jh', 'झ'), ('ṭh', 'ठ'), ('ḍh', 'ढ'),
@@ -146,7 +146,9 @@ IAST_CONSONANTS = [('kh', 'ख'), ('gh', 'घ'), ('ch', 'छ'), ('jh', 'झ'), (
 
 
 def iast(text):
-    s, out, i, prev_consonant = text.lower(), [], 0, False
+    # ṛ is sometimes typed as r + combining ring below (kr̥tā)
+    s = text.lower().replace('r\u0325\u0304', 'ṝ').replace('r\u0325', 'ṛ').replace('l\u0325', 'ḷ')
+    out, i, prev_consonant = [], 0, False
     while i < len(s):
         for roman, native in IAST_CONSONANTS:
             if s.startswith(roman, i):
@@ -164,6 +166,10 @@ def iast(text):
                     break
             else:
                 ch = s[i]
+                if prev_consonant and ch in "'’":
+                    # A stray apostrophe inside a word (kan'yakā), not an avagraha
+                    i += 1
+                    continue
                 if prev_consonant and ch not in 'ṃṁḥ':
                     out.append('्')
                 out.append({'ṃ': 'ं', 'ṁ': 'ं', 'ḥ': 'ः', "'": 'ऽ', '’': 'ऽ'}.get(ch, ch))
@@ -194,9 +200,10 @@ def convert(text, d, code):
     lines = []
     for line in text.split('\n'):
         if code == 'hi' and IAST_MARKS.search(line):
-            # Plain words in an IAST line ("guru bhakthi") use Sai Rhythms' spelling
+            # Plain words in an IAST line are IAST too (candra, hi, mauli), except
+            # the odd Sai Rhythms spelling with "th" for त ("guru bhakthi")
             line = line.replace('| |', '॥').replace('||', '॥').replace('|', '।')
-            lines.append(re.sub(r'\S+', lambda m: iast(m.group(0)) if IAST_MARKS.search(m.group(0)) else words(m.group(0)), line))
+            lines.append(re.sub(r'\S+', lambda m: words(m.group(0)) if 'th' in m.group(0).lower() and not IAST_MARKS.search(m.group(0)) else iast(m.group(0)), line))
         elif is_english(line):
             lines.append(line)
         else:

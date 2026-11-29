@@ -32,9 +32,9 @@ Sada Smarami Sai Sharanam
 ## Lyrics (Devanagari)
 
 गजाननं गिरिजा तनयम्
-गंगाधर शिव कुमारम् देवम [ गजाननं ... ]
-सुरमुनि सेवित चरणम शरणम
-सदा स्मरामि साई शरणम
+गंगाधर शिव कुमारम् देवम् [ गजाननं ... ]
+सुरमुनि सेवित चरणम् शरणम्
+सदा स्मरामि साई शरणम्
 ## Meaning
 
 We adore Lord Gajanana (elephant headed god), the loving son of Girija (Parvathi) and Shiva (who adorns the Ganges). We bow to Your feet, which is worshipped by Gods and saints. We dwell on Your divine form always.

@@ -41,7 +41,7 @@ Punya Laganey Hamey Hari Charan Poojey [ Mohana Murali ... ]
 मधु बृन्दावन साजे साजे [ मोहन मुरली ... ]
 चलो पुरवासी गिरिधर दर्शन
 दीन (साई) नाथ प्रभु आये परित्राणे
-पुण्य लगाने हमे हरि चरण पूजे [ मोहन मुरली ... ]
+पुण्य लगाने हमें हरि चरण पूजे [ मोहन मुरली ... ]
 ## Meaning
 
 The melodious flute of Lord Gopala (Krishna) is playing while He is swinging in His decorated cradle. All the devotees are playing drums and other musical instruments while decorating Lord Krishna with sandal wood and fragrances. Let us all go to see that beautiful form of our Lord Giridhar who is none other than our Lord Sai. He came to rescue us, the devotees. Let us worship and surrender at His Lotus Feet.

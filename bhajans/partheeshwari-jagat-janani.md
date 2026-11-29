@@ -37,7 +37,7 @@ Sharanam Sharanam Sai Ma [ Jaya Jaya ]
 वेद कलामयी देवी भवानी
 नाद विद्यामयी नारायणी
 करुणा सदनी करुणामयी माँ
-शरणम शरणम साई माँ [ जय जय ]
+शरणम् शरणम् साई माँ [ जय जय ]
 ## Meaning
 
 Divine Mother of Parthi, Sai Ma, the One who sustains the Universe, victory to you! You are the knowledge of the Vedas, You are the Goddess of Music and the Arts, You are full of Grace, verily the embodiment of Grace. We surrender at Your feet, Mother Sai.

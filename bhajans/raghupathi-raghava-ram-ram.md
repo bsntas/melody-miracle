@@ -33,7 +33,7 @@ Jagadodharana Sai Ram
 राम राम राम राम राम
 राम राम राम राम [ रघुपति राघव ... ]
 जानकी जीवन राम राम
-जगदोद्धारण साई राम
+जगदुद्धारण साई राम
 ## Meaning
 
 Sing the Glory of the Lord of Raghu dynasty, Lord Rama, the very life of  Mother Janaki (Sita) and who is none other than Lord Sai, the redeemer of the world.

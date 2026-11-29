@@ -33,12 +33,12 @@ Jagadodharanam Sai Paadam
 
 ## Lyrics (Tamil)
 
-சுந்தர பாடம் சாய் பாடம்
-பங்கஜா சரணம் பாப விமோச்சனம் [ சுந்தர பாடம் ... ]
-நடராஜ நடனம் சாய் பாடம்
-ஸ்ரீ கிருஷ்ண நர்த்தனம் சாய் பாடம்
-பவ துக்க ஹரணம் சாய் பாடம்
-ஜகதோத்தாரணம் சாய் பாடம்
+சுந்தர பாதம் சாய் பாதம்
+பங்கஜ சரணம் பாப விமோசனம் [ சுந்தர பாதம் ... ]
+நடராஜ நடனம் சாய் பாதம்
+ஸ்ரீ கிருஷ்ண நர்த்தனம் சாய் பாதம்
+பவ துக்க ஹரணம் சாய் பாதம்
+ஜகதோத்தாரணம் சாய் பாதம்
 ## Meaning
 
 The feet of Sai are beautiful. The feet, which are soft like Lotus petals relieves us from our sins. The feet of Sai are the dancing feet of Lord Shiva and that of Lord Krishna. The feet of Sai provide solace from the trials and tribulations in our lives and they are the feet that uplift the world from miseries and calamities.

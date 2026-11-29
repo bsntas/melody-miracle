@@ -31,7 +31,7 @@ Paahi Gajananam Paahi Gajananam [ Vighna Vinashaka ... ]
 
 ## Lyrics (Devanagari)
 
-शरणम शरणम पाहि गजाननं
+शरणम् शरणम् पाहि गजाननं
 विघ्न विनाशक गणनाथम्
 बुद्धि प्रदायक पाहि गजाननं
 असुर निखंडन पाहि गजाननं

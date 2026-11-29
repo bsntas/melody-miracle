@@ -37,8 +37,8 @@ Bhajami Shankara Tava Charanam
 साम्ब सदाशिव शिव हर हे
 हर हर हर हर महादेव
 पार्वती रमण सदाशिव
-नमामि शंकर तव चरणम
-भजामि शंकर तव चरणम
+नमामि शंकर तव चरणम्
+भजामि शंकर तव चरणम्
 ## Meaning
 
 We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva, Mahadeva and as the consort of Mother Parvathi.

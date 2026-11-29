@@ -34,7 +34,7 @@ Jagadodharini Ma Jaya Jaya Sai Ma
 दुर्गा भवानी माँ जय जय साई माँ
 काली कपालिनी माँ जय जय साई माँ [ दुर्गा भवानी ... ]
 परम शिवानी माँ जय जय साई माँ
-जगदोद्धारिणी माँ जय जय साई माँ
+जगदुद्धारिणी माँ जय जय साई माँ
 ## Meaning
 
 Victory to Mother Sai who is verily Mother Durga (Parvathi). Victory to the Divine Mother hailed as Bhavani, Kaali. Victory to Mother Sai, who is the embodiment of Supreme Power and who has come to save and deliver mankind.

@@ -30,12 +30,12 @@ Tat Pranamami Sada Sayeeshwara Lingam
 
 ## Lyrics (Devanagari)
 
-अहो मधुर अहो मधुर आत्मक लिंगम
-सत्य साई नाभि कमल उद्भव लिंगम
-शिवरात्रि महोत्सव आत्मक लिंगम
-शुद्ध स्फटिक ज्योतिर्मय मंगल लिंगम
-सत्यम शिवम् सुंदरम आत्मक लिंगम
-तत् प्रणमामि सदा साईश्वर लिंगम
+अहो मधुर अहो मधुर आत्मक लिंगम्
+सत्य साई नाभि कमल उद्भव लिंगम्
+शिवरात्रि महोत्सव आत्मक लिंगम्
+शुद्ध स्फटिक ज्योतिर्मय मंगल लिंगम्
+सत्यम् शिवम् सुंदरम् आत्मक लिंगम्
+तत् प्रणमामि सदा साईश्वर लिंगम्
 ## Meaning
 
 We bow to that immortal Linga (symbol of Lord Shiva) created from the Naval of Lord Sai during the festival of Shivarathri, which is the symbol of light and purity and the embodiment of truth, auspiciousness and beauty.

@@ -38,7 +38,7 @@ Jagadodhara Jaya Abhayankara (Shiva Shankara) [ Sri Sathya ... ]
 अमृत अमृत दान करे साई
 आप हालाहल पान करे
 भव भय जलधि पार करे साई
-जगदोद्धार जय अभयंकर (शिव शंकर) [ श्री सत्य ... ]
+जगदुद्धार जय अभयंकर (शिव शंकर) [ श्री सत्य ... ]
 ## Meaning
 
 O Divine Teacher, You represent the Trinity (Creator, Preserver & Destroyer). You are the one who gave the boon of immortality. You drank the poison arising from the churning of the ocean. Help me cross the ocean of fear and sorrow. Grant me fearlessness, O ever blissful Lord Sathya Sai.

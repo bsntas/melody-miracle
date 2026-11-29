@@ -30,7 +30,7 @@ Janaki Jeevana Aadhara
 ## Lyrics (Devanagari)
 
 दीनोद्धारण यदु वीर
-गोपी संचित कृतः चोर
+गोपी संचित कृत चोर
 दानव संहार रणधीर
 जानकी जीवन आधार
 ## Meaning

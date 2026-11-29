@@ -32,11 +32,11 @@ Sri (Sathya Sai) Rama Charanam Bhajey (3)
 
 ## Lyrics (Devanagari)
 
-श्री राम चरणम श्री राम चरणम श्री राम चरणम भजे (2)
-वैदेही रामम वैकुंठ धमम
+श्री राम चरणम् श्री राम चरणम् श्री राम चरणम् भजे (2)
+वैदेही रामम् वैकुंठ धामम्
 भूपाल चूड़ामणि
-आत्माभि रामम प्रभु साई रामम
-श्री (सत्य साई) राम चरणम भजे (3)
+आत्माभिरामम् प्रभु साई रामम्
+श्री (सत्य साई) राम चरणम् भजे (3)
 ## Meaning
 
 Worship the feet of Lord Sri Rama, Lord of Vaidehi, whose abode is Vaikunta. Like the Choodamani, which is the best among the jewels worn on the head, Sri Rama is the Crown Jewel among the kings who have ruled this world. He is the Atma (Higher self or Higher conscience) Rama, Sathya Sai Rama.

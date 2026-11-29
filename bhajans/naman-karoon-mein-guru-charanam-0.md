@@ -31,11 +31,11 @@ Sharanam Sharanam Shiva Charanam
 
 ## Lyrics (Devanagari)
 
-नमन करूँ में गुरु चरणम
-साई चरणम सद्गुरु चरणम [ नमन करूँ ... ]
-शरणम शरणम तव चरणम
-शरणम शरणम विष्णु चरणम
-शरणम शरणम शिव चरणम
+नमन करूँ में गुरु चरणम्
+साई चरणम् सद्गुरु चरणम् [ नमन करूँ ... ]
+शरणम् शरणम् तव चरणम्
+शरणम् शरणम् विष्णु चरणम्
+शरणम् शरणम् शिव चरणम्
 ## Meaning
 
 I bow down to the feet of the Divine Preceptor Sai. O Lord Sai, the eternal Guru, I surrender to Thy feet. I surrender to the feet of Lord Vishnu and to the feet of Lord Shiva.

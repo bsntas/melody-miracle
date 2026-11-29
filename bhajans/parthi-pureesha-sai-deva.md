@@ -31,9 +31,9 @@ Bhagawantha Hey Dhrata (2) [ Sthira Chara ... ]
 ## Lyrics (Devanagari)
 
 पर्ती पुरीश साई देव
-स्थिर चार विश्व विधाता नाथ
+स्थिर चर विश्व विधाता नाथ
 दीन दयाल अनाथ नाथ
-भगवंत हे धरत (2) [ स्थिर चार ... ]
+भगवंत हे धर्ता (2) [ स्थिर चर ... ]
 ## Meaning
 
 Lord Sai of Parthi is the eternal protector of the movable and immovable world and the entire Universe. He is the savior of the forsaken and fallen.

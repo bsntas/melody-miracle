@@ -33,11 +33,11 @@ Prabhu Sai Ramam Manasa Smarami (2)
 
 ## Lyrics (Devanagari)
 
-अजानु बहुम अरविंद नेत्रं
-आत्माभि रामम मानस स्मरामि
-प्रभु साई रामम मानस स्मरामि
-भूलोक वैकुंठ पर्ती निवासम
-प्रभु साई रामम मानस स्मरामि (2)
+अजानु बाहुं अरविंद नेत्रं
+आत्माभिरामम् मनसा स्मरामि
+प्रभु साई रामम् मनसा स्मरामि
+भूलोक वैकुंठ पर्ती निवासम्
+प्रभु साई रामम् मनसा स्मरामि (2)
 ## Meaning
 
 Meditate on the form of Lord Rama, whose abode is the heart of devotees, whose arms extend upto His knees and whose eyes are like the blooming lotus. Meditate on Lord Sai Rama, the Dweller of Parthi, which is verily the Heaven on Earth.

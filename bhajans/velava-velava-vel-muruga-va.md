@@ -38,11 +38,11 @@ Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha Shanmukha [ Shanmukha Sharavan
 
 வேலவா வேலவா வேல் முருக வா வா
 வேல் முருக வா வா (வா) வேல் முருக வா வா (வா) [ வேலவா வேலவா ... ]
-சூராதி சூரா ஸுப்ரஹ்மண்ய தேவா
-ஷண்முக சரவண முருக முருக
-வாடி வேலவா சரவண முருக முருக
-ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக
-ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக ஷண்முக [ ஷண்முக சரவண ... ]
+சூராதி சூரா சுப்ரமண்ய தேவா
+சண்முக சரவண முருக முருக
+வடி வேலவா சரவண முருக முருக
+சண்முக சண்முக சண்முக சண்முக சண்முக சண்முக சண்முக சண்முக
+சண்முக சண்முக சண்முக சண்முக சண்முக சண்முக [ சண்முக சரவண ... ]
 ## Meaning
 
 We worship Lord Subrahmanya, who bears the golden spear (Vel). He leads the army of good against evil. We sing the praises of the Lord with six faces.

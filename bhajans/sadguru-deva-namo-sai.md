@@ -36,7 +36,7 @@ Jagadoddhara Deena Dayala (2)
 पर्ती पुरीश पाप विनाश
 भव भय भंजन परम दयाल
 ब्रह्म विष्णु महेश्वर रूप
-जगदोद्धार दीन दयाल (2)
+जगदुद्धार दीन दयाल (2)
 ## Meaning
 
 Chant the name of the divine preceptor, Lord Sai. Residing in Puttaparthi, He removes sin, fear, and ignorance from this world. Lord Sai is the supremely compassionate one who liberates the world and uplifts the downtrodden. He is verily the embodiment of the Divine Trinity of Brahma, Vishnu, and Shiva (Maheshwara).

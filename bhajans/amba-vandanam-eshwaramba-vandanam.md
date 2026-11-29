@@ -33,7 +33,7 @@ Mata Vandanam Eshwaramba Nandanam
 अम्बा वन्दनं ईश्वराम्बा वन्दनं
 जननी वन्दनं जगत जननी वन्दनं (2)
 साई वन्दनं साई माता वन्दनं
-माता वन्दनं ईश्वराम्बा नन्दनम
+माता वन्दनं ईश्वराम्बा नन्दनम्
 ## Meaning
 
 O Universal Mother Sai, we bow to You and we bow to Mother Eshwaramba who was blessed to be Your physical mother during Your advent on earth.

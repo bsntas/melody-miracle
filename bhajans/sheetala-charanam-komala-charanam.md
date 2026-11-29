@@ -32,11 +32,11 @@ Pavana Charanam Sada Bhajami
 
 ## Lyrics (Devanagari)
 
-शीतल चरणम कोमल चरणम, मंजुल चरणम मम गुरु चरणम
-मृदुल चरणम अनुग्रह चरणम
-सद्गुरु चरणम सदा स्मरामि
+शीतल चरणम् कोमल चरणम्, मंजुल चरणम् मम गुरु चरणम्
+मृदुल चरणम् अनुग्रह चरणम्
+सद्गुरु चरणम् सदा स्मरामि
 प्रेम दाता साई गुरु नाथ
-पावन चरणम सदा भजामि
+पावन चरणम् सदा भजामि
 ## Meaning
 
 The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and are full of grace. Let us all meditate and offer our prayers to these holy Feet, which always shower love and grace.

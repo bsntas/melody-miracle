@@ -33,7 +33,7 @@ Sharanam Sharanam Jaganmayi
 साईश्वरी चंद्रमुखी
 शरणागत परिपालिनी
 शाश्वत आनंद दायिनी
-शरणम शरणम जगन्मयी
+शरणम् शरणम् जगन्मयी
 ## Meaning
 
 Glory to you Oh Mother Sayeeshwari who is as resplendent and beautiful as the moon, to the one who showers on all of us eternal bliss and joy. We Offer our humble surrender to you Oh mother Sai.

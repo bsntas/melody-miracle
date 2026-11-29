@@ -37,7 +37,7 @@ Tava Pada Sharanam Sharanam Gajanana
 जय शिव शंकर पार्वती नंदन [ जय जय गिरिजा ... ]
 विघ्न विनाशक विमल गजानन
 शरवण सेवित सुमुख गजानन
-तव पद शरणम शरणम गजानन
+तव पद शरणम् शरणम् गजानन
 ## Meaning
 
 Victory to Lord Ganesha, son of Girija (Mother Parvathi) and Lord Shankara. We surrender at Your feet, O the elephant-faced Lord. You are the supremely pure one who removes obstacles in the spiritual path and are served by brother Lord Sharavana (Subrahmanya).

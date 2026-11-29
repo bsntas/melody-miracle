@@ -34,11 +34,11 @@ Swagatham Sai Narayana (2)
 ## Lyrics (Devanagari)
 
 नमो नमो साई नारायण (3)
-काली युग अवतार नारायण
+कलियुग अवतार नारायण
 करुणा सागर नारायण
-स्वागतम साई नारायण
-स्वागतम स्वागतम
-स्वागतम साई नारायण (2)
+स्वागतम् साई नारायण
+स्वागतम् स्वागतम्
+स्वागतम् साई नारायण (2)
 ## Meaning
 
 I bow to Lord Sai, the incarnation of Lord Narayana in this Kali Age. He is the ocean of compassion. I welcome Thee (to my heart), O Lord Sai Narayana.

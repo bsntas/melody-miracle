@@ -28,9 +28,9 @@ Bhaktha Loka Palaki Kamitaartha Dayaki
 
 ## Lyrics (Telugu)
 
-పర్తి పూరి నాయకి పరిపాలించు కామాక్షి
-నిత్య బుద్ధి దయకి నీరజాక్షి సుందరి
-భక్త లోక పాలకి కామితార్థ దయకి
+పర్తి పురి నాయకి పరిపాలించు కామాక్షి
+నిత్య బుద్ధి దాయకి నీరజాక్షి సుందరి
+భక్త లోక పాలకి కామితార్థ దాయకి
 ## Meaning
 
 O Sai, Goddess of Parthi, rule over our desires. O the bestower of boons, grant us the eternal wisdom. O the beautiful lotus-eyed one, the queen of the devotee's worldly lives, You bestow desired affluence on Your devotees.

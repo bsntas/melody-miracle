@@ -32,7 +32,7 @@ Jaya Gurudev Jaya Parthi Pureesha [ Parvathi Priya Sutha ... ]
 
 ## Lyrics (Devanagari)
 
-आगर पूज्य देव बाल गणेश
+अग्र पूज्य देव बाल गणेश
 पार्वती प्रिय सुत विघ्न विनाश
 जय जय विश्व विधायक जय हे
 मंगल दायिनी जय गणनाथ हे

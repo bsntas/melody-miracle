@@ -26,8 +26,8 @@ Sri Sathya Sai Swagatham
 पतितोद्धार साई राम
 अमृत रूप आनंद दाता
 ईश्वरी नंदन साई राम
-जगदोद्धार साई राम
-श्री सत्य साई स्वागतम
+जगदुद्धार साई राम
+श्री सत्य साई स्वागतम्
 ## Meaning
 
 Welcome Lord Sai, master of the Saints, holy Lord of the Parthi and son of the Mother Eswaramma. You are the uplifter of the weak, personification of the Eternal who grants bliss and protects the Universe.

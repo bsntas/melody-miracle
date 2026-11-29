@@ -30,12 +30,12 @@ Shashwata Ananda Dayaka Lingam
 
 ## Lyrics (Devanagari)
 
-नमामि शिव लिंगम स्मरामि शिव लिंगम
-नमामि सततं स्मरामि सततं नमामि शिव लिंगम [ नमामि शिव ... ]
-नाभि कमल उद्भव लिंगम
-लोक विप्रः करण लिंगम
-शिवरात्रि महोत्सव आत्मक लिंगम
-शाश्वत आनंद दायक लिंगम
+नमामि शिव लिंगम् स्मरामि शिव लिंगम्
+नमामि सततं स्मरामि सततं नमामि शिव लिंगम् [ नमामि शिव ... ]
+नाभि कमल उद्भव लिंगम्
+लोक विप्रः करण लिंगम्
+शिवरात्रि महोत्सव आत्मक लिंगम्
+शाश्वत आनंद दायक लिंगम्
 ## Meaning
 
 I worship the Linga, the oval symbol of Lord Shiva, I meditate upon the Linga. I worship constantly, I meditate constantly and salute  the Linga that emanates from the lotus of the navel, that is the cause for the grace/wisdom in the world, that emerges on the holy night of Shivarathri, that bestows everlasting bliss.

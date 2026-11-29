@@ -34,7 +34,7 @@ Maya Manusha Vesha Leeladhara (2)
 केशव माधव जय देव मधुसूदन
 नेत्र कमल दल अतीव मनोहर
 अंतर्यामी प्रभु परमेश्वर
-माया मनुष वेष लीलाधर (2)
+माया मानुष वेष लीलाधर (2)
 ## Meaning
 
 Chant the various names of Lord Krishna (Keshava, Madhava, Madhusudhana), the one who has beautiful eyes like a lotus petal, the indweller, the one who is supremely enchanting and who has taken the deluding human form as a sport.

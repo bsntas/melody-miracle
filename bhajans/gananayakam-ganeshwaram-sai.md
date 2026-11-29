@@ -33,12 +33,12 @@ Vinayakam Vimalacharam Vighneshwaram
 
 ## Lyrics (Devanagari)
 
-गणनायकम गणेश्वरम (साई)
-गौरी तनयम् गजाननं [ गणनायकम ... ]
+गणनायकम् गणेश्वरम् (साई)
+गौरी तनयम् गजाननं [ गणनायकम् ... ]
 मूषिक वाहन श्री गणनाथम्
 पाशांकुश धर बाल गजाननं
 आनंद तांडव नर्तन गणपतिं
-विनायकम् विमलचरम विघ्नेश्वरम
+विनायकम् विमलचरम् विघ्नेश्वरम्
 ## Meaning
 
 O Lord Ganesh, You are the leader of the demigods, beloved son of Gowri (Mother Parvathi) and the one who rides the mouse. You hold the noose and hook in Your hands and is the delightful cosmic dancer having a spotless form. You are the Supreme Lord who removes all our obstacles.

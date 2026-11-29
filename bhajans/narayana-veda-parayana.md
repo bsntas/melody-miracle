@@ -36,7 +36,7 @@ Kali Yuga Avatara Narayana (2)
 नीरज शयन नारायण
 नीरज लोचन नारायण
 घन श्याम सुंदर नारायण
-काली युग अवतार नारायण (2)
+कलियुग अवतार नारायण (2)
 ## Meaning
 
 Oh Lord Narayana! the author of Vedas! You are of ever renewing beauty Oh Narayana! You recline on the Lotus in the Ocean of milk You are lotus-eyed You have the beautiful form, with a blue color like the clouds, You are the Avatar or incarnation of this Kali age ( Sai ).

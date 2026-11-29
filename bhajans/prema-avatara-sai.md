@@ -29,7 +29,7 @@ Kali Yuga Avatara Sai
 
 प्रेम अवतार साई
 महिमा अवतार साई
-काली युग अवतार साई
+कलियुग अवतार साई
 ## Meaning
 
 Pray to Sai, the incarnation of Love, Pray to Sai, the miraculous One Pray to Sai, the incarnation of the present Kali age.

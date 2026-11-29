@@ -28,10 +28,10 @@ Nanda Sunandadi Vanditha Krishnam
 
 ## Lyrics (Devanagari)
 
-आलोक्य श्री बाल कृष्णम
-आनंद सुंदर तांडव कृष्णम
-नील मेघ श्याम सुंदर कृष्णम
-नंद सुनन्दादि वन्दित कृष्णम
+आलोक्य श्री बाल कृष्णम्
+आनंद सुंदर तांडव कृष्णम्
+नील मेघ श्याम सुंदर कृष्णम्
+नंद सुनन्दादि वन्दित कृष्णम्
 ## Meaning
 
 Oh Bala Krishna! you are unworldly and while dancing on the Kalinga serpent, you look beautiful and blissful, presenting the cloud like complexion adored by Nanda and Sunanda.

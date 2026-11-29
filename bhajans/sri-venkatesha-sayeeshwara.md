@@ -33,12 +33,12 @@ Venkatesha Sai Venkatesha (3) [ Balaji Govinda ... ]
 
 ## Lyrics (Tamil)
 
-ஸ்ரீ வெங்கடேச சாயீஸ்வர
+ஸ்ரீ வேங்கடேச சாயீஸ்வர
 திருமலை வாச சாயீஸ்வர
 சாயீஸ்வர சத்ய சாயீஸ்வர
 பாலாஜி கோவிந்த சாயீஸ்வர (2)
 அகிலாண்ட நாத ஆனந்த ரூப
-வெங்கடேச சாய் வெங்கடேச (3) [ பாலாஜி கோவிந்த ... ]
+வேங்கடேச சாய் வேங்கடேச (3) [ பாலாஜி கோவிந்த ... ]
 ## Meaning
 
 Salutations to Lord Sai who is verily Lord Venkatesha or Balaji who resides in Tirumala as Lord Govinda. He is the Lord of the whole Universe and the embodiment of happiness.

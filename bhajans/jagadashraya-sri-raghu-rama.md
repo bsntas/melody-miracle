@@ -34,11 +34,11 @@ Sharanam Sharanam Atma Rama
 ## Lyrics (Devanagari)
 
 जगदाश्रय श्री रघु राम
-जगदोद्धार सीता राम [ जगदाश्रय श्री ... ]
+जगदुद्धार सीता राम [ जगदाश्रय श्री ... ]
 परम पावन तारक नाम
 श्री राम शत कोटि प्रणाम
 साई राम कोटि प्रणाम
-शरणम शरणम आत्मा राम
+शरणम् शरणम् आत्मा राम
 ## Meaning
 
 Glory to Lord Rama of Raghu dynasty, the sustainer of the entire Universe, whose consort is Mother Sita and who has come to uplift the entire world. Reciting the Lord's name helps cross the vicious cycle of birth and death. We surrender ourselves at Your Lotus feet with countless prostrations, O Lord Sai Rama, the indweller of our Heart.

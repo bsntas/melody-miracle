@@ -31,11 +31,11 @@ Poornavataram Sayeeshwaram (Pari)
 ## Lyrics (Devanagari)
 
 भजो रे मनुवा साई नामं
-पर्ती निवासम पंकज नेत्रं [ भजो रे ... ]
-प्रेम स्वरूपं साईश्वरम
-हृदय निवासम साईश्वरम
-शिरडी पुरीशम् साईश्वरम
-पूर्णवताराम साईश्वरम (परि)
+पर्ती निवासम् पंकज नेत्रं [ भजो रे ... ]
+प्रेम स्वरूपं साईश्वरम्
+हृदय निवासम् साईश्वरम्
+शिरडी पुरीशम् साईश्वरम्
+पूर्णावतारम् साईश्वरम् (परि)
 ## Meaning
 
 Oh mind! chant the divine name Sai having eyes like lotus residing in Parthi. He is Sayeeshwara, the embodiment of love reveling in our hearts and resident of Shirdi. He has descended in Parthi with full power of Godhead.

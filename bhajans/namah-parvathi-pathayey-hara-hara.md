@@ -35,7 +35,7 @@ Mahadeva Sadashiva [ Sadashiva Mahadeva ]
 
 ## Lyrics (Devanagari)
 
-नमः पार्वती पठाये हर हर
+नमः पार्वती पतये हर हर
 हर हर शंकर महादेव
 हर हर हर हर महादेव
 शिव शिव शिव शिव सदाशिव

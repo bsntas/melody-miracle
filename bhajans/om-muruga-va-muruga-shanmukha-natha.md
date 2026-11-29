@@ -35,14 +35,14 @@ Shiva Shakthi Ganapathaye, Sathya Sai Shanmukha
 
 ## Lyrics (Tamil)
 
-ஓம் முருக வா முருக ஷண்முக நாத
-சிவ ஷக்தி கணபதயே ஷண்முக நாத
-பார்த்தீஸ்வர பரமேஸ்வர ஷண்முக நாத
-சரணாகத ரக்ஷகனே ஷண்முக நாத
+ஓம் முருக வா முருக சண்முக நாத
+சிவ சக்தி கணபதயே சண்முக நாத
+பார்த்தீஸ்வர பரமேஸ்வர சண்முக நாத
+சரணாகத ரக்ஷகனே சண்முக நாத
 
-ஹரோ ஹர ஷண்முக, ஹரோ ஹர ஷண்முக (4)
-ஷண்முக ஷண்முக, சிவ ஷக்தி ஷண்முக
-சிவ ஷக்தி கணபதயே, சத்ய சாய் ஷண்முக
+ஹரோ ஹர சண்முக, ஹரோ ஹர சண்முக (4)
+சண்முக சண்முக, சிவ சக்தி சண்முக
+சிவ சக்தி கணபதயே, சத்ய சாய் சண்முக
 ## Meaning
 
 Come O Lord Muruga, Lord of six faces. We worship Thee and Lord Shiva, Mother Shakthi (Parvathi) and Lord Ganapathi. You are verily Lord Sai, Lord of Parthi. O Protector of those who take refuge in You, we pray to Thee to grant us salvation.

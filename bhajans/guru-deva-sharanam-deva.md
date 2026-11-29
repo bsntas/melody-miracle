@@ -32,10 +32,10 @@ Sharanam Sharanam Sadguru Deva
 
 ## Lyrics (Devanagari)
 
-गुरु देव शरणम देव
-पाहि प्रभो शरणम देव [ गुरु देव ... ]
+गुरु देव शरणम् देव
+पाहि प्रभो शरणम् देव [ गुरु देव ... ]
 सुंदर रूप श्री साई देव
-शरणम शरणम सद्गुरु देव
+शरणम् शरणम् सद्गुरु देव
 ## Meaning
 
 We surrender to our Guru and God, Lord Sai. Protect us O Lord, Your form is beauty itself. We surrender to You, our true guru.

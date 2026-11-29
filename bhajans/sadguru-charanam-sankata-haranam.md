@@ -29,11 +29,11 @@ Sai Charanam Shanthi Sadanam
 
 ## Lyrics (Devanagari)
 
-सद्गुरु चरणम संकट हरणम्
-सत्य सनातन सारथी चरणम [ सद्गुरु चरणम ... ]
+सद्गुरु चरणम् संकट हरणम्
+सत्य सनातन सारथी चरणम् [ सद्गुरु चरणम् ... ]
 सदा भजो रे सदा जपो रे
-साई नाम स्मरणम मधुरं
-साई चरणम शांति सदनम
+साई नाम स्मरणम् मधुरं
+साई चरणम् शांति सदनम्
 ## Meaning
 
 Meditate on the Holy Feet of the Universal Preceptor, Lord Sai, they will protect you from harm. They are the Feet of the True eternal charioteer. Always chant and sing of them. Sweet is the remembrance of Thy name - Sai. Thy Lotus Feet are the abode of peace.

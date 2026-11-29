@@ -36,11 +36,11 @@ Shirdi Sai Govinda Sri Sathya Sai Govinda
 
 திருப்பதி மலைமேல் இருப்பவனே
 தீராத வினையெல்லாம் தீர்ப்பவனே
-ஸ்ரீனிவாச கோவிந்த ஸ்ரீ வெங்கடேச கோவிந்த
-உலமாம் கோவிலில் இருப்பவனே உலகோரை வாழ்விக்க வந்தவனே
+ஸ்ரீனிவாச கோவிந்த ஸ்ரீ வேங்கடேச கோவிந்த
+உளமாம் கோவிலில் இருப்பவனே உலகோரை வாழ்விக்க வந்தவனே
 சங்கடம் தவிர்த்திடும் கோவிந்த வேங்கட ரமணா கோவிந்த
 ஏழு மலைமேல் இருப்பவனே எல்லா வினைகளையும் தீர்ப்பவனே
-ஷீர்டி சாய் கோவிந்த ஸ்ரீ சத்ய சாய் கோவிந்த
+ஷிர்டி சாய் கோவிந்த ஸ்ரீ சத்ய சாய் கோவிந்த
 ## Meaning
 
 Glory to Lord Govinda who resides on Mount Tirupati and who is the remover of all sins. He dwells in the temple of the heart and incarnates to save the world. Residing on the seven hills, He removes all the afflictions of the devotees. He is none other than Lord Shirdi Sai and Lord Sathya Sai.

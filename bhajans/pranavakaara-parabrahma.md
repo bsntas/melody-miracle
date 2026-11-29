@@ -35,7 +35,7 @@ Buddham Sharanam Gachchami
 सर्व शक्तिमय बिस्मिल्लाह
 सर्वाधार अहुर मज़दा
 सर्वमय सत्य साईश
-बुद्धम शरणम गच्छामि
+बुद्धम् शरणम् गच्छामि
 ## Meaning
 
 I surrender myself to the Cosmic Lord, the source of primordial sound, Jesus, the pure and sacred soul, Bismillah, the all powerful one, Ahura Mazda, the basis for everything in this world, the omnipresent Lord Sathya Sai and Lord Buddha.

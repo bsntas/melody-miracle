@@ -30,10 +30,10 @@ Parthi Pureesha Prashanti Nilaya Swamiyey Sharanam Sharanam Ponnaiappa
 
 ## Lyrics (Tamil)
 
-சுவாமி சரணம் அய்யன் சரணம் அய்யப்ப சரணம் சரணம் பொன்னையப்ப
-சபரி கிரீசா சத்குரு நாத சுவாமியே சரணம் சரணம் பொன்னையப்ப
-மோஹினி சுதனே மோஹன ரூப சுவாமியே சரணம் சரணம் பொன்னையப்ப
-பர்த்தி புரீச பிரஷாந்தி நிலைய சுவாமியே சரணம் சரணம் பொன்னையப்ப
+சுவாமி சரணம் அய்யன் சரணம் அய்யப்ப சரணம் சரணம் பொன்னையப்பா
+சபரி கிரீசா சத்குரு நாத சுவாமியே சரணம் சரணம் பொன்னையப்பா
+மோஹினி சுதனே மோஹன ரூப சுவாமியே சரணம் சரணம் பொன்னையப்பா
+பர்த்தி புரீச பிரஷாந்தி நிலைய சுவாமியே சரணம் சரணம் பொன்னையப்பா
 ## Meaning
 
 Surrender to Lord Ayyappa, the son of Mohini (a form of Lord Vishnu) and Lord Shiva. Surrender to the Lord of mountain Sabari, to the true teacher, to Lord Sai, the Lord of Puttaparti who dwells in Prashanti Nilayam, the one who is verily Lord Ayyappa.

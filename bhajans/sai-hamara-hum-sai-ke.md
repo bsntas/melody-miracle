@@ -35,7 +35,7 @@ Hindu Muslim Sikh Isai Sab Ka Palanhaara [ Sai Ram ... ]
 साई हमारा हम साई के ऐसा प्रेम हमारा
 साई राम हमारा साई राम हमारा
 सत्य साई है नाम तुम्हारा शिरडी साई अवतार [ साई राम ... ]
-हिन्दू मुस्लिम सिख ईसा सब का पालनहार [ साई राम ... ]
+हिन्दू मुस्लिम सिख ईसाई सब का पालनहार [ साई राम ... ]
 ## Meaning
 
 O Lord Sai, we belong to You and You are verily ours; this is the loving relationship that we share; Glory to You, O Lord Sai Ram, You are ours. Praise be to Lord Sathya Sai who is the Avatar of Shirdi Sai and who is the nourisher and protector of Hindus, Muslims, Sikhs and Christians.

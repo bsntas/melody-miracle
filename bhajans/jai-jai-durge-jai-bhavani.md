@@ -31,7 +31,7 @@ Jaya Jagat Janani Maha Kaalikey [ Sambhavi ... ]
 जय जय दुर्गे जय भवानी
 शाम्भवी शंकरी जय भवानी
 जय जगदम्बे जय मांगल्ये [ शाम्भवी ... ]
-जय जगत जननी महा कालिकेय [ शाम्भवी ... ]
+जय जगत जननी महा कालिके [ शाम्भवी ... ]
 ## Meaning
 
 Praise be to Mother Durga, Bhavani, the origin of auspiciousness, consort of Shankara (Shiva) and the one who is also adored as Maha Kaali.

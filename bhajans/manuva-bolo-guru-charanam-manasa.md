@@ -33,12 +33,12 @@ Sadguru Charanam Pavana Charanam [ Sai Charana Namo ... ]
 
 ## Lyrics (Devanagari)
 
-मनुवा बोलो गुरु चरणम मानस भजरे साई चरणम
-श्री गुरु चरणम सद्गुरु चरणम
+मनुवा बोलो गुरु चरणम् मानस भजरे साई चरणम्
+श्री गुरु चरणम् सद्गुरु चरणम्
 साई चरण नमो [ मनुवा बोलो ... ]
-श्री गुरु चरणम प्रभु पाद चरणम
+श्री गुरु चरणम् प्रभु पाद चरणम्
 साई चरण नमो
-सद्गुरु चरणम पावन चरणम [ साई चरण नमो ... ]
+सद्गुरु चरणम् पावन चरणम् [ साई चरण नमो ... ]
 ## Meaning
 
 Meditate upon the divine feet of the preceptor, Lord Sai, that liberates us from worldly existence.

@@ -35,7 +35,7 @@ Rakumayi Vittala Ranga Sai Vittala
 पंढरी नाथ पांडुरंग भजो मन विट्ठल [ भजो भजो ... ]
 पर्तीश्वर साई नाथ विट्ठल
 परमेश्वर सत्य साई विट्ठल
-राकुमायी विट्ठल रंग साई विट्ठल
+रखुमाई विट्ठल रंग साई विट्ठल
 ## Meaning
 
 Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lord of the Universe and Lord of Rakumayi.

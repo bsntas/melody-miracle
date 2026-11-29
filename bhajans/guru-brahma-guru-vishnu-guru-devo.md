@@ -35,12 +35,12 @@ Sharanam Sharanam Guru (Sai) Deva
 ## Lyrics (Devanagari)
 
 गुरु ब्रह्म गुरु विष्णु गुरु देवो महेश्वर
-गुरु साक्षात परब्रह्म
+गुरु साक्षात् परब्रह्म
 तस्मै श्री गुरुवे नमः [ गुरु ब्रह्म ... ]
 धर्म क्षेत्र स्थापक
 तारक मंत्र बोधक
 शांत (प्रशान्तः) स्वरूप नायक
-शरणम शरणम गुरु (साई) देव
+शरणम् शरणम् गुरु (साई) देव
 ## Meaning
 
 Surrender to the Supreme Lord, Divine Preceptor Sai, who is Brahma (creator), Vishnu (preserver) and Shiva (destroyer) incarnate. He is the very embodiment of Peace who leads us into the path of righteousness and enlightenment.

@@ -30,7 +30,7 @@ Garuda Vahana Narayana (4) [ Vaikuntapathey Narayana ]
 
 ## Lyrics (Devanagari)
 
-वनमाली वेदोधर
+वनमाली वेदोद्धार
 वैकुंठपते नारायण
 गिरिधारी गान मनोहर
 गरुड वाहन नारायण (4) [ वैकुंठपते नारायण ]

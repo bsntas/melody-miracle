@@ -38,7 +38,7 @@ Jagadodhara Sayeeshwara [ Shambho Shankara ... ]
 जय जगदीश्वर जय परमेश्वर [ गंगाधर हर ... ]
 शिरडी निवास साईश्वर
 पर्ती पुरीश साईश्वर
-जगदोद्धार साईश्वर [ शम्भो शंकर ... ]
+जगदुद्धार साईश्वर [ शम्भो शंकर ... ]
 ## Meaning
 
 Glory to Lord Shiva, the one who has the river Ganges on His head and the consort of Gowri. Glory to Lord Sai Shiva, the auspicious one who confers happiness and prosperity. Glory to Thee, the Lord of the world, the greatest Lord who resided as Sai in Shirdi and is now residing in Parthi. Glory to Lord Sai who liberates the world.
