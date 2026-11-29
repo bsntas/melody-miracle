@@ -2712,26 +2712,48 @@ class App {
     if (!native) return `
       <div class="bd-card-label">Lyrics</div>
       <div class="bhajan-lyrics">${escHtml(b.lyrics)}</div>`;
-    let pick = 'roman';
-    try { pick = localStorage.getItem('mm-lyrics-script') === 'native' ? 'native' : 'roman'; } catch {}
+    const pick = this._lyricsScriptPick();
     return `
       <div class="bd-lyrics-head">
         <div class="bd-card-label">Lyrics</div>
+        ${this._lyricsScriptSwitchHTML(b, native, pick)}
+      </div>
+      <div class="bhajan-lyrics lyrics-pane" data-script="roman"${pick === 'roman' ? '' : ' hidden'}>${escHtml(b.lyrics)}</div>
+      <div class="bhajan-lyrics bhajan-lyrics-native lyrics-pane" data-script="native" lang="${native.lang}"${pick === 'native' ? '' : ' hidden'}>${escHtml(b.lyrics_native)}</div>`;
+  }
+
+  // Lyrics on the now-playing card in a live session, with the same switch.
+  _playingLyricsHTML(b) {
+    const native = b?.lyrics_native && LYRICS_SCRIPTS[b.lyrics_script];
+    if (!b?.lyrics) return '';
+    if (!native) return `<div class="playing-lyrics"><div class="playing-entry-lyrics">${escHtml(b.lyrics)}</div></div>`;
+    const pick = this._lyricsScriptPick();
+    return `
+      <div class="playing-lyrics">
+        <div class="playing-lyrics-head">${this._lyricsScriptSwitchHTML(b, native, pick)}</div>
+        <div class="playing-entry-lyrics lyrics-pane" data-script="roman"${pick === 'roman' ? '' : ' hidden'}>${escHtml(b.lyrics)}</div>
+        <div class="playing-entry-lyrics bhajan-lyrics-native lyrics-pane" data-script="native" lang="${native.lang}"${pick === 'native' ? '' : ' hidden'}>${escHtml(b.lyrics_native)}</div>
+      </div>`;
+  }
+
+  _lyricsScriptPick() {
+    try { return localStorage.getItem('mm-lyrics-script') === 'native' ? 'native' : 'roman'; } catch { return 'roman'; }
+  }
+
+  _lyricsScriptSwitchHTML(b, native, pick) {
+    return `
         <div class="bd-script" role="group" aria-label="Lyrics script">
           <button type="button" class="bd-script-btn" data-script="roman" aria-pressed="${pick === 'roman'}">Roman</button>
           <button type="button" class="bd-script-btn" data-script="native" lang="${native.lang}"
                   aria-pressed="${pick === 'native'}" title="${escHtml(b.lyrics_script)}">${native.label}</button>
-        </div>
-      </div>
-      <div class="bhajan-lyrics" data-script="roman"${pick === 'roman' ? '' : ' hidden'}>${escHtml(b.lyrics)}</div>
-      <div class="bhajan-lyrics bhajan-lyrics-native" data-script="native" lang="${native.lang}"${pick === 'native' ? '' : ' hidden'}>${escHtml(b.lyrics_native)}</div>`;
+        </div>`;
   }
 
   _bindLyricsScript(root) {
-    root.querySelectorAll('.bd-script-btn').forEach(btn => btn.addEventListener('click', () => {
+    root?.querySelectorAll('.bd-script-btn').forEach(btn => btn.addEventListener('click', () => {
       const pick = btn.dataset.script;
-      root.querySelectorAll('.bd-script-btn').forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-      root.querySelectorAll('.bhajan-lyrics[data-script]').forEach(el => { el.hidden = el.dataset.script !== pick; });
+      root.querySelectorAll('.bd-script-btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.script === pick)));
+      root.querySelectorAll('.lyrics-pane').forEach(el => { el.hidden = el.dataset.script !== pick; });
       try { localStorage.setItem('mm-lyrics-script', pick); } catch {}
     }));
   }
@@ -3471,6 +3493,7 @@ class App {
     });
 
     document.getElementById('btn-add-bhajan-live')?.addEventListener('click', () => this._openAddBhajanModal());
+    this._bindLyricsScript(document.querySelector('#live-bhajans-list .session-entry-playing'));
 
     if (!isPlaying) {
       document.getElementById('btn-live-edit-toggle')?.addEventListener('click', async () => {
@@ -3591,7 +3614,6 @@ class App {
 
       if (isCurrent) {
         const bhajanRec = this.bhajans.getById(e.bhajan_id);
-        const lyrics = bhajanRec?.lyrics || '';
         const pitchIndian  = e.pitch_indian  || e.pitch?.split(' / ')[0] || '';
         const pitchWestern = e.pitch_western || e.pitch?.split(' / ')[1] || '';
         return `
@@ -3614,7 +3636,7 @@ class App {
             ${pitchWestern ? `<span class="playing-pitch-sep">•</span><span class="playing-pitch-western">${escHtml(pitchWestern)}</span>` : ''}
             ${eScale ? `<span class="playing-pitch-scale">${escHtml(eScale)}</span>` : ''}
           </div>` : ''}
-          ${lyrics ? `<div class="playing-entry-lyrics">${escHtml(lyrics)}</div>` : ''}
+          ${this._playingLyricsHTML(bhajanRec)}
         </div>`;
       }
 

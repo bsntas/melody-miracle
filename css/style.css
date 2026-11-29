@@ -1336,12 +1336,18 @@ a.rank-name:hover { color: var(--saffron); }
   font-size: 0.8rem; font-weight: 500; color: var(--text-2);
   font-style: italic;
 }
-.playing-entry-lyrics {
-  margin-top: 0.75rem; padding: 0.75rem 0 0.85rem;
+.playing-lyrics {
+  margin-top: 0.75rem;
   border-top: 1px solid color-mix(in srgb, var(--saffron) 20%, transparent);
+}
+.playing-lyrics-head { display: flex; justify-content: flex-end; padding-top: 0.6rem; color: var(--maroon); }
+.playing-entry-lyrics {
+  padding: 0.75rem 0 0.85rem;
   font-size: 0.95rem; line-height: 1.85; white-space: pre-wrap;
   color: var(--maroon); max-height: 40dvh; overflow-y: auto;
 }
+.playing-lyrics-head ~ .playing-entry-lyrics { padding-top: 0.4rem; }
+.playing-entry-lyrics.bhajan-lyrics-native { font-size: 1.05rem; line-height: 1.95; }
 @media (max-height: 500px) { .playing-entry-lyrics { max-height: 120px; } }
 
 .session-bhajans-list {
