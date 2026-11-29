@@ -1653,6 +1653,10 @@ select.form-input {
 .mab-hint-info  { background: var(--blue-light);   color: var(--blue); }
 
 /* ─── Modals ─────────────────────────────────────────────────────────────── */
+/* While any modal is open the page behind must not scroll — otherwise a swipe on a
+   short (non-scrolling) modal, or past the end of a long one, scrolls the page */
+html:has(.modal-overlay:not(.hidden)),
+html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .modal-overlay {
   position: fixed; inset: 0; z-index: 200;
   background: rgba(28,20,14,.42);
@@ -1660,6 +1664,7 @@ select.form-input {
   display: flex; align-items: flex-end; justify-content: center;
   padding: 0 0 env(safe-area-inset-bottom, 0);
   animation: fadeIn .2s ease;
+  overscroll-behavior: contain;
 }
 @media (min-width: 480px) { .modal-overlay { align-items: center; padding: 1rem; } }
 
@@ -1701,7 +1706,7 @@ select.form-input {
 .modal-close:hover { color: var(--text); background: color-mix(in srgb, var(--text) 10%, var(--surface-2)); }
 .modal-close:active { transform: scale(0.92); }
 
-.modal-body { padding: 1rem 1.25rem; overflow-y: auto; flex: 1; }
+.modal-body { padding: 1rem 1.25rem; overflow-y: auto; flex: 1; overscroll-behavior: contain; }
 .modal-desc { color: var(--text-2); font-size: 0.88rem; margin-bottom: 1rem; }
 
 .modal-footer {
