@@ -1553,12 +1553,17 @@ a.rank-name:hover { color: var(--saffron); }
   color: #fff;
 }
 
+/* Rows inside the .bhajan-list card — padded like .bhajan-item so titles
+   don't sit on the card's edge; the count pill stays on the right */
 .singer-bhajan-item {
   display: flex; align-items: flex-start; gap: 0.75rem;
-  padding: 0.7rem 0; border-bottom: 1px solid var(--border); cursor: pointer;
+  padding: 0.75rem 1rem; border-bottom: 1px solid var(--border); cursor: pointer;
+  transition: background .12s;
 }
-.singer-bhajan-item:hover { background: var(--saffron-bg); border-radius: var(--radius-sm); padding-left: 0.5rem; }
-.singer-bhajan-item { transition: background .12s, padding .15s var(--ease); }
+.singer-bhajan-item:last-child { border-bottom: none; }
+.singer-bhajan-item:hover { background: color-mix(in srgb, var(--saffron-bg) 70%, var(--surface)); }
+.singer-bhajan-item:active { background: var(--saffron-bg); }
+.singer-bhajan-item .bhajan-item-main { flex: 1; min-width: 0; }
 .singer-bhajan-count {
   font-size: 0.72rem; font-weight: 700; color: var(--saffron-dark);
   background: var(--saffron-bg); padding: 0.15rem 0.5rem;
