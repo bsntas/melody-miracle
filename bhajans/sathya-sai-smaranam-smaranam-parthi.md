@@ -44,6 +44,10 @@ Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sus
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sai-smaranam-smaranam-parthi.mp3)
 
+## Video
+
+- [▶ 1941 - Sathya Sai Smaranam Smaranam Parthi Sai Smaranam | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNu46Dsu_OY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

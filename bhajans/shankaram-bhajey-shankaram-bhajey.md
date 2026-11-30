@@ -45,6 +45,10 @@ Chant the name of Lord Sai who resides at Parthi, who is none other than Lord S
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankaram-bhajey-shankaram-bhajey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_474_SHANKARAM_BHAJE.mp3)
 
+## Video
+
+- [▶ 1085 - Shankaram Bhajey Shankaram Bhajey | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QetjnWSlFBg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

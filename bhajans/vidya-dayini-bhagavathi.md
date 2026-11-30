@@ -40,6 +40,10 @@ Obeisance to the Goddess who bestows Knowledge and who plays musical instruments
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vidya-dayini-bhagavathi.mp3)
 
+## Video
+
+- [▶ 289 - Vidyadayini Bhagawati | Radio Sai Bhajans](https://www.youtube.com/watch?v=3PT6kzyDO4o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

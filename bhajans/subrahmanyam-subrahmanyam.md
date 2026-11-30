@@ -56,6 +56,13 @@ We take refuge in Lord Subrahmanya and praise Him as Sharavana. Glory to Lord S
 - **Karaoke** (Ladies Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Subramanyam_Subramanyam_Ladies_Karoake_D_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Subramanyam_Subramanyam_Ladies_Karoake_C_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 2294 - Subrahmanyam Subrahmanyam Shanmukha Natha Subrahmanyam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nxCKsYzEUls)
+- [▶ 2142 - Subrahmanyam Subrahmanyam Shanmukha Natha Subrahmanyam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YVqQmCBPcI)
+- [▶ 869 - Subrahmanyam Subrahmanyam | In His Divine Voice | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9klCMdtsp7U)
+- [▶ 109 - Subrahmanyam Subrahmanyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=oFon8CsDa6s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

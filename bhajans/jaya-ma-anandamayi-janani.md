@@ -44,6 +44,10 @@ Victory to Thee, O Mother Sai, You are Bliss personified. Bless us all dear Moth
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ma-anandamayi-janani.mp3)
 
+## Video
+
+- [▶ 338 - Jaya Ma Ananda Mayi Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=odTzK6z4qOc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

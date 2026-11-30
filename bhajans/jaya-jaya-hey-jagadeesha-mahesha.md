@@ -44,6 +44,10 @@ Victory to the Universal Lord Mahesha (Shiva), who dwells at Mountain Kailasa a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-hey-jagadeesha-mahesha.mp3)
 
+## Video
+
+- [▶ 755 - Jaya Jaya Hey Jagadeesha Mahesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a3POQJeSFWQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

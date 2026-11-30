@@ -47,6 +47,10 @@ Glory to Lord Shiva who is also known as Mahadeva and Shambho, the one who ado
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-mahadeva.mp3)
 
+## Video
+
+- [▶ 782 - Shambho Mahadeva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kvbiG6VEslU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

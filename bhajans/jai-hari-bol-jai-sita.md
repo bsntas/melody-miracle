@@ -42,6 +42,10 @@ Victory to Lord Hari, Lord Rama, chant the name of Lord Gopala. Lord Rama bel
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-hari-bol-jai-sita.mp3)
 
+## Video
+
+- [▶ 339 - Jai Hari Bol Jai Sita Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=6E_GPOtHi_k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

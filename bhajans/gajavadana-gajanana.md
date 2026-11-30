@@ -43,6 +43,10 @@ Victory to the Lords of Lords, Lord Gajanana, the elephant-faced Lord, the belov
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajavadana-gajanana.mp3)
 
+## Video
+
+- [▶ 278 - Gajavadana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=KxHIpegnt70)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

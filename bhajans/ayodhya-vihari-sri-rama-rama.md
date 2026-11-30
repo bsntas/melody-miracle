@@ -43,6 +43,10 @@ Sing the glory of Rama who is the resident of Ayodhya, Krishna the resident of D
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ayodhya-vihari-sri-rama-rama.mp3)
 
+## Video
+
+- [▶ 34 - Ayodhya Vihari Sri Rama Rama Rama | Sri Sathya Sai Bhajans #rammandir](https://www.youtube.com/watch?v=1eK_-CqjEi4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Sing the glory of Lord Shiva who performs the Celestial dance while His drum "D
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nacho-hey-nataraj-shiva-shambho.mp3)
 
+## Video
+
+- [▶ 740 - Nacho Hey Nataraj Shiva Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vDczi7peg68)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

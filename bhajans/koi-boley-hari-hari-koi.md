@@ -46,6 +46,10 @@ Some may call God as Hari while some others may call Ram. Some may say Durga Kaa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/koi-boley-hari-hari-koi.mp3)
 
+## Video
+
+- [▶ 242 - Koi Bole Hari Hari Koi Bole Ram Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=-wdqRpVX02E)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

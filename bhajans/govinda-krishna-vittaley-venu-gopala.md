@@ -40,6 +40,10 @@ Sing the Glory of Govinda, Krishna, Vittala. Sing the Glory of Venugopala, the o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-krishna-vittaley-venu-gopala.mp3)
 
+## Video
+
+- [▶ 2386 - Govinda Krishna Vitthale Venu Gopala Krishna Vitthale | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c7x6gmAd0Ik)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

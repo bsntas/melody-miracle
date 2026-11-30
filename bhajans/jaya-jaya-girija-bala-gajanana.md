@@ -46,6 +46,10 @@ Victory to Lord Ganesha, son of Girija (Mother Parvathi) and Lord Shankara. W
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-girija-bala-gajanana.mp3)
 
+## Video
+
+- [▶ 312 - Jaya Jaya Girija Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=6uGfEZ0HCVk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

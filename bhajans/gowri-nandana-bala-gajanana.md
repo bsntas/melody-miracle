@@ -44,6 +44,10 @@ Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who h
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-nandana-bala-gajanana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_260_GOURI_NANDANA_BAAL_GAJANANA.mp3)
 
+## Video
+
+- [▶ 361 - Gowri Nandana Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=LSJF19iELkw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

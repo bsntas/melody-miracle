@@ -52,6 +52,10 @@ Oh Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zohrashtra, Maha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-tum-ho-eshwar-tum-ho.mp3)
 
+## Video
+
+- [▶ 683 - Allah Tum Ho Eshwar Tum Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X5-a_TouN5c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

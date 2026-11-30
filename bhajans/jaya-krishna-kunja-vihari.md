@@ -47,6 +47,10 @@ Victory to Lord Krishna, the one who moves about through thick shrubs, on the ba
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-krishna-kunja-vihari.mp3)
 
+## Video
+
+- [▶ 981 - Jaya Krishna Kunjavihari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gZEeLRMLg8M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

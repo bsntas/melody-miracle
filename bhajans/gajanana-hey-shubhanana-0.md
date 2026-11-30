@@ -44,6 +44,10 @@ Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajanana-hey-shubhanana-0.mp3)
 
+## Video
+
+- [▶ 711 - Gajanana Hey Shubhanana Parama Niranjana Gajavadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQuwGdw83tQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

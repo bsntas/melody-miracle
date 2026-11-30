@@ -48,6 +48,10 @@ Chant the names of Lord Rama, Krishna, Vasudeva, Hari, Narayana, the all-pervadi
 - **Karaoke** (Ladies Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ramakrishna_Vasudeva_Ladies_Karaoke_D_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ramakrishna_Vasudeva_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 40 - Rama Krishna Vasudeva Narayana Hari Hari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cx_17Dxl_ys)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

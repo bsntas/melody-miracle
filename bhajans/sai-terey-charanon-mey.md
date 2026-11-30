@@ -36,6 +36,10 @@ Jagadodhara Sri Sai Rama [ Daya Karo ... ]
 
 O Lord Sai, I offer million salutations at Thy Lotus feet. Please show mercy O my Lord Rama, the indweller of hearts. O Lord Sai, You are verily Lord Krishna and the redeemer of the world.
 
+## Video
+
+- [▶ 302 - Sai Tere Charanon Mein Koti Pranam | Radio Sai Bhajans](https://www.youtube.com/watch?v=PemXflx3dFw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

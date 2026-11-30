@@ -43,6 +43,10 @@ Jagadodhara Sathya Sai Rama
 
 Victory to Lord Rama, the lotus-eyed one, the crown jewel of Raghu dynasty, the beloved son of Dasharatha and the consort of Sita. Victory to the virtuous one who protects His devotees and the one who is ever blissful. He is none other than Lord Sai who is the liberator of the entire Universe.
 
+## Video
+
+- [▶ 147 - Rajiva Lochana Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=WTIc9LR-Zak)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

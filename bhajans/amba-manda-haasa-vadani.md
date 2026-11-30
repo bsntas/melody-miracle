@@ -44,6 +44,11 @@ Worship the auspicious Mother of the Universe, Mother Sai who has an enchanting 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-manda-haasa-vadani.mp3)
 
+## Video
+
+- [▶ 1137 - Amba Mandahasa Vadani Manohari Sai Jagat Janani | Sri Sathya Sai Bhajans #devibhajan](https://www.youtube.com/watch?v=3LBKWyIBRSs)
+- [▶ Amba Mandahasa Vadani | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #1](https://www.youtube.com/watch?v=7-kCO2P1r9w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

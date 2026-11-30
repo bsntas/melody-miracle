@@ -46,6 +46,10 @@ Let us chant the many names of the Lord: Narayana, Vittala, Govinda, Gopala, Pa
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-narayana-jai-jai-vittala.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-narayana-jai-jai-vittala_1.mp3)
 
+## Video
+
+- [▶ 2722 - Bolo Narayana Jai Jai Vitthala | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pRCjN8b0-r8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

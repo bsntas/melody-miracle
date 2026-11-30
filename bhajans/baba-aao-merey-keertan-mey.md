@@ -46,6 +46,10 @@ O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/baba-aao-merey-keertan-mey.mp3)
 
+## Video
+
+- [▶ 351 - Baba Aao Mere Kirtan Mein | Radio Sai Bhajans](https://www.youtube.com/watch?v=fzNBP7CXKWE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

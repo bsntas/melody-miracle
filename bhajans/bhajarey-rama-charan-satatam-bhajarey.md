@@ -45,6 +45,10 @@ Constantly chant and pray to the Lotus feet of Lord Rama. Pray to the Lord of Ja
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajarey-rama-charan-satatam-bhajarey.mp3)
 
+## Video
+
+- [▶ 611 - Bhajare Rama Charan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QhLNqueoaQY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

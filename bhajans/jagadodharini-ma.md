@@ -48,6 +48,10 @@ Jaya Partheeshwari Parvathi Ma
 
 O Divine Mother, You are the nourisher and charmer of the Universe. You are the provider of lasting happiness and the destroyer of misfortune. You are known by several names, Parvathi, Bhairavi, Sambhavi, Gowri, Parameshwari and Bhuvaneshwari and presently You have incarnated as Mother Sai of Parthi.
 
+## Video
+
+- [▶ 723 - Jagadoddharini Mata Durga | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QOuCdasKTxI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

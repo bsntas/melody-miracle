@@ -45,6 +45,10 @@ Prostrations to Lord Sathya Sai Rama, the Divine Preceptor of the Universe. He
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-guru-jaya-guru-sai.mp3)
 
+## Video
+
+- [▶ 982 - Jaya Guru Jaya Guru Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=azV3r_Vrhow)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ O Mother Sai residing in Parthi, You are the personification of the Primordial 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/omkara-roopini-janani-ma.mp3)
 
+## Video
+
+- [▶ 2426 - Omkara Roopini Janani Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-lJdmuO7iUk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

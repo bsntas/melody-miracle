@@ -48,6 +48,10 @@ This song praises Lord Sai Krishna as the one who is most charming, the one who
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandalala-shyama-sundara-nandalala.mp3)
 
+## Video
+
+- [▶ 2414 - Nandalala Shyama Sundara Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T3GU8Zuj33g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

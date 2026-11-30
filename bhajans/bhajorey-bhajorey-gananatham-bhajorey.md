@@ -43,6 +43,10 @@ Shiva Nandanam Bhajorey Gananatham Bhajorey
 
 Chant the name of Lord Ganesha, the son of Shiva who bestows intellect, destroys sins and removes obstacles, protects from fear and grants joy.
 
+## Video
+
+- [▶ 2775 - Bhajore Bhajore Gananatham Bhajore | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EZSYY5BwUls)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,10 @@ O the elephenat-faced Lord Ganesha, the beloved son of Mother Parvathi, O the�
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Parvati_Nandana_Gajanana_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Parvati_Nandana_Gajanana_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 273 - Parvathi Nandana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=EmIFdReWh8k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

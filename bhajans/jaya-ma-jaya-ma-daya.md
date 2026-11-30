@@ -44,6 +44,11 @@ Glory to Mother who confers Love and Peace and grants Liberation. Shower your me
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ma-jaya-ma-daya.mp3)
 
+## Video
+
+- [▶ 1010  - Jaya Maa Jaya Maa Daya Karo Sai Maa | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZgH-NcY2lGY)
+- [▶ 143 - Jaya Ma Jaya Ma Daya karo Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=9gPAlPq9R0w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

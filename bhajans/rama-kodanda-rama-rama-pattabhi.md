@@ -58,6 +58,10 @@ Glory to Lord Rama who bears the bow and arrow, the crowned King of Ayodhya, who
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-kodanda-rama-rama-pattabhi.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-kodanda-rama-rama-pattabhi_1.mp3)
 
+## Video
+
+- [▶ 457 - Rama Kodanda Rama | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8rm8bRkkAmM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

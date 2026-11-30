@@ -43,6 +43,10 @@ We chant the glory of Gajamukha, the elephant faced Lord Ganesha, who is the le
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajamukha-gajamukha-gananatha.mp3)
 
+## Video
+
+- [▶ 524 - Gajamukha Gajamukha Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jp1C2Mos8Qk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

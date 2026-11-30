@@ -49,6 +49,10 @@ Obeisance to Lord Shiva, who is the consort of Gowri and the Lord of the univer
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-nathaya-vishwanathaya.mp3)
 
+## Video
+
+- [▶ 373 - Gowrinathaya Vishwanathaya Instrumental | Maha Shivarathri Special |  Radio Sai Bhajans](https://www.youtube.com/watch?v=3e1YG7sgdZU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

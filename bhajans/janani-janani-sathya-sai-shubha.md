@@ -43,6 +43,10 @@ Prema Pradayini Janani ( Sai )
 
 Let us sing the glory of Mother Sathya Sai, the one who personifies auspiciousness, the originator of the Universe and who is complete perfection. She is the embodiment of Truth, righteousness and peace and bestows Love.
 
+## Video
+
+- [▶ 53 -  Janani Janani Sathya Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FjA0fFR7dGU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

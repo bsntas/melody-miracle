@@ -48,6 +48,10 @@ Eshwara (refers to God in Hinduism) and Allah (God in Islam) are both one and th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/eshwar-allah-ek-tum-hi.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/eshwar-allah-ek-tum-hi_1.mp3)
 
+## Video
+
+- [▶ 2244 - Eshwar Allah Ek Tum Hi Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cSG93Aw-kF4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

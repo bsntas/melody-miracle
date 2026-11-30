@@ -44,6 +44,10 @@ Glory to Lord Sathya Sai who is the Creator, Sustainer and Destroyer and the Sup
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-brahma-hey-vishnu.mp3)
 
+## Video
+
+- [▶ 2697 - Hey Brahma Hey Vishnu | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fZM26F4HhJc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

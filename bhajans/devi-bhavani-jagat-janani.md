@@ -45,6 +45,10 @@ Glory to Goddess Bhavani, the Mother of Universe and the destroyer of cycle of b
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/devi-bhavani-jagat-janani.mp3)
 
+## Video
+
+- [▶ 324 - Devi Bhavani Jagat Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=xhUH5xB9N68)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

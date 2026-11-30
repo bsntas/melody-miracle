@@ -45,6 +45,10 @@ Our salutations at the sacred feet of Lord Shiva, (also known as Shambho, Mahade
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-mahadeva-mallikarjuna.mp3)
 
+## Video
+
+- [▶ 332 - Shambho Mahadeva Mallikarjuna | Radio Sai Bhajans](https://www.youtube.com/watch?v=i-pYVgjrC1A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,11 @@ Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/partheeshwara-sathya-sayeeshwara.mp3)
 
+## Video
+
+- [▶ 465 - Partheeshwara Sathya Saishwara Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D97lUS0v_XY)
+- [▶ 64 - Parthishwara Sathya Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IxvgT0FiU9M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

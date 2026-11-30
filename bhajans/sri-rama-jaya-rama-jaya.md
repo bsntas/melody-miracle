@@ -45,6 +45,11 @@ Victory to Lord Rama, the most beautiful one whose name is auspicious, the one 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-rama-jaya-rama-jaya.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-rama-jaya-rama-jaya_1.mp3)
 
+## Video
+
+- [▶ 2215 - Sri Rama Jaya Rama Jaya Jaya Ram Govinda Gopala Hey Ghanashyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_OcFJBBURVQ)
+- [▶ 296 - Shri Rama Jaya Rama Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=NSuEu_PLL_E)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

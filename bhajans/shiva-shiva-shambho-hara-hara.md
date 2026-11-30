@@ -43,6 +43,10 @@ Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears as
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shambho-hara-hara.mp3)
 
+## Video
+
+- [▶ 544 - Shiva Shiva Shambho Hara Hara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QKaeHb59kes)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

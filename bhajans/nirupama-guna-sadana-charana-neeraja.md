@@ -44,6 +44,10 @@ Glory to Lord Sathya Sai who has no parallel and who is the source of pure and
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nirupama-guna-sadana-charana-neeraja.mp3)
 
+## Video
+
+- [▶ 1166 - Nirupama Guna Sadana | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=__rKKc7umaE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

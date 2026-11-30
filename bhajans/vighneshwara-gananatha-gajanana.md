@@ -44,6 +44,10 @@ Victory to Lord Vighneshwara (Lord Ganesha) the son of Parvathi,, having a pleas
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighneshwara-gananatha-gajanana.mp3)
 
+## Video
+
+- [▶ 110 - Vighneshwara Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Yef4-nIY4dg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

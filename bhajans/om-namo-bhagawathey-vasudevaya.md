@@ -41,6 +41,10 @@ I bow down to Thee, O Lord Krishna, son of Vasudeva. I bow down to Lord Shiva, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-namo-bhagawathey-vasudevaya.mp3)
 
+## Video
+
+- [▶ 173 - Om Namo Bhagavathe Vasudevaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=z2Dd6zbAfis)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Glory be to Lord Sai Ram, the one who is supremely auspicious who is glorified b
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-murarey-sai-ram-harey.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-murarey-sai-ram-harey_1.mp3)
 
+## Video
+
+- [▶ 521 - Hare Murare Sai Ram Hare Murare Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g8nG5TPCXw0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

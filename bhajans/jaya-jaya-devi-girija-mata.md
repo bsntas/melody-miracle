@@ -42,6 +42,10 @@ Praises be to the Universal Mother Girija, the embodiment of the Primordial Soun
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-devi-girija-mata.mp3)
 
+## Video
+
+- [▶ 269 - Jaya Jaya Devi Girija Mata | Radio Sai Bhajans](https://www.youtube.com/watch?v=45ozSHL1hjI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

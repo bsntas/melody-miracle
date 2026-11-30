@@ -43,6 +43,10 @@ Salutations to Mother Sai whose abode is Parthi, who is the mother to this entir
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sayeeshwari-amba-jagadeeshwari.mp3)
 
+## Video
+
+- [▶ 751 - Saishwari Amba Jagadeeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GPs2yPltRfs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

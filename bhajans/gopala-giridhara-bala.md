@@ -44,6 +44,10 @@ Chant the name of Gopala, who lifted the Govardhana mountain, who is the boy of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gopala-giridhara-bala.mp3)
 
+## Video
+
+- [▶ 350 - Gopala Giridhara Bala | Radio Sai Bhajans](https://www.youtube.com/watch?v=9BG7FxGJi4o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

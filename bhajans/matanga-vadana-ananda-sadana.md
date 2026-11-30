@@ -45,6 +45,10 @@ Salutations to Lord Ganesha, the one with the face of elephant (Matanga), who i
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/matanga-vadana-ananda-sadana.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/matanga-vadana-ananda-sadana_1.mp3)
 
+## Video
+
+- [▶ 44 - Matanga Vadana Ananda Sadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8KwYjoyMhsE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ O Lord Krishna, child of Nanda, You are the darling of the Yadava (cowherd) ch
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandalala-yadu-nandalala.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandalala-yadu-nandalala_1.mp3)
 
+## Video
+
+- [▶ 2355 - Nandalala Yadu Nandalala | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ovVM8A2CVM4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Lord Krishna (Kanhaiya), the Lord of Radha and Meera (devotees), the child of Go
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radha-ke-natavara-lal-kanhaiya.mp3)
 
+## Video
+
+- [▶ 613 - Radha Ke Natavaralal Kanhaiya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iIu6D2f10Ug)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

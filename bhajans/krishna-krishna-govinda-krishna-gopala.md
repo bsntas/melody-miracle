@@ -43,6 +43,10 @@ Glory to Lord Krishna, the son of Nanda and the one who is dear to His devotee
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-krishna-govinda-krishna-gopala.mp3)
 
+## Video
+
+- [▶ 329 - Krishna Krishna Govinda Krishna | Radio Sai Bhajans](https://www.youtube.com/watch?v=tn5eBKw4NrU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,10 @@ Save me Lord Ganesh, the one with a big belly and the son of Mother Gowri. Prote
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Ganesha_Pahimam_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Ganesha_Pahimam_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 61 - Jai Ganesha Pahimam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s459Ygz4JCE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

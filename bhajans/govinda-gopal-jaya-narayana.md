@@ -42,6 +42,10 @@ Victory to You, Oh Narayana, Gopal and Govinda, You are the slayer of demon Ma
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-gopal-jaya-narayana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_475_GOVINDA_GOPAL_JAYA_NARAYAN_GOPAL.mp3)
 
+## Video
+
+- [▶ 207 - Govinda Gopal Jaya Narayana Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=Z4xhHqUynWQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

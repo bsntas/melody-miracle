@@ -46,6 +46,10 @@ The bow wielding Rama who destroys the evil effects of the Kali age, is compassi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalimala-bhanjana-kodanda-rama.mp3)
 
+## Video
+
+- [▶ 171 - Kalimala Bhanjana Kodanda Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=7m0Avss3XSM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

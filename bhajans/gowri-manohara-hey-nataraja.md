@@ -44,6 +44,10 @@ Glory to Thee, Lord Nataraja (dancing Shiva), the beloved of Gowri, You are the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-manohara-hey-nataraja.mp3)
 
+## Video
+
+- [▶ 1141 - Gowri Manohara Hey Nataraja | Sri Sathya Sai Bhajans #hearttouching](https://www.youtube.com/watch?v=l8VB0cz2lFs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

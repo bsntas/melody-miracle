@@ -45,6 +45,10 @@ Lord Sai took the form of Lord Rama of Raghu dynasty. In Dwapara age, He was th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ravikula-mandana-rajeeva-lochana-raghava.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_477_RAVIKULA_MANDANA_RAJIVA_LOCHANA.mp3)
 
+## Video
+
+- [▶ 321 - Ravikula Mandana Rajiva Lochana Raghava | Radio Sai Bhajans](https://www.youtube.com/watch?v=sy9Iz21T-nQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

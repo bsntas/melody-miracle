@@ -49,6 +49,10 @@ Pray to Lord Rama, who shines like the full moon, the compassionate, the attra
 - **Karaoke** (Reference Track 2 Pancham / D): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Rama%20Sri%20Rama%20Chandra.mp3)
 - **Karaoke** (Gents Pitch 2 Pancham / D (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Rama%20Sri%20Rama%20Chandra%202P%20Dmin.mp3)
 
+## Video
+
+- [▶ 18 - Rama Sri Ramachandra Jaya Jaya Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TNM-abT9rrg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

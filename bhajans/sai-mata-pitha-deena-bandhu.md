@@ -57,6 +57,10 @@ O Lord Sai, You are the mother, father, kith, kin and friend of the forlorn. A
 - **Karaoke** (Ladies Pitch 5 Pancham / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Mata_Pita_Ladies_Karaoke_G_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 4.5 Pancham / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Mata_Pita_Ladies_Karaoke_F_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 2200 - Sai Mata Pita Deena Bandhu Sakha - Unplugged | Ladies day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXzF-SVqKqE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

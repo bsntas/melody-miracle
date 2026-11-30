@@ -47,6 +47,10 @@ Bhavya Naama Keerthana
 
 Glory to Lord Sathya Sai, the beloved son of Mother Eshwaramba. Glory to the crown jewel of the Ratnakara clan, the Master of the whole world, the supremely sacred Lord worthy of worship, the one born in the lineage of sages Bharadwaja and Apastamba. Glory to the omniscient one, the indweller of all beings. We offer our salutations and reverentially sing Your Holy Name.
 
+## Video
+
+- [▶ 1910 - Eshwaramba Priya Nandana Ratnakarakula Bhushana | Easwaramma Day Special Offering](https://www.youtube.com/watch?v=SClbk5Y2_OE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

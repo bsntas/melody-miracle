@@ -40,6 +40,10 @@ That which Permeates the three worlds – Body, Mind and Soul. We Meditate on th
 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gayathri-mantra.mp3)
 
+## Video
+
+- [▶ 975 -Sacred Peaceful Chant | Gayatri Mantra by Bhagawan Sri Sathya Sai Baba #gayatrimantra](https://www.youtube.com/watch?v=X6hdqYbYHPg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

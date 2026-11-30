@@ -47,6 +47,10 @@ We pray to Lord Ganesha to protect us - the unprotected. O Lord, with Your shini
 - **Karaoke** (Reference Track 5.5 Pancham / G#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Pahi%20Gajanana%20Deenavana.mp3)
 - **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Pahi%20Gajanana%20-%20Karaoke%20-%205.5P%20G%23maj.mp3)
 
+## Video
+
+- [▶ 202 - Pahi Gajanana Deenavana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iXOlPP_bVkQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

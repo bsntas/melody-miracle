@@ -55,6 +55,10 @@ Glory to Lord Sathya Sai who fosters all faiths and religions. He is verily the 
 - **Karaoke** (Ladies Pitch 3 Pancham / E (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sarvadharma_Priya_Deva_Karaoke_Ladies_E_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 2.5 Pancham / E Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sarvadharma_Priya_Deva_Karaoke_Ladies_D_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 13 - Sarva Dharma Priya Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hxfifAKoBHo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

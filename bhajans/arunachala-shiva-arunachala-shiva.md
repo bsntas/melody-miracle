@@ -44,6 +44,10 @@ O Lord Shiva, You reside in the Arunachala hill in the form of imperishable 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/arunachala-shiva-arunachala-shiva.mp3)
 
+## Video
+
+- [▶ 06 - Arunachala Shiva Arunachala Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=foEgH9v9FaE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

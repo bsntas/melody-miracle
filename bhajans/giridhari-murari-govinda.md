@@ -42,6 +42,10 @@ Chant the name of Giridhari Govinda who is the destroyer of the demon 'Mura' cha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhari-murari-govinda.mp3)
 
+## Video
+
+- [▶ 519 - Giridhari Murari Govinda | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hfcXkIW6gjw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

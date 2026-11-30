@@ -44,6 +44,10 @@ Extol the lotus-eyed son of Raghu clan, Lord Rama, the very life of Mother Jan
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-raghu-nandana-jaya.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-raghu-nandana-jaya_1.mp3)
 
+## Video
+
+- [▶ 686 - Jaya Jaya Raghunandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9xFRlEq2w6s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

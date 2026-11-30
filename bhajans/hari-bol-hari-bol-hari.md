@@ -43,6 +43,10 @@ Contemplate on the name and meditate on the Lotus Feet of Lord Hari. Worship th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bol-hari-bol-hari.mp3)
 
+## Video
+
+- [▶ 112 - Hari Bol Hari Bol Hari Hari Bol | Radio Sai Bhajans](https://www.youtube.com/watch?v=3PFS-rbAW7Y)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

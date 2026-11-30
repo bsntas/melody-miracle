@@ -47,6 +47,10 @@ O Mind, chant the name of Lord Rama, the one who bestows welfare, who wields 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-ramam-bhaja-ramam.mp3)
 
+## Video
+
+- [▶ 325 - Bhaja Ramam Bhaja Ramam | Radio Sai Bhajans](https://www.youtube.com/watch?v=kPNB1NzO3xQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

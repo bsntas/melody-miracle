@@ -52,6 +52,10 @@ Let Your benedictions be on us devotees, O Lord Rama. You are the ocean of comp
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-ram-bhagawan_2.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-ram-bhagawan_1.mp3)
 
+## Video
+
+- [▶ 664 - Hey Ram Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ia9Mt1VUsZg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

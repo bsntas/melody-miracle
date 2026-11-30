@@ -40,6 +40,10 @@ Chant the name of the merciful Lord, Radha Krishna. He is Radhey Govinda and Mur
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radha-krishna-karuna-lola-radhey.mp3)
 
+## Video
+
+- [▶ 375 - Radha Krishna Karuna Lola Radhe Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=8eUKnZjgydc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

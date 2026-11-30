@@ -44,6 +44,10 @@ Oh Lord Krishna with the flute in one hand, you have lifted the Govardhana Mount
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/muralidhara-mukunda-murari.mp3)
 
+## Video
+
+- [▶ 1743 - Muralidhara Mukunda Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IA-yehus3_I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -55,6 +55,10 @@ Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Ses
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vittala-narayana_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_289_VITTHALA_NARAYANA.mp3)
 
+## Video
+
+- [▶ 149 - Vitthala Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=7hBsfoswiJA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

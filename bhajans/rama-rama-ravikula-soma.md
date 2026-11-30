@@ -39,6 +39,10 @@ Jaya Jaya Rama Janaki Rama
 
 O lotus-eyed Lord Rama, the Crown Prince of Solar dynasty, the resident of the heart of devotees and holder of the 'Kodanda' bow, You are merciful and beautiful to look at. Victory to Lord Rama consort of Mother Sita. You are none other than Lord Sai.
 
+## Video
+
+- [▶ 62 - Rama Rama Ravikula Soma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_oHWPkFdwVQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

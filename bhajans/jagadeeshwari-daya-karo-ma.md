@@ -50,6 +50,10 @@ Mercy on us, O Mother Goddess of the Universe, may Your benedictions be upon us
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jagadeeshwari_Daya_Karo_Maa_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jagadeeshwari_Daya_Karo_Maa_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 80 - Jagadeeshwari Daya Karo Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=RLPK8FpTrNI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

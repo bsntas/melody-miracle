@@ -42,6 +42,10 @@ Protect us, O Lord of the Universe, Lord Sai. Protect us, O Lord of Parthi a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raksha-raksha-jagadeeshwara.mp3)
 
+## Video
+
+- [▶ 2045 - Raksha Raksha Jagadeeshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HYsmQp-3xqo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Victory to Lord Rama who is difficult to attain when sought externally but easi
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-rama-jai-jai-gopala.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-rama-jai-jai-gopala_1.mp3)
 
+## Video
+
+- [▶ 2434 - Govinda Rama Jai Jai Gopala Rama | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=xCaGcReLfTo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

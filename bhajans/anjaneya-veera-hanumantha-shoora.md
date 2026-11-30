@@ -43,6 +43,10 @@ Victory to the brave and powerful Lord Anjaneya (Hanuman), the offspring of t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anjaneya-veera-hanumantha-shoora.mp3)
 
+## Video
+
+- [▶ 224 - Anjaneya Veera Hanumantha Shoora | Radio Sai Bhajans](https://www.youtube.com/watch?v=YmXlvj-vqKM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,10 @@ Parthi Puri Paramesha Shiva [ Vibhuti Sundara ... ]
 
 Chant the name of Shiva the three-eyed destroyer of evil. He bears the Ganges and the trident; chant the name of Sai Shiva of Parthi Who is adorned with holy ash.
 
+## Video
+
+- [▶ 251 - Hara Hara Hara Hara Samba Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=yRc7pvkb0Ko)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

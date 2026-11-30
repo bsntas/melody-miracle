@@ -44,6 +44,10 @@ Praise be to Lord Narayana who is Supreme Bliss personified, who incarnated as 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-anandamaya-jaya-narayana-sai.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-anandamaya-jaya-narayana-sai_1.mp3)
 
+## Video
+
+- [▶ 675 - Hari Anandamaya Jaya Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RNGUvjLIO2I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

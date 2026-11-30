@@ -52,6 +52,10 @@ Chant the name of Lord Ganesh, the beloved son of Mother Gowri. I surrender to T
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gowri_Ganesh_Uma_Ganesh_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gowri_Ganesh_Uma_Ganesh_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 219 - Gowri Ganesh Uma Ganesh | Radio Sai Bhajans](https://www.youtube.com/watch?v=aMVYpVMTthM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

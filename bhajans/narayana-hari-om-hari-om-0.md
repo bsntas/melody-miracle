@@ -45,6 +45,10 @@ O Lord Narayana, You are the Lord Sai who is the incarnation of Hari. You are 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-hari-om-hari-om-0.mp3)
 
+## Video
+
+- [▶ 665 - Narayana Hari Om Hari Om Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=itey_ss7Okw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

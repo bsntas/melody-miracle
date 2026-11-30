@@ -47,6 +47,10 @@ Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/karuna-sagara-prema-swaroopa.mp3)
 
+## Video
+
+- [▶ 668 - Karuna Sagara Prema Swaroopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ESTpfEuvhio)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

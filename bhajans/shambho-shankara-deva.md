@@ -43,6 +43,10 @@ Glory to Lord Shiva who bears the Holy river Ganga and who is the Lord of the Lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-shankara-deva.mp3)
 
+## Video
+
+- [▶ 2400 - Shambho Shankara Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPMjYHVSXqw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

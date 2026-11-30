@@ -47,6 +47,10 @@ Protect us O Mother Sai, You are the creator of this Earth, the sustainer of th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-vishwa-janani-sri-sai-janani_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_292_HE_VISHWA_JANANI.mp3)
 
+## Video
+
+- [▶ 2420 - Hey Vishwa Janani Sri Sai Janani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3lh5vtJrp58)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -53,6 +53,10 @@ I bow down to Lord Shiva who is the Lord of the cosmic dance. He is the doer of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namo-namo-nataraja-namo.mp3)
 
+## Video
+
+- [▶ 2195 - Namo Namo Nataraja Namo Hara Jata Jootadhara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hS3g8U3XTdk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

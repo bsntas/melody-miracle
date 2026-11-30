@@ -45,6 +45,10 @@ Repeat the name of Sai Rama, the redeemer of the forlorn, the ever compassionate
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-deena-dayalu-sai-rama.mp3)
 
+## Video
+
+- [▶ 376 - Hey Deena Dayalu Sai Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=0D8T0Lg7bpE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

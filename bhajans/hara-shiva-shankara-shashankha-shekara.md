@@ -42,6 +42,10 @@ Chant the name of Lord Shiva, dancing to the rhythm of drums. Shankara, Lord of 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-shiva-shankara-shashankha-shekara.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-shiva-shankara-shashankha-shekara_1.mp3)
 
+## Video
+
+- [▶ 2570 - Hara Shiva Shankara Shashanka Shekhara | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OTxVp9QshmA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ Salutation to Shiva, the embodiment of Aum, who is the consort of Gowri. You are
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-vara-gangadhara.mp3)
 
+## Video
+
+- [▶ 2110 - Gowrivara Gangadhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=r2dmcuGXFsQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

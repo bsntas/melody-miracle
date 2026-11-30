@@ -42,6 +42,10 @@ You are the son of Nanda and are Lord Vishnu, who is the refuge for all beings, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-kishora-narayana.mp3)
 
+## Video
+
+- [▶ 246 - Nandakishora Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=sEpgaJx8xSQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Victory to Lord Shankara, the consort of Gowri, who adorns the garland of 'Manda
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mandara-mala-dhara-jaya-gowri.mp3)
 
+## Video
+
+- [▶ 306 - Mandaramala Dhara Jaya Gowri Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=kd2u2wv299I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

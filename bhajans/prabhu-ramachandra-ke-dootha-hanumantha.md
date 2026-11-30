@@ -42,6 +42,10 @@ Lord Hanumantha Oh! Anjaneya, Son of Anjana Devi and Pavana (Wind God); The mess
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prabhu-ramachandra-ke-dootha-hanumantha.mp3)
 
+## Video
+
+- [▶ 88 - Prabhu Ramachandra Ke Doota | Radio Sai Bhajans](https://www.youtube.com/watch?v=-8xmejFVBfs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

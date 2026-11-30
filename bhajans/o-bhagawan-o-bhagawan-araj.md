@@ -48,6 +48,10 @@ O Lord Sai, hear my prayers, You are the boon bestowing Lord of Parthi and Bri
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/o-bhagawan-o-bhagawan-araj.mp3)
 
+## Video
+
+- [▶ 288 - O Bhagawan O Bhagawan Araj Suno Mere Sai Bhagawan | Radio Sai Bhajans](https://www.youtube.com/watch?v=XdgTBmNS7-8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

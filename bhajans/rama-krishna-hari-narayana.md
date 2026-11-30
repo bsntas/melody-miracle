@@ -50,6 +50,10 @@ Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is t
 - **Karaoke** (Ladies Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Rama_Krishna_Hari_Narayana_Ladies_Karaoke_F_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Rama_Krishna_Hari_Narayana_Ladies_Karaoke_E_Pancham.mp3)
 
+## Video
+
+- [▶ 297 - Rama Krishna Hari Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1Z5KYe5cMOM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

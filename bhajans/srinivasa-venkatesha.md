@@ -50,6 +50,10 @@ Sing the names of Lord Srinivasa, Venkatesha (names of Lord Vishnu) and Lord 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/srinivasa-venkatesha_1.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/srinivasa-venkatesha.mp3)
 
+## Video
+
+- [▶ 425 - Srinivasa Venkatesha Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=TTdUqRFThc0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

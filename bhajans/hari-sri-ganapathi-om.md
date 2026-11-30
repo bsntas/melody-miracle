@@ -48,6 +48,10 @@ Glory to the Lord of Ganaas (Lord Shiva's army), Lord Ganesha, the valiant one w
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_483_HARI_SHRI_GANAPATHI_OM.mp3)
 
+## Video
+
+- [▶ 669 - Hari Sri Ganapathi Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cN0CFGYX2ag)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

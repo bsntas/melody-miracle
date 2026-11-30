@@ -42,6 +42,10 @@ O Baba, the ocean of compassion, You are the kinsman to destitute, uplifter of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-bandhava-baba-daya-sagara.mp3)
 
+## Video
+
+- [▶ 1098 - Deena Bandhava Baba Daya Sagara | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=AE8itfAn0ZQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ Sing the praises of the elephant-faced Lord, the Leader of the demigods (Ganas),
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-gajanana-gananatha.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_104_Jaya_Jaya_Gajanana_Gananatha.mp3)
 
+## Video
+
+- [▶ 308 - Jaya Jaya Gajanana Gananatha | Radio Sai Bhajans](https://www.youtube.com/watch?v=zW0fRMQu3U4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

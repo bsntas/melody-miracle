@@ -41,6 +41,10 @@ Salutations to Lord Sai, the Lord of Puttaparthi, who is none other than Lord S
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-shankara-shiva-shambho-shankara.mp3)
 
+## Video
+
+- [▶ 404 - Shambho Shankara Shiva Shambho Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=8MJRkmO7oQQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ O God of Gods, Mahadeva (Shiva), the blue-throated one, You are worshipped by 
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_432_NEELAKANTHA_MAHADEV.mp3)
 
+## Video
+
+- [▶ 523 - Neelakantha Mahadeva Gowri Vandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nd5aJi2khZE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

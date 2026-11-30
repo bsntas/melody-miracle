@@ -43,6 +43,10 @@ Victory to Lord Ganesha, the big-bellied one, the Lord of the Ganas (Shiva's ar
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/lambodhara-jaya-gowri-sutha.mp3)
 
+## Video
+
+- [▶ 222 - Lambodara Jaya Gowri Suta | Radio Sai Bhajans](https://www.youtube.com/watch?v=Uc38QW5VbqM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

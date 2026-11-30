@@ -44,6 +44,10 @@ Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danc
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-nandalala-jaya-nandalala.mp3)
 
+## Video
+
+- [▶ 1101 - Jaya Nandalala Jaya Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9gV5c6XlZAM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Glory to Thee O Lord Sai of Parthi, You are none other than Lord Shiva. You ho
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-shiva-shankara.mp3)
 
+## Video
+
+- [▶ 726 - Shambho Shiva Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YQcjhpCctJM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

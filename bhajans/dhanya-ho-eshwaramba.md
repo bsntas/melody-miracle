@@ -53,6 +53,10 @@ Glory to Thee, O auspicious Mother Eshwaramba, You have gifted Lord Sai to th
 - **Karaoke** (Reference Track 5 Pancham / G): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Dhanya%20Ho%20Eshwaramma.mp3)
 - **Karaoke** (Ladies Pitch 5 Pancham / G (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Dhanya%20Ho%20Eshwaramma%205P%20Gmin.mp3)
 
+## Video
+
+- [▶ 83 - Dhanya Ho Eshwaramba | Radio Sai Bhajans](https://www.youtube.com/watch?v=AfLDWmyCkyk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

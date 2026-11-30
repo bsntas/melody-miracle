@@ -43,6 +43,10 @@ Glory to the descendant of the Raghu dynasty, Lord Rama, the Lord of Sita, th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mythili-pathey-raghu-nandana.mp3)
 
+## Video
+
+- [▶ 388 - Mythilipathe Raghu Nandana | Radio Sai Bhajans](https://www.youtube.com/watch?v=yurvwoUdWqw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

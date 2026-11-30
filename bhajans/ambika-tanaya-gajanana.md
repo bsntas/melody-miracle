@@ -49,6 +49,10 @@ O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protec
 - **Karaoke** (Reference Track 2 Madhyam / G): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Ambika%20Tanaya.mp3)
 - **Karaoke** (Gents Pitch 2 Madhyam / G (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Ambika%20Tanaya%20-%20Karaoke%20-%205P%20Gmaj.mp3)
 
+## Video
+
+- [▶ 319 - Ambika Tanaya Gajanana | Radiosai Bhajans](https://www.youtube.com/watch?v=8p6BCzU35s0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

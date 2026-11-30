@@ -42,6 +42,10 @@ O Lord Sai, Lord of Parthi, please save us and liberate us from the cycle of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/paar-karo-uddhar-karo-prabhu.mp3)
 
+## Video
+
+- [▶ 378 - Par Karo Uddhar Karo Prabhu | Radio Sai Bhajans](https://www.youtube.com/watch?v=aNQxDxv08Co)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

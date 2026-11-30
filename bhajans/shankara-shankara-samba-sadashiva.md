@@ -45,6 +45,10 @@ Glory to Lord Shiva, the most auspicious one who is adorned with the crescent mo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shankara-samba-sadashiva.mp3)
 
+## Video
+
+- [▶ 775 - Shankara Shankara Samba Sadashiva Shankara Shankara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y-8S9Le5gr4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

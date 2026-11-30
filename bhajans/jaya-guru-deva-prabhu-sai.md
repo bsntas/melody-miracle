@@ -42,6 +42,10 @@ Our Salutations to the Preceptor and Lord of Lords Sathya Sai. Protect me O Shi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-guru-deva-prabhu-sai.mp3)
 
+## Video
+
+- [▶ 344 - Jaya Guru Deva Prabhu Sai Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=UqhKx6R9h3Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

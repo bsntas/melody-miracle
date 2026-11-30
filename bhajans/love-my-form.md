@@ -38,6 +38,14 @@ Shirdi Baba, Sathya Baba, Prema Baba Jai Jai
 - **Karaoke** (Reference Track 3 Pancham / E - Unison): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Love%20Is%20My%20Form%20-%20Unison.mp3)
 - **Karaoke** (Ladies Pitch 3 Pancham / E (unison)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Love%20Is%20My%20Form%20-%20Unison%20-%203P%20Emaj.mp3)
 
+## Video
+
+- [▶ 1898 - Love is My Form | In His Divine Voice | Aradhana Mahotsavam Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nVq87kVpciA)
+- [▶ 1744 - Love is My Form | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hNjKoD9O33Q)
+- [▶ 680 - Love is My form | Baba Sings | Christmas Eve Special](https://www.youtube.com/watch?v=oGKb1gDINIQ)
+- [▶ 412 - Love is My Form Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=Bg9soeaun_s)
+- [▶ 291 - Love is My Form | Radio Sai Bhajans](https://www.youtube.com/watch?v=JavhkOZ2DNM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

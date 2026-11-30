@@ -44,6 +44,10 @@ Oh Lord of Nandi, the divine bull, You are the Lord of cosmic dance, Shiva. You 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandeeshwara-hey-nataraja.mp3)
 
+## Video
+
+- [▶ 2207 - Nandeeshwara Hey Nataraja | Maha Shivaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OxHhfpglH94)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

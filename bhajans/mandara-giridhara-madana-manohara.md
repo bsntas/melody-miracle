@@ -44,6 +44,10 @@ Glory to Lord Krishna who lifted the Govardhana mountain, which was earlier kno
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mandara-giridhara-madana-manohara.mp3)
 
+## Video
+
+- [▶ 1563 - Mandara Giridhara Madana Manohara | Must Listen Melody | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YiXcWKjBwks)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

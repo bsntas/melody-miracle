@@ -41,6 +41,10 @@ Lord Shiva, who is eternal and unchanging, wears the crescent moon on His head a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chandrakala-dhara-samba-sadashiva.mp3)
 
+## Video
+
+- [▶ 670 - Chandrakaladhara Samba Sadashiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Or_dcerjl4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

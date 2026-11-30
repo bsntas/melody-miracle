@@ -42,6 +42,10 @@ Chant the names of the charming Gopala who plays on the Flute, the lad of Brinda
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-mohana-murali-gopala.mp3)
 
+## Video
+
+- [▶ 106 - Jaya Jaya Mohana Murali Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=pDuiTWN3iiQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

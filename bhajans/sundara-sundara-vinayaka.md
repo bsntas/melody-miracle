@@ -48,6 +48,10 @@ Victory to Lord Ganesha who is very beautiful, who bestows everything good and a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-sundara-vinayaka.mp3)
 
+## Video
+
+- [▶ 144 - Sundara Sundara Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=8RPLKofZqAI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

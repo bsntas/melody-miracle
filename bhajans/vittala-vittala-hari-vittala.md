@@ -53,6 +53,10 @@ Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who 
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Vitthala_Vitthala_Hari_Vitthala_Karaoke_Ladies_C_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Vitthala_Vitthala_Hari_Vitthala_Karaoke_Ladies_C_Pancham.mp3)
 
+## Video
+
+- [▶ 662 - Vitthala Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlvZvAF3wUQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

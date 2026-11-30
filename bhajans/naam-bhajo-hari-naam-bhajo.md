@@ -45,6 +45,10 @@ Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/naam-bhajo-hari-naam-bhajo.mp3)
 
+## Video
+
+- [▶ 538 - Nam Bhajo Hari Nam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2NkD0jyFhKY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

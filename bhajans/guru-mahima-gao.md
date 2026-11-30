@@ -46,6 +46,11 @@ Sing about the greatness of the eternal, universal and ever-blissful teacher, Sa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-mahima-gao.mp3)
 
+## Video
+
+- [▶ 2737 - Guru Mahima Gao | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pUxEms84Pxo)
+- [▶ 407 - Guru Mahima Gao Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=SGsyEWrh4Bc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

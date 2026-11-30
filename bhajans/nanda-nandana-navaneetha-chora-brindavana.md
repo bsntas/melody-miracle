@@ -43,6 +43,10 @@ Glory to the son of Nanda, Lord Krishna, the one who stole butter and who played
 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-nandana-navaneetha-chora-brindavana.mp3)
 
+## Video
+
+- [▶ 1143 - Nanda Nandana Navanita Chora Brindavana Murari | Baba Sings | Rare Bhajan #ugadi](https://www.youtube.com/watch?v=eVGTB5DRr4U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

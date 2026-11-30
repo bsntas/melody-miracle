@@ -44,6 +44,10 @@ Victory to Goddess Bhavani, the very existence. Victory to Divine Mother Sathy
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-devi-bhavani-ma.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_336_JAYA_DEVI_BHAVANI_MA.mp3)
 
+## Video
+
+- [▶ 280 - Jaya Devi Bhavani Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=tMz4SvlT2KM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

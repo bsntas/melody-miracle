@@ -40,6 +40,10 @@ Glory to the revered preceptor Mahadeva, who is the embodiment of Mother, Father
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-guru-deva-sri.mp3)
 
+## Video
+
+- [▶ 379 - Jai Jai Guru Deva Sri Sai Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=E3aeGQQ5b5A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,11 @@ Goddess Meenakshi has Her Abode in Madurai while Kamakshi has Her Abode in Kanch
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_419_MADURAIPURI_NILAYE_MEENAKSHI.mp3)
 
+## Video
+
+- [▶ Madurapuri Nilaye Meenakshi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #3](https://www.youtube.com/watch?v=Ee8kNnlrcf8)
+- [▶ 164 - Madurapuri Nilaye Meenakshi | Radio Sai Bhajans](https://www.youtube.com/watch?v=Kem6VC-XtZg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,11 @@ Glory to Lord Govinda and Gopala (names of Krishna), the one who enchants with 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-harey-gopala-harey-hey_1.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-harey-gopala-harey-hey_2.mp3)
 
+## Video
+
+- [▶ 2081 - Govinda Hare Gopala Hare Hey Gopi Gopa Bala I Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ldp6JkNLIp8)
+- [▶ 382 - Govinda Hare Gopala Hare Hey Gopi Gopa Bala I Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=xEDCK5sDh6Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

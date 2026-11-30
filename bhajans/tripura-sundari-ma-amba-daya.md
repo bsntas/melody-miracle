@@ -43,6 +43,11 @@ O Mother of Parthi, You are the most beautiful in all the three worlds, You are
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tripura-sundari-ma-amba-daya.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_249_TRIPURA_SUNDARI_MA.mp3)
 
+## Video
+
+- [▶ Tripura Sundari Ma | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #2](https://www.youtube.com/watch?v=k4UM3uEkIt4)
+- [▶ 303 - Tripura Sundari Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=zrzEeo-NI_0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,10 @@ Victory to Lord Ganesha, the lord of Ganas who is ever auspicious, always engage
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-ganesh-jai-ganesh-jai.mp3)
 
+## Video
+
+- [▶ 396 - Jai Ganesh Jai Ganesh Jai Ganesha Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=mMX0IyRdwS0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

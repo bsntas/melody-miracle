@@ -46,6 +46,10 @@ Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_461_DUTTA_GURU_DUTTA_GURU_DATTATREYA.mp3)
 
+## Video
+
+- [▶ 79 - Datta Guru Datta Guru | Radio Sai Bhajans](https://www.youtube.com/watch?v=J3AOJsqZZNA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

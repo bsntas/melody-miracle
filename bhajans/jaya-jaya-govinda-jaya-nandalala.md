@@ -47,6 +47,10 @@ Victory to Lord Govinda (Krishna), the son of Nanda, and who is dear to Radh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-govinda-jaya-nandalala.mp3)
 
+## Video
+
+- [▶ 301 - Jaya Jaya Govinda Jaya Nandalala | Radio Sai Bhajans](https://www.youtube.com/watch?v=QMvl-uI6ULY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

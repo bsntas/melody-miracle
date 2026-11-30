@@ -44,6 +44,10 @@ Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and t
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-ananda-narayana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_368_HARI_OM_ANAND_NARAYANA.mp3)
 
+## Video
+
+- [▶ 389 - Hari Om Ananda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iVzns_yDPbs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

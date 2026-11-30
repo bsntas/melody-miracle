@@ -42,6 +42,10 @@ Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Me
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathah-smaranam-sri-guru-charanam.mp3)
 
+## Video
+
+- [▶ 309 - Pratah Smaranam Sri Guru Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=lkOIJYm3SgA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -51,6 +51,10 @@ Salutations to Lord Narayana who rests on the multi-headed cobra. O Lord Sai, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pannaga-shayana-kali-avatara.mp3)
 
+## Video
+
+- [▶ 233 - Pannaga Shayana Kali Avatara | Radio Sai Bhajans](https://www.youtube.com/watch?v=j0p4D0eygBs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

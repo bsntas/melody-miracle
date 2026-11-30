@@ -45,6 +45,10 @@ Victory to the son of Gowri, Lord Ganesha, who is adorned with white garment a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-ganesha-vinayaka.mp3)
 
+## Video
+
+- [▶ 807 - Gowri Ganesha Vinayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WGaRw8v6QXQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

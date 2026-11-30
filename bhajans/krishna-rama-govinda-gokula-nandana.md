@@ -44,6 +44,10 @@ Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-rama-govinda-gokula-nandana.mp3)
 
+## Video
+
+- [▶ 401 - Krishna Rama Govinda Gokula Nandana Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=VQNIxDfHeo0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

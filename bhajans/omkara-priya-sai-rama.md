@@ -50,6 +50,10 @@ We pray to Sai Rama, who loves the Omkar (Primordial sound), who is always worsh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/omkara-priya-sai-rama.mp3)
 
+## Video
+
+- [▶ 2809 - Omkara Priya Sai Rama | Dasara Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=awJrWuT2XjM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

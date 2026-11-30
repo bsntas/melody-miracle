@@ -50,6 +50,10 @@ Sing the glory of Hari Vittala, also known as Panduranga Vittala, Purandara Vitt
 - **Karaoke** (Ladies Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Vitthala_Hari_Vitthala_Ladies_Karaoke_D_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Vitthala_Hari_Vitthala_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 43  - Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MN7mfQxKf1Y)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

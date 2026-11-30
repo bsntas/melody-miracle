@@ -49,6 +49,10 @@ Sing continuously the glories of Lord Krishna, the one who lifted the Govardhan 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-murahara-madhura-manohara-giridhara_1.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-murahara-madhura-manohara-giridhara_2.mp3)
 
+## Video
+
+- [▶ 322 - Madhava Murahara Madhura Manohara | In His Divine Voice | Radio Sai Bhajans | New Year Special](https://www.youtube.com/watch?v=qFb3lK09VC8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

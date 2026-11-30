@@ -42,6 +42,10 @@ Hara Hara Hara Hara Mahadeva
 
 Glory to Shiva, the ultimate dancer, who mesmerizes one and all with his cosmic dance. Lord Shiva, who has no parallel to his dance and his dancing style. When his devotees sing his glory incessantly, he is enchanted. We bow to Shiva, the Lord of Parvathi, Hara Hara to bestow eternal bliss on his devotees.
 
+## Video
+
+- [▶ 272 - Nataraja Nataraja Natanashekhara Raja | Radio Sai Bhajans](https://www.youtube.com/watch?v=R7TlZ5GOGw0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

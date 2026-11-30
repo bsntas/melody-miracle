@@ -52,6 +52,10 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 - **Karaoke** (Ladies Pitch 2.5 Pancham / E Flat (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 2 Pancham / D (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Pancham.mp3)
 
+## Video
+
+- [▶ 772 - Durge Durge Durge Jai Jai Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n44glQ5Zmfk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

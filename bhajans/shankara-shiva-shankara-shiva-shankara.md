@@ -44,6 +44,10 @@ Salutations to You Oh Sai who is the embodiment of Lord Shiva (with other names 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shiva-shankara-shiva-shankara.mp3)
 
+## Video
+
+- [▶ 244 - Shankara Shiva Shankara Shiva Shankara Roopa Maheshwara Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=buOHiFGAwGk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

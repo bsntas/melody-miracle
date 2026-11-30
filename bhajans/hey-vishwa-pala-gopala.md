@@ -43,6 +43,10 @@ Sing the glory of Lord Gopala who sustains the whole Universe and the protecto
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-vishwa-pala-gopala.mp3)
 
+## Video
+
+- [▶ 687 - Hey Viswapala Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22-8lZqJCS4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,10 @@ Sing the name of Lord Krishna - Govinda, Gopala and worship the Lord of Radha.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-govinda-gayiyere-bhajo-radhey.mp3)
 
+## Video
+
+- [▶ 1122 - Govinda Govinda Gaayiye Re Bhajo Radhe Gopala Krishna Gaayiye | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bZUsdgWFBeo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

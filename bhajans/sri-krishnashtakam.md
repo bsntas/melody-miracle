@@ -123,6 +123,11 @@ Kōṭi janma kṛtaṃ pāpaṃ smaraṇēna vinaśyati ॥
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-krishnashtakam.mp3)
 
+## Video
+
+- [▶ SAMA - 02 | Sri Krishnashtakam | Sri Krishna Janmashtami Special](https://www.youtube.com/watch?v=z2dNZCxwxsk)
+- [▶ Karaoke | SAMA - 02 | Sri Krishnashtakam | Sri Krishna Janmashtami Special](https://www.youtube.com/watch?v=VR3yLaI_f34)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

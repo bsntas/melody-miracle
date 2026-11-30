@@ -42,6 +42,10 @@ We pray to our Lord Sai who is the embodiment of Lord Shiva and Lord Narayana wh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shambho-narayana.mp3)
 
+## Video
+
+- [▶ 04 - Shiva Shambho Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lvK009sH6UY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

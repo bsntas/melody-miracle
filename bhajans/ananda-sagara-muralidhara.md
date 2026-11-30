@@ -44,6 +44,10 @@ O Lord Krishna, You are the ocean of bliss and the one who plays captivating mu
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ananda-sagara-muralidhara.mp3)
 
+## Video
+
+- [▶ 2490 - Ananda Sagara Muralidhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E3hnQ18gOhQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

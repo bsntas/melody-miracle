@@ -44,6 +44,10 @@ Salutations to You O Lord Rama of Vaikunta, beloved of Vaidehi / Janaki (other
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vaidehi-priya-vaikunta-rama.mp3)
 
+## Video
+
+- [▶ 1569 - Vaidehi Priya Vaikuntha Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8AO0P52F-mI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

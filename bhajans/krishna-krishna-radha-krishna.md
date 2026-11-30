@@ -43,6 +43,10 @@ Chant the name of Lord Krishna, the one with flute with His consort Radha, the 
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_388_KRISHNA_KRISHNA_RADHA.mp3)
 
+## Video
+
+- [▶ 531 - Krishna Krishna Radha Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HtSRD6Z09uo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

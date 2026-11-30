@@ -44,6 +44,10 @@ The elephant faced Lord Ganesha is the leader of ganaas (the attendants of Lord 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighna-vinashaka-gananatha.mp3)
 
+## Video
+
+- [▶ 658 - Vighna Vinashaka Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL_YUUXRcoY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

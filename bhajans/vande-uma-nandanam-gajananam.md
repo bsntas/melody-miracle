@@ -42,6 +42,10 @@ Salutations to Lord Gajanana, the son of Uma and the one who is worshipped by sa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vande-uma-nandanam-gajananam.mp3)
 
+## Video
+
+- [▶ 84 - Vande Uma Nandanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=MGxkfJMI_Ew)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

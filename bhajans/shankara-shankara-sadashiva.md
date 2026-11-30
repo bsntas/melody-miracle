@@ -43,6 +43,10 @@ Pray to the ever blissfull Lord Shankara (Shiva) who is always with Mother Amba 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shankara-sadashiva.mp3)
 
+## Video
+
+- [▶ 160 - Shankara Shankara Sada Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=ter5U3IX-Zw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

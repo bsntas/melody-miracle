@@ -50,6 +50,10 @@ Chant the name of Lord Shiva who dispels the fear of the materialistic world, He
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_447_SHIV_SHIV_SHIVAY_NAMAH_OM.mp3)
 
+## Video
+
+- [▶ 70 - Shiva Shiva Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vh6Zf4HLnnk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

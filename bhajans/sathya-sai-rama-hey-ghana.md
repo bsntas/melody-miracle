@@ -42,6 +42,10 @@ O Lord Sathya Sai, the most venerable one, shower on us Your immense love and b
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sai-rama-hey-ghana.mp3)
 
+## Video
+
+- [▶ 540 - Sathya Sai Rama Hey Ghana Shyama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=am_Mw49StR4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

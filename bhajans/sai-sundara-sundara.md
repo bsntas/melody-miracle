@@ -45,6 +45,10 @@ This song praises Lord Sai as the most beautiful in the world, the one who is n
 - **Karaoke** (Reference Track 6 Pancham / A): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Sai%20Sundara%20Sundara.mp3)
 - **Karaoke** (Ladies Pitch 6 Pancham / A (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Sai%20Sundara%20Sundara%206P%20Amaj.mp3)
 
+## Video
+
+- [▶ 348 - Sai Sundara Sundara | Radio Sai Bhajans](https://www.youtube.com/watch?v=dx6UMATOtY8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

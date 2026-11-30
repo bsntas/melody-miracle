@@ -55,6 +55,10 @@ Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embod
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 179 - Allah Allah Karo Pukar | Radio Sai Bhajans](https://www.youtube.com/watch?v=LfgVhsydZiQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ Victory to the Lord of dance, Lord Shiva, who holds Mother Ganges in His matted 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ho-nataraj.mp3)
 
+## Video
+
+- [▶ 313 - Jaya Ho Nataraj | Radio Sai Bhajans](https://www.youtube.com/watch?v=Mfpdq_EBXj8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

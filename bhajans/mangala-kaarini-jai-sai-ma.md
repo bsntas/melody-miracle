@@ -48,6 +48,10 @@ Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroye
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mangala-kaarini-jai-sai-ma.mp3)
 
+## Video
+
+- [▶ 595 - Mangala Karini Jai Sai Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pd4x6B8BLBY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

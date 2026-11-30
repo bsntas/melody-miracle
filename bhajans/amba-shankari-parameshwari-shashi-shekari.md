@@ -44,6 +44,12 @@ Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned wit
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-shankari-parameshwari-shashi-shekari.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-shankari-parameshwari-shashi-shekari_1.mp3)
 
+## Video
+
+- [▶ Amba Shankari Parameshwari | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #5](https://www.youtube.com/watch?v=Tk-K-vlK188)
+- [▶ 231 - Amba Shankari Parameshwari | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xY8ZWIYhtME)
+- [▶ 101 - Amba Shankari Parameshwari | Radio Sai Bhajans](https://www.youtube.com/watch?v=hdiajNr24dU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

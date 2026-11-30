@@ -51,6 +51,10 @@ Venerable salutations to our Preceptor Lord Sai, who is the form of the primordi
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Guru_Omkara_Jaya_Jaya_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Guru_Omkara_Jaya_Jaya_Ladies_Karaoke_C_Pancham.mp3)
 
+## Video
+
+- [▶ 323 - Jaya Guru Omkara Jaya Jaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=OS8onGcX3Cs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Victory to the elephant-faced Lord Ganesha, the son of Parvathi and the blue-thr
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_410_JAYA_JAYA_JAYA_HE_GAJANANA.mp3)
 
+## Video
+
+- [▶ 355 - Jaya Jaya Jaya Hey Gajanana Parvathi Nandana  | Radio Sai Bhajans](https://www.youtube.com/watch?v=XWnf0n-Od9g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

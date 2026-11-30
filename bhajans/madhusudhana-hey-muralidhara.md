@@ -45,6 +45,10 @@ Madhusudhana, Muralidhara, Madhava, Keshava, Mana Mohana are different names of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhusudhana-hey-muralidhara.mp3)
 
+## Video
+
+- [▶ 742 - Madhusudana Hey Muralidhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1kfgqTNq1Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

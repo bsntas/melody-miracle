@@ -47,6 +47,10 @@ Victory to Lord Rama, the one with the famous bow, Kodanda. Victory to Him, the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-jaya-kodanda.mp3)
 
+## Video
+
+- [▶ 337 - Rama Rama Rama Jaya Kodanda Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=By03mq0Fk48)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

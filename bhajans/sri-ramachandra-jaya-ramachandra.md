@@ -45,6 +45,11 @@ Victory to Lord Rama, the valiant hero of the battlefield, the son of Dasharatha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ramachandra-jaya-ramachandra.mp3)
 
+## Video
+
+- [▶ 1526 - Sri Rama Chandra Jaya Rama Chandra | Special | Sri Sathya Sai Bhajans #unplugged](https://www.youtube.com/watch?v=eWppfqriAJA)
+- [▶ 225 - Sri Rama Chandra Jaya Rama Chandra | Radio Sai Bhajans](https://www.youtube.com/watch?v=w_m0OQsXexA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Our salutations at Your divine Lotus feet, Oh Lord Sai. You are our divine prece
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sakshath-parabrahma-sai-guru-vandana.mp3)
 
+## Video
+
+- [▶ 184 - Sakshat Parabrahma Sai Guru Vandana Sathya Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=fWM7a-h6UN4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

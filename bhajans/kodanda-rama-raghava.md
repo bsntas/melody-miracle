@@ -44,6 +44,10 @@ Victory to Lord Rama, who was born in Raghu dynasty and who held the great Kodan
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_485_KODANDA_RAMA.mp3)
 
+## Video
+
+- [▶ 96 - Kodanda Rama Raghava | Sri Sathya Sai Bhajans | Narasimha Jayanthi](https://www.youtube.com/watch?v=VghBQnxXKzo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

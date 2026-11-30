@@ -42,6 +42,10 @@ Sing (chant) the name of Lord Shiva and the name of Sai Ram.
 
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-hara-hara-hara-namami.mp3)
 
+## Video
+
+- [▶ 316 - Hara Hara Hara Hara Namami Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=DuY7OBRIMHs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

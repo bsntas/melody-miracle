@@ -44,6 +44,10 @@ Please listen to my pleadings Oh my Lord Sai, have compassion on me, you are the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vinati-suno-merey-sai-bhagawan.mp3)
 
+## Video
+
+- [▶ 2336 - Vinati Suno Mere Sai Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX9w3EZuFN8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

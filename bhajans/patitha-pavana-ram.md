@@ -42,6 +42,10 @@ Chant the pure and sacred name of Lord Sai Ram of Parthi, the sacred name that i
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/patitha-pavana-ram.mp3)
 
+## Video
+
+- [▶ 2791 - Patita Pavana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bg-IpkVKr78)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

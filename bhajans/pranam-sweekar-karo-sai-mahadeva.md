@@ -44,6 +44,10 @@ Accept our salutations O Sai, the Lord of Gods, You are verily the Supreme One,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pranam-sweekar-karo-sai-mahadeva.mp3)
 
+## Video
+
+- [▶ 300 - Pranam Sweekar Karo Sai Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=xq2xowYGs8o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

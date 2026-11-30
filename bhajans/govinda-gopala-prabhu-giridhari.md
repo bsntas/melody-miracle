@@ -51,6 +51,12 @@ Glory to Lord Krishna, who is the protector of cows, the one who lifted the Gova
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Govinda_Gopala_Prabhu_Giridhari_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Govinda_Gopala_Prabhu_Giridhari_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 1204 - Govinda Gopala Prabhu Giridhari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZsQJW9lbRT8)
+- [▶ 741 - Govinda Gopala Prabhu Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZuA5AmfTkVs)
+- [▶ 657 - Govinda Gopala Prabhu Giridhari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jQ3cW4WoibU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

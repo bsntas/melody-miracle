@@ -43,6 +43,10 @@ O mind, meditate and sing the glory of Mother Sita and Lord Rama of Raghu d
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-mana-sita-ram.mp3)
 
+## Video
+
+- [▶ 766 - Bhaja Mana Sita Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vxa3Sr5hXNI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

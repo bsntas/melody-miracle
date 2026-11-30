@@ -46,6 +46,11 @@ Hail Shiva, the destroyer of demon King Tripura. Victory to Lord Shiva who is re
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nataraja-hey-tripurari.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nataraja-hey-tripurari_1.mp3)
 
+## Video
+
+- [▶ 456 - Nataraja Hey Tripurari Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6ytkJsCOBZM)
+- [▶ 258 - Nataraja Hey Tripurari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PAEr6-s7yds)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

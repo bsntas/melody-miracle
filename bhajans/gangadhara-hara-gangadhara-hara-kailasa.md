@@ -40,6 +40,10 @@ We praise the Lord Sathya Sai Shiva Shankara-The One who is Auspicious, Captivat
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gangadhara-hara-gangadhara-hara-kailasa.mp3)
 
+## Video
+
+- [▶ 530 - Gangadhara Hara Gangadhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AE0qsxTfqIg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

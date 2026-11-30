@@ -43,6 +43,10 @@ Welcome, O beloved Lord Sai, I sing Your glory. O Supreme Lord, You are the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aao-aao-sai-pyaarey.mp3)
 
+## Video
+
+- [▶ 1987 - Aao Aao Sai Pyare Unplugged | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5cLpjbpMlY0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

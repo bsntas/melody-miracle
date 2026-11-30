@@ -45,6 +45,11 @@ Chant the mantra 'Om Namah Shivaya' and bow to Lord Shiva who is the embodiment
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-namah-shivaya-om-namah.mp3)
 
+## Video
+
+- [▶ 427 - Om Namah Shivaya Om Namah Shivaya Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=OGEy7lF49dY)
+- [▶ 167 - Om Namah Shivaya Om Namah Shivaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=o78v0LAp6bA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

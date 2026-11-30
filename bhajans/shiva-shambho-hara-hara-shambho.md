@@ -50,6 +50,10 @@ O Lord Shiva, You are the destroyer of all fear, the one who resides in the hol
 - **Karaoke** (Ladies Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Shambho_Hara_Hara_Shambho_Ladies_Karaoke_D_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Shambho_Hara_Hara_Shambho_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 118 - Shiva Shambho Hara Hara Shambho | Radio Sai Bhajans](https://www.youtube.com/watch?v=wENj29QSaPM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

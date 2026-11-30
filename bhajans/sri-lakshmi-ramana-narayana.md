@@ -45,6 +45,10 @@ Salutation to Lord Narayana who is the beloved of Goddess Lakshmi. Salutations t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-lakshmi-ramana-narayana.mp3)
 
+## Video
+
+- [▶ 10 - Sri Lakshmi Ramana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L9TLjZ8MSfE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

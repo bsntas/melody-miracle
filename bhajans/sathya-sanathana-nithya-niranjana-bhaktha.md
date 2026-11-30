@@ -43,6 +43,10 @@ Glory to You, O Lord Sai of Parthi, You are verily Lord Narayana. You are the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sanathana-nithya-niranjana-bhaktha.mp3)
 
+## Video
+
+- [▶ 1963 - Sathya Sanathana Nithya Niranjana Bhaktha Parayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5esvok40u4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

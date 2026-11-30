@@ -45,6 +45,10 @@ Foremost obeisance to Lord Ganesh, the beloved Prince of Lord Shiva and Mother
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathama-vandana-gowri-nandana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_164_Prathama_Vandana.mp3)
 
+## Video
+
+- [▶ 518 - Prathama Vandana Gowri Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFcfAdg621w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

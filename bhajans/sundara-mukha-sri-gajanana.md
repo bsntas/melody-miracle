@@ -45,6 +45,10 @@ Salutations to Lord Ganesh, the beautiful elephant-faced Lord with a single tusk
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-mukha-sri-gajanana.mp3)
 
+## Video
+
+- [▶ 203 - Sundara Mukha Sri Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=u8qxMRBo8to)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,10 @@ Chant the name of Lord Govinda, the Supreme Lord who is extolled in the Vedas,�
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sarvatra-govinda-naama-sankeertana-govinda.mp3)
 
+## Video
+
+- [▶ 47 - Sarvatra Govinda Nama Sankeertana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sJ7Ts29V5T0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

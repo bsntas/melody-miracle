@@ -52,6 +52,10 @@ Chant the many names of Lord Krishna, the stealer of hearts, the seat of conscio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chitha-chora-muraliwala.mp3)
 
+## Video
+
+- [▶ 1182 - Chitta Chora Muraliwala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1VbtY0M68I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

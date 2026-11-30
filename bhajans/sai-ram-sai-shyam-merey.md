@@ -44,6 +44,11 @@ Oh Lord Sai Rama, Sai Shyama, my dear Baba, I am standing at Your door step, bes
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-shyam-merey.mp3)
 
+## Video
+
+- [▶ 2321 - Sai Ram Sai Shyam Mere Sai Ram | Unplugged | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0dYL3Wi52IQ)
+- [▶ 72 - Sai Ram Sai Shyam Mere Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nFcHHAdVAeE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

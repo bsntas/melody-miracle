@@ -43,6 +43,10 @@ Chant the name of Lord Rama of Raghu dynasty whose consort is Mother Sita; He is
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-raghuvara-rama-sita-rama.mp3)
 
+## Video
+
+- [▶ 120 - Rama Raghuvara Rama Sita | Radio Sai Bhajans](https://www.youtube.com/watch?v=CK9v1ccK5kM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

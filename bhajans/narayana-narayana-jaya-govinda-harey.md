@@ -44,6 +44,10 @@ Victory to Lord Narayana and Lord Krishna also known as Govinda and Gopala.
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-narayana-jaya-govinda-harey.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-narayana-jaya-govinda-harey_1.mp3)
 
+## Video
+
+- [▶ 777  - Narayana Narayana Jaya Govinda Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oEVS4BB4hms)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

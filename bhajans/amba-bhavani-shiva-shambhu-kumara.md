@@ -43,6 +43,10 @@ O Lord Ganesha, beloved son of Shiva and Mother Parvathi, You are the embodiment
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-bhavani-shiva-shambhu-kumara.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-bhavani-shiva-shambhu-kumara_1.mp3)
 
+## Video
+
+- [▶ 2035 - Amba Bhavani Shiva Shambu Kumara | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEL1gwv8WRQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

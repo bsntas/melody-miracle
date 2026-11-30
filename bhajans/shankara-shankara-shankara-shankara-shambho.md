@@ -46,6 +46,10 @@ Salutations to Lord Sai who is none other than Lord Shiva (Shankara), the one wh
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shankara-shankara-shankara-shambho.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_515_SHANKARA.mp3)
 
+## Video
+
+- [▶ 362 - Shankara Shankara Shankara Shankara Shambho Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=ACr_OPKIphQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

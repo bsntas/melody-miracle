@@ -45,6 +45,10 @@ O Mind, chant the name of Lord Hari at least once. He is the Mother, Fathe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/man-ek-baar-hari-bol.mp3)
 
+## Video
+
+- [▶ 402 - Man Ek Bar Hari Bol | Radio Sai Bhajans](https://www.youtube.com/watch?v=5mYAbtvHhW4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

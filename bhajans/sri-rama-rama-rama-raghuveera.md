@@ -43,6 +43,10 @@ I surrender to Thee, O valorous Lord Rama of the Raghu Dynasty, the one who is
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-rama-rama-rama-raghuveera.mp3)
 
+## Video
+
+- [▶ 1969 - Sri Rama Rama Rama Raghuveera Rama Ram | Soothing Rama Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mNa21lzHGMk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

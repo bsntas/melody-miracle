@@ -46,6 +46,10 @@ Bow down to Lord Shiva who gives happiness and prosperity and who is the best
 - **Karaoke** (Ladies Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Om_Shivaya_Om_Shivaya_Ladies_Karaoke_F_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Om_Shivaya_Om_Shivaya_Ladies_Karaoke_E_Pancham.mp3)
 
+## Video
+
+- [▶ 353 - Om Shivaya Om Shivaya | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AndQpOkR07s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

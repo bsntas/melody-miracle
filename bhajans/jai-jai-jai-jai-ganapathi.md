@@ -43,6 +43,10 @@ Glory to the elephant-faced Lord of Ganaas (Shiva's tribe) whose Mother is Parva
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-jai-jai-ganapathi.mp3)
 
+## Video
+
+- [▶ 22 - Jai Jai Jai Jai Ganapati Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9yJGk_x1yAA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

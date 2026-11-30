@@ -46,6 +46,10 @@ Oh Mother Sai! You are that Pure Consciousness, Mother of the entire universe an
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-chinmayi-sai-janani.mp3)
 
+## Video
+
+- [▶ 765 - Hey Chinmayi Sai Janani | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vCmQp_9iug0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

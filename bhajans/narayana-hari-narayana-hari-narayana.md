@@ -39,6 +39,10 @@ Glory to Lord Narayana, the author of Vedas. Glory to Lord Shiva who is ever b
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-hari-narayana-hari-narayana.mp3)
 
+## Video
+
+- [▶ 2064 - Narayana Hari Narayana Hari Narayana Veda Parayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RKlDrG7p9GE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

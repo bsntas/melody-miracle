@@ -47,6 +47,10 @@ Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victor
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-krishna-radhey-krishna-jai.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-krishna-radhey-krishna-jai_1.mp3)
 
+## Video
+
+- [▶ 701 - Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wxjFIL1YUTY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

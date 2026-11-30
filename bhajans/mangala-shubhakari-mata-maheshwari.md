@@ -46,6 +46,11 @@ I propitiate Mother Maheshwari (Parvathi), who bestows auspiciousness, Mother B
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mangala-shubhakari-mata-maheshwari.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_178_MANGALA_SHUBAKARI_MATA_MAHESHWARI.mp3)
 
+## Video
+
+- [▶ Mangala Shubhakari | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #10](https://www.youtube.com/watch?v=keeWxla4BzU)
+- [▶ 199 - Mangala Shubhakari Mata Maheshwari | Radio Sai Bhajans](https://www.youtube.com/watch?v=4Hwz9wRxA6s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

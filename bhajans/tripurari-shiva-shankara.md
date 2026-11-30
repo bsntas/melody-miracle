@@ -44,6 +44,10 @@ Oh Lord Shiva (also called Shankara), the slayer of the demons of Tripura, the o
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tripurari-shiva-shankara.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_407_TRIPURARI_SHIV_SHANKARA.mp3)
 
+## Video
+
+- [▶ 810 - Tripurari Shiva Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7WpbKU0czZw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

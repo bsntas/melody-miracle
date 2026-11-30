@@ -43,6 +43,10 @@ O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who ad
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_385_RADHA_LOLA_RAMYA.mp3)
 
+## Video
+
+- [▶ 92 - Radha Lola Ramya Suchela | Radio Sai Bhajans](https://www.youtube.com/watch?v=VyKgMnjd8VM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

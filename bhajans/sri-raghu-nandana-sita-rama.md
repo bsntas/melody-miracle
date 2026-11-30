@@ -47,6 +47,10 @@ Worship Lord Rama of Raghu Dynasty, the consort of Sita, the one with lotus eye
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-raghu-nandana-sita-rama.mp3)
 
+## Video
+
+- [▶ 307 - Sri Raghunandana Sita Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=99XjEb7r8kY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

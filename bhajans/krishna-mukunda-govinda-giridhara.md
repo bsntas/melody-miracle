@@ -45,6 +45,10 @@ Chant the names of Lord Krishna, Mukunda, Govinda, Giridhara, Murali, Narayana
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-mukunda-govinda-giridhara.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-mukunda-govinda-giridhara_1.mp3)
 
+## Video
+
+- [▶ 182 - Krishna Mukunda Govinda Giridhara | Radio Sai Bhajans](https://www.youtube.com/watch?v=cZKMnkZYrjY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

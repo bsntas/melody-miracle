@@ -45,6 +45,10 @@ Chant the various names of Lord Krishna such as, Shyama Sundara, Madana Mohana, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shyama-sundara-madana-mohana-radhey.mp3)
 
+## Video
+
+- [▶ 2223 - Shyama Sundara Madana Mohana Radhe Gopal | Holi Special Offering |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B8lZGgKirLU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

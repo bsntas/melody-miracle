@@ -42,6 +42,10 @@ Sing the Glory of the Lord Hari who is also known by different names Govinda, Na
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-hari-govinda-narayana.mp3)
 
+## Video
+
+- [▶ 305 - Hari Hari Govinda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iFlmfhZmyQs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

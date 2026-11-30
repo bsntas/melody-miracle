@@ -49,6 +49,10 @@ Sing the glory of Lord Rama, the friend of the afflicted and the Lord of the Wo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-ram-jagadabhi-ram.mp3)
 
+## Video
+
+- [▶ 186 - Jaya Jaya Ram Jagadabhi Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=ripxeMTE-qo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ Salutations to Lord Shirdi Baba, the Lord of Dwarakamayi and to the Lord of Pras
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shirdi-sai-dwarakamayi-prashanthi-vasi.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shirdi-sai-dwarakamayi-prashanthi-vasi_1.mp3)
 
+## Video
+
+- [▶ 41 - Shirdi Sai Dwarakamayi Prasanthivasi Sairam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzIsQy2cSgo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

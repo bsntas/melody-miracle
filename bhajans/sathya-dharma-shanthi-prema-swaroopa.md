@@ -53,6 +53,10 @@ Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth
 - **Karaoke** (Ladies Pitch 5 Pancham / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Ladies_Karaoke_G_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 4.5 Pancham / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Ladies_Karaoke_F_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 1871 - Sathya Dharma Shanthi Prema Swaroopa Prasanthi Nilaya Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JljNT5cROO0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

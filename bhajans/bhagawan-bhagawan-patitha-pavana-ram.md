@@ -46,6 +46,10 @@ O Lord Sai, chanting Your name purifies the downtrodden. O the ever merciful
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhagawan-bhagawan-patitha-pavana-ram.mp3)
 
+## Video
+
+- [▶ 403 - Bhagawan Bhagawan Patita Pavana Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=beFvYZnrsjg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

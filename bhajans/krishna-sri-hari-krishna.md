@@ -47,6 +47,10 @@ Chant the Various names of the Lord, Krishna, Hari, Govinda, Gopala, Mukunda, of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-sri-hari-krishna.mp3)
 
+## Video
+
+- [▶ 23 - Krishna Shri Hari Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6omCxFoixHU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Chant the name of our dear Lord Sathya Sai. Chant the divine names Madhava, Ke
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-naam-bolo-sathya-sai.mp3)
 
+## Video
+
+- [▶ 81 - Sai Nam Bolo Sathya Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ef842UB28Lc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

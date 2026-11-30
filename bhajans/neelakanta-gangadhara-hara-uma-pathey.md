@@ -46,6 +46,10 @@ Hail Lord Shankara, the bestower of auspiciousness, the Lord of Uma and whose ab
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_386_NEELAKANTHA.mp3)
 
+## Video
+
+- [▶ 1512 - Neelakantha Gangadhara Hara Uma Pate | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TA-vNlaf9m8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

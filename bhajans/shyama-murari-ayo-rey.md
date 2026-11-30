@@ -44,6 +44,10 @@ Sing in ecstasy of the arrival of Lord Krishna who is none other than Lord Sai. 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shyama-murari-ayo-rey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_438_SHYAM_MURARI_AAYO_RE.mp3)
 
+## Video
+
+- [▶ 2023 - Shyama Murari Ayore | Krishna Janmashtami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2CxYL2TAdxQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

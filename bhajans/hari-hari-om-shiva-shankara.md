@@ -47,6 +47,10 @@ Meditate on the primordial sound Om and chant the divine names of the Lord - Ha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-hari-om-shiva-shankara.mp3)
 
+## Video
+
+- [▶ 274 - Hari Hari Om Shiva Shankara Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=M6TfLM1VfEE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -38,6 +38,10 @@ Sri Sai Naama Smaranam Sada Sarva Anandakaram
 
 Chanting Rama's name continuously confers liberation. Chanting Krishna's name repeatedly confers enthusiasm in the Heart. Chanting Govinda's name repeatedly confers prosperity. Chanting the Name of Anjaneya (Hanuman) continuously confers courage or fearlessness. Chanting the Name of Sai always confers bliss for all.
 
+## Video
+
+- [▶ 2383 - Rama Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jkbdsb1qluc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

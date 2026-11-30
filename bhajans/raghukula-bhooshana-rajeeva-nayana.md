@@ -48,6 +48,10 @@ Glory to the jewel of the Raghu dynasty, the lotus-eyed Lord Rama. He is none o
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghukula-bhooshana-rajeeva-nayana.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghukula-bhooshana-rajeeva-nayana_1.mp3)
 
+## Video
+
+- [▶ 671 - Raghukula Bhushana Rajiva Nayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y6jrsvHgfeg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

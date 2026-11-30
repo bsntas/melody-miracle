@@ -41,6 +41,10 @@ Chant the names of the Lord Krishna - Gopala, Giridhara. Glory to the One with
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-gopala-muralidhara-harey.mp3)
 
+## Video
+
+- [▶ 126 - Giridhara Gopala Muralidhara Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=3tyl5PijADY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

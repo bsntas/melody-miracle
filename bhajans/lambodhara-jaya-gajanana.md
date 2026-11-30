@@ -45,6 +45,10 @@ Victory to the elephant-headed and the big-bellied Lord Ganesha, the beloved so
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/lambodhara-jaya-gajanana.mp3)
 
+## Video
+
+- [▶ 204 - Lambodara Jaya Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=0sKjipkZUDE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

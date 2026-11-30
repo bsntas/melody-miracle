@@ -44,6 +44,10 @@ Glory to Sai Ram who is an ocean of compassion and Lord of Parthi. He had incarn
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ho-sai-ram-jaya.mp3)
 
+## Video
+
+- [▶ 811 - Jaya Ho Sairam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZ_1W-acax4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

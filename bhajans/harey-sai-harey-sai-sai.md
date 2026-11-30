@@ -47,6 +47,10 @@ Chant various names of the Lord Krishna - Achyutha, Keshava, Rama, Narayana, Da
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-sai-harey-sai-sai.mp3)
 
+## Video
+
+- [▶ 346 - Hare Sai Hare Sai Sai Sai Hare Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=D2met0aajrc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

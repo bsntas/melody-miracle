@@ -49,6 +49,10 @@ O Lord Sai, uplift and help us cross the ocean of life and death. You are Alla
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/beda-paar-karo-merey-sai_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_041_Beda_Paar_Karo_Mere_Sai.mp3)
 
+## Video
+
+- [▶ 153 - Beda Par Karo Mere Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=t-LSINbw8yo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

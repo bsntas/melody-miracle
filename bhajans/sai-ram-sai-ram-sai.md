@@ -47,6 +47,11 @@ Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Bu
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-ram-sai.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/SHORT_BHAJAN_TUTOR_139_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3)
 
+## Video
+
+- [▶ 672 - Sai Ram Sai Ram Sai Ram Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Se1VgRW0QZ0)
+- [▶ 253 - Sairam Sairam Sairam Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=xUjV03YwuqA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

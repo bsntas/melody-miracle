@@ -43,6 +43,10 @@ Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the L
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/purandara-ranga-harey-vittala.mp3)
 
+## Video
+
+- [▶ 226 - Purandara Ranga Hare Vitthala | Radio Sai Bhajans](https://www.youtube.com/watch?v=pzZVdHHPMYs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

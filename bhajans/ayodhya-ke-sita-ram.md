@@ -44,6 +44,10 @@ Chant the names of Sita Ram, the Lord of Ayodhya and Radhey Shyam who resides in
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ayodhya-ke-sita-ram.mp3)
 
+## Video
+
+- [▶ 1921 - Ayodhya Ke Sita Ram Brindavan Ke Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CPyk8K7UrkE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

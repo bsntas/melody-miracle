@@ -42,6 +42,10 @@ Glory to Lord Ganesha, Lord of the Ganaas (Shiva's army) and the dear son of Mo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-gananatha-gajanana.mp3)
 
+## Video
+
+- [▶ 381 - Hey Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=f0Xo3iS2XSw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -40,6 +40,10 @@ O elephant-faced Lord Ganesha, protect me. O beloved son of Lord Shiva and Go
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/matanga-vadana-maam-palaya.mp3)
 
+## Video
+
+- [▶ 180 - Matanga Vadana Mam Palaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=iz80KtK7pnA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

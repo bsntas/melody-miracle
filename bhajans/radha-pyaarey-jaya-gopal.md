@@ -46,6 +46,12 @@ Victory to Lord Krishna, the universal Protector and the beloved of Radha. Vi
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_398_RADHA_PYARE_JAYA_GOPAL.mp3)
 
+## Video
+
+- [▶ 2747 - Radha Pyare Jaya Gopal | Unplugged | Ladies Day Special | Soothing Krishna Bhajan](https://www.youtube.com/watch?v=ZQGWSeOIeyo)
+- [▶ 416 - Radha Pyare Jaya Gopal | Reminiscence | Radio Sai Bhajans](https://www.youtube.com/watch?v=WrXxlOcpgpA)
+- [▶ 09 - Radha Pyare Jaya Gopal | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Om34x8SLJDE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

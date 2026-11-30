@@ -43,6 +43,10 @@ Chant the different names of the imperishable Lord Krishna - Mukunda, Janardhan
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-krishna-mukunda-janardhana.mp3)
 
+## Video
+
+- [▶ 197 - Krishna Krishna Mukunda Janardana | Radio Sai Bhajans](https://www.youtube.com/watch?v=gwkoB7C8iZU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

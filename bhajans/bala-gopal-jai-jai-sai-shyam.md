@@ -48,6 +48,10 @@ Victory to Sai Shyama, the Infant Gopala, our Beloved Lord. Saturate our hearts 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bala-gopal-jai-jai-sai-shyam.mp3)
 
+## Video
+
+- [▶ 385 - Bala Gopal Jai Jai Sai Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=jAEBsHb68TM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

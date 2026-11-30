@@ -36,6 +36,10 @@ Victory to Lord Rama, the consort of Mother Sita.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-jaya-raja-ram.mp3)
 
+## Video
+
+- [▶ 140 - Rama Rama Jaya Raja Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=tEe4neW3EME)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -967,6 +967,37 @@ a.rank-name:hover { color: var(--saffron); }
 .bd-speed.is-active { background: var(--accent-soft); color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
 .bd-player-error { margin-top: 0.4rem; font-size: 0.76rem; color: var(--red); text-align: center; }
 
+/* YouTube video: thumbnail until tapped, then the embed in a 16:9 frame */
+.bd-video {
+  --accent: var(--saffron);
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow);
+  padding: 0.8rem 0.9rem 0.9rem; margin: 1.25rem 0 0.75rem;
+}
+.bd-video + .bd-player { margin-top: 0.75rem; }
+.bd-video .bd-track-name { flex: 1; }
+.bd-video-frame {
+  position: relative; aspect-ratio: 16 / 9; overflow: hidden;
+  border-radius: calc(var(--radius) - 4px); background: #000;
+}
+.bd-video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.bd-video-poster {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  padding: 0; border: 0; background: #000; cursor: pointer;
+}
+.bd-video-poster img { width: 100%; height: 100%; object-fit: cover; display: block; opacity: .9; transition: opacity .15s ease; }
+.bd-video-poster:hover img { opacity: 1; }
+.bd-video-play {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+  width: 3.6rem; height: 3.6rem; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center; padding-left: 3px;
+  background: var(--saffron); color: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .35);
+  transition: transform .15s ease;
+}
+.bd-video-poster:hover .bd-video-play { transform: translate(-50%, -50%) scale(1.06); }
+.bd-video-poster:focus-visible { outline: 3px solid var(--saffron); outline-offset: -3px; }
+
 /* ─── Session View ───────────────────────────────────────────────────────── */
 .session-home {
   display: flex; flex-direction: column;

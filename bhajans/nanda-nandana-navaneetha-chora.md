@@ -44,6 +44,10 @@ The son of Nanda Who stole butter. The child of the cowherd land Gokula, the One
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-nandana-navaneetha-chora.mp3)
 
+## Video
+
+- [▶ 2802 - Nanda Nandana Navaneeta Chora | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jf6pMYMHI3I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

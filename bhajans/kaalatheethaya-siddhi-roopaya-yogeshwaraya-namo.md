@@ -46,6 +46,10 @@ We bow to the Lord of Yogis, Lord Sai who is beyond time and who is the embodime
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kaalatheethaya-siddhi-roopaya-yogeshwaraya-namo.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kaalatheethaya-siddhi-roopaya-yogeshwaraya-namo_2.mp3)
 
+## Video
+
+- [▶ 1027 - Kalatitaya Siddhi Rupaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=53JSdhTdF70)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

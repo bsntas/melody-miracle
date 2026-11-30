@@ -43,6 +43,10 @@ Glory to Lord Sai who is verily Lord Narayana of Vaikunta, who wears the Vaijay
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vaikuntapathey-sai-harey.mp3)
 
+## Video
+
+- [▶ 169 - Vaikunthapathey Sai Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=0ndTAB8p8XM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

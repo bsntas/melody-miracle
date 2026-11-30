@@ -49,6 +49,10 @@ O Lord Sai, our divine Preceptor who dispells the darkness of ignorance, the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-sadguru-sai-daya.mp3)
 
+## Video
+
+- [▶ 2264 - Daya Karo Sadguru Sai Daya Karo | Aradhana Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4MbS6IFnc9U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -51,6 +51,10 @@ Sing the Glory of Mother Sai - the embodiment of truth and bliss, the one who sh
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Swarupini_Ma_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Swarupini_Ma_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 1690 - Sathya Swaroopini Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g41q3WR04IM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

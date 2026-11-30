@@ -44,6 +44,10 @@ Mother Bhavani is the Goddess of the entire universe. She sustains the three wor
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadeeshwari-jaya-mata-bhavani.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_264_JAGADEESHWARI_JAI_MATA.mp3)
 
+## Video
+
+- [▶ 87 - Jagadishwari Jaya Mata Bhavani | Radio Sai Bhajans](https://www.youtube.com/watch?v=23pbsS79f2o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

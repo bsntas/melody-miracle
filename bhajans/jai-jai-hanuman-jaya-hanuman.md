@@ -50,6 +50,10 @@ Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-hanuman-jaya-hanuman.mp3)
 
+## Video
+
+- [▶ 293 - Jai Jai Hanuman Jaya Hanuman | Radio Sai Bhajans](https://www.youtube.com/watch?v=qE3qVuG3Ghc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

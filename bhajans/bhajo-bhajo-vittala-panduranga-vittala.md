@@ -44,6 +44,10 @@ Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lor
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-bhajo-vittala-panduranga-vittala.mp3)
 
+## Video
+
+- [▶ 365 - Bhajo Bhajo Vitthala Panduranga Vitthala | Radio Sai Bhajans](https://www.youtube.com/watch?v=yRv9WYeVfww)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

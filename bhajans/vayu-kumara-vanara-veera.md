@@ -44,6 +44,10 @@ O Lord Hanuman, the son of Kesari and Anjana, You are the most powerful. Victo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vayu-kumara-vanara-veera.mp3)
 
+## Video
+
+- [▶ 2442 - Vayu Kumara Vanara Veera | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e9doeKCYHII)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

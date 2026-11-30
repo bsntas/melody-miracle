@@ -46,6 +46,10 @@ Victory to Lord Panduranga Vittala of Pandharpur, who is the refuge of the downt
 - **Karaoke** (Reference Track 4 Pancham / F): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Deena%20Bandhu%20Vithala%20Jai.mp3)
 - **Karaoke** (Gents Pitch 4 Pancham / F (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Deena%20Bandhu%20Vithala%20Jai%204P%20Fmin.mp3)
 
+## Video
+
+- [▶ 2784 - Deena Bandhu Vitthala Jai Karuna Sindhu Vitthala Jai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JTMDszry5y0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

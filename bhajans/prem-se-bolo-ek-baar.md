@@ -48,6 +48,10 @@ Chant the Holy name of Lord Sai Ram with love. Chant the name of Lord Rama, of t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prem-se-bolo-ek-baar.mp3)
 
+## Video
+
+- [▶ 354 - Prem Se Bolo Ek Bar Sairam | Radio Sai Bhajans](https://www.youtube.com/watch?v=SesTc2iokXk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,10 @@ Sing the praises of Lord Krishna, the very soul of His devotee Radha. Lord Kris
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhika-jeevana.mp3)
 
+## Video
+
+- [▶ 162 - Radhika Jeevana | Radio Sai Bhajans](https://www.youtube.com/watch?v=e9CZrcZ-2vQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

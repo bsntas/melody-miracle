@@ -55,6 +55,10 @@ Glory to Lord Shankara, who bears the Holy Ganges in His hair and whose consort 
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gangajatadhara_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gangajatadhara_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 1837 - Gangajatadhara Gowri Shankara | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eg9hm2FKDBk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Sing the glory of the Sovereign Lord of the Universe, Shiva, the benevolent one.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jagadeesha-harey-prabhuvara.mp3)
 
+## Video
+
+- [▶ 181 - Jaya Jagadeesha Hare Prabhuvara | Radio Sai Bhajans](https://www.youtube.com/watch?v=iF2q-Z1XqUU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

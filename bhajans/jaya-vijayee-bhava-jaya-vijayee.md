@@ -47,6 +47,10 @@ Victory to the Lord Hanuman, the one who removes the fear of repetitive Births. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-vijayee-bhava-jaya-vijayee.mp3)
 
+## Video
+
+- [▶ 161 - Jaya Vijayi Bhava Jaya Vijayi Bhava | Radio Sai Bhajans](https://www.youtube.com/watch?v=3VhPk6oKE90)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

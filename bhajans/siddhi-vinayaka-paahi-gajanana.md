@@ -43,6 +43,10 @@ Salutations to the elephant-faced son of Gowri, Lord Ganesha, bestower of auspic
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/siddhi-vinayaka-paahi-gajanana.mp3)
 
+## Video
+
+- [▶ 394 - Siddhi Vinayaka Pahi Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=5k__un9xe5c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

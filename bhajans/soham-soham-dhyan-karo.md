@@ -50,6 +50,10 @@ Meditate on the divine word 'Soham' which means 'I am That'. Meditate on Sai who
 - **Karaoke** (Reference Track 1.5 Pancham / C#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Soham%20Soham%20Dhyan%20Karo.mp3)
 - **Karaoke** (Gents Pitch 1.5 Pancham / C# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Soham%20Soham%20Dhyan%20Karo%201.5P%20C%23maj.mp3)
 
+## Video
+
+- [▶ 38 - Soham Soham Dhyan Karo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MsXGCQ3BWBM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

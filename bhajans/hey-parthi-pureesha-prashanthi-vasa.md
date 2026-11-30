@@ -52,6 +52,10 @@ Lord Sai Ram is our sacred Preceptor who dwells in Prashanthi Nilayam in Parthi 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-parthi-pureesha-prashanthi-vasa.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-parthi-pureesha-prashanthi-vasa_1.mp3)
 
+## Video
+
+- [▶ 247 - Hey Parthipurisha Prasanthi Vasa Sadguru Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=heCFiDrok5I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Our dearest Baba of Parthi, the indweller of all beings, has a charming face and
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mana-bangaru-parthi-baba.mp3)
 
+## Video
+
+- [▶ 1144 - Mana Bangaru Parthi Baba | Ugadi Festival Special | #ugadi2022](https://www.youtube.com/watch?v=2AkLMggkLfU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

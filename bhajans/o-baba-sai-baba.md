@@ -44,6 +44,10 @@ O Lord Sai Baba, please remove the miseries of the meek. You are none other t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/o-baba-sai-baba.mp3)
 
+## Video
+
+- [▶ 93 - O Baba Sai Baba | Radio Sai Bhajans](https://www.youtube.com/watch?v=Pz7FQAMT_PM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*
