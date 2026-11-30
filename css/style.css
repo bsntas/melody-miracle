@@ -729,6 +729,23 @@ a.rank-name:hover { color: var(--saffron); }
 .modal-bhajan-box { max-height: 85dvh; display: flex; flex-direction: column; }
 .modal-bhajan-box .modal-body { overflow-y: auto; flex: 1; }
 
+/* Full screen: the detail is a page of its own rather than a sheet. On wide
+   screens the content keeps a readable column, centred by the side padding. */
+#modal-bhajan { padding: 0; align-items: stretch; background: var(--surface); }
+#modal-bhajan .modal-box {
+  --bd-gutter: max(1.25rem, calc((100% - 720px) / 2));
+  max-width: none; height: 100dvh; max-height: none;
+  border-radius: 0; box-shadow: none;
+}
+#modal-bhajan .modal-box::before { display: none; } /* no sheet grab handle */
+#modal-bhajan .modal-header {
+  padding: calc(0.85rem + env(safe-area-inset-top, 0px)) var(--bd-gutter) 0.85rem;
+}
+#modal-bhajan .modal-body { padding-left: var(--bd-gutter); padding-right: var(--bd-gutter); }
+#modal-bhajan .modal-footer {
+  padding: 0.75rem var(--bd-gutter) calc(0.75rem + env(safe-area-inset-bottom, 0px));
+}
+
 /* Deity / type / beat / tempo pills — one row above the pitch */
 .bd-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin-bottom: 0.85rem; }
 .bd-type-pill {
