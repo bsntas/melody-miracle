@@ -1,7 +1,14 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python3 -m http.server:*)"
+      "Bash(python3 -m http.server:*)",
+      "Bash(python3 scripts/fetch-youtube.py:*)",
+      "Bash(python scripts/fetch-youtube.py:*)",
+      "Bash(pip install yt-dlp)",
+      "Bash(pip install -q yt-dlp)",
+      "Bash(pip install --user yt-dlp)",
+      "Bash(yt-dlp:*)",
+      "Bash(python3 -m yt_dlp:*)"
     ]
   }
 }
