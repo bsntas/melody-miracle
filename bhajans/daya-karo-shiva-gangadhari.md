@@ -45,6 +45,10 @@ O Lord Shiva, the one who holds the Holy Ganges in Your locks of hair, shower Y
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-shiva-gangadhari.mp3)
 
+## Video
+
+- [▶ 756 - Daya Karo Shiva Gangadhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=m6aDfTErnz0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

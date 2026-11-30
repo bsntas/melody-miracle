@@ -47,6 +47,10 @@ We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-hara-hey-hara-shiva.mp3)
 
+## Video
+
+- [▶ 748 - Shiva Hara Hey Hara Shiva Hey | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IrFxYp-27YE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

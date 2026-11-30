@@ -43,6 +43,10 @@ Worship the merciful and compassionate Son of Mother Devaki, Lord Krishna. O Lor
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/devaki-tanaya-daya-nidhey.mp3)
 
+## Video
+
+- [▶ 190 - Devaki Tanaya Dayanidhe | Radio Sai Bhajans](https://www.youtube.com/watch?v=EEg7luBiEyQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

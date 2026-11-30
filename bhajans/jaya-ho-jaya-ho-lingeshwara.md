@@ -42,6 +42,10 @@ Victory be to Sayeeshwara, who is in the Form of a Linga (denotes without beginn
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ho-jaya-ho-lingeshwara.mp3)
 
+## Video
+
+- [▶ 320 - Jaya Ho Jaya Ho Lingeshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=2X4UIeIsX3k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

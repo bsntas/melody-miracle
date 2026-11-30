@@ -52,6 +52,10 @@ O Lord Shiva who rides the divine bull Nandi, You are the Lord of cosmic dance
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandi-vahana-nataraja-harey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_162_Nandi_Vahana_Nataraja_Harey.mp3)
 
+## Video
+
+- [▶ 341 - Nandi Vahana Nataraja Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=PmKMsUa0Z0w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

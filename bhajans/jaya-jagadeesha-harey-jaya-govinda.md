@@ -47,6 +47,10 @@ Glory to the Lord of the Universe, Govinda, Gopala who is the personification of
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jagadeesha-harey-jaya-govinda.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jagadeesha-harey-jaya-govinda_1.mp3)
 
+## Video
+
+- [▶ 372 - Jaya Jagadeesha Hare Jaya Govinda Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=ndX0Gw5cmbs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

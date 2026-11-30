@@ -53,6 +53,10 @@ Understand O Mind, the Mantra 'Namah Shivaya' is the embodiment of that Suprem
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-tat-sath-namah.mp3)
 
+## Video
+
+- [▶ 28 - Hari Om Tat Sat Namah Shivaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=st7dT36HtSI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -39,6 +39,10 @@ Glory to the divine child Gopala (Krishna), the one who gives delight to Nand
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-nanda-nanda-gopala-ananda.mp3)
 
+## Video
+
+- [▶ 2159 - Hey Nanda Nanda Gopala Ananda Nanda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fK2BPQVUelo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

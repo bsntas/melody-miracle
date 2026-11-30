@@ -51,6 +51,10 @@ Salutations to the Lotus Feet of the benevolent and goodness bestowing elephant-
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Mangala_Charana_Gajanana_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6 Pancham / A (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Mangala_Charana_Gajanana_Ladies_Karaoke_A_Pancham.mp3)
 
+## Video
+
+- [▶ 298 - Mangala Charana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=37sT47HkFfY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

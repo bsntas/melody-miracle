@@ -50,6 +50,10 @@ Meditate incessantly upon the most holy and auspicious Lotus Feet of Lord Sathya
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sai-padambujam-bhajorey-manasa.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_168_SATHYA_SAI_PADAMBUJAM.mp3)
 
+## Video
+
+- [▶ 117 - Sathya Sai Padambujam | Radio Sai Bhajans](https://www.youtube.com/watch?v=A2HnBGtXgnU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

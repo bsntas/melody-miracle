@@ -43,6 +43,10 @@ Salutations to Lord Hari who incarnated as Lord Krishna, the sweet one with the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhura-madhura-hey-muralidhari.mp3)
 
+## Video
+
+- [▶ 334 - Madhura Madhura Hey Muralidhari | Radio Sai Bhajans](https://www.youtube.com/watch?v=ymdR6Z0syZQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

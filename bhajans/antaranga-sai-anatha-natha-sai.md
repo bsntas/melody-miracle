@@ -44,6 +44,10 @@ O Lord Sai, You are love and bliss personified, repository of compassion and ki
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/antaranga-sai-anatha-natha-sai.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_189_ANTARANGA_SAI.mp3)
 
+## Video
+
+- [▶ 2636 - Antaranga Sai Anatha Natha Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tyy_AYCGOnQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

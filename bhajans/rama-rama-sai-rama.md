@@ -55,6 +55,10 @@ Chant the name of Lord Rama and Lord Sai of Puttaparthi. O Lord Rama, nectarine
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Rama_Rama_Sai_Rama_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Rama_Rama_Sai_Rama_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 26 - Rama Rama Sai Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_JTTjvdfU9A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

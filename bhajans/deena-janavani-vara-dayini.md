@@ -46,6 +46,10 @@ O Mother Sai, the goddess of the universe, You are the refuge to the destitute
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-janavani-vara-dayini.mp3)
 
+## Video
+
+- [▶ 220 - Deena Janavani Varadayini | Radio Sai Bhajans](https://www.youtube.com/watch?v=LiX_FzEaOeY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

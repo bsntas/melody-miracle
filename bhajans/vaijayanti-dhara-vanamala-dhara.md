@@ -43,6 +43,10 @@ Glory to the dark-hued Lord Krishna who wears a garland of flowers and plays the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vaijayanti-dhara-vanamala-dhara.mp3)
 
+## Video
+
+- [▶ 604 - Vaijayanthidhara Vanamaladhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o0-M6jSZTuc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

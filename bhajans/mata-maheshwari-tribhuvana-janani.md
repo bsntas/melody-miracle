@@ -44,6 +44,10 @@ The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) wh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mata-maheshwari-tribhuvana-janani.mp3)
 
+## Video
+
+- [▶ 2276 - Mata Maheshwari Tribhuvana Janani | Eshwaramba Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uyTldtwk0aQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

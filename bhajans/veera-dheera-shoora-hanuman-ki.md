@@ -40,6 +40,10 @@ Sita Shoka Nasha Kaarana Hanuman Ki Jai
 
 Victory to Lord Hanuman, the one of valor, courage, strength, son of Pavan (the wind god) and Anjana Devi. Victory to the one who chants Lord Rama's name incessantly and who is responsible for the removal of Mother Sita's sorrow.
 
+## Video
+
+- [▶ 1698 - Veera Dheera Shoora Hanuman Ki Jai | Powerful Hanuman Bhajan](https://www.youtube.com/watch?v=Th5xDc5dahg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

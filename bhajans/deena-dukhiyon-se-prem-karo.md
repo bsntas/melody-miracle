@@ -42,6 +42,10 @@ My Lord Sai will be very happy, if you love and serve those afflicted with miser
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-dukhiyon-se-prem-karo.mp3)
 
+## Video
+
+- [▶ 436 - Deena Dukhiyon Se Prem Karo Unplugged | Sri Sathya Sai Bhajans | Aradhana Day Offering](https://www.youtube.com/watch?v=MmsDZY08tpM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

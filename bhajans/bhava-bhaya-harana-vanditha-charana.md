@@ -45,6 +45,12 @@ O Lord, we worship Your Holy Feet that frees us from the continuous cycle of bir
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhava-bhaya-harana-vanditha-charana_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_016_Bhava_Bhaya_Harana_Vanditha_Charana.mp3)
 
+## Video
+
+- [▶ 2173 - Bhava Bhaya Harana Vandita Charana | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BsLAyAsIRzE)
+- [▶ 409 - Bhava Bhaya Harana | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=IkP9vzFnKKo)
+- [▶ 54 - Bhava Bhaya Harana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ewq4wIimHWo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

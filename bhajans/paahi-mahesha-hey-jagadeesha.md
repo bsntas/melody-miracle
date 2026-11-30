@@ -42,6 +42,10 @@ Hail the Great God, master of the universe, Lord Sai. We pray to that Supreme Lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/paahi-mahesha-hey-jagadeesha.mp3)
 
+## Video
+
+- [▶ 17 - Pahi Mahesha Hey Jagadeesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEzWO-_oOuU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

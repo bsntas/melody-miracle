@@ -44,6 +44,10 @@ O Lord Sai, our Divine Preceptor, You are the personification of Truth, Righteo
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-dharma-shanthi-prema-sab.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_039_Sathya_Dharma_Shanthi_Prema_Sab_Ko_Dheejo.mp3)
 
+## Video
+
+- [▶ 133 - Sathya Dharma Shanti Prema Sab Ko Deejo | Radio Sai Bhajans](https://www.youtube.com/watch?v=AC60jUQw3So)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

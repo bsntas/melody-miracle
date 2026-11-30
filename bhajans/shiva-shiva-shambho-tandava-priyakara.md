@@ -52,6 +52,10 @@ This song extols the attributes associated with Lord Sai who is none other than
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Shiva_Shambho_Tandava_Priyakara_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Shiva_Shambho_Tandava_Priyakara_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 104 -  Shiva Shiva Shambho Tandava Priyakara | Radio Sai Bhajans](https://www.youtube.com/watch?v=hdhdU5PMUKI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,10 @@ Victory to Lord Rama of Raghu clan, whose consort is Janaki, also known as S
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-rama-janaki-rama.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_473_JAYA_RAM_JANAKI_RAMA.mp3)
 
+## Video
+
+- [▶ 1329 - Jaya Rama Janaki Rama | Dasara Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbgP2NKshfg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

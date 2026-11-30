@@ -45,6 +45,10 @@ Glory to the Lord of Ganaas, Ganesha, the destroyer of obstacles, who has the h
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-sri-ganesha-vighna-nasha.mp3)
 
+## Video
+
+- [▶ 738 - Jaya Sri Ganesha Vighnanasha Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pqgGpCGcyT0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

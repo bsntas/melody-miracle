@@ -45,6 +45,10 @@ Repeat the sacred name of Sai, the Lord of the Universe, the refuge of the forlo
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-sai-jagannatha-hey-sai.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-sai-jagannatha-hey-sai_1.mp3)
 
+## Video
+
+- [▶ 142 - Hey Sai Jagannatha | Holy RathYatra #jagannath](https://www.youtube.com/watch?v=By52vi8z_M0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

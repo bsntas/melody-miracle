@@ -47,6 +47,11 @@ Many repeated salutations to You Lord Sai, the refuge of the forlorn. You were 
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/koti-pranam-shata-koti-pranam_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_044_Koti_Pranam_Shathah_Koti_Pranam.mp3)
 
+## Video
+
+- [▶ 2482 - Koti Pranam Shata Koti Pranam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_gPeExYWOto)
+- [▶ 1893- Koti Pranam Shata Koti Pranam Unplugged | Ladies Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9Z6KJmUB0oA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

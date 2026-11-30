@@ -45,6 +45,10 @@ Victory to Lord Sai who is verily Lord Narayana, the primordial one. O Lord, Yo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/adi-narayana-sai-narayana.mp3)
 
+## Video
+
+- [▶ 232 - Adi Narayana Sai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=GkobUfU_G5g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

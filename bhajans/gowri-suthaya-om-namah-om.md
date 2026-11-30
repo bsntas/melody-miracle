@@ -43,6 +43,10 @@ We bow to Lord Ganesha, son of Mother Gowri, remover of obstacles and destroyer 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gowri-suthaya-om-namah-om.mp3)
 
+## Video
+
+- [▶ 75 - Gowri Sutaya Om Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fSe_NLQkaWg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

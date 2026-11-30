@@ -52,6 +52,10 @@ Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or d
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namah-parvathi-pathayey-hara-hara.mp3)
 
+## Video
+
+- [▶ 712 - Namah Parvathi Pataye Hara Hara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DD8NbA7gTjE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

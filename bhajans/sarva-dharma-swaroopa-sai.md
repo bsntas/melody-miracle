@@ -46,6 +46,10 @@ Glory to Lord Sai of Shirdi and Parthi who is the embodiment of all religions an
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sarva-dharma-swaroopa-sai.mp3)
 
+## Video
+
+- [▶ 163 - Sarvadharma Swarupa Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qefkO04zrsU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

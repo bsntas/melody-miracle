@@ -44,6 +44,10 @@ Oh Mother of the Universe, Sai. Your form is the Pranava, Mother Sai. You are th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-jagat-janani-sai-mata.mp3)
 
+## Video
+
+- [▶ 122 - Om Jagat Janani Sai Mata | Radio Sai Bhajans](https://www.youtube.com/watch?v=VYTXiSGSQTc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

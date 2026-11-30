@@ -46,6 +46,10 @@ Salutations to You O Lord Shankara (Shiva), the bestower of happiness. You are
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-natha-shankara.mp3)
 
+## Video
+
+- [▶ 63 - Deena Natha Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zphxGZmw034)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

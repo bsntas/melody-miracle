@@ -43,6 +43,10 @@ Show us Your compassion, O Lord Shankara, the blue-throated one who adorns the s
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-bhagawan-shankara-daya.mp3)
 
+## Video
+
+- [▶ 2198 - Daya Karo Bhagawan Shankara Daya Karo Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uJ0jyROywg8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

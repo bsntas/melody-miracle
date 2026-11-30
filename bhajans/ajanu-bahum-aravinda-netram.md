@@ -48,6 +48,10 @@ Meditate on the form of Lord Rama, whose abode is the heart of devotees, whose a
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ajanu-bahum-aravinda-netram_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_489_AJANU_BAHUM_ARARAVINDA_NETRAM.mp3)
 
+## Video
+
+- [▶ 527 - Ajanubahum Aravindanetram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cwAunZCowb8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

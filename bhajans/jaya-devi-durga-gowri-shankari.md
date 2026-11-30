@@ -46,6 +46,10 @@ Voctory to Mother Durga who is also known as Gowri, Shankari, Parvathi and 
 
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-devi-durga-gowri-shankari.mp3)
 
+## Video
+
+- [▶ 616 - Jaya Devi Durga Gowri Shankari Parvati | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4C20oqf1rAU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

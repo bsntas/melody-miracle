@@ -43,6 +43,10 @@ Prostrations to Lord Sai, the Lord of Parthi, the embodiment of Shiva and Shakth
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-mangala-sai-namo.mp3)
 
+## Video
+
+- [▶ 383 - Jaya Jaya Mangala Sai Namo I Radio Sai Bhajans](https://www.youtube.com/watch?v=siLw-12j9LE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

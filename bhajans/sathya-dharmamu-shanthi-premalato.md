@@ -47,6 +47,10 @@ Truth, Righteousness, Peace, and Love are the guiding tools of the journey of li
 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-dharmamu-shanthi-premalato.mp3)
 
+## Video
+
+- [▶ 2239 - Sathya Dharmamu Shanthi Premalatho | In His Divine Voice | Ugadi Special](https://www.youtube.com/watch?v=ZnWLQJ5Nqmc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

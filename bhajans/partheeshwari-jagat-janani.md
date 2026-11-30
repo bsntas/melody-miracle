@@ -46,6 +46,10 @@ Divine Mother of Parthi, Sai Ma, the One who sustains the Universe, victory to y
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/partheeshwari-jagat-janani.mp3)
 
+## Video
+
+- [▶ 229 - Parthishwari Jagatjanani | Radio Sai Bhajans](https://www.youtube.com/watch?v=LBRoChKCWkg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

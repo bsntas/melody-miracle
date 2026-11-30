@@ -43,6 +43,10 @@ Oh Mother Sayeeshwari, the protector of the three worlds, one who is always blis
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/triloka-palini-jagadeeshwari.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_009_Triloka_Palini_Jagadeeswaree.mp3)
 
+## Video
+
+- [▶ 32 - Triloka Palini Jagadeeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5A5lDzZ91ls)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

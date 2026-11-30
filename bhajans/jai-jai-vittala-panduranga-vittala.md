@@ -41,6 +41,10 @@ Sing the praises of Lord Vittala, standing on a brick. Victory to Lord Panduran
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-vittala-panduranga-vittala.mp3)
 
+## Video
+
+- [▶ 151 - Jai Jai Vitthala Panduranga Vitthala | Radio Sai Bhajans](https://www.youtube.com/watch?v=t4gPfPL_0I8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

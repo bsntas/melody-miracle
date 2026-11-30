@@ -47,6 +47,10 @@ Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagat-janani-shiva-sai-shankari.mp3)
 
+## Video
+
+- [▶ 534 - Jagat Janani Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csCZ8EoCq-8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

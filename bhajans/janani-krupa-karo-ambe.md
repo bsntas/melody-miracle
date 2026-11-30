@@ -49,6 +49,10 @@ Shower Your choicest blessings on us, O Mother Sai. You are the Sovereign Mothe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/janani-krupa-karo-ambe.mp3)
 
+## Video
+
+- [▶ 2069 - Janani Krupa Karo Ambe | Navaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qn34w_d9pkE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

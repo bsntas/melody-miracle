@@ -41,6 +41,10 @@ Let us chant the divine names of Shiva or Shambho who is the consort of Uma, the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-bhola-natha-uma-pathey.mp3)
 
+## Video
+
+- [▶ 768 - Hara Bholanatha Umapathe Shambho Shankara Pashupathe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PWxVpSbUswY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

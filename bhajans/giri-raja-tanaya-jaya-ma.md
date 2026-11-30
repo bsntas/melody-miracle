@@ -40,6 +40,10 @@ Jaya Devi Durge Jaya Ma [ Hey Durgati ... ]
 
 Victory to Mother Durga, the daughter of the King of mountains (Himalayas). O Mother, You are the destroyer of misfortune. You are the most effulgent one and the embodiment of Shiva and Shakthi. You are the destroyer of demons (all evils). Victory to Thee.
 
+## Video
+
+- [▶ 620 - Giriraja Tanaya Jaya Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IaIKCsCsQm8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

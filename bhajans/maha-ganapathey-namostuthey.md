@@ -42,6 +42,10 @@ Salutations to the great Lord of Ganaas, Ganesha, the elephant headed son of Par
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/maha-ganapathey-namostuthey.mp3)
 
+## Video
+
+- [▶ 187 - Mahaganapathe Namostute Matangamukha Namostute | Radio Sai Bhajans](https://www.youtube.com/watch?v=sloJBbAi3tM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

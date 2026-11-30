@@ -42,6 +42,10 @@ Glory to the Lord Sai who has charming looks and is the Lord of Parthi. He has t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-shyama-sundara-hey-sai.mp3)
 
+## Video
+
+- [▶ 2665 - Hey Shyama Sundara Hey Sai Sundara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rg1AGI1Usmw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

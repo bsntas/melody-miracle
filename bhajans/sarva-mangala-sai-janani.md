@@ -45,6 +45,10 @@ Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sarva-mangala-sai-janani.mp3)
 
+## Video
+
+- [▶ 618 - Sarva Mangala Sai Janani | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hGAK4JQSKJE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

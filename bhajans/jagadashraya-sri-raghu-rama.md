@@ -49,6 +49,10 @@ Glory to Lord Rama of Raghu dynasty, the sustainer of the entire Universe, whose
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadashraya-sri-raghu-rama_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_242_JAGADASHRAYA_SHRI_RAGHURAMA.mp3)
 
+## Video
+
+- [▶ 252 - Jagadashraya Shri Raghurama | Radio Sai Bhajans](https://www.youtube.com/watch?v=g_Rn9yHcxu0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

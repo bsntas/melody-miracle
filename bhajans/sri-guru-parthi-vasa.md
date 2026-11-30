@@ -44,6 +44,10 @@ Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-guru-parthi-vasa.mp3)
 
+## Video
+
+- [▶ 31 - Sri Guru Parthivasa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SmYb0Gft6Tk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

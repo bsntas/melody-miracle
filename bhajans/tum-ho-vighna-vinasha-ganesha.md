@@ -42,6 +42,10 @@ Protect me Oh Lord Ganesha, the destroyer of all obstacles, the son of Parvathi,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tum-ho-vighna-vinasha-ganesha.mp3)
 
+## Video
+
+- [▶ 89 - Tum Ho Vighna Vinasha Ganesha | Radio Sai Bhajans](https://www.youtube.com/watch?v=FUwEgxkcefs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

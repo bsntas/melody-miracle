@@ -42,6 +42,10 @@ Sing in praise of the Atma Lingam, the auspicious and astonishing divine form of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-lingam-bhajorey.mp3)
 
+## Video
+
+- [▶ 1160 - Atma Lingam Bhajore | Shiva Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xPLAQms5mxg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

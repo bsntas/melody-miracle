@@ -45,6 +45,10 @@ Glory to the Lord Sai of Shirdi and Parthi. Glory to Lord Vishnu, the benevolen
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-deva-guru-govinda.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-deva-guru-govinda_1.mp3)
 
+## Video
+
+- [▶ 135 - Guru Deva Guru Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=T2IsBh5N7ko)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,10 @@ Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghupathey-raghava-raja-rama.mp3)
 
+## Video
+
+- [▶ 806 - Raghupathe Raghava Raja Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mOAUFmV26N4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

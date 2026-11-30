@@ -41,6 +41,10 @@ I salute Brahma, the God of Creation, prostrate to Lord Vishnu, the God of suste
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namami-brahma-namami-vishnu-namami.mp3)
 
+## Video
+
+- [▶ 172 - Namami Brahma Namami Vishnu Namami Maheshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=i7A_aqSzYeg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

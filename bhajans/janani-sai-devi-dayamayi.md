@@ -44,6 +44,10 @@ Oh Mother Sathya Sai You are the One of compassion and personification of Love. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/janani-sai-devi-dayamayi.mp3)
 
+## Video
+
+- [▶ 212 - Janani Sai Devi Dayamayi | Radio Sai Bhajans](https://www.youtube.com/watch?v=K8PVLkOhue8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,12 @@ Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He i
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Hey_Shiva_Shankara_Namami_Shankara_Karaoke_Ladies_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Hey_Shiva_Shankara_Namami_Shankara_Karaoke_Ladies_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 2051 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho| Baba Sings|Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XaORG4f1c7U)
+- [▶ 1560 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho | Baba Sings #srisathyasai](https://www.youtube.com/watch?v=auq6OtAREnc)
+- [▶ 908 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MSI-gRrn0CQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

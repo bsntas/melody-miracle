@@ -50,6 +50,10 @@ Sing the name of Rama, who is the star of the Raghu clan, who is beloved son of 
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ramam_Bhajo_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ramam_Bhajo_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 29 - Ramam Bhajo Raghu Ramam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-bmBv86odWA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

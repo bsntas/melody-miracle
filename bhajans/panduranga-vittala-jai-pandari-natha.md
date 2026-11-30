@@ -43,6 +43,10 @@ Victory to the Lord of Pandari, Lord Vittala, who waited patiently for His devot
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/panduranga-vittala-jai-pandari-natha.mp3)
 
+## Video
+
+- [▶ 525 - Panduranga Vitthala Jai Pandharinatha Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BINfnSuzjP4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

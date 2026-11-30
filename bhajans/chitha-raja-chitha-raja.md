@@ -45,6 +45,10 @@ O Sai, Lord of Parthi, You are the king of my mind (Chitha - the spiritual Hea
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chitha-raja-chitha-raja.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chitha-raja-chitha-raja_1.mp3)
 
+## Video
+
+- [▶ 1540 - Chitta Raja Chitta Raja | Heart Touching Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obF8BXv0ndA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

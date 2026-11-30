@@ -47,6 +47,10 @@ O Lord Sai, Eshwara is your name, so is the name Allah (the names Eshwar and A
 - **Karaoke** (Reference Track 2 Pancham / D): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Ishwar%20Allah%20Tere%20Naam%20Sai%20Tere%20Naam.mp3)
 - **Karaoke** (Ladies Pitch 2 Pancham / D (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Eshwar%20Allah%20Tere%20Naam%20-%20Karaoke%20-%202P%20Dmin.mp3)
 
+## Video
+
+- [▶ 240 - Eshwar Allah Tere Nam Sai Tere Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=548o25QadaA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

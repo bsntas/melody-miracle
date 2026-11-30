@@ -48,6 +48,10 @@ Salutations at Your divine lotus feet Oh Lord Sai, You are the upholder of the "
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sanathana-sarathey-sayeesha.mp3)
 
+## Video
+
+- [▶ 2679 - Sanathana Sarathe Sayeesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f8KPbDX2K9k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

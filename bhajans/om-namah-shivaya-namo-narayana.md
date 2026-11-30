@@ -36,6 +36,10 @@ Chant the sacred mantra, Om Nama Shivaya; Chant the sacred name Narayana and bow
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-namah-shivaya-namo-narayana.mp3)
 
+## Video
+
+- [▶ 148 - Om Namah Shivaya Namo Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Gpq8ZMVwhH8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

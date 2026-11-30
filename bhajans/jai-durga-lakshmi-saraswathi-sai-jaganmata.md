@@ -47,6 +47,11 @@ Glory to Goddesses Durga, Lakshmi, Saraswathi and Mother Sai, the Divine Mother
 - **Karaoke** (Ladies Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Durga_Lakshmi_Saraswati_Ladies_Karaoke_D_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Durga_Lakshmi_Saraswati_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 619 - Jai Durga Lakshmi Saraswathi Sai Jaganmata | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N-Vt-8UWMgA)
+- [▶ Jai Durga Lakshmi Saraswathi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #6](https://www.youtube.com/watch?v=OSwLEAXdY8o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Worship Lord Sai Bhagawan, who has incarnated in the Kali Age to uplift humanity
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-bhajo-ram-sathya-sai.mp3)
 
+## Video
+
+- [▶ 598 - Bhajo Bhajo Ram Sathya Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UiX56GdWKRE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Victory to Lord Giridhari (Krishna, who lifted the Govardhana mountain), the o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhari-jaya-giridhari.mp3)
 
+## Video
+
+- [▶ 783 - Giridhari Jaya Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CmSX2R7NOME)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

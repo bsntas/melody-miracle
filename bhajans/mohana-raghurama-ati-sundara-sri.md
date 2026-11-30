@@ -47,6 +47,10 @@ Chant the name of the enchanting Lord Rama of Raghu dynasty, the ever beautifu
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mohana-raghurama-ati-sundara-sri.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_437_MOHAN_RAGHURAMA.mp3)
 
+## Video
+
+- [▶ 1433 - Mohana Raghurama | Must Listen Soothing Bhajan | Sri Sathya Sai Bhajans #bhajans](https://www.youtube.com/watch?v=Q6hVg3ie8v8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

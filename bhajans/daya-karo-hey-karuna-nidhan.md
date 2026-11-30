@@ -42,6 +42,10 @@ Tum Ho Daata Daya Karo [ Tum Ho... ]
 
 Oh Lord Sai, the treasure house of Grace and compassion, kindly bless us with Your mercy. You are the ever-giver, please bestow on us Your mercy. Oh Lord Sai, You are the indweller of hearts. Oh resident of Parthi, bestow on us Your grace and mercy.
 
+## Video
+
+- [▶ 335 - Daya Karo Hey Karuna Nidhan Sai Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=QwRhmCOYakw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

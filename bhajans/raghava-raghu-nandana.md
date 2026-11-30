@@ -42,6 +42,10 @@ Sing the glory of Raghava, the scion of Raghu dynasty, Lord Rama. He is also the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghava-raghu-nandana.mp3)
 
+## Video
+
+- [▶ 2778 - Raghava Raghunandana Unplugged | Ladies Day Special | Must Hear Rama Bhajan](https://www.youtube.com/watch?v=ngZ9wlWvNnU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Bhagawan ( Sai Ram ) Tumhara Naam
 
 O Lord Sai, You are verily Lord Rama and Krishna. We do not have any one other than You to protect us, to save us from all adversities and to give us unconditional love. O Lord Sai, You are the in-dweller of our hearts.
 
+## Video
+
+- [▶ 281 - Sai Ram Ghana Shyam Bhagawan Tumhara Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=UNiTLHWvXxA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

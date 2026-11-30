@@ -41,6 +41,10 @@ Glory to Lord Vittala who is all compassionate and merciful. Salutations to Lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ranga-harey-vittala-sai.mp3)
 
+## Video
+
+- [▶ 749 - Sri Ranga Hare Vitthala Sai Ranga Hare Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bCTovnksqi0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

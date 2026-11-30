@@ -42,6 +42,10 @@ Sing the praises of beautiful Lord Sai, who is none other than Lord Krishna als
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-shyama-murari-sai.mp3)
 
+## Video
+
+- [▶ 546 - Sundara Shyama Murari Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=beD0wBdWW18)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,10 @@ Let us offer our salutations to our sacred preceptor Sathya Sai who is none othe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-namo-shiva-shakthi.mp3)
 
+## Video
+
+- [▶ 121 - Hari Om Namo Shiva Shakti Namo | Radio Sai Bhajans](https://www.youtube.com/watch?v=SlDikEhSp68)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

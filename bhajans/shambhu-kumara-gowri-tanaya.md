@@ -42,6 +42,10 @@ Salutations to Lord Ganesha, the son of Lord Shiva (Shambhu) and Mother Parvath
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambhu-kumara-gowri-tanaya.mp3)
 
+## Video
+
+- [▶ 676 - Shambhukumara Gowri Tanaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gyXIjgLzbaA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

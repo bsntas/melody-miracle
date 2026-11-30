@@ -47,6 +47,10 @@ Salutations to Lord Sai (who is also the Lord Srinivasa of Tirupati), the one wi
 - **Karaoke** (Reference Track 6.5 Pancham / B Flat): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Sankata%20Harana%20Sri%20Sai%20Ramana.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Sankata%20Harana%20Sri%20Sai%20Ramana%206.5P%20A%23Maj.mp3)
 
+## Video
+
+- [▶ 176 - Sankata Harana Sri Sai Ramana | Radio Sai Bhajans](https://www.youtube.com/watch?v=CeyI4TPFTdM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

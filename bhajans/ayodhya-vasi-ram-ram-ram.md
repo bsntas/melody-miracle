@@ -42,6 +42,10 @@ Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the conso
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ayodhya-vasi-ram-ram-ram.mp3)
 
+## Video
+
+- [▶ 532 - Ayodhyavasi Ram Ram Ram Dasharatha Nandana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jsAidBSQzhY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

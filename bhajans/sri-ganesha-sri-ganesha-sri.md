@@ -50,6 +50,10 @@ Victory to Thee, O Lord Ganesha. We pray to You to protect us.
 - **Karaoke** (Ladies Pitch 3 Pancham / E (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shree_Ganesha_Shree_Ganesha_Shree_Ganesha_Pahimam_Ladies_Karaoke_E_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 2.5 Pancham / E Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shree_Ganesha_Shree_Ganesha_Shree_Ganesha_Pahimam_Ladies_Karaoke_D_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 543 - Sri Ganesha Sri Ganesha Sri Ganesha Pahimam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Ncbe_cjs8g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

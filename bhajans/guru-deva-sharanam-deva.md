@@ -51,6 +51,10 @@ We surrender to our Guru and God, Lord Sai. Protect us O Lord, Your form is beau
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gurudeva_Sharanam_Deva_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gurudeva_Sharanam_Deva_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 24 - Guru Deva Sharanam Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kpRwd5rCV40)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

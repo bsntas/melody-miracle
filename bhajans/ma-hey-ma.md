@@ -40,6 +40,11 @@ Ambe Bhavani Gowri Mata [ Sai Mata ... ]
 
 Sing the glory of Mother Sai, Mother of the Universe. She is the embodiment of Mother Saraswathi who plays on the Veena (a stringed instrument), Mother Lakshmi who sustains the world and Mother Parvathi, the Universal Mother.
 
+## Video
+
+- [▶ Maa Hey Maa | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #7](https://www.youtube.com/watch?v=-PlWCC12dk0)
+- [▶ 237 - Maa Hey Maa | Sri Sathya Sai Bhajans | Varalakshmi Special](https://www.youtube.com/watch?v=vDcCdNG0ul8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

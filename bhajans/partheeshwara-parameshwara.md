@@ -43,6 +43,10 @@ Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sin
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/partheeshwara-parameshwara.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/partheeshwara-parameshwara_1.mp3)
 
+## Video
+
+- [▶ 66 - Parthishwara Parameshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8t9EMjOmn_E)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

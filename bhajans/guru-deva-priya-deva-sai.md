@@ -49,6 +49,10 @@ Lord Sai is the merciful and enchanting Guru who is verily Lord Shiva, adorned 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-deva-priya-deva-sai.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-deva-priya-deva-sai_1.mp3)
 
+## Video
+
+- [▶ 154 - Guru Deva Priya Deva Sai Deva Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=0rEU9eH7ERI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

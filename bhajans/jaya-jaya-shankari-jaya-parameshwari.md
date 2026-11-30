@@ -46,6 +46,10 @@ Victory to Mother Shankari (Parvathi), Goddess of the Universe, who is besmeared
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-shankari-jaya-parameshwari.mp3)
 
+## Video
+
+- [▶ 520 - Jaya Jaya Shankari Jaya Parameshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DUvNZeef6qM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

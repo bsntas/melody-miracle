@@ -42,6 +42,10 @@ Victory to Lord Rama, the Lord of Sita and Shyam, the beloved of Radha. Chant th
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-sri-ram-jai-ram_1.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-sri-ram-jai-ram_2.mp3)
 
+## Video
+
+- [▶ 808 - Om Sri Ram Jai Ram Jai Jai Ram | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ahvdw5PE1KU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

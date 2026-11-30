@@ -37,6 +37,10 @@ Chant the various names of Lord Krishna - Govinda and Gopala, the one who is the
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_417_RADHE_RADHE_GOVIND_GOPAL_RADHE.mp3)
 
+## Video
+
+- [▶ 304 - Radhe Radhe Govinda Gopala Radhe | Radio Sai Bhajans](https://www.youtube.com/watch?v=N00bwe_8NAU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

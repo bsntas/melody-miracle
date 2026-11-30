@@ -43,6 +43,10 @@ Worship the lotus-eyed Lord Rama, who is the auspicious symbol of the Raghu dyna
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-jaya-raghukula-tilaka.mp3)
 
+## Video
+
+- [▶ 708 - Rama Rama Jaya Raghukula Tilaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXigV6C_-gs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

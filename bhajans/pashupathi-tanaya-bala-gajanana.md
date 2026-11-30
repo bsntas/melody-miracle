@@ -47,6 +47,10 @@ Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pashupathi-tanaya-bala-gajanana.mp3)
 
+## Video
+
+- [▶ 02 - Pashupati Tanaya Bala Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YyDptN7bgA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

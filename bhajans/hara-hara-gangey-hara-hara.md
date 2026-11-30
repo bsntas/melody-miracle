@@ -45,6 +45,10 @@ Let us chant the glorious name of Shiva who adorns the Ganges in His matted hair
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-hara-gangey-hara-hara.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_201_HARA_HARA_GANGEY.mp3)
 
+## Video
+
+- [▶ 299 - Hara Hara Gange | Radio Sai Bhajans](https://www.youtube.com/watch?v=trrCOc6U7Bg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

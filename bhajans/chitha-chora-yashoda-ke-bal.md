@@ -46,6 +46,10 @@ O Lord Gopala (Krishna), the beloved Prince of Mother Yashoda, You are the capti
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chitha-chora-yashoda-ke-bal_3.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_504_CHITTA_CHORA_YASHODA_KE_BAL.mp3)
 
+## Video
+
+- [▶ 535 - Chitta Chora Yashoda Ke Bal | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AAgpX9W95xg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Worship the elephant-faced Lord Ganesh, son of Lord Shiva. He confers auspicious
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-gananayaka-gajavadana.mp3)
 
+## Video
+
+- [▶ 536 - Bhajo Gananayaka Gajavadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UO6pCJWIQB4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

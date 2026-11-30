@@ -45,6 +45,10 @@ Chant the names of the Lord Krishna, Rama, Gopala, Govinda, Madhava and Mukunda�
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-harey-ram-sai.mp3)
 
+## Video
+
+- [▶ 193 - Hare Krishna Hare Ram Sairam Sairam | Radio Sai Bhajans](https://www.youtube.com/watch?v=3tSAVjqUtkE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

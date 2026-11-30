@@ -40,6 +40,10 @@ Glory be to Mother Santoshi, who removes misfortune of Her devotees and promotes
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-santoshi-ma-jai-jai.mp3)
 
+## Video
+
+- [▶ 310 - Jai Santoshi Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qiV0ihp0WZ8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

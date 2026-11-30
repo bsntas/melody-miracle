@@ -42,6 +42,10 @@ Oh Rama the son of Kausalya, you are verily the ocean of compassion. Oh Sai Rama
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/karuna-samudra-sri-rama.mp3)
 
+## Video
+
+- [▶ 1654 - Karuna Samudra Sri Rama | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AesYaRP9MfU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

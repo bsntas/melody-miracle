@@ -43,6 +43,10 @@ Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower o
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_415_MATA_BHAVANI_JAGADAMBE.mp3)
 
+## Video
+
+- [▶ 1128 - Mata Bhavani Jagadambe Maa | Sri Sathya Sai Bhajans | #mustlisten](https://www.youtube.com/watch?v=CfhPK8KX_5g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

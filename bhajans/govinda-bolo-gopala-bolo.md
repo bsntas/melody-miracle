@@ -54,6 +54,11 @@ Sing the glorious names of Govinda, Gopala, Rama, Hari, Allah, Sai, Yesu, Nanak,
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-bolo-gopala-bolo_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_006_Govinda_Bolo_Gopala_Bolo.mp3)
 
+## Video
+
+- [▶ 417 - Govinda Bolo Gopala Bolo Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=ik5jhsJnI1k)
+- [▶ 05 - Govinda Bolo Gopala Bolo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SqdJ8-J7JnY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,10 @@ Chant the many names of the supremely merciful, sweet and beautiful Lord Krishna
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-dayala-hari-parama-dayala.mp3)
 
+## Video
+
+- [▶ 522 - Deena Dayala Hari Parama Dayala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SULHouMY77A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

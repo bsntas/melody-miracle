@@ -50,6 +50,10 @@ Chant the name of Lord Rama, who has incarnated in this Kali Age as Lord Sai R
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-sai-rama-sai-rama.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-sai-rama-sai-rama_1.mp3)
 
+## Video
+
+- [▶ 175 - Rama Sai Rama Sai Rama Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=v1pYjqT0h4I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

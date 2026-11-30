@@ -45,6 +45,10 @@ Our first prayers to the Lord of the ganaas, the elephant-faced Lord Ganesh who�
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathama-vandana-gananatha.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_370_PRATHAM_VANDANA_GANANATHA.mp3)
 
+## Video
+
+- [▶ 27 - Prathama Vandana Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eYUwuJxqMBk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,10 @@ Nachey Shankara Shiva Hara Hey [ Shiva Hara Hey ... ]
 
 Glory to Thee O Lord Shiva, dance to the rhythm of the Mrudanga and the "Ghan Ghan" sound of the bell.
 
+## Video
+
+- [▶ 2204 - Shiva Shiva Shiva Shivayanaraada | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbJG2ZklI1U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

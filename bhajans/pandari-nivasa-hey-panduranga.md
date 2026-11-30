@@ -42,6 +42,10 @@ Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Part
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pandari-nivasa-hey-panduranga.mp3)
 
+## Video
+
+- [▶ 356 - Pandhari Nivasa Hey Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=KUHWSSkjMsU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

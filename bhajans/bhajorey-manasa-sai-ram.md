@@ -44,6 +44,10 @@ O mind, worship and chant the name of Sai, the Lord of Parthi and Shirdi. Eshw
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajorey-manasa-sai-ram.mp3)
 
+## Video
+
+- [▶ 2711 - Bhajare Manasa Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-riOkjr2sAU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

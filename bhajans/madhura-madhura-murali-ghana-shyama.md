@@ -45,6 +45,10 @@ Glory to the dark-complexioned Krishna, Lord of Mathura, the one who resides in
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhura-madhura-murali-ghana-shyama.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhura-madhura-murali-ghana-shyama_1.mp3)
 
+## Video
+
+- [▶ 1449 - Madhura Madhura Murali Ghana Shyama | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5Z7U5a7HV0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

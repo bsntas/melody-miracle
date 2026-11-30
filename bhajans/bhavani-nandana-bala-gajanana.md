@@ -40,6 +40,10 @@ O young Lord Ganesh, the elephant-headed son of Mother Bhavani (Parvathi), 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhavani-nandana-bala-gajanana.mp3)
 
+## Video
+
+- [▶ 152 - Bhavani Nandana Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=wIqpO56m6Tw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

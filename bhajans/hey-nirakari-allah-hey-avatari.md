@@ -43,6 +43,10 @@ Oh Lord Sai, be with us through many lives. You are the Formless Allah, Guru Nan
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-nirakari-allah-hey-avatari.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_258_HEY_NIRAKARI_ALLAH.mp3)
 
+## Video
+
+- [▶ 210 - Hey Nirakari Allah | Radio Sai Bhajans](https://www.youtube.com/watch?v=C-BUIDX2b4U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

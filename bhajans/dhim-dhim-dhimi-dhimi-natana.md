@@ -52,6 +52,10 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 - **Karaoke** (Ladies Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_F_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_E_Pancham.mp3)
 
+## Video
+
+- [▶ 14 - Dhim Dhim Dhimi Dhimi Natana Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6ppe5DDVXI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,11 @@ Victory to Mother Sai who is the Goddess of the Universe. She is the Supreme One
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ma-jaya-ma-jagadeeshwari.mp3)
 
+## Video
+
+- [▶ 2077 - Jaya Maa Jaya Maa Jagadeeshwari Sai Maa | Ladies Day Special Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sCkMv4Dnrco)
+- [▶ 352 - Jaya Ma Jaya Ma Jagadeeshwari Sai Ma Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=dTVLs9KRd44)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,11 @@ Glory to Lord Sai, the Lord of all worlds, the epitome of compassion, the destr
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mahadeva-maheshwara-sai-narayana.mp3)
 
+## Video
+
+- [▶ 1351 - Mahadeva Maheshwara Sai Narayana Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fIPfbj7-pLU)
+- [▶ 119 - Mahadeva Maheshwara Sai Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dgcp9QrC9Xk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

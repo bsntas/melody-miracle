@@ -44,6 +44,10 @@ O Lord Krishna, You are the Lord of Meera, You are the beloved of Radha and th
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_459_MEERA_NATHA_HARE_GIRIDHARI.mp3)
 
+## Video
+
+- [▶ 2315 - Meera Nath Hare Giridhari | Soothing Must Hear Krishna Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rJrKThXoRSA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

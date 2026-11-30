@@ -49,6 +49,10 @@ O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/akhila-jagat-ke-daata-sai.mp3)
 
+## Video
+
+- [▶ 1633 - Akhila Jagat Ke Data Sai | Soothing Sai Bhajan](https://www.youtube.com/watch?v=Ntwqx--WtVg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

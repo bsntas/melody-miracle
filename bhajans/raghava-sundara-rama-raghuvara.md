@@ -44,6 +44,10 @@ The beautiful Lord Rama is Supreme among the Raghu dynasty. He is worshipped by 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghava-sundara-rama-raghuvara.mp3)
 
+## Video
+
+- [▶ 1857 - Raghava Sundara Rama Raghuvara | Powerful Rama Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5_wK53w5bA4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

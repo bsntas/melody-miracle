@@ -42,6 +42,10 @@ Salutations to you Oh beautiful Lord Sai Krishna. you were worshipped by Gopikas
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mukunda-madhava-murali-manohara-govardhana.mp3)
 
+## Video
+
+- [▶ 1196 - Mukunda Madhava Murali Manohara Govardhana Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aj4QL0YHB0k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

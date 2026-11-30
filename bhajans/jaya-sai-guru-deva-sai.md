@@ -51,6 +51,10 @@ There is no salvation without Your Service, O Preceptor Sai. Grace me with You
 - **Karaoke** (Ladies Pitch 4.5 Pancham / F# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jaya_Sai_Gurudeva_Ladies_Karaoke_F_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 4 Pancham / F (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jaya_Sai_Gurudeva_Ladies_Karaoke_F_Pancham.mp3)
 
+## Video
+
+- [▶ 393 - Jaya Sai Guru Deva Sai Guru Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=bk0LKMmBGrc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

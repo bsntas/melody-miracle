@@ -50,6 +50,10 @@ Chant the name of the merciful and omniscient Lord Sai Narayana, who rejoices wh
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Narayana_Narayana_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Narayana_Narayana_Ladies_Karaoke_B_Pancham.mp3)
 
+## Video
+
+- [▶ 215 - Sai Narayana Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1NW5V6gCqE0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

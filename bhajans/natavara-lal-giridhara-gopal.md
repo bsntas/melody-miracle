@@ -43,6 +43,10 @@ Sing the glory of the mischievous child Lord Krishna, the protector of Gokula, t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/natavara-lal-giridhara-gopal.mp3)
 
+## Video
+
+- [▶ 114 - Natawara Lal Giridhara Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=aDkzXbPbKLw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

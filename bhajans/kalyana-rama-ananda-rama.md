@@ -42,6 +42,11 @@ Salutations to Lord Rama, who confers bliss and causes the welfare of the world.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalyana-rama-ananda-rama.mp3)
 
+## Video
+
+- [▶ 2109 - Kalyana Rama Ananda Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sjjsN658yHo)
+- [▶ 1954 - Kalyana Rama Ananda Rama | Ladies Day Special Offering | Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VutteeD7cis)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

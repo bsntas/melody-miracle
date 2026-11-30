@@ -39,6 +39,10 @@ Parthi Pureeshwara Palaya Maam
 
 O Lord Sai, son of Mother Eshwaramba, You are verily Lord Ganesha, the elephant-faced one, the son of Mother Eshwari (Parvathi). O Lord, the embodiment of primordial sound 'Om', please protect us. You are adored as Lord Maheshwara (Shiva), the consort of Mother Uma. O Lord of Parthi, please protect and sustain us.
 
+## Video
+
+- [▶ 1934 - Eshwari Nandana Parthi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cOCKGOSiw50)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

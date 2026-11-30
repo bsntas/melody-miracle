@@ -53,6 +53,10 @@ Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, 
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Guru_Baba_Guru_Baba_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Guru_Baba_Guru_Baba_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 45 - Guru Baba Guru Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RruKFttNg0U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,10 @@ Glory to Lord Gajanana (Ganesha), beloved son of Mother Gowri (Parvathi). O 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajanana-hey-gajanana.mp3)
 
+## Video
+
+- [▶ 50 - Gajanana Hey Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=34CLnb-xwGk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

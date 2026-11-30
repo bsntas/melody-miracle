@@ -47,6 +47,11 @@ Obeisance to Lord Shiva, who is decorated with the crescent-moon on His head, wh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chandrashekaraya-namah-om.mp3)
 
+## Video
+
+- [▶ 1862 - Chandrashekharaya Namah Om | Global Sai Devotees - Argentina | Soothing Shiva Bhajan](https://www.youtube.com/watch?v=7hlskb3fFUs)
+- [▶ 285 - Chandrashekharaya Namah Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=UME9cwny550)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

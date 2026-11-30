@@ -45,6 +45,10 @@ Glory to the lotus-eyed Lord Narayana adorning the scented vermillion who is t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kasturi-tilakam-narayanam.mp3)
 
+## Video
+
+- [▶ 211 - Kasturi Tilakam Narayanam Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=yHCDe0XXL4s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

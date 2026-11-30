@@ -44,6 +44,11 @@ Always immerse (wash sins away) yourself in the name of Lord Govinda. Always cha
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govindethi-sada-snanam.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_449_GOVINDETI_SADA.mp3)
 
+## Video
+
+- [▶ 1652 - Govindethi Sada Snanam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RCknsZVn4GY)
+- [▶ 230 - Govindethi Sada Snanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=le0ZbmqsalU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

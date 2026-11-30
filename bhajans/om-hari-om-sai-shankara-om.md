@@ -43,6 +43,10 @@ Glory to Lord Sai of Shirdi and Parthi, the very embodiment of Om. O Sai, You a
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_391_AUM_HARI_AUM.mp3)
 
+## Video
+
+- [▶ 12 - Om Hari Om Sai Shankara Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lHENsEJ9-84)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

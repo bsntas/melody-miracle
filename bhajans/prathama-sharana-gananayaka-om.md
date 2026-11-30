@@ -43,6 +43,10 @@ Let us pay our foremost obeisance and surrender to the Lord of the divine force
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathama-sharana-gananayaka-om.mp3)
 
+## Video
+
+- [▶ 55 - Prathama Sharana Gananayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=m8ydY_Vwpk8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

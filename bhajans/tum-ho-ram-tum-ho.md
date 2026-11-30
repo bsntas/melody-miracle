@@ -42,6 +42,10 @@ O Lord Sai, You are the very life of Your devotees, all forms blended in one, t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tum-ho-ram-tum-ho.mp3)
 
+## Video
+
+- [▶ 314 - Tum Ho Ram Tum Ho Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=gELaTOlqP9k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,11 @@ The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sheetala-charanam-komala-charanam.mp3)
 
+## Video
+
+- [▶ 2655 - Sheetala Charanam Komala Charanam | Unplugged | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=80QIW09YPM0)
+- [▶ 275 - Sheetala Charanam Komala Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=sSQ4HlI1Mww)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

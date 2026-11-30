@@ -47,6 +47,10 @@ O Lord Rama! You are indweller of hearts and You are the embodiment of bliss. Ch
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-rama-ananda-ramana.mp3)
 
+## Video
+
+- [▶ 2467 - Atma Rama Ananda Ramana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3MrwG3Xb4I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

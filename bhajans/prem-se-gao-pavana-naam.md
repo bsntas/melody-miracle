@@ -42,6 +42,10 @@ With love and devotion, sing the purifying and uplifting name of Lord Rama of th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prem-se-gao-pavana-naam.mp3)
 
+## Video
+
+- [▶ 213 - Prem Se Gao Pavana Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=TfsJx-OO8Lk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

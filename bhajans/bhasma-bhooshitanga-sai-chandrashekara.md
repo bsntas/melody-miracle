@@ -56,6 +56,10 @@ Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the mo
 - **Karaoke** (Ladies Pitch 5 Pancham / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_G_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 4.5 Pancham / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_F_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 1223 - Bhasma Bhushitanga Sai Chandrashekhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=571m1YaMmwE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

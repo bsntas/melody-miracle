@@ -43,6 +43,10 @@ Lord Krishna is described as the one having a dark blue complexion like that of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ghana-ghana-neela-vadana-ati.mp3)
 
+## Video
+
+- [▶ 73 - Ghana Ghana Neela Vadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6K4swJ1_tG8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

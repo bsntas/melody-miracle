@@ -37,6 +37,10 @@ Madhava Hari Madhava Hari Madhava Giridhari
 
 Chant the various names of Lord Krishna, the dark-hued one who is beautiful and enchanting with a peacock feather in His crown. He is the one who lifted the Govardhana mountain to protect His devotees.
 
+## Video
+
+- [▶ 617 - Shyama Sundara Madana Mohana | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Naq29wU13Wg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

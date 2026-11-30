@@ -47,6 +47,11 @@ You are embodiment of Divine Love, O Sai, Mother of the Universe. Humble saluta
 - **Karaoke** (Reference Track 1 Pancham / C): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Prema%20Swaroopini%20Janani%20Maa.mp3)
 - **Karaoke** (Gents Pitch 1 Pancham / C (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Prema%20Swaroopini%20Janani%20Maa%201P%20Cmaj.mp3)
 
+## Video
+
+- [▶ 2807 - Premaswaroopini Janani Ma - Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GLK5owLcHtM)
+- [▶ 1556 - Premaswaroopini Janani Maa | Must Hear Soothing Bhajan #soothing](https://www.youtube.com/watch?v=EJCpgTxeHYA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

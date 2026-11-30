@@ -43,6 +43,10 @@ Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-naam-bhajo.mp3)
 
+## Video
+
+- [▶ 223 - Shankara Nam Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=PS5uJfvvz28)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

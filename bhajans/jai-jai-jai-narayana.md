@@ -46,6 +46,10 @@ Lord Narayana has incarnated as Krishna and is known by various names such as Go
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_448_JAI_JAI_JAI_NARAYANA.mp3)
 
+## Video
+
+- [▶ 200 - Jai Jai Jai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ia-w4ieFMoU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

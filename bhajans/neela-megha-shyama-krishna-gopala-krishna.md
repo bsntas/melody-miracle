@@ -45,6 +45,10 @@ Chant the name of the dark-hued Lord Krishna, protector of cows and the beloved 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/neela-megha-shyama-krishna-gopala-krishna.mp3)
 
+## Video
+
+- [▶ 2379 - Neela Megha Shyama Krishna Gopala Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYXmfOeNNYo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

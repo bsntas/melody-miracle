@@ -46,6 +46,10 @@ Grant me protection, oh Goddess Durga, who rides the lion. Oh Sai Narayani, the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dehi-sharanam-simha-vahini.mp3)
 
+## Video
+
+- [▶ 236 - Dehi Sharanam Simhavahini | Radio Sai Bhajans](https://www.youtube.com/watch?v=dXzkAHdk97I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

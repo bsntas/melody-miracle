@@ -43,6 +43,10 @@ Let us worship the Lotus Feet of Lord Sai, meditate upon the nectar of His Name,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namami-sai-pada-pankajam.mp3)
 
+## Video
+
+- [▶ 228 - Namami Sai Padapankajam | Radio Sai Bhajans](https://www.youtube.com/watch?v=89TpiETnR14)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

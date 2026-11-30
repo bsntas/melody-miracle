@@ -43,6 +43,10 @@ Bow to the omnipresent light, the light of God within. Bow to the never-ending l
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-jyothi-namo.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_472_ATMA_JYOTI_NAMO.mp3)
 
+## Video
+
+- [▶ 717 - Atma Jyothi Namo Paramatma Jyothi Namo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n7Vx5IVoWc8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

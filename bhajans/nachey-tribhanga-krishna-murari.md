@@ -43,6 +43,10 @@ Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let t
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_431_NACHE_TRIBHANG_KRISHNA.mp3)
 
+## Video
+
+- [▶ 51 - Nache Tribhanga Krishna Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sXYLyt7ga6s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

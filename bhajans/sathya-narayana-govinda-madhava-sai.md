@@ -41,6 +41,10 @@ Salutations to Lord Sathya Narayana, also known as Govinda, Madhava, Narayana, K
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-narayana-govinda-madhava-sai.mp3)
 
+## Video
+
+- [▶ 235 - Sathya Narayana Govinda Madhava | Radio Sai Bhajans](https://www.youtube.com/watch?v=3mda96osbhs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ The son of Nanda, Oh Vishnu! You are the protector of cows. You are the blue col
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-nandana-hari-govinda-gopala.mp3)
 
+## Video
+
+- [▶ 2497 - Nanda Nandana Hari Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZu8285vAhA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

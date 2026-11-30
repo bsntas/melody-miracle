@@ -41,6 +41,10 @@ Loving You, sweet Sathya Sai, is all that I can do
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-rama-ram.mp3)
 
+## Video
+
+- [▶ 784 - Rama Rama Rama Rama Rama Nama Tarakam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D19q_GdgDlw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

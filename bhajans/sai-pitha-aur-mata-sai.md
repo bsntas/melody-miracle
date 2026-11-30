@@ -44,6 +44,10 @@ Chant the Holy name of Sai who is our father and mother and who is the protector
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-pitha-aur-mata-sai.mp3)
 
+## Video
+
+- [▶ 897 - Sai Pita Aur Mata Sai | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iykTlOy4dmk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

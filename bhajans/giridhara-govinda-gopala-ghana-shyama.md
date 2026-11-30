@@ -44,6 +44,10 @@ Chant the various names of Lord Krishna, the divine flutist and the beautiful so
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-govinda-gopala-ghana-shyama.mp3)
 
+## Video
+
+- [▶ 100 - Giridhara Govinda Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=Nuv9vhnp2Vw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

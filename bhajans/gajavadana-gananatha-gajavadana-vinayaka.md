@@ -54,6 +54,10 @@ Worship the elephant-faced Ganesha, the Lord of the demigods, the son of Lord S
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (unison)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Gajavadana%20Gananatha%20-%20Unison%20-%201P%20Cmaj.mp3)
 
+## Video
+
+- [▶ 124 - Gajavadana Gananatha Gajavadana Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=5DCUqhDAt4c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

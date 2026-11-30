@@ -44,6 +44,10 @@ Glory to Lord Krishna, born of Yadava clan, the dark complexioned one, the sla
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-krishna-yaduvara-krishna.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-krishna-yaduvara-krishna_1.mp3)
 
+## Video
+
+- [▶ 2716 - Krishna Krishna Yaduvara Krishna | Unplugged | Must Listen | Ladies Day Special](https://www.youtube.com/watch?v=YjOm8G6P3gc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

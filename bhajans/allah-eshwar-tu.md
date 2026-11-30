@@ -53,6 +53,10 @@ O Lord Sai, You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavir, Rama, K
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-eshwar-tu.mp3)
 
+## Video
+
+- [▶ 721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8QdYCJW9Bk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

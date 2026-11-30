@@ -43,6 +43,10 @@ O loving Lord Krishna, kindly present Thyself. O the beloved Prince of Nanda 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pyaarey-nanda-lal-darshan-deejo.mp3)
 
+## Video
+
+- [▶ 294 - Pyare Nandalal Darshan Deejo | Radio Sai Bhajans](https://www.youtube.com/watch?v=FPeCQo-bFSc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

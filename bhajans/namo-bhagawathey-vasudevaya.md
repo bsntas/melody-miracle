@@ -48,6 +48,10 @@ I bow down to the Lord in the form of Krishna, son of Vasudeva, I worship the Lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namo-bhagawathey-vasudevaya.mp3)
 
+## Video
+
+- [▶ 347 - Namo Bhagawathe Vasudevaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=ux_a6e-4p_U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

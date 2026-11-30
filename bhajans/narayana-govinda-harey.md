@@ -43,6 +43,10 @@ O Lord Narayana, the refuge of all beings, You are the protector of cows (meek
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-govinda-harey.mp3)
 
+## Video
+
+- [▶ 16 - Narayana Govinda Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QubiUi5LX8M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ We sing the glory of Lord Shiva (Shambho Mahadeva), the one who has consumed th
 - **Karaoke** (Reference Track 7 Pancham / B): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Shiva%20Shambho%20Shambho%20Shiva%20Shambho%20Mahadeva.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Shiva%20Shambho%20Shambo%20-%20Karaoke%20-%207P%20Bmaj.mp3)
 
+## Video
+
+- [▶ 76 - Shiva Shambho Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yx1UlZzIfso)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

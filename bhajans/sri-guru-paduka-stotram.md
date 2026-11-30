@@ -162,6 +162,11 @@ Salutations again and again unto the holy Padukas of the Guru.
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-guru-paduka-stotram.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_498_SPECIAL_EDITION_GURU_PADUKA_STOTRAM.mp3)
 
+## Video
+
+- [▶ Karaoke | SAMA - 01 | Sri Guru Paduka Stotram | Guru Purnima Special](https://www.youtube.com/watch?v=OTvrU9E-qpo)
+- [▶ SAMA - 01 | Sri Guru Paduka Stotram | Guru Purnima Special](https://www.youtube.com/watch?v=EYfLp_uOVgg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

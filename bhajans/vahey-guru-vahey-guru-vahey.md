@@ -59,6 +59,12 @@ Always chant the names of the Divine Preceptor Vahey Guru, Lords Rama, Krishna,
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vahey-guru-vahey-guru-vahey_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_502_VAHE_GURU.mp3)
 
+## Video
+
+- [▶ 2508 - Vaheguru Vaheguru Vaheguruji Bolo | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=waRVglKMPak)
+- [▶ 1927 - Vaheguru Vaheguru Vaheguru Ji Bolo|Buddha Poornima Special |Baba Sings|Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X4kh7By-XYg)
+- [▶ 262 - Vaheguru Vaheguru Vaheguruji Bolo | Radio Sai Bhajans](https://www.youtube.com/watch?v=1WhKbgW0BhU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Salutations of the Lord of dance form, Nataraja (Lord Shiva), who enacts the en
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nataraja-nataraja-narthana-sundara-nataraja.mp3)
 
+## Video
+
+- [▶ 1125 - Nataraja Nataraja Nartana Sundara Nataraja | Sri Sathya Sai Bhajans #meditative](https://www.youtube.com/watch?v=4wPbRA1aDWY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

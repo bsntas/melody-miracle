@@ -43,6 +43,10 @@ O Lord Sai Gopala, the lifter of the Govardhana mountain, the Lord of Meera, You
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-gopala-sai-giridhara-gopala.mp3)
 
+## Video
+
+- [▶ 37 - Giridhara Gopala Sai Giridhara Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Eij3pkL1z9U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

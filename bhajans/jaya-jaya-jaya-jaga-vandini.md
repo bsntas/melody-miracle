@@ -43,6 +43,10 @@ Sambhavi Shankari Moksha Pradayini
 
 Salutations to the Divine Mother who is adored by the entire Universe, the indweller and embodiment of Supreme Energy, the one whom the four Vedas describe and the consort of Lord Shiva. She confers liberation and is known by many names such as Bhavani, Srikari, Shankari and Sambhavi.
 
+## Video
+
+- [▶ 660 - Jaya Jaya Jaya Jagavandini Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gGOQ1a75vMo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

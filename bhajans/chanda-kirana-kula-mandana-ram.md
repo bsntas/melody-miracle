@@ -51,6 +51,11 @@ O beloved Prince of King Dasharatha, Lord Rama, You are the crown jewel of th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chanda-kirana-kula-mandana-ram.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chanda-kirana-kula-mandana-ram_1.mp3)
 
+## Video
+
+- [▶ 778 - Chanda Kirana Kula Mandana Ram | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AaxctMLg2KA)
+- [▶ 601 - Chanda Kirana Kula Mandana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvMDTqJwV7g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

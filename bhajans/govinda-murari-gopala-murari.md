@@ -42,6 +42,10 @@ Glory be to Lord Govinda, the protector of cows (Veda, senses), who slayed the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-murari-gopala-murari.mp3)
 
+## Video
+
+- [▶ 1976 - Govinda Murari Gopala Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eQYGRZCOGyY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

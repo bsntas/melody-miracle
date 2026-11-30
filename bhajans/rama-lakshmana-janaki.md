@@ -68,6 +68,11 @@ Jai Bolo Hanuman Ki
 साई नाम के बाण की जय बोलो हनुमान की
 राम लक्ष्मण जानकी जय बोलो हनुमान की
 जय बोलो हनुमान की
+
+## Video
+
+- [▶ 77 - Rama Lakshmana Janaki | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_x7t539F6pM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

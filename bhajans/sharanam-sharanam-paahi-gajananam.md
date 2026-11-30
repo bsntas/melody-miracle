@@ -44,6 +44,10 @@ Surrender to Lord Gajanana, who removes and destroys all obstacles in our path t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sharanam-sharanam-paahi-gajananam.mp3)
 
+## Video
+
+- [▶ 2153 - Sharanam Sharanam Pahi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FKoFhVsUxnI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

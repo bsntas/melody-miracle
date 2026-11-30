@@ -47,6 +47,10 @@ Victory to Mother Bhavani who has the lion as Her vehicle, who holds the Tride
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-janani-sai-janani.mp3)
 
+## Video
+
+- [▶ 541 - Jai Jai Janani Sai Janani Ambe Bhavani Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQnHeExGf6k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Worship by chanting the many names of the Lord Krishna - Govinda, Gopala, Murah
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-radhey-govinda-bhajo-shyama.mp3)
 
+## Video
+
+- [▶ 94 - Bhajo Radhe Govinda Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=33tERjjj6ZU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

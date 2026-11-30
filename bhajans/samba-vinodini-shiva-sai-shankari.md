@@ -45,6 +45,10 @@ Salutations to Mother Parvathi, the Goddess of the whole Universe and the conso
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/samba-vinodini-shiva-sai-shankari_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_269_SAMBA_VINODINI_SHIV_SAI.mp3)
 
+## Video
+
+- [▶ 744 - Samba Vinodini Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bGR8UAr8EpU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship M
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalavathi-kali-kapalini.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_471_KALAVATI_KALI_KAPALINI.mp3)
 
+## Video
+
+- [▶ 2603 - Kalavati Kali Kapalini | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ovnv3qDwL_M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

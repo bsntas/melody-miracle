@@ -46,6 +46,10 @@ O Lord Sathya Sai, You are the very embodiment of the Primordial sound 'Om'. You
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pranava-swaroopa-hari-om-sai.mp3)
 
+## Video
+
+- [▶ 59 - Pranava Swarupa Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o9dMjtPb8po)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

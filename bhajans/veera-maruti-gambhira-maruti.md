@@ -45,6 +45,10 @@ Maruti, the son of Wind God, is one of supreme valor, courage and is highly tale
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/veera-maruti-gambhira-maruti.mp3)
 
+## Video
+
+- [▶ 370 - Veera Maruti Gambheera Maruti | Radio Sai Bhajans](https://www.youtube.com/watch?v=iI0sOI_3R8M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

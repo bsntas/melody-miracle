@@ -45,6 +45,10 @@ O blue-complexioned Lord Krishna, beloved of Radha, You are the destroyer of t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-govinda-krishna-murari.mp3)
 
+## Video
+
+- [▶ 377 - Radhe Govinda Krishna Murari | Radio Sai Bhajans](https://www.youtube.com/watch?v=0-1C3RjxTAY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

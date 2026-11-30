@@ -48,6 +48,10 @@ O Lord Sai, You are love and bliss personified, repository of compassion and kin
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anandamaya-bhagawan.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anandamaya-bhagawan_1.mp3)
 
+## Video
+
+- [▶ 2841 - Anandamaya Bhagawan Hey Premamaya Bhagawan | Centenary Birthday Special Offering](https://www.youtube.com/watch?v=sJcLDvTkVmI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,11 @@ O mind, chant the name of Vahey Guru, Buddha, Mahavir, Jesus and the Divine 
 - **Karaoke** (Reference Track 5.5 Pancham / G#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Buddha%20Mahaveer%20Yeshu%20Sai.mp3)
 - **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Buddha%20Mahaveer%20Yesu%20Sai%20-%20Karaoke%20-%205.5P%20G%23maj.mp3)
 
+## Video
+
+- [▶ 437 - Buddha Mahaveer Yeshu Sai Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aRcQPCovpWI)
+- [▶ 360 - Buddha Mahaveer Yeshu Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=CM_Fm58qhjE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

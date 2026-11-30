@@ -42,6 +42,10 @@ Victory to Lord Rama, the Prince of King Dasharatha. Lord Rama is the Jewel of t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daasharathey-rama-jaya-jaya-rama.mp3)
 
+## Video
+
+- [▶ 349 - Dasharathe Rama Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=Y9bvdpZr5Dw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

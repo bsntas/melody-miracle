@@ -46,6 +46,10 @@ Kaliyuga Avatara Sai Narayana
 
 O Lord Sai who resides at Parthi, the very surrender to Thy Feet destroys our sins. You are verily Narayana, Allah, Jesus, Buddha, Zoharashtra and Guru Nanak. You are the omnicient Lord who incarnated in this Kali age to protect all devotees.
 
+## Video
+
+- [▶ 1885 - Parthivihara Papavidoora | Eid Ul-Fitr Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3G6vgCzh2OA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,10 @@ Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Univer
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighneshwara-vinayaka.mp3)
 
+## Video
+
+- [▶ 1132 - Vighneshwara Vinayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q6dou9cLcJ8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

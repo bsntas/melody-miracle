@@ -44,6 +44,10 @@ Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousnes
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/siddhi-vinayaka-mangala-daata.mp3)
 
+## Video
+
+- [▶ 243 - Siddhi Vinayaka Mangala Data | Radio Sai Bhajans](https://www.youtube.com/watch?v=r54w93lTPNo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

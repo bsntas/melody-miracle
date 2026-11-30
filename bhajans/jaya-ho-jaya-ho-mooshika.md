@@ -42,6 +42,10 @@ Victory to the son of Shiva and Parvathi who moves on a mouse and the one who is
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ho-jaya-ho-mooshika.mp3)
 
+## Video
+
+- [▶ 264 - Jaya Ho Jaya Ho Mooshika Vahana | Radio Sai Bhajans](https://www.youtube.com/watch?v=-2cm6G9yr5k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

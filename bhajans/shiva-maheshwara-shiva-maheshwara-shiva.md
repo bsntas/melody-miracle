@@ -54,6 +54,10 @@ Salutations to Lord Shiva, also known as Maheshwara, who resides in the holy mou
 - **Karaoke** (Ladies Pitch 2 Madhyam / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Maheshwara_Shiva_Maheshwara_Shiva_Maheshwara_Sairam_Ladies_Karaoke_D_Madhyam.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Madhyam / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shiva_Maheshwara_Shiva_Maheshwara_Shiva_Maheshwara_Sairam_Ladies_Karaoke_C_Sharp_Madhyam.mp3)
 
+## Video
+
+- [▶ 174 - Shiva Maheshwara Shiva Maheshwara Shiva Maheshwara Sairam | Radio Sai Bhajans](https://www.youtube.com/watch?v=vDhQYrttxVE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

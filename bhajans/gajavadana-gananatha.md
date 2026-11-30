@@ -43,6 +43,10 @@ O Lord Ganesha, the elephant-faced Lord, the son of Mother Parvathi, You are ex
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajavadana-gananatha.mp3)
 
+## Video
+
+- [▶ 68 - Gajavadana Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GsY87pd7ddc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

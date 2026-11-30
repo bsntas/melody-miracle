@@ -48,6 +48,10 @@ Chant the name of the handsome boy Gopala (Krishna) who is the supreme dancer a
 
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhari-lal-shyama-gopal.mp3)
 
+## Video
+
+- [▶ 713 - Giridhari Lal Shyama Gopal | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_EYOMDg1NT0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

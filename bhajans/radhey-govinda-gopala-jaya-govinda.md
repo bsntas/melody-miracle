@@ -45,6 +45,10 @@ Chant the names of Lord Gopala (Krishna), the one who tends to cows, Lord of Ra
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-govinda-gopala-jaya-govinda.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-govinda-gopala-jaya-govinda_1.mp3)
 
+## Video
+
+- [▶ 260 - Radhey Govinda Gopala Jaya Govinda Radhey Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=H6Or8JReXf4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

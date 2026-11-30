@@ -42,6 +42,10 @@ O Divine Mother of the Universe (Bhuvaneshwari, Raja Rajeshwari) and the Consor
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/amba-parameshwari-akhilandeshwari.mp3)
 
+## Video
+
+- [▶ 07 - Amba Parameshwari Akhilandeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IOIQGfVe8yI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

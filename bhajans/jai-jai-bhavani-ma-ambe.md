@@ -43,6 +43,10 @@ Victory to Divine Mother Parvathi who is hailed as Ambe and Bhavani and who is�
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-bhavani-ma-ambe.mp3)
 
+## Video
+
+- [▶ 129 - Jai Jai Bhavani Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=WQu1bVH7xYA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

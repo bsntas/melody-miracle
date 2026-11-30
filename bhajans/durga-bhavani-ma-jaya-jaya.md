@@ -43,6 +43,11 @@ Victory to Mother Sai who is verily Mother Durga (Parvathi). Victory to the Divi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/durga-bhavani-ma-jaya-jaya.mp3)
 
+## Video
+
+- [▶ Durga Bhavani Ma Jaya Jaya Sai Ma | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #8](https://www.youtube.com/watch?v=-QJvifXeuLA)
+- [▶ 366 - Durga Bhavani Ma Jaya Jaya Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=QPwrwHJcxdA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

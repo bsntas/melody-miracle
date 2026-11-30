@@ -44,6 +44,10 @@ Let us sing the glories of Lord Rama, the champion of Raghu dynasty, the one who
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghuveera-ranadheera-rama-rama-ram.mp3)
 
+## Video
+
+- [▶ 99 - Raghuveera Ranadheera Rama Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=XB4gk5U15DY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

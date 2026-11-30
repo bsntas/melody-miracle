@@ -42,6 +42,10 @@ Effulgent and beautiful Goddess Amba enchants the world and bestows auspiciousne
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raja-rajeshwari-jaganmohini-amba.mp3)
 
+## Video
+
+- [▶ 255 - Raja Rajeshwari Jaganmohini | Radio Sai Bhajans](https://www.youtube.com/watch?v=Vs4kbEEmnL0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

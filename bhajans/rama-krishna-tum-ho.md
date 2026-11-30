@@ -46,6 +46,10 @@ O Lord Sai You are everybody - Rama, Krishna, Jesus, Allah, Eshwar (Shiva) and
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-krishna-tum-ho.mp3)
 
+## Video
+
+- [▶ 168 - Rama Krishna Tum Ho Jaya Ram Jaya Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=Frh0wgyI9Qs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

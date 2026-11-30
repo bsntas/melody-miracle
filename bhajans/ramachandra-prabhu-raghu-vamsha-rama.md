@@ -46,6 +46,10 @@ Oh Lord Rama! In the Raghu Dynasty You have incarnated as Lord Ramachandra, the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ramachandra-prabhu-raghu-vamsha-rama.mp3)
 
+## Video
+
+- [▶ 259 - Ramachandra Prabhu Raghuvamsha Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=rWa_8Kj5tkM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

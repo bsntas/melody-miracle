@@ -46,6 +46,10 @@ Glory to Lord Sai who is none other than Lord Shiva who wears the crescent moon
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_399_CHANDRASHEKHARA_SAISHAWARA.mp3)
 
+## Video
+
+- [▶ 56 - Chandrashekhara Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCh_YhAIq3U)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

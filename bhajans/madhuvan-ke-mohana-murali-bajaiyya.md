@@ -49,6 +49,10 @@ O adorable Lord Krishna, You are the son of Nanda, the brother of Balaram, the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhuvan-ke-mohana-murali-bajaiyya.mp3)
 
+## Video
+
+- [▶ 2301 - Madhuvan Ke Mohana Murali Bajaiyya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=drsHVxofOU0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

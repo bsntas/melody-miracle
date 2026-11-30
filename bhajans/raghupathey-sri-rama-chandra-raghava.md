@@ -40,6 +40,10 @@ O Rama, Lord of the Raghus, who is still and shining as the moon, You are the O
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghupathey-sri-rama-chandra-raghava.mp3)
 
+## Video
+
+- [▶ 727 - Raghupathe Sri Ramachandra Raghava Dayanidhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Afa4wM1w9I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,10 @@ O Lord Sai of Shirdi and Parthi, You have incarnated from age to age, You are m
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/yug-yug-ke-avatar-tum.mp3)
 
+## Video
+
+- [▶ 679 - Yug Yug Ke Avatar Tumhi Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fzl6ObJfMBM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

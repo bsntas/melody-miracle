@@ -47,6 +47,10 @@ Meditate on the various names of the Lord such as Shyam (Krishna), Ram and Pa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/manuva-bolo-radhey-radhey-radhey.mp3)
 
+## Video
+
+- [▶ 1673 - Manuva Bolo Radhe Radhe Radhe Radhe Shyam Naam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mXplPbZr1cA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

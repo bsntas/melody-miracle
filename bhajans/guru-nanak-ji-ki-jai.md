@@ -56,6 +56,10 @@ Glory to Guru Nanak; whoever sings thus, that person becomes liberated. Accept m
 - **Karaoke** (Ladies Pitch B Pancham (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Guru_Nanak_Ji_Ki_Jai_Jai_Kar_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch A# Pancham (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Guru_Nanak_Ji_Ki_Jai_Jai_Kar_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 156 - Guru Nanak Ji Ki Jai Jai Kar | Radio Sai Bhajans](https://www.youtube.com/watch?v=0UGH3HW3Awk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

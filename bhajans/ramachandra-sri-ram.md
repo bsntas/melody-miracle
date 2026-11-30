@@ -46,6 +46,10 @@ Victory to the merciful Lord Ramachandra, the darling son of Dasharatha. Glory t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ramachandra-sri-ram.mp3)
 
+## Video
+
+- [▶ 2016 - Rama Chandra Sri Ram | Ladies Day Special Offering | Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYt_cv6IYEs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

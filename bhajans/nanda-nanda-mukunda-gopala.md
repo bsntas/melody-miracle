@@ -44,6 +44,10 @@ Glory to Lord Krishna, the son of Nanda. Glory to the cowherd boy Krishna who g
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-nanda-mukunda-gopala.mp3)
 
+## Video
+
+- [▶ 605 - Nandananda Mukunda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7QogZrQaLlk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

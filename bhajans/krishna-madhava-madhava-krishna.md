@@ -44,6 +44,10 @@ Oh Krishna, the dark complexioned son of Nanda, the one who moved about in Brind
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-madhava-madhava-krishna.mp3)
 
+## Video
+
+- [▶ 191 - Krishna Madhava Madhava Krishna | Radio Sai Bhajans](https://www.youtube.com/watch?v=0XEvRJbS9wM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

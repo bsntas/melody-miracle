@@ -45,6 +45,10 @@ Glory to Lord Narayana who reclines on the serpent Adi Sesha and the one who fo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-shesha-shayana-narayana.mp3)
 
+## Video
+
+- [▶ 20 - Hey Sesha Shayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k3HhLcmjmoc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

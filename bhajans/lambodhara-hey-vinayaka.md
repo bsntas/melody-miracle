@@ -45,6 +45,10 @@ Glory be to the Lord of the Ganas, Lord Ganesha, the remover of obstacles, son o
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_464_LAMBODARA_HE_VINAYAKA.mp3)
 
+## Video
+
+- [▶ 155 - Lambodara Hey Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=7UnBk6IElAw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

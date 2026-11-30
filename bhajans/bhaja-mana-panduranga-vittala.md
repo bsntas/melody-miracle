@@ -42,6 +42,10 @@ Oh Mind! Worship Lord Panduranga Vittala, Lord Purandara Vittala. Victory to Vit
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-mana-panduranga-vittala.mp3)
 
+## Video
+
+- [▶ 103 - Bhaja Mana Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=VSxo9AGMsJ8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

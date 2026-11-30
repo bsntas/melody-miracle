@@ -44,6 +44,10 @@ Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obst
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ganesha-vinayaka.mp3)
 
+## Video
+
+- [▶ 138 - Sri Ganesha Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=9-tuCDaXFvc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

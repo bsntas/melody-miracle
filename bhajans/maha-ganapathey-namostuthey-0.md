@@ -48,6 +48,10 @@ Pranaams to the elephant-faced Lord of the Ganaas, who receives the first prayer
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/maha-ganapathey-namostuthey-0.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/maha-ganapathey-namostuthey-0_1.mp3)
 
+## Video
+
+- [▶ 1549 - Mahaganapathe Namostute Matangavadana Namostute | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3hp2k7QHcM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

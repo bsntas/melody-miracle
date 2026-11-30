@@ -41,6 +41,10 @@ Chant the Holy name of Lord Vittala. Glory to Lord Panduranga, the consort of Ra
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-ranga-harey-vittala.mp3)
 
+## Video
+
+- [▶ 1148 - Bhaja Ranga Hare Vitthala | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=1VyMgWWtUHY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

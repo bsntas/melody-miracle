@@ -53,6 +53,10 @@ Awake us to the inner reality, O bestower of auspiciousness, the supreme Lord w
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jago-jago-jago-shankara.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_435_JAGO_JAGO_SHANKARA.mp3)
 
+## Video
+
+- [▶ 537 - Jago Jago Jago Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fylNz5M_6RY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

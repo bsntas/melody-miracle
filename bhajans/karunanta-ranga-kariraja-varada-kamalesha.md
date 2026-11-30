@@ -43,6 +43,10 @@ Glory to the lotus-eyed and compassionate Lord Sai Rama, the one who saved the e
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/karunanta-ranga-kariraja-varada-kamalesha.mp3)
 
+## Video
+
+- [▶ 157 - Karunantaranga Karirajavarada | Radio Sai Bhajans](https://www.youtube.com/watch?v=Qj8KBo_n7S4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

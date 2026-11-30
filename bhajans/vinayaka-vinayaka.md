@@ -43,6 +43,10 @@ Salutations to Lord Vinayaka (Lord Ganesha) who gives sustenance to the Universe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vinayaka-vinayaka.mp3)
 
+## Video
+
+- [▶ 1304 - Vinayaka Vinayaka Viswaadhaara Vinayaka | Sri Sathya Sai Baba #ganeshpooja](https://www.youtube.com/watch?v=haiXzyd3u8Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

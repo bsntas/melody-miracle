@@ -43,6 +43,10 @@ Glory to the son of Kausalya, One of Supreme Bliss, who dwells in Shirdi and Pra
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-kausalya-nandana-ram-paramananda.mp3)
 
+## Video
+
+- [▶ 131 - Jaya Kausalya Nandana Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=nSNJ1T5P-kc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

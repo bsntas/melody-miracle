@@ -44,6 +44,10 @@ Obeisance to Lord Sai who is none other than Lord Shankara (Shiva), the one who 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-sadashiva-chandrashekara.mp3)
 
+## Video
+
+- [▶ 42 -  Shankara Sadashiva Chandrasekhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTwO8Pe9Dbg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

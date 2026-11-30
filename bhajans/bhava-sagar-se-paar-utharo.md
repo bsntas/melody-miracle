@@ -45,6 +45,10 @@ Oh Sainath Bhagawan! Help me to cross the ocean of continuous passage of life an
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhava-sagar-se-paar-utharo.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_190_BHAVASAGAR_SE_PAAR_UTAARO.mp3)
 
+## Video
+
+- [▶ 328 - Bhava Sagar Se Par Utharo | Radio Sai Bhajans](https://www.youtube.com/watch?v=b6NvTOko1KY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

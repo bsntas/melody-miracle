@@ -44,6 +44,10 @@ Chant daily the Mantra of Lord Ganapathi (Ganesha), the one who wears a white 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shuklambara-dharam-ganapathi-mantram.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shuklambara-dharam-ganapathi-mantram_1.mp3)
 
+## Video
+
+- [▶ 201 - Shuklambaradharam Ganapathi Mantram | Radio Sai Bhajans](https://www.youtube.com/watch?v=MYsb4vVyLeg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -39,6 +39,10 @@ Chant the various names of the Lord Vishnu, namely Rama, Govinda, Hari and the s
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vishnu-satchidananda-venu-gopala-bala.mp3)
 
+## Video
+
+- [▶ 158 - Vishnu Satchidananda Venu Gopala Bala | Radio Sai Bhajans](https://www.youtube.com/watch?v=itelvRTl8PA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

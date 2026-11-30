@@ -46,6 +46,10 @@ We bow to the enchanting form of Krishna born to redeem the world of its negativ
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalyana-krishna-kamaneeya-krishna.mp3)
 
+## Video
+
+- [▶ 728 - Kalyana Krishna Kamaneeya Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zc651XGGdGo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

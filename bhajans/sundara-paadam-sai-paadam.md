@@ -47,6 +47,10 @@ The feet of Sai are beautiful. The feet, which are soft like Lotus petals reliev
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-paadam-sai-paadam.mp3)
 
+## Video
+
+- [▶ 261 - Sundara Padam Sai Padam | Radio Sai Bhajans](https://www.youtube.com/watch?v=y5QILtBjbgo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

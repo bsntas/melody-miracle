@@ -43,6 +43,10 @@ O elephant-faced Lord Ganesha, You are the loving son of Mother Gowri and the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajanana-hey-shubhanana.mp3)
 
+## Video
+
+- [▶ 166 - Gajanana Hey Shubhanana Gowri Manohara | Radio Sai Bhajans](https://www.youtube.com/watch?v=e1SLOQQtIuw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

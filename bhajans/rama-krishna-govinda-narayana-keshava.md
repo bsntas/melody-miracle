@@ -41,6 +41,10 @@ Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava (names
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-krishna-govinda-narayana-keshava.mp3)
 
+## Video
+
+- [▶ 311 - Rama Krishna Govinda Narayana Keshava | Radio Sai Bhajans](https://www.youtube.com/watch?v=qqPpVsfxFjI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

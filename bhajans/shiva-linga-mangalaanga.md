@@ -43,6 +43,10 @@ Shivarathri Atma Linga
 
 Salutations to the most auspicious Form of Lord Shiva, the Shiva Linga. Glory to the Linga that embodies Mother Gowri (Parvathi) and Ganga. Glory to the Form adorned with a garland made of Mandara flowers and that bears the river Ganga, the Form that was worshipped by Lord Rama and Nandi, the Form that is enshrined in the hearts of devotees and is worshipped on the Holy occassion of Shivarathri.
 
+## Video
+
+- [▶ 1591 - Shiva Linga Mangalanga | Baba Sings | Rare Must Listen  Bhajan](https://www.youtube.com/watch?v=sbYhC_lt6iU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

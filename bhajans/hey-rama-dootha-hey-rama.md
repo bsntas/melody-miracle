@@ -45,6 +45,10 @@ Salutations to Hanuman, the messenger, devotee and the servant of Lord Rama. Sa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-rama-dootha-hey-rama.mp3)
 
+## Video
+
+- [▶ 21 - Hey Rama Doota Hey Rama Bhakta | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U5bZE-Mqy2g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

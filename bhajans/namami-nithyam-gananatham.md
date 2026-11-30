@@ -37,6 +37,10 @@ Smarami Nithyam Gajavadanam
 
 I worship Lord Ganesha every moment. He is the Lord of the Ganaas or the attendants of Lord Shiva. I meditate daily upon Lord Ganapathi, who has the face of an elephant.
 
+## Video
+
+- [▶ 368 - Namami Nithyam Gananatham | Radio Sai Bhajans](https://www.youtube.com/watch?v=yOn9hRS3GeM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

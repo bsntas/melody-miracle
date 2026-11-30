@@ -46,6 +46,10 @@ Sing the glory of the Lord of Parthi, Sri Sai The darling son of Mother Eshwaram
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/partheeshwara-sri-sai-prabho.mp3)
 
+## Video
+
+- [▶ 98 - Parthishwara Sri Sai Prabho | Radio Sai Bhajans](https://www.youtube.com/watch?v=aQ3oC9xZB28)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

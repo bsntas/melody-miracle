@@ -49,6 +49,10 @@ Chant the name of Lord Krishna, also known as Govinda and Gopala, the one who
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-gopala.mp3)
 
+## Video
+
+- [▶ 2567 - Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K4T9CaRkW7I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

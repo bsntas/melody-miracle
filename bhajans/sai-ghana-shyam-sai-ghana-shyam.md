@@ -42,6 +42,10 @@ Sing the praises of Lord Krishna who is also known as Govinda and Gopala, who is
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ghana-shyam-sai-ghana-shyam.mp3)
 
+## Video
+
+- [▶ 290 - Sai Ghana Shyam Sai Ghana Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=VwYgwUDnr9s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

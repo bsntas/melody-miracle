@@ -42,6 +42,12 @@ We offer our obeisance to You, Mother Durga (Sister of Vishnu), Jagad Ambe (the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pranamami-sri-durge-sai-narayani.mp3)
 
+## Video
+
+- [▶ 1219 - Pranamami Sri Durge Sai Narayani | Soothing Devi Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ylrw5gge65k)
+- [▶ 702 - Pranamami Sri Durge | Soothing Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cn0IijUG3bE)
+- [▶ Pranamami Sri Durge | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #9](https://www.youtube.com/watch?v=Oz3Mw2_3V9g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

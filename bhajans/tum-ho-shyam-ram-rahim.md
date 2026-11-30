@@ -45,6 +45,10 @@ You are the Lord of every religion, O Sai. Devotees adore You as Ram, Rahim, Al
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tum-ho-shyam-ram-rahim.mp3)
 
+## Video
+
+- [▶ 769 - Tum Ho Shyam Ram Rahim | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6IYLfUS3WpY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

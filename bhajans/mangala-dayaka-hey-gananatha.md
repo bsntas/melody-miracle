@@ -42,6 +42,10 @@ Glory to Lord Ganesha, the bestower of auspiciousness, Lord of the Ganaas, the v
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mangala-dayaka-hey-gananatha.mp3)
 
+## Video
+
+- [▶ 227 - Mangala Dayaka Hey Gananatha | Radio Sai Bhajans](https://www.youtube.com/watch?v=kLTCd3qpnWg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

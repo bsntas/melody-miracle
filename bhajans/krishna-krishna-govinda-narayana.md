@@ -43,6 +43,10 @@ Chant the Name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krish
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-krishna-govinda-narayana.mp3)
 
+## Video
+
+- [▶ 763 - Krishna Krishna Govinda Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_L0zymFEOWQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Worship the Lord of Sita, Lord Rama. Worship the Lord of Radha, Lord Shyama. Cha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-sita-ram-bhajo-radhey-shyam.mp3)
 
+## Video
+
+- [▶ 1002 - Bhajo Sita Ram Bhajo Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vn1d7vw3k4A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

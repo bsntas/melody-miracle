@@ -43,6 +43,10 @@ O Lord Subrahmanya (son of Shiva), the chief of the battalion of Gods (Devas), 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deva-senapathey-skanda-subrahmanya-paahi.mp3)
 
+## Video
+
+- [▶ 1878 - Deva Senapate Skanda Subrahmanya Pahimam | Soothing Muruga Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWBtiHTW5ew)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

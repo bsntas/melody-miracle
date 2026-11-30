@@ -49,6 +49,10 @@ Glory to Thee, O Ganesha, the elephant faced one, the bestower of boons, the one
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ganapathi-om-jaya-ganapathi-om_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_043_Ganapathi_Om_Jaya_Ganapathi_Om.mp3)
 
+## Video
+
+- [▶ 194 - Ganapathi Om Jaya Ganapathi Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=-NDnhJ1WwOI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

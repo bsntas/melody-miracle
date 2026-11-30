@@ -43,6 +43,10 @@ Chant the many names of the Lord Shiva - Shankara, Sadashiva and Mahesha. O Lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-hara-shankara-samba-sadashiva.mp3)
 
+## Video
+
+- [▶ 1851 - Hara Hara Shankara Samba Sadashiva Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P6jjIxiPlk8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

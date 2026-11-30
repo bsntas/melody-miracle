@@ -44,6 +44,10 @@ Oh Lord Sai, You are the ocean of compassion. You are verily the lotus-eyed N
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-deva-jagadeesha-deva.mp3)
 
+## Video
+
+- [▶ 188 - Jaya Jaya Deva Jagadeesha Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=_JftuoWEK18)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

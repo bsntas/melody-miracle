@@ -46,6 +46,10 @@ Glory to the son of Nanda, Lord Krishna, whose is dark-complexioned, the one who
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_453_NANDAGOPAL_NANDAGOPAL.mp3)
 
+## Video
+
+- [▶ 192 - Nandagopal Nandagopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=vT_sf0YKnws)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,10 @@ Sing the glory of the Lord Vittala, also known as Panduranga, the Lord of Pandha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vittala-bhajo-sai-vittala-bhajo.mp3)
 
+## Video
+
+- [▶ 318 - Vitthala Bhajo Sai Vitthala Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=VP0qOUXaLTs)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

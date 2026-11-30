@@ -41,6 +41,10 @@ Praise be to the Lord Krishna who raised the Govardhana Hill on His little fing
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-hari-krishna-jai-hari.mp3)
 
+## Video
+
+- [▶ 2131 - Jai Hari Krishna Jai Hari Krishna Govardhana Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPU6p-hGxgo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

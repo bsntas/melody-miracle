@@ -42,6 +42,10 @@ Oh Krishna! You are the cowherd boy, the one who grants liberation. You are the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-mukunda-hari-gopala.mp3)
 
+## Video
+
+- [▶ 287 - Nanda Mukunda Hari Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=_P4naMUpHKw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

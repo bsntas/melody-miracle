@@ -45,6 +45,10 @@ We offer our humble salutations to Lord Shankara (Shiva) who is the source of al
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nataraja-namami-shankara.mp3)
 
+## Video
+
+- [▶ 371 - Nataraja Namami Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=5VP52imPc7o)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

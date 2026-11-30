@@ -41,6 +41,10 @@ Prasanthi Vasa Narayana
 
 Glory to Lord Narayana, the lotus-eyed one who reclines on the Ocean of Milk, the one who is dark-hued like the rain cloud, the one who has Vaikunta as His abode. He is verily Lord Sai whose abode is Prashanthi Nilayam at Puttaparthi.
 
+## Video
+
+- [▶ 74 - Kamala Nayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g5I7MLVKQBk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

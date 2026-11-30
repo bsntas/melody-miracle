@@ -41,6 +41,10 @@ Glory to Lord Narayana who has a face pleasing like the moon and whose eyes 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chandra-vadana-kamala-nayana.mp3)
 
+## Video
+
+- [▶ 221 - Chandravadana Kamalanayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=cqJyk3BYBgI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

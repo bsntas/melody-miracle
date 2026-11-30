@@ -52,6 +52,10 @@ Kindly accept my offering of salutations, O indweller of my heart, Lord Sai Bab
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-pranam.mp3)
 
+## Video
+
+- [▶ 159 - Sai Baba Pranam | Radio Sai Bhajans](https://www.youtube.com/watch?v=hrs1bCT-gSQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ O Lord Sai Baba, You are the Lord who can be pleased easily, You are the treasu
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhola-bhandari-baba.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhola-bhandari-baba_1.mp3)
 
+## Video
+
+- [▶ 146 - Bhola Bhandari Baba | Radio Sai Bhajans](https://www.youtube.com/watch?v=Dg5r_pBup3A)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

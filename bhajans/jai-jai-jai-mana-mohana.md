@@ -43,6 +43,10 @@ Victory to Lord Krishna who is known by many names: Gopala, Madhava and Keshav
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-jai-jai-mana-mohana.mp3)
 
+## Video
+
+- [▶ 336 - Jai Jai Jai Manamohana | Radio Sai Bhajans](https://www.youtube.com/watch?v=6ciyj5CthYk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*
