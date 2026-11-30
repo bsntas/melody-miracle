@@ -48,6 +48,17 @@ With love and devotion chant the auspicious name of the merciful and loving Lord
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prem-se-gao-mangala-naam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748004439383.mp3) · [Source](https://www.sssmediacentre.org/listen/07-prem-se-gao-mangala-naam)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466491442.mp3) · [Source](https://www.sssmediacentre.org/listen/08-prem-se-gao-mangala-nam-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_02_KRISHNA_ASHWATH_PREM_SE_GAO_MANGALA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gao-mangala-nam-5f6d81e29e4c999cabb093a5)
+- **Prasanthi Mandir** (11 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_11_05_KRISHNA_OM_PRASAD_PREM_SE_GAO_MANGALA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gao-mangala-nam-5f6d81e29e4c999cabb093a4)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_SAI_PREMA%20SE%20GAVO.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gao-mangala-nam)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_248_PREM_SE_GAO_MANGAL_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gao-mangala-nam-5f6d81e29e4c999cabb093a7)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708308118438.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gaao-mangala-naam)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_046_PREM_SE_GAO_MANGAL_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-gao-mangala-nam-5f6d81e29e4c999cabb093a8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

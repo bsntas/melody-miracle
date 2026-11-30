@@ -46,6 +46,19 @@ O Lord Sai of Shirdi and Puttaparthi, please let the perennial stream of Love f
 
 - [▶ 2448 - Shirdi Sai Parthi Sai Hum Ko Deejo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7DS78ZUNFa8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759753004591.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shirdi-sai-parthi-sai-humko-deejo-premamruta-dhara-premamruta-dhara)
+- **Prasanthi Mandir** (14 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752496391431.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shirdi-sai-parthi-sai-humko-deejo-premamruta-dhara-premamruta-dhara)
+- **Prasanthi Mandir** (29 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751198218582.mp3) · [Source](https://www.sssmediacentre.org/listen/02-shirdi-sai-parthi-sai-humko-deejo-premamruta-dhara-premamruta-dhara)
+- **Prasanthi Mandir** (17 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742215217840.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shirdi-sai-parthi-sai-humko-deejo-premamruta-dhara-premamruta-dhara)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_17_SAI_ATP_SHIRDI_SAI_PARTHI_SAI_HUM_KO_DEEJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo)
+- **Prasanthi Mandir** (10 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_10_05_SHIRDI_SAI_PARTHI_SAI_HUM_KO_DEEJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo-5f6d81e29e4c999cabb096db)
+- **Prasanthi Mandir** (11 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_11M_03_SAI_GURU_SHIRDI_SAI_PARTHI_SAI_HUM_KO_DEEJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo-5f6d81e29e4c999cabb096da)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236102734.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo-premamrutha-sung-by-s-ravi-kumar)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL2_10_SHIRDI_SAI_PARTHI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo-5f6d81e29e4c999cabb096d8)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL03_05_SAI_SHIRDI_SAI_PARTHI_SAI_HUMKO_DEEJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-sai-hum-ko-deejo-5f6d81e29e4c999cabb096d9)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

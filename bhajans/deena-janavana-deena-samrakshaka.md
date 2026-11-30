@@ -42,6 +42,10 @@ Prashanthi Swaroopa Devadi Deva
 
 O God of Gods, Sai Narayana, You are the protector and refuge of the destitute. You are the eternal charioteer. Your supreme state is eternal. You are spotless and unaffected by the world. You are the upholder and sustainer of the universe, the embodiment of effulgence, love and Supreme Peace.
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL14_09_DEENA_JANAVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-janavana-deena-samrakshaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

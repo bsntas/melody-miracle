@@ -53,6 +53,19 @@ Sing the glory of Lord Rama, the friend of the afflicted and the Lord of the Wo
 
 - [▶ 186 - Jaya Jaya Ram Jagadabhi Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=ripxeMTE-qo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745293746234.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jaya-ram-jagadabhi-ram-6806f40ac944ee39faa9d5d9)
+- **Prasanthi Mandir** (17 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734436847872.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-ram-jagadabhi-ram)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_02_JAYA_JAYA_RAM_JAGADABHI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-5f6d81e29e4c999cabb08f6a)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696047288796.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/186_Jaya%20Jaya%20Ram%20Jagadabhi%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-5f6d81e29e4c999cabb09980)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694318938562.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226210570.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_325_JAI_JAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-5f6d81e29e4c999cabb08f6b)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_184_JAYA_JAYA_RAM_JAGADABHI_RAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_160_JAI_JAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-ram-jagadabhi-ram-5f6d81e29e4c999cabb08f6c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

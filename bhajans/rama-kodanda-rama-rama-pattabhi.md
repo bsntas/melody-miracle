@@ -62,6 +62,15 @@ Glory to Lord Rama who bears the bow and arrow, the crowned King of Ayodhya, who
 
 - [▶ 457 - Rama Kodanda Rama | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8rm8bRkkAmM)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20002_06_BHAGAWAN_RAMA%20KODANDA%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-kodanda-rama-5f6d81e29e4c999cabb094bb)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_16_BHAGAWAN_RAMA%20KODANDA%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-kodanda-rama-5f6d81e29e4c999cabb094bd)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_RAMA%20KODANDA%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-kodanda-rama-5f6d81e29e4c999cabb094bc)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736080236473.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-kodanda-rama-rama-pattabhi-in-divine-voice)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_RAMA_KODANDA_RAMA_03.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-kodanda-rama-5f6d81e29e4c999cabb094be)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V057_03_RAMA%20KODANDA%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-kodanda-rama-5f6d81f39e4c999cabb0f4b4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

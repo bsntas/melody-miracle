@@ -48,6 +48,15 @@ Glory be to You, Oh Lord Krishna, the son of Yadu dynasty, the son of Yashoda, Y
 
 - [▶ 1617 - Must Hear Soothing Krishna Bhajan | Yadunandana Yashoda Bala Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aYEunHwhy1s)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754884275516.mp3) · [Source](https://www.sssmediacentre.org/listen/06-yadu-nandana-yashoda-bala)
+- **Prasanthi Mandir** (1 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743479842619.mp3) · [Source](https://www.sssmediacentre.org/listen/06-yadu-nandana-yashoda-bala-67eb46e0c944ee4df9a9d341)
+- **Prasanthi Mandir** (29 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743254589558.mp3) · [Source](https://www.sssmediacentre.org/listen/28-yadu-nandana-yashoda-bala)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246999118.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-yashoda-bala-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_446_YADU_NANDANA_YASHODA_BALA.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-yashoda-bala)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_282_YADU_NANDANA_YASHODA_BALA.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-yashoda-bala-5f6d81e29e4c999cabb09871)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,10 @@ Victory to the auspicious conferring Lord Ganesha, the son of Mother Parvathi. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/parvathi-tanaya-siddhi-vinayaka.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Mar 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_03_23_01_GANESHA_PARVATI_TANAYA_SIDDHI_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/parvathi-tanaya-siddhi-vinayaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,11 @@ O Divine Preceptor Sai, the Lord of the destitute, You are the embodiment of l
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-natha-sai-guru-natha.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_09_AKHANDA_BHAJAN_16_SAI_ATP_DEENA_NATHA_SAI_GURU_NATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-sai-guru-natha-5f6d81e29e4c999cabb08b54)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL14_02_DEENA_NATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-sai-guru-natha)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

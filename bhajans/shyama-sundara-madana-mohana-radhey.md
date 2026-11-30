@@ -49,6 +49,16 @@ Chant the various names of Lord Krishna such as, Shyama Sundara, Madana Mohana, 
 
 - [▶ 2223 - Shyama Sundara Madana Mohana Radhe Gopal | Holi Special Offering |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B8lZGgKirLU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Apr 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744084581733.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shyama-sundara-madana-mohana-radhe-gopal-67f48d65c944eedb4ea9d44b)
+- **Prasanthi Mandir** (8 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736308500828.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shyama-sundara-madana-mohana-radhe-gopal-677b40daf968714c56fb97b5)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414219764.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-radhey-gopal-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649532573.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-radhey-gopal-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236383155.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-radhey-gopal-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418298208.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-radhey-gopal-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959473001.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-radhey-gopal-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

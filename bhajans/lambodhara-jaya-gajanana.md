@@ -49,6 +49,19 @@ Victory to the elephant-headed and the big-bellied Lord Ganesha, the beloved so
 
 - [▶ 204 - Lambodara Jaya Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=0sKjipkZUDE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744343148863.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-jaya-gajanana-67d02355c944eec509a9d0a8)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738497219921.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-jaya-gajanana-679c74c6f968714ab3fb9b58)
+- **Prasanthi Mandir** (10 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733801839093.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-jaya-gajanana-6757b76f1aa2412472c55d18)
+- **Prasanthi Mandir** (1 Apr 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_04_01_01_GANESHA_LAMBODARA_JAYA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-5f6d81e29e4c999cabb090d6)
+- **Prasanthi Mandir** (30 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_30_01_GANESHA_LAMBODARA_JAYA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-5f6d81e29e4c999cabb090d5)
+- **Prasanthi Mandir** (10 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_10E_03_GANESHA_LAMBODARA_JAYA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-5f6d81e29e4c999cabb090d4)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL07_01_GANESHA_KOTE_LAMBODARA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-5f6d81e29e4c999cabb090d3)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/204_Lambodara%20Jaya%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227529118.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956071204.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-jaya-gajanana-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

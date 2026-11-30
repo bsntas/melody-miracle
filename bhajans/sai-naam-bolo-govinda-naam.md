@@ -51,6 +51,20 @@ Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the nam
 - **Karaoke** (Reference Track 2 Pancham / D): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Sai%20Naam%20Bolo.mp3)
 - **Karaoke** (Gents Pitch 2 Pancham / D (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Sai%20Naam%20Bolo%202P%20Dmaj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467607007.mp3) · [Source](https://www.sssmediacentre.org/listen/66-sai-nam-bolo-govinda-nam-bolo-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_41_SARVA_DHARMA_SAI_NAMA_BOLO_GOVINDA_NAMA_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09577)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10M_07_SARVA_DHARMA_SAI_KRISHNA_SAI_NAM_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09576)
+- **Prasanthi Mandir** (1 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_01_08_SARVA_DHARMA_AMEY_SAI_NAM_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09575)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_13_SARVA_DHARMA_SAI_NAM_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09574)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/58_Sai%20Naam%20Bolo%20Govinda%20Naam.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699277214.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575101957.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-sung-by-siddhartha-raju)
+- **Album** (Eternally Yours): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_ETERNALLY_YOURS_02_SAI_NAAM_BOLO_GOVINDA_NAAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09573)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_147_Sai%20Naam%20Bolo%20Govinda%20Naam%20Bolo.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09578)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_27_SAI_NAAMA_BOLO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

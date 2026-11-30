@@ -46,6 +46,15 @@ Glory be to the incarnations of Kali Age, Shirdi Sai and Sathya Sai who has donn
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kashaya-vesha-dharana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_387_KASHAYA_VESHA_DHARANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750248599540.mp3) · [Source](https://www.sssmediacentre.org/listen/05-kashaya-vesha-dharana)
+- **Prasanthi Mandir** (9 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736393978810.mp3) · [Source](https://www.sssmediacentre.org/listen/02-kashaya-vesha-dharana)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413185608.mp3) · [Source](https://www.sssmediacentre.org/listen/kashaya-vesha-dharana-sung-by-ameya-deshpandey)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_387_KASHAYA_VESHA_DHARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kashaya-vesha-dharana-5f6d81e29e4c999cabb0904f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1705112238948.mp3) · [Source](https://www.sssmediacentre.org/listen/kashaya-vesha-dharana)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_197_KASHAYA_VESHA_DHARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kashaya-vesha-dharana-5f6d81e29e4c999cabb09050)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

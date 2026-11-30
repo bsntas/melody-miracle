@@ -45,6 +45,10 @@ O Mind, chant the names of Krishna, the blissful, dark-hued son of Nanda. Chan
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-krishna-govinda-bol-manuva.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_377_RADHE_KRISHNA_GOVIND_BOL.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_229_RADHE_KRISHNA_GOVIND_BOL.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-govinda-bol-manuva)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

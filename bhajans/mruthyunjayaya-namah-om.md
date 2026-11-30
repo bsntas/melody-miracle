@@ -44,6 +44,23 @@ Humble salutations to Lord Sayeeshwara who is none other than Lord Shiva also kn
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mruthyunjayaya-namah-om.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_13_07_SHIVA_MRITHYUNJAYAYA_NAMA_OM_P.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c7)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_52_SHIVA_ATP_MRITHYUNJAYAYA_NAMA_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c6)
+- **Prasanthi Mandir** (13 Apr 2003 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1686548166434.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747049082.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/132_Mrutyumjayaya%20Namah%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb0994a)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320810209.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697131704.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228479540.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20001_09_SHIVA_MRITHYUM%20JAYAYA%20NAMA%20OM.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c2)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_04_05_SHIVA_MRITYUNJAYAAYA%20NAMA%20OM.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c3)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_16_SHIVA_MRUTYUNJAYAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c5)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SHIVA_MRITYUNJAYAAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c8)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SRIRAM_SHIVA_MRITYUNJAYAAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c9)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_067_Mrithyum%20Jayaya%20Namah%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091ca)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,10 @@ Oh Lord Sathya Sai, You are Lord Shiva (also called, Shambho, Shankara, Neelakan
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sai-shiva-shambho-shankara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL15_11_SATHYA_SAI_SHIVA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-shiva-shambo-shankara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

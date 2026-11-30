@@ -42,6 +42,28 @@ O Sai who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahav
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-ho-tum.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743425994280.mp3) · [Source](https://www.sssmediacentre.org/listen/19-allah-ho-tum-eshwar-bhi-tum-mahavir-nanak-ram)
+- **Prasanthi Mandir** (28 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740714794013.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-ho-tum-eshwar-bhi-tum-mahavir-nanak-ram)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734839420282.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-ho-tum-eshwar-bhi-tum-mahavir-nanak-ram)
+- **Prasanthi Mandir** (9 May 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_05_09M_04_SARVA_DHARMA_ALLAH_TUM_ESWAR_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08953)
+- **Prasanthi Mandir** (26 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_26_05_SARVA_DHARMA_ALLAH_TUM_ESWAR_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08952)
+- **Prasanthi Mandir** (24 May 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_05_24_05_SARVA_DHARMA_SAI_KRISHNA_ALLAH_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08951)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01_04_SARVA_DHARMA_JUSTA_ALLAH_TUM_ESWAR_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08950)
+- **Prasanthi Mandir** (14 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_14_04_SARVA_DHARMA_KESHAV_PRASAD_ALLAH_TUM_ESWAR_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb0894f)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL05_04_SARVA_DHARMA_SRIRAM_ALLAH_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb0894d)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519825904.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/315_Allah%20Tum%20Eshwar%20Bhi%20Tum.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694494788425.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395013880.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751405632.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168215201.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779268122.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_213_ALLAH_HO_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08954)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_113_ALLH_TUM_ESWARAHI_TUM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_079_ALLAH_TUM_ISHWARA_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08955)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

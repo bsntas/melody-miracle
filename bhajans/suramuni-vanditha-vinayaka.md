@@ -47,6 +47,10 @@ Salutations to Lord Sai who is none other than Lord Vinayaka (Ganesha), son of
 - **Karaoke** (Reference Track 4.5 Pancham / F#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Suramuni%20Vandita.mp3)
 - **Karaoke** (Gents Pitch 4.5 Pancham / F# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Suramuni%20Vandita%204.5P%20F%23maj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738672568579.mp3) · [Source](https://www.sssmediacentre.org/listen/08-suramuni-vandita-vinayaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

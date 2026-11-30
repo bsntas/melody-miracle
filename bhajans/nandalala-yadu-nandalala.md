@@ -49,6 +49,17 @@ O Lord Krishna, child of Nanda, You are the darling of the Yadava (cowherd) ch
 
 - [▶ 2355 - Nandalala Yadu Nandalala | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ovVM8A2CVM4)
 
+## Media Centre
+
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_NANDALALA%20YADU%20.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-yadu-nanda-5f6d81e29e4c999cabb09264)
+- **Prasanthi Mandir** (26 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748265082708.mp3) · [Source](https://www.sssmediacentre.org/listen/12-nandalala-yadu-nandalala)
+- **Prasanthi Mandir** (8 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744117883378.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nandalala-yadu-nandalala)
+- **Prasanthi Mandir** (6 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738845073157.mp3) · [Source](https://www.sssmediacentre.org/listen/10-nandalala-yadu-nandalala)
+- **Prasanthi Mandir** (22 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737518538237.mp3) · [Source](https://www.sssmediacentre.org/listen/10-nandalala-yadu-nandalala-678efff0f968716b05fb99c8)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735820898868.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nandalala-yadu-nandalala-676424421aa2410bd7c560bf)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747724028.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-yadu-nandalala-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_01_08_KRISHNA_NANDALALA%20YADU%20NANDA.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-yadu-nanda)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,14 @@ Gajavadana Jaya Namosthuthey
 
 Salutations to Lord Ganesha, the elephant-faced one, the son of Mother Parvathi. Victory to Thee, O Lord, You are the one who bestows victory, destroys obstacles and blesses all with auspiciousness.
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759808403641.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajavadana-jaya-namostute)
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742441780354.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajavadana-jaya-namostute-67c11fbc9e3684959aefe1a7)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734781873728.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajavadana-jaya-namostute-6760e60a1aa2417961c55f4d)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564490245.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-jaya-namostute-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415394170.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-jaya-namostute-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

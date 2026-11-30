@@ -53,6 +53,26 @@ O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protec
 
 - [▶ 319 - Ambika Tanaya Gajanana | Radiosai Bhajans](https://www.youtube.com/watch?v=8p6BCzU35s0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746934611984.mp3) · [Source](https://www.sssmediacentre.org/listen/01-ambika-tanaya-gajanana-gajavadana-gananatha-gajanana-680f5ea9c944ee70eda9d6c4)
+- **Prasanthi Mandir** (12 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741784781689.mp3) · [Source](https://www.sssmediacentre.org/listen/13-ambika-tanaya-gajanana-gajavadana-gananatha-gajanana)
+- **Prasanthi Mandir** (26 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740542028177.mp3) · [Source](https://www.sssmediacentre.org/listen/12-ambika-tanaya-gajanana-gajavadana-gananatha-gajanana)
+- **Prasanthi Mandir** (27 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735302823526.mp3) · [Source](https://www.sssmediacentre.org/listen/08-ambika-tanaya-gajanana-gajavadana-gananatha-gajanana)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733228780418.mp3) · [Source](https://www.sssmediacentre.org/listen/01-ambika-tanaya-gajanana-gajavadana-gananatha-gajanana-67433d961aa2416ac8c55bc7)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520009063.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696562861188.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694516968313.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/319_Ambika%20Tanaya%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168431477.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430815986.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886522906.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909458036.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-sung-by-viswanath-a-s)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_01_AMBIKA_TANAYA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-gajanana-5f6d81f39e4c999cabb0f6fd)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_196_AMBIKA_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-5f6d81e29e4c999cabb0897b)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_118_AMBIKA_TANAYA_GAJANANANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_025_AMBIKA_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/ambika-tanaya-5f6d81e29e4c999cabb0897c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

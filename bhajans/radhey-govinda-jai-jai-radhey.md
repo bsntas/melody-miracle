@@ -48,6 +48,15 @@ Victory to Lord Gopala, the Lord of Radha. You are the Lord of the meek and thos
 
 - [▶ 2764 - Radhe Govinda Jai Jai Radhe Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUKnbV3PNHw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751515081136.mp3) · [Source](https://www.sssmediacentre.org/listen/07-radhe-govinda-jai-jai-radhe-gopala)
+- **Prasanthi Mandir** (30 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_30_46_KRISHNA_RADHE_GOVINDA_JAI_2_RADHE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-jai-jai-radhe-gopala-5f6d81e29e4c999cabb093f4)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573337914.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-jai-jai-radhe-gopala-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_423_RADHE_GOVINDA_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-jai-jai-radhe-gopala-5f6d81e29e4c999cabb093f5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707443637475.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-jai-jai-radhe-gopal-253)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_279_RADHE_GOVINDA_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-jai-jai-radhe-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

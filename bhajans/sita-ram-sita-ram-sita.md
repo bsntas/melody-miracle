@@ -49,6 +49,15 @@ Victory to Lord Rama, who is the crown jewel of Raghu Dynasty, who is the consor
 
 - [▶ 1725 - Sitaram Sitaram Sitaram Radhe Shyam Radhe Shyam Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uw5Wh2yuxo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753243630841.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sita-ram-sita-ram-sita-ram-radhe-shyam-radhe-shyam-radhe-shyam)
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747194621794.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sita-ram-sita-ram-sita-ram-radhe-shyam-radhe-shyam-radhe-shyam)
+- **Prasanthi Mandir** (8 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736308725612.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sita-ram-sita-ram-sita-ram-radhe-shyam-radhe-shyam-radhe-shyam)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418356304.mp3) · [Source](https://www.sssmediacentre.org/listen/sita-ram-sita-ram-sita-ram-radhe-shyam-radhe-shyam-radhe-shyam-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707317367771.mp3) · [Source](https://www.sssmediacentre.org/listen/sitaram-sitaram-sitaram-258)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_256_SITA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sita-ram-sita-ram-sita-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,24 @@ Protect me O Lord Ganesha, the one with a big belly and the son of Universal 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-lambodhara-paahi-maam.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-lambodhara-paahi-maam_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749558236588.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-lambodhara-pahi-mam-6810aa48c944ee22c0a9d70d)
+- **Prasanthi Mandir** (23 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745414981224.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-lambodhara-pahi-mam)
+- **Prasanthi Mandir** (13 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741837408734.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-lambodhara-pahi-mam)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736077941542.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-lambodhara-pahi-mam-67661b781aa2414c95c5612c)
+- **Prasanthi Mandir** (28 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732766041180.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-lambodhara-pahi-mam-6743df7e1aa2412a8ac55c8a)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07M_01_GANESHA_JUSTA_JAYA_LAMBODARA_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-5f6d81e29e4c999cabb08f95)
+- **Prasanthi Mandir** (26 Sep 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_09_26_01_GANESHA_PRABHAKAR_JAYA_LAMBODARA_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-5f6d81e29e4c999cabb08f94)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495887100.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399852995.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-sung-by-prabhakar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486650601.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAO_OM_GANESH_JAI%20LAMBODARA%20PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-5f6d81e29e4c999cabb08f96)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955444086.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-sung-by-sumukh-nandan)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%2071_08_JAYA%20LAMBODHARA%20PAHEMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam)
+- **Album** (Vandanam Daasyam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_VANDANAM_DAASYAM_01_OM_SLOKA_JAYA_LAMBODARA_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-5f6d81e29e4c999cabb08f93)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%2073_08_JAYA%20LAMBODARA%20PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodara-pahimam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

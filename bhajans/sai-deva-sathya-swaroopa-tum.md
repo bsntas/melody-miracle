@@ -42,6 +42,10 @@ Sab Hi Tum Ho Deva Merey Sai Baba [ O Merey ] | Parthi Vasa |
 
 You are my Baba, O God, the embodiment of Truth. You are the Origin of all religions. I surrender to You, Sai Deva, the Lord of Parthi. You are Eshwar, Allah, Nanak and Mahavir. You are in all, All are in You, my dear Sai Baba.
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL12_06_SAI_DEVA_SATHYA_SWAROOPA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-deva-sathya-swarupa)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

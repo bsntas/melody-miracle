@@ -53,6 +53,28 @@ Glory to Lord Rama of Raghu dynasty, the sustainer of the entire Universe, whose
 
 - [▶ 252 - Jagadashraya Shri Raghurama | Radio Sai Bhajans](https://www.youtube.com/watch?v=g_Rn9yHcxu0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758283352834.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jagadashraya-sri-raghu-rama)
+- **Prasanthi Mandir** (19 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752896469316.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jagadashraya-sri-raghu-rama)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746794111690.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jagadashraya-sri-raghu-rama)
+- **Prasanthi Mandir** (21 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737431146896.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jagadashraya-sri-raghu-rama-678e3504f968714a51fb99a6)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466842948.mp3) · [Source](https://www.sssmediacentre.org/listen/27-jagadashraya-sri-raghu-rama-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (16 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_16M_03_JAGADASHRAYA_SRI_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e5c)
+- **Prasanthi Mandir** (14 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TNY_2007_04_14_04_JAGADASHRAYA_SRI_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e59)
+- **Prasanthi Mandir** (13 Jun 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_06_13_AM_03_RAMA_RAVI_JAGADASHRAYA_SRI_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e5b)
+- **Prasanthi Mandir** (8 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_08_02_RAMA_SRIRAM_JAGADASHRAYA_SRI_RAGHU_RAMA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e5a)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL01_11_JAGADASRAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e58)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045541670.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/252_Jagadashraya%20Shri%20Raghurama.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb099c2)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317536693.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176332137.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-sung-by-s-ravi-kumar)
+- **Album** (Keerthanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_KEERTHANAM_10_JAGADASRAYA_SRI_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e56)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_09_JAGDASHRY_SHRI_2.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e57)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_242_JAGADASHRAYA_SHRI_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e5d)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_71_JAGADASHRAYA_SHRI_RAGHU_RAMA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_052_JAGADASHRAYA_SHRI_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadashraya-sri-raghu-rama-5f6d81e29e4c999cabb08e5e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

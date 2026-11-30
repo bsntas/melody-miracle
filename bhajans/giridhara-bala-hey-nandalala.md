@@ -50,6 +50,26 @@ Lord Krishna is extolled with different names as the one who lifted the Govardha
 
 - [▶ 30 - Giridhara Bala Hey Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3SV2acnpho)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757735833131.mp3) · [Source](https://www.sssmediacentre.org/listen/09-giridhara-bala-hey-nandalala-devaki-nandana-shyama-gopala)
+- **Prasanthi Mandir** (20 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745120979873.mp3) · [Source](https://www.sssmediacentre.org/listen/04-giridhara-bala-hey-nandalala-devaki-nandana-shyama-gopala)
+- **Prasanthi Mandir** (14 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734148104722.mp3) · [Source](https://www.sssmediacentre.org/listen/04-giridhara-bala-hey-nandalala-devaki-nandana-shyama-gopala-6759b2ed1aa241e4aec55e08)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_16_KRISHNA_ATP_GIRIDHARA_BALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c31)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17M_03_KRISHNA_GURU_GIRIDHARA_BALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c30)
+- **Prasanthi Mandir** (9 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_09_02_KRISHNA_RAVI_GIRIDHARA_BALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c2f)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_06_KRISHNA_BRC_GIRIDHARA_BALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c2c)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694490901719.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-hey-nandalala-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/30_Giridhara%20bala%20Hey%20Nandalala.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694398017439.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-hey-nandalala-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775357886.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-hey-nandalala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431906858.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-hey-nandalala-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20006_07_KRISHNA_GIRIDHARA%20BALA%20HEY%20NAND.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c2b)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888754868.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-hey-nandalala-sung-by-sumukh-nandan)
+- **Album** (Sai Geethamrutham): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_GEETHAMRUTHAM_05_GIRIDHARA_BALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c2d)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_49_KRISHNA_GIRIDHARA_BALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c2e)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_036_Giridharabala%20Hey%20Nandalala.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-he-nandalala-5f6d81e29e4c999cabb08c32)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

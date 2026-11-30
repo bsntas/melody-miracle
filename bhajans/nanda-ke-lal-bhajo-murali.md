@@ -42,6 +42,10 @@ Sing the glory of the child of Nanda, Lord Krishna, the protector of cows, wh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-ke-lal-bhajo-murali.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_28_KRISHNA_ATP_NANDA_KE_LAL_BHAJO_MURALI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-ke-lal-bhajo-murali-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

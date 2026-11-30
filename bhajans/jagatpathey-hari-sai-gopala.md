@@ -48,6 +48,25 @@ Glory to Lord Gopala (Krishna), the Lord and sustainer of the Universe. Victory
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagatpathey-hari-sai-gopala.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagatpathey-hari-sai-gopala_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Aug 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755318376748.mp3) · [Source](https://www.sssmediacentre.org/listen/15-jagatpate-hari-sai-gopala)
+- **Prasanthi Mandir** (13 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755088373369.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jagatpate-hari-sai-gopala)
+- **Prasanthi Mandir** (2 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743566635640.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jagatpate-hari-sai-gopala)
+- **Prasanthi Mandir** (27 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737950528443.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jagatpate-hari-sai-gopala-67961c1df96871a23efb9a68)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735907204923.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jagatpate-hari-sai-gopala-67642c031aa2412f39c560dd)
+- **Prasanthi Mandir** (9 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_09_23_KRISHNA_JAGATPATE_HARI_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e87)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_40_KRISHNA_ATP_JAGAT_PATE_HARI_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e86)
+- **Prasanthi Mandir** (2 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_02_06_KRISHNA_KARTHIK_JAGATPATE_HARI_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e85)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_18_KRISHNA_UDAY_JAGATPATE_HARI_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e84)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045799506.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694683106636.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696214648961.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317619755.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_3E_07_KRISHNA_JAGATPATE_HARI_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e83)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_ASHWIN_KRISHNA_JAGATHPATHE%20HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e88)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_070_Jagat%20Pathey%20Hari%20Sai%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-pate-hari-sai-gopala-5f6d81e29e4c999cabb08e8a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

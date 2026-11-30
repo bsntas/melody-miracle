@@ -47,6 +47,18 @@ Worship the merciful and compassionate Son of Mother Devaki, Lord Krishna. O Lor
 
 - [▶ 190 - Devaki Tanaya Dayanidhe | Radio Sai Bhajans](https://www.youtube.com/watch?v=EEg7luBiEyQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745844372129.mp3) · [Source](https://www.sssmediacentre.org/listen/06-devaki-tanaya-daya-nidhe-680f5709c944ee2fb6a9d6a9)
+- **Prasanthi Mandir** (25 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740485930776.mp3) · [Source](https://www.sssmediacentre.org/listen/04-devaki-tanaya-daya-nidhe)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694522412849.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564026062.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/190_Devaki%20Tanaya%20Dayanidhe.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172050126.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406277982.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780837567.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469231552.mp3) · [Source](https://www.sssmediacentre.org/listen/devaki-tanaya-dayanidhe-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

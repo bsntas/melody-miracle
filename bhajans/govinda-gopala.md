@@ -53,6 +53,15 @@ Chant the name of Lord Krishna, also known as Govinda and Gopala, the one who
 
 - [▶ 2567 - Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K4T9CaRkW7I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754567996935.mp3) · [Source](https://www.sssmediacentre.org/listen/03-govinda-gopala-jaya-madhava-gopala-mukunda-murali-gopala)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734782517989.mp3) · [Source](https://www.sssmediacentre.org/listen/03-govinda-gopala-jaya-madhava-gopala-mukunda-murali-gopala-6760e5e61aa24150e6c55f4b)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467590068.mp3) · [Source](https://www.sssmediacentre.org/listen/65-govinda-gopala-jaya-madhava-gopala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (15 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_15_03_KRISHNA_GOVINDA_GOPALA_JAYA_MADHAVA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-jaya-madhava-gopala)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694315216087.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-jaya-madhava-gopala-sung-by-p-srinivas)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20050_02_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-5f6d81f39e4c999cabb0f4d5)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

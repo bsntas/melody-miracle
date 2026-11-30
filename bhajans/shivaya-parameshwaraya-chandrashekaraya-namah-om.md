@@ -50,6 +50,17 @@ Chant the name of Lord Shiva, the supreme one, who dispels the fear of the mater
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shivaya_Parameshwaraya_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Shivaya_Parameshwaraya_Ladies_Karaoke_B_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755402961211.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shivaya-parameshwaraya-chandrashekaraya-namah-om)
+- **Prasanthi Mandir** (23 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753273740830.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shivaya-parameshwaraya-chandrashekaraya-namah-om)
+- **Prasanthi Mandir** (22 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753187829211.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shivaya-parameshwaraya-chandrashekaraya-namah-om)
+- **Prasanthi Mandir** (22 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750596399701.mp3) · [Source](https://www.sssmediacentre.org/listen/20-shivaya-parameshwaraya-chandrashekaraya-namah-om-in-divine-voice)
+- **Prasanthi Mandir** (13 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744554010592.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shivaya-parameshwaraya-chandrashekaraya-namah-om-67fbc81bc944eea2f6a9d502)
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742442784154.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shivaya-parameshwaraya-chandrashekaraya-namah-om)
+- **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736425677692.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shivaya-parameshwaraya-chandrashekaraya-namah-om-in-divine-voice)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735820452038.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shivaya-parameshwaraya-chandrashekaraya-namah-om)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,10 @@ Victory to Lord Rama, Lakshmana, Sita and Hanuman. Victory to the mighty son of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-lakshmana-janaki-jai-bolo.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696647523468.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-lakshmana-janaki-jai-bolo-hanuman-ki-anjani-putra-bhalabima-sung-by-ananth-v-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

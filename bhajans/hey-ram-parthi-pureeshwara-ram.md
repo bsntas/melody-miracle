@@ -49,6 +49,13 @@ Lord Rama, You are the loving prince of Mother Kausalya and beloved Sita. You lo
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-ram-parthi-pureeshwara-ram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751255166734.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hey-ram-parthi-purishwara-ram)
+- **Prasanthi Mandir** (4 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738640746592.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hey-ram-parthi-purishwara-ram-67a098eaf9687131d3fb9bdd)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_08_RAMA_SPRA_HE_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-parthi-pureeshwara-ram)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743990733.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-parthi-pureeshwara-ram-sung-by-ameya-deshpandey)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

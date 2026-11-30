@@ -46,6 +46,25 @@ God is Love; Love is God. Lord Sai is the indweller of the heart and is the sus
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prem-eshwar-hai-eshwar-prem.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Jan 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_01_17_04_SARVA_DHARMA_PREM_ESWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939c)
+- **Prasanthi Mandir** (12 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_12M_03_SARVA_DHARMA_PREM_ESHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939b)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10_05_SARVA_DHARMA_TARASHANKAR_PREM_ESWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939a)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413488387.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496849683.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321791702.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698335403.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231321325.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573148908.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871650428.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-eswar-prem-hai-sung-by-srishanth-shetty)
+- **Album** (Dr. P. Susheela Offerings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SUSHEELA_SRI_SAI_BHJ_VOL02_12_SARVA_DHARMA_PREM_ESWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb09398)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL02_12_SARVA%20DHARMA_PRIYAL_PREM_ESHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb09397)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_244_PREM_ISHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939d)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616739572583.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_73_PREM_ESWAR_HAI_ESWAR_PREM_HAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_050_PREM_ISHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

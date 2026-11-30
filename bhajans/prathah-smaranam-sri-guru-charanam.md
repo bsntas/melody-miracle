@@ -46,6 +46,22 @@ Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Me
 
 - [▶ 309 - Pratah Smaranam Sri Guru Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=lkOIJYm3SgA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746675671731.mp3) · [Source](https://www.sssmediacentre.org/listen/02-pratah-smaranam-sri-guru-charanam-681acea5c944ee7f8fa9d823)
+- **Prasanthi Mandir** (23 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737603583231.mp3) · [Source](https://www.sssmediacentre.org/listen/02-pratah-smaranam-sri-guru-charanam-678f7a52f968715b44fb99d9)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466821739.mp3) · [Source](https://www.sssmediacentre.org/listen/26-pratah-smaranam-sri-guru-charanam-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (3 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_03M_02_SAI_PRATAH_SMARANAM_SRI_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb0938a)
+- **Prasanthi Mandir** (16 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_16M_02_SAI_ASHWATH_PRATAH_SMARANAM_SRI_GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb09389)
+- **Prasanthi Mandir** (10 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_10M_02_RAVI_GURU_PRATAH_SMARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb09388)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/309_Pratah%20Smaranam%20Sri%20Guru%20Charanam.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231227671.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957717881.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-sung-by-sumukh-nandan)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_04_PRATAH_SMARNAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb09385)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL03_02_GURU_PRATAH_SMARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb09386)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_06_26_KARAOKE_06_PRATHAH_SMARANAM_SRI_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prathah-smaranam-sri-guru-charanam)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_013_Prathah%20Smaranam%20Sri%20Guru%20Charanam.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-guru-charanam-5f6d81e29e4c999cabb0938b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

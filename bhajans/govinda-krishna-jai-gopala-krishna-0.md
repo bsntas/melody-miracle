@@ -43,6 +43,16 @@ Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-krishna-jai-gopala-krishna-0.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756124130056.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-gopala-jai)
+- **Prasanthi Mandir** (27 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751027364414.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-gopala-jai)
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738555042309.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-gopala-jai-679c7b6cf96871fc28fb9b6c)
+- **Prasanthi Mandir** (27 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_27_07_KRISHNA_SAI_GOVINDA_KRISHNA_JAI_GOPALA_KRISHNA_JAI_GOVINDA_3.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-5f6d81e29e4c999cabb08cc0)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741685685.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300643604.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/170_Govinda%20Krishna%20Jai%20Gopala%20Krishna%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

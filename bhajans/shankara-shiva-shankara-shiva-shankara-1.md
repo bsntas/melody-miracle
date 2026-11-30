@@ -42,6 +42,31 @@ Salutations to Lord Shankara, also known as Shiva and Shambho who dances to the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shiva-shankara-shiva-shankara-1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755605960941.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (14 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752496554350.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (2 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748868444391.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (20 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745153839990.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (8 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741406538887.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (25 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740465948328.mp3) · [Source](https://www.sssmediacentre.org/listen/22-shankara-shiva-shankara-shiva-shankara-shambho)
+- **Prasanthi Mandir** (10 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739159814535.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankara-shiva-shankara-shiva-shankara-shambho-67a742dcf9687163d9fb9c73)
+- **Prasanthi Mandir** (3 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738585025497.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankara-shiva-shankara-shiva-shankara-shambho-679cc22ef96871b2cefb9b7a)
+- **Prasanthi Mandir** (14 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734148645529.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankara-shiva-shankara-shiva-shankara-shambho-6759b2621aa241455ac55e05)
+- **Prasanthi Mandir** (17 Jan 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_01_17_06_SHIVA_SHANKARA_SHIVA_2_SHANKARA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096af)
+- **Prasanthi Mandir** (29 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_29_10_SHIVA_SHANKARA_SHIVA_2_SHANKARA_SHAMBHO_P.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ae)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10_07_SHIVA_SHANKARA_SHIVA_2_SHANKARA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ad)
+- **Prasanthi Mandir** (19 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_19_M_18_ATP_SHIVA_SHANKARA_SHIVA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ac)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649285153.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749962181.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/97_Shankara%20Shiva%20Shankara.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb09927)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402750744.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235811474.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418241747.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959205603.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-sumukh-nandan)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_11_SHANKARA_SHIVA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ab)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BALVIKAS_05_06_03_SANKARA_SIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

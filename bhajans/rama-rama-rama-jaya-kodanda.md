@@ -51,6 +51,19 @@ Victory to Lord Rama, the one with the famous bow, Kodanda. Victory to Him, the 
 
 - [▶ 337 - Rama Rama Rama Jaya Kodanda Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=By03mq0Fk48)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749700944082.mp3) · [Source](https://www.sssmediacentre.org/listen/07-rama-rama-rama-jaya-kodanda-rama)
+- **Prasanthi Mandir** (31 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743393370467.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-rama-jaya-kodanda-rama-67e9f634c944eee515a9d31c)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739448838494.mp3) · [Source](https://www.sssmediacentre.org/listen/07-rama-rama-rama-jaya-kodanda-rama-67a74d6af96871fa62fb9cca)
+- **Prasanthi Mandir** (18 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737172409460.mp3) · [Source](https://www.sssmediacentre.org/listen/08-rama-rama-rama-jaya-kodanda-rama)
+- **Prasanthi Mandir** (28 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_28_06_RAMA_3_JAYA_KODANDA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama-5f6d81e29e4c999cabb094e0)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/337_Rama%20Rama%20Rama%20Jaya%20Kodanda%20Rama.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322259629.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402107693.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233720631.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958450711.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-jaya-kodanda-rama-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

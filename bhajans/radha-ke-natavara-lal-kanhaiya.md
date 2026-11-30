@@ -48,6 +48,14 @@ Lord Krishna (Kanhaiya), the Lord of Radha and Meera (devotees), the child of Go
 
 - [▶ 613 - Radha Ke Natavaralal Kanhaiya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iIu6D2f10Ug)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758629317429.mp3) · [Source](https://www.sssmediacentre.org/listen/05-radha-ke-natavaralal-kanhaiya)
+- **Prasanthi Mandir** (2 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748836897184.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radha-ke-natavaralal-kanhaiya)
+- **Prasanthi Mandir** (12 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741752002447.mp3) · [Source](https://www.sssmediacentre.org/listen/07-radha-ke-natavaralal-kanhaiya)
+- **Prasanthi Mandir** (23 Mar 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_03_23_04_KRISHNA_RADHA_KE_NATAVARA_LAL_KANHAIYA.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-ke-natavara-lal)
+- **Prasanthi Mandir** (27 Aug 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_08_27_07_KRISHNA_VALLABH_RADHA_KE_NATAVARA_LAL.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-ke-natavara-lal-5f6d81e29e4c999cabb093e2)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

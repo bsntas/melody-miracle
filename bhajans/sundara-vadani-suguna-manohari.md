@@ -51,6 +51,27 @@ Chant the name 'Om Shakthi Om' repeatedly, which extols the Divine Mother as Ma
 
 - [▶ 115 - Sundara Vadani Suguna Manohari | Radio Sai Bhajans](https://www.youtube.com/watch?v=wph2ZBqizE8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756297050641.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sundara-vadani-suguna-manohari)
+- **Prasanthi Mandir** (30 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751255682011.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sundara-vadani-suguna-manohari-6861f38fc944ee56baa9de41)
+- **Prasanthi Mandir** (28 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751114067281.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sundara-vadani-suguna-manohari)
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745812040520.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sundara-vadani-suguna-manohari)
+- **Prasanthi Mandir** (21 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740118184944.mp3) · [Source](https://www.sssmediacentre.org/listen/13-sundara-vadani-suguna-manohari)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736079952752.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sundara-vadani-suguna-manohari)
+- **Prasanthi Mandir** (30 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_30_10_DEVI_SUNDARA_VADANI_SUGUNA_MANOHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb097d2)
+- **Prasanthi Mandir** (24 May 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_05_24_06_DEVI_ASHWATH_SUNDARA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb097d1)
+- **Prasanthi Mandir** (26 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_26_04_DEVI_VINAY_SUNDARA_VADANI_SUGUNA_MANOHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb097d0)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492404106.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/115_Sundara%20Vadani%20Suguna%20Manohari.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb09939)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323506966.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694403551752.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246176328.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-sung-by-s-ravi-kumar-64fc25202c913004ae68e6c2)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246210499.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_186_SUNDARA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb097d3)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_126_SUNDARA_VADANI_SUGUNA_MANOHARI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_031_SUNDARA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadani-suguna-manohari-5f6d81e29e4c999cabb097d4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

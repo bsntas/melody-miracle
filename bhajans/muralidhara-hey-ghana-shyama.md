@@ -47,6 +47,11 @@ Salutations to You Lord Sai, resident of Parthi. You are none other than Lord 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/muralidhara-hey-ghana-shyama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697191129.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-hey-ghana-shyama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695866451275.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-hey-ghana-shyama-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

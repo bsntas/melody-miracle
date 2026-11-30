@@ -59,6 +59,21 @@ Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Ses
 
 - [▶ 149 - Vitthala Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=7hBsfoswiJA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755519232246.mp3) · [Source](https://www.sssmediacentre.org/listen/06-vitthala-narayana-narayana-sai-narayana)
+- **Prasanthi Mandir** (16 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750046524720.mp3) · [Source](https://www.sssmediacentre.org/listen/07-vitthala-narayana-narayana-sai-narayana)
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743511847319.mp3) · [Source](https://www.sssmediacentre.org/listen/08-vitthala-narayana-narayana-sai-narayana-67eb4854c944eedd48a9d34d)
+- **Prasanthi Mandir** (8 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736338781838.mp3) · [Source](https://www.sssmediacentre.org/listen/08-vitthala-narayana-narayana-sai-narayana-677b425ef96871387bfb97c6)
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733544265828.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vitthala-narayana-narayana-sai-narayana-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466682579.mp3) · [Source](https://www.sssmediacentre.org/listen/18-vittala-narayana-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492509493.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/149_Vitthala%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana-5f6d81e29e4c999cabb0995b)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246882510.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_289_VITTHALA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana-5f6d81e29e4c999cabb09866)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708506375200.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_148_VITTHALA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-narayana-5f6d81e29e4c999cabb09867)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

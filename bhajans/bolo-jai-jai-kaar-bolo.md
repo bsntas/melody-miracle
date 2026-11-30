@@ -53,6 +53,27 @@ Chant victory to Lord Sai Baba who is also Lord Ghana Shyama (Krishna), the sav
 
 - [▶ 284 - Bolo Jai Jai Kar Bolo Jai Jai Kar | Radio Sai](https://www.youtube.com/watch?v=JNhtFSq9ABA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759384761061.mp3) · [Source](https://www.sssmediacentre.org/listen/20-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (31 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756643483171.mp3) · [Source](https://www.sssmediacentre.org/listen/19-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (15 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755230935365.mp3) · [Source](https://www.sssmediacentre.org/listen/14-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (10 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752154238769.mp3) · [Source](https://www.sssmediacentre.org/listen/15-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (28 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751114293980.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (18 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750219253281.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (17 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744894815634.mp3) · [Source](https://www.sssmediacentre.org/listen/10-bolo-jai-jai-kar-bolo-jai-jai-kar)
+- **Prasanthi Mandir** (7 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738931396279.mp3) · [Source](https://www.sssmediacentre.org/listen/10-bolo-jai-jai-kar-bolo-jai-jai-kar-679d9dc6f96871f55efb9bc3)
+- **Prasanthi Mandir** (1 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735705995595.mp3) · [Source](https://www.sssmediacentre.org/listen/14-bolo-jai-jai-kar-bolo-jai-jai-kar-6763b1cd1aa2415a4cc5608d)
+- **Prasanthi Mandir** (2 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733112528604.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bolo-jai-jai-kar-bolo-jai-jai-kar-674343161aa24176d8c55bee)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_15_SAI_BOLO_JAIJAIKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-5f6d81e29e4c999cabb08aa8)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17_11_SAI_GURU_BOLO_JAIJAIKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-5f6d81e29e4c999cabb08aa7)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/284_Bolo%20Jai%20Jai%20Kar%20Bolo%20Jai%20Jai%20Kar.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694752397874.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170426982.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780441067.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-sung-by-srishanth-shetty)
+- **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_07_SAI_BOLO_JAIJAIKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-5f6d81e29e4c999cabb08aa5)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_022_Bolo%20Jai%20Jai%20Kar.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-jai-jai-kar-5f6d81e29e4c999cabb08aa9)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

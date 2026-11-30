@@ -78,6 +78,10 @@ You are Shiva, the atma lingam, symbol of the formless Absolute.
 - **Karaoke** (Reference Track 2 Pancham / D): [▶ Listen](https://media.radiosai.org/www/mp3download/Sarvadharma_Prayer_Reference_Track.mp3)
 - **Karaoke** (Gents Pitch 2 Pancham / D (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sarvadharma_Prayer_Karaoke_Track_D_Pancham.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_14_OM_TAT_SAT.mp3) · [Source](https://www.sssmediacentre.org/listen/om-tat-sat-5f6d81e29e4c999cabb092f8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,30 @@ Bow down to Lord Shiva who gives happiness and prosperity and who is the best
 
 - [▶ 353 - Om Shivaya Om Shivaya | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AndQpOkR07s)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Sep 2025 · evening · Sri Sathya Sai Baba): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759110097270.mp3) · [Source](https://www.sssmediacentre.org/listen/07-om-shivaya-om-shivaya-in-divine-voice)
+- **Prasanthi Mandir** (17 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750133114814.mp3) · [Source](https://www.sssmediacentre.org/listen/09-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746504266657.mp3) · [Source](https://www.sssmediacentre.org/listen/09-om-shivaya-om-shivaya-in-divine-voice)
+- **Prasanthi Mandir** (28 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743134645032.mp3) · [Source](https://www.sssmediacentre.org/listen/10-om-shivaya-om-shivaya-67e60096c944ee4951a9d2a2)
+- **Prasanthi Mandir** (26 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740544427262.mp3) · [Source](https://www.sssmediacentre.org/listen/19-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (19 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739945730373.mp3) · [Source](https://www.sssmediacentre.org/listen/13-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (8 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739018058199.mp3) · [Source](https://www.sssmediacentre.org/listen/13-om-shivaya-om-shivaya-67a7322af968719123fb9c53)
+- **Prasanthi Mandir** (25 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737807972607.mp3) · [Source](https://www.sssmediacentre.org/listen/15-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (4 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735964191723.mp3) · [Source](https://www.sssmediacentre.org/listen/16-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (24 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735046636701.mp3) · [Source](https://www.sssmediacentre.org/listen/28-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (8 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733662050493.mp3) · [Source](https://www.sssmediacentre.org/listen/14-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (30 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732970806227.mp3) · [Source](https://www.sssmediacentre.org/listen/11-om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (24 Nov 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732421237380.mp3) · [Source](https://www.sssmediacentre.org/listen/10-om-shivaya-om-shivaya-6742a6751aa2410226c55af3)
+- **Prasanthi Mandir** (19 Oct 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737550296520.mp3) · [Source](https://www.sssmediacentre.org/listen/15-om-shivaya-om-shivaya-6790e9d8f96871123ffb99fc)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_61_SHIVA_RAVI_OM_SHIVAYA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-5f6d81e29e4c999cabb092ec)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748023939.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/353%20-%20Om%20Shivaya%20Om%20Shivaya_Baba%20Sings.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698034973.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230368353.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_17_SHIVA_OM%20SHIVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-5f6d81e29e4c999cabb092ea)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957347022.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shivaya-om-shivaya-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

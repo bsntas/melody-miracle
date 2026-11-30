@@ -54,6 +54,32 @@ Glory to Lord Narayana, who is the beloved of His consort, Goddess Lakshmi, whos
 
 - [▶ 33 - Garuda Vahana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UzhHLon4ZHM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757767940655.mp3) · [Source](https://www.sssmediacentre.org/listen/12-garuda-vahana-narayana)
+- **Prasanthi Mandir** (5 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757074768363.mp3) · [Source](https://www.sssmediacentre.org/listen/06-garuda-vahana-narayana)
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756470425190.mp3) · [Source](https://www.sssmediacentre.org/listen/11-garuda-vahana-narayana-68b192a191f40448a371f134)
+- **Prasanthi Mandir** (2 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754140194853.mp3) · [Source](https://www.sssmediacentre.org/listen/13-garuda-vahana-narayana-688df7cf91f404a92471edc6)
+- **Prasanthi Mandir** (27 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753619610504.mp3) · [Source](https://www.sssmediacentre.org/listen/10-garuda-vahana-narayana-6885fcc391f404618171ed1b)
+- **Prasanthi Mandir** (24 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750737905567.mp3) · [Source](https://www.sssmediacentre.org/listen/09-garuda-vahana-narayana)
+- **Prasanthi Mandir** (7 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741352573957.mp3) · [Source](https://www.sssmediacentre.org/listen/13-garuda-vahana-narayana-67c44b2c9e3684f918efe22e)
+- **Prasanthi Mandir** (5 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738758808958.mp3) · [Source](https://www.sssmediacentre.org/listen/16-garuda-vahana-narayana)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737894348923.mp3) · [Source](https://www.sssmediacentre.org/listen/12-garuda-vahana-narayana-679616daf96871c638fb9a5d)
+- **Prasanthi Mandir** (18 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737204875995.mp3) · [Source](https://www.sssmediacentre.org/listen/12-garuda-vahana-narayana-678b8e95f96871936efb9952)
+- **Prasanthi Mandir** (9 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733747037582.mp3) · [Source](https://www.sssmediacentre.org/listen/09-garuda-vahana-narayana-6742fc791aa2414737c55afc)
+- **Prasanthi Mandir** (8 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733630485532.mp3) · [Source](https://www.sssmediacentre.org/listen/15-garuda-vahana-narayana)
+- **Prasanthi Mandir** (20 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_20_15_KRISHNA_GARUDA_VAHANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-5f6d81e29e4c999cabb08c19)
+- **Prasanthi Mandir** (21 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_21_10_KRISHNA_GURU_GARUDA_VAHANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-5f6d81e29e4c999cabb08c18)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412398829.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564668191.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/33_Garudavahana%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-5f6d81e29e4c999cabb098e7)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314834550.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172984127.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781494659.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_NARAYANA_GARUDA%20VAHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888546409.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469442763.mp3) · [Source](https://www.sssmediacentre.org/listen/garuda-vahana-narayana-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,16 @@ Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sus
 
 - [▶ 1941 - Sathya Sai Smaranam Smaranam Parthi Sai Smaranam | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNu46Dsu_OY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753933319559.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sathya-sai-smaranam-smaranam-parthi-sai-smaranam)
+- **Prasanthi Mandir** (24 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745470987023.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sathya-sai-smaranam-smaranam-parthi-sai-smaranam)
+- **Prasanthi Mandir** (28 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732766066142.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sathya-sai-smaranam-smaranam-parthi-sai-smaranam-6743df6e1aa2416b43c55c89)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_07_SAI_SATHYA_SAI_SMARANAM_WITH_ALAP.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-smaranam-smaranam)
+- **Prasanthi Mandir** (5 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_05_05_SATHYA_SAI_SMARANAM_2_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-smaranam-smaranam-5f6d81e29e4c999cabb0962a)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699755123.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-smaranam-smaranam-parthi-sai-smaranam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235346049.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-smaranam-smaranam-parthi-sai-smaranam-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

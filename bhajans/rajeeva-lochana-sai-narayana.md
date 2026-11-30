@@ -43,6 +43,12 @@ Worship the lotus-eyed Lord Narayana, who has incarnated as Lord Sathya Sai, the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rajeeva-lochana-sai-narayana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745379729308.mp3) · [Source](https://www.sssmediacentre.org/listen/02-rajeeva-lochana-sai-narayana)
+- **Prasanthi Mandir** (4 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_04_04_RAJEEVA_LOCHANA_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/rajeeva-lochana-sai-narayana)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417795327.mp3) · [Source](https://www.sssmediacentre.org/listen/rajeeva-lochana-sai-narayana-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

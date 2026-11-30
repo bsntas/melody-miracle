@@ -43,6 +43,11 @@ Glory to Lord Narayana, who bears the Conch and the Discus, who wears yellow sil
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankha-chakra-peetambara-dhari.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_380_SHANKH_CHAKRA_PITAMBAR.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616821769478.mp3) · [Source](https://www.sssmediacentre.org/listen/shankha-chakra-peetambara-dhari)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_254_SHANKHA_CHAKRA_PITAMBAR_DHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/shankha-chakra-peetambara-dhari-5f6d81e29e4c999cabb096b3)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

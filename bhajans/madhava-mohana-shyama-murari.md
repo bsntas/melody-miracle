@@ -44,6 +44,13 @@ Chant the names of Krishna who is the consort of Radha and who is the indweller 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-mohana-shyama-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742960370667.mp3) · [Source](https://www.sssmediacentre.org/listen/02-madhava-mohana-shyama-murari)
+- **Prasanthi Mandir** (10 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_10_03_KRISHNA_MADHAVA_MOHANA_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-shyama-murari)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696595324615.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-shyama-murari-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696594905.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-shyama-murari-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -54,6 +54,22 @@ Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is t
 
 - [▶ 297 - Rama Krishna Hari Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1Z5KYe5cMOM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752927669474.mp3) · [Source](https://www.sssmediacentre.org/listen/08-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (21 Jun 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750478485126.mp3) · [Source](https://www.sssmediacentre.org/listen/11-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747400695669.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (31 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743426509993.mp3) · [Source](https://www.sssmediacentre.org/listen/22-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (19 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742356955459.mp3) · [Source](https://www.sssmediacentre.org/listen/09-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (6 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736166705563.mp3) · [Source](https://www.sssmediacentre.org/listen/13-rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (26 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732593945354.mp3) · [Source](https://www.sssmediacentre.org/listen/09-rama-krishna-hari-narayana-6743d8981aa24115e7c55c46)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_12_RAMA_KRISHNA_HARI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana-5f6d81e29e4c999cabb094c9)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_12_KRISHNA_JUSTA_RAMA_KRISHNA_HARI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana-5f6d81e29e4c999cabb094c8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/297_Rama%20Krishna%20Hari%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402061781.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872326050.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958422730.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-hari-narayana-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

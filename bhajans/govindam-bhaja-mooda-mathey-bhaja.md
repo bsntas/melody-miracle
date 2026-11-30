@@ -49,6 +49,11 @@ O mind pray to Govinda (Krishna), the protector of cows. O mind, when the time
 
 - [▶ 596 - Govindam Bhaja Moodhamate | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n607OgN3YLY)
 
+## Media Centre
+
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1451129004_000022.mp3) · [Source](https://www.sssmediacentre.org/listen/govindam-bhaja-mudamathe)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_GOVINDAM_BHAJA_MUDHAMATE_04.mp3) · [Source](https://www.sssmediacentre.org/listen/govindam-bhaja-mudhamate)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

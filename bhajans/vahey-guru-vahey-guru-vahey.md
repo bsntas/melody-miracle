@@ -65,6 +65,29 @@ Always chant the names of the Divine Preceptor Vahey Guru, Lords Rama, Krishna,
 - [▶ 1927 - Vaheguru Vaheguru Vaheguru Ji Bolo|Buddha Poornima Special |Baba Sings|Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X4kh7By-XYg)
 - [▶ 262 - Vaheguru Vaheguru Vaheguruji Bolo | Radio Sai Bhajans](https://www.youtube.com/watch?v=1WhKbgW0BhU)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20002_14_BHAGAWAN_VAHE%20GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb09807)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_02_BHAGAWAN_VAHE%20GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb09809)
+- **Prasanthi Mandir** (15 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760532920767.mp3) · [Source](https://www.sssmediacentre.org/listen/13-vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Prasanthi Mandir** (25 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753446276963.mp3) · [Source](https://www.sssmediacentre.org/listen/09-vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Prasanthi Mandir** (10 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752154427703.mp3) · [Source](https://www.sssmediacentre.org/listen/17-vahe-guru-vahe-guru-vahe-guru-ji-bolo-in-divine-voice)
+- **Prasanthi Mandir** (12 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747042567817.mp3) · [Source](https://www.sssmediacentre.org/listen/04-vahe-guru-vahe-guru-vahe-guru-ji-bolo-in-divine-voice)
+- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745845656077.mp3) · [Source](https://www.sssmediacentre.org/listen/12-vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743512493745.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vahe-guru-vahe-guru-vahe-guru-ji-bolo-67eb4893c944ee661ea9d350)
+- **Prasanthi Mandir** (25 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740488634393.mp3) · [Source](https://www.sssmediacentre.org/listen/16-vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735821196188.mp3) · [Source](https://www.sssmediacentre.org/listen/13-vahe-guru-vahe-guru-vahe-guru-ji-bolo-in-divine-voice)
+- **Prasanthi Mandir** (20 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734667304260.mp3) · [Source](https://www.sssmediacentre.org/listen/07-vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731468047772.mp3) · [Source](https://www.sssmediacentre.org/listen/88-vahe-guru-vahe-guru-vahe-guru-ji-bolo-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (18 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_18_11_VAHEGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb0980c)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_59_GURU_LU_VAHEGURU_3_JI_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb0980b)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300219949.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/262_Vaheguru%20Vaheguru%20Vaheguruji%20Bolo.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb099cc)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_LU_SARVA%20DHARMA_VAHE%20GURU%20VAHE%20GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb0980d)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_VAHEGURU_03.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb0980f)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%2053_08_VAHEGURU%20VAHEGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo)
+- **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL03_09_VAHE_GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru-vahe-guru-ji-bolo-5f6d81e29e4c999cabb0980a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

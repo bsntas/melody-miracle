@@ -39,6 +39,10 @@ Narayana Veda Parayana
 
 Chant the many names of the Lord Krishna - Madhava, Gopala and Govinda, the protector and sustainer of all beings and the Lord of Radha. Chant the name of Hari and Narayana, the preacher of the Vedas.
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755835207895.mp3) · [Source](https://www.sssmediacentre.org/listen/07-radha-madhava-gopalana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

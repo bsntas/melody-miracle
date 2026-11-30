@@ -49,6 +49,17 @@ Chant Victory to our Divine Preceptor Sai Ram who is our mother, father, lord, r
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sadguru-sai-ram-jai-bolo.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746071506540.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sadguru-sai-ram-jai-bolo-sadguru-sai-ram)
+- **Prasanthi Mandir** (23 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742702213073.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sadguru-sai-ram-jai-bolo-sadguru-sai-ram-67de2e6cc944ee00a0a9d210)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737893148055.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sadguru-sai-ram-jai-bolo-sadguru-sai-ram-679614c5f9687172a8fb9a55)
+- **Prasanthi Mandir** (5 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733370870135.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sadguru-sai-ram-jai-bolo-sadguru-sai-ram-6743352c1aa2416313c55b96)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413729915.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-sairam-jai-bolo-sadguru-sairam-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696648203139.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-sairam-jai-bolo-sadguru-sairam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402197217.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-sairam-jai-bolo-sadguru-sairam-sung-by-prabhakar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418084118.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-sairam-jai-bolo-sadguru-sairam-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

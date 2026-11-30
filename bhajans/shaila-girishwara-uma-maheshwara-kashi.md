@@ -47,6 +47,26 @@ Salutations to Lord Shiva who is the Lord of Kashi (also known as Banares) and t
 - [▶ 1022 - Shaila Gireeshwara Uma Maheshwara | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWALxnRwB6w)
 - [▶ 209 - Shaila Gireeshwara Uma Maheshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=zGS3OMqudfk)
 
+## Media Centre
+
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_SAILA%20GIREESWARA%20.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-5f6d81e29e4c999cabb09650)
+- **Prasanthi Mandir** (16 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752638314831.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shaila-gireeshwara-uma-maheshwara)
+- **Prasanthi Mandir** (27 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745726283002.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shaila-gireeshwara-uma-maheshwara-680d8cfdc944eed87ba9d676)
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740614860266.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shaila-gireeshwara-uma-maheshwara)
+- **Prasanthi Mandir** (20 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740031724828.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shaila-gireeshwara-uma-maheshwara)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739190778927.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shaila-gireeshwara-uma-maheshwara-67a7445bf968714feafb9c84)
+- **Prasanthi Mandir** (7 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736253074011.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shaila-gireeshwara-uma-maheshwara-677b3f5df9687110a8fb97ad)
+- **Prasanthi Mandir** (26 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732593926267.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shaila-gireeshwara-uma-maheshwara-6743d8b51aa2415ffdc55c47)
+- **Prasanthi Mandir** (30 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_30_10_SHIVA_PRABHAKAR_SHAILA_GIRISHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-5f6d81e29e4c999cabb09654)
+- **Prasanthi Mandir** (30 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_30_08_SHIVA_VINAY_SHAILA_GIREESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-5f6d81e29e4c999cabb09653)
+- **Prasanthi Mandir** (6 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_06_08_SHIVA_SPRA_SHAILA_GIRISHWARA_UMA_MAHESWARA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-5f6d81e29e4c999cabb09652)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/209_Shaila%20Gireeshwara%20Uma%20Maheshwara.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322773362.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402531488.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699858526.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575347037.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873611820.mp3) · [Source](https://www.sssmediacentre.org/listen/shaila-girishwara-uma-maheswara-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

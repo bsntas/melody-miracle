@@ -43,6 +43,13 @@ Sai Mohana Gopala
 
 Glory to Lord Gopala (Krishna), the protector of cows who is hailed as Madhava. Glory to the enchanting son of Yashoda of the Yadu clan. Glory to the one who lifted the Govardana mountain to protect His devotees. The most beautiful Lord Sai is none other than Lord Gopala.
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760241247573.mp3) · [Source](https://www.sssmediacentre.org/listen/06-madhava-gopala-manamohana-gopala)
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747658730808.mp3) · [Source](https://www.sssmediacentre.org/listen/05-madhava-gopala-manamohana-gopala)
+- **Prasanthi Mandir** (7 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741319766715.mp3) · [Source](https://www.sssmediacentre.org/listen/06-madhava-gopala-manamohana-gopala-67c440b99e3684c4beefe21c)
+- **Prasanthi Mandir** (30 May 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_05_30_04_KRISHNA_MADHAVA_GOPALA_MANAMOHANA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-gopala-manamohana-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

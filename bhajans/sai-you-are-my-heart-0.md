@@ -34,6 +34,10 @@ He is in one, He is in all, you can see Him in everything
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-you-are-my-heart-0.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_08_SAI_YOU_ARE_MY_HEART_AND_SOUL.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-you-are-my-heart-and-soul)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

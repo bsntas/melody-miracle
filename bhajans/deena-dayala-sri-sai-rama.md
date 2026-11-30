@@ -51,6 +51,21 @@ O Lord Sri Rama, Sai Rama, You are merciful and kind towards the weak and the m
 
 - [▶ 1740 - Deena Dayala Sri Sai Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kOcqyejPymQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756871474882.mp3) · [Source](https://www.sssmediacentre.org/listen/05-deena-dayala-sri-sai-rama-jagadoddhara-prasanthi-rama)
+- **Prasanthi Mandir** (20 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747712699211.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deena-dayala-sri-sai-rama-jagadoddhara-prasanthi-rama)
+- **Prasanthi Mandir** (23 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742733832704.mp3) · [Source](https://www.sssmediacentre.org/listen/06-deena-dayala-sri-sai-rama-jagadoddhara-prasanthi-rama)
+- **Prasanthi Mandir** (7 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736221438041.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deena-dayala-sri-sai-rama)
+- **Prasanthi Mandir** (19 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_19_08_DEENA_DAYALA_SRI_SAI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-5f6d81e29e4c999cabb08b4c)
+- **Prasanthi Mandir** (15 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_15_04_SAI_RAMA_DEENA_DAYALA_SRI_SAI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-5f6d81e29e4c999cabb08b4b)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694522296773.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395864349.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-sung-by-prabhakar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415296035.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_406_DEENA_DAYALA_SHRI.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707848365164.mp3) · [Source](https://www.sssmediacentre.org/listen/deenadayala-sri-sai-rama)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_186_DEENA_DAYALA_SHRI.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dayala-sri-sai-rama-5f6d81e29e4c999cabb08b4e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -52,6 +52,16 @@ Protect us, O Lord Sathya Sai, You are the compassionate and merciful Lord of 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raksha-karo-bhagawan-sathya-sai.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_400_RAKSHA_KARO_BHAGVAN.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745326414759.mp3) · [Source](https://www.sssmediacentre.org/listen/08-raksha-karo-bhagawan-sathya-sai-bhagawan)
+- **Prasanthi Mandir** (14 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741925110572.mp3) · [Source](https://www.sssmediacentre.org/listen/11-raksha-karo-bhagawan-sathya-sai-bhagawan)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413623319.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-karo-bhagawan-sathya-sai-bhagawan-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417839777.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-karo-bhagawan-sathya-sai-bhagawan-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_400_RAKSHA_KARO_BHAGVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-karo-bhagawan-5f6d81e29e4c999cabb0946b)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707444131600.mp3) · [Source](https://www.sssmediacentre.org/listen/rakshakaro-bhagawan-satya-sai-bhagwan)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_210_RAKSHA_KARO_BHAGVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-karo-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

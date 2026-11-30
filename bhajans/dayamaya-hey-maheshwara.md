@@ -44,6 +44,10 @@ Hey Maheshwara (Shiva) you are full of compassion. You are also Shiva the embodi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dayamaya-hey-maheshwara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL05_05_SHIVA_KOTE_DAYAMAYA_HE_MAHESHA.mp3) · [Source](https://www.sssmediacentre.org/listen/dayamaya-hey-maheshwara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

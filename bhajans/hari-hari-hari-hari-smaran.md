@@ -47,6 +47,28 @@ Let the Mind dwell incessantly on the Lotus Feet of Hari, let the hands indulge 
 
 - [▶ 1958 - Hari Hari Hari Hari Smaran Karo | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ip2z4hwZx2E)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20002_05_BHAGAWAN_HARI%20HARI%20HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d76)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_06_BHAGAWAN_HARI%20HARI%20HARI%20HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d79)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_HARI-4SMARANKARO.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d78)
+- **Prasanthi Mandir** (19 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760877115253.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-hari-hari-hari-smarana-karo-in-divine-voice)
+- **Prasanthi Mandir** (4 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756957998966.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hari-hari-hari-hari-smarana-karo)
+- **Prasanthi Mandir** (9 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752038187664.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hari-hari-hari-hari-smarana-karo)
+- **Prasanthi Mandir** (9 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749474257644.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-hari-hari-hari-smarana-karo-6846bf85c944eedd86a9dbdb)
+- **Prasanthi Mandir** (22 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747918288554.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hari-hari-hari-hari-smarana-karo-in-divine-voice)
+- **Prasanthi Mandir** (13 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739419362647.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hari-hari-hari-hari-smarana-karo)
+- **Prasanthi Mandir** (24 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735046551048.mp3) · [Source](https://www.sssmediacentre.org/listen/27-hari-hari-hari-hari-smarana-karo)
+- **Prasanthi Mandir** (28 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732797509143.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-hari-hari-hari-smarana-karo-in-divine-voice-6743e9291aa241d948c55c8e)
+- **Prasanthi Mandir** (7 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_07_22_KRISHNA_HARI_4_SMARAN_KARO_P.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d7b)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17_07_KRISHNA_KAUSTUBH_HARI_4_SMARAN_KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d7a)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316779285.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129472144.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174812938.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_SRIRAM_KRISHNA_HARI%20HARI%20HARI%20HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d7c)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_HARI_HARI_01.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo-5f6d81e29e4c999cabb08d7d)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%2053_02_HARI%20HARI%20HARI%20SUMIRAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-hari-hari-smaran-karo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

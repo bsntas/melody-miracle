@@ -175,6 +175,10 @@ Shiva Loka Mavaapnoti Shivena Saha Modathe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vishwanathashtakam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733543133298.mp3) · [Source](https://www.sssmediacentre.org/listen/04-vishwanatha-ashtakam-stotram-by-rangareddy-dist-devotees)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

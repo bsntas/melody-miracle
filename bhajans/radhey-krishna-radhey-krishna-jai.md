@@ -51,6 +51,19 @@ Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victor
 
 - [▶ 701 - Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wxjFIL1YUTY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756613329455.mp3) · [Source](https://www.sssmediacentre.org/listen/05-radhe-krishna-radhe-krishna-jai-sri-krishna-radhe-radhe)
+- **Prasanthi Mandir** (10 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749527441787.mp3) · [Source](https://www.sssmediacentre.org/listen/04-radhe-krishna-radhe-krishna-jai-sri-krishna-radhe-radhe)
+- **Prasanthi Mandir** (8 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746675860165.mp3) · [Source](https://www.sssmediacentre.org/listen/03-radhe-krishna-radhe-krishna-jai-sri-krishna-radhe-radhe)
+- **Prasanthi Mandir** (15 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736946577201.mp3) · [Source](https://www.sssmediacentre.org/listen/13-radhe-krishna-radhe-krishna-jai-sri-krishna-radhe-radhe)
+- **Prasanthi Mandir** (27 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735271998678.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radhe-krishna-radhe-krishna-jai-sri-krishna-radhe-radhe)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492264265.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-radhe-krishna-jai-sri-krishna-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748447386.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-radhe-krishna-jai-sri-krishna-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698514749.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-radhe-krishna-jai-sri-krishna-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231707650.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-radhe-krishna-jai-sri-krishna-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872047755.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-krishna-radhe-krishna-jai-sri-krishna-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

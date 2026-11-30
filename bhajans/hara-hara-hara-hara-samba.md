@@ -45,6 +45,27 @@ Chant the name of Shiva the three-eyed destroyer of evil. He bears the Ganges an
 
 - [▶ 251 - Hara Hara Hara Hara Samba Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=yRc7pvkb0Ko)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750939712807.mp3) · [Source](https://www.sssmediacentre.org/listen/04-hara-hara-hara-hara-samba-shiva-685d2b80c944ee5eaba9dddf)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746620997486.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hara-hara-hara-hara-samba-shiva-681acd4cc944eeb493a9d816)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741264484455.mp3) · [Source](https://www.sssmediacentre.org/listen/04-hara-hara-hara-hara-samba-shiva-67a81e52f96871600cfb9d18)
+- **Prasanthi Mandir** (6 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736164459222.mp3) · [Source](https://www.sssmediacentre.org/listen/02-hara-hara-hara-hara-samba-shiva)
+- **Prasanthi Mandir** (17 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_17_05_SHIVA_HARA_4_SAMBA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d26)
+- **Prasanthi Mandir** (12 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_12_05_SHIVA_KAUSTUBH_HARA_4_SAMBA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d25)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_56_SHIVA_ATP_HARA_4_SAMBA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d24)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_03_SHIVA_GAJANAN_HARA_4_SAMBA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d23)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_04_SHIVA_ASHWATH_HARA_4_SAMBA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d22)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696161921481.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/251_Hara%20Hara%20Hara%20Hara%20Samba%20Shiva.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb099c1)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694398670353.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694569329.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174386502.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695953424488.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081840572.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_110_Hara%204%20Samba%20Shiva.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-5f6d81e29e4c999cabb08d27)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_04_HARA_HARA_HARA_HARA_SAMBA_SIVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-samba-shiva-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

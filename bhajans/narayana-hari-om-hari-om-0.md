@@ -49,6 +49,13 @@ O Lord Narayana, You are the Lord Sai who is the incarnation of Hari. You are 
 
 - [▶ 665 - Narayana Hari Om Hari Om Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=itey_ss7Okw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Jun 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_06_09_08_KRISHNA_NARAYANA_HARI_OM_3.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-om-hari-om-hari-om-5f6d81e29e4c999cabb09290)
+- **Prasanthi Mandir** (17 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_17_09_SAI_NARAYANA_HARI_OM_3.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-om-hari-om-hari-om)
+- **Prasanthi Mandir** (12 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_12_11_KRISHNA_SRAO_NARAYANA_HARI_OM_3_P.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-om-hari-om-hari-om-5f6d81e29e4c999cabb0928e)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229593101.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-om-hari-om-hari-om-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

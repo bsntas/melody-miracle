@@ -57,6 +57,23 @@ Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who 
 
 - [▶ 662 - Vitthala Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlvZvAF3wUQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756211350766.mp3) · [Source](https://www.sssmediacentre.org/listen/12-vitthala-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (23 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755921346839.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vitthala-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (24 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750768414305.mp3) · [Source](https://www.sssmediacentre.org/listen/13-vitthala-vitthala-hari-vitthala-685a7f25c944ee17d4a9dd93)
+- **Prasanthi Mandir** (22 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747887179193.mp3) · [Source](https://www.sssmediacentre.org/listen/10-vitthala-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (26 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742961828759.mp3) · [Source](https://www.sssmediacentre.org/listen/09-vitthala-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (1 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740801970856.mp3) · [Source](https://www.sssmediacentre.org/listen/08-vitthala-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (12 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733976284143.mp3) · [Source](https://www.sssmediacentre.org/listen/09-vitthala-vitthala-hari-vitthala-67586b241aa2411e5ec55d73)
+- **Prasanthi Mandir** (8 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733630938892.mp3) · [Source](https://www.sssmediacentre.org/listen/18-vitthala-vitthala-hari-vitthala-6752932c1aa2414870c55d0d)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467954757.mp3) · [Source](https://www.sssmediacentre.org/listen/83-vittala-vittala-hari-vittala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694403905942.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-vittala-hari-vittala-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246908761.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-vittala-hari-vittala-sung-by-s-ravi-kumar-64fc27fd2c9130524568e6dc)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246937207.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-vittala-hari-vittala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879713202.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-vittala-hari-vittala-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695960295062.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-vittala-hari-vittala-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

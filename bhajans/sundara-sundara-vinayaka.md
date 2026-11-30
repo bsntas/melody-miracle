@@ -52,6 +52,17 @@ Victory to Lord Ganesha who is very beautiful, who bestows everything good and a
 
 - [▶ 144 - Sundara Sundara Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=8RPLKofZqAI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742355478521.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sundara-sundara-vinayaka-67c11eec9e3684adcbefe1a5)
+- **Prasanthi Mandir** (23 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734924947909.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sundara-sundara-vinayaka-6761508e1aa24180bcc55f7a)
+- **Prasanthi Mandir** (21 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_21M_01_GANESHA_PRABHAKAR_SUNDARA_2_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka-5f6d81e29e4c999cabb097ca)
+- **Prasanthi Mandir** (3 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_03_01_GANESHA_ASHWATH_SUNDARA_SUNDARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka-5f6d81e29e4c999cabb097c9)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750366913.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/144_Sundara%20Sundara%20Vinayaka%20.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka-5f6d81e29e4c999cabb09956)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695960036557.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka-sung-by-sumukh-nandan)
+- **Instrumental** (Veena): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_01_GANESHA_SUNDARA_SUNDARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-vinayaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

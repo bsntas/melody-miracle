@@ -40,6 +40,11 @@ Shirdi (Parthi) Pureeshwara Sri Sai Bol
 
 Chant the names of Vahey Guru, Sathya Sai, Govinda, Gopala (names of Krishna) and the name of Lord Sai of Shirdi and Parthi.
 
+## Media Centre
+
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1498460429_1973_05_27_19_Vahe%20Guru%20Vahe%20Guru.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL54_10_VAHEGURU%20VAHEGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vaheguru-vaheguru)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

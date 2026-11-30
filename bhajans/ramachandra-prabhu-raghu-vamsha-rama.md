@@ -50,6 +50,16 @@ Oh Lord Rama! In the Raghu Dynasty You have incarnated as Lord Ramachandra, the 
 
 - [▶ 259 - Ramachandra Prabhu Raghuvamsha Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=rWa_8Kj5tkM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754193125311.mp3) · [Source](https://www.sssmediacentre.org/listen/05-ramachandra-prabhu-raghuvamsha-rama)
+- **Prasanthi Mandir** (18 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747572220183.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramachandra-prabhu-raghuvamsha-rama)
+- **Prasanthi Mandir** (6 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743918456210.mp3) · [Source](https://www.sssmediacentre.org/listen/03-ramachandra-prabhu-raghuvamsha-rama)
+- **Prasanthi Mandir** (1 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738411592354.mp3) · [Source](https://www.sssmediacentre.org/listen/04-ramachandra-prabhu-raghuvamsha-rama)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737461217551.mp3) · [Source](https://www.sssmediacentre.org/listen/04-ramachandra-prabhu-raghuvamsha-rama-678e3609f968710375fb99b2)
+- **Prasanthi Mandir** (2 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733111911611.mp3) · [Source](https://www.sssmediacentre.org/listen/03-ramachandra-prabhu-raghuvamsha-rama-674343581aa2416ebfc55bf2)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708190456937.mp3) · [Source](https://www.sssmediacentre.org/listen/ramachandra-prabhu-raghuvamsha-rama)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

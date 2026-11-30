@@ -46,6 +46,15 @@ Chant the name of the dark complexioned and soft natured Krishna, who is also kn
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shyamala-komala-krishna-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757649452498.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shyamala-komala-krishna-murari)
+- **Prasanthi Mandir** (23 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742702698392.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shyamala-komala-krishna-murari)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467437502.mp3) · [Source](https://www.sssmediacentre.org/listen/57-shyamala-komala-krishna-murari-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (22 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_22_20_KRISHNA_SHYAMALA_KOMALA_KRISHNA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/shyamala-komala-krishna-murari)
+- **Prasanthi Mandir** (23 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_23_04_KRISHNA_SHYAMALA_KOMALA_KRISHNA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/shyamala-komala-krishna-murari-5f6d81e29e4c999cabb09729)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323199442.mp3) · [Source](https://www.sssmediacentre.org/listen/shyamala-komala-krishna-murari-sung-by-p-srinivas)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

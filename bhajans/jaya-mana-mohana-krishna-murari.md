@@ -45,6 +45,11 @@ Victory to the enchanter of our minds, Lord Krishna, the vanquisher of demon Mu
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-mana-mohana-krishna-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758340000240.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-mana-mohana-krishna-murari)
+- **Prasanthi Mandir** (20 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_20_03_KRISHNA_JAYA_MANA_MOHANA_KRISHNA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-mana-mohana-krishna-murari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

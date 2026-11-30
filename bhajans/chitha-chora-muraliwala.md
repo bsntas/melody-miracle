@@ -56,6 +56,18 @@ Chant the many names of Lord Krishna, the stealer of hearts, the seat of conscio
 
 - [▶ 1182 - Chitta Chora Muraliwala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1VbtY0M68I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752206058391.mp3) · [Source](https://www.sssmediacentre.org/listen/05-chitta-chora-muralivala)
+- **Prasanthi Mandir** (5 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741179389028.mp3) · [Source](https://www.sssmediacentre.org/listen/11-chitta-chora-muralivala)
+- **Prasanthi Mandir** (1 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735736237494.mp3) · [Source](https://www.sssmediacentre.org/listen/15-chitta-chora-muralivala)
+- **Prasanthi Mandir** (22 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_22_18_KRISHNA_CHITTA_CHORA_MURALI_VALA.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala)
+- **Prasanthi Mandir** (8 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_08_05_KRISHNA_ASHWATH_CHITHACHORA_MURALI_VALA.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala-5f6d81e29e4c999cabb08adc)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170902958.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780654555.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_157_Chitta%20Chora%20Muraliwala.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala-5f6d81e29e4c999cabb08ade)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_146_CHITTACHORA_MURALIWALA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/chitha-chora-muralivala-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

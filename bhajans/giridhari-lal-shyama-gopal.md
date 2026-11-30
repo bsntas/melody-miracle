@@ -52,6 +52,18 @@ Chant the name of the handsome boy Gopala (Krishna) who is the supreme dancer a
 
 - [▶ 713 - Giridhari Lal Shyama Gopal | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_EYOMDg1NT0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757475707545.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhari-lal-shyama-gopal-natavaralal-madana-gopal)
+- **Prasanthi Mandir** (2 May 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746189769623.mp3) · [Source](https://www.sssmediacentre.org/listen/06-giridhari-lal-shyama-gopal-natavaralal-madana-gopal)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580357369.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581458285.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696161613403.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694398343153.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695693854030.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173342303.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal-sung-by-s-ravi-kumar)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_07_GIRIDHARI_LAL_SHYAMA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-lal-shyama-gopal)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

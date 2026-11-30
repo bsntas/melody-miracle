@@ -52,6 +52,16 @@ O Sai, Lord of Parthi, the one with eyes like Lotus, the one who has a beautif
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-vadana-sarasija-nayana.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-vadana-sarasija-nayana_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_03_04_SAI_SUNDARA_VADANA_SARASIJA_NAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-5f6d81e29e4c999cabb097cf)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_28_SAI_ATP_SUNDARA_VADANA_SARASIJA_NAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-5f6d81e29e4c999cabb097ce)
+- **Prasanthi Mandir** (108 Moments · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_108_MOMENTS_09_SAI_SUNDARA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-5f6d81e29e4c999cabb097cb)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL03_07_SAI_SUNDARA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246119098.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-sung-by-s-ravi-kumar-64fc24e72c91307f6a68e6c0)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246145173.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-sung-by-s-ravi-kumar)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL03_04_SAI_SUNDARA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-vadana-sarasija-nayana-5f6d81e29e4c999cabb097cd)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

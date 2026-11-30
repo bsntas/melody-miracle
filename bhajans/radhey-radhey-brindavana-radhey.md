@@ -46,6 +46,15 @@ O Radha of Brindavana, dance in the name of Gopala and Govinda - the names of Lo
 
 - [▶ 1129 - Radhe Radhe Brindavana Radhe | Holi Special | Krishna Bhajan #holispecial](https://www.youtube.com/watch?v=3M0ieVx_jy0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759494424237.mp3) · [Source](https://www.sssmediacentre.org/listen/11-radhe-radhe-brindavana-radhe)
+- **Prasanthi Mandir** (27 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745726686672.mp3) · [Source](https://www.sssmediacentre.org/listen/12-radhe-radhe-brindavana-radhe)
+- **Prasanthi Mandir** (17 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742184035091.mp3) · [Source](https://www.sssmediacentre.org/listen/08-radhe-radhe-brindavana-radhe-67d7837ac944ee742ea9d15a)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_414_RADHE_RADHE_BRINDAVANA_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-radhe-brindavana-radhe-5f6d81e29e4c999cabb09404)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707834293555.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-radhe-brindavana-radhe)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_175_RADHE_RADHE_BRINDAVANA_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-radhe-brindavana-radhe-5f6d81e29e4c999cabb09405)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,26 @@ This song praises Lord Sai as the most beautiful in the world, the one who is n
 
 - [▶ 348 - Sai Sundara Sundara | Radio Sai Bhajans](https://www.youtube.com/watch?v=dx6UMATOtY8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756729112238.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-sundara-sundara)
+- **Prasanthi Mandir** (4 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749009359888.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-sundara-sundara)
+- **Prasanthi Mandir** (9 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733746427198.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-sundara-sundara-6742fd3e1aa24156adc55aff)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466917864.mp3) · [Source](https://www.sssmediacentre.org/listen/31-sai-sundara-sundara-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (19 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_19_03_SHIVA_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095cd)
+- **Prasanthi Mandir** (11 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_11_AKHANDA_BHAJAN_15_SAI_SPRA_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095cc)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_16_SAI_ASHWATH_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095cb)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL03_02_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095c6)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/348%20-%20Sai%20Sundara%20Sundara.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb09a22)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234725705.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-sung-by-s-ravi-kumar)
+- **Album** (Sai Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_BHAJANS_14_SAI_SUNDARA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095c7)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_18_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095c8)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_09_03_SAI_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095c9)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%2073_05_SAI%20SUNDARA%20SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81f39e4c999cabb0f4ff)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_298_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095ce)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_170_SAI_SUNDARA_SUNDARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_138_SAI_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-sundara-sundara-5f6d81e29e4c999cabb095cf)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

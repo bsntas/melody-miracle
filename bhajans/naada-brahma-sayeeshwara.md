@@ -46,6 +46,23 @@ Glory to Lord Sai, the Lord of divine Music, the very embodiment of Lord Shiv
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/naada-brahma-sayeeshwara.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_166_NADA_BRAMHA_SAISHWARA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756871258031.mp3) · [Source](https://www.sssmediacentre.org/listen/04-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (10 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752154377778.mp3) · [Source](https://www.sssmediacentre.org/listen/16-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (19 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750335581848.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746622444336.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (12 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741751789262.mp3) · [Source](https://www.sssmediacentre.org/listen/06-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739276436586.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (17 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734407511205.mp3) · [Source](https://www.sssmediacentre.org/listen/05-nada-brahma-sayeeshwara)
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_42_SHIVA_SAI_ATP_NADABRAHMA_SAYEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-5f6d81e29e4c999cabb091fc)
+- **Prasanthi Mandir** (1 Apr 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_04_01_13_SHIVA_SAI_NADA_BRAHMA_SAYEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-5f6d81e29e4c999cabb091fb)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400776414.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228969041.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695866509352.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_166_NADA_BRAMHA_SAISHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-5f6d81e29e4c999cabb091fd)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_157_NADA_BRAHMA_SAISWARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

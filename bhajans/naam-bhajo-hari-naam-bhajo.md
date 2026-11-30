@@ -49,6 +49,16 @@ Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son 
 
 - [▶ 538 - Nam Bhajo Hari Nam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2NkD0jyFhKY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757908765373.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nam-bhajo-hari-nam-bhajo)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746708865512.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nam-bhajo-hari-nam-bhajo)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735387730694.mp3) · [Source](https://www.sssmediacentre.org/listen/05-nam-bhajo-hari-nam-bhajo)
+- **Prasanthi Mandir** (11 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_11_09_KRISHNA_SAI_NAM_BHAJO_HARI_NAM_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/nam-bhajo-hari-nam-bhajo)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400802934.mp3) · [Source](https://www.sssmediacentre.org/listen/nam-bhajo-hari-nam-bhajo-sung-by-prabhakar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417144153.mp3) · [Source](https://www.sssmediacentre.org/listen/nam-bhajo-hari-nam-bhajo-sung-by-srinivasulu)
+- **Album** (One to One): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_ONE%20TO%20ONE_07_NAMA%20BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/nam-bhajo-hari-nam-bhajo-5f6d81e29e4c999cabb091fe)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

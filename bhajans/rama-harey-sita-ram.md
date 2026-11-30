@@ -44,6 +44,11 @@ Chant the name of Lord Rama, the Lord of Sita, Radhey Shyam, the Lord of Radha. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-harey-sita-ram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754827953457.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-hare-sita-ram-shyama-hare-radhe-shyam)
+- **Prasanthi Mandir** (29 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745895573144.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-hare-sita-ram-shyama-hare-radhe-shyam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

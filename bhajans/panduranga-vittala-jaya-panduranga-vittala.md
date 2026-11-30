@@ -44,6 +44,10 @@ Victory to the Lord Panduranga Vittala, the shining one who attracts like the f
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/panduranga-vittala-jaya-panduranga-vittala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230695863.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jaya-panduranga-vittala-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

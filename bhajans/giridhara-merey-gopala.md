@@ -44,6 +44,13 @@ Chant the name my Lord Gopala, the one who lifted the hill, the Lord of Radh
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-merey-gopala.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_428_GIRIDHAR_MERE_GOPALA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746849730953.mp3) · [Source](https://www.sssmediacentre.org/listen/09-giridhara-mere-gopala-radhe-gopala-sai-gopala)
+- **Prasanthi Mandir** (20 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_20_08_KRISHNA_GIRIDHARA_MERE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-mere-gopala-5f6d81e29e4c999cabb08c49)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704553524634.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-mere-gopala)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_281_GIRIDHAR_MERE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-mere-gopala-5f6d81e29e4c999cabb08c4a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

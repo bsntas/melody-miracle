@@ -48,6 +48,18 @@ O Lord Sai Rama of Prashanthi, from whom the entire world seeks solace and libe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-sai-rama-sundara-naama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754970495016.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sri-sai-rama-sundara-nama)
+- **Prasanthi Mandir** (26 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748263348679.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sri-sai-rama-sundara-nama)
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738554411846.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sri-sai-rama-sundara-nama-679c7b05f96871565ffb9b69)
+- **Prasanthi Mandir** (23 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_23_04_SRI_SAI_RAMA_SUNDARA_NAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama)
+- **Prasanthi Mandir** (17 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_17_03_SRI_SAI_RAMA_SUNDARA_NAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama-5f6d81e29e4c999cabb09795)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300160843.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694403517586.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700683262.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959855238.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-sai-rama-sundara-nama-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,15 @@ Chant the name of the dark-hued Lord Krishna, protector of cows and the beloved 
 
 - [▶ 2379 - Neela Megha Shyama Krishna Gopala Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYXmfOeNNYo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752810882364.mp3) · [Source](https://www.sssmediacentre.org/listen/05-neela-megha-shyama-krishna-gopala-krishna-6879b08291f4047df371ebe4)
+- **Prasanthi Mandir** (21 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747832018785.mp3) · [Source](https://www.sssmediacentre.org/listen/09-neela-megha-shyama-krishna-gopala-krishna)
+- **Prasanthi Mandir** (8 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741438858212.mp3) · [Source](https://www.sssmediacentre.org/listen/08-neela-megha-shyama-krishna-gopala-krishna)
+- **Prasanthi Mandir** (7 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738930871158.mp3) · [Source](https://www.sssmediacentre.org/listen/07-neela-megha-shyama-krishna-gopala-krishna)
+- **Prasanthi Mandir** (20 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_20_07_SAI_NEELA_MEGHA_SHYAMA_KRISHNA_GOPALA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyama-krishna-gopala-krishna)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956715565.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyama-krishna-gopala-krishna-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,11 @@ Chant the name of Lord Krishna, the beloved of Radha, who walked the gardens (Br
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-krishna-kunja-vihari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757908580774.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-krishna-kunja-vihari)
+- **Prasanthi Mandir** (19 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745035227080.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-krishna-kunja-vihari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

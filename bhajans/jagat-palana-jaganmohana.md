@@ -50,6 +50,14 @@ Sing the various names of the Lord Krishna, Gopala, Keshava, Govinda, Janardhan
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagat-palana-jaganmohana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_496_JAGAT_PALANA_JAGANMOHANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746071069728.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jagat-palana-jagan-mohana)
+- **Prasanthi Mandir** (14 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_14_03_KRISHNA_SAI_JAGAT_PALANA_JAGAN_MOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jagan-mohana-5f6d81e29e4c999cabb08e81)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAO_KRISHNA_JAGATHPAALANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jagan-mohana-5f6d81e29e4c999cabb08e82)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_496_JAGAT_PALANA_JAGANMOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jaganmohana)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616736172697.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jagan-mohana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

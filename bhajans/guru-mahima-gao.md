@@ -51,6 +51,19 @@ Sing about the greatness of the eternal, universal and ever-blissful teacher, Sa
 - [▶ 2737 - Guru Mahima Gao | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pUxEms84Pxo)
 - [▶ 407 - Guru Mahima Gao Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=SGsyEWrh4Bc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753358184327.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guru-mahima-gao)
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748922334920.mp3) · [Source](https://www.sssmediacentre.org/listen/03-guru-mahima-gao)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737374512566.mp3) · [Source](https://www.sssmediacentre.org/listen/03-guru-mahima-gao-678e2febf968715d9efb9997)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_03_GURU_MAHIMA_GAVO.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-5f6d81e29e4c999cabb08cfe)
+- **Prasanthi Mandir** (13 Apr 2003 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1686538849809.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-64868a62d427b0f68d881fc5)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745750710.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316311013.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-sung-by-p-srinivas)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_357_GURU_MAHIMA_GAO.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-5f6d81e29e4c999cabb08cff)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611998193002.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_214_GURU_MAHIMA_GAO.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-mahima-gao-5f6d81e29e4c999cabb08d00)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

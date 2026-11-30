@@ -44,6 +44,11 @@ Welcome Sai Narayana grant us Your Darshan. You are Brahma, Vishnu, Shiva, Rama,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aao-sai-narayana-darshan-deejo.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_18_SHIVA_SAI_ATP_AO_SAI_NARAYANA_DARSHAN_DEEJO.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-sai-narayana-darshan-deejo)
+- **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SAMARPAN_NEPAL_07_AAO_SAI_NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-sai-narayan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

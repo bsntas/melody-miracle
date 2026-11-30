@@ -51,6 +51,16 @@ Glory to Lord Shiva who is also known as Mahadeva and Shambho, the one who ado
 
 - [▶ 782 - Shambho Mahadeva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kvbiG6VEslU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Feb 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708348740423.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-sung-by-chinese-devotess-chinese-new-year-program-feb-19-2024-sai-kulwant-hall-evening-prasanthi-nilayam)
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_04_SHIVA_ATP_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-3-chandrakaladhara-5f6d81e29e4c999cabb0965a)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_36_SHIVA_ATP_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-3-chandrakaladhara-5f6d81e29e4c999cabb09659)
+- **Prasanthi Mandir** (10 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_10_37_SHIVA_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-3-chandrakaladhara-5f6d81e29e4c999cabb09658)
+- **Prasanthi Mandir** (11 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_11_AKHANDA_BHAJAN_17_SHIVA_JUSTA_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-3-chandrakaladhara-5f6d81e29e4c999cabb09657)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_UO40_11_SHAMBO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambo-mahadeva)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_144_Shambo%20Mahadeva.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-3-chandrakaladhara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -60,6 +60,30 @@ Glory to Guru Nanak; whoever sings thus, that person becomes liberated. Accept m
 
 - [▶ 156 - Guru Nanak Ji Ki Jai Jai Kar | Radio Sai Bhajans](https://www.youtube.com/watch?v=0UGH3HW3Awk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758371158347.mp3) · [Source](https://www.sssmediacentre.org/listen/13-guru-nanak-ji-ki-jai-jai-kar)
+- **Prasanthi Mandir** (12 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757648955279.mp3) · [Source](https://www.sssmediacentre.org/listen/04-guru-nanak-ji-ki-jai-jai-kar)
+- **Prasanthi Mandir** (20 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747744930065.mp3) · [Source](https://www.sssmediacentre.org/listen/05-guru-nanak-ji-ki-jai-jai-kar)
+- **Prasanthi Mandir** (20 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745121389453.mp3) · [Source](https://www.sssmediacentre.org/listen/06-guru-nanak-ji-ki-jai-jai-kar-680454ecc944ee7abca9d5a9)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739448467463.mp3) · [Source](https://www.sssmediacentre.org/listen/05-guru-nanak-ji-ki-jai-jai-kar-67a74d45f968713e4efb9cc8)
+- **Prasanthi Mandir** (7 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736221678310.mp3) · [Source](https://www.sssmediacentre.org/listen/04-guru-nanak-ji-ki-jai-jai-kar-677a8b33f96871f894fb979d)
+- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_08_SARVA_DHARMA_GURU_NANAKJI_KI_JAIJAIKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d05)
+- **Prasanthi Mandir** (18 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_18M_06_SARVA_DHARMA_JUSTA_GURU_NANAK_JI_KI.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d04)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571782901.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682429261.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745783658.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300742901.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/156_Guru%20Nanak%20Ji%20Ki%20Jai%20Jai%20Kar.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174201209.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889251719.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081782879.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-sung-by-viswanath-a-s)
+- **Album** (Sacred): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_SACRED_SP_01_SARVA_DHARMA_GURU_NANAKJIKI.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d01)
+- **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL02_07_GURU_NANAKJI_KI_JAIJAIKAAR.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d02)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_240_GURU_NANAK_JI_KI_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d06)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_69_GURU_NANAK_JI_KI_JAI_JAI_KAAR_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_054_GURU_NANAK_JI_KI_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-nanakji-ki-jai-jai-kar-5f6d81e29e4c999cabb08d07)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

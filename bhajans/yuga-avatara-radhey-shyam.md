@@ -41,6 +41,13 @@ Parthi Pureeshwara Radhey Shyam [ Radhey Shyam ... ]
 
 Sing the name of Lord Sai of Parthi who is verily Lord Krishna (Shyam). Lord Sai is the incarnation of this Kali age, who destroys the fear of worldly afflictions and liberates us from all our sins.
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742010313814.mp3) · [Source](https://www.sssmediacentre.org/listen/03-yugavatara-radhe-shyam)
+- **Prasanthi Mandir** (15 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_15M_03_KRISHNA_SPRA_YUGA_AVATARA_RADHE_SHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/yuga-avathara-radhey-shyam)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408765221.mp3) · [Source](https://www.sssmediacentre.org/listen/yugavatara-radhe-shyama-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418750249.mp3) · [Source](https://www.sssmediacentre.org/listen/yugavatara-radhe-shyama-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

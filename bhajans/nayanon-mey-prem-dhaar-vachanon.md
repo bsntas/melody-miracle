@@ -43,6 +43,12 @@ Glory to Lord Sai, the embodiment of eternal and divine love, who fills our hear
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_478_NAYANO_MEIN_PREM_DHAR_VACHANO_MEIN.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759550324075.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nayanon-mey-prem-dhaar-vachanon)
+- **Prasanthi Mandir** (21 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753070049554.mp3) · [Source](https://www.sssmediacentre.org/listen/05-nayanon-mey-prem-dhaar-vachanon)
+- **Prasanthi Mandir** (29 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748491433671.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nayanon-mey-prem-dhaar-vachanon)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,18 @@ Victory to Lord Rama, the Prince of King Dasharatha. Lord Rama is the Jewel of t
 
 - [▶ 349 - Dasharathe Rama Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=Y9bvdpZr5Dw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747917850648.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dasharathe-rama-jaya-jaya-rama)
+- **Prasanthi Mandir** (1 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743479448286.mp3) · [Source](https://www.sssmediacentre.org/listen/04-dasharathe-rama-jaya-jaya-rama-67eb46bbc944eec569a9d33f)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733315669610.mp3) · [Source](https://www.sssmediacentre.org/listen/06-dasharathe-rama-jaya-jaya-rama)
+- **Prasanthi Mandir** (25 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_25M_06_RAMA_VINAY_DAASARATHE_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama-5f6d81e29e4c999cabb08b07)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/349%20-%20Dasharathe%20Rama%20Jaya%20Jaya%20Rama.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314241998.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171495952.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415019339.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910169381.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharathe-rama-jaya-jaya-rama-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

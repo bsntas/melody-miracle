@@ -47,6 +47,16 @@ Glory to Lord Sai of Shirdi and Parthi, the very embodiment of Om. O Sai, You a
 
 - [▶ 12 - Om Hari Om Sai Shankara Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lHENsEJ9-84)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746416503152.mp3) · [Source](https://www.sssmediacentre.org/listen/03-om-hari-om-sai-shankara-om-68181c1ac944ee1242a9d7ca)
+- **Prasanthi Mandir** (17 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742214609428.mp3) · [Source](https://www.sssmediacentre.org/listen/02-om-hari-om-sai-shankara-om)
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738554397868.mp3) · [Source](https://www.sssmediacentre.org/listen/02-om-hari-om-sai-shankara-om-679c7ae6f9687141ecfb9b68)
+- **Prasanthi Mandir** (28 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732766082074.mp3) · [Source](https://www.sssmediacentre.org/listen/03-om-hari-om-sai-shankara-om-6743df591aa2411961c55c88)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/12_Om%20Hari%20Om%20Sai%20Shankara%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/om-hari-om-sai-shankara-om)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871173011.mp3) · [Source](https://www.sssmediacentre.org/listen/om-hari-om-sai-shankara-om-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_508_OM_HARI_OM_SAI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-hari-om-sai-shankara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

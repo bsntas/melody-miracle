@@ -50,6 +50,24 @@ Victory to Lord Ganesha, son of Girija (Mother Parvathi) and Lord Shankara. W
 
 - [▶ 312 - Jaya Jaya Girija Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=6uGfEZ0HCVk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756816641773.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jaya-jaya-girija-bala-gajanana)
+- **Prasanthi Mandir** (11 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752236475803.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-girija-bala-gajanana)
+- **Prasanthi Mandir** (27 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748351475553.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-jaya-girija-bala-gajanana)
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744806212485.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-girija-bala-gajanana-67d0e9fbc944ee2882a9d0b5)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739275106472.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-girija-bala-gajanana-67a424d8f96871abe9fb9c23)
+- **Prasanthi Mandir** (17 Jan 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737084886407.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-girija-bala-gajanana-6789c1d4f9687124bbfb991e)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734004771923.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-girija-bala-gajanana-67586e5d1aa241e164c55d8a)
+- **Prasanthi Mandir** (26 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_26_01_GANESHA_JAYA_JAYA_GIRIJA_BALA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-5f6d81e29e4c999cabb08f3f)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_01_GANESHA_JUSTA_JAYA_JAYA_GIRIJA_BALA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-5f6d81e29e4c999cabb08f3e)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046581186.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694404289879.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/312_Jaya%20Jaya%20Girija%20Bala%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399647768.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416323112.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111768547.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-girija-bala-gajanana-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

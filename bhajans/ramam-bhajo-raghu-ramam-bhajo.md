@@ -54,6 +54,28 @@ Sing the name of Rama, who is the star of the Raghu clan, who is beloved son of 
 
 - [▶ 29 - Ramam Bhajo Raghu Ramam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-bmBv86odWA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759895724747.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (14 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755174166329.mp3) · [Source](https://www.sssmediacentre.org/listen/09-ramam-bhajo-raghu-ramam-bhajo-689dbf4991f4043b2d71ef52)
+- **Prasanthi Mandir** (21 Jun 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750478626078.mp3) · [Source](https://www.sssmediacentre.org/listen/12-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747660322318.mp3) · [Source](https://www.sssmediacentre.org/listen/11-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (2 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746158648364.mp3) · [Source](https://www.sssmediacentre.org/listen/08-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (4 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743771510276.mp3) · [Source](https://www.sssmediacentre.org/listen/18-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741265611566.mp3) · [Source](https://www.sssmediacentre.org/listen/10-ramam-bhajo-raghu-ramam-bhajo)
+- **Prasanthi Mandir** (30 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735531012471.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramam-bhajo-raghu-ramam-bhajo-6762a55a1aa241fac4c56058)
+- **Prasanthi Mandir** (26 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735185351731.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramam-bhajo-raghu-ramam-bhajo-676232e01aa2417668c55fe0)
+- **Prasanthi Mandir** (9 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733746906396.mp3) · [Source](https://www.sssmediacentre.org/listen/08-ramam-bhajo-raghu-ramam-bhajo-6742fcd11aa2411338c55afd)
+- **Prasanthi Mandir** (7 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733575134635.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramam-bhajo-raghu-ramam-bhajo-674307941aa2417059c55b3b)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749522268.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/29_Ramam%20Bhajo%20Raghuramam%20bhajo.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322420697.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699116177.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233773179.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872691891.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_17_M_06_RAMA_RAMAM%20BHAJO%20RAGHU%20RAMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-5f6d81e29e4c999cabb094fa)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_GURU_RAMA_RAMAM%20BHAJO%20RAGHU.mp3) · [Source](https://www.sssmediacentre.org/listen/ramam-bhajo-raghu-ramam-5f6d81e29e4c999cabb094fb)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

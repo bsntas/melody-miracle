@@ -48,6 +48,23 @@ We sing the glory of Lord Shiva (Shambho Mahadeva), the one who has consumed th
 
 - [▶ 76 - Shiva Shambho Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yx1UlZzIfso)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745066466932.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shiva-shambho-shambho-shiva-shambho-mahadeva-68038eb4c944ee22f8a9d598)
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742387993768.mp3) · [Source](https://www.sssmediacentre.org/listen/05-shiva-shambho-shambho-shiva-shambho-mahadeva-67dab59ac944ee7298a9d198)
+- **Prasanthi Mandir** (22 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737517452915.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-shambho-shambho-shiva-shambho-mahadeva)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735819473784.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shiva-shambho-shambho-shiva-shambho-mahadeva-676424ed1aa2414fecc560c6)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_04_SHIVA_SHAMBHO_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-5f6d81e29e4c999cabb09702)
+- **Prasanthi Mandir** (24 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_24M_10_SHIVA_SHAMBHO_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-5f6d81e29e4c999cabb09701)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_39_SHIVA_JUSTA_SHIVA_SHAMBHO_2.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-5f6d81e29e4c999cabb09700)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_11_SHIVA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-5f6d81e29e4c999cabb096ff)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300066957.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-shiva-shambo-mahadeva-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/76_Shiva%20Shambho%20Shambho.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700241839.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-shiva-shambo-mahadeva-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236211202.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-shiva-shambo-mahadeva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879122055.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-shiva-shambo-mahadeva-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959384050.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-shambho-shiva-shambo-mahadeva-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

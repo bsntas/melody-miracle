@@ -38,6 +38,11 @@ Sai Mukunda Sai Mukunda
 
 Chant the divine names of Radhey Govinda and Gopala. He is the one who attracts the mind and is the darling of Nanda. He is the one who is attractive to all the cowherd girls and is the darling of Gokula. Chant his name who has come down as Sai Mukunda to all his devotees, to help them cross the ocean of life and death.
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707924001479.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_212_RADHE_GOVIND_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-5f6d81e29e4c999cabb093ef)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,16 @@ Oh Giridhari, the son of Nanda and Yashoda The protector and sustainer of all th
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhari-hey-nandalala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745811784207.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhari-hey-nandalala-yashoda-key-bala-tribhuvana-pala)
+- **Prasanthi Mandir** (18 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734493179694.mp3) · [Source](https://www.sssmediacentre.org/listen/02-giridhari-hey-nandalala-yashoda-key-bala-tribhuvana-pala)
+- **Prasanthi Mandir** (19 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_19M_09_KRISHNA_GIRIDHARI_HE_NANDALALA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-he-nandalala)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_02_GIRIDHARI_HE_NANDALAL.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-he-nandalala-5f6d81e29e4c999cabb08c4c)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173308363.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-hey-nandalala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781629729.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-hey-nandalala-sung-by-srishanth-shetty)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_08_KRISHNA_GIRIDHARI_HE_NANDALAL.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-he-nandalala-5f6d81e29e4c999cabb08c4b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

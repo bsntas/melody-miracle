@@ -48,6 +48,13 @@ O mind, chant the name of the Lord Rama and Lord Sai.
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-man-bhajo-rama-ram.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajo-man-bhajo-rama-ram_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_19_03_RAMA_SAI_BHAJO_MAN_BHAJO_RAMA_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-5f6d81e29e4c999cabb08a3f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521021699.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751936020.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169678671.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

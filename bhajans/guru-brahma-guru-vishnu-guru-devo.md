@@ -49,6 +49,17 @@ Surrender to the Supreme Lord, Divine Preceptor Sai, who is Brahma (creator), Vi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-brahma-guru-vishnu-guru-devo.mp3)
 
+## Media Centre
+
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_GURUBRAHMA%20GURUVISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (16 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760616775284.mp3) · [Source](https://www.sssmediacentre.org/listen/03-guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (10 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760099580742.mp3) · [Source](https://www.sssmediacentre.org/listen/10-guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (6 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754452698019.mp3) · [Source](https://www.sssmediacentre.org/listen/06-guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (2 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748837009280.mp3) · [Source](https://www.sssmediacentre.org/listen/07-guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (19 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737293299372.mp3) · [Source](https://www.sssmediacentre.org/listen/11-guru-brahma-guru-vishnu-guru-devo-maheshwara)
+- **Prasanthi Mandir** (4 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_04_02_SAI_GURU_BRAHMA_GURU_VISHNU_GURUDEVO_MAHESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-brahma-guru-vishnu-gurudevo-maheshwara)
+- **Prasanthi Mandir** (8 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_08_10_SAI_GURU_BRAHMA_GURU_VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-brahma-guru-vishnu-gurudevo-maheshwara-5f6d81e29e4c999cabb08cee)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,11 @@ Chant the many names of Lord Krishna - Madhava, Natavara, Gopala and Govinda. P
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rhum-jhum-nacho-nanda-dular.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744463766611.mp3) · [Source](https://www.sssmediacentre.org/listen/21-rhum-jhum-nacho-nanda-dular)
+- **Prasanthi Mandir** (8 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744116221223.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rhum-jhum-nacho-nanda-dular)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

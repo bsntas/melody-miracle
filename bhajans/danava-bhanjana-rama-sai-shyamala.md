@@ -43,6 +43,18 @@ O charming and sweet Lord Rama, You annihilated the demons (Danavas). Victory to
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/danava-bhanjana-rama-sai-shyamala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749441762269.mp3) · [Source](https://www.sssmediacentre.org/listen/07-danava-bhanjana-rama-sai-shyamala-komala-ram)
+- **Prasanthi Mandir** (13 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747140955551.mp3) · [Source](https://www.sssmediacentre.org/listen/10-danava-bhanjana-rama-sai-shyamala-komala-ram-6823310fc944ee7749a9d8c3)
+- **Prasanthi Mandir** (10 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746880749351.mp3) · [Source](https://www.sssmediacentre.org/listen/05-danava-bhanjana-rama-sai-shyamala-komala-ram-681eb31dc944ee037ea9d866)
+- **Prasanthi Mandir** (5 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743825364892.mp3) · [Source](https://www.sssmediacentre.org/listen/09-danava-bhanjana-rama-sai-shyamala-komala-ram-67f09a16c944ee699ba9d3df)
+- **Prasanthi Mandir** (26 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742961319538.mp3) · [Source](https://www.sssmediacentre.org/listen/06-danava-bhanjana-rama-sai-shyamala-komala-ram)
+- **Prasanthi Mandir** (3 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738585226258.mp3) · [Source](https://www.sssmediacentre.org/listen/09-danava-bhanjana-rama-sai-shyamala-komala-ram-679cc506f968715bf3fb9b7c)
+- **Prasanthi Mandir** (31 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735648563366.mp3) · [Source](https://www.sssmediacentre.org/listen/14-danava-bhanjana-rama-sai-shyamala-komala-ram)
+- **Prasanthi Mandir** (26 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735216827608.mp3) · [Source](https://www.sssmediacentre.org/listen/13-danava-bhanjana-rama-sai-shyamala-komala-ram)
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_07_RAMA_DANAVA_BHANJANA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/danava-bhanjana-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

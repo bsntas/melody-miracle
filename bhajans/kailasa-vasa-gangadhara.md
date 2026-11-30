@@ -49,6 +49,13 @@ Glory to Lord Shiva who holds the holy river Ganges and who dwells in Kailasa i
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kailasa-vasa-gangadhara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755057607281.mp3) · [Source](https://www.sssmediacentre.org/listen/07-kailasavasa-gangadhara)
+- **Prasanthi Mandir** (11 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744343407301.mp3) · [Source](https://www.sssmediacentre.org/listen/04-kailasavasa-gangadhara-67f7ca13c944ee4494a9d49b)
+- **Prasanthi Mandir** (8 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739016415806.mp3) · [Source](https://www.sssmediacentre.org/listen/03-kailasavasa-gangadhara)
+- **Prasanthi Mandir** (7 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_07_19_SHIVA_KAILASAVASA_GANGADHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/kailasavasa-gangadhara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

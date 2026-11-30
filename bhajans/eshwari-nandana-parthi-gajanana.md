@@ -43,6 +43,14 @@ O Lord Sai, son of Mother Eshwaramba, You are verily Lord Ganesha, the elephant
 
 - [▶ 1934 - Eshwari Nandana Parthi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cOCKGOSiw50)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758805267970.mp3) · [Source](https://www.sssmediacentre.org/listen/07-eshwari-nandana-parthi-gajanana)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746793390554.mp3) · [Source](https://www.sssmediacentre.org/listen/01-eshwari-nandana-parthi-gajanana-680f5e38c944ee1fb6a9d6c1)
+- **Prasanthi Mandir** (7 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741349986458.mp3) · [Source](https://www.sssmediacentre.org/listen/01-eshwari-nandana-parthi-gajanana-67a820a2f968715761fb9d25)
+- **Prasanthi Mandir** (16 Dec 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734349797545.mp3) · [Source](https://www.sssmediacentre.org/listen/01-eshwari-nandana-parthi-gajanana-675c4f3a1aa2417008c55ea1)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694396057654.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwari-nandana-parthi-gajanana-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

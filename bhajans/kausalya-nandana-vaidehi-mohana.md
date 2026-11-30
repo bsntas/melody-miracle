@@ -46,6 +46,19 @@ The lotus-eyed Lord Rama, son of Kausalya and enchanter of Vaidehi (Sita) is t
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kausalya-nandana-vaidehi-mohana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_207_KAUSALYA_NANDANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_11_AKHANDA_BHAJAN_31_RAMA_GURU_KAUSALYA_NANDANA_VAIDEHI_MOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-5f6d81e29e4c999cabb0905c)
+- **Prasanthi Mandir** (27 Aug 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_08_27_03_RAMA_OM_PRASAD_KAUSALYA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-5f6d81e29e4c999cabb0905b)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_08_RAMA_KAUSALYA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-5f6d81e29e4c999cabb0905a)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694688926033.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696313297.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695787125117.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_RAMA_KAUSALYA%20NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_207_KAUSALYA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-5f6d81e29e4c999cabb0905e)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_104_KAUSALYA_NANDANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_087_KAUSALYA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalya-nandana-vaidehi-mohana-5f6d81e29e4c999cabb0905f)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

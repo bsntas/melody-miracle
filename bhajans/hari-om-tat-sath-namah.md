@@ -57,6 +57,35 @@ Understand O Mind, the Mantra 'Namah Shivaya' is the embodiment of that Suprem
 
 - [▶ 28 - Hari Om Tat Sat Namah Shivaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=st7dT36HtSI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754654654996.mp3) · [Source](https://www.sssmediacentre.org/listen/04-hari-om-tat-sat-namah-shivaya)
+- **Prasanthi Mandir** (2 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751428063686.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hari-om-tat-sat-namah-shivaya-686493d8c944ee828aa9de76)
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724472988.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hari-om-tat-sat-namah-shivaya)
+- **Prasanthi Mandir** (24 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742819194259.mp3) · [Source](https://www.sssmediacentre.org/listen/02-hari-om-tat-sat-namah-shivaya-67dff14cc944ee7e55a9d23d)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740575374787.mp3) · [Source](https://www.sssmediacentre.org/listen/14-hari-om-tat-sat-namah-shivaya)
+- **Prasanthi Mandir** (15 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739602187122.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hari-om-tat-sat-namah-shivaya)
+- **Prasanthi Mandir** (6 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736135008776.mp3) · [Source](https://www.sssmediacentre.org/listen/02-hari-om-tat-sat-namah-shivaya-67662a731aa241a114c5613a)
+- **Prasanthi Mandir** (1 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2014_01_01_04_SHIVA_HARI_OM_TAT_SAT_NAMAH_SHIVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya)
+- **Prasanthi Mandir** (14 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_14M_18_SHIVA_HARI_OM_TAT_SAT_NAMAH_SHIVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08dba)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02M_03_SHIVA_KESHAV_PRASAD_HARI_OM_TAT_SAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db9)
+- **Prasanthi Mandir** (7 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_07_02_SHIVA_RAVI_HARI_OM_TAT_SAT_P.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db8)
+- **Prasanthi Mandir** (8 Sep 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2003_09_08_DEVOTEES_02_HARI%20OM%20TAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db2)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_04_SHIVA_HARI_OM_TAT_SAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db5)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412751986.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745932859.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/28_Hari%20Om%20tat%20Sat.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb098e2)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495487883.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695026756.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696555675691.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175195614.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784973052.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697104395896.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-sung-by-viswanath-a-s)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_11_SHIVA_HARI_OM_TAT_SAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db6)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_75_SHIVA_HARI_OM_TATSAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db7)
+- **Album** (Sing Out): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_SING_OUT_15_OM_TAT_SAT.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08db3)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_111_Hari%20Om%20Tat%20Sat%20Namah%20Shivaya.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-tat-sat-namah-shivaya-5f6d81e29e4c999cabb08dbd)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

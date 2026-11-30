@@ -45,6 +45,16 @@ Worship the feet of Lord Sri Rama, Lord of Vaidehi, whose abode is Vaikunta. Lik
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-rama-charanam-sri-rama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751371235054.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhaje-686343b3c944ee6c3ea9de65)
+- **Prasanthi Mandir** (2 May 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746189114717.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhaje)
+- **Prasanthi Mandir** (6 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741232844734.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhaje-67a81c6ff96871107ffb9d0b)
+- **Prasanthi Mandir** (21 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734752561494.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhaje-6760e46d1aa241796ec55f3d)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414294514.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhajhe-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694245367258.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhajhe-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959803238.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-charanam-sri-rama-charanam-sri-rama-charanam-bhajhe-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

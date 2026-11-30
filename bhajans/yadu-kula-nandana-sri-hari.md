@@ -37,6 +37,10 @@ Krishna Krishna Sai Krishna Krishna
 
 O Lord Krishna of the Yadava clan, You are also known by different names as Madhava, Govinda, Gopala, Madhusudhana and Mohana. You are adored by Radha.
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Oct 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1729651841661.mp3) · [Source](https://www.sssmediacentre.org/listen/yadukula-nandana-sri-hari-madhava-sung-by-prabhakar-team)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

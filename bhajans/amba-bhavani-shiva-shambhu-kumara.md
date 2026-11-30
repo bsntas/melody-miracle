@@ -47,6 +47,16 @@ O Lord Ganesha, beloved son of Shiva and Mother Parvathi, You are the embodiment
 
 - [▶ 2035 - Amba Bhavani Shiva Shambu Kumara | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEL1gwv8WRQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752412153026.mp3) · [Source](https://www.sssmediacentre.org/listen/13-amba-bhavani-shiva-shambu-kumara-sri-gananatha-shantakara)
+- **Prasanthi Mandir** (2 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748866950301.mp3) · [Source](https://www.sssmediacentre.org/listen/01-amba-bhavani-shiva-shambu-kumara-sri-gananatha-shantakara-680f70d3c944ee7b8ea9d6f1)
+- **Prasanthi Mandir** (30 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738208057471.mp3) · [Source](https://www.sssmediacentre.org/listen/01-amba-bhavani-shiva-shambu-kumara-sri-gananatha-shantakara-679ae340f968712344fb9b07)
+- **Prasanthi Mandir** (14 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736859785156.mp3) · [Source](https://www.sssmediacentre.org/listen/19-amba-bhavani-shiva-shambu-kumara-sri-gananatha-shantakara)
+- **Prasanthi Mandir** (5 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_05M_01_GANESHA_AMBA_BHAVANI_SHIVA_SHAMBHU_KUMARA.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-bhavani-shiva-shambhu-kumara-5f6d81e29e4c999cabb0896c)
+- **Prasanthi Mandir** (11 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_11_01_GANESHA_JUSTA_AMBA_BHAVANI_SHIVA_SHAMBHU.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-bhavani-shiva-shambhu-kumara-5f6d81e29e4c999cabb0896b)
+- **Prasanthi Mandir** (Bhajan Albums · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_1979_BRN_STUDENTS_09_GANESHA_AMBA_BHAVANI_SHIVA_SHAMBHO_KUMARA.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-bhavani-shiva-shambhu-kumara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

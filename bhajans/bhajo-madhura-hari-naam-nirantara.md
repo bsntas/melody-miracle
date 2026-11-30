@@ -40,6 +40,23 @@ Hari Prashanthi Nivasi Ram
 
 Worship and recite forever the enchanting and sweet name of Lord Hari. There is no happiness and peace without chanting the sweet name of the Lord Sai, the resident of Prashanthi Nilayam, the abode of everlasting peace.
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757421076983.mp3) · [Source](https://www.sssmediacentre.org/listen/11-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam-68c010b091f40447de71f2b9)
+- **Prasanthi Mandir** (13 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755057948891.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam)
+- **Prasanthi Mandir** (15 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752582707824.mp3) · [Source](https://www.sssmediacentre.org/listen/12-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam)
+- **Prasanthi Mandir** (29 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748491412097.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741004380549.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam-67c43cc49e3684217defe1f7)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737376262150.mp3) · [Source](https://www.sssmediacentre.org/listen/13-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam)
+- **Prasanthi Mandir** (5 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733371684264.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhajo-madhura-hari-nam-nirantara-bhajo-madhura-hari-nam-674334e71aa2417f4bc55b92)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_19_KRISHNA_BHAJO_MADHUR_HARI_NAM_NIRANTAR.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-5f6d81e29e4c999cabb08a3e)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_13_KRISHNA_BHAJO_MADHURA_HARI_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-5f6d81e29e4c999cabb08a3d)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395308455.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696478000386.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169636787.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887034700.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909749294.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-madhura-hari-nam-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

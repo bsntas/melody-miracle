@@ -51,6 +51,13 @@ Sing the Glory of Lord Sai, the Incarnation of the Kali Age, son of Mother Esh
 
 - [▶ 1531 - Kaliyuga Avatara Sai Bhagawan | Aradhana Mahotsavam Offering #mustwatch](https://www.youtube.com/watch?v=tdjGeE2toZU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759489341785.mp3) · [Source](https://www.sssmediacentre.org/listen/02-kaliyuga-avatara-sai-bhagawan)
+- **Prasanthi Mandir** (4 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751600631582.mp3) · [Source](https://www.sssmediacentre.org/listen/03-kaliyuga-avatara-sai-bhagawan)
+- **Prasanthi Mandir** (23 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745380735644.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kaliyuga-avatara-sai-bhagawan)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_21_ESWARAMBA_KALI_YUGA_AVATARA_SAI_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/kali-yuga-avatara-sai-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

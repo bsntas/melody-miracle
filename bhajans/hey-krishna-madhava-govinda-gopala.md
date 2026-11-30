@@ -42,6 +42,20 @@ Chant the various names of Gopala, Govinda, Krishna, Madhava, the One who gives 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-krishna-madhava-govinda-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754452829239.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-krishna-madhava-govinda-gopala)
+- **Prasanthi Mandir** (20 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750391855686.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hey-krishna-madhava-govinda-gopala)
+- **Prasanthi Mandir** (12 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744431195694.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hey-krishna-madhava-govinda-gopala)
+- **Prasanthi Mandir** (9 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739103043105.mp3) · [Source](https://www.sssmediacentre.org/listen/05-hey-krishna-madhava-govinda-gopala)
+- **Prasanthi Mandir** (17 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734407669409.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hey-krishna-madhava-govinda-gopala-675eb01d1aa2414ee9c55ebf)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466605556.mp3) · [Source](https://www.sssmediacentre.org/listen/14-hey-krishna-madhava-govinda-gopala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (20 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_20_20_HE_KRISHNA_MADHAVA_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-krishna-madhava-govinda-gopala)
+- **Prasanthi Mandir** (13 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_13M_06_HE_KRISHNA_MADHAVA_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-krishna-madhava-govinda-gopala-5f6d81e29e4c999cabb08ddb)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175591748.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-madhava-govinda-gopala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954320287.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-madhava-govinda-gopala-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696471910331.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-madhava-govinda-gopala-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -56,6 +56,37 @@ Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or d
 
 - [▶ 712 - Namah Parvathi Pataye Hara Hara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DD8NbA7gTjE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759384834169.mp3) · [Source](https://www.sssmediacentre.org/listen/21-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (1 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759324704594.mp3) · [Source](https://www.sssmediacentre.org/listen/22-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (29 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756440226257.mp3) · [Source](https://www.sssmediacentre.org/listen/08-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (15 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752582933455.mp3) · [Source](https://www.sssmediacentre.org/listen/13-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (26 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748264739331.mp3) · [Source](https://www.sssmediacentre.org/listen/11-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745586274205.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (25 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740486568826.mp3) · [Source](https://www.sssmediacentre.org/listen/13-namah-parvati-pataye-hara-hara-67bda4799e36846d83efe125)
+- **Prasanthi Mandir** (20 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740031938620.mp3) · [Source](https://www.sssmediacentre.org/listen/14-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739449692972.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namah-parvati-pataye-hara-hara-67a74dcef968713f09fb9ccf)
+- **Prasanthi Mandir** (22 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737518433723.mp3) · [Source](https://www.sssmediacentre.org/listen/09-namah-parvati-pataye-hara-hara)
+- **Prasanthi Mandir** (6 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736166561546.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namah-parvati-pataye-hara-hara-67662bc11aa241598dc5613f)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733316310829.mp3) · [Source](https://www.sssmediacentre.org/listen/13-namah-parvati-pataye-hara-hara-674336d21aa241790cc55b9d)
+- **Prasanthi Mandir** (3 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_03_26_SHIVA_NAMAH_PARVATI_PATAYE_HARA_HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09209)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_31_SHIVA_ATP_NAMAH_PARVATI_PATAYE_HARA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09208)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_23_SHIVA_NAMAH_PARVATI_PATAYE_HARA_HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09207)
+- **Prasanthi Mandir** (21 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_21_21_SHIVA_NAMAH_PARVATI_PATAYE.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09206)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_58_SHIVA_ATP_NAMAH_PARVATI_PATAYE_HARA_HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09205)
+- **Prasanthi Mandir** (15 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_15_05_SHIVA_PRABHAKAR_NAMAH_PARVATI_PATAYE.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09204)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646111603.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697220137.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229000432.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487456103.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695866539598.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20002_08_SHIVA_NAMAH%20PARVATHY%20PATHAYE%20HA.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09200)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_301_SHIVA_NAMAH%20PARVATI%20PATAYE.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09201)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_11_05_SHIVA_NAMAH%20PARVATHI%20PATHAYE.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara-5f6d81e29e4c999cabb09202)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_06_26_KARAOKE_02_NAMAH_PARVATHI_PATHAYE.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvathi-pathaye)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_098_Namah%20Parvathy%20Pathaye%20Hara%20Hara.mp3) · [Source](https://www.sssmediacentre.org/listen/namah-parvati-pataye-hara-hara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

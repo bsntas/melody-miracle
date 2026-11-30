@@ -51,6 +51,21 @@ Chant various names of the Lord Krishna - Achyutha, Keshava, Rama, Narayana, Da
 
 - [▶ 346 - Hare Sai Hare Sai Sai Sai Hare Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=D2met0aajrc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749731018768.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hare-sai-hare-sai-sai-sai-hare-hare)
+- **Prasanthi Mandir** (29 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745899603587.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hare-sai-hare-sai-sai-sai-hare-hare)
+- **Prasanthi Mandir** (2 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743566152108.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hare-sai-hare-sai-sai-sai-hare-hare-67eb499dc944ee1674a9d359)
+- **Prasanthi Mandir** (8 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739016970332.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hare-sai-hare-sai-sai-sai-hare-hare)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733229046610.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hare-sai-hare-sai-sai-sai-hare-hare-67433d431aa2414a99c55bc2)
+- **Prasanthi Mandir** (4 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_04_30_KRISHNA_HARE_SAI_2_SAI_2_HARE_2.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-5f6d81e29e4c999cabb08d55)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_19_HARE_SAI_2_SAI_2_HARE_2.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-5f6d81e29e4c999cabb08d54)
+- **Prasanthi Mandir** (7 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_07_08_HARE_SAI_2_SAI_2_HARE_2.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-5f6d81e29e4c999cabb08d53)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696572060871.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316729865.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694639209.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696471664445.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-sai-hare-sai-sai-sai-hare-hare-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

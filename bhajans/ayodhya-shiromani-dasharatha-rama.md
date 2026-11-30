@@ -45,6 +45,18 @@ Sing the glory of the lotus-eyed Lord Rama, the son of Dasharatha and the crown 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ayodhya-shiromani-dasharatha-rama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747540227448.mp3) · [Source](https://www.sssmediacentre.org/listen/04-ayodhya-shiromani-dasharatha-ram)
+- **Prasanthi Mandir** (25 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742874388723.mp3) · [Source](https://www.sssmediacentre.org/listen/03-ayodhya-shiromani-dasharatha-ram)
+- **Prasanthi Mandir** (20 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_20_05_RAMA_AYODHYA_SHIROMANI_DASARATHA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563361822.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751682327.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779946655.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468710878.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-sung-by-abishek-h)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_358_AYODHYA_SHIROMANI.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-5f6d81e29e4c999cabb089d9)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_215_AYODHYA_SHIROMANI.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-shiromani-dasharatha-rama-5f6d81e29e4c999cabb089d7)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

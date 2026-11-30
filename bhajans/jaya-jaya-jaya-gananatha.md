@@ -44,6 +44,15 @@ Victory to the Lord of the Ganas, Lord Ganesha, the son of Lord Shiva and Mothe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-jaya-gananatha.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750909050158.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-jaya-gananatha-685b8d38c944ee5dbea9ddb0)
+- **Prasanthi Mandir** (25 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742905283876.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-jaya-gananatha-67c51db59e36847ceeefe246)
+- **Prasanthi Mandir** (26 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732593276457.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-jaya-jaya-gananatha-6743d9281aa2413360c55c4e)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046607755.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-jaya-gananatha-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593760227.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-jaya-gananatha-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955353984.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-jaya-gananatha-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

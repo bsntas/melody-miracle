@@ -48,6 +48,29 @@ Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zo
 
 - [▶ 31 - Sri Guru Parthivasa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SmYb0Gft6Tk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754192877686.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sri-guru-parthi-vasa-688ecce991f404002671edcf)
+- **Prasanthi Mandir** (28 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753706161533.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sri-guru-parthi-vasa)
+- **Prasanthi Mandir** (17 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750132530242.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sri-guru-parthi-vasa)
+- **Prasanthi Mandir** (24 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742788255533.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sri-guru-parthi-vasa-67dfee38c944ee7f55a9d232)
+- **Prasanthi Mandir** (8 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738986412899.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sri-guru-parthi-vasa-679e0310f96871d999fb9bcf)
+- **Prasanthi Mandir** (22 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737517646349.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sri-guru-parthi-vasa-678eff04f968716803fb99c2)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733141414133.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sri-guru-parthi-vasa-674341a81aa2414550c55be2)
+- **Prasanthi Mandir** (30 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732940011078.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sri-guru-parthi-vasa-bhajan-by-sivam-group)
+- **Prasanthi Mandir** (28 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_28M_05_SARVA_DHARMA_SRI_GURU_PARTHI_VASA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb0974a)
+- **Prasanthi Mandir** (6 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_06_03_SARVA_DHARMA_GURU_SRI_GURU_PARTHI_VASA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb09749)
+- **Prasanthi Mandir** (4 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_04_05_SARVA_DHARMA_SRIRAM_SRI_GURU_PARTHI_VASA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb09748)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/31_Shree%20Guru%20Parthivasa.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb098e5)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694403371652.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694244946797.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SRIRAM_SARVA%20DHARMA_SREE%20GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb0974b)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_54_PRATAH_SMARANAM_SRI_GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb09747)
+- **Album** (Sing Out): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_SING_OUT_06_SRI_GURU.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb09746)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_197_SRI_GURU_PARTHIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb0974d)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_123_SRI_GURU_PARTHI_VASA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_026_SRI_GURU_PARTHIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-guru-parthi-vasa-5f6d81e29e4c999cabb0974e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

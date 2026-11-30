@@ -47,6 +47,12 @@ Glory to the son of Eshwaramba, Lord Sathya Sai, who is verily Lord Krishna, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/eshwari-nandana-sai-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747571940746.mp3) · [Source](https://www.sssmediacentre.org/listen/05-eshwari-nandana-sai-gopala)
+- **Prasanthi Mandir** (30 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_30_04_KRISHNA_SAI_ESWARI_NANDANA_SAI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwari-nandana-sai-gopala)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696161331069.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwari-nandana-sai-gopala-sung-by-balaram-khamari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

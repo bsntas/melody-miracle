@@ -47,6 +47,15 @@ Chant the names of Lord Rama and Lord Krishna. Victory to Lord Rama and Radha's 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-harey-rama-harey-harey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_452_HARE_KRISHNA_HARE_RAMA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758427426705.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hare-krishna-hare-rama-hare-hare-hare-hare)
+- **Prasanthi Mandir** (15 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752582523687.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hare-krishna-hare-rama-hare-hare-hare-hare)
+- **Prasanthi Mandir** (2 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738469036069.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hare-krishna-hare-rama-hare-hare-hare-hare-679c73abf968711a81fb9b51)
+- **Prasanthi Mandir** (25 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732507497205.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hare-krishna-hare-rama-hare-hare-hare-hare)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743273210.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-krishna-hare-rama-hare-hare-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745843522.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-krishna-hare-rama-hare-hare-sung-by-aswath-narayan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,32 @@ Victory to Divine Mother Parvathi who is hailed as Ambe and Bhavani and who is�
 
 - [▶ 129 - Jai Jai Bhavani Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=WQu1bVH7xYA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759064776801.mp3) · [Source](https://www.sssmediacentre.org/listen/14-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (24 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758716672799.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (8 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757305782521.mp3) · [Source](https://www.sssmediacentre.org/listen/20-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (5 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757075259332.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (8 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754625108892.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (6 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751806688865.mp3) · [Source](https://www.sssmediacentre.org/listen/16-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (27 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751027494240.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jai-jai-bhavani-ma-ambe-bhavani-ma-685e7a9bc944ee204fa9de04)
+- **Prasanthi Mandir** (6 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749183987636.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (27 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745725853816.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740745545433.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jai-jai-bhavani-ma-ambe-bhavani-ma-67c11a969e36848d67efe19b)
+- **Prasanthi Mandir** (25 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740466070028.mp3) · [Source](https://www.sssmediacentre.org/listen/23-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (12 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736653889279.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jai-jai-bhavani-ma-ambe-bhavani-ma-6781e2a5f96871c7b4fb9847)
+- **Prasanthi Mandir** (15 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734266313769.mp3) · [Source](https://www.sssmediacentre.org/listen/17-jai-jai-bhavani-ma-ambe-bhavani-ma)
+- **Prasanthi Mandir** (26 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706271601797.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-01-january-26-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694404189552.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696214792745.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/129_Jai%20Jai%20Bhavani%20Maa%20Ambe%20Bhavani%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-ma)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317718791.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129953091.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694224534518.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_16_06_DEVI_JAI%20JAI%20BHAVANI%20MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-ma-5f6d81e29e4c999cabb08ea4)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_06_DEVI_JAI%20JAI%20BHAVANI%20MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472080036.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-bhavani-maa-ambe-bhavani-maa-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

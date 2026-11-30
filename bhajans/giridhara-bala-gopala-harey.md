@@ -45,6 +45,12 @@ Glory to Lord Krishna, the cowherd boy who danced with the Gopis and the one wh
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-bala-gopala-harey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_444_GIRIDHAR_BALA_GOPALA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750422953408.mp3) · [Source](https://www.sssmediacentre.org/listen/13-giridhara-bala-gopala)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_444_GIRIDHAR_BALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-gopala)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_264_GIRIDHAR_BALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-bala-gopala-5f6d81e29e4c999cabb08c2a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

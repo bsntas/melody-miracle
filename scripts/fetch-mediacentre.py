@@ -18,13 +18,16 @@ write matches each post's title to a bhajan and records, per bhajan:
   - a "## Media Centre" section in the markdown ("- **Prasanthi Mandir**
     (18 Oct 2005 · Students): [▶ Listen](mp3) · [Source](post)" lines, read
     back by build-bhajans.py as audio tracks with a source link). Kinds:
-    Swami's Voice, Prasanthi Mandir (dated Mandir recordings and the
-    students' albums), Album (devotees' and other albums) and Bhajan Tutor;
+    Swami's Voice (incl. bhajans He sang in discourses), Prasanthi Mandir
+    (dated Mandir recordings, live sessions from 2024 on, the students'
+    albums), Album (devotees' and other albums), Instrumental, Karaoke and
+    Bhajan Tutor;
   - deity, raga, beat, tempo, pitch and meaning where the bhajan has none
     (never overwriting Sai Rhythms data), noted in that section.
 Re-running replaces every Media Centre section, so the result mirrors the site.
 """
 
+import hashlib
 import html
 import importlib.util
 import json
@@ -142,14 +145,17 @@ def crawl(refresh=False):
 
 
 def post_path(url):
-    return os.path.join(POSTS, url.rstrip('/').rsplit('/', 1)[-1] + '.json')
+    name = url.rstrip('/').rsplit('/', 1)[-1]
+    if len(name) > 200:  # a few event posts have slugs past the filesystem's name limit
+        name = name[:160] + '-' + hashlib.sha1(name.encode()).hexdigest()[:12]
+    return os.path.join(POSTS, name + '.json')
 
 
 # ── write ─────────────────────────────────────────────────────────────────────
 
 # .md heading of each track kind (build-bhajans.py TRACK_KINDS reads them back)
 HEADINGS = {'golden': "Swami's Voice", 'mandir': 'Prasanthi Mandir', 'album': 'Album',
-            'tutorial': 'Bhajan Tutor'}
+            'instrumental': 'Instrumental', 'karaoke': 'Karaoke', 'tutorial': 'Bhajan Tutor'}
 GOLDEN = re.compile(r'baba sings|divine voice|swami sings|bhagawan sings', re.I)
 SWAMI = re.compile(r'^(?:bhagawan\s+)?(?:sri\s+)?sathya\s+sai\s+baba$|^swami$', re.I)
 # Recordings from Prasanthi Nilayam itself; other albums (by devotees, choirs, …)
@@ -169,21 +175,39 @@ def recording_date(file_name):
 
 def track(post):
     """{type, label, url, source, sort} for a bhajan post, or None for posts
-    that aren't a bhajan recording (discourses, talks, …)."""
-    genre = post.get('genre', '')
-    if not post.get('audio') or not genre.lower().startswith('bhajans'):
+    that aren't a bhajan recording (discourses, talks, songs, …)."""
+    genre, meta = post.get('genre', ''), post.get('meta', {})
+    if not post.get('audio'):
+        return None
+    src = {'url': post['audio'], 'source': post['url']}
+    artiste = meta.get('album_artiste', '')
+    # Live Mandir sessions (2024 on) carry no genre, just a LIVE_2025_03_21_PM group
+    live = re.match(r'LIVE_(\d{4})_(\d\d)_(\d\d)(?:_(AM|PM))?$', post.get('group', ''))
+    if live and not genre:
+        if meta.get('audioType', '').lower() != 'bhajans':
+            return None
+        y, mo, d, half = live.groups()
+        when = f'{int(d)} {MONTHS[int(mo) - 1]} {y}' + {'AM': ' · morning', 'PM': ' · evening'}.get(half, '')
+        label = ' · '.join(x for x in (when, artiste) if x)
+        return {'type': 'mandir', 'label': label, 'sort': f'{y}{mo}{d}{half or ""}', **src}
+    if genre == 'Discourses > Bhajans':   # Swami singing during His discourses
+        return {'type': 'golden', 'label': 'Discourse', 'sort': '', **src}
+    if genre == 'Instrumental > Bhajan':
+        return {'type': 'instrumental', 'label': meta.get('instrument', ''), 'sort': '', **src}
+    if not genre.lower().startswith('bhajans'):
         return None
     sub = genre.split('>')[-1].strip()
-    meta = post.get('meta', {})
-    artiste = meta.get('album_artiste', '')
     if re.search(r'tutor|classroom', sub, re.I):
         lang = re.search(r'\(\s*(\w+)\s*\)', sub)
         label = f'Bhajan Tutor · {lang.group(1)}' if lang else (post.get('group') or sub)
-        return {'type': 'tutorial', 'label': label, 'url': post['audio'], 'source': post['url'], 'sort': ''}
-    album = post.get('album') or post.get('group') or sub
+        return {'type': 'tutorial', 'label': label, 'sort': '', **src}
+    # "Anirudh Srinivasan | Prasanthi Mandir Bhajans": the part before the bar names it
+    album = (post.get('album') or post.get('group') or sub).split(' | ')[0].strip()
     if SWAMI.match(artiste.strip()) or GOLDEN.search(f"{sub} {post.get('group', '')} {album} {post['title']}"):
         label = '' if album.lower() in PRASANTHI_ALBUMS else album
-        return {'type': 'golden', 'label': label, 'url': post['audio'], 'source': post['url'], 'sort': ''}
+        return {'type': 'golden', 'label': label, 'sort': '', **src}
+    if re.search(r'karaoke', f'{album} {sub}', re.I):  # practice tracks, with Sai Rhythms' karaoke
+        return {'type': 'karaoke', 'label': album, 'sort': '', **src}
     key, date = recording_date(meta.get('file_name'))
     # the Institute's students sing in the Mandir; their albums count as Prasanthi too
     prasanthi = (key or album.lower() in PRASANTHI_ALBUMS or sub.lower() in PRASANTHI_ALBUMS
@@ -192,8 +216,7 @@ def track(post):
     # "Devotees" says nothing an album name doesn't ("Bhajans by Devotees · Devotees")
     who = '' if artiste.lower() == 'devotees' or artiste.lower() in where.lower() else artiste
     label = ' · '.join(x for x in (where, who) if x)
-    return {'type': 'mandir' if prasanthi else 'album', 'label': label, 'url': post['audio'],
-            'source': post['url'], 'sort': key}
+    return {'type': 'mandir' if prasanthi else 'album', 'label': label, 'sort': key, **src}
 
 
 def dedupe_key(t, post):
@@ -317,7 +340,7 @@ def write(dry=False):
         else:
             skipped['(title not matched)'] += 1
 
-    rank = {'golden': 0, 'mandir': 1, 'album': 2, 'tutorial': 3}
+    rank = {'golden': 0, 'mandir': 1, 'album': 2, 'instrumental': 3, 'karaoke': 4, 'tutorial': 5}
     result = {}
     for b_id, items in per_bhajan.items():
         seen, tracks = set(), []

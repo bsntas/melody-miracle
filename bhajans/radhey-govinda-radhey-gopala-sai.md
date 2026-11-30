@@ -50,6 +50,20 @@ Chant the name of the Lord Krishna, the Lord of Radha and the protector of al
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Radhey_Govinda_Radhey_Gopala_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6 Pancham / A (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Radhey_Govinda_Radhey_Gopala_Ladies_Karaoke_A_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757335372249.mp3) · [Source](https://www.sssmediacentre.org/listen/14-radhe-govinda-radhe-gopala-sai-ram)
+- **Prasanthi Mandir** (16 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755348610833.mp3) · [Source](https://www.sssmediacentre.org/listen/10-radhe-govinda-radhe-gopala-sai-ram)
+- **Prasanthi Mandir** (24 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750737422188.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radhe-govinda-radhe-gopala-sai-ram)
+- **Prasanthi Mandir** (16 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736999820832.mp3) · [Source](https://www.sssmediacentre.org/listen/07-radhe-govinda-radhe-gopala-sai-ram)
+- **Prasanthi Mandir** (30 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735530876466.mp3) · [Source](https://www.sssmediacentre.org/listen/05-radhe-govinda-radhe-gopala-sai-ram)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467221194.mp3) · [Source](https://www.sssmediacentre.org/listen/45-radhe-govinda-radhe-gopala-sai-rama-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01_06_KRISHNA_KESHAV_PRASAD_RADHE_GOVINDA_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-radhe-gopala-sai-rama-5f6d81e29e4c999cabb093fe)
+- **Prasanthi Mandir** (29 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_29_07_KRISHNA_KAUSTUBH_RADHE_GOVINDA_RADHE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-radhe-gopala-sai-rama-5f6d81e29e4c999cabb093fd)
+- **Prasanthi Mandir** (13 Apr 2003 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1686547468668.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-radhe-gopala-sai-rama)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573452105.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-radhe-gopala-sai-rama-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417717670.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-radhe-gopala-sai-rama-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

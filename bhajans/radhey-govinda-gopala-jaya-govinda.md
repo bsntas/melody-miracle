@@ -49,6 +49,17 @@ Chant the names of Lord Gopala (Krishna), the one who tends to cows, Lord of Ra
 
 - [▶ 260 - Radhey Govinda Gopala Jaya Govinda Radhey Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=H6Or8JReXf4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742820259190.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radhe-govinda-gopala-jaya-govinda-radhe-gopala-67dff1bac944ee7bb1a9d241)
+- **Prasanthi Mandir** (16 Dec 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734351628712.mp3) · [Source](https://www.sssmediacentre.org/listen/08-radhe-govinda-gopala-jaya-govinda-radhe-gopala)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_15_KRISHNA_RADHE_GOVINDA_GOPALA_JAYA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala-5f6d81e29e4c999cabb093f1)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07M_09_KRISHNA_RADHE_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala-5f6d81e29e4c999cabb093f0)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/260_Radhey%20Govinda%20Gopala%20Jaya%20Govinda%20Radhey%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573307051.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_355_RADHE_GOVIND_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala-5f6d81e29e4c999cabb093f2)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_251_RADHE_GOVIND_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-jaya-govinda-radhe-gopala-5f6d81e29e4c999cabb093f3)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

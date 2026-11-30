@@ -48,6 +48,21 @@ Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lor
 
 - [▶ 365 - Bhajo Bhajo Vitthala Panduranga Vitthala | Radio Sai Bhajans](https://www.youtube.com/watch?v=yRv9WYeVfww)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752755077060.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhajo-bhajo-vitthala-panduranga-vitthala)
+- **Prasanthi Mandir** (24 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742788993757.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhajo-bhajo-vitthala-panduranga-vitthala-67dfeeafc944eec073a9d236)
+- **Prasanthi Mandir** (5 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741178663950.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhajo-bhajo-vitthala-panduranga-vitthala)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733141657131.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhajo-bhajo-vitthala-panduranga-vitthala)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520993084.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563443952.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/365%20-%20Bhajo%20Bhajo%20Vitthala%20Panduranga%20Vitthala.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-5f6d81e29e4c999cabb09a33)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694269419644.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751908190.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169577864.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886977539.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909641989.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-bhajo-vittala-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

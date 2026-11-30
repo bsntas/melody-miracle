@@ -49,6 +49,17 @@ O Lord Rama, Prince of King Dasharatha, O Lord of Sita, You are constantly w
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dasharatha-ram-janaki-ram.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_420_DASHARATHA_RAM_JANAKI_RAM.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749872688189.mp3) · [Source](https://www.sssmediacentre.org/listen/03-dasharatha-ram-janaki-ram-684cd321c944ee06e4a9dc4f)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737892434138.mp3) · [Source](https://www.sssmediacentre.org/listen/02-dasharatha-ram-janaki-ram)
+- **Prasanthi Mandir** (30 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_30_05_RAMA_DASARATHA_RAM_JANAKI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-ram-janaki-ram)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517362185.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-ram-janaki-ram-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171466500.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-ram-janaki-ram-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910136950.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-ram-janaki-ram-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_420_DASHARATHA_RAM_JANAKI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/dasaratha-ram-janaki-ram-5f6d81e29e4c999cabb08afa)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_262_DASHARATHA_RAM_JANAKI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/dasaratha-ram-janaki-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

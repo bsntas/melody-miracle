@@ -52,6 +52,28 @@ Protect me Lord Ganesha, the Lord of Ganaas, who has an elephant head and is th
 - [▶ 410 - Lambodara Gananatha Gajanana Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=AQ1XLCIYGVo)
 - [▶ 342 - Lambodara Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=S834O7wirCs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743479000937.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-gananatha-gajanana-67ce5e6fc944ee3998a9d056)
+- **Prasanthi Mandir** (9 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739102003382.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-gananatha-gajanana-67a423a7f96871f994fb9c1f)
+- **Prasanthi Mandir** (6 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736134714905.mp3) · [Source](https://www.sssmediacentre.org/listen/01-lambodara-gananatha-gajanana-67662a841aa2413c80c5613b)
+- **Prasanthi Mandir** (2 Jan 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2010_01_02_AM_01_3_OM_GANESHA_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana)
+- **Prasanthi Mandir** (3 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_03_01_GANESHA_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c8)
+- **Prasanthi Mandir** (8 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_08_01_GANESHA_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c7)
+- **Prasanthi Mandir** (15 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_15_01_GANESHA_ASHWATH_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c6)
+- **Prasanthi Mandir** (21 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_21M_01_GURUPRASAD_GANESHA_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c5)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL06_01_GANESHA_V_KUMAR_OM_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c2)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746616003.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/342_Lambodara%20Gananatha%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb09a1c)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227428396.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486993650.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416744599.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-sung-by-srinivasulu)
+- **Album** (Om Sai Ram): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SA_OM_SAI_RAM_VOL08_01_GANESHA_LAMBODARA_GANANATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c3)
+- **Album** (Sai Smaranam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SMARANAM_VOL01_01_GANESHA_LAMBODARA_GANANATHA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c4)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_174_LAMBODHARA_GANANATH_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090c9)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_136_LAMBODARA_GANANATHA_GAJANANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_004_LAMBODHARA_GANANATH_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/lambodara-gananatha-gajanana-5f6d81e29e4c999cabb090ca)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

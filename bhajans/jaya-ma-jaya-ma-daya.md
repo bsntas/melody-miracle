@@ -49,6 +49,28 @@ Glory to Mother who confers Love and Peace and grants Liberation. Shower your me
 - [▶ 1010  - Jaya Maa Jaya Maa Daya Karo Sai Maa | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZgH-NcY2lGY)
 - [▶ 143 - Jaya Ma Jaya Ma Daya karo Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=9gPAlPq9R0w)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750075510947.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-ma-jaya-ma-daya-karo-sai-ma)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746793580153.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-ma-jaya-ma-daya-karo-sai-ma-681d64c9c944ee298aa9d847)
+- **Prasanthi Mandir** (27 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743047312851.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-ma-jaya-ma-daya-karo-sai-ma)
+- **Prasanthi Mandir** (7 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738899518558.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-ma-jaya-ma-daya-karo-sai-ma-679d9595f968717714fb9bac)
+- **Prasanthi Mandir** (2 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733111972773.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-ma-jaya-ma-daya-karo-sai-ma-674343471aa241d23ac55bf1)
+- **Prasanthi Mandir** (24 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_24_02_DEVI_JAYA_MA_2_DAYA_KARO_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa2)
+- **Prasanthi Mandir** (26 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_26M_02_JAYA_MA_2_DAYA_KARO_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa1)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02M_02_DEVI_OM_PRASAD_JAYA_MA_2_DAYA_KARO_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa0)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_51_DEVI_KAUSTUBH_JAYA_MA_2_DAYA_KARO_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08f9f)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/143_Jaya%20Maa%20Jaya%20Maa%20Daya%20Karo%20Sai%20Maa%20.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694319007287.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226396773.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786515159.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_RAVI_DEVI_JAYA%20MAA%20JAYA%20MAA%20DAYA%20KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa3)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955483811.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-sung-by-sumukh-nandan)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_11_JAYA_MA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08f9e)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_026_Jaya%20Ma%20Jaya%20Ma%20Dayakaro%20Sai%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_109_JAYA_MA_JAYA_MA_DAYA_KARO_SAI_MA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_089_JAI_MA_JAI_MA_DAYA_KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-daya-karo-sai-ma-5f6d81e29e4c999cabb08fa8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

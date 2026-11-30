@@ -52,6 +52,32 @@ Glory to the jewel of the Raghu dynasty, the lotus-eyed Lord Rama. He is none o
 
 - [▶ 671 - Raghukula Bhushana Rajiva Nayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y6jrsvHgfeg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754654353282.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghukula-bhushana-rajeeva-nayana-6895c87891f40496fc71ee81)
+- **Prasanthi Mandir** (23 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748003150883.mp3) · [Source](https://www.sssmediacentre.org/listen/02-raghukula-bhushana-rajeeva-nayana)
+- **Prasanthi Mandir** (8 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738986035013.mp3) · [Source](https://www.sssmediacentre.org/listen/02-raghukula-bhushana-rajeeva-nayana-679e02dcf96871273cfb9bcd)
+- **Prasanthi Mandir** (9 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733715825860.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghukula-bhushana-rajeeva-nayana-674301a41aa241b81fc55b11)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467518155.mp3) · [Source](https://www.sssmediacentre.org/listen/61-raghukula-bhushana-rajeeva-nayana-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (23 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_23_03_ESWARAMBA_RAGHUKULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09446)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07_03_ESWARAMBA_GURU_RAGHUKULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09445)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_48_ESHWARAMMA_ATP_RAGHU_KULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09444)
+- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_18_02_SAI_OM_PRASAD_RAGHUKULA_BHOOSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09443)
+- **Prasanthi Mandir** (14 Apr 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TNY_2003_04_14_08_RAMA_RAGHUKULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646909845.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492295853.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748476238.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496900473.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322062140.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231972496.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhooshana-rajeeva-nayan-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231999338.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-rajeeva-nayana-sung-by-s-ravi-kumar)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_35_ESWARAMBA_RAMA_RAGHUKULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09441)
+- **Instrumental** (Flute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_FLUTE_01_4_RAMA_RAGHUKULA_BHUSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81f39e4c999cabb0f54c)
+- **Instrumental** (Veena): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_05_ESHWARAMBA_RAGHUKULA_BHOOSHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81f39e4c999cabb0f8e0)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_263_RAGHUKUL_BHUSHAN_RAJIV.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09447)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_53_RAGHUKULA_BHUSHANA_RAJEEVA_NAYANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_102_RAGHUKUL_BHUSHAN_RAJIV.mp3) · [Source](https://www.sssmediacentre.org/listen/raghukula-bhushana-5f6d81e29e4c999cabb09448)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

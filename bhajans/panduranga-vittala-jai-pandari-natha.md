@@ -47,6 +47,26 @@ Victory to the Lord of Pandari, Lord Vittala, who waited patiently for His devot
 
 - [▶ 525 - Panduranga Vitthala Jai Pandharinatha Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BINfnSuzjP4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757335532642.mp3) · [Source](https://www.sssmediacentre.org/listen/15-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (2 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756785917577.mp3) · [Source](https://www.sssmediacentre.org/listen/09-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (22 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750564460309.mp3) · [Source](https://www.sssmediacentre.org/listen/05-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (23 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748005257852.mp3) · [Source](https://www.sssmediacentre.org/listen/11-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (28 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743168896041.mp3) · [Source](https://www.sssmediacentre.org/listen/16-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (7 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741351686699.mp3) · [Source](https://www.sssmediacentre.org/listen/08-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737893567493.mp3) · [Source](https://www.sssmediacentre.org/listen/07-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (30 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735562703313.mp3) · [Source](https://www.sssmediacentre.org/listen/13-panduranga-vitthala-jai-pandhari-natha-vitthala)
+- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_12_PANDURANGA_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496781002.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401179256.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705240343.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871295804.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-sung-by-srishanth-shetty)
+- **Album** (Sai Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_BHAJANS_15_PANDURANGA_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-5f6d81e29e4c999cabb0931e)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL02_07_KRISHNA_SURESH_WADKAR_PANDURANGA_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-5f6d81e29e4c999cabb0931f)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_148_Panduranga%20Vittalla%20Jay%20Pandarinatha%20Vittalla.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-5f6d81e29e4c999cabb09324)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_08_PANDURANGA_WITTHALA_JAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittala-jai-pandarinatha-vittala-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

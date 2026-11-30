@@ -57,6 +57,18 @@ You are called Sai Baba, Sathya Sai Baba! You are Brahma (Creator) and Vishnu (S
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-tera-naam-sathya_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_442_SAI_BABA_TERA_NAM.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754452210737.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sai-baba-tera-nam-sathya-sai-baba-tera-nam)
+- **Prasanthi Mandir** (15 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742010672959.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-baba-tera-nam-sathya-sai-baba-tera-nam)
+- **Prasanthi Mandir** (16 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734321459307.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-baba-tera-nam-sathya-sai-baba-tera-nam)
+- **Prasanthi Mandir** (14 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TNY_2007_04_14_06_SARVA_DHARMA_SAI_BABA_TERA_NAAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb0953a)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20055_04_SAI_SAI%20BABA%20TERA%20NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam)
+- **Album** (Universal Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_03_SAI%20BABA%20TERA%20NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb09539)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_442_SAI_BABA_TERA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb0953b)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616566429169.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-605ad89d5fd1eda0da5fe847)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_280_SAI_BABA_TERA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb0953d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

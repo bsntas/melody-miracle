@@ -44,6 +44,10 @@ Chant the name of the Lord Giridhara who roams in the garden and in the forest o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-naagara-kunja-vihari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746275546802.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhara-nagara-kunja-vihari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

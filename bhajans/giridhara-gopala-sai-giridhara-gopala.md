@@ -47,6 +47,16 @@ O Lord Sai Gopala, the lifter of the Govardhana mountain, the Lord of Meera, You
 
 - [▶ 37 - Giridhara Gopala Sai Giridhara Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Eij3pkL1z9U)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742387436743.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhara-gopala-sai-giridhara-gopala-67dab501c944ee2aeca9d196)
+- **Prasanthi Mandir** (23 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_23_02_KRISHNA_ASHWATH_GIRIDHARA_GOPALA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai-5f6d81e29e4c999cabb08c42)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581396843.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai-giridhara-gopala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/37_Giridhara%20Gopala%20Sai.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314909481.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai-giridhara-gopala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173249974.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai-giridhara-gopala-sung-by-s-ravi-kumar)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_27_KRISHNA_GIRIDHARA_GOPALA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-sai-5f6d81e29e4c999cabb08c41)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

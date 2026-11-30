@@ -47,6 +47,28 @@ O Lord Sai, You are verily Lord Rama and Krishna. We do not have any one other 
 
 - [▶ 281 - Sai Ram Ghana Shyam Bhagawan Tumhara Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=UNiTLHWvXxA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746416782531.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-ram-ghana-shyam-bhagawan-tumhara-nam-68181c30c944eee8b6a9d7cb)
+- **Prasanthi Mandir** (26 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735184458569.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sai-ram-ghana-shyam-bhagawan-tumhara-nam)
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733543330741.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-ram-ghana-shyam-bhagawan-tumhara-nam-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (17 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_17_04_SAI_RAM_GHANSHYAM_BHAGAWAN_TUMHARA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a6)
+- **Prasanthi Mandir** (24 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_24_04_SAI_KAUSTUBH_SAI_RAM_GHANSHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a5)
+- **Prasanthi Mandir** (30 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_30_04_SAI_ASHWIN_SAI_RAM_GHANSHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a4)
+- **Prasanthi Mandir** (15 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_15_02_SAI_ASHWATH_SAI_RAM_GHAN_SHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a3)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_11_SAI_ANUPAM_SAIRAM_GHANSHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb0959f)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/281_SaiRam%20GhanaShyam%20Bhagawan%20Tumhara%20Nam.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb099df)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402320536.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-bhagawan-tumhara-naam-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699438822.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-bhagawan-tumhara-naam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234533272.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-bhagawan-tumhara-naam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575168219.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-bhagawan-tumhara-naam-sung-by-siddhartha-raju)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_12_SAIRAM_GHANSHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a0)
+- **Album** (Sai Sarathi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SARATHI_01_KRISHNA_SAIRAM_GHANSHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a1)
+- **Album** (Sai Sruthi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SRUTHI_06_KRISHNA_SAI_RAM_GHANASHYAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a2)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_334_SAIRAM_GHAN_SHYAM_BHAGVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a7)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712713631.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_169_SAIRAM_GHAN_SHYAM_BHAGVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-ghana-shyam-5f6d81e29e4c999cabb095a8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

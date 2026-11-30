@@ -55,6 +55,24 @@ Worship the most merciful Divine Preceptor, Lord Sai, who is the Supreme Soul 
 
 - [▶ 107 - Sadguru Brahma Sanathana Hey | Radio Sai Bhajans](https://www.youtube.com/watch?v=KYzqSx1o5g8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755056756764.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sadguru-brahma-sanatana-hey)
+- **Prasanthi Mandir** (27 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743078378820.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sadguru-brahma-sanatana-hey-67e0c419c944eeb0d3a9d286)
+- **Prasanthi Mandir** (5 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733370158592.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sadguru-brahma-sanatana-hey-6743355c1aa241b299c55b99)
+- **Prasanthi Mandir** (3 Jul 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_07_03_02_SAI_SADGURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09516)
+- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_05_SAI_SADGURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09515)
+- **Prasanthi Mandir** (14 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_14M_26_SAI_KRISHNA_SADGURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09514)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_12_KRISHNA_ATP_SADGURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09513)
+- **Prasanthi Mandir** (26 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_26_03_SAI_OM_PRASAD_SADGURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09512)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL15_07_SAI_SAD_GURU_BRAHMA_SANATANA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09511)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492322083.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-hey-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/107_Sadguru%20Brahma%20Sanatana%20Hey.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233882710.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-hey-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_LU_SAI_SADGURU%20BRAHMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09517)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_056_Sadguru%20Bramha%20Sanathana%20Hey.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-5f6d81e29e4c999cabb09519)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_144_SADGURU_BRAHMA_SANATHANA_HEY_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sadguru-brahma-sanatana-he-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

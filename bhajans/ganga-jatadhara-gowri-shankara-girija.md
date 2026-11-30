@@ -59,6 +59,16 @@ Glory to Lord Shankara, who bears the Holy Ganges in His hair and whose consort 
 
 - [▶ 1837 - Gangajatadhara Gowri Shankara | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eg9hm2FKDBk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775268263.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172930376.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431877848.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781286390.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469413846.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-abishek-h)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081183848.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara-girija-mana-ramana-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707977784052.mp3) · [Source](https://www.sssmediacentre.org/listen/ganga-jatadhara-gowri-shankara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

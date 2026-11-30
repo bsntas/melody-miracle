@@ -44,6 +44,11 @@ Light the Lamp of my Life, O Young Krishna, I owe everything to You. O Lord, a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jeevan-jyothi-jalao-kanhaiya.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_05_11_KRISHNA_SAI_JEEVAN_JYOTHI_JALAO_KANHAIYA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-jalao-kanhaiya)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226790422.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-jalao-kanhaiya-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

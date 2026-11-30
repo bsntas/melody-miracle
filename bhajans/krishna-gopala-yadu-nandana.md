@@ -44,6 +44,15 @@ Sing the Glory of God by chanting His various names. Krishna, Gopala, Yadu Nanda
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishna-gopala-yadu-nandana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748577349008.mp3) · [Source](https://www.sssmediacentre.org/listen/06-krishna-gopala-yadu-nandana-683852ebc944ee6cb2a9daac)
+- **Prasanthi Mandir** (7 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738900435727.mp3) · [Source](https://www.sssmediacentre.org/listen/06-krishna-gopala-yadu-nandana-679d97a0f96871da59fb9bb0)
+- **Prasanthi Mandir** (21 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_21_11_KRISHNA_GOPALA_YADU_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-gopala-yadu-nandana)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02M_08_KRISHNA_SAI_KRISHNA_KRISHNA_GOPALA_YADU_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-gopala-yadu-nandana-5f6d81e29e4c999cabb09079)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696472005.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-gopala-yadu-nandana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227192433.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-gopala-yadu-nandana-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

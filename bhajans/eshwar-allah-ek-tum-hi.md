@@ -52,6 +52,30 @@ Eshwara (refers to God in Hinduism) and Allah (God in Islam) are both one and th
 
 - [▶ 2244 - Eshwar Allah Ek Tum Hi Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cSG93Aw-kF4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760011776421.mp3) · [Source](https://www.sssmediacentre.org/listen/05-eshwar-allah-ek-tumhi-ho)
+- **Prasanthi Mandir** (20 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755690871019.mp3) · [Source](https://www.sssmediacentre.org/listen/02-eshwar-allah-ek-tumhi-ho)
+- **Prasanthi Mandir** (26 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748262777890.mp3) · [Source](https://www.sssmediacentre.org/listen/03-eshwar-allah-ek-tumhi-ho)
+- **Prasanthi Mandir** (17 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744893587270.mp3) · [Source](https://www.sssmediacentre.org/listen/04-eshwar-allah-ek-tumhi-ho-6800d9a8c944ee7068a9d564)
+- **Prasanthi Mandir** (6 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738813637752.mp3) · [Source](https://www.sssmediacentre.org/listen/04-eshwar-allah-ek-tumhi-ho-679cca82f968711bd2fb9b8a)
+- **Prasanthi Mandir** (17 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734407312486.mp3) · [Source](https://www.sssmediacentre.org/listen/04-eshwar-allah-ek-tumhi-ho-675eb0451aa241cc96c55ec1)
+- **Prasanthi Mandir** (1 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2014_01_01_03_SARVA_DHARMA_ESHWAR_ALLAH_EK_TUM_HI_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08b9d)
+- **Prasanthi Mandir** (22 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_22M_10_SARVA_DHARMA_ESHWAR_ALLAH_EK_TUMHI_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08ba0)
+- **Prasanthi Mandir** (21 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_21M_04_SARVA_DHARMA_SUJITH_ESWAR_ALLAH_EK.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08b9f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694579849996.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564346845.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682137624.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696161234581.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775065753.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172583316.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431792032.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781067220.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_RAVI_SARVA%20DHARMA_ESHWAR%20ALLAH%20EK%20TUMI%20HO.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08ba1)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20011_03_SARVA%20DHARMA_ISHWAR%20ALLAH.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho)
+- **Album** (Sravanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SRAVANAM_12_ESWAR_ALLAH_EK_TUMHI_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08b9e)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_023_Eshwar%20Allah%20Ek%20Tumiho.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwar-allah-ek-tumhi-ho-5f6d81e29e4c999cabb08ba3)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

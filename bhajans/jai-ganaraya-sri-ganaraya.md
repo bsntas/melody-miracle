@@ -50,6 +50,18 @@ Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and i
 
 - [▶ 431 - Jai Ganaraya Sri Ganaraya Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NxkjIQqNqo4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748835546721.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jai-ganaraya-sri-ganaraya-680f70a3c944ee79e2a9d6f0)
+- **Prasanthi Mandir** (10 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741578194830.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jai-ganaraya-sri-ganaraya-67b7c9f9f9687106e9fb9e6a)
+- **Prasanthi Mandir** (15 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734234025820.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jai-ganaraya-sri-ganaraya)
+- **Prasanthi Mandir** (22 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_22_01_GANESHA_JAI_GANARAYA_SRI_GANARAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya-5f6d81e29e4c999cabb08e94)
+- **Prasanthi Mandir** (14 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TNY_2007_04_14E_01_GANESHA_JAI_GANARAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045858320.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593217681.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697104696998.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya-sung-by-viswanath-a-s)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20037_02_RAVIRAJ%20NASERY_GANESHA_JAI%20GANARAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganaraya-sri-ganaraya-5f6d81e29e4c999cabb08e92)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

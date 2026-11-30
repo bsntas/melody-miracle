@@ -44,6 +44,15 @@ Chant the name of Govinda, who is of dark blue complexion, holding the enchantin
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-harey-gopala-harey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747225783860.mp3) · [Source](https://www.sssmediacentre.org/listen/02-govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare)
+- **Prasanthi Mandir** (31 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_31_02_KRISHNA_GOVINDA_HARE_GOPALA_HARE_MURALIDHARA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-he-5f6d81e29e4c999cabb08cb1)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_12_KRISHNA_GOVINDA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-he)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741612939.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173935269.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889044678.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

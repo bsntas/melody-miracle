@@ -48,6 +48,14 @@ O God of Gods, Mahadeva (Shiva), the blue-throated one, You are worshipped by 
 
 - [▶ 523 - Neelakantha Mahadeva Gowri Vandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nd5aJi2khZE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871065502.mp3) · [Source](https://www.sssmediacentre.org/listen/neelakanta-mahadeva-gowri-vandana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417274055.mp3) · [Source](https://www.sssmediacentre.org/listen/neelakanta-mahadeva-gowri-vandana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956758605.mp3) · [Source](https://www.sssmediacentre.org/listen/neelakanta-mahadeva-gowri-vandana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_432_NEELAKANTHA_MAHADEV.mp3) · [Source](https://www.sssmediacentre.org/listen/neelakanta-mahadeva)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_278_NEELAKANTHA_MAHADEV.mp3) · [Source](https://www.sssmediacentre.org/listen/neelakanta-mahadev)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

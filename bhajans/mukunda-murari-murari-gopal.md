@@ -49,6 +49,14 @@ O Lord Krishna, darling son of Nanda, You are the slayer of demon Mura, You are
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mukunda-murari-murari-gopal.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_421_MUKUNDA_MURARI_MURARI_GOPAL.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751341963726.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mukunda-murari-murari-gopal)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417067643.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-murari-murari-gopal-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_421_MUKUNDA_MURARI_MURARI_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-murari-murari-gopal-5f6d81e29e4c999cabb091d5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707443957048.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-murari-murari-gopal-251)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_275_MUKUNDA_MURARI_MURARI_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-murari-murari-gopal)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

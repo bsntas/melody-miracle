@@ -46,6 +46,14 @@ Salutations to the great Lord of Ganaas, Ganesha, the elephant headed son of Par
 
 - [▶ 187 - Mahaganapathe Namostute Matangamukha Namostute | Radio Sai Bhajans](https://www.youtube.com/watch?v=sloJBbAi3tM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756557060502.mp3) · [Source](https://www.sssmediacentre.org/listen/05-maha-ganapate-namostute-matanga-mukha-namostute)
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742387263280.mp3) · [Source](https://www.sssmediacentre.org/listen/01-maha-ganapate-namostute-matanga-mukha-namostute-67c11f949e3684f9a6efe1a6)
+- **Prasanthi Mandir** (10 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739158535893.mp3) · [Source](https://www.sssmediacentre.org/listen/01-maha-ganapate-namostute-matanga-mukha-namostute-67a42409f96871475ffb9c20)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696645869953.mp3) · [Source](https://www.sssmediacentre.org/listen/maha-ganapathe-namostute-matanga-mukha-namostute-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695787962545.mp3) · [Source](https://www.sssmediacentre.org/listen/maha-ganapathe-namostute-matanga-mukha-namostute-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

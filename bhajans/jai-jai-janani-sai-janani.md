@@ -51,6 +51,20 @@ Victory to Mother Bhavani who has the lion as Her vehicle, who holds the Tride
 
 - [▶ 541 - Jai Jai Janani Sai Janani Ambe Bhavani Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQnHeExGf6k)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759666736578.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jai-jai-janani-sai-janani-ambe-bhavani-ma)
+- **Prasanthi Mandir** (22 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750564731600.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jai-jai-janani-sai-janani-ambe-bhavani-ma)
+- **Prasanthi Mandir** (8 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746676368054.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jai-jai-janani-sai-janani-ambe-bhavani-ma)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743597340983.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jai-jai-janani-sai-janani-ambe-bhavani-ma)
+- **Prasanthi Mandir** (29 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738122681527.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jai-jai-janani-sai-janani-ambe-bhavani-ma-6796260cf96871446bfb9a7b)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734783060605.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jai-jai-janani-sai-janani-ambe-bhavani-ma-6760e5c41aa241796fc55f49)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045982896.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-janani-sai-janani-ambey-bhavani-ma-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495711376.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-janani-sai-janani-ambey-bhavani-ma-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695658805.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-janani-sai-janani-ambey-bhavani-ma-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225305198.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-janani-sai-janani-ambey-bhavani-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111580639.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-janani-sai-janani-ambey-bhavani-ma-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

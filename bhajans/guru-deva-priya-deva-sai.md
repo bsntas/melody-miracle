@@ -53,6 +53,20 @@ Lord Sai is the merciful and enchanting Guru who is verily Lord Shiva, adorned 
 
 - [▶ 154 - Guru Deva Priya Deva Sai Deva Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=0rEU9eH7ERI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745898213598.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guru-deva-priya-deva-sai-deva-dayamaya-68104064c944ee1069a9d6f9)
+- **Prasanthi Mandir** (6 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738813281443.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guru-deva-priya-deva-sai-deva-dayamaya-679cca31f96871e11efb9b88)
+- **Prasanthi Mandir** (12 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733974869758.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guru-deva-priya-deva-sai-deva-dayamaya-67586bc41aa2413e22c55d7a)
+- **Prasanthi Mandir** (3 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_03_03_GURU_DEVA_PRIYA_DEVA_SAI_DEVA_DAYA_MAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-5f6d81e29e4c999cabb08cf9)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05_04_SHIVA_ASHWATH_GURUDEVA_PRIYA_DEVA_SAI_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-5f6d81e29e4c999cabb08cf8)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_02_GURU_LAKSHMAN_GURUDEVA_PRIYADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-5f6d81e29e4c999cabb08cf7)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571727381.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745720218.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316207275.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129352854.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174144392.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-priya-deva-sai-deva-dayamaya-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

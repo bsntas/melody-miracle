@@ -45,6 +45,20 @@ Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava (names
 
 - [▶ 311 - Rama Krishna Govinda Narayana Keshava | Radio Sai Bhajans](https://www.youtube.com/watch?v=qqPpVsfxFjI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751545583711.mp3) · [Source](https://www.sssmediacentre.org/listen/09-rama-krishna-govinda-narayana-keshava)
+- **Prasanthi Mandir** (11 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746968058994.mp3) · [Source](https://www.sssmediacentre.org/listen/10-rama-krishna-govinda-narayana-keshava)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741004254780.mp3) · [Source](https://www.sssmediacentre.org/listen/07-rama-krishna-govinda-narayana-keshava)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_07_KRISHNA_RAMA_ATP_RAMA_KRISHNA_GOVINDA_NARAYANA_KESAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-5f6d81e29e4c999cabb094c1)
+- **Prasanthi Mandir** (21 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_21M_08_RAMA_KRISHNA_GOVINDA_NARAYANA_KESAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-5f6d81e29e4c999cabb094c0)
+- **Prasanthi Mandir** (7 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_07_05_RAMA_KRISHNA_GOVINDA_NARAYANA_KESAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-5f6d81e29e4c999cabb094bf)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/311_Ramakrishna%20Govinda%20Narayana%20Keshava.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233668164.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573820837.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_SPRA_KRISHNA_RAM%20KRISHNA%20GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-5f6d81e29e4c999cabb094c2)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_025_Rama%20Krishna%20Govinda%20Narayana%20Kehava.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-govinda-narayana-keshava-5f6d81e29e4c999cabb094c4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

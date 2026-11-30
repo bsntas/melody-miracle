@@ -46,6 +46,14 @@ Sing the glory of Raghava, the scion of Raghu dynasty, Lord Rama. He is also the
 
 - [▶ 2778 - Raghava Raghunandana Unplugged | Ladies Day Special | Must Hear Rama Bhajan](https://www.youtube.com/watch?v=ngZ9wlWvNnU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751168715098.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghava-raghu-nandana-68609bdac944ee0312a9de25)
+- **Prasanthi Mandir** (4 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743738565251.mp3) · [Source](https://www.sssmediacentre.org/listen/04-raghava-raghu-nandana)
+- **Prasanthi Mandir** (6 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733486397449.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghava-raghu-nandana-67432dbc1aa2417889c55b6b)
+- **Prasanthi Mandir** (25 Aug 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_08_25_02_KRISHNA_RAMA_RAGHAVA_RAGHUNANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghava-raghunandana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698601505.mp3) · [Source](https://www.sssmediacentre.org/listen/raghava-raghunandana-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

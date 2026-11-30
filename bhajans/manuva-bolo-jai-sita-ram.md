@@ -38,6 +38,18 @@ Let us chant and meditate on Lord Rama whose consort is Mother Sita, and Lord Sh
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/manuva-bolo-jai-sita-ram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759493877054.mp3) · [Source](https://www.sssmediacentre.org/listen/08-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
+- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749386349517.mp3) · [Source](https://www.sssmediacentre.org/listen/05-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
+- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745844535157.mp3) · [Source](https://www.sssmediacentre.org/listen/07-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737548718650.mp3) · [Source](https://www.sssmediacentre.org/listen/10-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
+- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_10_KRISHNA_MANUVA_BOLO_JAI_SITA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram)
+- **Prasanthi Mandir** (27 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_27_10_KRISHNA_MANUVA_BOLO_JAI_SITA_RAM_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-5f6d81e29e4c999cabb0918d)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746901041.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228177494.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam-sung-by-s-ravi-kumar)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL2_07_MANUVA_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

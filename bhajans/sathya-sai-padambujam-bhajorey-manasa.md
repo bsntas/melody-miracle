@@ -54,6 +54,26 @@ Meditate incessantly upon the most holy and auspicious Lotus Feet of Lord Sathya
 
 - [▶ 117 - Sathya Sai Padambujam | Radio Sai Bhajans](https://www.youtube.com/watch?v=A2HnBGtXgnU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759064665481.mp3) · [Source](https://www.sssmediacentre.org/listen/13-sathya-sai-padambujam-bhajare-manasa-nirantaram-68d93259836b8a92d8201e6c)
+- **Prasanthi Mandir** (20 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755693167406.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sathya-sai-padambujam-bhajare-manasa-nirantaram)
+- **Prasanthi Mandir** (11 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752206449393.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sathya-sai-padambujam-bhajare-manasa-nirantaram-6870713f91f404f0b171eb0f)
+- **Prasanthi Mandir** (5 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749099270677.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sathya-sai-padambujam-bhajare-manasa-nirantaram)
+- **Prasanthi Mandir** (18 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747541035862.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sathya-sai-padambujam-bhajare-manasa-nirantaram)
+- **Prasanthi Mandir** (2 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740887787255.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sathya-sai-padambujam-bhajare-manasa-nirantaram)
+- **Prasanthi Mandir** (31 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735616904126.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sathya-sai-padambujam-bhajare-manasa-nirantaram-6762d7a41aa2415c2dc56072)
+- **Prasanthi Mandir** (27 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735302915904.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sathya-sai-padambujam-bhajare-manasa-nirantaram)
+- **Prasanthi Mandir** (15 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734235278291.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sathya-sai-padambujam-bhajare-manasa-nirantaram-6759ba191aa2410da2c55e21)
+- **Prasanthi Mandir** (6 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_06_42_SAI_SATHYA_SAI_PADAMBUJAM_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-5f6d81e29e4c999cabb09621)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649154117.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-bhajore-manasa-nirantharam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299764499.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-bhajore-manasa-nirantharam-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/117_Sathya%20Sai%20Padambujam.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322636557.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-bhajore-manasa-nirantharam-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402502889.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-bhajore-manasa-nirantharam-sung-by-prabhakar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_168_SATHYA_SAI_PADAMBUJAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-5f6d81e29e4c999cabb09622)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_154_SATHYA_SAI_PADAMBHUJAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-sai-padambujam-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -54,6 +54,17 @@ Chant the name of Lord Shiva who dispels the fear of the materialistic world, He
 
 - [▶ 70 - Shiva Shiva Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vh6Zf4HLnnk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756699464243.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shiva-shivaya-namah-om)
+- **Prasanthi Mandir** (17 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755435188817.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shiva-shivaya-namah-om)
+- **Prasanthi Mandir** (5 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749099856005.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-shivaya-namah-om)
+- **Prasanthi Mandir** (27 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743080396680.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shiva-shiva-shivaya-namah-om)
+- **Prasanthi Mandir** (25 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740486481049.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shiva-shiva-shivaya-namah-om)
+- **Prasanthi Mandir** (1 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738412951071.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shiva-shiva-shivaya-namah-om-679c719bf9687189e9fb9b44)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734006392777.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-shivaya-namah-om-67586dbe1aa2410ab6c55d82)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/70_Shiva%20(4)%20Shivaya%20Namah%20OM.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shivaya-namah-om)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

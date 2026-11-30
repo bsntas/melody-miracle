@@ -47,6 +47,24 @@ I surrender to Thee, O valorous Lord Rama of the Raghu Dynasty, the one who is
 
 - [▶ 1969 - Sri Rama Rama Rama Raghuveera Rama Ram | Soothing Rama Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mNa21lzHGMk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756983141828.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sri-rama-rama-rama-raghuveera-rama-ram)
+- **Prasanthi Mandir** (17 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752724526068.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sri-rama-rama-rama-raghuveera-rama-ram)
+- **Prasanthi Mandir** (21 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747831854314.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sri-rama-rama-rama-raghuveera-rama-ram)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741004053206.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sri-rama-rama-rama-raghuveera-rama-ram-67c43c9f9e3684cc63efe1f5)
+- **Prasanthi Mandir** (1 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732806278511.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sri-rama-rama-rama-raghuveera-rama-ram-drama-song)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17M_02_RAMA_ASHWATH_SRI_RAMA_3_RAGHUVEERA_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb0978b)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_05_RAMA_KARTHIK_SRI_RAMA_3_RAGHUVEERA_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb0978a)
+- **Prasanthi Mandir** (22 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_22M_03_RAMA_BHARATH_SRI_RAMA_3_RAGHUVEERA_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb09789)
+- **Prasanthi Mandir** (19 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_19_04_RAMA_SHYAM_SRI_RAMA_3_RAGHUVEERA_RAMA_RAM_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb09788)
+- **Prasanthi Mandir** (1 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2004_01_01_14_SRI_RAMA_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323348600.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575958803.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_KARTHIK_RAMA_SRI%20RAMA%20RAMA%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb0978c)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959828823.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_152_Sri%20Rama%20Rama%20Rama%20Raghuveera%20Rama%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-rama-rama-raghuveera-rama-ram-5f6d81e29e4c999cabb0978d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

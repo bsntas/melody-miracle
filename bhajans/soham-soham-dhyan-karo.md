@@ -54,6 +54,16 @@ Meditate on the divine word 'Soham' which means 'I am That'. Meditate on Sai who
 
 - [▶ 38 - Soham Soham Dhyan Karo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MsXGCQ3BWBM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742442026816.mp3) · [Source](https://www.sssmediacentre.org/listen/02-soham-soham-dhyan-karo-67db7f64c944ee865da9d1a3)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735818938169.mp3) · [Source](https://www.sssmediacentre.org/listen/02-soham-soham-dhyan-karo-676425131aa24137bdc560c8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/38_Soham%20soham%20Dhyan%20Karo.mp3) · [Source](https://www.sssmediacentre.org/listen/soham-soham-dhyan-karo)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700477763.mp3) · [Source](https://www.sssmediacentre.org/listen/soham-soham-dhyan-karo-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694244800301.mp3) · [Source](https://www.sssmediacentre.org/listen/soham-soham-dhyan-karo-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959615209.mp3) · [Source](https://www.sssmediacentre.org/listen/soham-soham-dhyan-karo-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_469_SOHAM_SOHAM_DHYAN_KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/soham-soham-dhyan-karo-5f6d81e29e4c999cabb0973e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

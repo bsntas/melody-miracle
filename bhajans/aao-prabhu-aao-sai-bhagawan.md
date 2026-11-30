@@ -47,6 +47,12 @@ Welcome, O Lord Sathya Sai, You endow everyone with purity of life, truth, rig
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aao-prabhu-aao-sai-bhagawan.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739189331947.mp3) · [Source](https://www.sssmediacentre.org/listen/05-aao-prabhu-aao-sai-bhagawan)
+- **Prasanthi Mandir** (18 Sep 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_09_18_05_SAI_AAO_PRABHU_AAO_SAI_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-prabhu-aao-sai-bhagawan)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519498437.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-prabhu-aao-sai-bhagawan-sung-by-ameya-deshpandey)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

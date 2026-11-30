@@ -50,6 +50,21 @@ Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the
 
 - [▶ 79 - Datta Guru Datta Guru | Radio Sai Bhajans](https://www.youtube.com/watch?v=J3AOJsqZZNA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466733527.mp3) · [Source](https://www.sssmediacentre.org/listen/21-datta-guru-datta-guru-dattatreya-guru-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694490750490.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694681926730.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517387357.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/79_Datta%20Guru%20Datta%20Guru.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-5f6d81e29e4c999cabb09915)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314278590.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714704387512.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406062899.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415051184.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_461_DUTTA_GURU_DUTTA_GURU_DATTATREYA.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-5f6d81e29e4c999cabb08b08)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616648174506.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_283_DUTTA_GURU_DUTTA_GURU_DATTATREYA.mp3) · [Source](https://www.sssmediacentre.org/listen/datta-guru-datta-guru-dattatreya-guru-5f6d81e29e4c999cabb08b09)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

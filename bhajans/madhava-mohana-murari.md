@@ -45,6 +45,13 @@ Glory to the sweet and enchanting Lord Krishna, the slayer of demon Madhu an
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-mohana-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760155476835.mp3) · [Source](https://www.sssmediacentre.org/listen/06-madhava-mohana-murari-madhusudana-muralidhara)
+- **Prasanthi Mandir** (15 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752552365167.mp3) · [Source](https://www.sssmediacentre.org/listen/09-madhava-mohana-murari-madhusudana-muralidhara)
+- **Prasanthi Mandir** (14 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_14_06_KRISHNA_MADHAVA_MOHANA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-murari)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416851514.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-murari-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

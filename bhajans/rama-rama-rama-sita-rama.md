@@ -31,6 +31,10 @@ Rama Rama Rama Sita Rama Raghu Rama (4)
 
 Chant incessantly the name of Rama, the consort of Sita, the Scion of Raghu dynasty.
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747658870204.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-rama-sita-ramachandra-pahi-mam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

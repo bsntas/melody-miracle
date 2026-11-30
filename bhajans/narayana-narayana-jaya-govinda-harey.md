@@ -48,6 +48,15 @@ Victory to Lord Narayana and Lord Krishna also known as Govinda and Gopala.
 
 - [▶ 777  - Narayana Narayana Jaya Govinda Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oEVS4BB4hms)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758168122045.mp3) · [Source](https://www.sssmediacentre.org/listen/09-narayana-narayana-jaya-govinda-hare)
+- **Prasanthi Mandir** (24 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756008169036.mp3) · [Source](https://www.sssmediacentre.org/listen/12-narayana-narayana-jaya-govinda-hare)
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750249548175.mp3) · [Source](https://www.sssmediacentre.org/listen/10-narayana-narayana-jaya-govinda-hare)
+- **Prasanthi Mandir** (18 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747573223253.mp3) · [Source](https://www.sssmediacentre.org/listen/11-narayana-narayana-jaya-govinda-hare)
+- **Prasanthi Mandir** (1 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738412438514.mp3) · [Source](https://www.sssmediacentre.org/listen/08-narayana-narayana-jaya-govinda-hare)
+- **Prasanthi Mandir** (27 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732681318149.mp3) · [Source](https://www.sssmediacentre.org/listen/09-narayana-narayana-jaya-govinda-hare-6743dbb21aa2415b38c55c64)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -39,6 +39,12 @@ Harey Krishna Yadu Nandana
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-madhusudhana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_441_HARE_KRISHNA_MADHUSUDANA.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_441_HARE_KRISHNA_MADHUSUDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-krishna-madhusudana-5f6d81e29e4c999cabb08d44)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704546269201.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-krishna-madhusudana)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_266_HARE_KRISHNA_MADHUSUDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-krishna-madhusudana-5f6d81e29e4c999cabb08d45)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

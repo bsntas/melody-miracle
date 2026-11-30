@@ -47,6 +47,14 @@ Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let t
 
 - [▶ 51 - Nache Tribhanga Krishna Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sXYLyt7ga6s)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749872877436.mp3) · [Source](https://www.sssmediacentre.org/listen/04-nache-tribhanga-krishna-murari)
+- **Prasanthi Mandir** (9 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741492765981.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nache-tribhanga-krishna-murari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/51_Nache%20Tribhanga%20Krishna%20Murari.mp3) · [Source](https://www.sssmediacentre.org/listen/nache-tribanga-krishna-murari)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_431_NACHE_TRIBHANG_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/nache-tribanga-krishna-murari-5f6d81e29e4c999cabb091f2)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_277_NACHE_TRIBHANG_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/nache-tribhanga-krishna-murari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

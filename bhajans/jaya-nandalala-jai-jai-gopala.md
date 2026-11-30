@@ -43,6 +43,12 @@ Praise be to Lord Gopala (Krishna), the son of Nanda and the most charming on
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-nandalala-jai-jai-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746245149196.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-nandalala-jai-jai-gopala-mohana-moorat-68157e92c944ee0691a9d78d)
+- **Prasanthi Mandir** (21 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742560821552.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-nandalala-jai-jai-gopala-mohana-moorat)
+- **Prasanthi Mandir** (17 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734437417000.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-nandalala-jai-jai-gopala-mohana-moorat-675eb1c01aa2411096c55ece)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

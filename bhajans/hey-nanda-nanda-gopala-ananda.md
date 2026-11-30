@@ -43,6 +43,16 @@ Glory to the divine child Gopala (Krishna), the one who gives delight to Nand
 
 - [▶ 2159 - Hey Nanda Nanda Gopala Ananda Nanda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fK2BPQVUelo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757250015674.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hey-nanda-nanda-gopala-ananda-nanda-gopala)
+- **Prasanthi Mandir** (14 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749873977424.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hey-nanda-nanda-gopala-ananda-nanda-gopala)
+- **Prasanthi Mandir** (20 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742477267025.mp3) · [Source](https://www.sssmediacentre.org/listen/34-hey-nanda-nanda-gopala-ananda-nanda-gopala)
+- **Prasanthi Mandir** (25 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737807469614.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hey-nanda-nanda-gopala-ananda-nanda-gopala)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696162150547.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-nanda-nanda-gopala-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407060164.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-nanda-nanda-gopala-sung-by-siddhartha-raju-64fe99942c9130552068e873)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486156053.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-nanda-nanda-gopala-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

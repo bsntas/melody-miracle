@@ -42,6 +42,14 @@ The beauty of the dark clouds reflects in immensely charming Krishna. The holder
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/neela-megha-shyamala-ghana-shyama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751457521545.mp3) · [Source](https://www.sssmediacentre.org/listen/02-neela-megha-shyamala-ghana-shyama-sundara)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299560316.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyamala-ghanashyama-sundara-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496698695.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyamala-ghanashyama-sundara-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229776086.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyamala-ghanashyama-sundara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871025377.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-megha-shyamala-ghanashyama-sundara-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

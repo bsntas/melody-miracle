@@ -53,6 +53,20 @@ O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are t
 
 - [▶ 1633 - Akhila Jagat Ke Data Sai | Soothing Sai Bhajan](https://www.youtube.com/watch?v=Ntwqx--WtVg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743510429932.mp3) · [Source](https://www.sssmediacentre.org/listen/02-akhila-jagat-ke-data-sai-shirdi-nivasi-bhagawan-darshan-do-bhagawan-sai-67eb47cec944ee27daa9d347)
+- **Prasanthi Mandir** (13 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_13_03_SAI_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08927)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_02_SAI_ATP_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08926)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL15_02_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08925)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167952693.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779154624.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695880324021.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_253_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08928)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616653645138.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_81_AKHILA_JAGATHKE_DAATHA_SAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_041_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08929)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

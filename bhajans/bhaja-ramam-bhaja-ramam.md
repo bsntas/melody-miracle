@@ -51,6 +51,18 @@ O Mind, chant the name of Lord Rama, the one who bestows welfare, who wields 
 
 - [▶ 325 - Bhaja Ramam Bhaja Ramam | Radio Sai Bhajans](https://www.youtube.com/watch?v=kPNB1NzO3xQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750046194380.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhaja-ramam-bhaja-ramam-684f8406c944ee3ae2a9dc86)
+- **Prasanthi Mandir** (10 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744289509749.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhaja-ramam-bhaja-ramam-67f7a432c944ee11e3a9d48f)
+- **Prasanthi Mandir** (11 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739246372853.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhaja-ramam-bhaja-ramam-67a745b1f96871039efb9c8c)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_08_RAMA_BHAJA_RAMAM_P.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam-5f6d81e29e4c999cabb08a1f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520783353.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517144293.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/325_Bhaja%20Ramam%20Bhaja%20Ramam.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751847305.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886878512.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-ramam-bhaja-ramam-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

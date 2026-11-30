@@ -43,6 +43,10 @@ Many prostrations at the Feet of Lord Krishna and Lord Sai.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishnaya-charanam-krishnaya-charanam-krishnaya.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_13M_09_KRISHNA_SAI_KRISHNAYA_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/krishnaya-charanam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,12 @@ Glory be to Lord Rama, son of Dasharatha and the consort of Mother Sita. Glory 
 
 - [▶ 2005 - Rama Rama Sairam Sita Rama Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8tyu7mWmMvg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758772239446.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-rama-sai-ram-sita-ram-radhe-shyam)
+- **Prasanthi Mandir** (19 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750335145986.mp3) · [Source](https://www.sssmediacentre.org/listen/05-rama-rama-sai-ram-sita-ram-radhe-shyam)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743597778661.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-sai-ram-sita-ram-radhe-shyam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

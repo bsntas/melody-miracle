@@ -42,6 +42,14 @@ Pray to Lord Krishna (Ranga) , the beautiful cowherd boy with dark blue complexi
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-shyama-gopala-radhika-jeevana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_02_08_KRISHNA_RADHE_SHYAMA_GOPALA_RADHIKA_JEEVANA_SRIRANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-5f6d81e29e4c999cabb09414)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_16_KRISHNA_ATP_RADHE_SHYAMA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-5f6d81e29e4c999cabb09413)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/57_Radhey%20Shyam%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573605728.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-sri-ranga-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_129_Bhajamana%20Radhey%20Shyam%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-5f6d81e29e4c999cabb09415)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

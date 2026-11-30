@@ -51,6 +51,23 @@ We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva,
 
 - [▶ 748 - Shiva Hara Hey Hara Shiva Hey | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IrFxYp-27YE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753156469830.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shiva-hara-hey-hara-shiva-hey)
+- **Prasanthi Mandir** (26 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748231015853.mp3) · [Source](https://www.sssmediacentre.org/listen/02-shiva-hara-hey-hara-shiva-hey-6833cd66c944eebbbfa9da01)
+- **Prasanthi Mandir** (4 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743738340622.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-hara-hey-hara-shiva-hey)
+- **Prasanthi Mandir** (24 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740376497663.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-hara-hey-hara-shiva-hey)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739361750796.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-hara-hey-hara-shiva-hey-67a74a27f968715bd5fb9cad)
+- **Prasanthi Mandir** (29 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735444320062.mp3) · [Source](https://www.sssmediacentre.org/listen/05-shiva-hara-hey-hara-shiva-hey)
+- **Prasanthi Mandir** (4 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733284072954.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-hara-hey-hara-shiva-hey-67433bf31aa2417d87c55bb6)
+- **Prasanthi Mandir** (2 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_02_05_SHIVA_SHIVA_HARA_HE_HARA_SHIVA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-he-hara-shiva-he)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_25_SHIVA_HARA_HE_HARA_SHIVA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-he-hara-shiva-he-5f6d81e29e4c999cabb096f0)
+- **Prasanthi Mandir** (19 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_19M_02_SHIVA_HARA_HE_P.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-he-hara-shiva-he-5f6d81e29e4c999cabb096ef)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750173786.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-hey-hara-shiva-hey-sung-by-anish-tamang)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322968949.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-hey-hara-shiva-hey-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700169922.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-hey-hara-shiva-hey-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959293951.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-hara-hey-hara-shiva-hey-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

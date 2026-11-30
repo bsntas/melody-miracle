@@ -44,6 +44,17 @@ Lord Rama was the descendant of the Raghu clan, the son of Dasharatha, who confe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-rama-jaya-raghu-0.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759838601620.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-rama-jaya-raghu-rama-dasharatha-nandana-raja-rama)
+- **Prasanthi Mandir** (8 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751946147867.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jaya-rama-jaya-raghu-rama-dasharatha-nandana-raja-rama)
+- **Prasanthi Mandir** (6 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743946034502.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-jaya-rama-jaya-raghu-rama-dasharatha-nandana-raja-rama)
+- **Prasanthi Mandir** (21 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742529032558.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jaya-rama-jaya-raghu-rama-dasharatha-nandana-raja-rama-67dbf01ac944eeb58ba9d1d4)
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733543496098.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-jaya-rama-jaya-raghu-rama-dasharatha-nandana-raja-rama-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696047321294.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-rama-jaya-raghu-rama-dasaratha-nandana-raja-rama-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594042523.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-rama-jaya-raghu-rama-dasaratha-nandana-raja-rama-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226278524.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-rama-jaya-raghu-rama-dasaratha-nandana-raja-rama-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

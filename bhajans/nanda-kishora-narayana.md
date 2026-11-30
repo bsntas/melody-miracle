@@ -46,6 +46,16 @@ You are the son of Nanda and are Lord Vishnu, who is the refuge for all beings, 
 
 - [▶ 246 - Nandakishora Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=sEpgaJx8xSQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757335650693.mp3) · [Source](https://www.sssmediacentre.org/listen/16-nanda-kishora-narayana)
+- **Prasanthi Mandir** (26 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742993514896.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nanda-kishora-narayana-67e0c143c944ee24c4a9d275)
+- **Prasanthi Mandir** (24 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735012606982.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nanda-kishora-narayana)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_18_KRISHNA_NANDA_KISHORA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-narayana-5f6d81e29e4c999cabb0923c)
+- **Prasanthi Mandir** (6 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_06M_07_KRISHNA_PRABHAKAR_NANDAKISHORA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-narayana-5f6d81e29e4c999cabb0923b)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/246_Nandakishora%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-narayana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321061265.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-narayana-sung-by-p-srinivas)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

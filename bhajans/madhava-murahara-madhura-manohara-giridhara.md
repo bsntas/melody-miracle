@@ -53,6 +53,14 @@ Sing continuously the glories of Lord Krishna, the one who lifted the Govardhan 
 
 - [▶ 322 - Madhava Murahara Madhura Manohara | In His Divine Voice | Radio Sai Bhajans | New Year Special](https://www.youtube.com/watch?v=qFb3lK09VC8)
 
+## Media Centre
+
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1457525638_000019.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-madhura-manohara)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_MADHAVA%20MURHAR%20.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-madhura-manohara-5f6d81e29e4c999cabb090f2)
+- **Prasanthi Mandir** (7 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757250818952.mp3) · [Source](https://www.sssmediacentre.org/listen/17-madhava-murahara-madhura-manohara-giridhara-gopala-in-divine-voice)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/322_Madhava%20Murahara%20Madhura%20Manohara.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-madhura-manohara-5f6d81e29e4c999cabb09a08)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_MADHAVA_MURAHARA_01.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-madhura-manohara-5f6d81e29e4c999cabb090f3)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

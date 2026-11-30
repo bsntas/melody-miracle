@@ -52,6 +52,17 @@ This song praises Lord Sai Krishna as the one who is most charming, the one who
 
 - [▶ 2414 - Nandalala Shyama Sundara Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T3GU8Zuj33g)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750767356040.mp3) · [Source](https://www.sssmediacentre.org/listen/06-nandalala-shyama-sundara-nandalala-685a7e79c944ee0616a9dd8c)
+- **Prasanthi Mandir** (9 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733716681060.mp3) · [Source](https://www.sssmediacentre.org/listen/06-nandalala-shyama-sundara-nandalala-674301691aa2418027c55b0e)
+- **Prasanthi Mandir** (23 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_23_14_KRISHNA_NANDALALA_SHYAMA_SUNDARA_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala-5f6d81e29e4c999cabb09263)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_08_NANDALALA_SHYAM_SUNDER.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496577183.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697437159.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705209432.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407962570.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-shyama-sundara-nandalala-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,13 @@ Our innumerable salutations to Lord Sai Ram, the one whose look is the most a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shata-baar-kaho-rey-sai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753847804826.mp3) · [Source](https://www.sssmediacentre.org/listen/05-shata-bar-kaho-re-sai-ram-sai-ram-sai-ram-sai-ram)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738498614823.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shata-bar-kaho-re-sai-ram-sai-ram-sai-ram-sai-ram)
+- **Prasanthi Mandir** (17 Feb 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708142074375.mp3) · [Source](https://www.sssmediacentre.org/listen/shatha-bar-kaho-re-sai-ram-sung-by-chinese-devotess-chinese-new-year-program-feb-17-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695874023025.mp3) · [Source](https://www.sssmediacentre.org/listen/shatha-bar-kaho-re-sai-ram-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

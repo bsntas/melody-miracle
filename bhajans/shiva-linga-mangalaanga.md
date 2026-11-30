@@ -47,6 +47,10 @@ Salutations to the most auspicious Form of Lord Shiva, the Shiva Linga. Glory to
 
 - [▶ 1591 - Shiva Linga Mangalanga | Baba Sings | Rare Must Listen  Bhajan](https://www.youtube.com/watch?v=sbYhC_lt6iU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740616182262.mp3) · [Source](https://www.sssmediacentre.org/listen/17-shiva-linga-mangalanga-in-divine-voice)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

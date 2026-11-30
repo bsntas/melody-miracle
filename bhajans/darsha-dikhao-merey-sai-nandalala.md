@@ -47,6 +47,12 @@ O Lord Gopala (Krishna), the beloved son of Nanda, grant me Your Vision and sh
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/darsha-dikhao-merey-sai-nandalala.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_493_DARSHA_DIKHAO_MERE_SAI_NANADALALA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750746922736.mp3) · [Source](https://www.sssmediacentre.org/listen/08-darsha-dikhao-mere-sai-nandalala)
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743511387428.mp3) · [Source](https://www.sssmediacentre.org/listen/06-darsha-dikhao-mere-sai-nandalala-67eb4825c944ee8973a9d34b)
+- **Prasanthi Mandir** (25 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732537126151.mp3) · [Source](https://www.sssmediacentre.org/listen/06-darsha-dikhao-mere-sai-nandalala-6743d6ba1aa2415cf6c55c3a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

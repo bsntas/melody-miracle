@@ -41,6 +41,17 @@ Glory to the compassionate, lotus-eyed Lord Rama, the son of Dasharatha and the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/karuna-sindhu-dasharatha-nandana-parthi.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752551359155.mp3) · [Source](https://www.sssmediacentre.org/listen/04-karuna-sindhu-dasharatha-nandana-parthipureeshwara-ram)
+- **Prasanthi Mandir** (11 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744343644276.mp3) · [Source](https://www.sssmediacentre.org/listen/05-karuna-sindhu-dasharatha-nandana-parthipureeshwara-ram)
+- **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734524001285.mp3) · [Source](https://www.sssmediacentre.org/listen/06-karuna-sindhu-dasharatha-nandana-parthipureeshwara-ram)
+- **Prasanthi Mandir** (21 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_21_03_RAMA_KARUNA_SINDHO_DASARATHA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sindhu-dasharatha-nandana-5f6d81e29e4c999cabb09048)
+- **Prasanthi Mandir** (31 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_31M_02_RAMA_TARASHANKAR_KARUNA_SINDHU_DASARATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sindhu-dasharatha-nandana-5f6d81e29e4c999cabb09047)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_08_RAMA_KARUNA_SINDHO.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sindhu-dasharatha-nandana)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705040138.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sindhu-dasharatha-nandana-sung-by-s-ravi-kumar-and-team)
+- **Album** (Sai Karuna): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KARUNA_09_KARUNA_SINDHO.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sindhu-dasharatha-nandana-5f6d81e29e4c999cabb09046)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

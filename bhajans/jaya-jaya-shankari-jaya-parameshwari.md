@@ -50,6 +50,27 @@ Victory to Mother Shankari (Parvathi), Goddess of the Universe, who is besmeared
 
 - [▶ 520 - Jaya Jaya Shankari Jaya Parameshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DUvNZeef6qM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749527178646.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-shankari-jaya-parameshwari)
+- **Prasanthi Mandir** (3 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746275849509.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jaya-shankari-jaya-parameshwari-68158153c944eed8e8a9d792)
+- **Prasanthi Mandir** (25 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742874165827.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jaya-shankari-jaya-parameshwari-67dff362c944ee2917a9d24b)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735905304885.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jaya-shankari-jaya-parameshwari-67642ccb1aa241d960c560e6)
+- **Prasanthi Mandir** (25 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732537066501.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-shankari-jaya-parameshwari-6743d6eb1aa241cf9bc55c3d)
+- **Prasanthi Mandir** (13 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_13M_16_DEVI_JAYA_JAYA_SHANKARI_JAYA_PARAMESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f83)
+- **Prasanthi Mandir** (4 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_04_02_DEVI_OM_PRASAD_JAYA_JAYA_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f82)
+- **Prasanthi Mandir** (29 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_29_06_DEVI_SRAO_JAYA_JAYA_SHANKARI_JAYA_PARAMESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f81)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594076369.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399742777.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226308626.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20001_03_DEVI_JAYA%20JAYA%20SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f80)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_DEVI_JAYA%20JAYA%20SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955413211.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111893860.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_192_JAYA_JAYA_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f85)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_137_JAYA_JAYA_SHANKARI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_023_JAYA_JAYA_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-shankari-jaya-parameshwari-5f6d81e29e4c999cabb08f86)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

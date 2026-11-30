@@ -46,6 +46,20 @@ My Lord Sai will be very happy, if you love and serve those afflicted with miser
 
 - [▶ 436 - Deena Dukhiyon Se Prem Karo Unplugged | Sri Sathya Sai Bhajans | Aradhana Day Offering](https://www.youtube.com/watch?v=MmsDZY08tpM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760673196000.mp3) · [Source](https://www.sssmediacentre.org/listen/04-deena-dukhiyon-se-prem-karo-mera-sai-prasanna-hoga)
+- **Prasanthi Mandir** (28 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751083891288.mp3) · [Source](https://www.sssmediacentre.org/listen/07-deena-dukhiyon-se-prem-karo-mera-sai-prasanna-hoga)
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746503420790.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deena-dukhiyon-se-prem-karo-mera-sai-prasanna-hoga)
+- **Prasanthi Mandir** (22 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745326706377.mp3) · [Source](https://www.sssmediacentre.org/listen/11-deena-dukhiyon-se-prem-karo-mera-sai-prasanna-hoga-6807758dc944ee652fa9d5e9)
+- **Prasanthi Mandir** (1 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735706182857.mp3) · [Source](https://www.sssmediacentre.org/listen/15-deena-dukhiyon-se-prem-karo-mera-sai-prasanna-hoga)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694522357112.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dukhiyon-se-prem-karo-mera-sai-presanna-hoga-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694681990830.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dukhiyon-se-prem-karo-mera-sai-presanna-hoga-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171938161.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dukhiyon-se-prem-karo-mera-sai-presanna-hoga-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431462734.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dukhiyon-se-prem-karo-mera-sai-presanna-hoga-sung-by-siddhartha-raju)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_05_DINA_DUKHIYON_SE_PREM.mp3) · [Source](https://www.sssmediacentre.org/listen/dina-dukhiyon-se-prem)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_033_Deena%20Dukiyon%20Se%20Prem%20Karo.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-dukhiyon-se-prem-karo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

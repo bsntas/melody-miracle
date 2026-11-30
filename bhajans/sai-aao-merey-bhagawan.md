@@ -45,6 +45,10 @@ Mruthyorma Amruthamgamaya [ Bhava Paar ... ]
 
 Beloved Lord Sai, please come and give Your Darshan. Help me cross this ocean of life's miseries. Hear my plea, O Sai Ram. Lead me from untruth to truth, from darkness to light, from death to immortality. Help me overcome this cycle of life and death.
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 May 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_05_30_06_SAI_AAO_MERE_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-aao-mere-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

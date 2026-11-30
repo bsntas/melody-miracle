@@ -36,6 +36,10 @@ Vande Sri Ananda Nanda Kumara
 
 O Lord Narayana, You are the ultimate destination for all beings. O Lord Vishnu, You are the Lord of the Universe. You are the divine light who holds the earth. I bow down to You, O Lord of Bliss. You are Lord Krishna, the son of Nanda.
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Feb 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708261242552.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-om-sung-by-chinese-devotess-chinese-new-year-program-feb-18-2024-sai-kulwant-hall-evening-prasanthi-nilayam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

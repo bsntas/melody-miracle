@@ -50,6 +50,25 @@ Chant the name of Lord Sai, meditate upon His Lotus Feet, sing the glory of Kesh
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Sai_Smaran_Karo_Karaoke_Ladies_A_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6 Pancham / A (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sai_Sai_Smaran_Karo_Karaoke_Ladies_A_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760616885200.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (14 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757822704851.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (2 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756817337301.mp3) · [Source](https://www.sssmediacentre.org/listen/13-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (17 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755434956457.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sai-sai-smarana-karo-68a1b65091f404913371efc3)
+- **Prasanthi Mandir** (9 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754712393962.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (21 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753102586695.mp3) · [Source](https://www.sssmediacentre.org/listen/22-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (6 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749216348927.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-sai-smarana-karo-6842cedfc944eeb356a9db79)
+- **Prasanthi Mandir** (27 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748352745473.mp3) · [Source](https://www.sssmediacentre.org/listen/20-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747660289641.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sai-sai-smarana-karo-6829b650c944ee19d9a9d95c)
+- **Prasanthi Mandir** (30 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743385812232.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (21 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742529295051.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739190326012.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sai-sai-smarana-karo-67a7441ff96871b99cfb9c81)
+- **Prasanthi Mandir** (28 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738068585484.mp3) · [Source](https://www.sssmediacentre.org/listen/28-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (17 Jan 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737085251371.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sai-sai-smarana-karo)
+- **Prasanthi Mandir** (9 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736395285403.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-sai-smarana-karo-677b43e3f9687146eafb97d6)
+- **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734525058177.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sai-sai-smarana-karo-675eec8d1aa241fd77c55ee5)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,16 @@ Glory to the Lord Narayana, the one who is resting on the Celestial Serpent Adis
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-hari-om-hari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744893309007.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hari-om-hari-om-hari-om-narayana-6800d98fc944ee3625a9d563)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737460942362.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hari-om-hari-om-hari-om-narayana-678e35faf968712a51fb99b1)
+- **Prasanthi Mandir** (23 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_23_02_KRISHNA_HARI_OM_3_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-hari-om-hari-om-narayana-5f6d81e29e4c999cabb08da7)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02_02_KRISHNA_OM_PRASAD_HARI_OM_3_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-hari-om-hari-om-narayana)
+- **Prasanthi Mandir** (11 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_11_AKHANDA_BHAJAN_03_KRISHNA_RAVI_HARI_OM_3_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-hari-om-hari-om-narayana-5f6d81e29e4c999cabb08da5)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316866251.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-hari-om-hari-om-narayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175069209.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-hari-om-hari-om-narayana-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

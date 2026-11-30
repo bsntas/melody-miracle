@@ -53,6 +53,20 @@ Welcome O Nandalala (Krishna), You are the beautiful, dark-hued one with the 
 
 - [▶ 357 - Aao Aao Nandalala | Radio Sai Bhajans](https://www.youtube.com/watch?v=5ZY87YFdtzk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760270814870.mp3) · [Source](https://www.sssmediacentre.org/listen/05-aao-aao-nandalala-sundara-shyama-gopala)
+- **Prasanthi Mandir** (16 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750045987036.mp3) · [Source](https://www.sssmediacentre.org/listen/04-aao-aao-nandalala-sundara-shyama-gopala-684f83f4c944ee5840a9dc85)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741003831496.mp3) · [Source](https://www.sssmediacentre.org/listen/05-aao-aao-nandalala-sundara-shyama-gopala-67c43c8d9e368486b2efe1f4)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467244590.mp3) · [Source](https://www.sssmediacentre.org/listen/46-aao-aao-nandalala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (10 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_10_12_KRISHNA_AAO_AAO_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala-5f6d81e29e4c999cabb0890c)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_17_SAI_JUSTA_AAO_AAO_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala-5f6d81e29e4c999cabb0890b)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696475188906.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/357%20-%20Aao%20Aao%20Nandalala.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694673444851.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430491900.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalala-sung-by-siddhartha-raju)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_UO40_12_AAO_AAO_NANDALAALA.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-nandalaala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

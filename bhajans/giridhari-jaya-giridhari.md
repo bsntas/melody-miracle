@@ -47,6 +47,18 @@ Victory to Lord Giridhari (Krishna, who lifted the Govardhana mountain), the o
 
 - [▶ 783 - Giridhari Jaya Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CmSX2R7NOME)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759666189842.mp3) · [Source](https://www.sssmediacentre.org/listen/05-giridhari-jaya-giridhari-sugandha-tulasidala-vanamali)
+- **Prasanthi Mandir** (13 Apr 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744518134543.mp3) · [Source](https://www.sssmediacentre.org/listen/08-giridhari-jaya-giridhari-sugandha-tulasidala-vanamali)
+- **Prasanthi Mandir** (17 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742183045312.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhari-jaya-giridhari-sugandha-tulasidala-vanamali)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467082662.mp3) · [Source](https://www.sssmediacentre.org/listen/39-giridhari-jaya-giridhari-suganda-tulasi-dala-vanamali-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (5 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_05M_03_KRISHNA_GIRIDHARI_JAYA_GIRIDHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-jaya-giridhari)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_50_KRISHNA_ATP_GIRIDHARI_JAYA_GIRIDHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-jaya-giridhari-5f6d81e29e4c999cabb08c4f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412431272.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-jaya-giridhari-suganda-tulasi-dala-vanamali-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415487836.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-jaya-giridhari-suganda-tulasi-dala-vanamali-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888808835.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhari-jaya-giridhari-suganda-tulasi-dala-vanamali-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

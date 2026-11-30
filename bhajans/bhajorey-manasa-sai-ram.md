@@ -48,6 +48,18 @@ O mind, worship and chant the name of Sai, the Lord of Parthi and Shirdi. Eshw
 
 - [▶ 2711 - Bhajare Manasa Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-riOkjr2sAU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755173376620.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhajore-manasa-sai-ram)
+- **Prasanthi Mandir** (29 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751199376771.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhajore-manasa-sai-ram)
+- **Prasanthi Mandir** (10 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746880462551.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bhajore-manasa-sai-ram-681eb30dc944ee15fba9d865)
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742270015847.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhajore-manasa-sai-ram)
+- **Prasanthi Mandir** (9 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736394626186.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhajore-manasa-sai-ram-677b439af96871773afb97d2)
+- **Prasanthi Mandir** (19 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_19_07_SARVA_DHARMA_BHAJO_RE_MANASA_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-manasa-sai-ram)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521108567.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-manasa-sai-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517200744.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-manasa-sai-ram-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887118797.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-manasa-sai-ram-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

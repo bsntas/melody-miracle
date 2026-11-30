@@ -44,6 +44,19 @@ Chant the name of Lord Sriranga (Narayana) who resides on the banks of river Ka
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ranga-sri-ranga-ranga.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753273244250.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sri-ranga-sri-ranga-ranga-ranga-sri-ranga)
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742270439273.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sri-ranga-sri-ranga-ranga-ranga-sri-ranga-67d8e870c944ee807ea9d174)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737634185254.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sri-ranga-sri-ranga-ranga-ranga-sri-ranga)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_16_KRISHNA_SRI_RANGA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-5f6d81e29e4c999cabb09792)
+- **Prasanthi Mandir** (17 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_17M_07_KRISHNA_SRI_RANGA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-5f6d81e29e4c999cabb09791)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700649153.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694576017890.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879433445.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio_Sai_Bhajan_Classroom_159_Sri_Ranga_Sri_Ranga.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-5f6d81e29e4c999cabb09793)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_149_SRIRANGA_SRIRANGA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ranga-sri-ranga-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,18 @@ Always worship the Mother of the Universe, Durga (Parvathi), the bestower of au
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajorey-bhajo-sada-durga-bhavani.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759636526842.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhajore-bhajo-sada-durga-bhavani)
+- **Prasanthi Mandir** (4 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756957661179.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhajore-bhajo-sada-durga-bhavani)
+- **Prasanthi Mandir** (2 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751428726913.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhajore-bhajo-sada-durga-bhavani)
+- **Prasanthi Mandir** (17 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747485127167.mp3) · [Source](https://www.sssmediacentre.org/listen/03-bhajore-bhajo-sada-durga-bhavani)
+- **Prasanthi Mandir** (17 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742183237904.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bhajore-bhajo-sada-durga-bhavani)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198195177.mp3) · [Source](https://www.sssmediacentre.org/listen/03-bhajore-bhajo-sada-durga-bhavani-67433f1b1aa2410815c55bd4)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521080389.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-bhajo-sada-durga-bhavani-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563497869.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-bhajo-sada-durga-bhavani-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395341053.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-bhajo-sada-durga-bhavani-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

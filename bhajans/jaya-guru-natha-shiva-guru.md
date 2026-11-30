@@ -44,6 +44,15 @@ Salutations to the venerable Preceptor Sathya Sai, who is the Sovereign Lord, th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-guru-natha-shiva-guru.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_403_JAYA_GURUNATHA_SHIVA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752724789803.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-guru-natha-shiva-guru-natha)
+- **Prasanthi Mandir** (11 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746935488628.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-guru-natha-shiva-guru-natha)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416229373.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-natha-shiva-guru-natha-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_403_JAYA_GURUNATHA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurunatha-shiva)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707848751369.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurunatha-shiva-gurunatha)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_182_JAYA_GURUNATHA_SHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-natha)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,14 @@ Victory to You, Oh Narayana, Gopal and Govinda, You are the slayer of demon Ma
 
 - [▶ 207 - Govinda Gopal Jaya Narayana Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=Z4xhHqUynWQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750133100493.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-gopal-jaya-narayana-gopal)
+- **Prasanthi Mandir** (28 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743168060929.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-gopal-jaya-narayana-gopal)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580575657.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopal-jaya-narayana-gopal-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/207_Govinda%20Gopal%20Jaya%20Narayana%20Gopal.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopal-jaya-narayana-gopal)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_475_GOVINDA_GOPAL_JAYA_NARAYAN_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopal-jaya-narayana-gopal-5f6d81e29e4c999cabb08c8a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

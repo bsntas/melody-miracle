@@ -43,6 +43,14 @@ Salutations to Lord Sai, Lord of Puttaparthi, who is verily Lord Shiva, the Lord
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kailasa-nathaya-namah-om.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750077673887.mp3) · [Source](https://www.sssmediacentre.org/listen/09-kailasa-nathaya-namah-om-684ff645c944eeb01aa9dc95)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746794523593.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kailasa-nathaya-namah-om)
+- **Prasanthi Mandir** (10 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744256939374.mp3) · [Source](https://www.sssmediacentre.org/listen/04-kailasa-nathaya-namah-om)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736080150461.mp3) · [Source](https://www.sssmediacentre.org/listen/10-kailasa-nathaya-namah-om)
+- **Prasanthi Mandir** (26 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732593476460.mp3) · [Source](https://www.sssmediacentre.org/listen/05-kailasa-nathaya-namah-om)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

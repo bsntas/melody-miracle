@@ -50,6 +50,21 @@ O Lord Narayana, show us Your mercy. You are the ocean of compassion, the lotu
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-sai-narayana-0.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-sai-narayana-0_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737547209795.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-sai-narayana-karuna-sagara-narayana-678f773bf9687135e6fb99ca)
+- **Prasanthi Mandir** (9 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_09_02_DAYA_KARO_SAI_NARAYANA_KARUNA_SAGARA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1e)
+- **Prasanthi Mandir** (26 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_26_02_KRISHNA_GURU_DAYA_KARO_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1d)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL06_10_KRISHNA_VIJAYA_SAI_DAYA_KARO_HARI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1a)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694522014393.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/218_Daya%20Karo%20Sai%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314418083.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395775029.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694774740715.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171707777.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_NARAYANA_DAYA%20KARO%20SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb098b5)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_59_DAYA_KARO_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

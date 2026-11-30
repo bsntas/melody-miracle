@@ -45,6 +45,19 @@ Let us chant the divine names of Shiva or Shambho who is the consort of Uma, the
 
 - [▶ 768 - Hara Bholanatha Umapathe Shambho Shankara Pashupathe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PWxVpSbUswY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750682096653.mp3) · [Source](https://www.sssmediacentre.org/listen/19-hara-bhola-natha-umapathe-shambho-shankara-pashupate)
+- **Prasanthi Mandir** (14 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744639430546.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hara-bhola-natha-umapathe-shambho-shankara-pashupate-67fd15c7c944ee33cba9d520)
+- **Prasanthi Mandir** (29 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743254741666.mp3) · [Source](https://www.sssmediacentre.org/listen/29-hara-bhola-natha-umapathe-shambho-shankara-pashupate)
+- **Prasanthi Mandir** (26 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742993366896.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hara-bhola-natha-umapathe-shambho-shankara-pashupate-67e0c130c944ee237fa9d274)
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740614774248.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hara-bhola-natha-umapathe-shambho-shankara-pashupate)
+- **Prasanthi Mandir** (13 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736740867170.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hara-bhola-natha-umapathe-shambho-shankara-pashupate-6783a11af968715ec8fb9871)
+- **Prasanthi Mandir** (7 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_07_23_SHIVA_HARA_BHOLA_NATHA_UMA_PATE.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-bhola-natha-umapathe)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741853646.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-bhola-natha-umapathe-shambo-shankara-pashupathe-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745813565.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-bhola-natha-umapathe-shambo-shankara-pashupathe-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694214557.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-bhola-natha-umapathe-shambo-shankara-pashupathe-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,11 @@ Glory to Lord Ranga (Panduranga/Narayana), the one who bestows welfare, one of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalyana-ranga-kamaneeya-ranga.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL03_06_VITHALA_KALYANA_RANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalyana-ranga-kamaneeya-ranga)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594686046.mp3) · [Source](https://www.sssmediacentre.org/listen/kalyana-ranga-kamaneeya-ranga-sung-by-ananth-v-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

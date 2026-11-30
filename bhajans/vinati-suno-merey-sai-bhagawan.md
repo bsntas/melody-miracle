@@ -48,6 +48,18 @@ Please listen to my pleadings Oh my Lord Sai, have compassion on me, you are the
 
 - [▶ 2336 - Vinati Suno Mere Sai Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX9w3EZuFN8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724569120.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vinati-suno-mere-sai-bhagawan)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735905807943.mp3) · [Source](https://www.sssmediacentre.org/listen/04-vinati-suno-mere-sai-bhagawan)
+- **Prasanthi Mandir** (28 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_28M_03_VINTI_SUNO_MERE_SAI_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-5f6d81e29e4c999cabb09846)
+- **Prasanthi Mandir** (22 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_22_04_SAI_PREETI_VINTI_SUNO_MERE_SAI_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-5f6d81e29e4c999cabb09845)
+- **Prasanthi Mandir** (7 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_07_03_SAI_OM_P_VINTI_SUNO_MERE.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-5f6d81e29e4c999cabb09844)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL01_05_VINTI%20SUNO.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-5f6d81e29e4c999cabb09843)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750895871.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan Albums · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_1979_BRN_STUDENTS_06_VINTI_SUNO_MERE_SAI_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246743887.mp3) · [Source](https://www.sssmediacentre.org/listen/vinati-suno-mere-sai-bhagawan-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

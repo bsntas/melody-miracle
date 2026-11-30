@@ -45,6 +45,23 @@ O Mother Sai, You are verily the free flowing rivers of Love, Wisdom, Righteous
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/janani-ma-sai-janani-ma.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757419436303.mp3) · [Source](https://www.sssmediacentre.org/listen/03-janani-ma-sai-janani-ma)
+- **Prasanthi Mandir** (11 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744374559901.mp3) · [Source](https://www.sssmediacentre.org/listen/02-janani-ma-sai-janani-ma-67f89bb2c944eeb883a9d4a5)
+- **Prasanthi Mandir** (28 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735363105479.mp3) · [Source](https://www.sssmediacentre.org/listen/02-janani-ma-sai-janani-ma-67629cd61aa241218bc56020)
+- **Prasanthi Mandir** (24 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_24_03_DEVI_JANANI_MA_SAI_JANANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-5f6d81e29e4c999cabb08ee0)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_06_DEVI_JANANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-5f6d81e29e4c999cabb08edf)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694491355110.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317938302.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225502940.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-sung-by-s-ravi-kumar-64fbd45f2c9130f38468e592)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225533838.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785998262.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-sung-by-srishanth-shetty)
+- **Album** (Keerthanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_KEERTHANAM_04_JANANI_MAA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-5f6d81e29e4c999cabb08ede)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_235_JANANI_MA_SAI_JANANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-5f6d81e29e4c999cabb08ee1)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_65_JANANI_MAA_SAI_JANANI_MAA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_059_JANANI_MA_SAI_JANANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/janani-ma-sai-janani-ma-5f6d81e29e4c999cabb08ee2)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

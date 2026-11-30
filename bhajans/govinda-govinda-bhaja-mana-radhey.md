@@ -47,6 +47,10 @@ Let us chant the divine name of Lord Govinda (Krishna) reverberating in the mi
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-govinda-bhaja-mana-radhey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_470_GOVINDA_GOVINDA_BHAJMAN_RADHE.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746590273935.mp3) · [Source](https://www.sssmediacentre.org/listen/07-govinda-govinda-bhajamana-radhe-govinda)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,11 @@ Badri Narayana Narayana Narayana
 
 O mind, worship the Lord who is known by many names such as Narayana, Lakshmi Narayana, Badri Narayana. Lord Sai of Shirdi and Parthi is verily Lord Narayana.
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749528204426.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhaja-mana-narayana-narayana-narayana)
+- **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738296344021.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhaja-mana-narayana-narayana-narayana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

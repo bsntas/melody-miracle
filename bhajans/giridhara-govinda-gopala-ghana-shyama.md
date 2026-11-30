@@ -48,6 +48,24 @@ Chant the various names of Lord Krishna, the divine flutist and the beautiful so
 
 - [▶ 100 - Giridhara Govinda Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=Nuv9vhnp2Vw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750822993348.mp3) · [Source](https://www.sssmediacentre.org/listen/02-giridhara-govinda-gopala-ghana-shyama-nandalala)
+- **Prasanthi Mandir** (20 Nov 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733969757517.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giridhara-govinda-gopala-ghana-shyama-nandalala)
+- **Prasanthi Mandir** (19 Jul 2012 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2012_07_19M_03_KRISHNA_GIRIDHARA_GOVINDA_GOPALA_GHANASHYAMA_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c48)
+- **Prasanthi Mandir** (2 Jan 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2010_01_02_AM_03_KRISHNA_GIRIDHARA_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c43)
+- **Prasanthi Mandir** (23 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_23_03_KRISHNA_GIRIDHARA_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c47)
+- **Prasanthi Mandir** (19 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_19_02_KRISHNA_GIRIDHAR_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c46)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_04_KRISHNA_GIRIDHAR_GOVIND_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c44)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581425105.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/100_Giridhara%20Govinda%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb0992a)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314942390.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695693820550.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173278749.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431965496.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469544485.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-sung-by-abishek-h)
+- **Album** (Sai Sruthi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SRUTHI_02_KRISHNA_GIRIDHARA_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-govinda-gopala-5f6d81e29e4c999cabb08c45)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

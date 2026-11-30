@@ -46,6 +46,19 @@ Oh Indweller Sai, You have descended from the Supreme unmanifested state (Brah
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/antaryami-sai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724906531.mp3) · [Source](https://www.sssmediacentre.org/listen/13-antaryami-sai-poorna-brahma-avatari)
+- **Prasanthi Mandir** (22 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742614911777.mp3) · [Source](https://www.sssmediacentre.org/listen/02-antaryami-sai-poorna-brahma-avatari-67dbf7d0c944ee855ba9d1ea)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734838817539.mp3) · [Source](https://www.sssmediacentre.org/listen/02-antaryami-sai-poorna-brahma-avatari-6760e7951aa241cd7cc55f5b)
+- **Prasanthi Mandir** (14 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_14M_12_ANTARYAMI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-5f6d81e29e4c999cabb089a2)
+- **Prasanthi Mandir** (17 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_17M_02_SAI_RAVI_ANTARYAMI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-5f6d81e29e4c999cabb089a1)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520193209.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517026276.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751601518.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168734260.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_087_Antharyami%20Sai_Poorna%20Bramha%20Avathari.mp3) · [Source](https://www.sssmediacentre.org/listen/antaryami-sai)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,15 @@ Oh Bhagawan, the treasure house of mercy, have mercy on us. This body, mind and 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/daya-karo-hey-daya-nidhey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759492872001.mp3) · [Source](https://www.sssmediacentre.org/listen/03-daya-karo-hey-daya-nidhe-hey-bhagawan)
+- **Prasanthi Mandir** (11 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746966437444.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-hey-daya-nidhe-hey-bhagawan)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739448288379.mp3) · [Source](https://www.sssmediacentre.org/listen/03-daya-karo-hey-daya-nidhe-hey-bhagawan-67a74d11f96871b1a6fb9cc6)
+- **Prasanthi Mandir** (4 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733284061741.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-hey-daya-nidhe-hey-bhagawan-67433c041aa2412605c55bb7)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171562297.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-hey-daya-nidhey-hey-bhagawan-sung-by-s-ravi-kumar)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_08_KRISHNA_DAYA_KARO_HE_DAYANIDHE.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-hey-daya-nidhey-hey-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

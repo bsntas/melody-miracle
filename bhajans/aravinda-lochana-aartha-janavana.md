@@ -44,6 +44,12 @@ O lotus-eyed Lord Narayana, You are the protector of the deprived and distresse
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aravinda-lochana-aartha-janavana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_308_ARVIND_LOCHAN.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757937661928.mp3) · [Source](https://www.sssmediacentre.org/listen/03-aravinda-lochana-arta-janavana)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746621448335.mp3) · [Source](https://www.sssmediacentre.org/listen/05-aravinda-lochana-arta-janavana)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707977670609.mp3) · [Source](https://www.sssmediacentre.org/listen/aravinda-lochana-artha-janavana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

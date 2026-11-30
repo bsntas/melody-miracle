@@ -47,6 +47,13 @@ Drinking in the nectar of Lord Rama's name by chanting His name helps us escape 
 
 - [▶ 413 - Pibare Rama Rasam | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=PCBrvUK9zpo)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20001_07_BHAGAWAN_PIBARE%20RAMA%20RASAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pibare-rama-rasam-5f6d81e29e4c999cabb0936c)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_08_BHAGAWAN_PIBARE%20RAMA%20RASAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pibare-rama-rasam-5f6d81e29e4c999cabb0936d)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_PIBARE_02.mp3) · [Source](https://www.sssmediacentre.org/listen/pibare-rama-rasam-5f6d81e29e4c999cabb098b1)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V061_05_PIBARE%20RAMA%20RASAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pibare-rama-rasam-5f6d81f39e4c999cabb0f4c0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -51,6 +51,24 @@ Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and 
 
 - [▶ 668 - Karuna Sagara Prema Swaroopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ESTpfEuvhio)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753445564474.mp3) · [Source](https://www.sssmediacentre.org/listen/05-karuna-sagara-prema-swaroopa)
+- **Prasanthi Mandir** (31 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748663205390.mp3) · [Source](https://www.sssmediacentre.org/listen/03-karuna-sagara-prema-swaroopa)
+- **Prasanthi Mandir** (20 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745152555558.mp3) · [Source](https://www.sssmediacentre.org/listen/04-karuna-sagara-prema-swaroopa-680455a3c944ee22b5a9d5b0)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739362139240.mp3) · [Source](https://www.sssmediacentre.org/listen/04-karuna-sagara-prema-swaroopa-67a74a3df968717dbcfb9cae)
+- **Prasanthi Mandir** (16 Dec 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734350749362.mp3) · [Source](https://www.sssmediacentre.org/listen/04-karuna-sagara-prema-swaroopa-675c4efd1aa2416437c55e9e)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_48_SARVA_DHARMA_ATP_KARUNA_SAGARA_PREMA_SWAROOPA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL03_09_KRISHNA_KARUNA_SAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-5f6d81e29e4c999cabb0903f)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594984846.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694319641869.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400152356.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786990372.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20003_03_SARVA%20DHARMA_KARUNA%20SAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-5f6d81e29e4c999cabb0903e)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955783677.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-sung-by-sumukh-nandan)
+- **Album** (Eternally Yours): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_ETERNALLY_YOURS_12_KARUNA_SAGARA_PREMA_SWAROOPA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-5f6d81e29e4c999cabb0903d)
+- **Album** (Sai Karuna): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KARUNA_10_KARUNA_SAGARA_PREMA_SWAROOPA.mp3) · [Source](https://www.sssmediacentre.org/listen/karuna-sagara-prema-swaroopa-5f6d81e29e4c999cabb09040)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

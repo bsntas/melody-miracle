@@ -57,6 +57,16 @@ Glory to the Lord of Kailasa Mountains, Lord Shiva, who is Shiva and Shakthi (
 
 - [▶ 35 - Jaya Kailasapathey Shiva Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9qxlqVq0Lzk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753847261200.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-kailashapate-shiva-shankara-6889844d91f404ca1b71ed59)
+- **Prasanthi Mandir** (9 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749472161493.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-kailashapate-shiva-shankara)
+- **Prasanthi Mandir** (25 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742906310479.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-kailashapate-shiva-shankara)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740573905043.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-kailashapate-shiva-shankara)
+- **Prasanthi Mandir** (18 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739859052966.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jaya-kailashapate-shiva-shankara)
+- **Prasanthi Mandir** (27 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737949346980.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-kailashapate-shiva-shankara-67961ba0f968718bb2fb9a62)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734839186010.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-kailashapate-shiva-shankara-6760e7841aa2413d76c55f5a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

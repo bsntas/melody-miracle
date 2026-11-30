@@ -46,6 +46,20 @@ O Lord Ganesha, Lord of the Ganaas (the attendants of Lord Shiva), You are a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighna-vinashaka-devadi-deva.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757734964092.mp3) · [Source](https://www.sssmediacentre.org/listen/05-vighna-vinashaka-devadi-deva)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745584430095.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighna-vinashaka-devadi-deva-67de30b5c944ee245fa9d219)
+- **Prasanthi Mandir** (4 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741059655767.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighna-vinashaka-devadi-deva-67a819a2f96871c343fb9cec)
+- **Prasanthi Mandir** (13 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734090739723.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighna-vinashaka-devadi-deva-6758772e1aa241f446c55da8)
+- **Prasanthi Mandir** (8 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_08_01_GANESHA_KESHAV_PRASAD_VIGHNA_VINASAKA_DEVADI_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-5f6d81e29e4c999cabb09831)
+- **Prasanthi Mandir** (19 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_19M_01_GANESHA_GURU_VIGHNA_VINASAKA_DEVADIDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-5f6d81e29e4c999cabb09830)
+- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_18_01_GANESHA_SAI_KRISHNA_VIGHNA_VINASHAKA_DEVADIDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300320802.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497363742.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323680487.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700864406.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-vinashaka-devadi-deva-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

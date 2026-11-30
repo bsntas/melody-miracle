@@ -49,6 +49,23 @@ O Mother Sai residing in Parthi, You are the personification of the Primordial 
 
 - [▶ 2426 - Omkara Roopini Janani Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-lJdmuO7iUk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758771935639.mp3) · [Source](https://www.sssmediacentre.org/listen/03-omkara-roopini-janani-ma)
+- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749386677774.mp3) · [Source](https://www.sssmediacentre.org/listen/06-omkara-roopini-janani-ma-68457462c944ee0f08a9dbb6)
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745238907460.mp3) · [Source](https://www.sssmediacentre.org/listen/04-omkara-roopini-janani-ma)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741089902448.mp3) · [Source](https://www.sssmediacentre.org/listen/04-omkara-roopini-janani-ma-67c43ea29e3684bbc6efe20c)
+- **Prasanthi Mandir** (17 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734436515276.mp3) · [Source](https://www.sssmediacentre.org/listen/02-omkara-roopini-janani-ma)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467573257.mp3) · [Source](https://www.sssmediacentre.org/listen/64-omkara-roopini-janani-ma-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (9 Jul 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_07_09_07_DEVI_SAI_OMKARA_ROOPINI_JANANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-5f6d81e29e4c999cabb09300)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413458767.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401024654.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-maa-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230503446.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957377952.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_234_OMKARA_ROOPINI_JANANI_MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-5f6d81e29e4c999cabb09301)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_64_OMKARA_RUPINI_JANANI_MAA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_090_OMKARA_ROOPINI_JANANI_MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/omkara-roopini-janani-ma)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

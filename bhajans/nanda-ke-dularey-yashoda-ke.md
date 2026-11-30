@@ -45,6 +45,10 @@ O Lord Krishna, the beloved child of Nanda and Yashoda, O the protector of c
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-ke-dularey-yashoda-ke_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_198_NANDA_KE_DULARE.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708192781863.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-ke-dulare-yashoda-ke-pyare)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

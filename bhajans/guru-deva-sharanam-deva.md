@@ -55,6 +55,22 @@ We surrender to our Guru and God, Lord Sai. Protect us O Lord, Your form is beau
 
 - [▶ 24 - Guru Deva Sharanam Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kpRwd5rCV40)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749646405696.mp3) · [Source](https://www.sssmediacentre.org/listen/07-guru-deva-sharanam-deva)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746795088753.mp3) · [Source](https://www.sssmediacentre.org/listen/09-guru-deva-sharanam-deva)
+- **Prasanthi Mandir** (13 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741837584566.mp3) · [Source](https://www.sssmediacentre.org/listen/05-guru-deva-sharanam-deva)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_05_SAI_RAJ_BHUSHAN_GURUDEVA_SHARANAM_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-5f6d81e29e4c999cabb08cfa)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741824332.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694744774976.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/24_Gurudeva%20Sharanam%20Deva.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-5f6d81e29e4c999cabb098de)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174169066.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889194916.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_439_GURUDEVA_SHARANAM_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-5f6d81e29e4c999cabb08cfb)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616484197600.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704551816032.mp3) · [Source](https://www.sssmediacentre.org/listen/gurudeva-sharanam-deva)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_265_GURUDEVA_SHARANAM_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-sharanam-deva-5f6d81e29e4c999cabb08cfc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -40,6 +40,12 @@ Salutations to Lord Vinayaka, the destroyer of obstacles, protector of the downt
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vinayaka-vighna-nashaka.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747452972061.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vinayaka-vighna-nashaka-680f6200c944ee7849a9d6d0)
+- **Prasanthi Mandir** (7 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738899411948.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vinayaka-vighna-nashaka-679d9581f96871ec83fb9bab)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05_01_GANESHA_PREETI_VINAYAKA_VIGHNANASHAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vighnanashaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

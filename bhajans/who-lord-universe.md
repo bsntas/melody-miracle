@@ -37,6 +37,10 @@ Know That Forever The Lord And I Are One
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/who-lord-universe.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_10_WHO_IS_THE_LORD_OF_THE_UNIVERSE.mp3) · [Source](https://www.sssmediacentre.org/listen/who-is-the-lord-of-the-universe)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

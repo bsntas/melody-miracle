@@ -52,6 +52,22 @@ O Lord Sai, You are love and bliss personified, repository of compassion and kin
 
 - [▶ 2841 - Anandamaya Bhagawan Hey Premamaya Bhagawan | Centenary Birthday Special Offering](https://www.youtube.com/watch?v=sJcLDvTkVmI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745065649504.mp3) · [Source](https://www.sssmediacentre.org/listen/02-anandamaya-bhagawan-hey-premamaya-bhagawan-68038e88c944ee15f9a9d596)
+- **Prasanthi Mandir** (29 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735443775605.mp3) · [Source](https://www.sssmediacentre.org/listen/03-anandamaya-bhagawan-hey-premamaya-bhagawan)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_06_SAI_ANANDA_MAYA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08988)
+- **Prasanthi Mandir** (22 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_22_02_SAI_ANANDA_MAYA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08987)
+- **Prasanthi Mandir** (29 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_29_02_SAI_ANANDA_MAYA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08986)
+- **Prasanthi Mandir** (7 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_07M_04_SAI_ANANDA_MAYA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08985)
+- **Prasanthi Mandir** (30 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_30_03_SAI_GURU_ANANDA_MAYA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08984)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694268830724.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168513298.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-sung-by-s-ravi-kumar-64faf5c12c9130701f68e4cd)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168544856.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_SAI_AANANDAMAYA%20BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-5f6d81e29e4c999cabb08989)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694670562763.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan-sung-by-abishek-h)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_018_Anandamaya%20Bhagavan%20Hey%20Premamaya%20Bhagavan.mp3) · [Source](https://www.sssmediacentre.org/listen/anandamaya-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

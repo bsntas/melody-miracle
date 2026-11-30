@@ -53,6 +53,17 @@ O Lord Sai, our divine Preceptor who dispells the darkness of ignorance, the
 
 - [▶ 2264 - Daya Karo Sadguru Sai Daya Karo | Aradhana Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4MbS6IFnc9U)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747312201130.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-sadguru-sai-daya-karo-6825d19cc944ee0e85a9d8f3)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734004786675.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-sadguru-sai-daya-karo-67586e4a1aa2416bf6c55d89)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_02_DAYA_KARO_SADGURU_SAI_DAYA_KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo)
+- **Prasanthi Mandir** (18 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_18_02_SAI_DAYA_KARO_SADGURU_SAI_DAYA_KARO.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo-5f6d81e29e4c999cabb08b18)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521985016.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo-sung-by-ameya-deshpandey-65005a8132d9667eaca34906)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563827598.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517446330.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171676294.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sadguru-sai-daya-karo-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

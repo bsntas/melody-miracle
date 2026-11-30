@@ -53,6 +53,19 @@ Salutations to the Supreme Noble Teacher, Lord Sai, the Supreme Lord, the Lord w
 
 - [▶ 177 - Gurudevaya Namo Namo | Radio Sai Bhajans](https://www.youtube.com/watch?v=-sCC2J89kLs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758458429167.mp3) · [Source](https://www.sssmediacentre.org/listen/14-guru-devaya-namo-namo)
+- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756124578571.mp3) · [Source](https://www.sssmediacentre.org/listen/08-guru-devaya-namo-namo)
+- **Prasanthi Mandir** (29 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748523823523.mp3) · [Source](https://www.sssmediacentre.org/listen/09-guru-devaya-namo-namo)
+- **Prasanthi Mandir** (13 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739418303696.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guru-devaya-namo-namo)
+- **Prasanthi Mandir** (23 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_23M_05_SHIVA_SAI_TARASHANKAR_GURUDEVAYA_NAMO_NAMO.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo-5f6d81e29e4c999cabb08cfd)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571756117.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694744809543.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/177_Gurudevaya%20Namo%20Namo.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129378421.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889224473.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-devaya-namo-namo-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,18 @@ Glory to Lord Shiva, the most auspicious one who is adorned with the crescent mo
 
 - [▶ 775 - Shankara Shankara Samba Sadashiva Shankara Shankara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y-8S9Le5gr4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756124393226.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankara-shankara-samba-sadashiva-shankara-shankara-shambho)
+- **Prasanthi Mandir** (4 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749044748811.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shankara-shankara-samba-sadashiva-shankara-shankara-shambho)
+- **Prasanthi Mandir** (16 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744776776888.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shankara-shankara-samba-sadashiva-shankara-shankara-shambho)
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740614694577.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shankara-shankara-samba-sadashiva-shankara-shankara-shambho)
+- **Prasanthi Mandir** (1 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738382076482.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shankara-shankara-samba-sadashiva-shankara-shankara-shambho-679c6f3af968719cb8fb9b32)
+- **Prasanthi Mandir** (6 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733457031087.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shankara-shankara-samba-sadashiva-shankara-shankara-shambho-67432f9c1aa241deeec55b79)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467101596.mp3) · [Source](https://www.sssmediacentre.org/listen/40-shankara-shankara-samba-sadashiva-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (3 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_03_09_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_12_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva-5f6d81e29e4c999cabb0989b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

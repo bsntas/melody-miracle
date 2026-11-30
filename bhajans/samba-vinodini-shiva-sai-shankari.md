@@ -49,6 +49,21 @@ Salutations to Mother Parvathi, the Goddess of the whole Universe and the conso
 
 - [▶ 744 - Samba Vinodini Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bGR8UAr8EpU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758772647925.mp3) · [Source](https://www.sssmediacentre.org/listen/06-samba-vinodini-shiva-sai-shankari)
+- **Prasanthi Mandir** (7 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754569508731.mp3) · [Source](https://www.sssmediacentre.org/listen/09-samba-vinodini-shiva-sai-shankari)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745586062958.mp3) · [Source](https://www.sssmediacentre.org/listen/11-samba-vinodini-shiva-sai-shankari)
+- **Prasanthi Mandir** (22 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742615645762.mp3) · [Source](https://www.sssmediacentre.org/listen/05-samba-vinodini-shiva-sai-shankari-67dbf865c944eea477a9d1ed)
+- **Prasanthi Mandir** (16 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736999257262.mp3) · [Source](https://www.sssmediacentre.org/listen/04-samba-vinodini-shiva-sai-shankari)
+- **Prasanthi Mandir** (19 Jul 2012 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2012_07_19_11_DEVI_SAMBA_VINODINI_SHIVA_SAI_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-5f6d81e29e4c999cabb095dc)
+- **Prasanthi Mandir** (18 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_18_19_DEVI_SAMBA_VINODINI_SHIVA_SAI_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-5f6d81e29e4c999cabb095db)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402386290.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958839897.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_269_SAMBA_VINODINI_SHIV_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-5f6d81e29e4c999cabb095dd)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_86_SAMBA_VINODINI_SIVA_SAI_SHANKARI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_099_SAMBA_VINODINI_SHIV_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/samba-vinodini-shiva-sai-shankari-5f6d81e29e4c999cabb095de)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

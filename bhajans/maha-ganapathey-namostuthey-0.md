@@ -52,6 +52,17 @@ Pranaams to the elephant-faced Lord of the Ganaas, who receives the first prayer
 
 - [▶ 1549 - Mahaganapathe Namostute Matangavadana Namostute | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3hp2k7QHcM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758458279172.mp3) · [Source](https://www.sssmediacentre.org/listen/13-mahaganapathe-namostute-matangavadana-namostute)
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745811392753.mp3) · [Source](https://www.sssmediacentre.org/listen/01-mahaganapathe-namostute-matangavadana-namostute-680ee298c944ee43faa9d691)
+- **Prasanthi Mandir** (1 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738410769792.mp3) · [Source](https://www.sssmediacentre.org/listen/01-mahaganapathe-namostute-matangavadana-namostute-679c70aef968715980fb9b3a)
+- **Prasanthi Mandir** (9 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733745087842.mp3) · [Source](https://www.sssmediacentre.org/listen/01-mahaganapathe-namostute-matangavadana-namostute-6742fdb71aa2410f73c55b04)
+- **Prasanthi Mandir** (30 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732939656008.mp3) · [Source](https://www.sssmediacentre.org/listen/09-mahaganapathe-namostute-matangavadana-namostute)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466348258.mp3) · [Source](https://www.sssmediacentre.org/listen/01-maha-ganapathe-namostute-matanga-vadana-namostute-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320535146.mp3) · [Source](https://www.sssmediacentre.org/listen/maha-ganapathe-namostute-matanga-vadana-namostute-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416914727.mp3) · [Source](https://www.sssmediacentre.org/listen/maha-ganapathe-namostute-matanga-vadana-namostute-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

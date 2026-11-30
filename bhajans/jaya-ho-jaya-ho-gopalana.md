@@ -48,6 +48,20 @@ Victory to Lord Krishna who fosters cowherds, victory to the one whom man is a p
 
 - [▶ 359 - Jaya Ho Jaya Ho Gopalana | Radio Sai Bhajans](https://www.youtube.com/watch?v=mDQWGPTnTD8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748923370551.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-ho-jaya-ho-gopalana)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740974527344.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-ho-jaya-ho-gopalana-67c43be39e36844a08efe1ed)
+- **Prasanthi Mandir** (20 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734697585392.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-ho-jaya-ho-gopalana)
+- **Prasanthi Mandir** (22 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_22_12_KRISHNA_JAYA_HO_2_GOPALANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-5f6d81e29e4c999cabb08f08)
+- **Prasanthi Mandir** (4 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_04M_09_KRISHNA_JAYA_HO_2_GOPALANA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-5f6d81e29e4c999cabb08f07)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412890102.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225754909.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954796187.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_411_JAYA_HO_JAYA_HO_GOPALANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-5f6d81e29e4c999cabb08f09)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707833873510.mp3) · [Source](https://www.sssmediacentre.org/listen/jayaho-jayaho-gopalana)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_172_JAYA_HO_JAYA_HO_GOPALANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-gopalana-5f6d81e29e4c999cabb08f0a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

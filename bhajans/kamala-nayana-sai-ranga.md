@@ -45,6 +45,13 @@ O Lord Sai with lotus-petal shaped eyes, You are the bestower of happiness and a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kamala-nayana-sai-ranga.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594762387.mp3) · [Source](https://www.sssmediacentre.org/listen/kamala-nayana-sai-ranga-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694491964435.mp3) · [Source](https://www.sssmediacentre.org/listen/kamala-nayana-sai-ranga-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696252572.mp3) · [Source](https://www.sssmediacentre.org/listen/kamala-nayana-sai-ranga-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786949557.mp3) · [Source](https://www.sssmediacentre.org/listen/kamala-nayana-sai-ranga-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

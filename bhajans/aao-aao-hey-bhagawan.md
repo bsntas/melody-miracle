@@ -48,6 +48,11 @@ Welcome O Lord Sai. Bless and grant auspiciousness and peace. You are the ocean
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aao-aao-hey-bhagawan.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760877072019.mp3) · [Source](https://www.sssmediacentre.org/listen/10-aao-aao-hey-bhagawan)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744084449736.mp3) · [Source](https://www.sssmediacentre.org/listen/01-aao-aao-hey-bhagawan-sung-by-anirudh-srinivasan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Victory to our Divine Preceptor and God of Gods, Lord Sai. We surrender to Thee
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/guru-deva-jaya-deva.mp3)
 
+## Media Centre
+
+- **Album** (Anand Swaroop Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1685787005111.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-deva-jayadeva-anand-swaroop-sai)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

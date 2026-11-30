@@ -44,6 +44,24 @@ O Lord Sai, Lord of Shirdi and Parthi, we worship You as Shiva, Parameshwara, 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shiva-shiva-shirdi.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_283_SHIV_4_SHIRDI_PURISHWAR.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759550523404.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (18 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758198823903.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (12 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752292709326.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (15 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749991838255.mp3) · [Source](https://www.sssmediacentre.org/listen/16-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746709365621.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom-681c8c49c944ee5a42a9d839)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741005090122.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740616120114.mp3) · [Source](https://www.sssmediacentre.org/listen/14-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (15 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736913541494.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom-678637c2f9687119abfb98ae)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734784134223.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-samba-shivom)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649423239.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750282189.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-anish-tamang)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323025321.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402940876.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-prabhakar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575732987.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959414548.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shirdi-pureeshwara-shambo-shankara-sambha-shivom-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

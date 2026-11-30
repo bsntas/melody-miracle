@@ -47,6 +47,17 @@ Victory to Lord Rama, the lotus-eyed one, the crown jewel of Raghu dynasty, the 
 
 - [▶ 147 - Rajiva Lochana Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=WTIc9LR-Zak)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748781343625.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rajeeva-lochana-jaya-jaya-rama-68392570c944eefe67a9dae1)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747398828401.mp3) · [Source](https://www.sssmediacentre.org/listen/03-rajeeva-lochana-jaya-jaya-rama-68270375c944ee5bd3a9d90d)
+- **Prasanthi Mandir** (18 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742301455198.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rajeeva-lochana-jaya-jaya-rama-67d94dc4c944ee7ec6a9d17a)
+- **Prasanthi Mandir** (7 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736251525810.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rajeeva-lochana-jaya-jaya-rama-677b3e5cf968711ab0fb97a4)
+- **Prasanthi Mandir** (29 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732882179807.mp3) · [Source](https://www.sssmediacentre.org/listen/03-rajeeva-lochana-jaya-jaya-rama-6743edc31aa241332bc55cb5)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466934004.mp3) · [Source](https://www.sssmediacentre.org/listen/32-rajeeva-lochana-jaya-jaya-rama-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/147_Rajeeva%20Lochana%20Jaya%20Jaya%20Rama.mp3) · [Source](https://www.sssmediacentre.org/listen/rajiva-lochana-jaya-jaya-rama)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698657506.mp3) · [Source](https://www.sssmediacentre.org/listen/rajeeva-lochana-jaya-jaya-rama-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

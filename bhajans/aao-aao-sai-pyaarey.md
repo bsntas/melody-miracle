@@ -47,6 +47,16 @@ Welcome, O beloved Lord Sai, I sing Your glory. O Supreme Lord, You are the 
 
 - [▶ 1987 - Aao Aao Sai Pyare Unplugged | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5cLpjbpMlY0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747831386866.mp3) · [Source](https://www.sssmediacentre.org/listen/06-aao-aao-sai-pyare-keertan-karoon-mein-sai-tumhare)
+- **Prasanthi Mandir** (5 Jun 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_06_05_02_SAI_AAO_AAO_SAI_PYARE.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare-5f6d81e29e4c999cabb0890e)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_06_SAI_ATP_AAO_AAO_SAI_PYARE.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519440793.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167739879.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430621759.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695733488983.mp3) · [Source](https://www.sssmediacentre.org/listen/aao-aao-sai-pyare-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

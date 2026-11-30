@@ -50,6 +50,17 @@ Lord Narayana has incarnated as Krishna and is known by various names such as Go
 
 - [▶ 200 - Jai Jai Jai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ia-w4ieFMoU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752897635147.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jai-jai-jai-narayana)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593437019.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043603972.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/200_Jai%20Jai%20Jai%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-5f6d81e29e4c999cabb0998e)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111551385.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_448_JAI_JAI_JAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-5f6d81e29e4c999cabb08eb9)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704547538805.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_289_JAI_JAI_JAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-jai-narayana-5f6d81e29e4c999cabb08eba)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

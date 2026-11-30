@@ -45,6 +45,22 @@ Sing the glory of Lord Krishna, the dark complexioned son of Nanda and dear con
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760877098639.mp3) · [Source](https://www.sssmediacentre.org/listen/11-madhava-gopala-nanda-nandana-ghana-shyama-gopala)
+- **Prasanthi Mandir** (11 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754915857467.mp3) · [Source](https://www.sssmediacentre.org/listen/12-madhava-gopala-nanda-nandana-ghana-shyama-gopala)
+- **Prasanthi Mandir** (28 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748437776856.mp3) · [Source](https://www.sssmediacentre.org/listen/21-madhava-gopala-nanda-nandana-ghana-shyama-gopala)
+- **Prasanthi Mandir** (11 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746936393829.mp3) · [Source](https://www.sssmediacentre.org/listen/08-madhava-gopala-nanda-nandana-ghana-shyama-gopala)
+- **Prasanthi Mandir** (21 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742562241969.mp3) · [Source](https://www.sssmediacentre.org/listen/14-madhava-gopala-nanda-nandana-ghana-shyama-gopala)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740745730620.mp3) · [Source](https://www.sssmediacentre.org/listen/11-madhava-gopala-nanda-nandana-ghana-shyama-gopala-67c11ab09e3684f82fefe19c)
+- **Prasanthi Mandir** (20 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734697946994.mp3) · [Source](https://www.sssmediacentre.org/listen/14-madhava-gopala-nanda-nandana-ghana-shyama-gopala-676000a11aa2417e2fc55f1f)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732711901598.mp3) · [Source](https://www.sssmediacentre.org/listen/14-madhava-gopala-nanda-nandana-ghana-shyama-gopala-6743dcfb1aa2411627c55c6e)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467472796.mp3) · [Source](https://www.sssmediacentre.org/listen/59-madhava-gopala-nanda-nandana-ghana-shayama-gopala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496091522.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-gopala-nanda-nandana-ghana-shayama-gopala-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227585285.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-gopala-nanda-nandana-ghana-shayama-gopala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407666021.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-gopala-nanda-nandana-ghana-shayama-gopala-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416810693.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-gopala-nanda-nandana-ghana-shayama-gopala-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

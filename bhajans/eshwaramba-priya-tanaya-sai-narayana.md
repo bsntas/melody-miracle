@@ -45,6 +45,12 @@ O Lord Narayana, You are the beloved son of Mother Eshwaramba, to whom You are S
 - **Karaoke** (Reference Track 1 Pancham / C): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Eashwaramma%20Priya%20Tanaya.mp3)
 - **Karaoke** (Gents Pitch 1 Pancham / C (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Eashwaramma%20Priya%20Tanaya%20-%20Karaoke%20-%201P%20Cmaj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746503998239.mp3) · [Source](https://www.sssmediacentre.org/listen/06-eshwaramba-priya-tanaya-sai-narayana)
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744170249126.mp3) · [Source](https://www.sssmediacentre.org/listen/02-eshwaramba-priya-tanaya-sai-narayana-67f5d71fc944ee4136a9d462)
+- **Prasanthi Mandir** (9 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739102224524.mp3) · [Source](https://www.sssmediacentre.org/listen/02-eshwaramba-priya-tanaya-sai-narayana-67a74124f96871c999fb9c60)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

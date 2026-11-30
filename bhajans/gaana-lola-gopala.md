@@ -47,6 +47,16 @@ Glory to Lord Gopala (Krishna), the beautiful one who enjoys music, the liberato
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gaana-lola-gopala-0.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751198538957.mp3) · [Source](https://www.sssmediacentre.org/listen/03-gaana-lola-gopala)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL14_13_GANA_LOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580068900.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564517935.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694578776026.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581216197.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469385040.mp3) · [Source](https://www.sssmediacentre.org/listen/gana-lola-gopala-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

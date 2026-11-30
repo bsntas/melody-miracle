@@ -48,6 +48,14 @@ Play Your enchanting flute, dear Lord Krishna, while I chant Your name everyday.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kanhaiya-teri-bansi-bajey-merey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755605652708.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kanhaiya-teri-bansi-baje-mere-lal-68a44f2d91f4045ef871efff)
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747195091367.mp3) · [Source](https://www.sssmediacentre.org/listen/07-kanhaiya-teri-bansi-baje-mere-lal)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732711774936.mp3) · [Source](https://www.sssmediacentre.org/listen/07-kanhaiya-teri-bansi-baje-mere-lal-6743dd8d1aa2415fa4c55c75)
+- **Prasanthi Mandir** (20 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_20_10_KRISHNA_KANHAIYA_TERI_BANSI.mp3) · [Source](https://www.sssmediacentre.org/listen/kanhaiya-teri-bansi)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407598712.mp3) · [Source](https://www.sssmediacentre.org/listen/kanhaiya-teri-bansi-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

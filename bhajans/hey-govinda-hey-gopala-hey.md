@@ -45,6 +45,19 @@ Come, O dear Lord Gopala (Krishna), the destroyer of the demon Madhu, please c
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-govinda-hey-gopala-hey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745585880815.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-govinda-hey-gopala-hey-madhava-madhusudana)
+- **Prasanthi Mandir** (19 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734610494125.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hey-govinda-hey-gopala-hey-madhava-madhusudana)
+- **Prasanthi Mandir** (19 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_19M_10_KRISHNA_HE_GOVINDA_HE_GOPALA_HE_MADHAVA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-5f6d81e29e4c999cabb08dfd)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_43_KRISHNA_KARTHIK_HE_GOVINDA_HE_GOPALA_HE_MADHAVA_MADHUSUDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-5f6d81e29e4c999cabb08dfc)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696592601965.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695145008.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175388332.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_ASHWIN_KRISHNA_HEY%20GOVINDA%20HEY%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-5f6d81e29e4c999cabb08dfe)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954261143.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696471811411.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

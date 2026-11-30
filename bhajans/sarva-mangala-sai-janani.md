@@ -49,6 +49,23 @@ Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily 
 
 - [▶ 618 - Sarva Mangala Sai Janani | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hGAK4JQSKJE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748003608054.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sarva-mangala-sai-janani-682a9505c944ee3d4fa9d9a4)
+- **Prasanthi Mandir** (22 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745324930206.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sarva-mangala-sai-janani)
+- **Prasanthi Mandir** (24 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742787834277.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sarva-mangala-sai-janani-67dfeddcc944ee0c46a9d230)
+- **Prasanthi Mandir** (31 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738324549528.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sarva-mangala-sai-janani)
+- **Prasanthi Mandir** (15 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736912396565.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sarva-mangala-sai-janani-67863761f96871027afb98a9)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_44_DEVI_SAI_ATP_SARVA_MANGALA_SAI_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-5f6d81e29e4c999cabb09604)
+- **Prasanthi Mandir** (16 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_16M_03_DEVI_TARASHANKAR_SARVA_MANGALA_SAI_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-5f6d81e29e4c999cabb09603)
+- **Prasanthi Mandir** (25 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_25_04_DEVI_GURU_SARVA_MANGALA_SAI_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-5f6d81e29e4c999cabb09602)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402446192.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699569950.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235142199.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_LU_DEVI_SARVA%20MANGALAA%20SAYI.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-5f6d81e29e4c999cabb09605)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_130_Sarva%20Mangala%20Sai%20Janani.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-5f6d81e29e4c999cabb09607)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_07_SARVA_MANGALA_SAI_JANANI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-mangala-sai-janani-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

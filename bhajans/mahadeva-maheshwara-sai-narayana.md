@@ -49,6 +49,21 @@ Glory to Lord Sai, the Lord of all worlds, the epitome of compassion, the destr
 - [▶ 1351 - Mahadeva Maheshwara Sai Narayana Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fIPfbj7-pLU)
 - [▶ 119 - Mahadeva Maheshwara Sai Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dgcp9QrC9Xk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759665997655.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mahadeva-maheshwara-sai-narayana)
+- **Prasanthi Mandir** (21 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753069578265.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mahadeva-maheshwara-sai-narayana)
+- **Prasanthi Mandir** (5 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749127380721.mp3) · [Source](https://www.sssmediacentre.org/listen/05-mahadeva-maheshwara-sai-narayana)
+- **Prasanthi Mandir** (13 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747140484365.mp3) · [Source](https://www.sssmediacentre.org/listen/08-mahadeva-maheshwara-sai-narayana)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739189103391.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mahadeva-maheshwara-sai-narayana-67a743aef96871823dfb9c7b)
+- **Prasanthi Mandir** (6 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736135362676.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mahadeva-maheshwara-sai-narayana-67662a611aa241bff8c56139)
+- **Prasanthi Mandir** (9 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_09_06_SARVA_DHARMA_MAHADEVA_MAHESHWARA_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana-5f6d81e29e4c999cabb09136)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299364661.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/119_Mahadeva%20Maheshwara%20Sai%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400503648.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696664927.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695864094888.mp3) · [Source](https://www.sssmediacentre.org/listen/mahadeva-maheshwara-sai-narayana-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

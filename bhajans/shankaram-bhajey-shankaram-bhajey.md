@@ -49,6 +49,17 @@ Chant the name of Lord Sai who resides at Parthi, who is none other than Lord S
 
 - [▶ 1085 - Shankaram Bhajey Shankaram Bhajey | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QetjnWSlFBg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758340968539.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shankaram-bhaje-shankaram-bhaje-parthi-vasa-sai-deva-shankaram-bhaje)
+- **Prasanthi Mandir** (23 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750681203508.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shankaram-bhaje-shankaram-bhaje-parthi-vasa-sai-deva-shankaram-bhaje)
+- **Prasanthi Mandir** (19 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747627430288.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shankaram-bhaje-shankaram-bhaje-parthi-vasa-sai-deva-shankaram-bhaje-6829b46ec944ee4457a9d952)
+- **Prasanthi Mandir** (27 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740659399020.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shankaram-bhaje-shankaram-bhaje-parthi-vasa-sai-deva-shankaram-bhaje-67c04cbe9e3684ccf9efe184)
+- **Prasanthi Mandir** (8 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736308941443.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shankaram-bhaje-shankaram-bhaje)
+- **Prasanthi Mandir** (28 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732797550452.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shankaram-bhaje-shankaram-bhaje-parthi-vasa-sai-deva-shankaram-bhaje)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492375590.mp3) · [Source](https://www.sssmediacentre.org/listen/shankaram-bhaje-shankaram-bhaje-sung-by-anirudh-srinivasan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_474_SHANKARAM_BHAJE.mp3) · [Source](https://www.sssmediacentre.org/listen/shankaram-bhaje)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -185,6 +185,10 @@ And keep him company.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/lingashtakam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733543108075.mp3) · [Source](https://www.sssmediacentre.org/listen/03-lingashtakam-stotram-by-rangareddy-dist-devotees)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

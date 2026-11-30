@@ -45,6 +45,15 @@ Sing the glory of Lord Krishna, the son of Devaki and the dear child of Gokula,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-harey-krishna-madhura-mohana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752581003916.mp3) · [Source](https://www.sssmediacentre.org/listen/03-madhava-hare-krishna-madhura-mohana)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_04_KRISHNA_ATP_MADHAVA_HARE_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-hare-krishna)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01M_04_KRISHNA_OM_PRASAD_MADHAVA_HARE_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-hare-krishna-5f6d81e29e4c999cabb090e6)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_04_KRISHNA_SPRA_MADHAVA_HARE_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-hare-krishna-5f6d81e29e4c999cabb090e5)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696595291135.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-hare-krishna-madhura-mohana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400375098.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-hare-krishna-madhura-mohana-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

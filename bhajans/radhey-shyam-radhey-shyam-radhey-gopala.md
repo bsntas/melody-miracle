@@ -43,6 +43,12 @@ Chant the name of Lord Shyam (Krishna), the dark-complexioned one who is the bel
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-shyam-radhey-shyam-radhey-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_23_17_KRISHNA_RADHE_SHYAM_2_RADHE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyam-radhe-shyam-radhe-gopala)
+- **Prasanthi Mandir** (13 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_13M_06_KRISHNA_RADHE_SHYAM_2_RADHE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyam-radhe-shyam-radhe-gopala-5f6d81e29e4c999cabb09411)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231829100.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyam-radhe-shyam-radhe-gopala-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

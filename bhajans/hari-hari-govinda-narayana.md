@@ -46,6 +46,22 @@ Sing the Glory of the Lord Hari who is also known by different names Govinda, Na
 
 - [▶ 305 - Hari Hari Govinda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iFlmfhZmyQs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756729695271.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hari-hari-govinda-narayana)
+- **Prasanthi Mandir** (23 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748005031827.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hari-hari-govinda-narayana)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737634514412.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hari-hari-govinda-narayana)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_23_KRISHNA_RAO_HARI_HARI_GOVINDA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-5f6d81e29e4c999cabb08d6f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743466366.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/305_Hari%20Hari%20Govinda%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-5f6d81e29e4c999cabb099f7)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694762052.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174749601.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784656458.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_21_KRISHNA_HARI%20HARI%20GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-5f6d81e29e4c999cabb08d6e)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695953488702.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_146_Hari%20Hari%20Govinda%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-5f6d81e29e4c999cabb08d70)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_17_HARI_HARI_GOVINDA_NARAYANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-hari-govinda-narayana-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

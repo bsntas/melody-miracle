@@ -47,6 +47,18 @@ Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears as
 
 - [▶ 544 - Shiva Shiva Shambho Hara Hara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QKaeHb59kes)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758254572896.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shiva-shambo-hara-hara-shambo-sai-shambo-shankara)
+- **Prasanthi Mandir** (12 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752324186089.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shiva-shiva-shambo-hara-hara-shambo-sai-shambo-shankara)
+- **Prasanthi Mandir** (26 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750941820730.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-shambo-hara-hara-shambo-sai-shambo-shankara)
+- **Prasanthi Mandir** (15 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744689546492.mp3) · [Source](https://www.sssmediacentre.org/listen/05-shiva-shiva-shambo-hara-hara-shambo-sai-shambo-shankara)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739362874546.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shiva-shambo-hara-hara-shambo-sai-shambo-shankara-67a74a8ef9687111c0fb9cb2)
+- **Prasanthi Mandir** (25 Jul 2012 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2012_07_25_07_SHIVA_SHIVA_SHIVA_SHAMBHO_HARA_HARA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb09707)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_11_SHIVA_2_SHAMBHO_HARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb09706)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575604129.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-hara-hara-shambho-sai-shambo-shankara-sung-by-siddhartha-raju)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20055_10_SHIVA_SHIVA%20SHIVA%20SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-hara-hara-shambho)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

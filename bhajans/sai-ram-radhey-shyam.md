@@ -41,6 +41,10 @@ Victory to Lord Sai who is verily Lord Shyam (Krishna). O Lord, You are Lord Ram
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-radhey-shyam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_23_05_KRISHNA_SAI_RAM_RADHE_SHYAM_JAI_JAI_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-radhey-shyam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

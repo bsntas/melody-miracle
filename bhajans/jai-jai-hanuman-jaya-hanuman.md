@@ -54,6 +54,26 @@ Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has th
 
 - [▶ 293 - Jai Jai Hanuman Jaya Hanuman | Radio Sai Bhajans](https://www.youtube.com/watch?v=qE3qVuG3Ghc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748696297026.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jai-jai-hanuman-jaya-hanuman-683923c8c944eedf22a9dacf)
+- **Prasanthi Mandir** (22 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745294616057.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jai-jai-hanuman-jaya-hanuman-6806f44dc944ee5c3aa9d5dd)
+- **Prasanthi Mandir** (15 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742011253243.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jai-jai-hanuman-jaya-hanuman-67d4dfb2c944ee56a3a9d11b)
+- **Prasanthi Mandir** (11 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739245924032.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jai-jai-hanuman-jaya-hanuman)
+- **Prasanthi Mandir** (5 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738757556861.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jai-jai-hanuman-jaya-hanuman-67a2d31af968714bdcfb9c0b)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733229098923.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jai-jai-hanuman-jaya-hanuman-67433d121aa241505fc55bbf)
+- **Prasanthi Mandir** (1 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732806253642.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jai-jai-hanuman-jaya-hanuman-drama-song)
+- **Prasanthi Mandir** (2 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_02_19_HANUMAN_JAI_2_HANUMA_JAYA_HANUMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-5f6d81e29e4c999cabb08eac)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045925409.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593372398.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043571681.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/293_Jai%20Jai%20Hanuman%20Jaya%20Hanuman.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317757681.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785836472.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_295_JAI_JAI_HANUMAN_JAYA_HANUMAN.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-5f6d81e29e4c999cabb08ead)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_167_JAI_JAI_HANUMAN_JAYA_HANUMAN_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_125_JAI_JAI_HANUMAN_JAYA_HANUMAN.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-hanuman-jaya-hanuman-5f6d81e29e4c999cabb08eae)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

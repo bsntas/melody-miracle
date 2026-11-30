@@ -46,6 +46,18 @@ O Supremely merciful Lord of Parthi! Kindly listen to my prayer and help me come
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/araj-suno-merey-parama-krupalu.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_03_03_SAI_OM_P_ARAJ_SUNO_MERE.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-5f6d81e29e4c999cabb089b1)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_03_SAI_GURUPRASAD_ARAJ_SUNO_MERE_P.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-5f6d81e29e4c999cabb089b0)
+- **Prasanthi Mandir** (108 Moments · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_108_MOMENTS_06_SAI_ARAJ_SUNO.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-5f6d81e29e4c999cabb089ae)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL12_02_SAI_ARAJ_SUNO_MERE.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-5f6d81e29e4c999cabb089af)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168857893.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886647278.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_306_ARAJ_SUNO_MERE.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAIPRASAD_182_ARAJA_SUNO_MERE_PARAMA_KRUPALU_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_155_ARAJ_SUNO_MERE.mp3) · [Source](https://www.sssmediacentre.org/listen/araj-suno-mere-5f6d81e29e4c999cabb089b3)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

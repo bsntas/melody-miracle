@@ -48,6 +48,20 @@ The son of Nanda Who stole butter. The child of the cowherd land Gokula, the One
 
 - [▶ 2802 - Nanda Nandana Navaneeta Chora | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jf6pMYMHI3I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756469305379.mp3) · [Source](https://www.sssmediacentre.org/listen/05-nanda-nandana-navaneeta-chora)
+- **Prasanthi Mandir** (24 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748059248157.mp3) · [Source](https://www.sssmediacentre.org/listen/06-nanda-nandana-navaneeta-chora-683122d3c944ee7e50a9d9cc)
+- **Prasanthi Mandir** (3 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746276652650.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nanda-nandana-navaneeta-chora)
+- **Prasanthi Mandir** (28 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732766803191.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nanda-nandana-navaneeta-chora-6743df1c1aa2415fa9c55c84)
+- **Prasanthi Mandir** (13 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_13_11_KRISHNA_NANDA_NANDANA_NAVANEETHA_CHORA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora)
+- **Prasanthi Mandir** (24 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_24M_09_KRISHNA_NANDA_NANDANA_NAVANEETA_CHORA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-5f6d81e29e4c999cabb09251)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_36_KRISHNA_ATP_NANDA_NANDANA_NAVANEETA_CHORA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-5f6d81e29e4c999cabb09250)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747692709.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-sung-by-anish-tamang)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321125431.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229357903.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-sung-by-s-ravi-kumar)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL02_08_KRISHNA_KAVITA_KRISH_NANDA_NANDAN.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-navaneetha-chora-5f6d81e29e4c999cabb0924f)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

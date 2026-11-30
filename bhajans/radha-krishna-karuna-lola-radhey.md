@@ -44,6 +44,22 @@ Chant the name of the merciful Lord, Radha Krishna. He is Radhey Govinda and Mur
 
 - [▶ 375 - Radha Krishna Karuna Lola Radhe Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=8eUKnZjgydc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757507432269.mp3) · [Source](https://www.sssmediacentre.org/listen/13-radha-krishna-karuna-lola-radhe-govinda)
+- **Prasanthi Mandir** (9 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754742949572.mp3) · [Source](https://www.sssmediacentre.org/listen/14-radha-krishna-karuna-lola-radhe-govinda-6897245a91f4043d8e71eeb7)
+- **Prasanthi Mandir** (4 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751601857256.mp3) · [Source](https://www.sssmediacentre.org/listen/10-radha-krishna-karuna-lola-radhe-govinda)
+- **Prasanthi Mandir** (20 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742477748199.mp3) · [Source](https://www.sssmediacentre.org/listen/37-radha-krishna-karuna-lola-radhe-govinda)
+- **Prasanthi Mandir** (13 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734093025497.mp3) · [Source](https://www.sssmediacentre.org/listen/11-radha-krishna-karuna-lola-radhe-govinda-6758762f1aa2413ca0c55d9e)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467863411.mp3) · [Source](https://www.sssmediacentre.org/listen/78-radha-krishna-karuna-lola-radhey-govinda-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (25 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_25_09_KRISHNA_OM_PRASAD_RADHA_KRISHNA_KARUNA_LOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-5f6d81e29e4c999cabb093e4)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/375%20-%20Radha%20Krishna%20Karuna%20Lola%20Radhe%20Govinda.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321877705.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-radhey-govinda-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698485857.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-radhey-govinda-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231598640.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-radhey-govinda-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573272544.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-radhey-govinda-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871962984.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-krishna-karuna-lola-radhey-govinda-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

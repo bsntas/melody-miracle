@@ -49,6 +49,17 @@ Worship the Holy Feet of Lord Rama, the son of Kausalya and the enchanter of Vai
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kausalyatmaja-rama-charan.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756123813933.mp3) · [Source](https://www.sssmediacentre.org/listen/05-kausalyatmaja-rama-charan)
+- **Prasanthi Mandir** (26 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750940158431.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kausalyatmaja-rama-charan-685d2ba6c944eeb425a9dde1)
+- **Prasanthi Mandir** (15 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747312964197.mp3) · [Source](https://www.sssmediacentre.org/listen/07-kausalyatmaja-rama-charan)
+- **Prasanthi Mandir** (14 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741957963471.mp3) · [Source](https://www.sssmediacentre.org/listen/19-kausalyatmaja-rama-charan)
+- **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737345278707.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kausalyatmaja-rama-charan-678db99bf96871cc53fb998f)
+- **Prasanthi Mandir** (19 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_19M_20_KAUSALYATMAJA_RAMA_CHARAN.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalyatmaja-rama-charan-5f6d81e29e4c999cabb09060)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/266_Kousalyatmaja%20Ram%20Charan.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalyatmaja-rama-charan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705069165.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalyatmaja-rama-charan-sung-by-s-ravi-kumar-and-team)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

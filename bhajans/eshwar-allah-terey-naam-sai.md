@@ -51,6 +51,17 @@ O Lord Sai, Eshwara is your name, so is the name Allah (the names Eshwar and A
 
 - [▶ 240 - Eshwar Allah Tere Nam Sai Tere Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=548o25QadaA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jul 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752984398745.mp3) · [Source](https://www.sssmediacentre.org/listen/11-eshwar-allah-tere-nam-sai-tere-nam)
+- **Prasanthi Mandir** (5 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751687344203.mp3) · [Source](https://www.sssmediacentre.org/listen/09-eshwar-allah-tere-nam-sai-tere-nam-68688efe91f404549971ea33)
+- **Prasanthi Mandir** (26 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750939917611.mp3) · [Source](https://www.sssmediacentre.org/listen/05-eshwar-allah-tere-nam-sai-tere-nam-685d2b93c944ee09bea9dde0)
+- **Prasanthi Mandir** (22 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747918057398.mp3) · [Source](https://www.sssmediacentre.org/listen/08-eshwar-allah-tere-nam-sai-tere-nam-682a9290c944ee36f0a9d991)
+- **Prasanthi Mandir** (19 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745066601079.mp3) · [Source](https://www.sssmediacentre.org/listen/06-eshwar-allah-tere-nam-sai-tere-nam-68038edac944eee833a9d59a)
+- **Prasanthi Mandir** (13 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739419026797.mp3) · [Source](https://www.sssmediacentre.org/listen/05-eshwar-allah-tere-nam-sai-tere-nam-67a74bdbf968714466fb9cbd)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735387935818.mp3) · [Source](https://www.sssmediacentre.org/listen/06-eshwar-allah-tere-nam-sai-tere-nam-67629e861aa24160d2c5602b)
+- **Prasanthi Mandir** (9 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733716360150.mp3) · [Source](https://www.sssmediacentre.org/listen/05-eshwar-allah-tere-nam-sai-tere-nam-6743017b1aa2414258c55b0f)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

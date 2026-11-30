@@ -50,6 +50,24 @@ O Lord Sathya Sai, You are the very embodiment of the Primordial sound 'Om'. You
 
 - [▶ 59 - Pranava Swarupa Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o9dMjtPb8po)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746794392742.mp3) · [Source](https://www.sssmediacentre.org/listen/05-pranava-swaroopa-hari-om-sai)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738497819595.mp3) · [Source](https://www.sssmediacentre.org/listen/03-pranava-swaroopa-hari-om-sai)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_26_KRISHNA_SAI_ATP_PRANAVA_SWAROOPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09382)
+- **Prasanthi Mandir** (24 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_24M_02_KRISHNA_PRANAVASWAROOPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09381)
+- **Prasanthi Mandir** (10 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_10_04_KRISHNA_ASHWATH_PRANAVASWARUPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09380)
+- **Prasanthi Mandir** (8 Sep 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2003_09_08_DEVOTEES_03_PRANAVA%20SWAROOPA.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb0937c)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL2_09_PRANAVA%20SWARUPA.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb0937d)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748362020.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/59_Pranavaswarupa%20Hari%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09901)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321762684.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-sung-by-p-srinivas)
+- **Album** (Sai Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_BHAJANS_02_PRANAVA_SWARUPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb0937e)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_48_RAMA_KRISHNA_PRANAVASWARUPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb0937f)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_267_PRANAVA_SWAROOPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09383)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_90_PRANAVA_SWAROOPA_HARI_OM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_097_PRANAVA_SWAROOPA_HARI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/pranava-swaroopa-hari-om-5f6d81e29e4c999cabb09384)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,12 @@ Salutations to Lord Shiva who is also known by other names such as Hara, Bhola M
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-hara-hara-bhola.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760099329028.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-hara-hara-bhola-maheshwara-shambho-shankara)
+- **Prasanthi Mandir** (2 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754107241455.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shiva-shiva-hara-hara-bhola-maheshwara-shambho-shankara)
+- **Prasanthi Mandir** (4 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749008768025.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-shiva-hara-hara-bhola-maheshwara-shambho-shankara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

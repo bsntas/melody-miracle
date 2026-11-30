@@ -47,6 +47,20 @@ O Lord Narayana, the refuge of all beings, You are the protector of cows (meek
 
 - [▶ 16 - Narayana Govinda Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QubiUi5LX8M)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754310970456.mp3) · [Source](https://www.sssmediacentre.org/listen/20-narayana-govinda-hare-narayana-gopala-hare)
+- **Prasanthi Mandir** (26 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750941763649.mp3) · [Source](https://www.sssmediacentre.org/listen/08-narayana-govinda-hare-narayana-gopala-hare-685d2bcec944eec285a9dde3)
+- **Prasanthi Mandir** (12 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741752281459.mp3) · [Source](https://www.sssmediacentre.org/listen/09-narayana-govinda-hare-narayana-gopala-hare)
+- **Prasanthi Mandir** (26 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735216578134.mp3) · [Source](https://www.sssmediacentre.org/listen/12-narayana-govinda-hare-narayana-gopala-hare)
+- **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734524898933.mp3) · [Source](https://www.sssmediacentre.org/listen/11-narayana-govinda-hare-narayana-gopala-hare)
+- **Prasanthi Mandir** (19 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_19_12_KRISHNA_NARAYANA_GOVINDA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare-5f6d81e29e4c999cabb09279)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/16_Narayana%20Govinda%20Hare.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321254770.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695870888585.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_30_NARAYANA_NARAYANA%20GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare-5f6d81e29e4c999cabb09278)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956684083.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-govinda-hare-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

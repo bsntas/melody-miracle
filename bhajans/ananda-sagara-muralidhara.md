@@ -48,6 +48,20 @@ O Lord Krishna, You are the ocean of bliss and the one who plays captivating mu
 
 - [▶ 2490 - Ananda Sagara Muralidhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E3hnQ18gOhQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742961446872.mp3) · [Source](https://www.sssmediacentre.org/listen/07-ananda-sagara-muralidhara-meera-prabhu-radhe-shyam-venu-gopala-67e0c02cc944ee8d3ea9d269)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738499047545.mp3) · [Source](https://www.sssmediacentre.org/listen/09-ananda-sagara-muralidhara-meera-prabhu-radhe-shyam-venu-gopala)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520129544.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696562920639.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694679673680.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168461353.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20002_09_KRISHNA_ANANDA%20SAGARA%20MURALIDHA.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-5f6d81e29e4c999cabb0897f)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_KRISHNA_ANANDA%20SAAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-5f6d81e29e4c999cabb08980)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_339_ANAND_SAGARA_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-5f6d81e29e4c999cabb08982)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_199_ANANDA_SAGARA_MURALIDHARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_233_ANANDA_SAGARA_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/ananda-sagara-muralidhara-5f6d81e29e4c999cabb08983)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

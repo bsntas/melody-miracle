@@ -45,6 +45,10 @@ O Lord Krishna, You are adored by Your devotees as well as Your beloved Radha. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-madhusudhana-krishna-giridhara-shyama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL15_06_SRI_MADHUSUDANA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-madhusudana-krishna-giridhara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

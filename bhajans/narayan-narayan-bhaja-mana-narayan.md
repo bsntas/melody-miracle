@@ -43,6 +43,16 @@ O mind, sing the glory of Lord Narayana, the abode of all being. He is the dark
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayan-narayan-bhaja-mana-narayan.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745153424500.mp3) · [Source](https://www.sssmediacentre.org/listen/08-narayan-narayan-bhajamana-narayan-680455efc944ee9b0aa9d5b4)
+- **Prasanthi Mandir** (27 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_27_10_KRISHNA_NARAYAN_2_BHAJA_MANA_NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan)
+- **Prasanthi Mandir** (9 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_09_10_KRISHNA_NARAYAN_2_BHAJA_MANA_NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-5f6d81e29e4c999cabb09273)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646359986.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747791131.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229507114.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487606666.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

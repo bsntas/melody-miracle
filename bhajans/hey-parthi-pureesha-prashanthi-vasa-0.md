@@ -41,6 +41,18 @@ The Lord of Parthi, Sai, the resident of Prashanthi Nilayam, is the indweller o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-parthi-pureesha-prashanthi-vasa-0.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745930852056.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-parthipureesha-prasanthivasa-sai-murari-6810af17c944ee59e8a9d727)
+- **Prasanthi Mandir** (17 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734438065897.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hey-parthipureesha-prasanthivasa-sai-murari)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_08_SAI_PREETI_HE_PARTHI_PUREESA_PRASANTHI_VASA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-5f6d81e29e4c999cabb08e1a)
+- **Prasanthi Mandir** (10 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_10E_08_SAI_PARTHI_PUREESHA_PRASHANTHI_VASA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-5f6d81e29e4c999cabb08e19)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_11_PARTHI_PURUSHA_PRASHANTHI_VASA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695269630.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486218469.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785142812.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_223_HEY_PARTIPURISHA_PRASHANTIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-5f6d81e29e4c999cabb08e1b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

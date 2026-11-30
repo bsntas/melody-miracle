@@ -37,6 +37,10 @@ Baba fill up my heart, fill up my heart, fill up my heart from Your ocean of lov
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-coming-fill-your-hearts.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_06_SAI_BABA_IS_COMING.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-is-coming)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

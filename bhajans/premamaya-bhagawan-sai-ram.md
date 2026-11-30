@@ -44,6 +44,10 @@ Lord Sai Rama, You are the personification of Love and compassion, who destroys 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/premamaya-bhagawan-sai-ram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_13_02_SAI_PREMA_MAYA_BHAGAWAN_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/premamaya-bhagawan-sai-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

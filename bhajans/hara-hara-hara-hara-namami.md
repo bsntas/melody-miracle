@@ -46,6 +46,27 @@ Sing (chant) the name of Lord Shiva and the name of Sai Ram.
 
 - [▶ 316 - Hara Hara Hara Hara Namami Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=DuY7OBRIMHs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jul 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752983433948.mp3) · [Source](https://www.sssmediacentre.org/listen/05-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram)
+- **Prasanthi Mandir** (19 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750305938976.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram-685377ddc944ee5001a9dcdc)
+- **Prasanthi Mandir** (8 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744117925904.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram-67f4fe1bc944ee3ca1a9d45e)
+- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740615191318.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram)
+- **Prasanthi Mandir** (13 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739419349680.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram-67a74c19f968712da6fb9cc0)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734840189819.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hara-hara-hara-hara-namami-shankara-bhajamana-sai-ram-6760e72c1aa241535dc55f55)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_09_SHIVA_HARA_4_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d21)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10_09_SHIVA_KOTE_HARA_4_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d20)
+- **Prasanthi Mandir** (4 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_04_07_SHIVA_OM_PRASAD_HARA_4_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d1f)
+- **Prasanthi Mandir** (25 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_25M_12_SHIVA_GAJANAN_HARA_4_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d1e)
+- **Prasanthi Mandir** (21 Apr 2002 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2002_04_21_08_SHIVA_KARTHIK_HARA%20HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d1b)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571834061.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682499882.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/316_Hara%20Hara%20Hara%20Hara%20Namami%20Shankara.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694540396.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174349051.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784575616.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-sung-by-srishanth-shetty)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_07_SHIVA_HARA_4_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hara-hara-hara-hara-namami-shankara-5f6d81e29e4c999cabb08d1c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

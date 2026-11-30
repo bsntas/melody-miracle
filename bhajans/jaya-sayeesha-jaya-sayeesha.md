@@ -42,6 +42,13 @@ Victory to Lord Sai, who is verily Lord Krishna incarnated again on Earth, who i
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-sayeesha-jaya-sayeesha.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747312577077.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-sayeesha-jaya-sayeesha)
+- **Prasanthi Mandir** (30 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_30M_03_SAI_JAYA_SAYEESHA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sayeesha-jaya-sayeesha)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02M_02_SAI_KRISHNA_JAYA_SAYEESA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sayeesha-jaya-sayeesha-5f6d81e29e4c999cabb08fe8)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786672405.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sayeesha-jaya-sayeesha-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

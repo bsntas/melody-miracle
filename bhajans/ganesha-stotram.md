@@ -123,6 +123,10 @@ Vimuktasarvapāpebhyo śivalokaṃ sa gacchati | |
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ganesha-stotram.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_512_GANESHA_STOTRAM_GANASHTAKAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ganesha-stotram-ganashtakam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

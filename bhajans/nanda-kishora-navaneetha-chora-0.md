@@ -45,6 +45,12 @@ Sing the glory of Lord Krishna, beloved son of Nanda and stealer of butter (devo
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nanda-kishora-navaneetha-chora-0.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_404_NAND_KISHORA_NAVNEET_CHORA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755143950483.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nanda-kishora-navaneeta-chora-brindavana-sanchara)
+- **Prasanthi Mandir** (10 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744257873031.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nanda-kishora-navaneeta-chora-brindavana-sanchara)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487547406.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-navaneetha-chora-brindavana-sanchara-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

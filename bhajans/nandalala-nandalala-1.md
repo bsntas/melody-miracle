@@ -42,6 +42,18 @@ Oh child of Nanda! Rejoice in dance, dance and dance! You are the Lord of the co
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandalala-nandalala-1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758427407265.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nandalala-nandalala-nacho-nacho-nacho-nandalala)
+- **Prasanthi Mandir** (17 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750163789928.mp3) · [Source](https://www.sssmediacentre.org/listen/13-nandalala-nandalala-nacho-nacho-nacho-nandalala)
+- **Prasanthi Mandir** (8 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741406228857.mp3) · [Source](https://www.sssmediacentre.org/listen/07-nandalala-nandalala-nacho-nacho-nacho-nandalala)
+- **Prasanthi Mandir** (2 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_02_16_KRISHNA_NANDALALA_2_NACHO_3_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala-5f6d81e29e4c999cabb0925d)
+- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_18_06_KRISHNA_AMEY_NANDALALA_2_NACHO_3.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala-5f6d81e29e4c999cabb0925c)
+- **Prasanthi Mandir** (6 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_06_12_KRISHNA_SRIRAM_NANDALALA_2_NACHO_3_P.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697404883.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229478497.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417209958.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-nandalala-nacho-nacho-nacho-nandalala-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

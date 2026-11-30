@@ -49,6 +49,12 @@ Victory to the Lord of Parthi, Lord Sathya Sai, the Supreme Lord. Salutations to
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-partheesha-jaya-paramesha-0.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_425_JAYA_PARTISHA_JAYA_PARAMESHA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747885313375.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-partheesha-jaya-paramesha-jaya-sayeesha-namo)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413012019.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-partheesha-jaya-paramesha-jaya-sayeesha-namo-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416628618.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-partheesha-jaya-paramesha-jaya-sayeesha-namo-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

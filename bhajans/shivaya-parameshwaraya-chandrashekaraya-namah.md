@@ -30,6 +30,12 @@ Guna Sambhavaya Namah Om
 
 Bow to Lord Shiva, who is the Lord of the Universe with a crescent moon on His hair, who loves the Tandava (cosmic) dance, who gives us virtues to go through our cycle of birth and death.
 
+## Media Centre
+
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323168409.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-parameshwaraya-chandra-shekharaya-namaha-om-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700338316.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-parameshwaraya-chandra-shekharaya-namaha-om-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236358965.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-parameshwaraya-chandra-shekharaya-namaha-om-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

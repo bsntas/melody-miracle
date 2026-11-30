@@ -50,6 +50,14 @@ O beautiful Lord Krishna holding the flute and of blue color, You only are my 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ghana-shyama-sundara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760499908466.mp3) · [Source](https://www.sssmediacentre.org/listen/03-ghana-shyama-sundara-bansi-dhara-prabhu-krishna-kanhaiya)
+- **Prasanthi Mandir** (26 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748231599141.mp3) · [Source](https://www.sssmediacentre.org/listen/04-ghana-shyama-sundara-bansi-dhara-prabhu-krishna-kanhaiya)
+- **Prasanthi Mandir** (8 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_08_03_KRISHNA_GHANA_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-sundara)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_07_KRISHNA_GHANASHYAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-sundara-5f6d81e29e4c999cabb08c23)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775329784.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-sundara-bansidhara-prabhu-krishna-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

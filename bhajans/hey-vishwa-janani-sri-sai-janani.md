@@ -51,6 +51,18 @@ Protect us O Mother Sai, You are the creator of this Earth, the sustainer of th
 
 - [▶ 2420 - Hey Vishwa Janani Sri Sai Janani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3lh5vtJrp58)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750420531408.mp3) · [Source](https://www.sssmediacentre.org/listen/02-hey-vishwa-janani-sri-sai-janani)
+- **Prasanthi Mandir** (15 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742042036317.mp3) · [Source](https://www.sssmediacentre.org/listen/04-hey-vishwa-janani-sri-sai-janani-67d4e043c944ee5c3fa9d120)
+- **Prasanthi Mandir** (3 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735875970792.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hey-vishwa-janani-sri-sai-janani)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696040649884.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani-sri-sai-janani-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317326984.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani-sri-sai-janani-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176185993.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani-sri-sai-janani-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_292_HE_VISHWA_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_165_HE_VISHWA_JANANI_SRI_SAI_JANANI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_121_HE_VISHWA_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-janani-5f6d81e29e4c999cabb08e4a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

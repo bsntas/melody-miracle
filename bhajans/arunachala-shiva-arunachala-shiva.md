@@ -48,6 +48,17 @@ O Lord Shiva, You reside in the Arunachala hill in the form of imperishable 
 
 - [▶ 06 - Arunachala Shiva Arunachala Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=foEgH9v9FaE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759751765954.mp3) · [Source](https://www.sssmediacentre.org/listen/02-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva)
+- **Prasanthi Mandir** (17 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752754051659.mp3) · [Source](https://www.sssmediacentre.org/listen/04-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva-6878d88b91f40408ab71ebd2)
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744806631793.mp3) · [Source](https://www.sssmediacentre.org/listen/03-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva-67ff93f0c944ee148ba9d54a)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740575422515.mp3) · [Source](https://www.sssmediacentre.org/listen/16-arunachala-shiva-arunachala-shiva)
+- **Prasanthi Mandir** (17 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739772451660.mp3) · [Source](https://www.sssmediacentre.org/listen/12-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737547256207.mp3) · [Source](https://www.sssmediacentre.org/listen/03-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva-678f7750f968716f1cfb99cb)
+- **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734523310997.mp3) · [Source](https://www.sssmediacentre.org/listen/03-arunachala-shiva-arunachala-shiva-arunachala-shiva-aruna-shiva-675eed5a1aa2415856c55eee)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708276550788.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-arunachala-shiva)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

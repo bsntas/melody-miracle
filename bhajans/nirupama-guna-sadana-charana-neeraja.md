@@ -48,6 +48,20 @@ Glory to Lord Sathya Sai who has no parallel and who is the source of pure and
 
 - [▶ 1166 - Nirupama Guna Sadana | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=__rKKc7umaE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760934709704.mp3) · [Source](https://www.sssmediacentre.org/listen/10-nirupama-guna-sadana-charana-neeraja-dala-nayana)
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750249397799.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nirupama-guna-sadana-charana-neeraja-dala-nayana)
+- **Prasanthi Mandir** (22 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745324746675.mp3) · [Source](https://www.sssmediacentre.org/listen/05-nirupama-guna-sadana-charana-neeraja-dala-nayana)
+- **Prasanthi Mandir** (17 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744862608811.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nirupama-guna-sadana-charana-neeraja-dala-nayana-680072dcc944ee5a85a9d55e)
+- **Prasanthi Mandir** (10 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_10M_12_GURUPRASAD_SHIVA_NIRUPAMA_GUNA_SADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-5f6d81e29e4c999cabb092b6)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747935419.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-charana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229874967.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-charana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487785250.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-charana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871140592.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-charana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_12_E_36_SHIVA_NIRUPAMA%20GUNA%20SADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana-5f6d81e29e4c999cabb092b5)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_054_Nirupama%20Guna%20Sadhana%20Charana.mp3) · [Source](https://www.sssmediacentre.org/listen/nirupama-guna-sadana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

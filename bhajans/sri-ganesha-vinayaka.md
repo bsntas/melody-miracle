@@ -48,6 +48,26 @@ Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obst
 
 - [▶ 138 - Sri Ganesha Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=9-tuCDaXFvc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746503348739.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sri-ganesha-vinayaka-680f5bacc944ee8072a9d6ba)
+- **Prasanthi Mandir** (7 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741318629163.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sri-ganesha-vinayaka-67a82067f96871dee5fb9d24)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735905173549.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sri-ganesha-vinayaka-67642cdf1aa2417314c560e7)
+- **Prasanthi Mandir** (19 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_19_01_SRI_GANESHA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09743)
+- **Prasanthi Mandir** (25 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_25_01_GANESHA_AMEY_SRI_GANESHA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09742)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/138_Sri%20Ganesha%20Vinayaka.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09950)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497281631.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323228083.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694244904984.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575893894.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879337062.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418447575.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20003_09_GANESHA_SREE%20GANESHA%20VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09740)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959694020.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_360_SHRI_GANESHA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09744)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611997833402.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_216_SHRI_GANESHA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-vinayaka-5f6d81e29e4c999cabb09745)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

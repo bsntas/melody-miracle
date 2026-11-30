@@ -41,6 +41,12 @@ Chant the various names of Lord Krishna, the dark-hued one who is beautiful and 
 
 - [▶ 617 - Shyama Sundara Madana Mohana | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Naq29wU13Wg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05_07_KRISHNA_SAI_KRISHNA_SHYAMA_SUNDARA_MADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana)
+- **Prasanthi Mandir** (31 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_31M_08_KRISHNA_LU_SHYAMA_SUNDARA_MADANA_MOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-5f6d81e29e4c999cabb09727)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1729654140021.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-madana-mohana-mora-mukhuta-dhari-sung-by-aswath-narayan-team)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

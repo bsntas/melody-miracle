@@ -48,6 +48,15 @@ O Lord Hanuman, the son of Kesari and Anjana, You are the most powerful. Victo
 
 - [▶ 2442 - Vayu Kumara Vanara Veera | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e9doeKCYHII)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758599655792.mp3) · [Source](https://www.sssmediacentre.org/listen/06-vayu-kumara-vanara-veera)
+- **Prasanthi Mandir** (5 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754398019782.mp3) · [Source](https://www.sssmediacentre.org/listen/18-vayu-kumara-vanara-veera)
+- **Prasanthi Mandir** (17 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750132357408.mp3) · [Source](https://www.sssmediacentre.org/listen/05-vayu-kumara-vanara-veera)
+- **Prasanthi Mandir** (17 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747454540057.mp3) · [Source](https://www.sssmediacentre.org/listen/07-vayu-kumara-vanara-veera)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741092684716.mp3) · [Source](https://www.sssmediacentre.org/listen/10-vayu-kumara-vanara-veera)
+- **Prasanthi Mandir** (24 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_24_06_HANUMAN_VAYU_KUMARA_VANARA_VEERA.mp3) · [Source](https://www.sssmediacentre.org/listen/vayukumara-vanara-veera)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

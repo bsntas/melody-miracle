@@ -49,6 +49,26 @@ Constantly chant and pray to the Lotus feet of Lord Rama. Pray to the Lord of Ja
 
 - [▶ 611 - Bhajare Rama Charan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QhLNqueoaQY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758253480639.mp3) · [Source](https://www.sssmediacentre.org/listen/03-bhajare-rama-charan-satatam-bhajare-rama-charan)
+- **Prasanthi Mandir** (22 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750564302507.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bhajare-rama-charan-satatam-bhajare-rama-charan)
+- **Prasanthi Mandir** (15 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742010108310.mp3) · [Source](https://www.sssmediacentre.org/listen/02-bhajare-rama-charan-satatam-bhajare-rama-charan)
+- **Prasanthi Mandir** (17 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734407080342.mp3) · [Source](https://www.sssmediacentre.org/listen/03-bhajare-rama-charan-satatam-bhajare-rama-charan-675eb0591aa2419a51c55ec2)
+- **Prasanthi Mandir** (22 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_22_02_BHAJARE_RAMA_CHARAN_SATATAM.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-5f6d81e29e4c999cabb08a2e)
+- **Prasanthi Mandir** (26 May 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_05_26_05_RAMA_OM_PRASAD_BHAJARE_RAMA_CHARAN.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-5f6d81e29e4c999cabb08a2d)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01_03_RAMA_ASHWATH_BHAJARE_RAMA_CHARAN.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-5f6d81e29e4c999cabb08a2c)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517173196.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751873367.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696477410649.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (Short Bhajan Tutor · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1693280815244.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-64ed6a2fb04924d3a8793b95)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780193362.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886906344.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468819898.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-sung-by-abishek-h)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_259_BHAJ_RE_RAM_CHARAN.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-5f6d81e29e4c999cabb08a2f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_51_BHAJARE_RAMA_CHARAN_SATATHAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_094_BHAJ_RE_RAM_CHARAN.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-rama-charan-satatam-5f6d81e29e4c999cabb08a30)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

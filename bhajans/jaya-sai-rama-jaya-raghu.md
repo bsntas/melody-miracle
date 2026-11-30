@@ -49,6 +49,18 @@ Sing the glory of Lord Sai and the scion of Raghu Clan, Lord Rama. Sai Rama is 
 
 - [▶ 254 - Jaya Sai Rama Jaya Raghu Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=dMwUpNzgmD8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755086861976.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-sai-rama-jaya-raghu-rama)
+- **Prasanthi Mandir** (3 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746275280715.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-sai-rama-jaya-raghu-rama)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_34_RAMA_SAI_ATP_JAYA_SAI_RAMA_JAYA_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fde)
+- **Prasanthi Mandir** (1 Apr 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_04_01_02_JAYA_SAI_RAMA_JAYA_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fdd)
+- **Prasanthi Mandir** (28 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_28_02_RAMA_RAVI_JAYA_SAI_RAMA_JAYA_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fdc)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_11_JAYA_SAI_RAMA_JAYA_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fdb)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio_Sai_Bhajan_Classroom_107_Jai_Sai_Rama_Jai_Raghu_Rama.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fdf)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_127_JAYA_SAI_RAMA_JAYA_RAGHU_RAMA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_030_JAI_SAIRAMA_JAI_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-rama-jaya-raghu-rama-5f6d81e29e4c999cabb08fe1)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

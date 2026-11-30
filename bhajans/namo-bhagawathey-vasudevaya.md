@@ -52,6 +52,28 @@ I bow down to the Lord in the form of Krishna, son of Vasudeva, I worship the Lo
 
 - [▶ 347 - Namo Bhagawathe Vasudevaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=ux_a6e-4p_U)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754971512072.mp3) · [Source](https://www.sssmediacentre.org/listen/08-namo-bhagawate-vasudevaya)
+- **Prasanthi Mandir** (20 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753016698376.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namo-bhagawate-vasudevaya)
+- **Prasanthi Mandir** (30 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748577177987.mp3) · [Source](https://www.sssmediacentre.org/listen/05-namo-bhagawate-vasudevaya-683852b7c944ee5033a9daab)
+- **Prasanthi Mandir** (12 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747023066671.mp3) · [Source](https://www.sssmediacentre.org/listen/10-namo-bhagawate-vasudevaya)
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745239427077.mp3) · [Source](https://www.sssmediacentre.org/listen/06-namo-bhagawate-vasudevaya)
+- **Prasanthi Mandir** (1 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740801303124.mp3) · [Source](https://www.sssmediacentre.org/listen/05-namo-bhagawate-vasudevaya-67c2722a9e3684b088efe1ad)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737547602747.mp3) · [Source](https://www.sssmediacentre.org/listen/05-namo-bhagawate-vasudevaya-678f777bf9687187cffb99cd)
+- **Prasanthi Mandir** (22 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734870651894.mp3) · [Source](https://www.sssmediacentre.org/listen/16-namo-bhagawate-vasudevaya-676779d81aa241ca54c5616b)
+- **Prasanthi Mandir** (6 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733487138319.mp3) · [Source](https://www.sssmediacentre.org/listen/06-namo-bhagawate-vasudevaya-67432d8b1aa24161a2c55b68)
+- **Prasanthi Mandir** (1 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2014_01_01_06_SHIVA_KRISHNA_OM_NAMO_BHAGAVATE_VASUDEVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya)
+- **Prasanthi Mandir** (22 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_22M_08_SARVA_DHARMA_NAMO_BHAGAVATHE.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavathe-vasudevaya)
+- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_10_SARVA_DHARMA_NAMO_BHAGAVATHE.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-5f6d81e29e4c999cabb09212)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_34_SARVA_DHARMA_ATP_NAMO_BHAGAVATE_VASUDEVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-5f6d81e29e4c999cabb09219)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697280045.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229126765.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487493009.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20004_05_SARVA%20DHARMA_NAMO%20BHAGAVATHE.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-5f6d81e29e4c999cabb09214)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20005_07_SARVA%20DHARMA_NAMO%20BHAGAVATHE.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-5f6d81e29e4c999cabb09215)
+- **Album** (Sacred): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_SACRED_SP_10_SARVA_DHARMA_NAMO_BHAGAVATE.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-bhagavate-vasudevaya-5f6d81e29e4c999cabb09213)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

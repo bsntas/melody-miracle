@@ -52,6 +52,12 @@ O Lord Sai, hear my prayers, You are the boon bestowing Lord of Parthi and Bri
 
 - [▶ 288 - O Bhagawan O Bhagawan Araj Suno Mere Sai Bhagawan | Radio Sai Bhajans](https://www.youtube.com/watch?v=XdgTBmNS7-8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758284287400.mp3) · [Source](https://www.sssmediacentre.org/listen/07-o-bhagawan-o-bhagawan-araj-suno-mere-sai-bhagawan)
+- **Prasanthi Mandir** (25 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748177748239.mp3) · [Source](https://www.sssmediacentre.org/listen/09-o-bhagawan-o-bhagawan-araj-suno-mere-sai-bhagawan)
+- **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738295547775.mp3) · [Source](https://www.sssmediacentre.org/listen/05-o-bhagawan-o-bhagawan-araj-suno-mere-sai-bhagawan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

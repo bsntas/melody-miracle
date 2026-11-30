@@ -49,6 +49,10 @@ This song extols Lord Krishna as the blue, dark complexioned Shyama, the suprem
 
 - [▶ 1065 - Sundara Shyam Nayanabhi Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Od2RcUbwe5g)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747745047079.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sundara-shyam-nayanabhi-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

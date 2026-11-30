@@ -51,6 +51,16 @@ The feet of Sai are beautiful. The feet, which are soft like Lotus petals reliev
 
 - [▶ 261 - Sundara Padam Sai Padam | Radio Sai Bhajans](https://www.youtube.com/watch?v=y5QILtBjbgo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746243697654.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sundara-padam-sai-padam-68157dd7c944ee3adaa9d787)
+- **Prasanthi Mandir** (24 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732449426327.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sundara-padam-sai-padam-674314921aa2417f60c55b51)
+- **Prasanthi Mandir** (24 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_24M_03_SUNDARA_PADAM_SAI_PADAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-padam-sai-padam-5f6d81e29e4c999cabb097c2)
+- **Prasanthi Mandir** (11 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_11_04_SAI_ASHWATH_SUNDARA_PADAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-padam-sai-padam-5f6d81e29e4c999cabb097c1)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696664363494.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-padam-sai-padam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/261_Sundara%20Padam%20Sai%20Padam.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-padam-sai-padam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323475576.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-padam-sai-padam-sung-by-p-srinivas)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

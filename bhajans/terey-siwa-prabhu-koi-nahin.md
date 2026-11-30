@@ -48,6 +48,10 @@ O Lord Sai, I have none other than You, please accept my salutations. O beau
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/terey-siwa-prabhu-koi-nahin.mp3)
 
+## Media Centre
+
+- **Instrumental** (Jazz): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_JAZZ_02_TERE_SIVA_PRABHU.mp3) · [Source](https://www.sssmediacentre.org/listen/tere-siva-prabhu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,14 @@ Sab Hai Sai Ram
 
 Victory to You O Lord Sai of Shirdi and Parthi. You are the Lord of the entire humanity, You are Allah, Jesus, Nanak, Buddha and Mahavira.
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755057302124.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-ram-jaya-sai-ram-shirdi-pureeshwara-ram)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741003598033.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-ram-jaya-sai-ram-shirdi-pureeshwara-ram)
+- **Prasanthi Mandir** (19 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734580197942.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sai-ram-jaya-sai-ram-shirdi-pureeshwara-ram)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413823109.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-jaya-sai-ram-shirdi-puriswara-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873290621.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-jaya-sai-ram-shirdi-puriswara-ram-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

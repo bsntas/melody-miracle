@@ -57,6 +57,29 @@ Glory to Lord Krishna, who is the protector of cows, the one who lifted the Gova
 - [▶ 741 - Govinda Gopala Prabhu Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZuA5AmfTkVs)
 - [▶ 657 - Govinda Gopala Prabhu Giridhari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jQ3cW4WoibU)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20001_03_BHAGAWAN_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c96)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_15_BHAGAWAN_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c99)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_GOVIDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c98)
+- **Prasanthi Mandir** (16 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760618669410.mp3) · [Source](https://www.sssmediacentre.org/listen/15-govinda-gopala-prabhu-giridhari-in-divine-voice)
+- **Prasanthi Mandir** (19 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758285398317.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-gopala-prabhu-giridhari)
+- **Prasanthi Mandir** (17 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755435223905.mp3) · [Source](https://www.sssmediacentre.org/listen/13-govinda-gopala-prabhu-giridhari-in-divine-voice)
+- **Prasanthi Mandir** (20 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745153869596.mp3) · [Source](https://www.sssmediacentre.org/listen/12-govinda-gopala-prabhu-giridhari-in-divine-voice)
+- **Prasanthi Mandir** (16 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742130648560.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-gopala-prabhu-giridhari)
+- **Prasanthi Mandir** (2 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740913117553.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-gopala-prabhu-giridhari-in-divine-voice)
+- **Prasanthi Mandir** (1 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733055901868.mp3) · [Source](https://www.sssmediacentre.org/listen/15-govinda-gopala-prabhu-giridhari-in-divine-voice-674bcabf1aa2410c11c55cee)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_07_KRISHNA_GAJANAN_GOVINDA_GOPALA_PRABHU_GIRIDHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c9b)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580602952.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714704693602.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784208566.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_GOVINDA_GOPALA_PRABHU_01.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c9c)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_GOVINDA_GOPALA_PRABHU_03.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c9d)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469695123.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-sung-by-abishek-h)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081605843.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-sung-by-viswanath-a-s)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20049_05_KRISHNA_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL01_10_KRISHNA_UMA_BOLANGDY_GOVINDA_GOPALA_PRABHU_GIRIDHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-prabhu-giridhari-5f6d81e29e4c999cabb08c9a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

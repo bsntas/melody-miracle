@@ -49,6 +49,26 @@ Glory to Lord Krishna also known as Govinda, Gopala, and the one who is the son
 
 - [▶ 65 - Govinda Gopala Hey Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vZm8hM7P1Pw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758025911281.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-gopala-hey-nandalala)
+- **Prasanthi Mandir** (1 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751372380871.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-gopala-hey-nandalala)
+- **Prasanthi Mandir** (1 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748749711046.mp3) · [Source](https://www.sssmediacentre.org/listen/05-govinda-gopala-hey-nandalala)
+- **Prasanthi Mandir** (6 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741233468068.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-gopala-hey-nandalala-67a81ca3f968712b0efb9d0e)
+- **Prasanthi Mandir** (16 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734321740734.mp3) · [Source](https://www.sssmediacentre.org/listen/10-govinda-gopala-hey-nandalala)
+- **Prasanthi Mandir** (8 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733661492466.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-gopala-hey-nandalala-674303ca1aa241f6e7c55b18)
+- **Prasanthi Mandir** (22 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_22_06_KRISHNA_GOVINDA_GOPALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c90)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_06_KRISHNA_KAUSTUBH_GOVINDA_GOPALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c8f)
+- **Prasanthi Mandir** (3 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_03_06_KRISHNA_SAI_KRISHNA_GOVINDA_GOPALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c8e)
+- **Prasanthi Mandir** (21 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_21_12_KRISHNA_PREETI_RANJAN_GOVINDA_GOPALA_HE_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c8d)
+- **Prasanthi Mandir** (8 Sep 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2003_09_08_DEVOTEES_08_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala)
+- **Prasanthi Mandir** (21 Apr 2002 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2002_04_21_09_KRISHNA_SPRA_GOVINDA%20GOPALA%20HE%20NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c8b)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/65_Govinda%20Gopala%20Hey%20Nandalala.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb09907)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694315061692.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-hey-nandalala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173820383.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-hey-nandalala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784181190.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-hey-nandalala-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_KRISHNA_GOVINDA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-gopala-he-nandalala-5f6d81e29e4c999cabb08c91)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,21 @@ Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely
 
 - [▶ 711 - Gajanana Hey Shubhanana Parama Niranjana Gajavadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQuwGdw83tQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757132715556.mp3) · [Source](https://www.sssmediacentre.org/listen/10-gajanana-hey-shubhanana-parama-niranjana-gajavadana)
+- **Prasanthi Mandir** (11 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746966085779.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajanana-hey-shubhanana-parama-niranjana-gajavadana-680f5ecfc944eece61a9d6c5)
+- **Prasanthi Mandir** (11 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741664192065.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajanana-hey-shubhanana-parama-niranjana-gajavadana-67b7cd53f96871a875fb9e6f)
+- **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737344234248.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajanana-hey-shubhanana-parama-niranjana-gajavadana-678db8e9f96871bbabfb998a)
+- **Prasanthi Mandir** (4 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_04_01_GANESHA_GAJANANA_HE_SHUBHANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-5f6d81e29e4c999cabb08bce)
+- **Prasanthi Mandir** (19 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_19_01_GANESHA_RAHUL_GAJANANA_HE_SHUBHANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-5f6d81e29e4c999cabb08bcd)
+- **Prasanthi Mandir** (16 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_16_01_GANESHA_SAI_KRISHNA_GAJANANA_HE_SHUBHANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775152503.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172758953.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415365651.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888374966.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_133_Gajanana%20Hey%20Shubanana.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-parama-niranjana-5f6d81e29e4c999cabb08bcf)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

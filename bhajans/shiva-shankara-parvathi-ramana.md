@@ -42,6 +42,20 @@ Glory to Lord Shiva Shankara who is the consort of Mother Parvathi, the one who 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shankara-parvathi-ramana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759840212030.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753360089383.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (1 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746104181575.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742389307869.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740579247329.mp3) · [Source](https://www.sssmediacentre.org/listen/29-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (15 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736946867193.mp3) · [Source](https://www.sssmediacentre.org/listen/15-shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (13 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_13M_09_SHIVA_SHANKARA_PARVATI_RAMANA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shankara-parvati-ramana-5f6d81e29e4c999cabb09704)
+- **Prasanthi Mandir** (25 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_25_06_SHIVA_SAI_KRISHNA_SHIVA_SHANKARA_PARVATI_RAMANA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shankara-parvati-ramana)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300097837.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shankara-parvati-ramana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322995579.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shankara-parvati-ramana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402870287.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shankara-parvati-ramana-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

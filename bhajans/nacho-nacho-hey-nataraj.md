@@ -45,6 +45,10 @@ O Lord Shiva, perform the cosmic dance. O Lord of the Universe, Sai, the Lord
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nacho-nacho-hey-nataraj.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%2073_03_NACHO%20NACHO%20HEY%20NATARAJ.mp3) · [Source](https://www.sssmediacentre.org/listen/nacho-nacho-hey-nataraj)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

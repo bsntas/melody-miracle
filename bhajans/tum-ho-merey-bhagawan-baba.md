@@ -44,6 +44,10 @@ Glory to Lord Sai, the Lord of Shirdi and Parthi, is also Lord of the world an
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tum-ho-merey-bhagawan-baba.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_03_07_SAI_TUMAHO_MERE_BHAGAWAN_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-mere-bhagawan-baba)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

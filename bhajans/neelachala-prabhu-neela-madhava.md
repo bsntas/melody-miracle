@@ -41,6 +41,11 @@ Sai Krishna Murari Prabhuvara
 
 Glory to Lord Jagannatha (Krishna), the blue-hued Lord of Puri, the city also known as the blue mountain. Glory to the bestower of boons, the one adorned with a peacock feather on His head and who is the divine enchanter of Radha. Glory to Lord Sai who is verily Lord Krishna, the slayer of demon Mura.
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751285648801.mp3) · [Source](https://www.sssmediacentre.org/listen/06-neelachala-prabhu-neela-madhava)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695870996826.mp3) · [Source](https://www.sssmediacentre.org/listen/neela-chala-prabhu-neela-madhava-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

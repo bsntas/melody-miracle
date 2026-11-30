@@ -10,6 +10,7 @@
 | **Language** | Sanskrit / Hindi |
 | **Raga** | Kanada |
 | **Beat** | 8 Beat / Keherwa / Adi |
+| **Tempo** | Medium |
 | **Gents Pitch** | 2.5 Pancham / E Flat |
 | **Ladies Pitch** | 6.5 Pancham / B Flat |
 
@@ -35,6 +36,11 @@ Ramya Susheela Rama Rama
 ## Meaning
 
 We bow to Rama, Lord of the Raghu Dynasty, Who is still and shining as the moon. He is Raghava, Lord of Raghu dynasty. Raghava, who is the doyen of the Solar lineage, respected by everyone and has a charming personality.
+
+## Media Centre
+
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02M_04_RAMA_KRISHNA_RAGHUPATE_SRI_RAMACHANDRA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-sri-rama-chandra)
+- Filled in from here: Tempo
 
 ---
 
