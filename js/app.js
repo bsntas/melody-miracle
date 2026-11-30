@@ -95,6 +95,7 @@ const ICONS = {
   person:       `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>`,
   persons:      `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 20c0-3.3-2-5.6-4.5-6"/></svg>`,
   video:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>`,
+  temple:       `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3"/><path d="M8 9l4-4 4 4"/><path d="M5 21V11h14v10"/><path d="M3 21h18"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></svg>`,
   music:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
   heart:        `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   heartFilled:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
@@ -2816,10 +2817,12 @@ class App {
     }));
   }
 
-  // Every recording on the bhajan (Sai Rhythms' audio rows) in one player.
-  // Regular recordings sit behind a track picker (main selected first); Swami's
-  // own voice gets a quick-pick switch beside them rather than a dropdown entry,
-  // and is what the player starts on when the bhajan has it.
+  // Every recording on the bhajan in one player: Sai Rhythms' audio rows, plus the
+  // Media Centre's Prasanthi Mandir recordings and Bhajan Tutor lessons
+  // (scripts/fetch-mediacentre.py). Regular recordings sit behind a track picker
+  // (main selected first); Swami's own voice and the Mandir recordings get a
+  // quick-pick switch beside them rather than dropdown entries. The player starts
+  // on Swami's Voice when the bhajan has it.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
     const tracks = b.audio_tracks?.length ? b.audio_tracks
@@ -2827,9 +2830,9 @@ class App {
     if (!tracks.length) return '';
     const KIND = {
       main: 'Main recording', golden: 'Recording', instrumental: 'Instrumental',
-      tutorial: 'Tutorial', karaoke: 'Karaoke',
+      tutorial: 'Tutorial', karaoke: 'Karaoke', mandir: 'Prasanthi Mandir', album: 'Album',
     };
-    const ORDER = ['main', 'karaoke', 'tutorial', 'instrumental'];
+    const ORDER = ['main', 'album', 'karaoke', 'tutorial', 'instrumental'];
     const rank = t => { const i = ORDER.indexOf(t.type); return i < 0 ? ORDER.length : i; };
     // Uncaptioned tracks of the same kind are numbered, e.g. two recordings → "Main recording 2"
     const named = list => {
@@ -2838,25 +2841,34 @@ class App {
       return list.map(t => {
         seen[t.type] = (seen[t.type] || 0) + 1;
         const kind = KIND[t.type] || 'Audio';
-        return { url: t.url, kind, label: t.label || '', name: t.label || (perKind[t.type] > 1 ? `${kind} ${seen[t.type]}` : kind) };
+        return { url: t.url, source: t.source || '', kind, label: t.label || '',
+                 name: t.label || (perKind[t.type] > 1 ? `${kind} ${seen[t.type]}` : kind) };
       });
     };
-    const regular = named(tracks.filter(t => t.type !== 'golden')
+    const regular = named(tracks.filter(t => t.type !== 'golden' && t.type !== 'mandir')
       .map((t, i) => ({ t, i })).sort((x, y) => rank(x.t) - rank(y.t) || x.i - y.i).map(x => x.t));
+    const mandir = named(tracks.filter(t => t.type === 'mandir'));
     const golden = named(tracks.filter(t => t.type === 'golden'));
-    const sets = { regular, golden };
+    const sets = { regular, mandir, golden };
+    const present = Object.keys(sets).filter(k => sets[k].length);
     // Swami's own voice comes first when there is one
-    const start = golden.length ? 'golden' : 'regular';
+    const start = ['golden', 'regular', 'mandir'].find(k => sets[k].length);
 
     const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
-    const header = regular.length && golden.length
+    const SOURCES = {
+      regular: `${ICONS.music}Recordings`,
+      mandir: `${ICONS.temple}Prasanthi`,
+      golden: `${ICONS.star}Swami's Voice`,
+    };
+    const header = present.length > 1
       ? `<div class="bd-source" role="group" aria-label="Recording source">
-          <button type="button" class="bd-source-btn" data-set="regular" aria-pressed="${start === 'regular'}">${ICONS.music}Recordings</button>
-          <button type="button" class="bd-source-btn bd-source-golden" data-set="golden" aria-pressed="${start === 'golden'}">${ICONS.star}Swami's Voice</button>
+          ${present.map(k => `<button type="button" class="bd-source-btn${k === 'golden' ? ' bd-source-golden' : ''}" data-set="${k}"
+                  aria-pressed="${start === k}">${SOURCES[k]}</button>`).join('')}
         </div>`
-      : `<span class="bd-player-title">${golden.length && !regular.length ? `${ICONS.star}Swami's Voice` : `${ICONS.music}Listen`}</span>`;
+      : `<span class="bd-player-title">${start === 'golden' ? `${ICONS.star}Swami's Voice`
+          : start === 'mandir' ? `${ICONS.temple}Prasanthi Mandir` : `${ICONS.music}Listen`}</span>`;
     return `
-      <section class="bd-player${start === 'golden' ? ' bd-player-golden' : ''}${regular.length && golden.length ? ' has-source' : ''}"
+      <section class="bd-player${start === 'golden' ? ' bd-player-golden' : ''}${present.length > 1 ? ' has-source' : ''}"
                data-sets="${escHtml(JSON.stringify(sets))}" data-set="${start}">
         <div class="bd-player-head">
           ${header}
@@ -2885,6 +2897,7 @@ class App {
           </span>
         </div>
         <div class="bd-player-error" hidden>Couldn't load this recording.</div>
+        <a class="bd-track-source" target="_blank" rel="noopener" hidden>Sri Sathya Sai Media Centre ↗</a>
         <audio preload="none" src="${escHtml(sets[start][0].url)}"></audio>
       </section>`;
   }
@@ -2901,7 +2914,7 @@ class App {
 
     players.forEach(el => {
       const sets = JSON.parse(el.dataset.sets);
-      const trackIdx = { regular: 0, golden: 0 }; // remembered per source
+      const trackIdx = { regular: 0, mandir: 0, golden: 0 }; // remembered per source
       let set = el.dataset.set;
       const current = () => sets[set][trackIdx[set]];
       const audio = el.querySelector('audio');
@@ -2911,6 +2924,13 @@ class App {
       const playBtn = el.querySelector('.bd-play');
       const speedBtn = el.querySelector('.bd-speed');
       const slot = el.querySelector('.bd-track-slot');
+      const sourceLink = el.querySelector('.bd-track-source');
+      // Where the current recording comes from, when that's another site
+      const showSource = () => {
+        const src = current().source;
+        sourceLink.hidden = !src;
+        if (src) sourceLink.href = src;
+      };
       const errEl = el.querySelector('.bd-player-error');
       let dragging = false;
       let pendingFrac = null; // seek requested before the duration was known
@@ -2989,9 +3009,11 @@ class App {
         audio.pause();
         audio.src = current().url;
         reset();
+        showSource();
         if (wasPlaying) play();
       };
       renderPicker();
+      showSource();
 
       el.querySelectorAll('.bd-source-btn').forEach(btn => btn.addEventListener('click', () => {
         if (btn.dataset.set === set) return;
@@ -3018,7 +3040,8 @@ class App {
         el.classList.add('is-playing');
         playBtn.setAttribute('aria-label', 'Pause');
         if ('mediaSession' in navigator && window.MediaMetadata) {
-          navigator.mediaSession.metadata = new MediaMetadata({ title: bhajan.title, artist: set === 'golden' ? `Swami's Voice — ${current().name}` : current().name });
+          navigator.mediaSession.metadata = new MediaMetadata({ title: bhajan.title, artist: set === 'golden' ? `Swami's Voice — ${current().name}`
+            : set === 'mandir' ? `Prasanthi Mandir — ${current().name}` : current().name });
         }
       });
       audio.addEventListener('pause', () => {

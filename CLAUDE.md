@@ -101,6 +101,10 @@ Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` t
 
 `python scripts/fetch-youtube.py` lists the @SriSathyaSaiBhajans channel (needs `yt-dlp`, or `--from <listing>` for a saved `yt-dlp -J --flat-playlist` dump / `id<TAB>title` TSV), matches video titles to bhajans with a spelling-tolerant key, and writes a `## Video` section to each matched bhajan's markdown plus a `videos: [{id, title}]` field in `data/bhajans.json`. Unmatched titles land in `.youtube-unmatched.tsv`; pin them via `MANUAL` in the script. The detail view shows a **Watch** card (`_videoHTML()` / `_bindVideoPlayer()`) — thumbnail first, `youtube-nocookie.com` embed loaded on tap.
 
+## Media Centre recordings
+
+`python scripts/fetch-mediacentre.py crawl` walks sssmediacentre.org's Listen sitemap and fetches (1 req/s, cached and resumable in `.mediacentre/`) the posts whose URL looks like a catalog title; `… write` matches them to bhajans (shared matcher: `scripts/bhajan_match.py`) and writes a `## Media Centre` section — `- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](mp3) · [Source](post)` lines that `build-bhajans.py` reads as `audio_tracks` with a `source` link. Kinds: Swami's Voice (`golden`), Prasanthi Mandir (`mandir`: dated Mandir recordings and students' albums), Album (`album`: devotees' albums) and Bhajan Tutor (`tutorial`). It also fills deity / raga / beat / tempo / pitch / meaning where a bhajan has none (never overwriting), noted in the section. The player shows Recordings / Prasanthi / Swami's Voice as sources and links each Media Centre recording to its post. sssbpt.org's MP3s are http-only (its https certificate is broken), so they can't play in the app and aren't used.
+
 ## Auth gate pattern
 
 Protected write actions call `await this.requireAuth(reason)` at the top. If the user is not signed in, this shows a `modal-require-auth` dialog (in `index.html`) with the `reason` string and two buttons — **Go back** (returns `false`, caller bails) and **Sign in with Google** (triggers the Firebase Google popup, returns `true` on success). The underlying helper is `_openAuthRequiredDialog(reason)` which returns a Promise.

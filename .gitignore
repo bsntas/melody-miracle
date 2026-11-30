@@ -4,3 +4,5 @@ package.json
 .sairhythms/
 __pycache__/
 .youtube-unmatched.tsv
+.mediacentre/
+.mediacentre-crawl.log
