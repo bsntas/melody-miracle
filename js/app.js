@@ -2639,7 +2639,7 @@ class App {
     ].filter(([, v]) => v);
 
     const history = this.sessions.bhajanHistory(b.id);
-    // Order: tags + pitch → lyrics/meaning → listen → details → history
+    // Order: tags + pitch → lyrics/meaning → watch → listen → details → history
     const audio = this._audioTracksHTML(b);
     const video = this._videoHTML(b);
 
@@ -2660,8 +2660,8 @@ class App {
               <div class="bhajan-meaning">${escHtml(b.meaning)}</div>
             </details>` : ''}
         </section>` : ''}
-      ${audio}
       ${video}
+      ${audio}
       ${facts.length ? `
         <dl class="bd-facts">
           ${facts.map(([k, v]) => `
@@ -2818,7 +2818,8 @@ class App {
 
   // Every recording on the bhajan (Sai Rhythms' audio rows) in one player.
   // Regular recordings sit behind a track picker (main selected first); Swami's
-  // own voice gets a quick-pick switch beside them rather than a dropdown entry.
+  // own voice gets a quick-pick switch beside them rather than a dropdown entry,
+  // and is what the player starts on when the bhajan has it.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
     const tracks = b.audio_tracks?.length ? b.audio_tracks
@@ -2844,13 +2845,14 @@ class App {
       .map((t, i) => ({ t, i })).sort((x, y) => rank(x.t) - rank(y.t) || x.i - y.i).map(x => x.t));
     const golden = named(tracks.filter(t => t.type === 'golden'));
     const sets = { regular, golden };
-    const start = regular.length ? 'regular' : 'golden';
+    // Swami's own voice comes first when there is one
+    const start = golden.length ? 'golden' : 'regular';
 
     const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
     const header = regular.length && golden.length
       ? `<div class="bd-source" role="group" aria-label="Recording source">
-          <button type="button" class="bd-source-btn" data-set="regular" aria-pressed="true">${ICONS.music}Recordings</button>
-          <button type="button" class="bd-source-btn bd-source-golden" data-set="golden" aria-pressed="false">${ICONS.star}Swami's Voice</button>
+          <button type="button" class="bd-source-btn" data-set="regular" aria-pressed="${start === 'regular'}">${ICONS.music}Recordings</button>
+          <button type="button" class="bd-source-btn bd-source-golden" data-set="golden" aria-pressed="${start === 'golden'}">${ICONS.star}Swami's Voice</button>
         </div>`
       : `<span class="bd-player-title">${golden.length && !regular.length ? `${ICONS.star}Swami's Voice` : `${ICONS.music}Listen`}</span>`;
     return `

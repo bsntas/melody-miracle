@@ -972,8 +972,9 @@ a.rank-name:hover { color: var(--saffron); }
   --accent: var(--saffron);
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); box-shadow: var(--shadow);
-  padding: 0.8rem 0.9rem 0.9rem; margin: 0.75rem 0;
+  padding: 0.8rem 0.9rem 0.9rem; margin: 1.25rem 0 0.75rem;
 }
+.bd-video + .bd-player { margin-top: 0.75rem; }
 .bd-video .bd-track-name { flex: 1; }
 .bd-video-frame {
   position: relative; aspect-ratio: 16 / 9; overflow: hidden;
