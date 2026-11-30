@@ -94,6 +94,7 @@ function splitPitchCombined(combined) {
 const ICONS = {
   person:       `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>`,
   persons:      `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 20c0-3.3-2-5.6-4.5-6"/></svg>`,
+  video:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>`,
   music:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
   heart:        `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   heartFilled:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
@@ -2640,6 +2641,7 @@ class App {
     const history = this.sessions.bhajanHistory(b.id);
     // Order: tags + pitch → lyrics/meaning → listen → details → history
     const audio = this._audioTracksHTML(b);
+    const video = this._videoHTML(b);
 
     document.getElementById('mbhajan-body').innerHTML = `
       ${deityPills || typeLabel || rhythmHTML ? `
@@ -2659,6 +2661,7 @@ class App {
             </details>` : ''}
         </section>` : ''}
       ${audio}
+      ${video}
       ${facts.length ? `
         <dl class="bd-facts">
           ${facts.map(([k, v]) => `
@@ -2686,6 +2689,7 @@ class App {
 
     this._bindLyricsScript(document.getElementById('mbhajan-body'));
     this._bindAudioPlayers(document.getElementById('mbhajan-body'), b);
+    this._bindVideoPlayer(document.getElementById('mbhajan-body'));
     this._updateFavButton(id);
     this._openModal('modal-bhajan');
   }
@@ -2702,6 +2706,60 @@ class App {
       a.removeAttribute('src');
       a.load();
     });
+    document.querySelectorAll('#modal-bhajan .bd-video').forEach(el => el._reset?.());
+  }
+
+  // Videos of the bhajan on the Sri Sathya Sai Bhajans YouTube channel
+  // (scripts/fetch-youtube.py). Shows the thumbnail only; the YouTube embed is
+  // loaded on tap, so opening a bhajan never pulls in YouTube.
+  _videoHTML(b) {
+    const videos = (b.videos || []).filter(v => /^[\w-]{11}$/.test(v.id));
+    if (!videos.length) return '';
+    return `
+      <section class="bd-video" data-videos="${escHtml(JSON.stringify(videos))}">
+        <div class="bd-player-head">
+          <span class="bd-player-title">${ICONS.video}Watch</span>
+          ${videos.length > 1 ? `
+            <div class="bd-track-slot"><div class="bd-track-picker">
+              <select class="bd-track-select bd-video-select" aria-label="Video">
+                ${videos.map((v, i) => `<option value="${i}">${escHtml(v.title)}</option>`).join('')}
+              </select>
+            </div></div>` : `<span class="bd-track-name">${escHtml(videos[0].title)}</span>`}
+        </div>
+        <div class="bd-video-frame"></div>
+      </section>`;
+  }
+
+  _bindVideoPlayer(root) {
+    const el = root.querySelector('.bd-video');
+    if (!el) return;
+    const videos = JSON.parse(el.dataset.videos);
+    const frame = el.querySelector('.bd-video-frame');
+    const select = el.querySelector('.bd-video-select');
+    let idx = 0;
+    const poster = () => {
+      const v = videos[idx];
+      frame.innerHTML = `
+        <button type="button" class="bd-video-poster" aria-label="Play video: ${escHtml(v.title)}">
+          <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy">
+          <span class="bd-video-play"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5" fill="currentColor"/></svg></span>
+        </button>`;
+      frame.querySelector('button').addEventListener('click', play);
+    };
+    const play = () => {
+      // One thing at a time: the recordings player stops while the video plays
+      root.querySelectorAll('.bd-player audio').forEach(a => a.pause());
+      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${videos[idx].id}?autoplay=1&rel=0&playsinline=1"
+        title="${escHtml(videos[idx].title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+        allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    };
+    el._reset = poster;
+    select?.addEventListener('change', () => { idx = +select.value; poster(); });
+    // And the video goes back to its thumbnail when a recording starts
+    root.querySelectorAll('.bd-player audio').forEach(a => a.addEventListener('play', () => {
+      if (frame.querySelector('iframe')) poster();
+    }));
+    poster();
   }
 
   // Lyrics in Roman letters, plus the native script (lyrics_native, from

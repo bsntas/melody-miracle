@@ -97,6 +97,10 @@ Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` t
 
 `python scripts/transliterate-lyrics.py` adds a `## Lyrics (<Script>)` section (Devanagari, Tamil, Telugu, Gurmukhi, …) to every Indic-language bhajan and merges `lyrics_native` / `lyrics_script` into `data/bhajans.json` (only those two fields — it doesn't rebuild the catalog). It works word by word from reviewed dictionaries in `scripts/translit/<code>.tsv`; unknown words are fetched from Google Input Tools and appended (`--offline` skips fetching). Fix a bad transliteration by editing the `.tsv` and re-running. English lines and IAST-diacritic stotrams are handled specially. The bhajan detail view shows a Roman / native switch on the lyrics card (`_lyricsHTML()`, choice kept in `mm-lyrics-script`).
 
+## YouTube videos
+
+`python scripts/fetch-youtube.py` lists the @SriSathyaSaiBhajans channel (needs `yt-dlp`, or `--from <listing>` for a saved `yt-dlp -J --flat-playlist` dump / `id<TAB>title` TSV), matches video titles to bhajans with a spelling-tolerant key, and writes a `## Video` section to each matched bhajan's markdown plus a `videos: [{id, title}]` field in `data/bhajans.json`. Unmatched titles land in `.youtube-unmatched.tsv`; pin them via `MANUAL` in the script. The detail view shows a **Watch** card (`_videoHTML()` / `_bindVideoPlayer()`) — thumbnail first, `youtube-nocookie.com` embed loaded on tap.
+
 ## Auth gate pattern
 
 Protected write actions call `await this.requireAuth(reason)` at the top. If the user is not signed in, this shows a `modal-require-auth` dialog (in `index.html`) with the `reason` string and two buttons — **Go back** (returns `false`, caller bails) and **Sign in with Google** (triggers the Firebase Google popup, returns `true` on success). The underlying helper is `_openAuthRequiredDialog(reason)` which returns a Promise.
