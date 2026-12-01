@@ -1,11 +1,11 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261130.2'; // bhajan detail opens full screen
+const CACHE = 'melody-miracle-20261201.1'; // Media Centre recordings in the bhajan player
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261130.1'; // app.js (inline YouTube video above the audio; Swami's Voice selected first)
+const V_APP        = '20261201.1'; // app.js (Media Centre recordings: Swami's Voice / Prasanthi / Sai Rhythms sources, source link)
 const V_GH         = '20260922.1'; // github-store.js (merge remote payments on conflict to prevent overwrite)
-const V_CSS        = '20261130.2'; // style.css (bhajan detail full screen, 720px content column)
+const V_CSS        = '20261201.1'; // style.css (Prasanthi source button, Media Centre source link)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)
