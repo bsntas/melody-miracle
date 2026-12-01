@@ -47,6 +47,15 @@ Oh Baba, Creator of the entire Universe! You reside in Parthi (Prashanthi Nilaya
 ## Video
 
 - [▶ 406 - Brahmanda Nayaka Baba Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=0PkxFL_Nlho)
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=3726s) · 1:02:06–1:04:54
+- [▶ 2597 - Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-aGQh9bFbHA&t=0s) · 0:00–2:52
+- [▶ 5 Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyOJEwlPO08&t=0s) · 0:00–2:46
+- [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=900s) · 15:00–17:47
+- [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=0s) · 0:00–2:54
+- [▶ 1593 - Divine Ecstasy Vol - 8 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LFfO7Kdrg8E&t=170s) · 2:50–5:36
+- [▶ 1163 - Sai Bliss | Must Listen Unplugged | Thursday Special Video](https://www.youtube.com/watch?v=woGLu5fff4o&t=325s) · 5:25–8:12
+- [▶ 1024 - Drive with Sri Sathya Sai Vol - 4 | Roadtrip Playlist | Must Listen](https://www.youtube.com/watch?v=F8w_UNtaF1M&t=206s) · 3:26–6:12
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=1510s) · 25:10–27:57
 
 ## Media Centre
 

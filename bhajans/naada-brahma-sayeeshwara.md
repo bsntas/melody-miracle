@@ -65,6 +65,7 @@ Glory to Lord Sai, the Lord of divine Music, the very embodiment of Lord Shiv
 ## Video
 
 - [▶ 2744 - Nada Bramha Sayeeshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B7ZL9LC9_yE)
+- [▶ 2772 - Sai Bhajanamrutam Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0hh-npRRRM0&t=2222s) · 37:02–41:32
 
 ---
 

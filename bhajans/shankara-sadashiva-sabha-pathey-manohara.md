@@ -62,7 +62,13 @@ Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the
 
 ## Video
 
-- [▶ Shankara Sadashiva Sabhapathe Manohara](https://www.youtube.com/shorts/Op2zlPIHxxE)
+- [▶ 1602 - Blissful Shiva Bhajans Vol - 4](https://www.youtube.com/watch?v=lXIPcQAh0ME&t=495s) · 8:15–11:46
+- [▶ 1342 - Shiva Namasmarana Vol - 2 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hztoOadGeXw&t=538s) · 8:58–12:28
+- [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=786s) · 13:06–16:41
+- [▶ 1237 - Meditative Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=siORX9PB0a4&t=1036s) · 17:16–20:52
+- [▶ 1113 - Soothing Shiva Bhajans vol - 2 | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gbqnf-MMnGI&t=680s) · 11:20–14:56
+- [▶ 1076 - Shiva Kirtan | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=lN6V1pHEFss&t=495s) · 8:15–11:45
+- [▶ 866 - Meditative Shiva Bhajans Vol - 3 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0eRy8VpQrFc&t=288s) · 4:48–8:15
 
 ---
 

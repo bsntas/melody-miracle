@@ -56,6 +56,12 @@ I bow down to Lord Shiva who is the Lord of the cosmic dance. He is the doer of 
 ## Video
 
 - [▶ 2195 - Namo Namo Nataraja Namo Hara Jata Jootadhara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hS3g8U3XTdk)
+- [▶ 2752 - Energetic Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZyqO3PLjnbk&t=0s) · 0:00–4:59
+- [▶ 5 Must Listen Shiva Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Y9flrqYbVU&t=249s) · 4:09–9:08
+- [▶ 2561 - Most Popular Shiva Bhajans Vol - 2 | Maha Shivaratri Special Offering](https://www.youtube.com/watch?v=S9xLyTshxhg&t=842s) · 14:02–19:01
+- [▶ 2521 - Vibrant Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csR3n7XuObM&t=842s) · 14:02–18:59
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=2502s) · 41:42–46:40
+- [▶ 5 Must Listen Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rjFmuR5EbZc&t=0s) · 0:00–4:59
 
 ## Media Centre
 

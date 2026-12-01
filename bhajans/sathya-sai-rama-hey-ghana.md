@@ -45,6 +45,17 @@ O Lord Sathya Sai, the most venerable one, shower on us Your immense love and b
 ## Video
 
 - [▶ 540 - Sathya Sai Rama Hey Ghana Shyama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=am_Mw49StR4)
+- [▶ 2748 - Sai Bhajanamrutam Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5rxkEgN3WfQ&t=1047s) · 17:27–20:52
+- [▶ 2702 - Blissful Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jReYtPrSt68&t=2411s) · 40:11–43:46
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=518s) · 8:38–12:03
+- [▶ 2583 - Sai Nama Chintan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yiRrGyBgd0A&t=1640s) · 27:20–30:45
+- [▶ 2520 - Sai Nama Chintan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fMWgvpTGKoI&t=1240s) · 20:40–24:05
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=1239s) · 20:39–24:04
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=706s) · 11:46–15:11
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=1170s) · 19:30–22:53
+- [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=1394s) · 23:14–26:50
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=1601s) · 26:41–30:05
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=890s) · 14:50–18:14
 
 ## Media Centre
 

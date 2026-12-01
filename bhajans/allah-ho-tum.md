@@ -64,6 +64,15 @@ O Sai who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahav
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_113_ALLH_TUM_ESWARAHI_TUM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_079_ALLAH_TUM_ISHWARA_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08955)
 
+## Video
+
+- [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=646s) · 10:46–15:22
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=1170s) · 19:30–24:03
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=663s) · 11:03–15:37
+- [▶ 1596 - 5 Vibrant Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ja9SxX9Yxdg&t=281s) · 4:41–9:18
+- [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=660s) · 11:00–15:32
+- [▶ 1046 - Hymns of Sai | Christmas Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4DCKroT8osI&t=355s) · 5:55–9:32
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

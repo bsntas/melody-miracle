@@ -53,6 +53,17 @@ Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and
 ## Video
 
 - [▶ 806 - Raghupathe Raghava Raja Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mOAUFmV26N4)
+- [▶ 2781 - Rama Nama Smarana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kbB2D49Q-nA&t=767s) · 12:47–17:29
+- [▶ 2753 - Sri Rama Namam Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NuDDF4Ax8jk&t=960s) · 16:00–20:41
+- [▶ 2645 - Jai Sri Ram Vol - 9 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BdWNXtMY01A&t=176s) · 2:56–7:38
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=3106s) · 51:46–56:28
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=3422s) · 57:02–1:01:43
+- [▶ 2365 - Pining Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-mQf430akg&t=255s) · 4:15–8:54
+- [▶ 2319 - Jai Sri Ram Vol - 5 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8lQnqRelZUE&t=720s) · 12:00–16:35
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=2566s) · 42:46–47:25
+- [▶ 5 Vibrant Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=soRcadXAlJE&t=0s) · 0:00–4:42
+- [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=460s) · 7:40–12:17
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=974s) · 16:14–20:50
 
 ## Media Centre
 

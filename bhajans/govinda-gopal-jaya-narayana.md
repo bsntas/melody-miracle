@@ -44,6 +44,16 @@ Victory to You, Oh Narayana, Gopal and Govinda, You are the slayer of demon Ma
 ## Video
 
 - [▶ 207 - Govinda Gopal Jaya Narayana Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=Z4xhHqUynWQ)
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=3495s) · 58:15–1:00:17
+- [▶ 2340 - Narayana Nama Japam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tN9w8HrlLG4&t=594s) · 9:54–11:57
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=300s) · 5:00–7:00
+- [▶ 1612 - Sai Kirtan Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GYfMg8TH6K4&t=1272s) · 21:12–23:14
+- [▶ 1414- Melodious Sai Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=-7-2U6OuR5I&t=765s) · 12:45–14:48
+- [▶ 1407 - 5 Must Listen Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S8Qt2i7lSFo&t=585s) · 9:45–11:41
+- [▶ 1320 - Hymns of Sai | Vol - 7 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=LQlgI3Q0GXU&t=765s) · 12:45–14:48
+- [▶ 1074 - Rare Old Melodies Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=w-xcNtJ76Sg&t=766s) · 12:46–14:43
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=515s) · 8:35–10:30
+- [▶ 893 - Narayana Namavalis Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lWiafea0Zwc&t=580s) · 9:40–11:35
 
 ## Media Centre
 

@@ -43,6 +43,10 @@ Victory to Lord Hanuman, the one of valor, courage, strength, son of Pavan (the
 ## Video
 
 - [▶ 1698 - Veera Dheera Shoora Hanuman Ki Jai | Powerful Hanuman Bhajan](https://www.youtube.com/watch?v=Th5xDc5dahg)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=4219s) · 1:10:19–1:14:29
+- [▶ 2608 - Most Popular Hanuman Bhajans | Hanuman Jayanthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1y1MXoG6f3k&t=0s) · 0:00–3:56
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=3167s) · 52:47–56:55
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=2219s) · 36:59–41:10
 
 ## Media Centre
 

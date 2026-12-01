@@ -44,6 +44,17 @@ Glory to Lord Vittala who is all compassionate and merciful. Salutations to Lo
 ## Video
 
 - [▶ 749 - Sri Ranga Hare Vitthala Sai Ranga Hare Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bCTovnksqi0)
+- [▶ 2750 - Vitthala Nama Kirtan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QtJZh5TKo3g&t=196s) · 3:16–6:46
+- [▶ 2721 - Panduranga Bhajans Vol - 9 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZpKdESYyxzc&t=1073s) · 17:53–21:26
+- [▶ 2684 - Panduranga Bhajans Vol - 8 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nbwj-BCPFUM&t=645s) · 10:45–14:13
+- [▶ 2582 - Vitthala Nama Kirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sgofPcB6AYU&t=525s) · 8:45–12:14
+- [▶ 2533 - Panduranga Bhajans Vol - 7 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HUpBBsWAoBY&t=534s) · 8:54–12:23
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=3479s) · 57:59–1:01:28
+- [▶ 2435 - Vitthala Nama Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bNfu2-vMpIg&t=316s) · 5:16–8:45
+- [▶ 2375 - Vitthala Nama Kirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R1xrTVyOd2E&t=513s) · 8:33–12:00
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=666s) · 11:06–14:35
+- [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=1180s) · 19:40–23:10
+- [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=797s) · 13:17–16:48
 
 ## Media Centre
 

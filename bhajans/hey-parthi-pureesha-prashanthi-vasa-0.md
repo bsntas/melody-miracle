@@ -53,6 +53,10 @@ The Lord of Parthi, Sai, the resident of Prashanthi Nilayam, is the indweller o
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785142812.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-sung-by-srishanth-shetty)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_223_HEY_PARTIPURISHA_PRASHANTIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-parthi-pureesha-prashanthi-vasa-sai-murari-5f6d81e29e4c999cabb08e1b)
 
+## Video
+
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=973s) · 16:13–20:44
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

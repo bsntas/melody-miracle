@@ -45,6 +45,12 @@ You are the son of Nanda and are Lord Vishnu, who is the refuge for all beings, 
 ## Video
 
 - [▶ 246 - Nandakishora Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=sEpgaJx8xSQ)
+- [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=1414s) · 23:34–26:09
+- [▶ 1291 - 5 Must Listen Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=unHBvQbiFtA&t=554s) · 9:14–11:52
+- [▶ 1225 - Garland of Nine Vol - 8 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZReTuG0wNoE&t=667s) · 11:07–13:44
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=1143s) · 19:03–21:40
+- [▶ 998 - Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K46CLSdf_vA&t=28s) · 0:28–3:03
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=578s) · 9:38–12:16
 
 ## Media Centre
 

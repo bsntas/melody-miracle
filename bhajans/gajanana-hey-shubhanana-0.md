@@ -47,6 +47,17 @@ Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely
 ## Video
 
 - [▶ 711 - Gajanana Hey Shubhanana Parama Niranjana Gajavadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQuwGdw83tQ)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=1107s) · 18:27–22:45
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=4171s) · 1:09:31–1:13:48
+- [▶ 2439 - Ganapathi Prarthana Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3dchdeJTTs&t=458s) · 7:38–11:56
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=1355s) · 22:35–26:47
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=1090s) · 18:10–22:28
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=725s) · 12:05–16:25
+- [▶ 1610- Melodious Sai Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=2YxJ7zQJNYY&t=0s) · 0:00–4:08
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=0s) · 0:00–4:10
+- [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=0s) · 0:00–4:09
+- [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=0s) · 0:00–4:10
+- [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=0s) · 0:00–4:08
 
 ## Media Centre
 

@@ -45,6 +45,11 @@ My Lord Sai will be very happy, if you love and serve those afflicted with miser
 ## Video
 
 - [▶ 436 - Deena Dukhiyon Se Prem Karo Unplugged | Sri Sathya Sai Bhajans | Aradhana Day Offering](https://www.youtube.com/watch?v=MmsDZY08tpM)
+- [▶ 2662 - Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HlVhnYNa7Wo&t=1234s) · 20:34–24:06
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=2311s) · 38:31–42:03
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=0s) · 0:00–3:27
+- [▶ 1079 - Adorable Sai Bhajans Vol - 4 | Bhajans with Soulful Preludes | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mHwBsd5kVDc&t=298s) · 4:58–8:30
+- [▶ 965 - Pining Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K9cUoEyWRc0&t=0s) · 0:00–3:27
 
 ## Media Centre
 

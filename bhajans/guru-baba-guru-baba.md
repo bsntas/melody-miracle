@@ -56,6 +56,17 @@ Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, 
 ## Video
 
 - [▶ 45 - Guru Baba Guru Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RruKFttNg0U)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=1482s) · 24:42–27:02
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=3934s) · 1:05:34–1:07:55
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=4915s) · 1:21:55–1:24:25
+- [▶ 2552 - Guru Krupa Vol - 15 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0E3xvE2u8u8&t=2111s) · 35:11–37:30
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=417s) · 6:57–9:15
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=2067s) · 34:27–36:46
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=4346s) · 1:12:26–1:14:59
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=2734s) · 45:34–47:54
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=187s) · 3:07–5:27
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1991s) · 33:11–35:32
+- [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=1508s) · 25:08–27:27
 
 ## Media Centre
 

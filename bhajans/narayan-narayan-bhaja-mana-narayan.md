@@ -53,6 +53,10 @@ O mind, sing the glory of Lord Narayana, the abode of all being. He is the dark
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229507114.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487606666.mp3) · [Source](https://www.sssmediacentre.org/listen/narayan-narayan-bhaja-mana-narayan-sung-by-siddhartha-raju)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1624s) · 27:04–28:13
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

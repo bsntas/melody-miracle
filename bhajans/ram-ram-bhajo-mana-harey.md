@@ -53,6 +53,9 @@ O mind, worship Lord Rama of the Raghu Dynasty. The Lord of Sita, Lord Rama, d
 ## Video
 
 - [▶ 286 - Ram Ram Bhajoman Hare Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=votjQoQqhiQ)
+- [▶ 2645 - Jai Sri Ram Vol - 9 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BdWNXtMY01A&t=1136s) · 18:56–22:33
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=2410s) · 40:10–43:48
+- [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=895s) · 14:55–18:33
 
 ---
 

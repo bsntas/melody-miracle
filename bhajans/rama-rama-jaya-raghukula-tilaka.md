@@ -46,6 +46,17 @@ Worship the lotus-eyed Lord Rama, who is the auspicious symbol of the Raghu dyna
 ## Video
 
 - [▶ 708 - Rama Rama Jaya Raghukula Tilaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXigV6C_-gs)
+- [▶ 2781 - Rama Nama Smarana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kbB2D49Q-nA&t=269s) · 4:29–8:11
+- [▶ 2732 - Pining Rama Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sISK6seyBKU&t=1168s) · 19:28–23:11
+- [▶ 2666 - Rama Nama Smarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=msCT17nVGyo&t=465s) · 7:45–11:28
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=2181s) · 36:21–40:03
+- [▶ 2557 - Sri Rama Namam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3yh7l5SVjo&t=934s) · 15:34–19:16
+- [▶ 2498 - Soothing Rama Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RxTXfAlq4Uc&t=905s) · 15:05–18:44
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=3949s) · 1:05:49–1:09:31
+- [▶ 2452 - Rama Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XCxDTCNcbLE&t=317s) · 5:17–9:01
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=3869s) · 1:04:29–1:08:08
+- [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=257s) · 4:17–7:58
+- [▶ 5 Vibrant Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=soRcadXAlJE&t=690s) · 11:30–15:12
 
 ## Media Centre
 

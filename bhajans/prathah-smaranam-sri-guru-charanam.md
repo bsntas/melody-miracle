@@ -45,6 +45,17 @@ Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Me
 ## Video
 
 - [▶ 309 - Pratah Smaranam Sri Guru Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=lkOIJYm3SgA)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=251s) · 4:11–7:50
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=366s) · 6:06–9:46
+- [▶ 2671 - Divine Guru Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S7g2GaSCjeQ&t=0s) · 0:00–3:39
+- [▶ 2622 - Prasanthi Mandir Bhajans Vol - 22 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AlanlxlYf0&t=243s) · 4:03–7:42
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=0s) · 0:00–3:40
+- [▶ 2517 - Divine Echoes | Bhajans for Inner Peace | New Year Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G_nmzISw4_8&t=261s) · 4:21–8:00
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=0s) · 0:00–3:39
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=2696s) · 44:56–48:35
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=669s) · 11:09–14:49
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=323s) · 5:23–9:01
+- [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=0s) · 0:00–3:40
 
 ## Media Centre
 

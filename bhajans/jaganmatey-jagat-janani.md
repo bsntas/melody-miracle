@@ -45,6 +45,14 @@ Victory to the Divine Mother who nourishes the entire Universe. You are verily
 ## Video
 
 - [▶ 178 - Jaganmathe Jagat Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=7wRJxtVqLFI)
+- [▶ 2574 - Sai Mata Jagajjanani Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQ_bH57qAHo&t=547s) · 9:07–12:23
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=1864s) · 31:04–34:20
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=2750s) · 45:50–49:06
+- [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=398s) · 6:38–9:53
+- [▶ 1719 - Melodies On Divine Mother Vol - 5 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HbSh6hP1is&t=302s) · 5:02–8:18
+- [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=713s) · 11:53–15:00
+- [▶ 1270 - Sai Namasmarana Vol - 8 | Sri Sathya Sai Bhajans #Must listen](https://www.youtube.com/watch?v=y0nrhHvxxdo&t=212s) · 3:32–6:43
+- [▶ 919 - Sri Varamahalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pQARbd3VHK4&t=26s) · 0:26–3:32
 
 ---
 

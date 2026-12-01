@@ -45,6 +45,11 @@ Sing the glory of Lord Shiva, the imperceptible and flawless one who destroys ou
 ## Video
 
 - [▶ 1174 - Alakh Niranjana Bhava Bhaya Bhanjana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wGvoNASJDsU)
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=1494s) · 24:54–27:41
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=2065s) · 34:25–37:17
+- [▶ 9 Must Listen Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z2m9ufrnJQM&t=1914s) · 31:54–34:52
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=1897s) · 31:37–34:23
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=1857s) · 30:57–39:42
 
 ---
 

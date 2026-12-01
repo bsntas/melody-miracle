@@ -45,6 +45,12 @@ O Lord Sai of Shirdi and Puttaparthi, please let the perennial stream of Love f
 ## Video
 
 - [▶ 2448 - Shirdi Sai Parthi Sai Hum Ko Deejo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7DS78ZUNFa8)
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=2103s) · 35:03–40:51
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=1479s) · 24:39–30:28
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=9225s) · 2:33:45–2:39:34
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=1680s) · 28:00–33:48
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=3362s) · 56:02–1:01:51
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=2650s) · 44:10–49:46
 
 ## Media Centre
 

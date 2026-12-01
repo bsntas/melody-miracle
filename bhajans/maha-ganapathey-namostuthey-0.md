@@ -51,6 +51,7 @@ Pranaams to the elephant-faced Lord of the Ganaas, who receives the first prayer
 ## Video
 
 - [▶ 1549 - Mahaganapathe Namostute Matangavadana Namostute | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3hp2k7QHcM)
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=0s) · 0:00–4:20
 
 ## Media Centre
 

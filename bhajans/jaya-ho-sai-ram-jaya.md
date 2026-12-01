@@ -47,6 +47,17 @@ Glory to Sai Ram who is an ocean of compassion and Lord of Parthi. He had incarn
 ## Video
 
 - [▶ 811 - Jaya Ho Sairam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZ_1W-acax4)
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=2052s) · 34:12–39:36
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mEU72naD_2c&t=1055s) · 17:35–22:59
+- [▶ 9 Must Listen Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wJIRKjH-TvE&t=2002s) · 33:22–39:02
+- [▶ 2538 - Sai Naam Sumiran Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CKeGyX8013Q&t=1243s) · 20:43–26:08
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=4371s) · 1:12:51–1:18:15
+- [▶ 9 Must Listen Sai Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=x6FBctNrdUA&t=2230s) · 37:10–42:51
+- [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=272s) · 4:32–9:47
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=1088s) · 18:08–22:25
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=274s) · 4:34–10:05
+- [▶ 1266 - Divine Melodies Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l4fEbY1p4Fk&t=417s) · 6:57–12:12
+- [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=622s) · 10:22–15:35
 
 ## Media Centre
 

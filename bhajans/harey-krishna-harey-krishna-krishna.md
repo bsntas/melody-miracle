@@ -54,6 +54,15 @@ Chant the names of Lord Krishna and Lord Rama.
 ## Video
 
 - [▶ 36 - Hare Krishna Hare Krishna Krishna Krishna Hare Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8XRtbSWTJKY)
+- [▶ 2669 - Krishna Namamrutham Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pjbXTJbN1qM&t=234s) · 3:54–7:47
+- [▶ 2592 - Sai Krishna Namamrutham Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I-1ixoniUVw&t=1448s) · 24:08–28:13
+- [▶ 2494 - Melodious Krishna Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6vBBO_vMfLI&t=875s) · 14:35–18:28
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=3050s) · 50:50–54:43
+- [▶ 2403 - Soulful Krishna Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obHbn0rmV88&t=1283s) · 21:23–25:34
+- [▶ 1626 - Krishna Namasankirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5fXO6HUNpz0&t=763s) · 12:43–16:35
+- [▶ 1608 - Sree Krishna Keerthanam Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=Nw52VanHNyA&t=414s) · 6:54–10:46
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=668s) · 11:08–15:00
+- [▶ 1077 - Blissful Krishna Bhajans | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=FFHNPdMC0gw&t=413s) · 6:53–10:46
 
 ---
 

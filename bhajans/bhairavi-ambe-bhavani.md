@@ -47,6 +47,16 @@ Glory be to Lord Sai of Puttaparthi, the Mother Goddess, who is the source, supp
 ## Video
 
 - [▶ 345 - Bhairavi Ambe Bhavani | Radio Sai Bhajans](https://www.youtube.com/watch?v=ThePiow32YE)
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=710s) · 11:50–14:53
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=1159s) · 19:19–22:27
+- [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=514s) · 8:34–11:42
+- [▶ 5 Popular Durga Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kNRfN6DSjOU&t=864s) · 14:24–17:31
+- [▶ 1624 - Soothing Melodies Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3dXmff0EFPc&t=707s) · 11:47–14:50
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=499s) · 8:19–11:29
+- [▶ 1346 - Heart Touching Sai Bhajans Vol - 17 | Popular Sai Bhajans Collection](https://www.youtube.com/watch?v=t9xGCrhqT3A&t=707s) · 11:47–14:50
+- [▶ 1284- Rare Old Melodies Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jxr_oE40BzQ&t=536s) · 8:56–11:58
+- [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=429s) · 7:09–10:10
+- [▶ 1087 - Classic Bhajans Vol - 17 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=T_VNrwP_5JU&t=749s) · 12:29–15:32
 
 ## Media Centre
 

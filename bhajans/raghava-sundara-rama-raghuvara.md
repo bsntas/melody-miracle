@@ -47,6 +47,16 @@ The beautiful Lord Rama is Supreme among the Raghu dynasty. He is worshipped by 
 ## Video
 
 - [▶ 1857 - Raghava Sundara Rama Raghuvara | Powerful Rama Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5_wK53w5bA4)
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=786s) · 13:06–17:23
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=1181s) · 19:41–23:57
+- [▶ 2676 - Pining Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5Pfe7F4swkU&t=524s) · 8:44–13:01
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=1779s) · 29:39–33:56
+- [▶ 2594 - Sai Dhyanam Vol - 3 | Ugadi Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FkDzHOz7rUU&t=1533s) · 25:33–29:49
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=1583s) · 26:23–30:38
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=5086s) · 1:24:46–1:29:02
+- [▶ 2441 - Soothing Rama Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CA066ykOjrw&t=947s) · 15:47–20:02
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=0s) · 0:00–4:17
+- [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=597s) · 9:57–14:13
 
 ## Media Centre
 

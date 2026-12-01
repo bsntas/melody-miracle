@@ -45,6 +45,14 @@ O Lord Sai, You are the very life of Your devotees, all forms blended in one, t
 ## Video
 
 - [▶ 314 - Tum Ho Ram Tum Ho Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=gELaTOlqP9k)
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=1041s) · 17:21–20:48
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=1707s) · 28:27–31:54
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=3669s) · 1:01:09–1:04:36
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=2343s) · 39:03–42:30
+- [▶ 2391 - Sai Nama Kirtan Vol - 14 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YvIYfZwq6vg&t=1398s) · 23:18–26:43
+- [▶ 1343- Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-OM3RJkOMvw&t=215s) · 3:35–6:53
+- [▶ 1220 - Divinity Vol - 12 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=Ds5djcjqarU&t=223s) · 3:43–7:01
+- [▶ 857 - Classic Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MjP6Sg8KrHc&t=502s) · 8:22–11:40
 
 ## Media Centre
 

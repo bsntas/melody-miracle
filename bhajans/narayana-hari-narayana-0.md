@@ -53,7 +53,7 @@ Glory to Lord Narayana, the abode of all beings. O Lord, You are Lord Hari, and
 
 ## Video
 
-- [▶ Narayana Hari Narayana #srisathyasaibhajans](https://www.youtube.com/shorts/-dLHzor1dms)
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=1250s) · 20:50–23:25
 
 ---
 

@@ -47,6 +47,11 @@ Chant daily the Mantra of Lord Ganapathi (Ganesha), the one who wears a white 
 ## Video
 
 - [▶ 201 - Shuklambaradharam Ganapathi Mantram | Radio Sai Bhajans](https://www.youtube.com/watch?v=MYsb4vVyLeg)
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=2066s) · 34:26–37:48
+- [▶ 1184 - Sri Sathya Sai Avatar Bhajans Vol - 10 | Thursday Special Offering | Divine Healing](https://www.youtube.com/watch?v=usWbuYS4YVI&t=0s) · 0:00–3:17
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=75s) · 1:15–4:26
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=2499s) · 41:39–44:53
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=0s) · 0:00–3:15
 
 ## Media Centre
 

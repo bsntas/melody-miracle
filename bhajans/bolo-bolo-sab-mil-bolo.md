@@ -79,6 +79,11 @@ Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the be
 ## Video
 
 - [▶ 2562 - Bolo Bolo Sab Mil Bolo Om Namah Shivaya | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=w6wURvpU7Xw)
+- [▶ 2731 - Most Popular Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaEV0UcIefM&t=947s) · 15:47–20:30
+- [▶ 2703 - Most Popular Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JYG1eghUUu8&t=859s) · 14:19–19:02
+- [▶ 2668 - Energetic Shankara Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyQ6Kdg7Fag&t=0s) · 0:00–4:43
+- [▶ 2619 - Energetic Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RXu29ukwkJQ&t=1049s) · 17:29–22:12
+- [▶ 5 Must Listen Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jfXzJMl5VGI&t=864s) · 14:24–19:07
 
 ---
 

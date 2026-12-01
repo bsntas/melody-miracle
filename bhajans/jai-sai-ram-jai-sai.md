@@ -60,6 +60,14 @@ Victory to Lord Sai who protects the destitute and who is the real friend in tim
 ## Video
 
 - [▶ 19 - Jai Sai Ram Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T8WTamyoBRU)
+- [▶ 2566 - Sai Nama Sankirtana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fg-gtV1vV58&t=1864s) · 31:04–33:51
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3809s) · 1:03:29–1:06:16
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=2628s) · 43:48–46:33
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=2470s) · 41:10–43:57
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=1435s) · 23:55–26:41
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=1335s) · 22:15–25:01
+- [▶ 1021 - Avatara Vaibhavam Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JewUS5nyD8E&t=817s) · 13:37–16:23
+- [▶ 980 - Avatara Vaibhavam | Sri Sathya Sai Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=BAstJtpaM3k&t=1470s) · 24:30–27:23
 
 ---
 

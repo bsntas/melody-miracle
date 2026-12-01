@@ -42,6 +42,11 @@ We bow to Rama, Lord of the Raghu Dynasty, Who is still and shining as the moon.
 - **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02M_04_RAMA_KRISHNA_RAGHUPATE_SRI_RAMACHANDRA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-sri-rama-chandra)
 - Filled in from here: Tempo
 
+## Video
+
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1542s) · 25:42–28:58
+- [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=946s) · 15:46–19:02
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

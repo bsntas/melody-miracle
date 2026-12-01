@@ -48,6 +48,17 @@ Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily 
 ## Video
 
 - [▶ 618 - Sarva Mangala Sai Janani | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hGAK4JQSKJE)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=736s) · 12:16–16:34
+- [▶ 2581 - Popular Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CGxQzFEFevY&t=0s) · 0:00–4:18
+- [▶ 2543 - Sai Maa Krupa Vol - 2 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=irV3cROOTXQ&t=626s) · 10:26–14:43
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=1700s) · 28:20–32:36
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=948s) · 15:48–20:09
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=1040s) · 17:20–21:41
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=0s) · 0:00–4:18
+- [▶ 1719 - Melodies On Divine Mother Vol - 5 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HbSh6hP1is&t=726s) · 12:06–16:27
+- [▶ 1630 - Meditative Devi bhajans vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vi7XqC9al8I&t=747s) · 12:27–16:36
+- [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=520s) · 8:40–12:48
+- [▶ 1406 - Blissful Devi Bhajans Vol -3 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=awazXom5Zpo&t=747s) · 12:27–16:37
 
 ## Media Centre
 

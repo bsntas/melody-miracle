@@ -47,6 +47,15 @@ Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousnes
 ## Video
 
 - [▶ 243 - Siddhi Vinayaka Mangala Data | Radio Sai Bhajans](https://www.youtube.com/watch?v=r54w93lTPNo)
+- [▶ 2768 - Sri Vinayaka Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uJlrmuk--c&t=537s) · 8:57–13:11
+- [▶ 2733 - Sri Vinayaka Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGLFPcv2YG4&t=0s) · 0:00–4:15
+- [▶ 2635 - Melodious Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wRyLdCX7iEc&t=0s) · 0:00–4:14
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=1048s) · 17:28–21:41
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=2209s) · 36:49–41:03
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=701s) · 11:41–15:56
+- [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=0s) · 0:00–4:15
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=26s) · 0:26–4:29
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=28s) · 0:28–4:30
 
 ## Media Centre
 

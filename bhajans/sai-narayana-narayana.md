@@ -53,6 +53,16 @@ Chant the name of the merciful and omniscient Lord Sai Narayana, who rejoices wh
 ## Video
 
 - [▶ 215 - Sai Narayana Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1NW5V6gCqE0)
+- [▶ 2685 - Sai Bhajanamrutam Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HSGcIu5-ZSU&t=1848s) · 30:48–33:06
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=1511s) · 25:11–27:28
+- [▶ 2502 - Narayana Nama Japam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6IwDllkFTY&t=652s) · 10:52–13:03
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=402s) · 6:42–9:00
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=810s) · 13:30–15:48
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=642s) · 10:42–12:56
+- [▶ 1606 - Sai Bhakti Geet  Vol - 3 | Devotional Hymns and Bhajans | Must Listen](https://www.youtube.com/watch?v=8nq-DrqyJAI&t=1525s) · 25:25–27:35
+- [▶ 1291 - 5 Must Listen Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=unHBvQbiFtA&t=426s) · 7:06–9:14
+- [▶ 998 - Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K46CLSdf_vA&t=611s) · 10:11–12:19
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=450s) · 7:30–9:38
 
 ## Media Centre
 

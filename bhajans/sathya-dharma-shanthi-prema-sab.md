@@ -47,6 +47,17 @@ O Lord Sai, our Divine Preceptor, You are the personification of Truth, Righteo
 ## Video
 
 - [▶ 133 - Sathya Dharma Shanti Prema Sab Ko Deejo | Radio Sai Bhajans](https://www.youtube.com/watch?v=AC60jUQw3So)
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=4743s) · 1:19:03–1:21:55
+- [▶ 2713 - Bhakti Ki Shakti Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h9UFRd6UCCQ&t=1972s) · 32:52–35:45
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=1719s) · 28:39–31:34
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=1296s) · 21:36–24:29
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1736s) · 28:56–31:47
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=2600s) · 43:20–46:12
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=4011s) · 1:06:51–1:09:42
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=1846s) · 30:46–33:40
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=1224s) · 20:24–23:04
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=1652s) · 27:32–30:20
+- [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=984s) · 16:24–19:18
 
 ## Media Centre
 

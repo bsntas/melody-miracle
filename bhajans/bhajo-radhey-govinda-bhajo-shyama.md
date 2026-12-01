@@ -45,6 +45,12 @@ Worship by chanting the many names of the Lord Krishna - Govinda, Gopala, Murah
 ## Video
 
 - [▶ 94 - Bhajo Radhe Govinda Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=33tERjjj6ZU)
+- [▶ 2704 - Govinda Namam Vol - 7 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3JrKgqO2ahc&t=958s) · 15:58–18:37
+- [▶ 2673 - Govinda Namam Vol - 6 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UUqXSQLzmIU&t=1000s) · 16:40–19:19
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=1913s) · 31:53–34:31
+- [▶ 1638 - Divya Namasankirtan | Vol - 8 Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=NMtCU4hK-sc&t=264s) · 4:24–6:57
+- [▶ 1168 - Blissful Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ImLJaFC_viw&t=394s) · 6:34–9:07
+- [▶ 1073 - Sublime Sai Bhajans Vol - 11  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z7S09TPlrsw&t=1034s) · 17:14–19:53
 
 ## Media Centre
 

@@ -48,6 +48,13 @@ Always sing the glory of our Lord; Let them resound with love and devotion; Com
 ## Video
 
 - [▶ 607 - Sada Nirantara Hari Gun Gao | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlMwAwFZDts)
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=647s) · 10:47–14:43
+- [▶ 1284- Rare Old Melodies Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jxr_oE40BzQ&t=301s) · 5:01–8:56
+- [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=610s) · 10:10–14:06
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=173s) · 2:53–6:46
+- [▶ 994 - Prema Jyothi | Lamp of Love | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HeqMAFBIDeQ&t=401s) · 6:41–10:34
+- [▶ 876 - Divya Jyothi | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=adyhlD4Kh3I&t=700s) · 11:40–15:32
+- [▶ 860 - Divinity Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=856KAPwKAoo&t=28s) · 0:28–4:18
 
 ---
 

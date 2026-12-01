@@ -66,6 +66,14 @@ Protect me O Lord Ganesha, the one with a big belly and the son of Universal 
 - **Album** (Vandanam Daasyam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_VANDANAM_DAASYAM_01_OM_SLOKA_JAYA_LAMBODARA_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodhara-pahimam-5f6d81e29e4c999cabb08f93)
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%2073_08_JAYA%20LAMBODARA%20PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-lambodara-pahimam)
 
+## Video
+
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=641s) · 10:41–14:40
+- [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=640s) · 10:40–14:38
+- [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=641s) · 10:41–14:39
+- [▶ 927 - Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NcN8ZOlPMH4&t=665s) · 11:05–15:02
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1197s) · 19:57–23:52
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -58,6 +58,17 @@ Glory to Lord Sathya Sai who fosters all faiths and religions. He is verily the 
 ## Video
 
 - [▶ 13 - Sarva Dharma Priya Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hxfifAKoBHo)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=1204s) · 20:04–23:26
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bz2uVrN6prk&t=1016s) · 16:56–20:20
+- [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=1905s) · 31:45–35:06
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=2732s) · 45:32–48:42
+- [▶ 9 Must Listen Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z2m9ufrnJQM&t=1540s) · 25:40–28:51
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=1861s) · 31:01–34:10
+- [▶ 1596 - 5 Vibrant Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ja9SxX9Yxdg&t=1089s) · 18:09–21:21
+- [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=668s) · 11:08–14:18
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=900s) · 15:00–18:10
+- [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=1844s) · 30:44–33:53
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=729s) · 12:09–15:18
 
 ## Media Centre
 

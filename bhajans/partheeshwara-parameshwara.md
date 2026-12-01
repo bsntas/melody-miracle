@@ -46,6 +46,17 @@ Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sin
 ## Video
 
 - [▶ 66 - Parthishwara Parameshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8t9EMjOmn_E)
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=1860s) · 31:00–34:12
+- [▶ 2566 - Sai Nama Sankirtana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fg-gtV1vV58&t=836s) · 13:56–17:07
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=2157s) · 35:57–39:10
+- [▶ 2486 - Vibrant Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Uyuy_8uxs_E&t=941s) · 15:41–18:52
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=416s) · 6:56–10:08
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=1797s) · 29:57–33:09
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=1303s) · 21:43–24:54
+- [▶ 1636 - Shiva Vandana Vol - 9 | Start the day with Shiva | Sri Sathya Sai Bhajans #popular](https://www.youtube.com/watch?v=1QFXcPNzOHw&t=1060s) · 17:40–20:53
+- [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=796s) · 13:16–16:24
+- [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=368s) · 6:08–9:19
+- [▶ 1066 - Bhajan Bliss Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gT_UvvMsFUM&t=580s) · 9:40–12:52
 
 ## Media Centre
 

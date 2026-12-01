@@ -50,6 +50,12 @@ Chant the many names of the supremely merciful, sweet and beautiful Lord Krishna
 ## Video
 
 - [▶ 522 - Deena Dayala Hari Parama Dayala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SULHouMY77A)
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=2268s) · 37:48–41:13
+- [▶ 1292 - Rejuvenating Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qdngju0qq4Y&t=554s) · 9:14–12:31
+- [▶ 1040 - Divya Namasankirtan Vol - 2 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DkP8Vxxs32s&t=745s) · 12:25–15:40
+- [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=986s) · 16:26–19:42
+- [▶ 878 - Classic Bhajans Vol -13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c-xxST1RwDk&t=240s) · 4:00–7:15
+- [▶ 860 - Divinity Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=856KAPwKAoo&t=570s) · 9:30–12:46
 
 ## Media Centre
 

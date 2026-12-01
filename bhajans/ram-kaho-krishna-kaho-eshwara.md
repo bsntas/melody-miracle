@@ -55,6 +55,17 @@ Chant the name of all the Gods - Rama, Krishna, Eshwara (Shiva) or Allah. Chan
 ## Video
 
 - [▶ 267 - Ram Kaho Krishna Kaho Eshwar Allah Sai Kaho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dWz0CaD0Rjs)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=859s) · 14:19–18:41
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=814s) · 13:34–17:56
+- [▶ 2622 - Prasanthi Mandir Bhajans Vol - 22 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AlanlxlYf0&t=725s) · 12:05–16:28
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=1413s) · 23:33–27:49
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=811s) · 13:31–17:53
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=2794s) · 46:34–50:57
+- [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=1287s) · 21:27–25:48
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=1369s) · 22:49–27:10
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=1240s) · 20:40–25:00
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=1735s) · 28:55–33:18
+- [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=882s) · 14:42–19:04
 
 ## Media Centre
 

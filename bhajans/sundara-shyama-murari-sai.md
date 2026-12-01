@@ -45,6 +45,16 @@ Sing the praises of beautiful Lord Sai, who is none other than Lord Krishna als
 ## Video
 
 - [▶ 546 - Sundara Shyama Murari Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=beD0wBdWW18)
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=2254s) · 37:34–41:09
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=1543s) · 25:43–29:17
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=941s) · 15:41–19:13
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=1523s) · 25:23–28:51
+- [▶ 1317 - Soothing Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYpiKgKINPo&t=234s) · 3:54–7:24
+- [▶ 1185 - Soothing Krishna Bhajans Vol -  2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LMMrySwIyb8&t=1135s) · 18:55–22:31
+- [▶ 1140 - Soothing Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b01vobgn4h8&t=234s) · 3:54–7:24
+- [▶ 1047 - Melodious Sai Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7uStNlL7src&t=821s) · 13:41–17:09
+- [▶ 984 - Melodious Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mazP3IMU-Ks&t=1040s) · 17:20–20:59
+- [▶ 934 - Pining Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3IwzXozIICs&t=1194s) · 19:54–23:33
 
 ## Media Centre
 

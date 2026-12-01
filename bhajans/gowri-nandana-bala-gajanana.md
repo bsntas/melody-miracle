@@ -47,6 +47,17 @@ Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who h
 ## Video
 
 - [▶ 361 - Gowri Nandana Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=LSJF19iELkw)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=1675s) · 27:55–31:21
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=475s) · 7:55–11:21
+- [▶ 2565 - Ganapathi Prarthana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YrMiuDki7-0&t=724s) · 12:04–15:31
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=4587s) · 1:16:27–1:19:57
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=519s) · 8:39–12:05
+- [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=0s) · 0:00–3:21
+- [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=1242s) · 20:42–24:05
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=442s) · 7:22–10:41
+- [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=440s) · 7:20–10:40
+- [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=440s) · 7:20–10:41
+- [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=0s) · 0:00–3:21
 
 ---
 

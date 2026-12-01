@@ -61,6 +61,13 @@ Chant the name of Lord Krishna, Govinda (foster of cow herd) who gives liberatio
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_436_GOVINDA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-govinda-5f6d81e29e4c999cabb08c9e)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704552379756.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-govinda)
 
+## Video
+
+- [▶ 5 Popular Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zvSh7dK1fag&t=614s) · 10:14–14:36
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=2416s) · 40:16–44:40
+- [▶ 1687 - Divya Namasankirtan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ycOx1nxj10&t=700s) · 11:40–16:03
+- [▶ 1605 - Soothing Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6WqQ6JmSJFU&t=805s) · 13:25–17:45
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

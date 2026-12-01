@@ -46,6 +46,14 @@ Oh Mother Sayeeshwari, the protector of the three worlds, one who is always blis
 ## Video
 
 - [▶ 32 - Triloka Palini Jagadeeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5A5lDzZ91ls)
+- [▶ 2546 - Popular Devi Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SJTLyebZn1s&t=988s) · 16:28–19:05
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=2143s) · 35:43–38:19
+- [▶ 2417 - Divine Devi Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Nrxmz-x05nk&t=1461s) · 24:21–27:11
+- [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=1417s) · 23:37–26:29
+- [▶ 1661 - Sai Maa Vandana Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=_LHREi9ha5k&t=263s) · 4:23–6:57
+- [▶ 1381 - Soothing Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CqbubbuVMTw&t=984s) · 16:24–19:10
+- [▶ 1325 - Melodies On Divine Mother | Navaratri Special Must Listen Bhajans](https://www.youtube.com/watch?v=k0-OxWo6f6s&t=2494s) · 41:34–44:17
+- [▶ 1115 - Meditative Devi bhajans vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjjYqWENgMc&t=985s) · 16:25–19:10
 
 ## Media Centre
 

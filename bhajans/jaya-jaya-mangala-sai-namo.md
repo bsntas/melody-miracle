@@ -46,6 +46,13 @@ Prostrations to Lord Sai, the Lord of Parthi, the embodiment of Shiva and Shakth
 ## Video
 
 - [▶ 383 - Jaya Jaya Mangala Sai Namo I Radio Sai Bhajans](https://www.youtube.com/watch?v=siLw-12j9LE)
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=647s) · 10:47–13:18
+- [▶ 2639 - Sai Naam Sumiran Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MgwOQcBIocM&t=585s) · 9:45–12:15
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=4303s) · 1:11:43–1:14:14
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=1999s) · 33:19–36:05
+- [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=1603s) · 26:43–29:14
+- [▶ 1167- Rejuvenating Sai Bhajans Vol 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXuCUqkSWlQ&t=392s) · 6:32–8:58
+- [▶ 1064 - Moving Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GyUDix41hfs&t=976s) · 16:16–18:49
 
 ## Media Centre
 

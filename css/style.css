@@ -1199,6 +1199,11 @@ body.has-mini-player { --mini-offset: 68px; }
 }
 .bd-video-poster:hover .bd-video-play { transform: translate(-50%, -50%) scale(1.06); }
 .bd-video-poster:focus-visible { outline: 3px solid var(--saffron); outline-offset: -3px; }
+/* A compilation's chapter: where this bhajan starts and ends in the video */
+.bd-video-at {
+  position: absolute; right: .5rem; bottom: .5rem; padding: .15rem .45rem; border-radius: 4px;
+  background: rgba(0, 0, 0, .75); color: #fff; font-size: .75rem; font-weight: 600; font-variant-numeric: tabular-nums;
+}
 
 /* ─── Session View ───────────────────────────────────────────────────────── */
 .session-home {

@@ -42,6 +42,13 @@ Sing the glory of Mother Durga, the eternal joy of Lord Shiva, the giver of life
 ## Video
 
 - [▶ 108 - Sada Shivaranjani Sai Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=JPWHnnPcnPo)
+- [▶ 2770 - Divine Devi Bhajans Vol - 16 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pVkq2x9lr98&t=769s) · 12:49–16:04
+- [▶ 2616 - Popular Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KCx_BeyEYLU&t=549s) · 9:09–12:23
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=479s) · 7:59–11:12
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=2555s) · 42:35–45:50
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=1494s) · 24:54–28:06
+- [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=0s) · 0:00–3:06
+- [▶ 1031 - Devi Aradhana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-np6TQeiRN8&t=724s) · 12:04–15:15
 
 ## Media Centre
 

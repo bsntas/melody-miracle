@@ -47,6 +47,10 @@ Sing the praises of the elephant-faced Lord, the Leader of the demigods (Ganas),
 ## Video
 
 - [▶ 308 - Jaya Jaya Gajanana Gananatha | Radio Sai Bhajans](https://www.youtube.com/watch?v=zW0fRMQu3U4)
+- [▶ 5 Popular Ganesha Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hQisv-aR9Os&t=634s) · 10:34–14:22
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=2463s) · 41:03–44:56
+- [▶ 2404 - Ganapathi Vandana Vol - 11 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h-kPPNCruwI&t=1068s) · 17:48–21:56
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=28s) · 0:28–4:13
 
 ## Media Centre
 

@@ -51,6 +51,11 @@ O blissful Lord Ram and Shyam (Krishna), we chant Your name Narayana, Hari an
 ## Video
 
 - [▶ 367 - Ananda Ram Ananda Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=-U9tQjkTkqg)
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=1916s) · 31:56–36:22
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=1171s) · 19:31–23:56
+- [▶ 1159 - Sai Namasmarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vYgHSQI-ZJY&t=813s) · 13:33–17:54
+- [▶ 1028 - Classic Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fYDlAMBmTW4&t=758s) · 12:38–17:01
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=252s) · 4:12–8:30
 
 ## Media Centre
 

@@ -47,6 +47,9 @@ Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danc
 ## Video
 
 - [▶ 1101 - Jaya Nandalala Jaya Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9gV5c6XlZAM)
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=3207s) · 53:27–57:12
+- [▶ 2316 - Soulful Krishna Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XLSpZfT0lp0&t=1141s) · 19:01–22:55
+- [▶ 1771 - Krishna Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xtcW1KEGHV4&t=1254s) · 20:54–24:41
 
 ## Media Centre
 

@@ -46,6 +46,14 @@ Glory to Lord Sai of Shirdi and Parthi, the very embodiment of Om. O Sai, You a
 ## Video
 
 - [▶ 12 - Om Hari Om Sai Shankara Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lHENsEJ9-84)
+- [▶ 9 Must Listen Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=USvV7XuztnQ&t=246s) · 4:06–9:03
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=2435s) · 40:35–45:32
+- [▶ 2332 - Powerful Shankara Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTzIJCmGzAY&t=0s) · 0:00–4:56
+- [▶ 1700 - Shiva Namasmarana Vol - 8 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o7TJEY4XeeI&t=474s) · 7:54–12:52
+- [▶ 1365 - Relaxing Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XkzMot3zugc&t=1059s) · 17:39–22:41
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=828s) · 13:48–18:42
+- [▶ 1109 - Shiva Vandana | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vmTOJLjCTUs&t=0s) · 0:00–4:57
+- [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=454s) · 7:34–12:29
 
 ## Media Centre
 

@@ -45,6 +45,8 @@ O Lord Krishna, the one who lifted the Govardhana hill, please be seated in o
 ## Video
 
 - [▶ 2686 - Man Mandir Mein Aao Giridhari | Ladies Day Special | Unplugged](https://www.youtube.com/watch?v=RDgL5AKCt6I)
+- [▶ 5 Must Listen Krishna Bhajans | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KDQFV0HHAaM&t=443s) · 7:23–13:27
+- [▶ 2758 - Heart Touching Melodies Vol - 7 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j5KwgOHqVGQ&t=949s) · 15:49–21:56
 
 ---
 

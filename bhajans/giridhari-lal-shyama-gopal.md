@@ -51,6 +51,17 @@ Chant the name of the handsome boy Gopala (Krishna) who is the supreme dancer a
 ## Video
 
 - [▶ 713 - Giridhari Lal Shyama Gopal | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_EYOMDg1NT0)
+- [▶ 2736 - Sai Krishna Namamrutham Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kXJbDWsVCHQ&t=378s) · 6:18–10:28
+- [▶ 2642 - Eswaramma Day Special Offering | Sri Sathya Sai Bhajans #gratitude](https://www.youtube.com/watch?v=DGYmTY2_2hg&t=990s) · 16:30–20:41
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=4634s) · 1:17:14–1:21:24
+- [▶ 2389 - Melodious Krishna Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l1B8CZ49K7M&t=308s) · 5:08–9:11
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=697s) · 11:37–15:41
+- [▶ 1771 - Krishna Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xtcW1KEGHV4&t=580s) · 9:40–13:50
+- [▶ 5 Popular Krishna Bhajans Vol - 5 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1C3frnTNzlA&t=583s) · 9:43–13:47
+- [▶ 10 Must Listen Bhajans | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0u9XFyO7v2o&t=1785s) · 29:45–33:56
+- [▶ 1626 - Krishna Namasankirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5fXO6HUNpz0&t=0s) · 0:00–4:00
+- [▶ 1372 - Soothing Sai Bhajans Vol - 9  | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=vKIcfwHzWrg&t=1008s) · 16:48–20:59
+- [▶ 1099 -  5 Popular Krishna Bhajans Vol - 2 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mhwyrGqvE4A&t=0s) · 0:00–4:00
 
 ## Media Centre
 

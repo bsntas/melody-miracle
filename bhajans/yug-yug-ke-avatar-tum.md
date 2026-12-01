@@ -49,6 +49,17 @@ O Lord Sai of Shirdi and Parthi, You have incarnated from age to age, You are m
 ## Video
 
 - [▶ 679 - Yug Yug Ke Avatar Tumhi Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fzl6ObJfMBM)
+- [▶ 2653 - Divya Namasankirtan Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qDr8rU60-v4&t=1269s) · 21:09–25:52
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=7921s) · 2:12:01–2:16:44
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=805s) · 13:25–18:09
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=2662s) · 44:22–49:05
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=1311s) · 21:51–26:34
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=889s) · 14:49–19:30
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=1022s) · 17:02–21:43
+- [▶ 1736 - Avatara Vaibhavam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ocNAe7COHSs&t=1314s) · 21:54–26:36
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=534s) · 8:54–13:23
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=596s) · 9:56–14:37
+- [▶ 1656 - Divine Meditation | #prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IQdIYfuDYdE&t=205s) · 3:25–7:58
 
 ## Media Centre
 

@@ -55,6 +55,17 @@ Oh Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zohrashtra, Maha
 ## Video
 
 - [▶ 683 - Allah Tum Ho Eshwar Tum Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X5-a_TouN5c)
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=1076s) · 17:56–21:09
+- [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=1555s) · 25:55–29:02
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=1073s) · 17:53–21:07
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=2945s) · 49:05–52:17
+- [▶ 1736 - Avatara Vaibhavam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ocNAe7COHSs&t=800s) · 13:20–16:32
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=1043s) · 17:23–20:24
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1165s) · 19:25–22:38
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=478s) · 7:58–11:03
+- [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=858s) · 14:18–17:23
+- [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=476s) · 7:56–11:00
+- [▶ 1175 - Eid-Ul-Fitr Offering | Sarvadharma Bhajans Vol - 10 | Must Listen](https://www.youtube.com/watch?v=kdEH3gvjzNQ&t=921s) · 15:21–18:34
 
 ## Media Centre
 

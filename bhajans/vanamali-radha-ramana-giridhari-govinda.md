@@ -52,6 +52,17 @@ Chant the name of Lord Govinda (Krishna) who wears a garland of forest flowe
 ## Video
 
 - [▶ 268 - Vanamali Radha Ramana Giridhari Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=Jrc7fwyLf5I)
+- [▶ 10 Most Popular Krishna Bhajans | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7gynQfLEeEw&t=2620s) · 43:40–48:38
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=1218s) · 20:18–25:11
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=3057s) · 50:57–55:49
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=1409s) · 23:29–28:33
+- [▶ 1853 - Sai Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=grlO8zHtYbU&t=1983s) · 33:03–38:06
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=1667s) · 27:47–32:40
+- [▶ 1726 - 5 Popular Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8huaxisoAU4&t=876s) · 14:36–19:37
+- [▶ 1270 - Sai Namasmarana Vol - 8 | Sri Sathya Sai Bhajans #Must listen](https://www.youtube.com/watch?v=y0nrhHvxxdo&t=811s) · 13:31–18:23
+- [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=2593s) · 43:13–47:57
+- [▶ 1156 - Sai Nithya Smaranam | Tamil New Year Special | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=GlvUDRg15GI&t=809s) · 13:29–18:25
+- [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=585s) · 9:45–14:34
 
 ## Media Centre
 

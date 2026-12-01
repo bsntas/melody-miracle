@@ -50,6 +50,13 @@ O Lord Sai Baba, You are the destroyer of the miseries and pain of the destitut
 ## Video
 
 - [▶ 295 - Deena Dukhiyon Ke Taran Karan | Radio Sai Bhajans](https://www.youtube.com/watch?v=4v_OJHDIvWo)
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=577s) · 9:37–14:15
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=4155s) · 1:09:15–1:13:53
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=918s) · 15:18–19:46
+- [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=1188s) · 19:48–24:25
+- [▶ 1179 - Melodious Sai Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8OQC8Ec_-oc&t=1019s) · 16:59–21:27
+- [▶ 1030 - 5 Vibrant Sarvadharma Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KfkoDpLibEY&t=272s) · 4:32–9:08
+- [▶ 857 - Classic Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MjP6Sg8KrHc&t=230s) · 3:50–8:22
 
 ---
 

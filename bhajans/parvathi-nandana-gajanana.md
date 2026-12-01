@@ -53,6 +53,12 @@ O the elephenat-faced Lord Ganesha, the beloved son of Mother Parvathi, O the�
 ## Video
 
 - [▶ 273 - Parvathi Nandana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=EmIFdReWh8k)
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=310s) · 5:10–8:26
+- [▶ 2628 - Soothing Ganesha Bhajans Vol - 6 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cL17rVXqAE&t=723s) · 12:03–15:18
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=4237s) · 1:10:37–1:13:52
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=947s) · 15:47–19:00
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=1388s) · 23:08–26:32
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=935s) · 15:35–18:38
 
 ## Media Centre
 

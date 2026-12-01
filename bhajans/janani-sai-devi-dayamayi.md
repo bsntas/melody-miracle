@@ -47,6 +47,17 @@ Oh Mother Sathya Sai You are the One of compassion and personification of Love. 
 ## Video
 
 - [▶ 212 - Janani Sai Devi Dayamayi | Radio Sai Bhajans](https://www.youtube.com/watch?v=K8PVLkOhue8)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=286s) · 4:46–8:43
+- [▶ 2728 - Soothing Devi Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PLIhe8M-5rI&t=249s) · 4:09–8:06
+- [▶ 2693 - Divine Devi Bhajans Vol - 15 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6KPbmLNlg6U&t=0s) · 0:00–3:57
+- [▶ 2611 - Sai Bhajanamrutam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ued528Z2fxs&t=371s) · 6:11–10:03
+- [▶ 2571 - Soothing Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BlgEIrkcQDc&t=1128s) · 18:48–22:46
+- [▶ 2518 - Soothing Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vhdkq6uhKF4&t=0s) · 0:00–3:57
+- [▶ 2501 - Divine Devi Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y8RHw_oWOYk&t=244s) · 4:04–7:55
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=4134s) · 1:08:54–1:12:56
+- [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=391s) · 6:31–10:28
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=1209s) · 20:09–24:07
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=286s) · 4:46–8:43
 
 ## Media Centre
 

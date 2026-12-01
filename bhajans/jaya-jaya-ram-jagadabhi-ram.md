@@ -52,6 +52,12 @@ Sing the glory of Lord Rama, the friend of the afflicted and the Lord of the Wo
 ## Video
 
 - [▶ 186 - Jaya Jaya Ram Jagadabhi Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=ripxeMTE-qo)
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=3683s) · 1:01:23–1:07:02
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=1156s) · 19:16–24:50
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=165s) · 2:45–8:20
+- [▶ 1007 - Ram Bhajan Kar Man Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BZj_Hd6QaqA&t=270s) · 4:30–10:03
+- [▶ 966 - Melodious Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Pfzd3LCYJg&t=582s) · 9:42–15:14
+- [▶ 5 Popular Rama Bhajans | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QP_38YBSBIE&t=1140s) · 19:00–24:39
 
 ## Media Centre
 

@@ -42,6 +42,13 @@ Glory to Lord Narayana, the author of Vedas. Glory to Lord Shiva who is ever b
 ## Video
 
 - [▶ 2064 - Narayana Hari Narayana Hari Narayana Veda Parayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RKlDrG7p9GE)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=4690s) · 1:18:10–1:21:18
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=1380s) · 23:00–26:09
+- [▶ 2529 - Narayana Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2ilbKiVJ7sA&t=1130s) · 18:50–21:58
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=4943s) · 1:22:23–1:25:35
+- [▶ 2502 - Narayana Nama Japam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6IwDllkFTY&t=171s) · 2:51–5:48
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=1433s) · 23:53–27:00
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=220s) · 3:40–4:53
 
 ## Media Centre
 

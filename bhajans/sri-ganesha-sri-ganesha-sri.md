@@ -53,6 +53,17 @@ Victory to Thee, O Lord Ganesha. We pray to You to protect us.
 ## Video
 
 - [▶ 543 - Sri Ganesha Sri Ganesha Sri Ganesha Pahimam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Ncbe_cjs8g)
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=1128s) · 18:48–21:27
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=942s) · 15:42–18:18
+- [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=1243s) · 20:43–23:19
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=1322s) · 22:02–24:38
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=1888s) · 31:28–34:04
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=le1HgIJHA6g&t=1372s) · 22:52–25:28
+- [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=1172s) · 19:32–22:23
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=1322s) · 22:02–24:46
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1112s) · 18:32–21:08
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=27s) · 0:27–2:53
+- [▶ 963 - Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=suL_3Kwxaho&t=27s) · 0:27–2:52
 
 ## Media Centre
 

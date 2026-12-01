@@ -45,6 +45,10 @@ Glory be to Lord Govinda, the protector of cows (Veda, senses), who slayed the
 ## Video
 
 - [▶ 1976 - Govinda Murari Gopala Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eQYGRZCOGyY)
+- [▶ 2673 - Govinda Namam Vol - 6 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UUqXSQLzmIU&t=0s) · 0:00–4:50
+- [▶ 2537 - Krishna Namamrutham Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EJOZ1nYOK08&t=0s) · 0:00–4:50
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=3094s) · 51:34–56:13
+- [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=0s) · 0:00–4:50
 
 ## Media Centre
 

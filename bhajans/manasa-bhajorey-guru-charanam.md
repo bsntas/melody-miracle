@@ -85,6 +85,15 @@ O mind, adhere to the feet of the Guru by singing His glory and take refuge unde
 - [▶ 2228 - Manasa Bhajare Guru Charanam | Indonesian Version | Ladies Day Special](https://www.youtube.com/watch?v=1KDBGkknKso)
 - [▶ 621 - Manasa Bhajare Guru Charanam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f13VWWOCn-k)
 - [▶ 03 - Manasa Bhajare Guru Charanam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mlD15kV2-x0)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=962s) · 16:02–20:05
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=172s) · 2:52–6:55
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=3218s) · 53:38–57:42
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=1942s) · 32:22–36:25
+- [▶ 2615 - Divine Guru Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KwIMDIr4iic&t=1567s) · 26:07–30:09
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=1625s) · 27:05–31:08
+- [▶ 2524 - Divine Guru Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p5d2TaIJtfA&t=2091s) · 34:51–38:54
+- [▶ 5 Must Listen Ladies Day Special Offerings Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qQqk4chbszc&t=1098s) · 18:18–22:02
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=3505s) · 58:25–1:02:28
 
 ---
 

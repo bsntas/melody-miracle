@@ -56,6 +56,15 @@ Glory to Lord Krishna, who is the protector of cows, the one who lifted the Gova
 - [▶ 1204 - Govinda Gopala Prabhu Giridhari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZsQJW9lbRT8)
 - [▶ 741 - Govinda Gopala Prabhu Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZuA5AmfTkVs)
 - [▶ 657 - Govinda Gopala Prabhu Giridhari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jQ3cW4WoibU)
+- [▶ 2704 - Govinda Namam Vol - 7 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3JrKgqO2ahc&t=617s) · 10:17–13:10
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=1337s) · 22:17–25:12
+- [▶ 2547 - Govinda Namam Vol - 3 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d0esMbBVzKA&t=647s) · 10:47–13:39
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=2530s) · 42:10–45:03
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=2611s) · 43:31–46:39
+- [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=1104s) · 18:24–21:13
+- [▶ 1296 - In His Divine Voice vol - 3 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2iM0Va0mic&t=0s) · 0:00–3:37
+- [▶ 1265 - Golden Voice Vol - 3 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=UeqZxrYzKwQ&t=0s) · 0:00–3:37
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=2289s) · 38:09–41:12
 
 ## Media Centre
 

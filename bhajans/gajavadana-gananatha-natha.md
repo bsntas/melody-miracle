@@ -47,6 +47,16 @@ O Ganesha, the elephant-faced Lord, You are the Lord of the Divine Forces. O be
 
 - [▶ 2525 - Gajavadana Gananatha Natha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AR8d10rCfHg)
 - [▶ 2390 - Gajavadana Gananatha Natha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WTmx2SMauww)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=4251s) · 1:10:51–1:14:11
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=810s) · 13:30–16:49
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ur5JRdJOmBg&t=1168s) · 19:28–22:47
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=28s) · 0:28–3:54
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=745s) · 12:25–15:42
+- [▶ 2628 - Soothing Ganesha Bhajans Vol - 6 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cL17rVXqAE&t=1134s) · 18:54–22:19
+- [▶ 5 Popular Ganesha Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hQisv-aR9Os&t=216s) · 3:36–6:44
+- [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=0s) · 0:00–3:25
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=0s) · 0:00–3:20
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=0s) · 0:00–3:26
 
 ---
 

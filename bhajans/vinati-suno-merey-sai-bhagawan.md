@@ -47,6 +47,14 @@ Please listen to my pleadings Oh my Lord Sai, have compassion on me, you are the
 ## Video
 
 - [▶ 2336 - Vinati Suno Mere Sai Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX9w3EZuFN8)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=1222s) · 20:22–24:11
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=822s) · 13:42–17:32
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=4201s) · 1:10:01–1:13:51
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=2184s) · 36:24–40:13
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=187s) · 3:07–6:53
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=401s) · 6:41–10:22
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=192s) · 3:12–6:51
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=0s) · 0:00–3:50
 
 ## Media Centre
 

@@ -50,6 +50,17 @@ Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who 
 ## Video
 
 - [▶ 534 - Jagat Janani Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csCZ8EoCq-8)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=994s) · 16:34–20:56
+- [▶ 2693 - Divine Devi Bhajans Vol - 15 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6KPbmLNlg6U&t=667s) · 11:07–15:30
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=573s) · 9:33–13:56
+- [▶ 2622 - Prasanthi Mandir Bhajans Vol - 22 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AlanlxlYf0&t=462s) · 7:42–12:05
+- [▶ 2595 - Sai Maa Krupa Vol - 3 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6vrBiHUWRQ&t=722s) · 12:02–16:25
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=300s) · 5:00–9:23
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=0s) · 0:00–4:23
+- [▶ 2427 - Salutations to Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHnmu_vwtkU&t=545s) · 9:05–13:28
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=1301s) · 21:41–26:04
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=1082s) · 18:02–22:25
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=1604s) · 26:44–31:02
 
 ## Media Centre
 

@@ -53,6 +53,16 @@ O mind, chant the name of Lord Rama, the beloved of Sita and the son of King Da
 ## Video
 
 - [▶ 363 - Ram Sumira Man Ram Sumira Man | Radio Sai Bhajans](https://www.youtube.com/watch?v=n1AoCqjDd9I)
+- [▶ 2771 - Pining Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dhz-K94Aolg&t=524s) · 8:44–13:14
+- [▶ 2568 - Rama Nama Smarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sWUFQfgSuIM&t=320s) · 5:20–9:49
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=287s) · 4:47–9:16
+- [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=587s) · 9:47–14:13
+- [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=847s) · 14:07–18:37
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=1549s) · 25:49–30:14
+- [▶ 1119 - Sai Glory Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZZLWDg8tM-g&t=911s) · 15:11–19:39
+- [▶ 1063 - 5 Vibrant Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GNm15gDjfJM&t=198s) · 3:18–7:38
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=960s) · 16:00–20:34
+- [▶ 889 - Divinity Vol - 4 | Sai Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c2kXGCodips&t=311s) · 5:11–9:31
 
 ---
 

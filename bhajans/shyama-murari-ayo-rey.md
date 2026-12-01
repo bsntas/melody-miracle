@@ -47,6 +47,12 @@ Sing in ecstasy of the arrival of Lord Krishna who is none other than Lord Sai. 
 ## Video
 
 - [▶ 2023 - Shyama Murari Ayore | Krishna Janmashtami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2CxYL2TAdxQ)
+- [▶ 2742 - Krishna Namamrutham Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UP0ji5FOt3k&t=0s) · 0:00–5:12
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=402s) · 6:42–11:55
+- [▶ 2617 - Soulful Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W3_-7dlu3y4&t=0s) · 0:00–5:14
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=809s) · 13:29–18:41
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=4104s) · 1:08:24–1:13:28
+- [▶ 2389 - Melodious Krishna Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l1B8CZ49K7M&t=0s) · 0:00–5:08
 
 ## Media Centre
 

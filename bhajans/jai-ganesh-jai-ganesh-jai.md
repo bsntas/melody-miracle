@@ -50,6 +50,12 @@ Victory to Lord Ganesha, the lord of Ganas who is ever auspicious, always engage
 ## Video
 
 - [▶ 396 - Jai Ganesh Jai Ganesh Jai Ganesha Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=mMX0IyRdwS0)
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=506s) · 8:26–12:25
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=1082s) · 18:02–22:02
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=2583s) · 43:03–47:02
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=1925s) · 32:05–36:10
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=885s) · 14:45–18:43
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=872s) · 14:32–18:32
 
 ## Media Centre
 

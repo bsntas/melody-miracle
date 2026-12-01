@@ -45,6 +45,15 @@ Victory to the lotus-eyed Lord Rama, the mighty and valorous yet so tender natu
 ## Video
 
 - [▶ 239 - Jaya Rama Raghu Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=KV0v5Y4gCFU)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=4075s) · 1:07:55–1:10:19
+- [▶ 2585 - Jai Sri Ram Vol - 8 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3uLjkL_M3g&t=502s) · 8:22–10:45
+- [▶ 2536 - Sri Rama Namam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MpmL7OELXQk&t=654s) · 10:54–13:18
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=1347s) · 22:27–24:51
+- [▶ 2319 - Jai Sri Ram Vol - 5 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8lQnqRelZUE&t=1359s) · 22:39–25:11
+- [▶ 1603 - 5 Vibrant Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GSgGTQ7P-BY&t=1060s) · 17:40–20:01
+- [▶ 1309 - Soothing Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fwgNMYnQYjU&t=1056s) · 17:36–20:02
+- [▶ 1251 - Sai Glory Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uK7Q7WWlW_A&t=849s) · 14:09–16:32
+- [▶ 970 - Relaxing Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AxRwJ9VKRQs&t=1080s) · 18:00–20:25
 
 ## Media Centre
 

@@ -45,6 +45,10 @@ Sing the glory of the Sovereign Lord of the Universe, Shiva, the benevolent one.
 ## Video
 
 - [▶ 181 - Jaya Jagadeesha Hare Prabhuvara | Radio Sai Bhajans](https://www.youtube.com/watch?v=iF2q-Z1XqUU)
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=1802s) · 30:02–32:54
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=2389s) · 39:49–42:41
+- [▶ 1047 - Melodious Sai Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7uStNlL7src&t=1029s) · 17:09–20:08
+- [▶ 966 - Melodious Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Pfzd3LCYJg&t=914s) · 15:14–18:11
 
 ## Media Centre
 

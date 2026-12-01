@@ -51,6 +51,14 @@ I bow down to the Lord in the form of Krishna, son of Vasudeva, I worship the Lo
 ## Video
 
 - [▶ 347 - Namo Bhagawathe Vasudevaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=ux_a6e-4p_U)
+- [▶ 2720 - Divya Namasankirtan Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yl6HCo8BzBU&t=1698s) · 28:18–33:02
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=1591s) · 26:31–31:15
+- [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=1548s) · 25:48–30:36
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=1250s) · 20:50–25:23
+- [▶ 1347 - Vibrant Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=oNkInQGIIUE&t=609s) · 10:09–14:45
+- [▶ 1218 - Sarvadharma Bhajans Vol - 11 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=Pk79-vto95Y&t=842s) · 14:02–18:37
+- [▶ 1051 - Heart Touching Sai Bhajans Vol - 13 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6z7bZIoEAZY&t=653s) · 10:53–15:28
+- [▶ 950 - Top 10 Most Popular Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=Vu7Xrjz9Tmk&t=1309s) · 21:49–26:24
 
 ## Media Centre
 

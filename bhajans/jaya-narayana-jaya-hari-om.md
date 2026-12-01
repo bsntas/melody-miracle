@@ -45,6 +45,16 @@ Victory to Lord Narayana also hailed as Lord Hari. Chant the powerful mantra "Ha
 
 - [▶ 398 - Jaya Narayana Jaya Hari Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=zeKnk4sleKo)
 - [▶ 130 - Jaya Narayana Jaya Hari Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=BCJ68cUOj08)
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=1569s) · 26:09–29:17
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=3067s) · 51:07–54:14
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=607s) · 10:07–13:21
+- [▶ 2393 - Narayana Nama Japam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oXVcnnNR0Sg&t=211s) · 3:31–6:33
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=1439s) · 23:59–27:29
+- [▶ 2334 - Melodious Krishna Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wSH-4BHTu7M&t=1392s) · 23:12–26:43
+- [▶ 1791 - 5 Must Listen Narayana Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QGKWub_IM7E&t=0s) · 0:00–3:17
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=1359s) · 22:39–25:54
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=1787s) · 29:47–32:56
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=2599s) · 43:19–46:27
 
 ---
 

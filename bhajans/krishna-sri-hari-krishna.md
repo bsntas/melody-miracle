@@ -50,6 +50,16 @@ Chant the Various names of the Lord, Krishna, Hari, Govinda, Gopala, Mukunda, of
 ## Video
 
 - [▶ 23 - Krishna Shri Hari Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6omCxFoixHU)
+- [▶ 2742 - Krishna Namamrutham Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UP0ji5FOt3k&t=1095s) · 18:15–22:09
+- [▶ 2669 - Krishna Namamrutham Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pjbXTJbN1qM&t=814s) · 13:34–17:17
+- [▶ 2599 - Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KbztTHK0RYg&t=1034s) · 17:14–20:57
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=150s) · 2:30–6:12
+- [▶ 5 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=11r7v-zPKqo&t=504s) · 8:24–12:02
+- [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=1705s) · 28:25–32:07
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=420s) · 7:00–10:42
+- [▶ 1059 - Divinity Vol - 8 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lwNEnXYk9SY&t=451s) · 7:31–11:12
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1220s) · 20:20–21:25
+- [▶ 938 -5 Popular Krishna Bhajans | Soothing | Must Listen](https://www.youtube.com/watch?v=p6iuAfMFQYQ&t=251s) · 4:11–7:52
 
 ## Media Centre
 

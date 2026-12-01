@@ -44,6 +44,17 @@ Salutations to Lord Sathya Narayana, also known as Govinda, Madhava, Narayana, K
 ## Video
 
 - [▶ 235 - Sathya Narayana Govinda Madhava | Radio Sai Bhajans](https://www.youtube.com/watch?v=3mda96osbhs)
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=1131s) · 18:51–23:00
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=1730s) · 28:50–33:00
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=0s) · 0:00–4:10
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=546s) · 9:06–13:11
+- [▶ 2340 - Narayana Nama Japam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tN9w8HrlLG4&t=717s) · 11:57–16:06
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=1553s) · 25:53–30:02
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=705s) · 11:45–15:55
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=563s) · 9:23–13:30
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=1931s) · 32:11–36:21
+- [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=1462s) · 24:22–28:25
+- [▶ 1628 - Long Drive Bhajans Playlist Vol - 12 | Roadtrip #longdrive](https://www.youtube.com/watch?v=xXNxLFeHFpQ&t=626s) · 10:26–14:31
 
 ## Media Centre
 

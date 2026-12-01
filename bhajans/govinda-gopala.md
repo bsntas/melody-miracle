@@ -52,6 +52,12 @@ Chant the name of Lord Krishna, also known as Govinda and Gopala, the one who
 ## Video
 
 - [▶ 2567 - Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K4T9CaRkW7I)
+- [▶ 10 Most Popular Krishna Bhajans | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7gynQfLEeEw&t=2161s) · 36:01–41:32
+- [▶ 2704 - Govinda Namam Vol - 7 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3JrKgqO2ahc&t=0s) · 0:00–5:31
+- [▶ 2634 - Govinda Namam Vol - 5 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cbYHv9uP0SE&t=0s) · 0:00–5:31
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=0s) · 0:00–5:31
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=265s) · 4:25–6:56
+- [▶ 9 Must Listen Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oVNLCutVTzY&t=1941s) · 32:21–34:52
 
 ## Media Centre
 

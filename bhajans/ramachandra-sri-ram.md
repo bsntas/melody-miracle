@@ -50,6 +50,12 @@ Victory to the merciful Lord Ramachandra, the darling son of Dasharatha. Glory t
 
 - [▶ 2016 - Rama Chandra Sri Ram | Ladies Day Special Offering | Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYt_cv6IYEs)
 - [▶ 473 - Ram Chandra Sri Ram Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TktRafOfUe4)
+- [▶ 2382 - Shakti Vol - 8 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TgYDsz2EkSk&t=496s) · 8:16–13:26
+- [▶ 5 Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vyD-tXGAEDs&t=180s) · 3:00–8:12
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=1051s) · 17:31–20:49
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=766s) · 12:46–16:00
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=1048s) · 17:28–20:46
+- [▶ 861 - Ram Bhajan Kar Man Vol - 6 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kgxihh1vuBY&t=131s) · 2:11–5:22
 
 ## Media Centre
 

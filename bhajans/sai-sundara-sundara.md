@@ -48,6 +48,15 @@ This song praises Lord Sai as the most beautiful in the world, the one who is n
 ## Video
 
 - [▶ 348 - Sai Sundara Sundara | Radio Sai Bhajans](https://www.youtube.com/watch?v=dx6UMATOtY8)
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=1980s) · 33:00–35:57
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=1875s) · 31:15–34:11
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=2041s) · 34:01–36:59
+- [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=1859s) · 30:59–33:56
+- [▶ 9 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XntTmFBZaA&t=2269s) · 37:49–41:02
+- [▶ 1390 - Sai Melodies Vol - 3 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=bhBwP0EbfGg&t=0s) · 0:00–2:51
+- [▶ 1251 - Sai Glory Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uK7Q7WWlW_A&t=678s) · 11:18–14:09
+- [▶ 1138 - Avatara Vaibhavam Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=Og2lZi3n17w&t=484s) · 8:04–10:55
+- [▶ 943 - Hindustani Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ix_Vky0dyoI&t=1066s) · 17:46–20:43
 
 ## Media Centre
 

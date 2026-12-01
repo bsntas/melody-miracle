@@ -46,6 +46,17 @@ Sing the glory of Rama who is the resident of Ayodhya, Krishna the resident of D
 ## Video
 
 - [▶ 34 - Ayodhya Vihari Sri Rama Rama Rama | Sri Sathya Sai Bhajans #rammandir](https://www.youtube.com/watch?v=1eK_-CqjEi4)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=2201s) · 36:41–40:38
+- [▶ 2748 - Sai Bhajanamrutam Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5rxkEgN3WfQ&t=596s) · 9:56–13:52
+- [▶ 2550 - Soothing Rama Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0jbiBx89_5Y&t=1041s) · 17:21–21:17
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=2431s) · 40:31–44:27
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=2726s) · 45:26–49:21
+- [▶ 2312 - Sri Rama Namam  Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=14jgNW18FcA&t=286s) · 4:46–8:42
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=1019s) · 16:59–20:55
+- [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=478s) · 7:58–11:53
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=302s) · 5:02–8:54
+- [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=439s) · 7:19–11:16
+- [▶ 1285 - Moving Melodies Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BhjgTesdF8I&t=691s) · 11:31–15:28
 
 ## Media Centre
 

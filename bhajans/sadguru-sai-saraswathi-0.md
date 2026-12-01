@@ -34,6 +34,16 @@ Worship the supreme teacher, Sai, the embodiment of Saraswathi with all knowledg
 
 - [▶ Sadguru Sai Saraswathi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #4](https://www.youtube.com/watch?v=GOtJgX1jxL0)
 - [▶ 283 - Sadguru Sai Saraswati | Radio Sai Bhajans](https://www.youtube.com/watch?v=CeVEWc7qc6w)
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=929s) · 15:29–19:38
+- [▶ 2573 - Melodious Guru Bhajans Vol - 11 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BNF8WcQC-UY&t=1136s) · 18:56–23:05
+- [▶ 2539 - Sri Saraswathi Vandana | Vasant Panchami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y7PLd03tjSA&t=391s) · 6:31–10:41
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=1725s) · 28:45–32:55
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=1854s) · 30:54–35:03
+- [▶ 1413 - Devi Aradhana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dDoQ-GKfmDQ&t=537s) · 8:57–12:58
+- [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=1129s) · 18:49–22:54
+- [▶ 1287 - Blissful Devi Bhajans Vol -2 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=un0Q9o8H8iA&t=614s) · 10:14–14:15
+- [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=525s) · 8:45–12:49
+- [▶ 1088 - Saraswathi Aradhana | Vasant Panchami Special | Sri Sathya Sai Bhajans #vasantpanchami](https://www.youtube.com/watch?v=wVo3edSxmfA&t=387s) · 6:27–10:31
 
 ---
 

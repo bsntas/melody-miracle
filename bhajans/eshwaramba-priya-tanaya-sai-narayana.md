@@ -53,7 +53,7 @@ O Lord Narayana, You are the beloved son of Mother Eshwaramba, to whom You are S
 
 ## Video
 
-- [▶ Eswaramba Priya Tanaya Sai Narayana](https://www.youtube.com/shorts/jKsTE7C35k4)
+- [▶ 1736 - Avatara Vaibhavam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ocNAe7COHSs&t=992s) · 16:32–21:54
 
 ---
 

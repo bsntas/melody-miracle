@@ -46,6 +46,17 @@ We chant the glory of Gajamukha, the elephant faced Lord Ganesha, who is the le
 ## Video
 
 - [▶ 524 - Gajamukha Gajamukha Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jp1C2Mos8Qk)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=2869s) · 47:49–51:52
+- [▶ 2719 - Ganapathi Vandana Vol - 13 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uZXTcQG6J3w&t=0s) · 0:00–4:03
+- [▶ 2622 - Prasanthi Mandir Bhajans Vol - 22 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AlanlxlYf0&t=0s) · 0:00–4:03
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=520s) · 8:40–12:43
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=2633s) · 43:53–47:56
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=819s) · 13:39–17:42
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=28s) · 0:28–4:21
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=624s) · 10:24–14:18
+- [▶ 1106 - Moving Melodies Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1sJYKlpJlo&t=0s) · 0:00–3:59
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=426s) · 7:06–11:00
+- [▶ 927 - Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NcN8ZOlPMH4&t=27s) · 0:27–4:16
 
 ## Media Centre
 

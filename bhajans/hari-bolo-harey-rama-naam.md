@@ -53,6 +53,9 @@ Chant the many names of the Lord Hari, Rama, Krishna and Sathya Sai.
 ## Video
 
 - [▶ 1050 - Hari Bolo Hare Ram Nam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_V-sayS0WHU)
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=2014s) · 33:34–36:02
+- [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=1265s) · 21:05–23:35
+- [▶ 1651 - Soothing Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tO0AkRvCG8&t=1668s) · 27:48–30:17
 
 ---
 

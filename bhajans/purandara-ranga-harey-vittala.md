@@ -46,6 +46,17 @@ Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the L
 ## Video
 
 - [▶ 226 - Purandara Ranga Hare Vitthala | Radio Sai Bhajans](https://www.youtube.com/watch?v=pzZVdHHPMYs)
+- [▶ 2721 - Panduranga Bhajans Vol - 9 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZpKdESYyxzc&t=316s) · 5:16–7:59
+- [▶ 2652 - Vitthal Naam Jap Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c3URhNwqxfQ&t=316s) · 5:16–7:59
+- [▶ 2554 - Vitthala Nama Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OAHRNZFTlyQ&t=427s) · 7:07–9:50
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=3748s) · 1:02:28–1:05:06
+- [▶ 2495 - Vitthala Nama Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hFtoITGTXgE&t=824s) · 13:44–16:28
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=2423s) · 40:23–43:06
+- [▶ 2435 - Vitthala Nama Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bNfu2-vMpIg&t=525s) · 8:45–11:28
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=1389s) · 23:09–25:52
+- [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=1390s) · 23:10–28:53
+- [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=413s) · 6:53–9:38
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1738s) · 28:58–31:42
 
 ## Media Centre
 

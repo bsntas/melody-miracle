@@ -45,6 +45,17 @@ Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Part
 ## Video
 
 - [▶ 356 - Pandhari Nivasa Hey Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=KUHWSSkjMsU)
+- [▶ 2721 - Panduranga Bhajans Vol - 9 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZpKdESYyxzc&t=479s) · 7:59–11:37
+- [▶ 2684 - Panduranga Bhajans Vol - 8 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nbwj-BCPFUM&t=0s) · 0:00–3:38
+- [▶ 2533 - Panduranga Bhajans Vol - 7 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HUpBBsWAoBY&t=0s) · 0:00–3:38
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=3495s) · 58:15–1:01:53
+- [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=499s) · 8:19–11:58
+- [▶ 9 Must Listen Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oVNLCutVTzY&t=368s) · 6:08–9:46
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=810s) · 13:30–17:04
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=2211s) · 36:51–40:30
+- [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=312s) · 5:12–8:42
+- [▶ 1341 - Vibrant Vitthala Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YTsucZzOvik&t=0s) · 0:00–3:32
+- [▶ 1306 - Vitthala NamaSankirtan Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kmp2ZK4rcE8&t=0s) · 0:00–3:31
 
 ## Media Centre
 

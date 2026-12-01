@@ -50,6 +50,13 @@ Victory to the Lord Hanuman, the one who removes the fear of repetitive Births. 
 ## Video
 
 - [▶ 161 - Jaya Vijayi Bhava Jaya Vijayi Bhava | Radio Sai Bhajans](https://www.youtube.com/watch?v=3VhPk6oKE90)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=4878s) · 1:21:18–1:24:40
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=2501s) · 41:41–44:59
+- [▶ 1389 - Hanuman Namasankirtan Vol- 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IWQKJTkB6qI&t=871s) · 14:31–17:39
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=1452s) · 24:12–27:18
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=1626s) · 27:06–30:17
+- [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=869s) · 14:29–17:48
+- [▶ 895 - Nagarasankirtan Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7VTd7ix9WsU&t=1415s) · 23:35–26:54
 
 ## Media Centre
 

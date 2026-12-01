@@ -47,6 +47,17 @@ Glory to the Lord of Ganaas (Lord Shiva's army), Lord Ganesha, the valiant one w
 ## Video
 
 - [▶ 669 - Hari Sri Ganapathi Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cN0CFGYX2ag)
+- [▶ 2761 - Ganapathi Vandana Vol - 14 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iR_A5jAk-8A&t=889s) · 14:49–18:01
+- [▶ 2719 - Ganapathi Vandana Vol - 13 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uZXTcQG6J3w&t=958s) · 15:58–19:10
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=1327s) · 22:07–25:20
+- [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=1052s) · 17:32–20:43
+- [▶ 2565 - Ganapathi Prarthana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YrMiuDki7-0&t=532s) · 8:52–12:04
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=660s) · 11:00–14:12
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=593s) · 9:53–13:04
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=le1HgIJHA6g&t=1528s) · 25:28–28:41
+- [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=762s) · 12:42–15:50
+- [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=560s) · 9:20–12:32
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=0s) · 0:00–3:10
 
 ## Media Centre
 

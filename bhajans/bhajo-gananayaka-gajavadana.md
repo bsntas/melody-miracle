@@ -47,6 +47,17 @@ Worship the elephant-faced Lord Ganesh, son of Lord Shiva. He confers auspicious
 ## Video
 
 - [▶ 536 - Bhajo Gananayaka Gajavadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UO6pCJWIQB4)
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=696s) · 11:36–15:34
+- [▶ 2649 - Soothing Ganesha Bhajans Vol - 7 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E7yY05YbjDI&t=791s) · 13:11–17:09
+- [▶ 2593 - Ganapathi Prarthana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pun5mXUI9w4&t=294s) · 4:54–8:51
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=555s) · 9:15–13:08
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=460s) · 7:40–11:37
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=le1HgIJHA6g&t=0s) · 0:00–3:58
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=211s) · 3:31–7:30
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=0s) · 0:00–3:59
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=255s) · 4:15–8:13
+- [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=263s) · 4:23–8:18
+- [▶ 1695- Peaceful Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-r6sGoxe1A&t=257s) · 4:17–8:00
 
 ## Media Centre
 

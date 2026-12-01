@@ -53,6 +53,17 @@ Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has th
 ## Video
 
 - [▶ 293 - Jai Jai Hanuman Jaya Hanuman | Radio Sai Bhajans](https://www.youtube.com/watch?v=qE3qVuG3Ghc)
+- [▶ 2608 - Most Popular Hanuman Bhajans | Hanuman Jayanthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1y1MXoG6f3k&t=815s) · 13:35–16:55
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=3750s) · 1:02:30–1:06:02
+- [▶ 1729 - Hanuman Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uT1F40nsQpg&t=410s) · 6:50–10:22
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=1730s) · 28:50–32:11
+- [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=1477s) · 24:37–28:06
+- [▶ 1389 - Hanuman Namasankirtan Vol- 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IWQKJTkB6qI&t=0s) · 0:00–3:28
+- [▶ 1361 - Moving Melodies Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AulPrMu8UBQ&t=805s) · 13:25–17:01
+- [▶ 1334 - Rejuvenating Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9JCmZdfIxwc&t=806s) · 13:26–17:00
+- [▶ 1315 - Hanuman Namasankirtan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z5djWPzuTbs&t=234s) · 3:54–7:20
+- [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=1047s) · 17:27–20:55
+- [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=0s) · 0:00–3:28
 
 ## Media Centre
 

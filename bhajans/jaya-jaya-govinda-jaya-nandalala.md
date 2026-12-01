@@ -50,6 +50,14 @@ Victory to Lord Govinda (Krishna), the son of Nanda, and who is dear to Radh
 ## Video
 
 - [▶ 301 - Jaya Jaya Govinda Jaya Nandalala | Radio Sai Bhajans](https://www.youtube.com/watch?v=QMvl-uI6ULY)
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=0s) · 0:00–4:36
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=762s) · 12:42–17:18
+- [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=600s) · 10:00–14:32
+- [▶ 1605 - Soothing Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6WqQ6JmSJFU&t=252s) · 4:12–8:42
+- [▶ 1086 - Blissful Bhajans Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OVPjkrO9IoQ&t=0s) · 0:00–4:33
+- [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=270s) · 4:30–8:57
+- [▶ 949 - Bhajan Bliss Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NsLimJK6Rro&t=359s) · 5:59–10:27
+- [▶ 846 - Prathah Smaranam Sai Ramam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZGmlCQ7XB6U&t=435s) · 7:15–11:43
 
 ## Media Centre
 

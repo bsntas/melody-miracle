@@ -59,6 +59,13 @@ Glory to Guru Nanak; whoever sings thus, that person becomes liberated. Accept m
 ## Video
 
 - [▶ 156 - Guru Nanak Ji Ki Jai Jai Kar | Radio Sai Bhajans](https://www.youtube.com/watch?v=0UGH3HW3Awk)
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=1544s) · 25:44–29:32
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=346s) · 5:46–9:30
+- [▶ 1188 - Buddham Sharanam Gacchami | Buddha Poornima Special Bhajans #buddhapoornima](https://www.youtube.com/watch?v=VeXomgGx5PI&t=1051s) · 17:31–21:16
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=1405s) · 23:25–27:06
+- [▶ 1086 - Blissful Bhajans Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OVPjkrO9IoQ&t=950s) · 15:50–19:38
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=1028s) · 17:08–20:49
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=1385s) · 23:05–26:47
 
 ## Media Centre
 

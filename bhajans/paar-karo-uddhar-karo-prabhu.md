@@ -45,6 +45,14 @@ O Lord Sai, Lord of Parthi, please save us and liberate us from the cycle of
 ## Video
 
 - [▶ 378 - Par Karo Uddhar Karo Prabhu | Radio Sai Bhajans](https://www.youtube.com/watch?v=aNQxDxv08Co)
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=2407s) · 40:07–43:55
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=2153s) · 35:53–39:49
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=1805s) · 30:05–33:57
+- [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=958s) · 15:58–19:56
+- [▶ 1218 - Sarvadharma Bhajans Vol - 11 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=Pk79-vto95Y&t=1117s) · 18:37–28:11
+- [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=1448s) · 24:08–27:58
+- [▶ 889 - Divinity Vol - 4 | Sai Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c2kXGCodips&t=771s) · 12:51–16:43
+- [▶ 878 - Classic Bhajans Vol -13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c-xxST1RwDk&t=633s) · 10:33–14:24
 
 ## Media Centre
 

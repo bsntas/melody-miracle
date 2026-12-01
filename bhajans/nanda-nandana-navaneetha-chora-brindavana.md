@@ -46,6 +46,10 @@ Glory to the son of Nanda, Lord Krishna, the one who stole butter and who played
 ## Video
 
 - [▶ 1143 - Nanda Nandana Navanita Chora Brindavana Murari | Baba Sings | Rare Bhajan #ugadi](https://www.youtube.com/watch?v=eVGTB5DRr4U)
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=570s) · 9:30–13:00
+- [▶ 1357 - The Voice of Yuga Avatar Vol - 1 | Baba Sings | Popular Bhajans](https://www.youtube.com/watch?v=K37X5C1Gnvg&t=43s) · 0:43–4:03
+- [▶ 1296 - In His Divine Voice vol - 3 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2iM0Va0mic&t=217s) · 3:37–6:54
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=1869s) · 31:09–34:26
 
 ## Media Centre
 

@@ -50,6 +50,16 @@ Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. 
 
 - [▶ 465 - Partheeshwara Sathya Saishwara Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D97lUS0v_XY)
 - [▶ 64 - Parthishwara Sathya Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IxvgT0FiU9M)
+- [▶ 2713 - Bhakti Ki Shakti Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h9UFRd6UCCQ&t=1109s) · 18:29–22:55
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=276s) · 4:36–9:00
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=237s) · 3:57–8:21
+- [▶ 2566 - Sai Nama Sankirtana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fg-gtV1vV58&t=322s) · 5:22–9:46
+- [▶ 2514 - Instrumental Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-tutW7zZ-gw&t=808s) · 13:28–15:59
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=0s) · 0:00–4:25
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=1088s) · 18:08–22:33
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=1750s) · 29:10–33:35
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1171s) · 19:31–23:54
+- [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=1978s) · 32:58–37:23
 
 ## Media Centre
 

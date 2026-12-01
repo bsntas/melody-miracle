@@ -45,6 +45,15 @@ Oh Krishna! You are the cowherd boy, the one who grants liberation. You are the 
 ## Video
 
 - [▶ 287 - Nanda Mukunda Hari Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=_P4naMUpHKw)
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=1681s) · 28:01–30:55
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=2628s) · 43:48–46:35
+- [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=1555s) · 25:55–28:40
+- [▶ 1771 - Krishna Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xtcW1KEGHV4&t=1481s) · 24:41–27:27
+- [▶ 5 Popular Krishna Bhajans Vol - 5 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1C3frnTNzlA&t=420s) · 7:00–9:43
+- [▶ 1292 - Rejuvenating Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qdngju0qq4Y&t=751s) · 12:31–15:11
+- [▶ 1193 - Soothing Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JlnlldoKQRs&t=670s) · 11:10–13:54
+- [▶ 966 - Melodious Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Pfzd3LCYJg&t=27s) · 0:27–3:05
+- [▶ 860 - Divinity Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=856KAPwKAoo&t=766s) · 12:46–15:25
 
 ## Media Centre
 

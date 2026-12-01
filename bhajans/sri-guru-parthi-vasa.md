@@ -47,6 +47,17 @@ Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zo
 ## Video
 
 - [▶ 31 - Sri Guru Parthivasa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SmYb0Gft6Tk)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=1303s) · 21:43–25:00
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=402s) · 6:42–9:58
+- [▶ 2552 - Guru Krupa Vol - 15 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0E3xvE2u8u8&t=402s) · 6:42–9:59
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=1946s) · 32:26–35:43
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=1217s) · 20:17–23:33
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=1793s) · 29:53–33:09
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1301s) · 21:41–24:59
+- [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=1067s) · 17:47–21:05
+- [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=978s) · 16:18–19:35
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=1150s) · 19:10–22:32
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=298s) · 4:58–8:10
 
 ## Media Centre
 

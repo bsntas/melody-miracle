@@ -55,6 +55,17 @@ Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or d
 ## Video
 
 - [▶ 712 - Namah Parvathi Pataye Hara Hara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DD8NbA7gTjE)
+- [▶ 2640 - Energetic Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GJUXFvVcu4s&t=0s) · 0:00–3:26
+- [▶ 2549 - Vibrant Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W8RKHmoQ8WY&t=244s) · 4:04–7:29
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=4428s) · 1:13:48–1:17:14
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=3869s) · 1:04:29–1:07:54
+- [▶ 9 Vibrant Shiva Bhajans | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vaL3VwvASNU&t=292s) · 4:52–8:18
+- [▶ 1707 - Shiva Vandana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F5lfQd9VTdQ&t=399s) · 6:39–9:56
+- [▶ 1412 - Shiva Mahima Vol - 5 | Soulful Shiva Bhajans](https://www.youtube.com/watch?v=M41g6CmhvX8&t=0s) · 0:00–3:21
+- [▶ 1167- Rejuvenating Sai Bhajans Vol 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXuCUqkSWlQ&t=757s) · 12:37–16:05
+- [▶ 1069 - Shiva Namasmarana | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mYDpMplVnuE&t=936s) · 15:36–19:03
+- [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=992s) · 16:32–20:02
+- [▶ 936 - 5 Vibrant Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=45NXbw7PV4c&t=27s) · 0:27–3:48
 
 ## Media Centre
 

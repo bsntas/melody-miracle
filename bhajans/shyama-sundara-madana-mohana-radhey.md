@@ -48,6 +48,13 @@ Chant the various names of Lord Krishna such as, Shyama Sundara, Madana Mohana, 
 ## Video
 
 - [▶ 2223 - Shyama Sundara Madana Mohana Radhe Gopal | Holi Special Offering |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B8lZGgKirLU)
+- [▶ 2756 - Bhaja Gopalam Vol - 2 | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Myy2AY6Db7E&t=497s) · 8:17–11:28
+- [▶ 2718 - Krishna Namamrutham Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vvam7FDR4jc&t=1087s) · 18:07–21:18
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=331s) · 5:31–8:42
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=3649s) · 1:00:49–1:04:00
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=1750s) · 29:10–32:23
+- [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=1720s) · 28:40–31:49
+- [▶ 2334 - Melodious Krishna Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wSH-4BHTu7M&t=1020s) · 17:00–20:10
 
 ## Media Centre
 

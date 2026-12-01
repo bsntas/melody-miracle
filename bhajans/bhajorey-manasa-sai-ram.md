@@ -47,6 +47,8 @@ O mind, worship and chant the name of Sai, the Lord of Parthi and Shirdi. Eshw
 ## Video
 
 - [▶ 2711 - Bhajare Manasa Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-riOkjr2sAU)
+- [▶ 2769 - Sai Naam Sumiran Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tNGhF1mPRI4&t=0s) · 0:00–3:37
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=1643s) · 27:23–31:00
 
 ## Media Centre
 

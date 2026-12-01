@@ -45,6 +45,15 @@ O Divine Mother of the Universe (Bhuvaneshwari, Raja Rajeshwari) and the Consor
 ## Video
 
 - [▶ 07 - Amba Parameshwari Akhilandeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IOIQGfVe8yI)
+- [▶ 2578 - Powerful Durga Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JF8Bhhp3wbk&t=526s) · 8:46–10:47
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=1016s) · 16:56–18:57
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=1460s) · 24:20–26:20
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=3337s) · 55:37–57:37
+- [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=2032s) · 33:52–36:10
+- [▶ 1327 - Sai Maa Vandana | Navaratri Special Offering](https://www.youtube.com/watch?v=wY8ss-GVCRs&t=1361s) · 22:41–24:42
+- [▶ 1231 - Sai Maa Vandana Vol - 3 | Special Devi Bhajans](https://www.youtube.com/watch?v=GJVp3_i9whg&t=1098s) · 18:18–20:29
+- [▶ 996 - Blissful Devi Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHQrjTBRO1Q&t=823s) · 13:43–15:43
+- [▶ 974 - Sri Mahalakshmi Aradhana | Maha Navami  Special | Navaratri](https://www.youtube.com/watch?v=6Ml6HLGgv2A&t=1102s) · 18:22–20:22
 
 ## Media Centre
 

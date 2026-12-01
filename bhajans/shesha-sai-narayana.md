@@ -42,6 +42,10 @@ Narayana Hari ( Sai ) Narayana (3)
 
 Salutations to Lord Narayana who is worshipped as Sesha Sai, Vasudeva, Hari and Lord Sathya Narayana who destroys all our sins.
 
+## Video
+
+- [▶ Must Listen Before Going to Bed | Sai Narayana #shorts](https://www.youtube.com/shorts/sPBMkshM9B4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -66,7 +66,7 @@ O Lord Sai Ram, we sing forever Your glory from dawn to dusk. We sing Your glor
 
 ## Video
 
-- [▶ Sairam Sairam #sathyasaibaba](https://www.youtube.com/shorts/jtzmAk52ZbI)
+- [▶ 1017 - Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fv-lCRDaRGw&t=28s) · 0:28–3:57
 
 ---
 

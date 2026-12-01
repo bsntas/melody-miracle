@@ -49,6 +49,15 @@ Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned wit
 - [▶ Amba Shankari Parameshwari | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #5](https://www.youtube.com/watch?v=Tk-K-vlK188)
 - [▶ 231 - Amba Shankari Parameshwari | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xY8ZWIYhtME)
 - [▶ 101 - Amba Shankari Parameshwari | Radio Sai Bhajans](https://www.youtube.com/watch?v=hdiajNr24dU)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=1905s) · 31:45–35:59
+- [▶ 2659 - Baba Sings Vol - 4 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lt6GIWd9S28&t=827s) · 13:47–16:58
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=886s) · 14:46–18:07
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=1276s) · 21:16–25:29
+- [▶ 2623 - Divine Devi Bhajans Vol - 14 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HpCCGJooB4U&t=1033s) · 17:13–21:26
+- [▶ 2588 - Divine Devi Bhajans Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YycoB8pGw8s&t=827s) · 13:47–17:55
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=563s) · 9:23–13:31
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=3421s) · 57:01–1:00:11
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=3454s) · 57:34–1:01:42
 
 ## Media Centre
 

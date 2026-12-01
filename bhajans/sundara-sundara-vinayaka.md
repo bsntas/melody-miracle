@@ -51,6 +51,13 @@ Victory to Lord Ganesha who is very beautiful, who bestows everything good and a
 ## Video
 
 - [▶ 144 - Sundara Sundara Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=8RPLKofZqAI)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=3597s) · 59:57–1:03:55
+- [▶ 2523 - Melodious Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-vEipZaGFw&t=1399s) · 23:19–27:20
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=4110s) · 1:08:30–1:12:29
+- [▶ 2404 - Ganapathi Vandana Vol - 11 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h-kPPNCruwI&t=627s) · 10:27–14:25
+- [▶ 5 Popular Ganesha Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4i83jwhJEf0&t=1071s) · 17:51–22:05
+- [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=1070s) · 17:50–22:04
+- [▶ 1338 - Sai Namasmarana Vol - 9 | Sri Sathya Sai Bhajans #Mustlisten](https://www.youtube.com/watch?v=SZunu7VkNkA&t=27s) · 0:27–4:19
 
 ## Media Centre
 

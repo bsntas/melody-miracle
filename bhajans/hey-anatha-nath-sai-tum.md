@@ -49,6 +49,16 @@ Oh Sai! You are verily my Lord, for You are the indweller and champion of distra
 ## Video
 
 - [▶ 1095 - Hey Anathnath Sai Tum Ho Antaryami | Sri Sathya Sai Bhajans #saibhajan](https://www.youtube.com/watch?v=d_DvWADb4kI)
+- [▶ 2681 - Sai Nama Sankirtana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rj4KVXhNKbI&t=637s) · 10:37–15:47
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=5794s) · 1:36:34–1:41:44
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=501s) · 8:21–13:32
+- [▶ 2534 - Sai Bhakti Geet Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VFOKn6XlBI&t=1302s) · 21:42–26:51
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=2897s) · 48:17–53:27
+- [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=728s) · 12:08–17:19
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=1236s) · 20:36–25:43
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=1439s) · 23:59–29:10
+- [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=2068s) · 34:28–39:47
+- [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=0s) · 0:00–5:00
 
 ---
 

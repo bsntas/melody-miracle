@@ -49,6 +49,15 @@ O Mother Sai, the goddess of the universe, You are the refuge to the destitute
 ## Video
 
 - [▶ 220 - Deena Janavani Varadayini | Radio Sai Bhajans](https://www.youtube.com/watch?v=LiX_FzEaOeY)
+- [▶ 2685 - Sai Bhajanamrutam Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HSGcIu5-ZSU&t=950s) · 15:50–20:29
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=1134s) · 18:54–23:33
+- [▶ 2427 - Salutations to Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHnmu_vwtkU&t=808s) · 13:28–18:07
+- [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=1755s) · 29:15–33:52
+- [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=391s) · 6:31–11:04
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=452s) · 7:32–11:58
+- [▶ 1161 - Soothing Devi Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_BmhMYgJE2c&t=528s) · 8:48–13:16
+- [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=201s) · 3:21–7:45
+- [▶ 919 - Sri Varamahalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pQARbd3VHK4&t=743s) · 12:23–16:47
 
 ## Media Centre
 

@@ -55,6 +55,14 @@ Chant the many names of Lord Krishna, the stealer of hearts, the seat of conscio
 ## Video
 
 - [▶ 1182 - Chitta Chora Muraliwala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1VbtY0M68I)
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=1859s) · 30:59–36:11
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=2237s) · 37:17–42:28
+- [▶ 2389 - Melodious Krishna Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l1B8CZ49K7M&t=1437s) · 23:57–29:16
+- [▶ 2344 - Soulful Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOJ3PpgrDoE&t=1060s) · 17:40–22:53
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=1900s) · 31:40–36:51
+- [▶ 1592 - Avatara Vaibhavam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NUDom8fxoaM&t=354s) · 5:54–10:56
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=1596s) · 26:36–31:39
+- [▶ 1264 - Krishna Namasankirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RN8PhDWjxRA&t=222s) · 3:42–8:45
 
 ## Media Centre
 

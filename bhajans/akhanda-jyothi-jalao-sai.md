@@ -53,6 +53,16 @@ O Lord Sai! Illumine the temple of my mind so that the flame of knowledge may gl
 ## Video
 
 - [▶ 270 - Akhanda Jyothi Jalao | Radio Sai Bhajans](https://www.youtube.com/watch?v=MKJHkvELoOA)
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=0s) · 0:00–5:07
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=3531s) · 58:51–1:03:57
+- [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=1010s) · 16:50–21:57
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=0s) · 0:00–5:34
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=1431s) · 23:51–28:45
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=883s) · 14:43–19:44
+- [▶ 1236 - Peaceful Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S5f5pLjWQLQ&t=228s) · 3:48–8:50
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=266s) · 4:26–9:24
+- [▶ 994 - Prema Jyothi | Lamp of Love | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HeqMAFBIDeQ&t=634s) · 10:34–15:33
+- [▶ 876 - Divya Jyothi | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=adyhlD4Kh3I&t=28s) · 0:28–5:23
 
 ## Media Centre
 

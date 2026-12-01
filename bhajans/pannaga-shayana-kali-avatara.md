@@ -54,6 +54,15 @@ Salutations to Lord Narayana who rests on the multi-headed cobra. O Lord Sai, 
 ## Video
 
 - [▶ 233 - Pannaga Shayana Kali Avatara | Radio Sai Bhajans](https://www.youtube.com/watch?v=j0p4D0eygBs)
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=3975s) · 1:06:15–1:11:32
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=2087s) · 34:47–40:03
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=1384s) · 23:04–28:21
+- [▶ 1360 - 5 Must Listen Narayana Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uEvvQrKFtng&t=659s) · 10:59–16:08
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=660s) · 11:00–16:10
+- [▶ 1293 - Avatara Vaibhavam Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ikWmgl3-7xk&t=0s) · 0:00–5:10
+- [▶ 1042 - 5 Popular Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gM9FqcLLs-Y&t=360s) · 6:00–11:08
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=358s) · 5:58–11:07
+- [▶ 886 - Relaxing Sai Bhajans Vol - 9 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SV_HGd1-SNQ&t=28s) · 0:28–5:33
 
 ## Media Centre
 

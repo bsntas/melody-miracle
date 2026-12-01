@@ -48,6 +48,10 @@ Glory to Thee O Lord Shiva, dance to the rhythm of the Mrudanga and the "Ghan Gh
 ## Video
 
 - [▶ 2204 - Shiva Shiva Shiva Shivayanaraada | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbJG2ZklI1U)
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=0s) · 0:00–2:43
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=3168s) · 52:48–55:31
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=1124s) · 18:44–21:27
+- [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=0s) · 0:00–2:42
 
 ## Media Centre
 

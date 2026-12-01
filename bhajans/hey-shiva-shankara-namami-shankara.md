@@ -55,6 +55,15 @@ Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He i
 - [▶ 2051 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho| Baba Sings|Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XaORG4f1c7U)
 - [▶ 1560 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho | Baba Sings #srisathyasai](https://www.youtube.com/watch?v=auq6OtAREnc)
 - [▶ 908 - Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MSI-gRrn0CQ)
+- [▶ 2751 - The Voice of Yuga Avatar Vol - 9 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUMdWoDUKo4&t=397s) · 6:37–9:50
+- [▶ 2745 - Energetic Shankara Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BTJozw1aBQc&t=290s) · 4:50–7:46
+- [▶ 2703 - Most Popular Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JYG1eghUUu8&t=246s) · 4:06–7:02
+- [▶ 2675 - Most Popular Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fxz09T1ma_I&t=318s) · 5:18–8:15
+- [▶ 5 Must Listen Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jfXzJMl5VGI&t=688s) · 11:28–14:24
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=482s) · 8:02–11:13
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=720s) · 12:00–15:41
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=443s) · 7:23–10:19
+- [▶ 2402 - Powerful Shankara Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aWeCUvQVzFk&t=632s) · 10:32–13:27
 
 ## Media Centre
 

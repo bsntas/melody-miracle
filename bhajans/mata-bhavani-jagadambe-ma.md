@@ -42,6 +42,17 @@ Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower o
 ## Video
 
 - [▶ 1128 - Mata Bhavani Jagadambe Maa | Sri Sathya Sai Bhajans | #mustlisten](https://www.youtube.com/watch?v=CfhPK8KX_5g)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=1256s) · 20:56–25:33
+- [▶ 2595 - Sai Maa Krupa Vol - 3 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6vrBiHUWRQ&t=985s) · 16:25–21:03
+- [▶ 2574 - Sai Mata Jagajjanani Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQ_bH57qAHo&t=270s) · 4:30–9:07
+- [▶ 2532 - Divine Devi Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KPHhsw8wvlM&t=284s) · 4:44–9:21
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=3862s) · 1:04:22–1:08:59
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=391s) · 6:31–11:08
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=490s) · 8:10–12:30
+- [▶ 1697 - Devi Mahima Vol - 6 | Soulful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M3sfMxw-vuI&t=494s) · 8:14–12:35
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=620s) · 10:20–14:57
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=1622s) · 27:02–31:40
+- [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=138s) · 2:18–6:45
 
 ## Media Centre
 

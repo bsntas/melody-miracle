@@ -54,6 +54,17 @@ We surrender to our Guru and God, Lord Sai. Protect us O Lord, Your form is beau
 ## Video
 
 - [▶ 24 - Guru Deva Sharanam Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kpRwd5rCV40)
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=1917s) · 31:57–34:51
+- [▶ 2573 - Melodious Guru Bhajans Vol - 11 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BNF8WcQC-UY&t=1616s) · 26:56–29:50
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=372s) · 6:12–9:06
+- [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=264s) · 4:24–7:19
+- [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=381s) · 6:21–9:13
+- [▶ 1625 - Meditative Guru Bhajans Vol - 3 | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=utpP03LBIWs&t=1458s) · 24:18–27:10
+- [▶ 1394 - Sai Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=67efP-T4khc&t=381s) · 6:21–9:13
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=380s) · 6:20–9:13
+- [▶ 1121 - Guru Sankirtan | Thursday Special Video #guruvar #gurubhajan](https://www.youtube.com/watch?v=keYxILHZiyM&t=381s) · 6:21–9:14
+- [▶ 1058 - Guru Krupa Vol  - 4  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4ZpSkvznPA&t=495s) · 8:15–11:08
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=435s) · 7:15–10:11
 
 ## Media Centre
 

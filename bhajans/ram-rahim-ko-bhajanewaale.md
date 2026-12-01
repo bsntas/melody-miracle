@@ -54,6 +54,16 @@ O Lord Sai Baba, for the devotees of Lord Rama (Hindus) and of Rahim (Islam), 
 ## Video
 
 - [▶ 2188 - Ram Rahim Ko Bhajne Wale Tere Pujari Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HGd7dC1Kyis)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=0s) · 0:00–4:41
+- [▶ 2694 - Soothing Sarvadharma Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_7a19fboczM&t=278s) · 4:38–9:04
+- [▶ 2667 - Soulful Bhajans For Meditation Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lxbPXej150M&t=675s) · 11:15–15:57
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=366s) · 6:06–10:47
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bz2uVrN6prk&t=0s) · 0:00–4:41
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=1557s) · 25:57–30:38
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=2219s) · 36:59–41:42
+- [▶ 2380 - Sai Naam Sumiran Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gpJ_ssBRksY&t=1063s) · 17:43–22:22
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=0s) · 0:00–4:40
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=364s) · 6:04–10:43
 
 ---
 

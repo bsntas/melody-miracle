@@ -50,6 +50,12 @@ O Mind, chant the name of Lord Rama, the one who bestows welfare, who wields 
 ## Video
 
 - [▶ 325 - Bhaja Ramam Bhaja Ramam | Radio Sai Bhajans](https://www.youtube.com/watch?v=kPNB1NzO3xQ)
+- [▶ 2568 - Rama Nama Smarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sWUFQfgSuIM&t=1074s) · 17:54–21:52
+- [▶ 2519 - Rama Nama Smarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3lQsmiHmiE&t=1456s) · 24:16–28:18
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=1342s) · 22:22–26:18
+- [▶ 1092 - 5 Popular Rama Bhajans Vol -3 | Sri Sathya Sai Bhajans #popularbhajans](https://www.youtube.com/watch?v=CBwK6er5OJ4&t=777s) · 12:57–16:50
+- [▶ 1067 - Soulful Prayer Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PoOFwryPhy0&t=1037s) · 17:17–21:17
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=1700s) · 28:20–32:12
 
 ## Media Centre
 

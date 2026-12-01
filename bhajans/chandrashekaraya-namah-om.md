@@ -51,6 +51,12 @@ Obeisance to Lord Shiva, who is decorated with the crescent-moon on His head, wh
 
 - [▶ 1862 - Chandrashekharaya Namah Om | Global Sai Devotees - Argentina | Soothing Shiva Bhajan](https://www.youtube.com/watch?v=7hlskb3fFUs)
 - [▶ 285 - Chandrashekharaya Namah Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=UME9cwny550)
+- [▶ 2619 - Energetic Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RXu29ukwkJQ&t=843s) · 14:03–17:29
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=2205s) · 36:45–40:10
+- [▶ 2437 - Energetic Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KIvh50GmdgE&t=826s) · 13:46–17:12
+- [▶ 1384 - Shiva Kirtan Vol - 5 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=go_R8NPNpKY&t=841s) · 14:01–17:26
+- [▶ 1149 - Heart Touching Sai Bhajans Vol - 15 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=O32qGljM368&t=751s) · 12:31–15:49
+- [▶ 965 - Pining Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K9cUoEyWRc0&t=1006s) · 16:46–20:12
 
 ## Media Centre
 

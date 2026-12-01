@@ -50,6 +50,16 @@ Hail Shiva, the destroyer of demon King Tripura. Victory to Lord Shiva who is re
 
 - [▶ 456 - Nataraja Hey Tripurari Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6ytkJsCOBZM)
 - [▶ 258 - Nataraja Hey Tripurari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PAEr6-s7yds)
+- [▶ 2521 - Vibrant Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csR3n7XuObM&t=0s) · 0:00–4:31
+- [▶ 2514 - Instrumental Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-tutW7zZ-gw&t=1292s) · 21:32–24:26
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=660s) · 11:00–15:32
+- [▶ 2416 - Pining Shiva Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M_vJMLkbz34&t=0s) · 0:00–4:27
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=1794s) · 29:54–34:23
+- [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=1123s) · 18:43–23:15
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=826s) · 13:46–18:19
+- [▶ 1636 - Shiva Vandana Vol - 9 | Start the day with Shiva | Sri Sathya Sai Bhajans #popular](https://www.youtube.com/watch?v=1QFXcPNzOHw&t=792s) · 13:12–17:40
+- [▶ 1342 - Shiva Namasmarana Vol - 2 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hztoOadGeXw&t=0s) · 0:00–4:27
+- [▶ 1108 - Shiva Mahima | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans #shiv](https://www.youtube.com/watch?v=y0OmO_s-9XU&t=834s) · 13:54–18:24
 
 ## Media Centre
 

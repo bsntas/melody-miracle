@@ -45,6 +45,15 @@ Chant the names of the Lord Govinda and Gopala, the handsome boy Krishna who is 
 ## Video
 
 - [▶ 189 - Govinda Sai Krishna Govinda Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=jFPr7vX6vvc)
+- [▶ 2774 - Krishna Namamrutham Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n_jvX_c42V0&t=190s) · 3:10–6:15
+- [▶ 2718 - Krishna Namamrutham Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vvam7FDR4jc&t=735s) · 12:15–15:21
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=1151s) · 19:11–22:17
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=1498s) · 24:58–28:03
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=4420s) · 1:13:40–1:16:46
+- [▶ Samarpanam Vol - 3 | Onam Special Offering | Sri Sathya Sai Bhajans #onam2022](https://www.youtube.com/watch?v=_X97QK2Vd7s&t=61s) · 1:01–4:01
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=871s) · 14:31–17:33
+- [▶ 1040 - Divya Namasankirtan Vol - 2 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DkP8Vxxs32s&t=162s) · 2:42–5:41
+- [▶ 920 - Samarpanam Vol - 2 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JM76LJVIVIE&t=302s) · 5:02–8:02
 
 ---
 

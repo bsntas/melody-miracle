@@ -49,6 +49,17 @@ The bow wielding Rama who destroys the evil effects of the Kali age, is compassi
 ## Video
 
 - [▶ 171 - Kalimala Bhanjana Kodanda Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=7m0Avss3XSM)
+- [▶ 2781 - Rama Nama Smarana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kbB2D49Q-nA&t=491s) · 8:11–12:47
+- [▶ 2701 - Pining Rama Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oQmO9rSbHLY&t=263s) · 4:23–8:57
+- [▶ 2624 - Rama Nama Smarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0nZZTZyJPjw&t=263s) · 4:23–8:59
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=212s) · 3:32–8:07
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=1035s) · 17:15–21:51
+- [▶ 2365 - Pining Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-mQf430akg&t=926s) · 15:26–20:01
+- [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=853s) · 14:13–18:48
+- [▶ 2242 - Sri Rama Namam  Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AblTRROAfaw&t=559s) · 9:19–13:54
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=507s) · 8:27–12:48
+- [▶ 1278 - Rama Namasankirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5wXU0Pocz08&t=437s) · 7:17–11:45
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=748s) · 12:28–17:01
 
 ## Media Centre
 

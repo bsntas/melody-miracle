@@ -49,6 +49,12 @@ Protect us O Mother Sai, You are the creator of this Earth, the sustainer of th
 ## Video
 
 - [▶ 2420 - Hey Vishwa Janani Sri Sai Janani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3lh5vtJrp58)
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=1043s) · 17:23–22:53
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=628s) · 10:28–15:58
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=6369s) · 1:46:09–1:51:39
+- [▶ 2595 - Sai Maa Krupa Vol - 3 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6vrBiHUWRQ&t=392s) · 6:32–12:02
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=896s) · 14:56–20:23
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=2336s) · 38:56–44:27
 
 ## Media Centre
 

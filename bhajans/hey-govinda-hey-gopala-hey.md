@@ -58,6 +58,10 @@ Come, O dear Lord Gopala (Krishna), the destroyer of the demon Madhu, please c
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954261143.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-sumukh-nandan)
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696471811411.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-govinda-hey-gopala-hey-madhava-madhusudana-sung-by-abishek-h)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=615s) · 10:15–11:19
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,12 @@ The son of Nanda, Oh Vishnu! You are the protector of cows. You are the blue col
 ## Video
 
 - [▶ 2497 - Nanda Nandana Hari Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZu8285vAhA)
+- [▶ 2691 - Bhaja Gopalam | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9op0cp8sQWc&t=0s) · 0:00–4:25
+- [▶ 2673 - Govinda Namam Vol - 6 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UUqXSQLzmIU&t=734s) · 12:14–16:40
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=1454s) · 24:14–28:39
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=1028s) · 17:08–21:33
+- [▶ 2547 - Govinda Namam Vol - 3 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d0esMbBVzKA&t=0s) · 0:00–4:23
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=4848s) · 1:20:48–1:25:15
 
 ## Media Centre
 

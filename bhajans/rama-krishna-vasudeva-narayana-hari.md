@@ -51,6 +51,10 @@ Chant the names of Lord Rama, Krishna, Vasudeva, Hari, Narayana, the all-pervadi
 ## Video
 
 - [▶ 40 - Rama Krishna Vasudeva Narayana Hari Hari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cx_17Dxl_ys)
+- [▶ 2748 - Sai Bhajanamrutam Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5rxkEgN3WfQ&t=1252s) · 20:52–22:53
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=2197s) · 36:37–38:37
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=4052s) · 1:07:32–1:09:31
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=968s) · 16:08–18:07
 
 ## Media Centre
 

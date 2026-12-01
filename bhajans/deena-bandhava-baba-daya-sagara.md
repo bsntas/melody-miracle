@@ -45,6 +45,17 @@ O Baba, the ocean of compassion, You are the kinsman to destitute, uplifter of 
 ## Video
 
 - [▶ 1098 - Deena Bandhava Baba Daya Sagara | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=AE8itfAn0ZQ)
+- [▶ 5 Must Listen Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=swHTPZylbNU&t=745s) · 12:25–15:58
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=491s) · 8:11–11:46
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=1102s) · 18:22–21:58
+- [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=1642s) · 27:22–30:59
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=877s) · 14:37–18:08
+- [▶ 1656 - Divine Meditation | #prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IQdIYfuDYdE&t=0s) · 0:00–3:25
+- [▶ 1604 - Meditative Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=D0RLHjf-3gI&t=277s) · 4:37–8:02
+- [▶ 1593 - Divine Ecstasy Vol - 8 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LFfO7Kdrg8E&t=614s) · 10:14–13:50
+- [▶ 1400 - Divine Ecstasy Vol - 6 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rvK8HJrjKI&t=188s) · 3:08–6:34
+- [▶ 1262 - Hymns of Sai | Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=y_kxqxyhtlk&t=186s) · 3:06–6:31
+- [▶ 1225 - Garland of Nine Vol - 8 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZReTuG0wNoE&t=0s) · 0:00–3:30
 
 ## Media Centre
 

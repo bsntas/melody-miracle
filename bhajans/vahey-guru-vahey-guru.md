@@ -45,6 +45,10 @@ Chant the names of Vahey Guru, Sathya Sai, Govinda, Gopala (names of Krishna) a
 - **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1498460429_1973_05_27_19_Vahe%20Guru%20Vahe%20Guru.mp3) · [Source](https://www.sssmediacentre.org/listen/vahe-guru-vahe-guru)
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL54_10_VAHEGURU%20VAHEGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/vaheguru-vaheguru)
 
+## Video
+
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=1097s) · 18:17–22:17
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

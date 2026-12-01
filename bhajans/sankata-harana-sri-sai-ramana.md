@@ -50,6 +50,16 @@ Salutations to Lord Sai (who is also the Lord Srinivasa of Tirupati), the one wi
 ## Video
 
 - [▶ 176 - Sankata Harana Sri Sai Ramana | Radio Sai Bhajans](https://www.youtube.com/watch?v=CeyI4TPFTdM)
+- [▶ 2702 - Blissful Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jReYtPrSt68&t=1264s) · 21:04–25:30
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=395s) · 6:35–11:01
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=1322s) · 22:02–26:28
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=753s) · 12:33–16:59
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=1226s) · 20:26–24:39
+- [▶ 1612 - Sai Kirtan Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GYfMg8TH6K4&t=251s) · 4:11–8:30
+- [▶ 1282 - Heart Touching Sai Bhajans Vol - 16 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=uBLz6Sr1gXY&t=656s) · 10:56–15:16
+- [▶ 1221 - Relaxing Sai Bhajans Vol - 10 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tjv0H5Pcv3I&t=625s) · 10:25–14:44
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=602s) · 10:02–14:22
+- [▶ 1067 - Soulful Prayer Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PoOFwryPhy0&t=611s) · 10:11–14:30
 
 ## Media Centre
 

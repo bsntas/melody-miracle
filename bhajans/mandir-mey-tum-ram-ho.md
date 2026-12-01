@@ -51,6 +51,17 @@ You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You
 ## Video
 
 - [▶ 395 - Mandir Mein Tum Ram Ho Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=E2FIMrLtJYY)
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=1076s) · 17:56–21:27
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=2372s) · 39:32–43:03
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=1375s) · 22:55–26:26
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=1815s) · 30:15–33:43
+- [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=2228s) · 37:08–40:34
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=1467s) · 24:27–27:54
+- [▶ 1599 - Relaxing Sai Bhajans Vol - 17 _ Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Ax3uHYJRSM&t=672s) · 11:12–14:42
+- [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=978s) · 16:18–19:44
+- [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=273s) · 4:33–7:58
+- [▶ 1124 - 5 Popular Sarvadharma Bhajans Vol - 2 | Must Listen #bhajans](https://www.youtube.com/watch?v=j0M82a8mOPE&t=924s) · 15:24–18:46
+- [▶ 883 - Bhajan Bliss Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Otb9lQHGHyE&t=671s) · 11:11–14:35
 
 ---
 

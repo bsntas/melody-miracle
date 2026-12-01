@@ -50,6 +50,12 @@ O Lord Rama! You are indweller of hearts and You are the embodiment of bliss. Ch
 ## Video
 
 - [▶ 2467 - Atma Rama Ananda Ramana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3MrwG3Xb4I)
+- [▶ 2753 - Sri Rama Namam Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NuDDF4Ax8jk&t=257s) · 4:17–8:32
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=3594s) · 59:54–1:04:09
+- [▶ 2585 - Jai Sri Ram Vol - 8 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3uLjkL_M3g&t=1094s) · 18:14–22:30
+- [▶ 2536 - Sri Rama Namam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MpmL7OELXQk&t=798s) · 13:18–17:34
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=899s) · 14:59–19:15
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=3995s) · 1:06:35–1:10:50
 
 ## Media Centre
 

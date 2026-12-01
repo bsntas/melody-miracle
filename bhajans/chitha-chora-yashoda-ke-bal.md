@@ -48,6 +48,16 @@ O Lord Gopala (Krishna), the beloved Prince of Mother Yashoda, You are the capti
 ## Video
 
 - [▶ 535 - Chitta Chora Yashoda Ke Bal | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AAgpX9W95xg)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=192s) · 3:12–6:32
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=263s) · 4:23–7:40
+- [▶ 1626 - Krishna Namasankirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5fXO6HUNpz0&t=1175s) · 19:35–22:55
+- [▶ 1393 - Soothing Krishna Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5goQXb221Ko&t=864s) · 14:24–17:45
+- [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=2877s) · 47:57–51:17
+- [▶ 1127 - In His Divine Voice Vol -2 | Baba Sings #srisathyasaibaba](https://www.youtube.com/watch?v=ALr6GDaznxw&t=0s) · 0:00–3:14
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1837s) · 30:37–33:11
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=195s) · 3:15–6:25
+- [▶ 930 - Classic Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kkVrIdlAE-Y&t=1373s) · 22:53–26:02
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=1373s) · 22:53–26:02
 
 ## Media Centre
 

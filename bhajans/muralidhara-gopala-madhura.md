@@ -44,6 +44,10 @@ O sweet Lord Gopala (Krishna), with the flute in Your hands and with the comple
 - **Prasanthi Mandir** (11 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744375338798.mp3) · [Source](https://www.sssmediacentre.org/listen/05-muralidhara-gopala-madhura)
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697160142.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-gopala-madhura-sung-by-prajal-chettri)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1035s) · 17:15–18:56
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

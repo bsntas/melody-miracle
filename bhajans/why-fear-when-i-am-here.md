@@ -48,6 +48,12 @@ So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord
 
 - [▶ Karaoke | SAMA - 04 | Why Fear When I Am Here | 94th Birthday Special](https://www.youtube.com/watch?v=futM3hYf6xI)
 - [▶ SAMA - 04 | Why Fear When I Am Here? | 94th Birthday Special](https://www.youtube.com/watch?v=IW_6stvk6iU)
+- [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=1308s) · 21:48–25:55
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=1345s) · 22:25–27:32
+- [▶ 1313 - Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F-7ez7wKaSs&t=751s) · 12:31–16:49
+- [▶ 1232 - Rejuvenating Sai Bhajans Vol 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GvfUBi6E8Q8&t=707s) · 11:47–15:53
+- [▶ 1046 - Hymns of Sai | Christmas Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4DCKroT8osI&t=572s) · 9:32–13:37
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=169s) · 2:49–6:55
 
 ## Media Centre
 

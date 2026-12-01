@@ -62,6 +62,14 @@ We take refuge in Lord Subrahmanya and praise Him as Sharavana. Glory to Lord S
 - [▶ 2142 - Subrahmanyam Subrahmanyam Shanmukha Natha Subrahmanyam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YVqQmCBPcI)
 - [▶ 869 - Subrahmanyam Subrahmanyam | In His Divine Voice | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9klCMdtsp7U)
 - [▶ 109 - Subrahmanyam Subrahmanyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=oFon8CsDa6s)
+- [▶ 2782 - Baba Sings Vol - 5 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pTCLyV3TzuU&t=770s) · 12:50–15:29
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=5080s) · 1:24:40–1:26:09
+- [▶ 2751 - The Voice of Yuga Avatar Vol - 9 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUMdWoDUKo4&t=888s) · 14:48–17:32
+- [▶ 2659 - Baba Sings Vol - 4 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lt6GIWd9S28&t=1421s) · 23:41–25:09
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=1162s) · 19:22–21:38
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=4581s) · 1:16:21–1:19:04
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=672s) · 11:12–12:38
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=1446s) · 24:06–26:27
 
 ## Media Centre
 

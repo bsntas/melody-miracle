@@ -46,6 +46,17 @@ Glory to Lord Sai who is verily Lord Shankara (Shiva) who bestows freedom fro
 ## Video
 
 - [▶ 327 - Jaya Sai Shankara Jaya Abhayankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=BzKIbO21nbY)
+- [▶ 2507 - Powerful Shankara Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cFzaqbYLP88&t=486s) · 8:06–12:42
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=1749s) · 29:09–33:46
+- [▶ 2395 - Pining Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCkzug7RP98&t=1383s) · 23:03–27:55
+- [▶ 1671 - Shiva Vandana Vol - 10 | Popular Shiva Bhajans](https://www.youtube.com/watch?v=xTL9urlxRtI&t=483s) · 8:03–12:27
+- [▶ 1651 - Soothing Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tO0AkRvCG8&t=300s) · 5:00–9:35
+- [▶ 1342 - Shiva Namasmarana Vol - 2 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hztoOadGeXw&t=267s) · 4:27–8:58
+- [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=1080s) · 18:00–22:36
+- [▶ 1237 - Meditative Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=siORX9PB0a4&t=478s) · 7:58–12:28
+- [▶ 1109 - Shiva Vandana | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vmTOJLjCTUs&t=552s) · 9:12–13:45
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1075s) · 17:55–22:24
+- [▶ 866 - Meditative Shiva Bhajans Vol - 3 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0eRy8VpQrFc&t=495s) · 8:15–12:44
 
 ## Media Centre
 

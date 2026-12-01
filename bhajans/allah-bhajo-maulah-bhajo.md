@@ -51,6 +51,12 @@ Chant the divine names of the Lord - Allah, Rama, Krishna, Guru Nanak, Buddha, Z
 ## Video
 
 - [▶ 105 - Allah Bhajo Maula Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=Fx22mXdtD88)
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=4177s) · 1:09:37–1:15:09
+- [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=860s) · 14:20–19:37
+- [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=1184s) · 19:44–25:05
+- [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=539s) · 8:59–14:19
+- [▶ 1218 - Sarvadharma Bhajans Vol - 11 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=Pk79-vto95Y&t=256s) · 4:16–9:34
+- [▶ 1175 - Eid-Ul-Fitr Offering | Sarvadharma Bhajans Vol - 10 | Must Listen](https://www.youtube.com/watch?v=kdEH3gvjzNQ&t=210s) · 3:30–8:51
 
 ---
 

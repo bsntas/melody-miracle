@@ -49,6 +49,12 @@ Oh Mind! Chant the various names of the same Lord Ram, Rahim the gracious One, K
 ## Video
 
 - [▶ 134 - Rahiman Rahiman Ram Rahim | Radio Sai Bhajans](https://www.youtube.com/watch?v=fUKpy5r5rxU)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=1026s) · 17:06–20:04
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=1469s) · 24:29–27:27
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=2050s) · 34:10–37:04
+- [▶ 1350 - Lilting Sai Bhajans Vol - 13 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hfe3__w9HEY&t=152s) · 2:32–5:27
+- [▶ 1183 - Simple Namavalis Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BPWS-0viAXc&t=155s) · 2:35–5:30
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=962s) · 16:02–18:53
 
 ## Media Centre
 

@@ -46,6 +46,12 @@ Chant the name of Lord Rama of Raghu dynasty whose consort is Mother Sita; He is
 ## Video
 
 - [▶ 120 - Rama Raghuvara Rama Sita | Radio Sai Bhajans](https://www.youtube.com/watch?v=CK9v1ccK5kM)
+- [▶ 2715 - Jai Sri Ram Vol - 11 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fvtqwtB5hYA&t=932s) · 15:32–19:14
+- [▶ 2568 - Rama Nama Smarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sWUFQfgSuIM&t=856s) · 14:16–17:54
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=3144s) · 52:24–56:02
+- [▶ 2242 - Sri Rama Namam  Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AblTRROAfaw&t=1386s) · 23:06–26:59
+- [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=749s) · 12:29–16:00
+- [▶ 944 - 5 Vibrant Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xd4Z0zJDE3w&t=27s) · 0:27–3:56
 
 ## Media Centre
 

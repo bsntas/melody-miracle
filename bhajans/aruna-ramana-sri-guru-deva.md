@@ -49,6 +49,16 @@ O Lord Sai, the divine Preceptor, You are the one who protects us from fear a
 ## Video
 
 - [▶ 421 - Aruna Ramana Sri Guru Deva Violin Instrumental by Pandit Milind Raikar | Radio Sai Bhajans](https://www.youtube.com/watch?v=qSe1PZOSeB8)
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=678s) · 11:18–14:46
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=541s) · 9:01–12:55
+- [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=1833s) · 30:33–34:28
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=264s) · 4:24–8:19
+- [▶ 1394 - Sai Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=67efP-T4khc&t=553s) · 9:13–12:40
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=553s) · 9:13–12:40
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=242s) · 4:02–7:29
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=0s) · 0:00–3:52
+- [▶ 1121 - Guru Sankirtan | Thursday Special Video #guruvar #gurubhajan](https://www.youtube.com/watch?v=keYxILHZiyM&t=554s) · 9:14–12:41
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=263s) · 4:23–8:11
 
 ## Media Centre
 

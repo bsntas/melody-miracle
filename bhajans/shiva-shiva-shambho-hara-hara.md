@@ -46,6 +46,10 @@ Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears as
 ## Video
 
 - [▶ 544 - Shiva Shiva Shambho Hara Hara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QKaeHb59kes)
+- [▶ 2640 - Energetic Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GJUXFvVcu4s&t=206s) · 3:26–6:56
+- [▶ 5 Must Listen Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tef4-IhgXI&t=382s) · 6:22–9:52
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=2044s) · 34:04–37:34
+- [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=1053s) · 17:33–21:06
 
 ## Media Centre
 

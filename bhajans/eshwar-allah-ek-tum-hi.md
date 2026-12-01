@@ -51,6 +51,13 @@ Eshwara (refers to God in Hinduism) and Allah (God in Islam) are both one and th
 ## Video
 
 - [▶ 2244 - Eshwar Allah Ek Tum Hi Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cSG93Aw-kF4)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=0s) · 0:00–4:58
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=279s) · 4:39–9:37
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=6972s) · 1:56:12–2:01:10
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=844s) · 14:04–19:01
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=4069s) · 1:07:49–1:12:46
+- [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=0s) · 0:00–4:58
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=230s) · 3:50–8:47
 
 ## Media Centre
 

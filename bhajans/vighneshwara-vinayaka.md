@@ -49,6 +49,16 @@ Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Univer
 ## Video
 
 - [▶ 1132 - Vighneshwara Vinayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q6dou9cLcJ8)
+- [▶ 2754 - Vighneshwara Prarthana Vol - 6 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Tdqwa3dOy8&t=1393s) · 23:13–28:06
+- [▶ 2712 - Vighneshwara Prarthana Vol - 5 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=duP24cqCGAw&t=834s) · 13:54–18:47
+- [▶ 2635 - Melodious Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wRyLdCX7iEc&t=1237s) · 20:37–25:30
+- [▶ 2523 - Melodious Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-vEipZaGFw&t=878s) · 14:38–19:31
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=4301s) · 1:11:41–1:16:35
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=1633s) · 27:13–32:05
+- [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=267s) · 4:27–9:20
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=1445s) · 24:05–29:00
+- [▶ 1399 - Rejuvenating Sai Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HsaoHnprGi4&t=0s) · 0:00–4:41
+- [▶ 1268 - Soothing Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HU6h6Okhnhs&t=0s) · 0:00–4:41
 
 ## Media Centre
 

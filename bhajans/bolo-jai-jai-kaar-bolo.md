@@ -52,6 +52,13 @@ Chant victory to Lord Sai Baba who is also Lord Ghana Shyama (Krishna), the sav
 ## Video
 
 - [▶ 284 - Bolo Jai Jai Kar Bolo Jai Jai Kar | Radio Sai](https://www.youtube.com/watch?v=JNhtFSq9ABA)
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=1951s) · 32:31–36:21
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=1975s) · 32:55–36:45
+- [▶ 1388 - Sai Nithya Smaranam | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=N9JVEyvnYyA&t=1030s) · 17:10–21:11
+- [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=670s) · 11:10–14:55
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=1090s) · 18:10–21:52
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=1249s) · 20:49–24:42
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1939s) · 32:19–36:08
 
 ## Media Centre
 

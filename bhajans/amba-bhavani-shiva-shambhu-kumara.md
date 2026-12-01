@@ -46,6 +46,8 @@ O Lord Ganesha, beloved son of Shiva and Mother Parvathi, You are the embodiment
 ## Video
 
 - [▶ 2035 - Amba Bhavani Shiva Shambu Kumara | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEL1gwv8WRQ)
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=4408s) · 1:13:28–1:16:12
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=0s) · 0:00–2:54
 
 ## Media Centre
 

@@ -39,6 +39,17 @@ Chant the sacred mantra, Om Nama Shivaya; Chant the sacred name Narayana and bow
 ## Video
 
 - [▶ 148 - Om Namah Shivaya Namo Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Gpq8ZMVwhH8)
+- [▶ 2720 - Divya Namasankirtan Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yl6HCo8BzBU&t=1534s) · 25:34–28:18
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=2100s) · 35:00–37:44
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=1869s) · 31:09–33:49
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=0s) · 0:00–2:44
+- [▶ 2416 - Pining Shiva Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M_vJMLkbz34&t=1120s) · 18:40–21:20
+- [▶ 1686 - Soothing Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kwvOKiZqbMw&t=1196s) · 19:56–22:27
+- [▶ 1671 - Shiva Vandana Vol - 10 | Popular Shiva Bhajans](https://www.youtube.com/watch?v=xTL9urlxRtI&t=747s) · 12:27–15:00
+- [▶ 1293 - Avatara Vaibhavam Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ikWmgl3-7xk&t=530s) · 8:50–11:23
+- [▶ 1277 - Sublime Sai Bhajans Vol - 12  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IVCs5NWeZKs&t=429s) · 7:09–9:51
+- [▶ 1104 - Divinity Vol - 9 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=ujpF3F03iOE&t=429s) · 7:09–9:51
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=918s) · 15:18–17:53
 
 ## Media Centre
 

@@ -48,6 +48,9 @@ O Sai, Lord of Parthi, You are the king of my mind (Chitha - the spiritual Hea
 ## Video
 
 - [▶ 1540 - Chitta Raja Chitta Raja | Heart Touching Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obF8BXv0ndA)
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=456s) · 7:36–12:00
+- [▶ 1656 - Divine Meditation | #prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IQdIYfuDYdE&t=660s) · 11:00–15:14
+- [▶ 1610- Melodious Sai Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=2YxJ7zQJNYY&t=820s) · 13:40–18:08
 
 ## Media Centre
 

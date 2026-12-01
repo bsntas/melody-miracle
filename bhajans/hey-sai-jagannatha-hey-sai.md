@@ -48,6 +48,17 @@ Repeat the sacred name of Sai, the Lord of the Universe, the refuge of the forlo
 ## Video
 
 - [▶ 142 - Hey Sai Jagannatha | Holy RathYatra #jagannath](https://www.youtube.com/watch?v=By52vi8z_M0)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=2377s) · 39:37–44:17
+- [▶ 2713 - Bhakti Ki Shakti Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h9UFRd6UCCQ&t=2145s) · 35:45–40:24
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=1683s) · 28:03–32:43
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=3529s) · 58:49–1:03:29
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=822s) · 13:42–18:22
+- [▶ 9 Must Listen Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oVNLCutVTzY&t=1432s) · 23:52–28:32
+- [▶ 10 Must Listen Bhajans | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0u9XFyO7v2o&t=2660s) · 44:20–48:58
+- [▶ 1606 - Sai Bhakti Geet  Vol - 3 | Devotional Hymns and Bhajans | Must Listen](https://www.youtube.com/watch?v=8nq-DrqyJAI&t=1252s) · 20:52–25:25
+- [▶ 1344 - Sai Melodies Vol - 2 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ydGQ-1kFc_g&t=977s) · 16:17–20:53
+- [▶ 1215 - Vibrant Krishna Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ARk8xUudeDk&t=0s) · 0:00–4:33
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=575s) · 9:35–14:09
 
 ## Media Centre
 

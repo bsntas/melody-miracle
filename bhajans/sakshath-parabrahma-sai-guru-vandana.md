@@ -47,6 +47,17 @@ Our salutations at Your divine Lotus feet, Oh Lord Sai. You are our divine prece
 ## Video
 
 - [▶ 184 - Sakshat Parabrahma Sai Guru Vandana Sathya Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=fWM7a-h6UN4)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=2054s) · 34:14–38:05
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=2425s) · 40:25–44:16
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=1711s) · 28:31–32:22
+- [▶ 2615 - Divine Guru Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KwIMDIr4iic&t=814s) · 13:34–17:24
+- [▶ 2573 - Melodious Guru Bhajans Vol - 11 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BNF8WcQC-UY&t=1385s) · 23:05–26:56
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=987s) · 16:27–20:18
+- [▶ 2524 - Divine Guru Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p5d2TaIJtfA&t=1860s) · 31:00–34:51
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=1057s) · 17:37–21:27
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=3084s) · 51:24–55:15
+- [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=206s) · 3:26–7:17
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1506s) · 25:06–28:56
 
 ## Media Centre
 

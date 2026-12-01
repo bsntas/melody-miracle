@@ -49,6 +49,17 @@ Grant me protection, oh Goddess Durga, who rides the lion. Oh Sai Narayani, the
 ## Video
 
 - [▶ 236 - Dehi Sharanam Simhavahini | Radio Sai Bhajans](https://www.youtube.com/watch?v=dXzkAHdk97I)
+- [▶ 2571 - Soothing Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BlgEIrkcQDc&t=0s) · 0:00–5:41
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=250s) · 4:10–9:51
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=581s) · 9:41–15:23
+- [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=0s) · 0:00–5:39
+- [▶ 5 Popular Durga Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kNRfN6DSjOU&t=0s) · 0:00–5:43
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=617s) · 10:17–16:00
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=0s) · 0:00–5:39
+- [▶ 1252 - Meditative Devi bhajans vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o5rso34TYjw&t=0s) · 0:00–5:37
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=493s) · 8:13–13:48
+- [▶ 1079 - Adorable Sai Bhajans Vol - 4 | Bhajans with Soulful Preludes | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mHwBsd5kVDc&t=510s) · 8:30–14:10
+- [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=0s) · 0:00–5:35
 
 ## Media Centre
 

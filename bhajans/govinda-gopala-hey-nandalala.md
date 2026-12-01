@@ -48,6 +48,9 @@ Glory to Lord Krishna also known as Govinda, Gopala, and the one who is the son
 ## Video
 
 - [▶ 65 - Govinda Gopala Hey Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vZm8hM7P1Pw)
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=826s) · 13:46–16:14
+- [▶ 1025 - Krishna Kirtan Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NneLlgBSLpU&t=1013s) · 16:53–19:27
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=209s) · 3:29–5:57
 
 ## Media Centre
 

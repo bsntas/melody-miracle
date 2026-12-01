@@ -46,6 +46,17 @@ O elephant-faced Lord Ganesha, You are the loving son of Mother Gowri and the
 ## Video
 
 - [▶ 166 - Gajanana Hey Shubhanana Gowri Manohara | Radio Sai Bhajans](https://www.youtube.com/watch?v=e1SLOQQtIuw)
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=3566s) · 59:26–1:01:49
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=725s) · 12:05–14:26
+- [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=917s) · 15:17–17:40
+- [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=0s) · 0:00–4:23
+- [▶ 1610- Melodious Sai Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=2YxJ7zQJNYY&t=0s) · 0:00–4:08
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=0s) · 0:00–4:10
+- [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=0s) · 0:00–4:09
+- [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=0s) · 0:00–4:08
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1326s) · 22:06–24:20
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1673s) · 27:53–30:07
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1963s) · 32:43–36:50
 
 ## Media Centre
 

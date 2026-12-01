@@ -51,6 +51,17 @@ Victory to Sai Shyama, the Infant Gopala, our Beloved Lord. Saturate our hearts 
 ## Video
 
 - [▶ 385 - Bala Gopal Jai Jai Sai Shyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=jAEBsHb68TM)
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=795s) · 13:15–18:07
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=944s) · 15:44–20:32
+- [▶ 2505 - Soulful Krishna Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ERs-1RiSbiI&t=907s) · 15:07–20:00
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=0s) · 0:00–4:51
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=1080s) · 18:00–22:43
+- [▶ 2389 - Melodious Krishna Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l1B8CZ49K7M&t=551s) · 9:11–13:56
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=233s) · 3:53–8:36
+- [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=1229s) · 20:29–25:09
+- [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=507s) · 8:27–13:08
+- [▶ 1605 - Soothing Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6WqQ6JmSJFU&t=522s) · 8:42–13:25
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=1244s) · 20:44–25:30
 
 ## Media Centre
 

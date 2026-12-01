@@ -66,8 +66,7 @@ I bow down to Mother Sharada (Saraswathi), the one who bestows education, knowl
 
 ## Video
 
-- [▶ Namo Sharada Namo Sharada Namo Sharada Mata](https://www.youtube.com/shorts/OJLKl2zMUsA)
-- [▶ Namo Sharada Namo Sharada](https://www.youtube.com/shorts/gs_Z5B22fs4)
+- [▶ 1647 - Soothing Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ptqDb7atQYk&t=0s) · 0:00–6:28
 
 ---
 

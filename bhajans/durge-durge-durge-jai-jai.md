@@ -48,6 +48,17 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 ## Video
 
 - [▶ 772 - Durge Durge Durge Jai Jai Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n44glQ5Zmfk)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=1704s) · 28:24–31:45
+- [▶ 2714 - Powerful Durga Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jknIV_fBu18&t=1078s) · 17:58–21:22
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=836s) · 13:56–17:17
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=1130s) · 18:50–22:11
+- [▶ 2578 - Powerful Durga Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JF8Bhhp3wbk&t=1390s) · 23:10–26:32
+- [▶ 2546 - Popular Devi Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SJTLyebZn1s&t=1145s) · 19:05–22:25
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=1570s) · 26:10–29:31
+- [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=2043s) · 34:03–37:23
+- [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=2125s) · 35:25–38:49
+- [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=1218s) · 20:18–23:37
+- [▶ 5 Popular Durga Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kNRfN6DSjOU&t=1051s) · 17:31–21:03
 
 ## Media Centre
 

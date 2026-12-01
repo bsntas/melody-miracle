@@ -41,6 +41,13 @@ Oh Mind! Sing the praises of Lord Vighneshwara (Lord Ganesha) who removes all ob
 ## Video
 
 - [▶ 116 - Vighneshwaram Bhajore | Radio Sai Bhajans](https://www.youtube.com/watch?v=gYGQYY6IiOg)
+- [▶ 2712 - Vighneshwara Prarthana Vol - 5 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=duP24cqCGAw&t=1127s) · 18:47–22:24
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=2169s) · 36:09–39:41
+- [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=0s) · 0:00–3:17
+- [▶ 1355 - Peaceful Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K8xAVxx1rmQ&t=0s) · 0:00–3:28
+- [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=0s) · 0:00–3:29
+- [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=26s) · 0:26–3:53
+- [▶ 1006 - 5 Popular Ganesha Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wYkzmwj_ugg&t=894s) · 14:54–18:27
 
 ## Media Centre
 

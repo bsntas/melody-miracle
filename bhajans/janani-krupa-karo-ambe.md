@@ -52,6 +52,12 @@ Shower Your choicest blessings on us, O Mother Sai. You are the Sovereign Mothe
 ## Video
 
 - [▶ 2069 - Janani Krupa Karo Ambe | Navaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qn34w_d9pkE)
+- [▶ 2595 - Sai Maa Krupa Vol - 3 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6vrBiHUWRQ&t=0s) · 0:00–6:32
+- [▶ 2564 - Divine Devi Bhajans Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=632qXYzZFSI&t=1034s) · 17:14–23:45
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=0s) · 0:00–6:31
+- [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=0s) · 0:00–6:31
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=0s) · 0:00–6:31
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=1564s) · 26:04–32:36
 
 ---
 

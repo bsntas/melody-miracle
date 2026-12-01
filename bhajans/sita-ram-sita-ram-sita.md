@@ -48,6 +48,7 @@ Victory to Lord Rama, who is the crown jewel of Raghu Dynasty, who is the consor
 ## Video
 
 - [▶ 1725 - Sitaram Sitaram Sitaram Radhe Shyam Radhe Shyam Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uw5Wh2yuxo)
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=3415s) · 56:55–1:00:18
 
 ## Media Centre
 

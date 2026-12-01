@@ -43,6 +43,11 @@ O God of Gods, Mahadeva (Shiva), the blue-throated one, You are worshipped by 
 ## Video
 
 - [▶ 523 - Neelakantha Mahadeva Gowri Vandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nd5aJi2khZE)
+- [▶ 2682 - Energetic Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WEx8YTQAwj4&t=478s) · 7:58–10:38
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=2473s) · 41:13–43:53
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=1283s) · 21:23–23:58
+- [▶ 9 Vibrant Shiva Bhajans | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vaL3VwvASNU&t=1835s) · 30:35–33:13
+- [▶ 1107 - Bhajan Bliss Vol - 12 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=XtCtcsnI5YQ&t=475s) · 7:55–10:28
 
 ## Media Centre
 

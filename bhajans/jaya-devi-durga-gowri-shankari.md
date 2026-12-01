@@ -49,6 +49,17 @@ Voctory to Mother Durga who is also known as Gowri, Shankari, Parvathi and 
 ## Video
 
 - [▶ 616 - Jaya Devi Durga Gowri Shankari Parvati | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4C20oqf1rAU)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=1432s) · 23:52–28:24
+- [▶ 2714 - Powerful Durga Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jknIV_fBu18&t=495s) · 8:15–12:46
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=834s) · 13:54–18:26
+- [▶ 2571 - Soothing Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BlgEIrkcQDc&t=532s) · 8:52–13:24
+- [▶ 2518 - Soothing Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vhdkq6uhKF4&t=1238s) · 20:38–25:09
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=1204s) · 20:04–24:35
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=2103s) · 35:03–39:35
+- [▶ 2392 - Soothing Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EUmjKC7BzCQ&t=986s) · 16:26–20:57
+- [▶ 2343 - Popular Devi Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UA9FZGPymlk&t=1173s) · 19:33–24:03
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=810s) · 13:30–18:02
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=587s) · 9:47–14:18
 
 ---
 

@@ -47,6 +47,15 @@ Victory to Lord Rama, the descendant of the Raghu clan, the son of Dasharatha. V
 ## Video
 
 - [▶ 661 - Sri Ram Jaya Ram Jaya Jaya Ram Janaki Jeevana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b9W0oKwFHBk)
+- [▶ 2687 - Jai Sri Ram Vol - 10 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kf3wz8AvPOI&t=653s) · 10:53–15:01
+- [▶ 9 Must Listen Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wJIRKjH-TvE&t=765s) · 12:45–16:53
+- [▶ 2526 - Jai Sri Ram Vol - 7 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JjtI4vN1DVE&t=925s) · 15:25–19:34
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=3508s) · 58:28–1:02:37
+- [▶ 1603 - 5 Vibrant Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GSgGTQ7P-BY&t=570s) · 9:30–13:29
+- [▶ 1317 - Soothing Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYpiKgKINPo&t=891s) · 14:51–18:59
+- [▶ 1309 - Soothing Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fwgNMYnQYjU&t=569s) · 9:29–13:27
+- [▶ 1140 - Soothing Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b01vobgn4h8&t=890s) · 14:50–18:59
+- [▶ 970 - Relaxing Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AxRwJ9VKRQs&t=592s) · 9:52–13:50
 
 ## Media Centre
 

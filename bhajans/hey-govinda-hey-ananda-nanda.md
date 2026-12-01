@@ -46,6 +46,15 @@ Glory to the Lord Gopala (Krishna), son of Nanda. He is ever blissful, having an
 ## Video
 
 - [▶ 659 - Hey Govinda Hey Ananda Nanda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5lIespHbjEM)
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=1087s) · 18:07–20:56
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=2417s) · 40:17–43:05
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=3064s) · 51:04–53:52
+- [▶ 1393 - Soothing Krishna Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5goQXb221Ko&t=560s) · 9:20–12:04
+- [▶ 1382 - Sri Krishna Keerthanam Vol - 3 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=WOKYa6rR9Eg&t=560s) · 9:20–12:04
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=1408s) · 23:28–26:10
+- [▶ 1116 - Blissful Krishna Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=Wyh6dpHJNW4&t=560s) · 9:20–12:05
+- [▶ 960 - Soulful Sai Bhajans Vol - 9 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cb7Q4UDeI6g&t=587s) · 9:47–12:28
+- [▶ 865 - Krishna Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=82cJshYmDWA&t=28s) · 0:28–3:04
 
 ## Media Centre
 

@@ -50,6 +50,17 @@ The divine names of Sai Narayana and Sathya Narayana are most auspicious. Lor
 ## Video
 
 - [▶ 2363 - Sai Narayana Narayana Mangala Naam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wtyKQBdQRZc)
+- [▶ 2734 - 9 Must Listen Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lq1bkWhSa8M&t=2108s) · 35:08–38:42
+- [▶ 2706 - Sai Nama Sankirtana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BHfPDBtibm4&t=1545s) · 25:45–29:19
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=1020s) · 17:00–20:34
+- [▶ 2638 - Vishnu Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NKy_-baMS_Y&t=1094s) · 18:14–21:50
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=573s) · 9:33–13:07
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=2331s) · 38:51–42:25
+- [▶ 2529 - Narayana Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2ilbKiVJ7sA&t=365s) · 6:05–9:39
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=317s) · 5:17–8:51
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=572s) · 9:32–13:06
+- [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=1071s) · 17:51–21:24
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=1087s) · 18:07–21:36
 
 ## Media Centre
 

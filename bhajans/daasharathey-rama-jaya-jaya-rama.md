@@ -45,6 +45,17 @@ Victory to Lord Rama, the Prince of King Dasharatha. Lord Rama is the Jewel of t
 ## Video
 
 - [▶ 349 - Dasharathe Rama Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=Y9bvdpZr5Dw)
+- [▶ 2771 - Pining Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dhz-K94Aolg&t=318s) · 5:18–8:44
+- [▶ 2676 - Pining Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5Pfe7F4swkU&t=318s) · 5:18–8:44
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=2051s) · 34:11–37:37
+- [▶ 2441 - Soothing Rama Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CA066ykOjrw&t=1610s) · 26:50–30:21
+- [▶ 2365 - Pining Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-mQf430akg&t=1201s) · 20:01–23:39
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=3161s) · 52:41–56:03
+- [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=713s) · 11:53–15:19
+- [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=1509s) · 25:09–28:24
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=569s) · 9:29–12:46
+- [▶ 965 - Pining Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K9cUoEyWRc0&t=207s) · 3:27–6:46
+- [▶ 916 - Soothing Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=puV2T2FoAuU&t=292s) · 4:52–8:10
 
 ## Media Centre
 

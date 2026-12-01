@@ -127,6 +127,8 @@ Kōṭi janma kṛtaṃ pāpaṃ smaraṇēna vinaśyati ॥
 
 - [▶ SAMA - 02 | Sri Krishnashtakam | Sri Krishna Janmashtami Special](https://www.youtube.com/watch?v=z2dNZCxwxsk)
 - [▶ Karaoke | SAMA - 02 | Sri Krishnashtakam | Sri Krishna Janmashtami Special](https://www.youtube.com/watch?v=VR3yLaI_f34)
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=0s) · 0:00–4:48
+- [▶ 1067 - Soulful Prayer Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PoOFwryPhy0&t=0s) · 0:00–4:49
 
 ---
 

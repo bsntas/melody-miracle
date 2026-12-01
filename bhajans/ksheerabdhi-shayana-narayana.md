@@ -56,6 +56,12 @@ Chant the Name Lord Narayana who reclines on the Ocean of Milk, consort of Sri L
 
 - [▶ 566 - Ksheerabdhi Shayana Narayana | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QcS6djv-_PI)
 - [▶ 405 - Ksheerabdhi Shayana Narayana Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=WwQsXhB970s)
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=486s) · 8:06–11:18
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=2469s) · 41:09–44:56
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=1742s) · 29:02–32:59
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=2300s) · 38:20–42:05
+- [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=1934s) · 32:14–35:25
+- [▶ 848 - Sri Sathya Sai Avatar Bhajans Vol - 7 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=Rj1vuv31Dhw&t=182s) · 3:02–6:50
 
 ## Media Centre
 

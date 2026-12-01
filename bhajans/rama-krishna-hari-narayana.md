@@ -53,6 +53,13 @@ Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is t
 ## Video
 
 - [▶ 297 - Rama Krishna Hari Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1Z5KYe5cMOM)
+- [▶ 2756 - Bhaja Gopalam Vol - 2 | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Myy2AY6Db7E&t=688s) · 11:28–13:50
+- [▶ 2681 - Sai Nama Sankirtana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rj4KVXhNKbI&t=2217s) · 36:57–39:18
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=2350s) · 39:10–41:31
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=2202s) · 36:42–38:59
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=4663s) · 1:17:43–1:20:10
+- [▶ 1360 - 5 Must Listen Narayana Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uEvvQrKFtng&t=1209s) · 20:09–22:36
+- [▶ 1042 - 5 Popular Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gM9FqcLLs-Y&t=1091s) · 18:11–20:33
 
 ## Media Centre
 

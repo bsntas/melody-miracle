@@ -46,6 +46,11 @@ Victory to the Lords of Lords, Lord Gajanana, the elephant-faced Lord, the belov
 ## Video
 
 - [▶ 278 - Gajavadana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=KxHIpegnt70)
+- [▶ 2768 - Sri Vinayaka Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uJlrmuk--c&t=997s) · 16:37–20:53
+- [▶ 2677 - Ganapathi Prarthana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDh7xAEa8xE&t=706s) · 11:46–16:03
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=269s) · 4:29–8:46
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=1607s) · 26:47–31:02
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=1549s) · 25:49–30:06
 
 ## Media Centre
 

@@ -53,6 +53,16 @@ O mind, chant the name of Vahey Guru, Buddha, Mahavir, Jesus and the Divine 
 
 - [▶ 437 - Buddha Mahaveer Yeshu Sai Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aRcQPCovpWI)
 - [▶ 360 - Buddha Mahaveer Yeshu Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=CM_Fm58qhjE)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=298s) · 4:58–9:37
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=1087s) · 18:07–22:30
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=52s) · 0:52–5:31
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mEU72naD_2c&t=280s) · 4:40–9:17
+- [▶ 2596 - Darshan Music Vol - 6 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cCV1R1Z7J_g&t=857s) · 14:17–18:40
+- [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=404s) · 6:44–11:17
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=0s) · 0:00–4:38
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=4309s) · 1:11:49–1:16:27
+- [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=298s) · 4:58–9:36
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=940s) · 15:40–20:17
 
 ---
 

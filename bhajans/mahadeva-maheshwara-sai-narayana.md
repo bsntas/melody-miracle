@@ -48,6 +48,16 @@ Glory to Lord Sai, the Lord of all worlds, the epitome of compassion, the destr
 
 - [▶ 1351 - Mahadeva Maheshwara Sai Narayana Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fIPfbj7-pLU)
 - [▶ 119 - Mahadeva Maheshwara Sai Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dgcp9QrC9Xk)
+- [▶ 2766 - Soulful Bhajans For Meditation Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pcrYXCzc_54&t=0s) · 0:00–6:18
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=304s) · 5:04–11:22
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=1588s) · 26:28–32:46
+- [▶ 2597 - Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-aGQh9bFbHA&t=921s) · 15:21–20:00
+- [▶ 2594 - Sai Dhyanam Vol - 3 | Ugadi Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FkDzHOz7rUU&t=814s) · 13:34–19:52
+- [▶ 2558 - Blissful Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4O4kCzVOMU&t=658s) · 10:58–17:17
+- [▶ 2535 - Shakti Vol - 10 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vC7ZEprj4yk&t=0s) · 0:00–4:40
+- [▶ 2517 - Divine Echoes | Bhajans for Inner Peace | New Year Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G_nmzISw4_8&t=2035s) · 33:55–40:12
+- [▶ 5 Must Listen Ladies Day Special Offerings Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qQqk4chbszc&t=543s) · 9:03–13:42
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=578s) · 9:38–15:51
 
 ## Media Centre
 

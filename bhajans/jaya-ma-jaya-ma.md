@@ -45,6 +45,11 @@ Hail Praises on Mother who is Shankari at Shirdi and Eshwari at Parthi. Victory 
 - **Album** (Anand Swaroop Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1685787047151.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-anand-swaroop-sai)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708194858823.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma)
 
+## Video
+
+- [▶ 1619 - Sai Maa Vandana Vol - 5 | Special Devi Bhajans](https://www.youtube.com/watch?v=34A2oO2aL2M&t=1128s) · 18:48–23:38
+- [▶ 1181 - Sai Maa Vandana Vol - 2 | Must Listen Special Devi Bhajans](https://www.youtube.com/watch?v=pYOw7wLDE2o&t=365s) · 6:05–12:58
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

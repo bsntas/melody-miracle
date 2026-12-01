@@ -72,6 +72,17 @@ Chant the name of Lord Sai, meditate upon His Lotus Feet, sing the glory of Kesh
 ## Video
 
 - [▶ 198 - Sai Sai Smaran Karo | Radio Sai Bhajans](https://www.youtube.com/watch?v=q-cvC1-XSM8)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=2285s) · 38:05–40:51
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=3925s) · 1:05:25–1:08:09
+- [▶ 9 Must Listen Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=USvV7XuztnQ&t=1600s) · 26:40–29:24
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=559s) · 9:19–12:04
+- [▶ 2520 - Sai Nama Chintan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fMWgvpTGKoI&t=589s) · 9:49–12:34
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=1484s) · 24:44–27:28
+- [▶ 2440 - Guru Krupa Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E9FBYqzvvV4&t=1485s) · 24:45–27:29
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=2203s) · 36:43–39:27
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=3633s) · 1:00:33–1:03:18
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=553s) · 9:13–12:00
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1902s) · 31:42–34:26
 
 ---
 

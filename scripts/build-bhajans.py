@@ -96,14 +96,22 @@ def parse_bhajan(filepath):
             audio_tracks.append({'type': 'main', 'label': '', 'url': t.group(1)})
     audio_url = next((t['url'] for t in audio_tracks if t['type'] == 'main'), None)
 
-    # YouTube videos — "- [▶ Title](https://www.youtube.com/watch?v=ID)" (or /shorts/ID) lines in
+    # YouTube videos — "- [▶ Title](https://www.youtube.com/watch?v=ID)" (or /shorts/ID, or
+    # "…&t=199s) · 3:19–7:44" for a compilation's chapter) lines in
     # the ## Video section (scripts/fetch-youtube.py)
     videos = []
     m = re.search(r'## Video\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---|\Z)', content, re.DOTALL)
     for line in (m.group(1).splitlines() if m else []):
-        t = re.match(r'^- \[▶ (.*)\]\(https://www\.youtube\.com/(watch\?v=|shorts/)([\w-]{11})\)$', line.strip())
+        t = re.match(r'^- \[▶ (.*)\]\(https://www\.youtube\.com/(watch\?v=|shorts/)([\w-]{11})(?:&t=\d+s)?\)'
+                     r'(?: · ([\d:]+)–([\d:]+))?$', line.strip())
         if t:
-            videos.append({'id': t.group(3), 'title': t.group(1), **({'short': True} if t.group(2) == 'shorts/' else {})})
+            v = {'id': t.group(3), 'title': t.group(1)}
+            if t.group(2) == 'shorts/':
+                v['short'] = True
+            if t.group(4):  # a compilation's chapter: "· 3:19–7:44"
+                secs = lambda c: sum(int(n) * 60 ** i for i, n in enumerate(reversed(c.split(':'))))
+                v['start'], v['end'] = secs(t.group(4)), secs(t.group(5))
+            videos.append(v)
 
     # Details table fields
     def get_field(field_name):

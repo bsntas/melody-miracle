@@ -47,6 +47,17 @@ Our first prayers to the Lord of the ganaas, the elephant-faced Lord Ganesh who�
 ## Video
 
 - [▶ 27 - Prathama Vandana Gananatha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eYUwuJxqMBk)
+- [▶ 2719 - Ganapathi Vandana Vol - 13 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uZXTcQG6J3w&t=432s) · 7:12–10:46
+- [▶ 2628 - Soothing Ganesha Bhajans Vol - 6 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cL17rVXqAE&t=918s) · 15:18–18:54
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=1066s) · 17:46–21:20
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=1140s) · 19:00–22:35
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1480s) · 24:40–28:18
+- [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=255s) · 4:15–7:50
+- [▶ 1339- Peaceful Ganesha Bhajans Vol - 3 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=1uUlwIFgOUc&t=0s) · 0:00–3:34
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1572s) · 26:12–29:46
+- [▶ 1263 - Relaxing Sai Bhajans Vol - 11 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ5pDyIYCQE&t=0s) · 0:00–3:34
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=28s) · 0:28–4:01
+- [▶ 1087 - Classic Bhajans Vol - 17 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=T_VNrwP_5JU&t=0s) · 0:00–3:36
 
 ## Media Centre
 

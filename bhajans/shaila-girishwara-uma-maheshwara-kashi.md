@@ -46,6 +46,16 @@ Salutations to Lord Shiva who is the Lord of Kashi (also known as Banares) and t
 
 - [▶ 1022 - Shaila Gireeshwara Uma Maheshwara | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWALxnRwB6w)
 - [▶ 209 - Shaila Gireeshwara Uma Maheshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=zGS3OMqudfk)
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=805s) · 13:25–16:47
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=1517s) · 25:17–28:40
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=3763s) · 1:02:43–1:04:53
+- [▶ 2430 - Vibrant Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xkd2roFEB_A&t=1177s) · 19:37–21:48
+- [▶ 2388 - Energetic Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SzD95phLKjQ&t=1192s) · 19:52–22:02
+- [▶ 1657 - Shiva Namasmarana Vol - 7 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B1j6Q8oMqYk&t=407s) · 6:47–8:55
+- [▶ 1398 - Shiva Vandana Vol - 4 | Start the day with Shiva | Sri Sathya Sai Bhajans #popular](https://www.youtube.com/watch?v=IHnclf4-nXo&t=407s) · 6:47–8:54
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=1663s) · 27:43–29:46
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1884s) · 31:24–33:27
+- [▶ 1127 - In His Divine Voice Vol -2 | Baba Sings #srisathyasaibaba](https://www.youtube.com/watch?v=ALr6GDaznxw&t=669s) · 11:09–14:32
 
 ## Media Centre
 

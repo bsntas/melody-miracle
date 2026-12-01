@@ -48,6 +48,16 @@ Rama nama is the taraka mantra which bestows upon the chanter devotion(Bhakthi) 
 ## Video
 
 - [▶ 784 - Rama Rama Rama Rama Rama Nama Tarakam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D19q_GdgDlw)
+- [▶ 2666 - Rama Nama Smarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=msCT17nVGyo&t=892s) · 14:52–17:48
+- [▶ 2557 - Sri Rama Namam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3yh7l5SVjo&t=759s) · 12:39–15:34
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=3046s) · 50:46–53:41
+- [▶ 2452 - Rama Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XCxDTCNcbLE&t=1500s) · 25:00–27:58
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=5233s) · 1:27:13–1:30:24
+- [▶ 1248 - Nagarasankirtan Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DSW8y1iavVE&t=516s) · 8:36–11:22
+- [▶ 1126 - Rama Namasankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aNgCAWSuFE4&t=641s) · 10:41–13:29
+- [▶ 1040 - Divya Namasankirtan Vol - 2 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DkP8Vxxs32s&t=1108s) · 18:28–21:14
+- [▶ 963 - Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=suL_3Kwxaho&t=312s) · 5:12–7:58
+- [▶ 926 - Nagarasankirtan Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hC3UxPuwA7Q&t=535s) · 8:55–11:41
 
 ## Media Centre
 

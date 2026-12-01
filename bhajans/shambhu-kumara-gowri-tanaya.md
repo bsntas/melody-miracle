@@ -45,6 +45,14 @@ Salutations to Lord Ganesha, the son of Lord Shiva (Shambhu) and Mother Parvath
 ## Video
 
 - [▶ 676 - Shambhukumara Gowri Tanaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gyXIjgLzbaA)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=4615s) · 1:16:55–1:20:17
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=2014s) · 33:34–36:55
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=1038s) · 17:18–20:40
+- [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=1179s) · 19:39–23:07
+- [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=945s) · 15:45–19:08
+- [▶ 1038 - Ganesh Vandana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rz2QolNRVKs&t=1033s) · 17:13–20:33
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=968s) · 16:08–19:31
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=28s) · 0:28–3:35
 
 ---
 

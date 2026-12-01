@@ -48,6 +48,17 @@ Chant the name of the dark-hued Lord Krishna, protector of cows and the beloved 
 ## Video
 
 - [▶ 2379 - Neela Megha Shyama Krishna Gopala Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYXmfOeNNYo)
+- [▶ 2748 - Sai Bhajanamrutam Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5rxkEgN3WfQ&t=832s) · 13:52–17:27
+- [▶ 2742 - Krishna Namamrutham Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UP0ji5FOt3k&t=500s) · 8:20–12:14
+- [▶ 2691 - Bhaja Gopalam | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9op0cp8sQWc&t=265s) · 4:25–7:59
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=1798s) · 29:58–33:32
+- [▶ 2644 - Melodious Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IGB3F7Q5-7k&t=1111s) · 18:31–22:06
+- [▶ 2617 - Soulful Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W3_-7dlu3y4&t=1051s) · 17:31–21:05
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=1460s) · 24:20–27:54
+- [▶ 2537 - Krishna Namamrutham Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EJOZ1nYOK08&t=531s) · 8:51–12:24
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=2601s) · 43:21–47:05
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=1131s) · 18:51–22:24
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=613s) · 10:13–13:46
 
 ## Media Centre
 

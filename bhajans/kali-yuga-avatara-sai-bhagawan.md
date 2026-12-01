@@ -50,6 +50,14 @@ Sing the Glory of Lord Sai, the Incarnation of the Kali Age, son of Mother Esh
 ## Video
 
 - [▶ 1531 - Kaliyuga Avatara Sai Bhagawan | Aradhana Mahotsavam Offering #mustwatch](https://www.youtube.com/watch?v=tdjGeE2toZU)
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=1080s) · 18:00–23:17
+- [▶ 2597 - Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-aGQh9bFbHA&t=607s) · 10:07–15:21
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=377s) · 6:17–11:33
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=428s) · 7:08–12:23
+- [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=0s) · 0:00–5:02
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=0s) · 0:00–5:08
+- [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=1820s) · 30:20–35:34
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=800s) · 13:20–18:33
 
 ## Media Centre
 

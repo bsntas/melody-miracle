@@ -47,6 +47,15 @@ Victory to Thee, O Mother Sai, You are Bliss personified. Bless us all dear Moth
 ## Video
 
 - [▶ 338 - Jaya Ma Ananda Mayi Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=odTzK6z4qOc)
+- [▶ 2641 - Sai Maa Krupa Vol - 4 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YaI08WWVUBs&t=1514s) · 25:14–29:38
+- [▶ 2543 - Sai Maa Krupa Vol - 2 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=irV3cROOTXQ&t=366s) · 6:06–10:26
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=4011s) · 1:06:51–1:11:10
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=1905s) · 31:45–36:04
+- [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=2035s) · 33:55–38:04
+- [▶ 1277 - Sublime Sai Bhajans Vol - 12  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IVCs5NWeZKs&t=0s) · 0:00–4:18
+- [▶ 1161 - Soothing Devi Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_BmhMYgJE2c&t=0s) · 0:00–4:16
+- [▶ 1104 - Divinity Vol - 9 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=ujpF3F03iOE&t=0s) · 0:00–4:19
+- [▶ 840 - Soulful Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jI2HrtaKquk&t=28s) · 0:28–4:38
 
 ## Media Centre
 

@@ -49,6 +49,16 @@ The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and 
 
 - [▶ 2655 - Sheetala Charanam Komala Charanam | Unplugged | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=80QIW09YPM0)
 - [▶ 275 - Sheetala Charanam Komala Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=sSQ4HlI1Mww)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=723s) · 12:03–16:33
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=837s) · 13:57–18:27
+- [▶ 2725 - Divine Darshan Vol - 2 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=O-6D3kdbMtY&t=406s) · 6:46–9:59
+- [▶ 2685 - Sai Bhajanamrutam Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HSGcIu5-ZSU&t=506s) · 8:26–12:56
+- [▶ 2662 - Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HlVhnYNa7Wo&t=0s) · 0:00–5:53
+- [▶ 2573 - Melodious Guru Bhajans Vol - 11 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BNF8WcQC-UY&t=556s) · 9:16–13:46
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=4662s) · 1:17:42–1:22:13
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1237s) · 20:37–25:06
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=760s) · 12:40–17:09
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1135s) · 18:55–23:24
 
 ## Media Centre
 

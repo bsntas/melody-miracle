@@ -50,6 +50,17 @@ Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and 
 ## Video
 
 - [▶ 668 - Karuna Sagara Prema Swaroopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ESTpfEuvhio)
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=678s) · 11:18–16:11
+- [▶ 2653 - Divya Namasankirtan Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qDr8rU60-v4&t=976s) · 16:16–21:09
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=4431s) · 1:13:51–1:18:44
+- [▶ 2558 - Blissful Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4O4kCzVOMU&t=0s) · 0:00–4:53
+- [▶ 2538 - Sai Naam Sumiran Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CKeGyX8013Q&t=596s) · 9:56–14:50
+- [▶ 2517 - Divine Echoes | Bhajans for Inner Peace | New Year Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G_nmzISw4_8&t=1415s) · 23:35–28:28
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=278s) · 4:38–9:31
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=299s) · 4:59–9:53
+- [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=615s) · 10:15–15:08
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=376s) · 6:16–11:09
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=528s) · 8:48–13:41
 
 ## Media Centre
 

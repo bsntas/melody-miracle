@@ -44,6 +44,17 @@ Chant the Holy name of Lord Vittala. Glory to Lord Panduranga, the consort of Ra
 ## Video
 
 - [▶ 1148 - Bhaja Ranga Hare Vitthala | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=1VyMgWWtUHY)
+- [▶ 2785 - Panduranga Bhajans Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kqYQgF_ZZ9A&t=756s) · 12:36–16:10
+- [▶ 2750 - Vitthala Nama Kirtan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QtJZh5TKo3g&t=406s) · 6:46–10:17
+- [▶ 2721 - Panduranga Bhajans Vol - 9 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZpKdESYyxzc&t=697s) · 11:37–15:12
+- [▶ 2684 - Panduranga Bhajans Vol - 8 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nbwj-BCPFUM&t=853s) · 14:13–17:46
+- [▶ 2652 - Vitthal Naam Jap Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c3URhNwqxfQ&t=689s) · 11:29–15:00
+- [▶ 2610 - Vitthal Naam Jap Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gQ2xc7_vZ9M&t=211s) · 3:31–6:57
+- [▶ 2582 - Vitthala Nama Kirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sgofPcB6AYU&t=1034s) · 17:14–20:47
+- [▶ 2554 - Vitthala Nama Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OAHRNZFTlyQ&t=216s) · 3:36–7:07
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=780s) · 13:00–16:35
+- [▶ 2435 - Vitthala Nama Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bNfu2-vMpIg&t=1000s) · 16:40–20:17
+- [▶ 2375 - Vitthala Nama Kirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R1xrTVyOd2E&t=1068s) · 17:48–21:35
 
 ## Media Centre
 

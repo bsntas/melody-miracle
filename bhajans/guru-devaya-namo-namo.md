@@ -52,6 +52,17 @@ Salutations to the Supreme Noble Teacher, Lord Sai, the Supreme Lord, the Lord w
 ## Video
 
 - [▶ 177 - Gurudevaya Namo Namo | Radio Sai Bhajans](https://www.youtube.com/watch?v=-sCC2J89kLs)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=686s) · 11:26–16:02
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=2942s) · 49:02–53:38
+- [▶ 2671 - Divine Guru Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S7g2GaSCjeQ&t=435s) · 7:15–11:51
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=772s) · 12:52–17:29
+- [▶ 2524 - Divine Guru Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p5d2TaIJtfA&t=815s) · 13:35–18:11
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=1616s) · 26:56–31:32
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=1588s) · 26:28–31:04
+- [▶ 2440 - Guru Krupa Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E9FBYqzvvV4&t=996s) · 16:36–21:12
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=515s) · 8:35–13:10
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1336s) · 22:16–26:52
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=2507s) · 41:47–46:24
 
 ## Media Centre
 

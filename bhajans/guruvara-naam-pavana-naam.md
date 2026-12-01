@@ -48,6 +48,17 @@ Sing the names of the Guru - Guru Nanak and Sai Baba; these names purify one's 
 ## Video
 
 - [▶ 400 - Guru Vara Nam Pavana Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=b2A_u90f0XU)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=0s) · 0:00–4:11
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=586s) · 9:46–13:57
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=0s) · 0:00–4:10
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=598s) · 9:58–14:09
+- [▶ 2615 - Divine Guru Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KwIMDIr4iic&t=0s) · 0:00–4:11
+- [▶ 2552 - Guru Krupa Vol - 15 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0E3xvE2u8u8&t=599s) · 9:59–14:05
+- [▶ 2524 - Divine Guru Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p5d2TaIJtfA&t=0s) · 0:00–4:11
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=806s) · 13:26–17:37
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=3538s) · 58:58–1:03:09
+- [▶ 2440 - Guru Krupa Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E9FBYqzvvV4&t=0s) · 0:00–4:11
+- [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=1227s) · 20:27–24:36
 
 ## Media Centre
 

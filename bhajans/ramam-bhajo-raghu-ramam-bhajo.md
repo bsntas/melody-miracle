@@ -53,6 +53,12 @@ Sing the name of Rama, who is the star of the Raghu clan, who is beloved son of 
 ## Video
 
 - [▶ 29 - Ramam Bhajo Raghu Ramam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-bmBv86odWA)
+- [▶ 2746 - Rama Nama Smarana Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vsIA4tBch70&t=761s) · 12:41–15:07
+- [▶ 2624 - Rama Nama Smarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0nZZTZyJPjw&t=1261s) · 21:01–23:38
+- [▶ 2487 - Rama Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZAY4eLAKHnk&t=1377s) · 22:57–25:31
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=1569s) · 26:09–28:35
+- [▶ 1350 - Lilting Sai Bhajans Vol - 13 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hfe3__w9HEY&t=488s) · 8:08–10:33
+- [▶ 1183 - Simple Namavalis Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BPWS-0viAXc&t=491s) · 8:11–10:36
 
 ## Media Centre
 

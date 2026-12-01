@@ -51,6 +51,16 @@ Glory to Goddesses Durga, Lakshmi, Saraswathi and Mother Sai, the Divine Mother
 
 - [▶ 619 - Jai Durga Lakshmi Saraswathi Sai Jaganmata | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N-Vt-8UWMgA)
 - [▶ Jai Durga Lakshmi Saraswathi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #6](https://www.youtube.com/watch?v=OSwLEAXdY8o)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=1294s) · 21:34–23:52
+- [▶ 2714 - Powerful Durga Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jknIV_fBu18&t=940s) · 15:40–17:58
+- [▶ 2648 - Popular Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fq_nEny53Yw&t=1221s) · 20:21–22:41
+- [▶ 2588 - Divine Devi Bhajans Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YycoB8pGw8s&t=1372s) · 22:52–25:14
+- [▶ 2539 - Sri Saraswathi Vandana | Vasant Panchami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y7PLd03tjSA&t=1644s) · 27:24–29:42
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=1956s) · 32:36–34:54
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=3457s) · 57:37–59:56
+- [▶ 2423 - Top 5 Devi Bhajans on Veena | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kOCVbGYgot8&t=855s) · 14:15–17:35
+- [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=1339s) · 22:19–24:31
+- [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=299s) · 4:59–7:17
 
 ## Media Centre
 

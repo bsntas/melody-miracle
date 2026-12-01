@@ -52,6 +52,17 @@ O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protec
 ## Video
 
 - [▶ 319 - Ambika Tanaya Gajanana | Radiosai Bhajans](https://www.youtube.com/watch?v=8p6BCzU35s0)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=1881s) · 31:21–35:45
+- [▶ 2733 - Sri Vinayaka Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGLFPcv2YG4&t=498s) · 8:18–12:43
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=681s) · 11:21–15:45
+- [▶ 2628 - Soothing Ganesha Bhajans Vol - 6 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cL17rVXqAE&t=264s) · 4:24–8:48
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=788s) · 13:08–17:28
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=0s) · 0:00–4:25
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=255s) · 4:15–8:39
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=1123s) · 18:43–23:08
+- [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=0s) · 0:00–4:24
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=880s) · 14:40–19:03
+- [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=878s) · 14:38–19:02
 
 ## Media Centre
 

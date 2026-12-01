@@ -42,12 +42,13 @@ def squash(text, loose=False):
     """Spelling-tolerant key: transliterations of the same word vary a lot
     ("Shree"/"Sri", "Gajaanana"/"Gajanana", "Vittala"/"Vitthala"). Loose keys
     also drop a word's final "a" ("Bhajan"/"Bhajana", "Ram"/"Rama") and read
-    "Mein" as "Mey", which
+    "Mein" as "Mey", "Hain" as "Hai" and "ou" as "au", which
     places more titles but makes more of them collide."""
     s = text.lower()
     if loose:
         s = re.sub(r'(?<=[a-z]{3})a\b', '', s)
         s = re.sub(r'\bmein\b', 'mey', s)   # "Mandir Mein" / "Mandir Mey"
+        s = re.sub(r'\bhain\b', 'hai', s).replace('ou', 'au')  # "Sai Hain" / "Sai Hai", "Kousalya" / "Kausalya"
     s = re.sub(r'ey\b', 'e', s)   # "Harey" → "Hare"
     s = re.sub(r'bhajore\b', 'bhajare', s)
     s = re.sub(r'[^a-z]', '', s)
@@ -146,7 +147,7 @@ def fuzzy(segs, by_key):
         if len(seg) < MIN_FUZZY:
             continue
         for k in by_key:
-            if len(k) < MIN_FUZZY or k[:2] != seg[:2]:
+            if len(k) < MIN_FUZZY or k[0] != seg[0]:
                 continue
             if len(seg) > len(k):
                 r = SequenceMatcher(None, seg[:len(k)], k).ratio()

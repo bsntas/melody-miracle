@@ -48,6 +48,17 @@ Victory to the elephant-headed and the big-bellied Lord Ganesha, the beloved so
 ## Video
 
 - [▶ 204 - Lambodara Jaya Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=0sKjipkZUDE)
+- [▶ 2761 - Ganapathi Vandana Vol - 14 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iR_A5jAk-8A&t=443s) · 7:23–11:42
+- [▶ 2677 - Ganapathi Prarthana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDh7xAEa8xE&t=0s) · 0:00–4:20
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=2748s) · 45:48–50:07
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=442s) · 7:22–11:41
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=1062s) · 17:42–22:02
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=1370s) · 22:50–26:56
+- [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=518s) · 8:38–12:50
+- [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=0s) · 0:00–4:15
+- [▶ 1267 - Prasanthi Mandir Bhajans Vol - 8 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4JXpXEui5TA&t=27s) · 0:27–4:40
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=28s) · 0:28–4:40
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=885s) · 14:45–18:58
 
 ## Media Centre
 

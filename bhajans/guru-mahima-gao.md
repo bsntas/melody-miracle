@@ -50,6 +50,13 @@ Sing about the greatness of the eternal, universal and ever-blissful teacher, Sa
 
 - [▶ 2737 - Guru Mahima Gao | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pUxEms84Pxo)
 - [▶ 407 - Guru Mahima Gao Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=SGsyEWrh4Bc)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=400s) · 6:40–11:54
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=401s) · 6:41–12:03
+- [▶ 2725 - Divine Darshan Vol - 2 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=O-6D3kdbMtY&t=0s) · 0:00–3:04
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=2156s) · 35:56–38:58
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=1114s) · 18:34–21:36
+- [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=395s) · 6:35–9:38
+- [▶ 904 - Guru Vandana Vol - 8 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vBOnPeoEH4I&t=267s) · 4:27–7:29
 
 ## Media Centre
 

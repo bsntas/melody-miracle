@@ -49,6 +49,15 @@ Bow down to Lord Shiva who gives happiness and prosperity and who is the best
 ## Video
 
 - [▶ 353 - Om Shivaya Om Shivaya | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AndQpOkR07s)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=5355s) · 1:29:15–1:31:12
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=1533s) · 25:33–27:35
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=2848s) · 47:28–49:23
+- [▶ 1798 - Shiva Mahima Vol - 12 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2RHqfrUSfn8&t=1628s) · 27:08–29:18
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=2258s) · 37:38–39:28
+- [▶ 1357 - The Voice of Yuga Avatar Vol - 1 | Baba Sings | Popular Bhajans](https://www.youtube.com/watch?v=K37X5C1Gnvg&t=837s) · 13:57–15:47
+- [▶ 1024 - Drive with Sri Sathya Sai Vol - 4 | Roadtrip Playlist | Must Listen](https://www.youtube.com/watch?v=F8w_UNtaF1M&t=2150s) · 35:50–37:50
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=738s) · 12:18–14:07
+- [▶ 866 - Meditative Shiva Bhajans Vol - 3 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0eRy8VpQrFc&t=1212s) · 20:12–22:15
 
 ## Media Centre
 

@@ -47,6 +47,11 @@ O Lord Hanuman, the son of Kesari and Anjana, You are the most powerful. Victo
 ## Video
 
 - [▶ 2442 - Vayu Kumara Vanara Veera | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e9doeKCYHII)
+- [▶ 2772 - Sai Bhajanamrutam Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0hh-npRRRM0&t=1172s) · 19:32–23:22
+- [▶ 2734 - 9 Must Listen Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lq1bkWhSa8M&t=1878s) · 31:18–35:08
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=2221s) · 37:01–40:51
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=987s) · 16:27–20:17
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=3133s) · 52:13–56:02
 
 ## Media Centre
 

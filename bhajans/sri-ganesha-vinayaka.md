@@ -47,6 +47,17 @@ Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obst
 ## Video
 
 - [▶ 138 - Sri Ganesha Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=9-tuCDaXFvc)
+- [▶ 2768 - Sri Vinayaka Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uJlrmuk--c&t=0s) · 0:00–3:31
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=264s) · 4:24–7:55
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=0s) · 0:00–3:31
+- [▶ 2635 - Melodious Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wRyLdCX7iEc&t=700s) · 11:40–15:11
+- [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=515s) · 8:35–12:07
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=1301s) · 21:41–25:09
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=2415s) · 40:15–43:48
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=956s) · 15:56–19:27
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=0s) · 0:00–3:31
+- [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=255s) · 4:15–7:46
+- [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=0s) · 0:00–3:27
 
 ## Media Centre
 

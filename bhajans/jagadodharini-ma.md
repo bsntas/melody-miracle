@@ -51,6 +51,17 @@ O Divine Mother, You are the nourisher and charmer of the Universe. You are the 
 ## Video
 
 - [▶ 723 - Jagadoddharini Mata Durga | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QOuCdasKTxI)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=550s) · 9:10–13:41
+- [▶ 2707 - Popular Devi Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ph4KBobvytQ&t=801s) · 13:21–17:53
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=301s) · 5:01–9:33
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=0s) · 0:00–4:24
+- [▶ 2574 - Sai Mata Jagajjanani Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQ_bH57qAHo&t=743s) · 12:23–16:54
+- [▶ 2546 - Popular Devi Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SJTLyebZn1s&t=717s) · 11:57–16:28
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=3242s) · 54:02–58:25
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=478s) · 7:58–12:29
+- [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=989s) · 16:29–21:01
+- [▶ 2364 - Sai Mata Jagajjanani Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjGnl3343cY&t=869s) · 14:29–18:57
+- [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=1021s) · 17:01–21:32
 
 ## Media Centre
 

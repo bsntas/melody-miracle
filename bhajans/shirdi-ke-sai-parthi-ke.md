@@ -47,6 +47,15 @@ O Lord Sai, Shirdi and Parthi are Your abodes. You are our loving Sai Baba. Y
 ## Video
 
 - [▶ 593 - Shirdi Ke Sai Parthi Ke Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j2Q8sgTZMYM)
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=1018s) · 16:58–21:22
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=1001s) · 16:41–21:05
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=2932s) · 48:52–53:14
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=824s) · 13:44–18:08
+- [▶ 1397 - Meditative Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EfJeRe5R2q8&t=0s) · 0:00–4:16
+- [▶ 1365 - Relaxing Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XkzMot3zugc&t=252s) · 4:12–8:29
+- [▶ 1100 - Sai Glory | Thursday Special Video | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=AsPP9w9o7QE&t=0s) · 0:00–4:18
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=1217s) · 20:17–24:32
+- [▶ 871 - Prathah Smaranam Sai Ramam Vol - 4 | Sai Bhajans for Early Morning Vibes](https://www.youtube.com/watch?v=ZbfO9GYBEsM&t=648s) · 10:48–15:02
 
 ## Media Centre
 

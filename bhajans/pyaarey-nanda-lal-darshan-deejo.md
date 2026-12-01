@@ -46,6 +46,15 @@ O loving Lord Krishna, kindly present Thyself. O the beloved Prince of Nanda 
 ## Video
 
 - [▶ 294 - Pyare Nandalal Darshan Deejo | Radio Sai Bhajans](https://www.youtube.com/watch?v=FPeCQo-bFSc)
+- [▶ 2572 - Krishna Namamrutham Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX2JFp7_MEY&t=782s) · 13:02–16:14
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=3962s) · 1:06:02–1:09:15
+- [▶ 2380 - Sai Naam Sumiran Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gpJ_ssBRksY&t=872s) · 14:32–17:43
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1434s) · 23:54–26:58
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=776s) · 12:56–16:07
+- [▶ 1236 - Peaceful Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S5f5pLjWQLQ&t=773s) · 12:53–15:58
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=778s) · 12:58–16:02
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=1605s) · 26:45–29:52
+- [▶ 851- Bhajan Bliss Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sDjv2hQSPQA&t=198s) · 3:18–6:22
 
 ## Media Centre
 

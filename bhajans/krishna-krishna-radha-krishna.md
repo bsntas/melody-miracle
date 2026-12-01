@@ -42,6 +42,17 @@ Chant the name of Lord Krishna, the one with flute with His consort Radha, the 
 ## Video
 
 - [▶ 531 - Krishna Krishna Radha Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HtSRD6Z09uo)
+- [▶ 2756 - Bhaja Gopalam Vol - 2 | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Myy2AY6Db7E&t=343s) · 5:43–8:17
+- [▶ 2683 - Krishna Namamrutham Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6JScTITuMjo&t=837s) · 13:57–16:31
+- [▶ 2572 - Krishna Namamrutham Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX2JFp7_MEY&t=1129s) · 18:49–21:23
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=4011s) · 1:06:51–1:09:25
+- [▶ 1853 - Sai Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=grlO8zHtYbU&t=1829s) · 30:29–33:03
+- [▶ 1726 - 5 Popular Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8huaxisoAU4&t=446s) · 7:26–10:00
+- [▶ 1610- Melodious Sai Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=2YxJ7zQJNYY&t=674s) · 11:14–13:40
+- [▶ 1608 - Sree Krishna Keerthanam Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=Nw52VanHNyA&t=0s) · 0:00–2:27
+- [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=674s) · 11:14–13:41
+- [▶ 1361 - Moving Melodies Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AulPrMu8UBQ&t=259s) · 4:19–6:46
+- [▶ 1334 - Rejuvenating Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9JCmZdfIxwc&t=259s) · 4:19–6:46
 
 ## Media Centre
 

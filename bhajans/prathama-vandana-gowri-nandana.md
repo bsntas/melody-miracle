@@ -48,6 +48,13 @@ Foremost obeisance to Lord Ganesh, the beloved Prince of Lord Shiva and Mother
 ## Video
 
 - [▶ 518 - Prathama Vandana Gowri Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFcfAdg621w)
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=266s) · 4:26–8:40
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=1302s) · 21:42–25:56
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=0s) · 0:00–4:15
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=564s) · 9:24–13:39
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=0s) · 0:00–4:15
+- [▶ 1347 - Vibrant Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=oNkInQGIIUE&t=0s) · 0:00–4:11
+- [▶ 858 - Ganesh Vandana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZflxruMAsSY&t=28s) · 0:28–4:30
 
 ---
 

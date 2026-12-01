@@ -43,6 +43,12 @@ O young Lord Ganesh, the elephant-headed son of Mother Bhavani (Parvathi), 
 ## Video
 
 - [▶ 152 - Bhavani Nandana Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=wIqpO56m6Tw)
+- [▶ 2761 - Ganapathi Vandana Vol - 14 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iR_A5jAk-8A&t=1081s) · 18:01–20:05
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=920s) · 15:20–17:18
+- [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=1060s) · 17:40–19:39
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1460s) · 24:20–26:12
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1807s) · 30:07–31:59
+- [▶ 926 - Nagarasankirtan Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hC3UxPuwA7Q&t=28s) · 0:28–2:16
 
 ## Media Centre
 

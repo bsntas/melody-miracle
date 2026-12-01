@@ -58,6 +58,11 @@ Chant the name of Lord Rama and Lord Sai of Puttaparthi. O Lord Rama, nectarine
 ## Video
 
 - [▶ 26 - Rama Rama Sai Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_JTTjvdfU9A)
+- [▶ 2746 - Rama Nama Smarana Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vsIA4tBch70&t=907s) · 15:07–18:20
+- [▶ 2487 - Rama Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZAY4eLAKHnk&t=989s) · 16:29–19:41
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=874s) · 14:34–17:46
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=2070s) · 34:30–37:38
+- [▶ 1260 - 5 Popular Rama Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CVaLepLz4jg&t=1175s) · 19:35–22:53
 
 ## Media Centre
 

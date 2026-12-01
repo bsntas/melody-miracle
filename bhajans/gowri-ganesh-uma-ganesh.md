@@ -55,6 +55,15 @@ Chant the name of Lord Ganesh, the beloved son of Mother Gowri. I surrender to T
 ## Video
 
 - [▶ 219 - Gowri Ganesh Uma Ganesh | Radio Sai Bhajans](https://www.youtube.com/watch?v=aMVYpVMTthM)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=4817s) · 1:20:17–1:22:35
+- [▶ 2593 - Ganapathi Prarthana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pun5mXUI9w4&t=1007s) · 16:47–18:59
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=1001s) · 16:41–18:54
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=1240s) · 20:40–23:01
+- [▶ 1616- Peaceful Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=5CuWSfeSuQE&t=557s) · 9:17–11:27
+- [▶ 1294 - Ganesh Vandana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lyFg3HY_n0I&t=556s) · 9:16–11:20
+- [▶ 1224 - Simple Namavalis Vol - 9 | Sri Sathya Sai Bhajans #worldmusicday](https://www.youtube.com/watch?v=EPL6tnISjK4&t=0s) · 0:00–2:08
+- [▶ 1082 - Sai Namasmarana Vol - 4 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=KxfsBtDNEv8&t=0s) · 0:00–2:05
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=27s) · 0:27–2:29
 
 ---
 

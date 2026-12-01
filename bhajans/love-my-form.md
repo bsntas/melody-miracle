@@ -45,6 +45,13 @@ Shirdi Baba, Sathya Baba, Prema Baba Jai Jai
 - [▶ 680 - Love is My form | Baba Sings | Christmas Eve Special](https://www.youtube.com/watch?v=oGKb1gDINIQ)
 - [▶ 412 - Love is My Form Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=Bg9soeaun_s)
 - [▶ 291 - Love is My Form | Radio Sai Bhajans](https://www.youtube.com/watch?v=JavhkOZ2DNM)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=5169s) · 1:26:09–1:29:15
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=5366s) · 1:29:26–1:31:32
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=0s) · 0:00–3:09
+- [▶ 2597 - Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-aGQh9bFbHA&t=1200s) · 20:00–22:17
+- [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=0s) · 0:00–3:05
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=3404s) · 56:44–59:46
+- [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=954s) · 15:54–18:08
 
 ## Media Centre
 

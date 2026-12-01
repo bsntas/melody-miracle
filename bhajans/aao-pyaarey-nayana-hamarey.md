@@ -50,6 +50,7 @@ Welcome, O Beloved Lord Sai, You are our protector. Without You, there is no 
 ## Video
 
 - [▶ 2625 - Aao Pyare Nayan Hamare Unplugged | Indonesian Version | Ladies Day Special](https://www.youtube.com/watch?v=Iao5MUuii7M)
+- [▶ 2662 - Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HlVhnYNa7Wo&t=353s) · 5:53–10:16
 
 ---
 

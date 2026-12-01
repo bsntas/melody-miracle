@@ -45,6 +45,17 @@ Glory to Lord Ganesha, the bestower of auspiciousness, Lord of the Ganaas, the v
 ## Video
 
 - [▶ 227 - Mangala Dayaka Hey Gananatha | Radio Sai Bhajans](https://www.youtube.com/watch?v=kLTCd3qpnWg)
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=475s) · 7:55–11:36
+- [▶ 2649 - Soothing Ganesha Bhajans Vol - 7 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E7yY05YbjDI&t=570s) · 9:30–13:11
+- [▶ 5 Popular Ganesha Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hQisv-aR9Os&t=0s) · 0:00–3:36
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=763s) · 12:43–16:24
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=2586s) · 43:06–46:48
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=1411s) · 23:31–27:13
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=0s) · 0:00–3:33
+- [▶ 1343- Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-OM3RJkOMvw&t=0s) · 0:00–3:35
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=225s) · 3:45–7:18
+- [▶ 1276 - Peaceful Ganesha Bhajans Vol - 2 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=dTQiWD_WZ0k&t=0s) · 0:00–3:34
+- [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=207s) · 3:27–7:02
 
 ## Media Centre
 

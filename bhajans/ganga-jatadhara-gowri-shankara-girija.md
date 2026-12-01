@@ -58,6 +58,8 @@ Glory to Lord Shankara, who bears the Holy Ganges in His hair and whose consort 
 ## Video
 
 - [▶ 1837 - Gangajatadhara Gowri Shankara | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eg9hm2FKDBk)
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=163s) · 2:43–8:02
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=4767s) · 1:19:27–1:24:46
 
 ## Media Centre
 

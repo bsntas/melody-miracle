@@ -50,6 +50,10 @@ Victory to Lord Krishna, the one who moves about through thick shrubs, on the ba
 ## Video
 
 - [▶ 981 - Jaya Krishna Kunjavihari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gZEeLRMLg8M)
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=1936s) · 32:16–35:21
+- [▶ 1266 - Divine Melodies Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l4fEbY1p4Fk&t=732s) · 12:12–15:21
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=734s) · 12:14–15:26
+- [▶ 1062 - Divine Melodies | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2Z3nJ9eUko&t=523s) · 8:43–11:58
 
 ## Media Centre
 

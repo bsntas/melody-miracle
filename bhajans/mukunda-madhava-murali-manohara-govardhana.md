@@ -45,6 +45,13 @@ Salutations to you Oh beautiful Lord Sai Krishna. you were worshipped by Gopikas
 ## Video
 
 - [▶ 1196 - Mukunda Madhava Murali Manohara Govardhana Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aj4QL0YHB0k)
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=2376s) · 39:36–44:16
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=2548s) · 42:28–47:07
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=1471s) · 24:31–29:10
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=1180s) · 19:40–24:21
+- [▶ 1726 - 5 Popular Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8huaxisoAU4&t=600s) · 10:00–14:36
+- [▶ 1605 - Soothing Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6WqQ6JmSJFU&t=1065s) · 17:45–22:21
+- [▶ 1244 - Rejuvenating Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2xQOS1A7VP4&t=0s) · 0:00–4:33
 
 ## Media Centre
 

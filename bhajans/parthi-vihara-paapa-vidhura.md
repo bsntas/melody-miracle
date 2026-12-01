@@ -49,6 +49,16 @@ O Lord Sai who resides at Parthi, the very surrender to Thy Feet destroys our 
 ## Video
 
 - [▶ 1885 - Parthivihara Papavidoora | Eid Ul-Fitr Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3G6vgCzh2OA)
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=662s) · 11:02–16:58
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=1370s) · 22:50–28:47
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=402s) · 6:42–12:36
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=542s) · 9:02–14:56
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=710s) · 11:50–17:40
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=2667s) · 44:27–50:23
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=713s) · 11:53–17:49
+- [▶ 9 Must Listen Sai Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=x6FBctNrdUA&t=1256s) · 20:56–26:48
+- [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=1285s) · 21:25–27:22
+- [▶ 9 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XntTmFBZaA&t=1688s) · 28:08–34:02
 
 ## Media Centre
 

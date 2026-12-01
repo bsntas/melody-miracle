@@ -48,6 +48,16 @@ Come and grant me Your Vision in the altar of my mind, O Sai Bhagawan. Chant th
 ## Video
 
 - [▶ 592 - Man Mandir Mein Aao Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wDjNMp4fCQg)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=1907s) · 31:47–35:38
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=0s) · 0:00–3:57
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=2696s) · 44:56–48:52
+- [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=0s) · 0:00–3:56
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=220s) · 3:40–7:36
+- [▶ 1656 - Divine Meditation | #prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IQdIYfuDYdE&t=1082s) · 18:02–21:53
+- [▶ 1130 - Peaceful Sai Bhajans Vol - 13 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9_Xb8tCi39k&t=522s) · 8:42–12:30
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=33s) · 0:33–4:19
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=28s) · 0:28–4:12
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=215s) · 3:35–7:20
 
 ---
 

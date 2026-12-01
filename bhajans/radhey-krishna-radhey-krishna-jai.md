@@ -50,6 +50,17 @@ Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victor
 ## Video
 
 - [▶ 701 - Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wxjFIL1YUTY)
+- [▶ 10 Most Popular Krishna Bhajans | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7gynQfLEeEw&t=1817s) · 30:17–36:01
+- [▶ 2756 - Bhaja Gopalam Vol - 2 | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Myy2AY6Db7E&t=0s) · 0:00–5:43
+- [▶ 2683 - Krishna Namamrutham Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6JScTITuMjo&t=0s) · 0:00–5:43
+- [▶ 2617 - Soulful Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W3_-7dlu3y4&t=1265s) · 21:05–26:51
+- [▶ 2592 - Sai Krishna Namamrutham Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I-1ixoniUVw&t=234s) · 3:54–9:37
+- [▶ 2522 - Krishna Namamrutham | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ppk0kMbVs38&t=242s) · 4:02–9:45
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=3606s) · 1:00:06–1:05:49
+- [▶ 2334 - Melodious Krishna Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wSH-4BHTu7M&t=540s) · 9:00–14:41
+- [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=202s) · 3:22–8:59
+- [▶ 1099 -  5 Popular Krishna Bhajans Vol - 2 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mhwyrGqvE4A&t=240s) · 4:00–9:34
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1693s) · 28:13–29:33
 
 ## Media Centre
 

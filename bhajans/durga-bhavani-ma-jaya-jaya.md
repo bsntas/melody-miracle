@@ -47,6 +47,16 @@ Victory to Mother Sai who is verily Mother Durga (Parvathi). Victory to the Divi
 
 - [▶ Durga Bhavani Ma Jaya Jaya Sai Ma | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #8](https://www.youtube.com/watch?v=-QJvifXeuLA)
 - [▶ 366 - Durga Bhavani Ma Jaya Jaya Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=QPwrwHJcxdA)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=300s) · 5:00–9:10
+- [▶ 2725 - Divine Darshan Vol - 2 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=O-6D3kdbMtY&t=184s) · 3:04–6:46
+- [▶ 2714 - Powerful Durga Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jknIV_fBu18&t=245s) · 4:05–8:15
+- [▶ 2693 - Divine Devi Bhajans Vol - 15 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6KPbmLNlg6U&t=1295s) · 21:35–25:48
+- [▶ 2648 - Popular Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fq_nEny53Yw&t=798s) · 13:18–17:27
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=264s) · 4:24–8:29
+- [▶ 2588 - Divine Devi Bhajans Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YycoB8pGw8s&t=577s) · 9:37–13:47
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=1310s) · 21:50–26:02
+- [▶ 2532 - Divine Devi Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KPHhsw8wvlM&t=561s) · 9:21–13:30
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=921s) · 15:21–19:31
 
 ## Media Centre
 

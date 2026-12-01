@@ -67,7 +67,9 @@ Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the nam
 
 ## Video
 
-- [▶ Sai Nam Bolo Govinda Nam Bolo](https://www.youtube.com/shorts/12Mr0dRv25c)
+- [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=597s) · 9:57–14:07
+- [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=970s) · 16:10–20:32
+- [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=964s) · 16:04–20:14
 
 ---
 

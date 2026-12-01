@@ -43,6 +43,17 @@ Glory to the revered preceptor Mahadeva, who is the embodiment of Mother, Father
 ## Video
 
 - [▶ 379 - Jai Jai Guru Deva Sri Sai Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=E3aeGQQ5b5A)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=993s) · 16:33–21:43
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=2115s) · 35:15–40:25
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=1126s) · 18:46–23:56
+- [▶ 2615 - Divine Guru Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KwIMDIr4iic&t=1044s) · 17:24–22:34
+- [▶ 2573 - Melodious Guru Bhajans Vol - 11 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BNF8WcQC-UY&t=826s) · 13:46–18:56
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=206s) · 3:26–8:35
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=219s) · 3:39–8:49
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=3393s) · 56:33–1:01:42
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=0s) · 0:00–5:04
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1029s) · 17:09–22:16
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1681s) · 28:01–33:10
 
 ## Media Centre
 

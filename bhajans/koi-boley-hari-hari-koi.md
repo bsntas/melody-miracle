@@ -49,6 +49,17 @@ Some may call God as Hari while some others may call Ram. Some may say Durga Kaa
 ## Video
 
 - [▶ 242 - Koi Bole Hari Hari Koi Bole Ram Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=-wdqRpVX02E)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=2438s) · 40:38–45:32
+- [▶ 2611 - Sai Bhajanamrutam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ued528Z2fxs&t=897s) · 14:57–19:51
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=1911s) · 31:51–36:49
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=364s) · 6:04–10:56
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=1255s) · 20:55–25:53
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=2121s) · 35:21–40:07
+- [▶ 1596 - 5 Vibrant Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ja9SxX9Yxdg&t=558s) · 9:18–14:15
+- [▶ 1390 - Sai Melodies Vol - 3 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=bhBwP0EbfGg&t=171s) · 2:51–7:42
+- [▶ 1355 - Peaceful Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K8xAVxx1rmQ&t=486s) · 8:06–12:57
+- [▶ 1247 - 5 Popular Sarvadharma Bhajans Vol - 3 | Must Listen | Devotional](https://www.youtube.com/watch?v=S75rlgjr9hU&t=281s) · 4:41–9:31
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=1707s) · 28:27–33:17
 
 ## Media Centre
 

@@ -47,6 +47,14 @@ O Lord Krishna, You are the one who is adorned with the crown of peacock feath
 ## Video
 
 - [▶ 1998 - Parthipuri Mein Janam Liya Jo Sai Baba Nam Hain | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wnJ7KpDhcyY)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=2273s) · 37:53–41:08
+- [▶ 2730 - Sai Nama Sankirtana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zllrJW6odrc&t=2376s) · 39:36–42:50
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=1324s) · 22:04–25:11
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=9040s) · 2:30:40–2:33:45
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=1951s) · 32:31–36:37
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=3373s) · 56:13–59:18
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=1901s) · 31:41–34:47
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=1845s) · 30:45–33:50
 
 ---
 

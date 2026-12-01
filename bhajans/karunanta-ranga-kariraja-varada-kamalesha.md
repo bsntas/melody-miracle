@@ -46,6 +46,15 @@ Glory to the lotus-eyed and compassionate Lord Sai Rama, the one who saved the e
 ## Video
 
 - [▶ 157 - Karunantaranga Karirajavarada | Radio Sai Bhajans](https://www.youtube.com/watch?v=Qj8KBo_n7S4)
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=2012s) · 33:32–37:01
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=1772s) · 29:32–33:00
+- [▶ 2391 - Sai Nama Kirtan Vol - 14 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YvIYfZwq6vg&t=2254s) · 37:34–41:02
+- [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=1104s) · 18:24–21:52
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=1186s) · 19:46–23:03
+- [▶ 1396 - Namasmarana Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0a37M0PTONQ&t=537s) · 8:57–12:25
+- [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=0s) · 0:00–3:22
+- [▶ 1105 - Lilting Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=J4mO_W04ciI&t=538s) · 8:58–12:25
+- [▶ 890 - Peaceful Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o1oiUkefEyo&t=578s) · 9:38–13:00
 
 ## Media Centre
 

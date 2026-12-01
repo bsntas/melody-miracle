@@ -45,6 +45,15 @@ Oh Rama the son of Kausalya, you are verily the ocean of compassion. Oh Sai Rama
 ## Video
 
 - [▶ 1654 - Karuna Samudra Sri Rama | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AesYaRP9MfU)
+- [▶ 2771 - Pining Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dhz-K94Aolg&t=794s) · 13:14–15:40
+- [▶ 2739 - Soothing Rama Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3MnxFaX3rl4&t=502s) · 8:22–10:46
+- [▶ 2701 - Pining Rama Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oQmO9rSbHLY&t=537s) · 8:57–11:22
+- [▶ 2666 - Rama Nama Smarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=msCT17nVGyo&t=321s) · 5:21–7:45
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=2036s) · 33:56–36:21
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=1864s) · 31:04–33:28
+- [▶ 2498 - Soothing Rama Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RxTXfAlq4Uc&t=1124s) · 18:44–20:59
+- [▶ 2441 - Soothing Rama Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CA066ykOjrw&t=1466s) · 24:26–26:50
+- [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=1388s) · 23:08–25:32
 
 ## Media Centre
 

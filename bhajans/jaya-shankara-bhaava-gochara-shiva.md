@@ -63,6 +63,11 @@ Glory to Shankara who is beyond senses, Lord of Chidambaram (Holy place in India
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955600977.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-sumukh-nandan)
 - **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_11_SHIVA_JAYA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fea)
 
+## Video
+
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=0s) · 0:00–4:15
+- [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=0s) · 0:00–4:16
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

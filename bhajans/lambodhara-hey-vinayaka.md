@@ -44,6 +44,16 @@ Glory be to the Lord of the Ganas, Lord Ganesha, the remover of obstacles, son o
 ## Video
 
 - [▶ 155 - Lambodara Hey Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=7UnBk6IElAw)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=3835s) · 1:03:55–1:07:59
+- [▶ 2733 - Sri Vinayaka Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGLFPcv2YG4&t=255s) · 4:15–8:18
+- [▶ 2565 - Ganapathi Prarthana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YrMiuDki7-0&t=931s) · 15:31–19:34
+- [▶ 2523 - Melodious Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-vEipZaGFw&t=634s) · 10:34–14:38
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=1300s) · 21:40–25:44
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=1167s) · 19:27–23:31
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=31s) · 0:31–4:24
+- [▶ 1354 - Divine Melodies Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPj5nQqC1Yc&t=0s) · 0:00–3:55
+- [▶ 1226- Soulful Prayer Vol - 6 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_Od2nncRxhM&t=0s) · 0:00–4:00
+- [▶ 1047 - Melodious Sai Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7uStNlL7src&t=27s) · 0:27–4:21
 
 ## Media Centre
 

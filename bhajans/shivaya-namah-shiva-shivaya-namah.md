@@ -51,6 +51,15 @@ Chant "Shivaya Namah Shiva" every moment of your life. Salutations to Lord Shiv
 ## Video
 
 - [▶ 2103 - Shivaya Namah Shiva Shivaya Namah Shiva Shivaya Namah Om Namah Shivaya](https://www.youtube.com/watch?v=Bkmj4uxy7ow)
+- [▶ 2780 - Vibrant Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZmkK01LqwFQ&t=1175s) · 19:35–21:56
+- [▶ 2703 - Most Popular Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JYG1eghUUu8&t=1142s) · 19:02–21:20
+- [▶ 2675 - Most Popular Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fxz09T1ma_I&t=895s) · 14:55–17:12
+- [▶ 2633 - Vibrant Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AH3LiP0u2fg&t=1304s) · 21:44–24:00
+- [▶ 2605 - Vibrant Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bLaJAcRCM3c&t=1084s) · 18:04–20:29
+- [▶ 2561 - Most Popular Shiva Bhajans Vol - 2 | Maha Shivaratri Special Offering](https://www.youtube.com/watch?v=S9xLyTshxhg&t=3611s) · 1:00:11–1:02:27
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=1661s) · 27:41–29:58
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=391s) · 6:31–8:48
+- [▶ 2367 - Vibrant Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=---_WU40DW4&t=1117s) · 18:37–20:59
 
 ## Media Centre
 

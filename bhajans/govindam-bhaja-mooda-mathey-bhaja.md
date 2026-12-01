@@ -48,6 +48,11 @@ O mind pray to Govinda (Krishna), the protector of cows. O mind, when the time
 ## Video
 
 - [▶ 596 - Govindam Bhaja Moodhamate | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n607OgN3YLY)
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=3696s) · 1:01:36–1:03:46
+- [▶ 1357 - The Voice of Yuga Avatar Vol - 1 | Baba Sings | Popular Bhajans](https://www.youtube.com/watch?v=K37X5C1Gnvg&t=243s) · 4:03–6:10
+- [▶ 1138 - Avatara Vaibhavam Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=Og2lZi3n17w&t=837s) · 13:57–16:12
+- [▶ 946 - Baba Sings Krishna Bhajans Vol - 2 | Thursday Special Video](https://www.youtube.com/watch?v=kopz8LcNjgw&t=265s) · 4:25–6:33
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=603s) · 10:03–12:18
 
 ## Media Centre
 

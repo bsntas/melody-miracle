@@ -45,6 +45,16 @@ Sing (chant) the name of Lord Shiva and the name of Sai Ram.
 ## Video
 
 - [▶ 316 - Hara Hara Hara Hara Namami Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=DuY7OBRIMHs)
+- [▶ 2668 - Energetic Shankara Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyQ6Kdg7Fag&t=484s) · 8:04–11:25
+- [▶ 2640 - Energetic Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GJUXFvVcu4s&t=630s) · 10:30–13:51
+- [▶ 2577 - Energetic Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ajcO5Q4qi3c&t=667s) · 11:07–14:29
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=4152s) · 1:09:12–1:12:34
+- [▶ 1798 - Shiva Mahima Vol - 12 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2RHqfrUSfn8&t=832s) · 13:52–17:13
+- [▶ 1599 - Relaxing Sai Bhajans Vol - 17 _ Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Ax3uHYJRSM&t=882s) · 14:42–18:04
+- [▶ 1412 - Shiva Mahima Vol - 5 | Soulful Shiva Bhajans](https://www.youtube.com/watch?v=M41g6CmhvX8&t=201s) · 3:21–6:36
+- [▶ 1344 - Sai Melodies Vol - 2 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ydGQ-1kFc_g&t=1253s) · 20:53–24:14
+- [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=233s) · 3:53–7:11
+- [▶ 936 - 5 Vibrant Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=45NXbw7PV4c&t=228s) · 3:48–7:03
 
 ## Media Centre
 

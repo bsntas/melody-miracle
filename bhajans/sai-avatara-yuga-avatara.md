@@ -52,6 +52,17 @@ O Supreme Lord Sai, O Incarnation of this Kali Age, You are the protector of
 ## Video
 
 - [▶ 250 - Sai Avatara Yuga Avatara | Radio Sai Bhajans](https://www.youtube.com/watch?v=RakNJAGTX5M)
+- [▶ 2611 - Sai Bhajanamrutam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ued528Z2fxs&t=0s) · 0:00–6:11
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=3691s) · 1:01:31–1:07:47
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=0s) · 0:00–6:17
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=0s) · 0:00–6:16
+- [▶ 1736 - Avatara Vaibhavam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ocNAe7COHSs&t=138s) · 2:18–8:34
+- [▶ 1625 - Meditative Guru Bhajans Vol - 3 | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=utpP03LBIWs&t=1090s) · 18:10–24:18
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=0s) · 0:00–6:08
+- [▶ 1282 - Heart Touching Sai Bhajans Vol - 16 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=uBLz6Sr1gXY&t=0s) · 0:00–6:16
+- [▶ 1103 - Hymns of Sai Vol - 2 | Sri Sathya Sai Bhajans #hymns](https://www.youtube.com/watch?v=Jnc-IOkfa9k&t=290s) · 4:50–10:59
+- [▶ 980 - Avatara Vaibhavam | Sri Sathya Sai Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=BAstJtpaM3k&t=0s) · 0:00–6:05
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=674s) · 11:14–17:28
 
 ## Media Centre
 

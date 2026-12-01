@@ -79,6 +79,13 @@ With the heart and mind full of love and devotion, recite the name of Lord Rama.
 - [▶ 2107 - Prema Mudita Manase Kaho | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=r0_lgAr1jv0)
 - [▶ 992 - Prema Mudita Manase Kaho | In His Divine Voice | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-fGj51ddxjw)
 - [▶ 49 - Prema Mudita Manase Kaho | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E6FoqcNmmN0)
+- [▶ 2782 - Baba Sings Vol - 5 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pTCLyV3TzuU&t=0s) · 0:00–4:33
+- [▶ 2751 - The Voice of Yuga Avatar Vol - 9 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUMdWoDUKo4&t=156s) · 2:36–6:37
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=189s) · 3:09–7:43
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=1302s) · 21:42–25:46
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=149s) · 2:29–7:03
+- [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=1626s) · 27:06–31:40
+- [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=592s) · 9:52–14:26
 
 ---
 

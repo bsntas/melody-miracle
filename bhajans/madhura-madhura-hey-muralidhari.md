@@ -46,6 +46,12 @@ Salutations to Lord Hari who incarnated as Lord Krishna, the sweet one with the
 ## Video
 
 - [▶ 334 - Madhura Madhura Hey Muralidhari | Radio Sai Bhajans](https://www.youtube.com/watch?v=ymdR6Z0syZQ)
+- [▶ 2718 - Krishna Namamrutham Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vvam7FDR4jc&t=921s) · 15:21–18:07
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=3330s) · 55:30–58:15
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=449s) · 7:29–10:13
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=739s) · 12:19–15:00
+- [▶ 986 - Divinity Vol - 7 | Sai Bhajans  for Inner Peace | Must Listen](https://www.youtube.com/watch?v=9m6tWhHrY2A&t=28s) · 0:28–3:06
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1779s) · 29:39–32:19
 
 ## Media Centre
 

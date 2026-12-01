@@ -44,6 +44,17 @@ Lord Shiva, who is eternal and unchanging, wears the crescent moon on His head a
 ## Video
 
 - [▶ 670 - Chandrakaladhara Samba Sadashiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Or_dcerjl4)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=415s) · 6:55–11:08
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=784s) · 13:04–17:17
+- [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=296s) · 4:56–9:10
+- [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=540s) · 9:00–13:13
+- [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=233s) · 3:53–8:00
+- [▶ 1317 - Soothing Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYpiKgKINPo&t=444s) · 7:24–11:31
+- [▶ 1230 - Shiva Kirtan Vol - 4 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=XUWoV5zT2lk&t=0s) · 0:00–4:06
+- [▶ 1195 - Shiva Kirtan Vol - 3 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=oaMsWeIc0gk&t=433s) · 7:13–11:17
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=572s) · 9:32–18:12
+- [▶ 1140 - Soothing Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b01vobgn4h8&t=444s) · 7:24–11:30
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=0s) · 0:00–4:08
 
 ## Media Centre
 

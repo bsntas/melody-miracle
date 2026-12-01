@@ -45,6 +45,9 @@ Chant the names of the charming Gopala who plays on the Flute, the lad of Brinda
 ## Video
 
 - [▶ 106 - Jaya Jaya Mohana Murali Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=pDuiTWN3iiQ)
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=0s) · 0:00–3:23
+- [▶ 1343- Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-OM3RJkOMvw&t=413s) · 6:53–10:08
+- [▶ 1220 - Divinity Vol - 12 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=Ds5djcjqarU&t=421s) · 7:01–10:17
 
 ## Media Centre
 

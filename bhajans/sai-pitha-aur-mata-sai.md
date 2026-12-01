@@ -47,6 +47,17 @@ Chant the Holy name of Sai who is our father and mother and who is the protector
 ## Video
 
 - [▶ 897 - Sai Pita Aur Mata Sai | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iykTlOy4dmk)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=932s) · 15:32–20:22
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=362s) · 6:02–10:52
+- [▶ 2706 - Sai Nama Sankirtana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BHfPDBtibm4&t=537s) · 8:57–13:47
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=1265s) · 21:05–25:54
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=2878s) · 47:58–52:48
+- [▶ 5 Must Listen Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=swHTPZylbNU&t=0s) · 0:00–4:39
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=758s) · 12:38–17:28
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=154s) · 2:34–7:23
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=656s) · 10:56–15:40
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=860s) · 14:20–19:10
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=1473s) · 24:33–29:05
 
 ## Media Centre
 

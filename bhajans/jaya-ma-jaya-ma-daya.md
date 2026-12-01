@@ -48,6 +48,16 @@ Glory to Mother who confers Love and Peace and grants Liberation. Shower your me
 
 - [▶ 1010  - Jaya Maa Jaya Maa Daya Karo Sai Maa | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZgH-NcY2lGY)
 - [▶ 143 - Jaya Ma Jaya Ma Daya karo Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=9gPAlPq9R0w)
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=519s) · 8:39–13:42
+- [▶ 2616 - Popular Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KCx_BeyEYLU&t=0s) · 0:00–5:02
+- [▶ 2597 - Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-aGQh9bFbHA&t=416s) · 6:56–10:07
+- [▶ 2535 - Shakti Vol - 10 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vC7ZEprj4yk&t=827s) · 13:47–16:56
+- [▶ 5 Must Listen Ladies Day Special Offerings Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qQqk4chbszc&t=354s) · 5:54–9:03
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=3809s) · 1:03:29–1:08:30
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=279s) · 4:39–9:41
+- [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=499s) · 8:19–11:25
+- [▶ 2351 - Shakti Vol - 7 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=noI5tP91GcE&t=937s) · 15:37–18:57
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=0s) · 0:00–6:56
 
 ## Media Centre
 

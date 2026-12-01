@@ -48,6 +48,16 @@ Victory to the elephant-faced Lord Ganesha, the son of Parvathi and the blue-thr
 
 - [▶ 730 - Jaya Jaya Jaya Hey Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Wz7eA_nVMOk)
 - [▶ 355 - Jaya Jaya Jaya Hey Gajanana Parvathi Nandana  | Radio Sai Bhajans](https://www.youtube.com/watch?v=XWnf0n-Od9g)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=2628s) · 43:48–47:49
+- [▶ 2733 - Sri Vinayaka Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGLFPcv2YG4&t=763s) · 12:43–16:43
+- [▶ 2677 - Ganapathi Prarthana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDh7xAEa8xE&t=963s) · 16:03–18:55
+- [▶ 2635 - Melodious Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wRyLdCX7iEc&t=460s) · 7:40–11:40
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=1731s) · 28:51–31:37
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=1583s) · 26:23–30:23
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=3323s) · 55:23–58:15
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=le1HgIJHA6g&t=238s) · 3:58–7:58
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=450s) · 7:30–11:30
+- [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=290s) · 4:50–8:38
 
 ---
 

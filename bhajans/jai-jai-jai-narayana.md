@@ -45,6 +45,12 @@ Lord Narayana has incarnated as Krishna and is known by various names such as Go
 ## Video
 
 - [▶ 200 - Jai Jai Jai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ia-w4ieFMoU)
+- [▶ 2502 - Narayana Nama Japam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6IwDllkFTY&t=783s) · 13:03–16:08
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=1877s) · 31:17–34:26
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=907s) · 15:07–18:14
+- [▶ 1291 - 5 Must Listen Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=unHBvQbiFtA&t=0s) · 0:00–3:05
+- [▶ 1042 - 5 Popular Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gM9FqcLLs-Y&t=910s) · 15:10–18:11
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=28s) · 0:28–3:28
 
 ## Media Centre
 

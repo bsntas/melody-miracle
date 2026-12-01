@@ -51,6 +51,8 @@ Salutations at Your divine lotus feet Oh Lord Sai, You are the upholder of the "
 ## Video
 
 - [▶ 2679 - Sanathana Sarathe Sayeesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f8KPbDX2K9k)
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=0s) · 0:00–6:02
+- [▶ 2706 - Sai Nama Sankirtana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BHfPDBtibm4&t=827s) · 13:47–19:49
 
 ## Media Centre
 

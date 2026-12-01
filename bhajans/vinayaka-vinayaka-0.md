@@ -51,6 +51,17 @@ Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles, the ele
 ## Video
 
 - [▶ 333 - Vinayaka Vinayaka Vighna Vinashaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=6tinqMlACvE)
+- [▶ 2768 - Sri Vinayaka Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uJlrmuk--c&t=1253s) · 20:53–24:42
+- [▶ 2754 - Vighneshwara Prarthana Vol - 6 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Tdqwa3dOy8&t=1180s) · 19:40–23:13
+- [▶ 2733 - Sri Vinayaka Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGLFPcv2YG4&t=1189s) · 19:49–23:27
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=945s) · 15:45–19:33
+- [▶ 2523 - Melodious Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-vEipZaGFw&t=1171s) · 19:31–23:19
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=3649s) · 1:00:49–1:04:37
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=3118s) · 51:58–55:30
+- [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=669s) · 11:09–14:38
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1268s) · 21:08–24:40
+- [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=762s) · 12:42–16:16
+- [▶ 1624 - Soothing Melodies Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3dXmff0EFPc&t=0s) · 0:00–3:28
 
 ## Media Centre
 

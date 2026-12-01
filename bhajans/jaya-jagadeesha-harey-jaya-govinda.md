@@ -50,6 +50,13 @@ Glory to the Lord of the Universe, Govinda, Gopala who is the personification of
 ## Video
 
 - [▶ 372 - Jaya Jagadeesha Hare Jaya Govinda Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=ndX0Gw5cmbs)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=668s) · 11:08–18:09
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=2176s) · 36:16–43:16
+- [▶ 2380 - Sai Naam Sumiran Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gpJ_ssBRksY&t=1342s) · 22:22–29:20
+- [▶ 1285 - Moving Melodies Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BhjgTesdF8I&t=277s) · 4:37–11:31
+- [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=1278s) · 21:18–28:11
+- [▶ 1113 - Soothing Shiva Bhajans vol - 2 | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gbqnf-MMnGI&t=0s) · 0:00–6:59
+- [▶ 846 - Prathah Smaranam Sai Ramam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZGmlCQ7XB6U&t=26s) · 0:26–7:15
 
 ## Media Centre
 

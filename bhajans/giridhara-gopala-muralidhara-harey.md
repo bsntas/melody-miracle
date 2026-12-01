@@ -44,6 +44,10 @@ Chant the names of the Lord Krishna - Gopala, Giridhara. Glory to the One with
 ## Video
 
 - [▶ 126 - Giridhara Gopala Muralidhara Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=3tyl5PijADY)
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=4338s) · 1:12:18–1:15:10
+- [▶ 1726 - 5 Popular Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8huaxisoAU4&t=284s) · 4:44–7:26
+- [▶ 1224 - Simple Namavalis Vol - 9 | Sri Sathya Sai Bhajans #worldmusicday](https://www.youtube.com/watch?v=EPL6tnISjK4&t=128s) · 2:08–4:51
+- [▶ 895 - Nagarasankirtan Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7VTd7ix9WsU&t=1255s) · 20:55–23:35
 
 ## Media Centre
 

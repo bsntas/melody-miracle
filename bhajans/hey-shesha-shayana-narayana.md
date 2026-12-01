@@ -48,6 +48,11 @@ Glory to Lord Narayana who reclines on the serpent Adi Sesha and the one who fo
 ## Video
 
 - [▶ 20 - Hey Sesha Shayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k3HhLcmjmoc)
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3976s) · 1:06:16–1:08:57
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=450s) · 7:30–10:12
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=1628s) · 27:08–29:47
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=810s) · 13:30–16:10
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=357s) · 5:57–8:35
 
 ## Media Centre
 

@@ -45,6 +45,15 @@ Sing the Glory of the Lord Hari who is also known by different names Govinda, Na
 ## Video
 
 - [▶ 305 - Hari Hari Govinda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iFlmfhZmyQs)
+- [▶ 2638 - Vishnu Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NKy_-baMS_Y&t=422s) · 7:02–10:02
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=1914s) · 31:54–34:56
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=1819s) · 30:19–33:18
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=972s) · 16:12–19:05
+- [▶ 5 Popular Krishna Bhajans Vol - 5 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1C3frnTNzlA&t=0s) · 0:00–2:58
+- [▶ 1271 - 5 Vibrant Narayana Bhajans  Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LV8Mq7KDpPs&t=679s) · 11:19–14:13
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=718s) · 11:58–14:50
+- [▶ 1159 - Sai Namasmarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vYgHSQI-ZJY&t=1074s) · 17:54–20:54
+- [▶ 851- Bhajan Bliss Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sDjv2hQSPQA&t=28s) · 0:28–3:18
 
 ## Media Centre
 

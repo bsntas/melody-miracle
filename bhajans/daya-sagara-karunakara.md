@@ -45,6 +45,14 @@ Oh Lord Sai, you are the ocean of compassion and mercy. Oh Lord of the entire cr
 ## Video
 
 - [▶ 265 - Dayasagara Karunakara | Radio Sai Bhajans](https://www.youtube.com/watch?v=eq2hQYn2HyE)
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=0s) · 0:00–3:20
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=2390s) · 39:50–43:10
+- [▶ 2391 - Sai Nama Kirtan Vol - 14 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YvIYfZwq6vg&t=933s) · 15:33–18:49
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=507s) · 8:27–11:35
+- [▶ 1313 - Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F-7ez7wKaSs&t=228s) · 3:48–7:01
+- [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=769s) · 12:49–16:04
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=1217s) · 20:17–23:30
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=492s) · 8:12–11:26
 
 ## Media Centre
 

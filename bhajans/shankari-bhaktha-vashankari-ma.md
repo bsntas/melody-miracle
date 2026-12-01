@@ -62,6 +62,17 @@ Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who
 ## Video
 
 - [▶ 674 - Shankari Bhaktha Vashamkari Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YQI6FeT9yho)
+- [▶ 9 Must Listen Durga Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0LP56sKnXFE&t=0s) · 0:00–5:00
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=0s) · 0:00–5:01
+- [▶ 2623 - Divine Devi Bhajans Vol - 14 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HpCCGJooB4U&t=300s) · 5:00–10:03
+- [▶ 2581 - Popular Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CGxQzFEFevY&t=587s) · 9:47–14:47
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=0s) · 0:00–5:00
+- [▶ 2534 - Sai Bhakti Geet Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VFOKn6XlBI&t=1848s) · 30:48–35:48
+- [▶ 2518 - Soothing Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vhdkq6uhKF4&t=508s) · 8:28–13:28
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=1535s) · 25:35–30:35
+- [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=715s) · 11:55–16:37
+- [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=1370s) · 22:50–27:46
+- [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=0s) · 0:00–4:52
 
 ---
 

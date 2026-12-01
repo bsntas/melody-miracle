@@ -46,6 +46,8 @@ Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship M
 ## Video
 
 - [▶ 2603 - Kalavati Kali Kapalini | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ovnv3qDwL_M)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=523s) · 8:43–12:16
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=438s) · 7:18–10:51
 
 ## Media Centre
 

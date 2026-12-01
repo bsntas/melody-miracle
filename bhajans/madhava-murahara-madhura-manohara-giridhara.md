@@ -52,6 +52,10 @@ Sing continuously the glories of Lord Krishna, the one who lifted the Govardhan 
 ## Video
 
 - [▶ 322 - Madhava Murahara Madhura Manohara | In His Divine Voice | Radio Sai Bhajans | New Year Special](https://www.youtube.com/watch?v=qFb3lK09VC8)
+- [▶ 2659 - Baba Sings Vol - 4 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lt6GIWd9S28&t=468s) · 7:48–13:47
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=614s) · 10:14–16:10
+- [▶ 1097 - Golden Voice Vol - 2 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=cmME8t5xkrU&t=704s) · 11:44–17:42
+- [▶ 1037 - Sri Sathya Sai Avatar Bhajans Vol - 9 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=blIFty7ndOo&t=0s) · 0:00–5:52
 
 ## Media Centre
 

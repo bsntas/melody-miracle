@@ -44,6 +44,13 @@ Glory to Lord Narayana, the lotus-eyed one who reclines on the Ocean of Milk, th
 ## Video
 
 - [▶ 74 - Kamala Nayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g5I7MLVKQBk)
+- [▶ 2638 - Vishnu Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NKy_-baMS_Y&t=765s) · 12:45–14:57
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=2253s) · 37:33–39:44
+- [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=1284s) · 21:24–23:39
+- [▶ 2340 - Narayana Nama Japam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tN9w8HrlLG4&t=966s) · 16:06–18:18
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=1227s) · 20:27–22:39
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=1522s) · 25:22–27:30
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=780s) · 13:00–15:17
 
 ## Media Centre
 

@@ -42,6 +42,11 @@ Victory to Lord Shiva, the greatest Lord who resides in Mount Kailasa, who is th
 ## Video
 
 - [▶ 758 - Shiva Shiva Shiva Shambho | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YdPvU7ukUuA)
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=1007s) · 16:47–25:33
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=4454s) · 1:14:14–1:23:04
+- [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=616s) · 10:16–19:06
+- [▶ 1109 - Shiva Vandana | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vmTOJLjCTUs&t=1207s) · 20:07–28:57
+- [▶ 848 - Sri Sathya Sai Avatar Bhajans Vol - 7 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=Rj1vuv31Dhw&t=613s) · 10:13–19:06
 
 ---
 

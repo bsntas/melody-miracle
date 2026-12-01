@@ -56,6 +56,17 @@ Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who 
 ## Video
 
 - [▶ 662 - Vitthala Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlvZvAF3wUQ)
+- [▶ 2708 - Vitthal Naam Jap Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTG2BJLQND0&t=0s) · 0:00–2:51
+- [▶ 2610 - Vitthal Naam Jap Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gQ2xc7_vZ9M&t=849s) · 14:09–16:51
+- [▶ 2554 - Vitthala Nama Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OAHRNZFTlyQ&t=590s) · 9:50–12:42
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=3757s) · 1:02:37–1:05:28
+- [▶ 2435 - Vitthala Nama Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bNfu2-vMpIg&t=828s) · 13:48–16:40
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=1912s) · 31:52–34:44
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=327s) · 5:27–8:19
+- [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=885s) · 14:45–17:24
+- [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=1124s) · 18:44–21:23
+- [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=654s) · 10:54–13:43
+- [▶ 991 - Vitthala Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bn_Y_hyT-d0&t=28s) · 0:28–3:06
 
 ## Media Centre
 

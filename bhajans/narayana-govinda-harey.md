@@ -46,6 +46,12 @@ O Lord Narayana, the refuge of all beings, You are the protector of cows (meek
 ## Video
 
 - [▶ 16 - Narayana Govinda Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QubiUi5LX8M)
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3232s) · 53:52–56:19
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=1482s) · 24:42–27:08
+- [▶ 1271 - 5 Vibrant Narayana Bhajans  Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LV8Mq7KDpPs&t=853s) · 14:13–16:46
+- [▶ 1187 - Divinity Vol - 11 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=lg5qUBJsN-Q&t=685s) · 11:25–13:39
+- [▶ 1059 - Divinity Vol - 8 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lwNEnXYk9SY&t=830s) · 13:50–16:24
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=667s) · 11:07–13:30
 
 ## Media Centre
 

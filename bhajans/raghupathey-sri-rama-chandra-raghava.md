@@ -43,6 +43,14 @@ O Rama, Lord of the Raghus, who is still and shining as the moon, You are the O
 ## Video
 
 - [▶ 727 - Raghupathe Sri Ramachandra Raghava Dayanidhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Afa4wM1w9I)
+- [▶ 2771 - Pining Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dhz-K94Aolg&t=1144s) · 19:04–22:20
+- [▶ 2739 - Soothing Rama Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3MnxFaX3rl4&t=850s) · 14:10–17:26
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=1794s) · 29:54–33:10
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=1081s) · 18:01–21:16
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=1778s) · 29:38–32:53
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=1570s) · 26:10–29:16
+- [▶ 1193 - Soothing Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JlnlldoKQRs&t=212s) · 3:32–6:41
+- [▶ 1062 - Divine Melodies | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2Z3nJ9eUko&t=924s) · 15:24–18:39
 
 ## Media Centre
 

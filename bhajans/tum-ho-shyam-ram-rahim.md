@@ -48,6 +48,17 @@ You are the Lord of every religion, O Sai. Devotees adore You as Ram, Rahim, Al
 ## Video
 
 - [▶ 769 - Tum Ho Shyam Ram Rahim | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6IYLfUS3WpY)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=281s) · 4:41–8:53
+- [▶ 2694 - Soothing Sarvadharma Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_7a19fboczM&t=544s) · 9:04–13:00
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=1269s) · 21:09–25:19
+- [▶ 2583 - Sai Nama Chintan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yiRrGyBgd0A&t=892s) · 14:52–19:02
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=1026s) · 17:06–21:16
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=280s) · 4:40–8:48
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=925s) · 15:25–19:31
+- [▶ 1651 - Soothing Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tO0AkRvCG8&t=1418s) · 23:38–27:48
+- [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=405s) · 6:45–10:52
+- [▶ 1282 - Heart Touching Sai Bhajans Vol - 16 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=uBLz6Sr1gXY&t=1074s) · 17:54–22:07
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=1074s) · 17:54–22:07
 
 ## Media Centre
 

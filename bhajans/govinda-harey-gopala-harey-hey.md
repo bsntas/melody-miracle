@@ -48,6 +48,10 @@ Glory to Lord Govinda and Gopala (names of Krishna), the one who enchants with 
 
 - [▶ 2081 - Govinda Hare Gopala Hare Hey Gopi Gopa Bala I Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ldp6JkNLIp8)
 - [▶ 382 - Govinda Hare Gopala Hare Hey Gopi Gopa Bala I Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=xEDCK5sDh6Q)
+- [▶ 2782 - Baba Sings Vol - 5 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pTCLyV3TzuU&t=273s) · 4:33–7:34
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=4108s) · 1:08:28–1:11:43
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=946s) · 15:46–18:44
+- [▶ 946 - Baba Sings Krishna Bhajans Vol - 2 | Thursday Special Video](https://www.youtube.com/watch?v=kopz8LcNjgw&t=393s) · 6:33–9:41
 
 ## Media Centre
 

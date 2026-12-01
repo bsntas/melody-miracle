@@ -45,6 +45,13 @@ Hail Lord Shankara, the bestower of auspiciousness, the Lord of Uma and whose ab
 ## Video
 
 - [▶ 1512 - Neelakantha Gangadhara Hara Uma Pate | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TA-vNlaf9m8)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=1978s) · 32:58–36:41
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=0s) · 0:00–3:44
+- [▶ 5 Must Listen Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rjFmuR5EbZc&t=1048s) · 17:28–21:15
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=1574s) · 26:14–29:57
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=203s) · 3:23–7:08
+- [▶ 1707 - Shiva Vandana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F5lfQd9VTdQ&t=185s) · 3:05–6:39
+- [▶ 1631 - Evergreen Melodies Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SwR5CELLl3g&t=282s) · 4:42–8:20
 
 ## Media Centre
 

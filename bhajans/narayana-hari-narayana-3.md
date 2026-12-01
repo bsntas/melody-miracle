@@ -41,7 +41,7 @@ O Lord Narayana, You are the resting place of all beings. O Lord Hari, You are t
 
 ## Video
 
-- [▶ Narayana Hari Narayana #srisathyasaibhajans](https://www.youtube.com/shorts/-dLHzor1dms)
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=1250s) · 20:50–23:25
 
 ---
 

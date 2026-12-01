@@ -47,6 +47,10 @@ Obeisance to Lord Sai who is none other than Lord Shankara (Shiva), the one who 
 ## Video
 
 - [▶ 42 -  Shankara Sadashiva Chandrasekhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTwO8Pe9Dbg)
+- [▶ 2710 - Powerful Shankara Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nSvUlt96lXs&t=1148s) · 19:08–22:11
+- [▶ 2507 - Powerful Shankara Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cFzaqbYLP88&t=1285s) · 21:25–24:33
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=4413s) · 1:13:33–1:16:37
+- [▶ 2332 - Powerful Shankara Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTzIJCmGzAY&t=1017s) · 16:57–19:51
 
 ## Media Centre
 

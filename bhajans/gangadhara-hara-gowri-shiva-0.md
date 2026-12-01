@@ -51,6 +51,14 @@ Glory to Lord Shiva, the one who has the river Ganges on His head and the cons
 ## Video
 
 - [▶ 111 - Gangadhara Hara Gowri Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=ef3OH4maW6M)
+- [▶ 2759 - Pining Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1zzPrWrmmY&t=1195s) · 19:55–23:46
+- [▶ 5 Must Listen Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZITcycyHHr8&t=698s) · 11:38–15:25
+- [▶ 2486 - Vibrant Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Uyuy_8uxs_E&t=499s) · 8:19–12:00
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=1025s) · 17:05–20:52
+- [▶ 2416 - Pining Shiva Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M_vJMLkbz34&t=1280s) · 21:20–25:17
+- [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=0s) · 0:00–3:41
+- [▶ 1119 - Sai Glory Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZZLWDg8tM-g&t=489s) · 8:09–11:50
+- [▶ 978 - Blissful Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D_2Ok5eLd6E&t=562s) · 9:22–13:01
 
 ---
 
