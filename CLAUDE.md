@@ -57,6 +57,10 @@ singers[], notes, addedAt
 
 Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via a `_route()` method. Main views: `#dashboard`, `#browse`, `#session`, `#session-detail/<id>`, `#singer/<name>`, `#history`.
 
+## Browse modes: All / Listen / Watch
+
+Browse has a segmented switch (`_setBrowseMode()`, kept in the hash as `#browse/listen` / `#browse/watch`; the Browse nav links follow the last mode). All is the plain list, with small media icons on each row (`_mediaIconsHTML()`). Listen lists bhajans with recordings: kind chips with counts (`_renderListenChips()`), a ▶ on each row and **Play all**, which play through the results in the app-level **mini-player** (`#mini-player`, `_initMiniPlayer()` / `_playBrowseQueue()`), docked above the bottom nav so playback survives navigation. Watch is a grid of video thumbnails; a tap opens the bhajan with its video playing. Media kinds are defined once in `MEDIA_KINDS` (Swami's Voice, Prasanthi, Sai Rhythms, Karaoke, Bhajan Tutor, Instrumental, Video) and also make up the filter sheet's **Media** chips (hidden `#filter-media`, comma-separated, matches any). Only one thing plays at a time across the app: a capture-phase `play` listener pauses every other `<audio>`. `body.has-mini-player` sets `--mini-offset` so the fixed toast / install prompt / playing pill sit above the player.
+
 ## Deity system
 
 Deity is a first-class field. Every bhajan has a `deity` string (can be comma-separated for multi-deity, e.g. `"Sai, Rama, Narayana"`). Session entries denormalize it as `bhajan_deity`.
