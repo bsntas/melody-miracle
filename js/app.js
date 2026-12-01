@@ -117,7 +117,6 @@ const ICONS = {
   mic:          `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4"/></svg>`,
   play:         `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>`,
   pause:        `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></svg>`,
-  next:         `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4" fill="currentColor"/><rect x="16" y="4" width="3" height="16" rx="1" fill="currentColor"/></svg>`,
   music:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
   heart:        `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   heartFilled:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
@@ -2182,6 +2181,9 @@ class App {
     if (sung === 'favourites' && !this.auth?.currentUser) {
       this._browseFiltered = [];
       document.getElementById('browse-count-badge').textContent = '0';
+      document.getElementById('browse-list').classList.remove('watch-grid');
+      if (mode === 'listen') this._renderListenChips([], media);
+      this._syncPlayAll();
       document.getElementById('browse-list').innerHTML = `
         <div class="empty-state">
           <div class="empty-icon">${ICONS.heartLg}</div>
@@ -2213,6 +2215,7 @@ class App {
 
     this._browsePage = 0;
     const count = this._browseFiltered.length;
+    this._syncPlayAll();
     document.getElementById('browse-count-badge').textContent = count;
 
     // Reflect active state on modal selects
@@ -2437,6 +2440,11 @@ class App {
     });
   }
 
+  _syncPlayAll() {
+    const btn = document.getElementById('browse-play-all');
+    if (btn) btn.disabled = !this._browseFiltered?.length;
+  }
+
   // Selected media kinds, kept comma-separated in the modal's hidden #filter-media
   _mediaFilter() {
     const v = document.getElementById('filter-media')?.value || '';
@@ -2499,7 +2507,7 @@ class App {
       this._hasMedia(b, 'video') && [ICONS.video, 'Video'],
     ].filter(Boolean);
     if (!icons.length) return '';
-    return `<span class="bhajan-media" aria-label="Has ${icons.map(i => i[1]).join(', ')}">
+    return `<span class="bhajan-media" role="img" aria-label="Has ${icons.map(i => i[1]).join(', ')}">
       ${icons.map(([icon, title, cls]) => `<span class="bhajan-media-icon ${cls || ''}" title="${escHtml(title)}">${icon}</span>`).join('')}
     </span>`;
   }
@@ -2550,6 +2558,7 @@ class App {
     const bar = el.querySelector('.mini-progress-bar');
 
     playBtn.addEventListener('click', () => audio.paused ? audio.play().catch(() => {}) : audio.pause());
+    document.getElementById('mini-prev').addEventListener('click', () => this._miniStep(-1));
     document.getElementById('mini-next').addEventListener('click', () => this._miniStep(1));
     document.getElementById('mini-close').addEventListener('click', () => this._closeMiniPlayer());
     document.getElementById('mini-info').addEventListener('click', () => {
@@ -2566,10 +2575,54 @@ class App {
     audio.addEventListener('pause', () => { sync(); el.classList.remove('is-loading'); });
     audio.addEventListener('waiting', () => el.classList.add('is-loading'));
     audio.addEventListener('playing', () => { el.classList.remove('is-loading'); this._mini.errors = 0; });
-    audio.addEventListener('timeupdate', () => {
-      const pct = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
-      bar.style.width = `${isFinite(pct) ? pct : 0}%`;
+    // Seek bar: the progress line, with a taller invisible strip over it to tap
+    // or drag (pointer events, as iOS doesn't jump a range input to a tap) and
+    // arrow keys for 5 s steps. While seeking, the time shows in place of the subtitle.
+    const seek = document.getElementById('mini-seek');
+    const time = el.querySelector('.mini-time');
+    const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+    const duration = () => (isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0);
+    let seeking = false;
+    const showTime = t => {
+      const d = duration();
+      bar.style.width = `${d ? Math.min(100, (t / d) * 100) : 0}%`;
+      time.textContent = d ? `${fmt(t)} / ${fmt(d)}` : '';
+      seek.setAttribute('aria-valuemax', String(Math.floor(d)));
+      seek.setAttribute('aria-valuenow', String(Math.floor(t)));
+      seek.setAttribute('aria-valuetext', d ? `${fmt(t)} of ${fmt(d)}` : 'Loading');
+      seek.setAttribute('aria-disabled', String(!d));
+    };
+    const timeAt = e => {
+      const r = seek.getBoundingClientRect();
+      return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * duration();
+    };
+    const stopSeeking = () => { seeking = false; el.classList.remove('is-seeking'); };
+    seek.addEventListener('pointerdown', e => {
+      if (!duration()) return;
+      seeking = true;
+      el.classList.add('is-seeking');
+      seek.setPointerCapture(e.pointerId);
+      showTime(timeAt(e));
     });
+    seek.addEventListener('pointermove', e => { if (seeking) showTime(timeAt(e)); });
+    seek.addEventListener('pointerup', e => {
+      if (!seeking) return;
+      stopSeeking();
+      audio.currentTime = timeAt(e);
+      showTime(audio.currentTime);
+    });
+    seek.addEventListener('pointercancel', () => { stopSeeking(); showTime(audio.currentTime); });
+    seek.addEventListener('keydown', e => {
+      const d = duration();
+      const steps = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -30, PageUp: 30 };
+      const t = e.key in steps ? audio.currentTime + steps[e.key] : e.key === 'Home' ? 0 : e.key === 'End' ? d : null;
+      if (!d || t === null) return;
+      e.preventDefault();
+      audio.currentTime = Math.min(d, Math.max(0, t));
+      showTime(audio.currentTime);
+    });
+    audio.addEventListener('timeupdate', () => { if (!seeking) showTime(audio.currentTime); });
+    audio.addEventListener('durationchange', () => { if (!seeking) showTime(audio.currentTime); });
     audio.addEventListener('ended', () => this._miniStep(1));
     audio.addEventListener('error', () => {
       if (!audio.getAttribute('src')) return; // _closeMiniPlayer() clears src
@@ -2627,8 +2680,9 @@ class App {
     // Back restarts the track unless it has only just begun, as players do
     if (dir < 0 && m.audio.currentTime > 3) { m.audio.currentTime = 0; return; }
     if (!this._miniLoad(m.index + dir, dir)) {
-      // Past either end of the queue: stay on this track, stopped at its start
-      m.audio.pause();
+      // Back at the start of the queue restarts this track; past the end, it
+      // stays on the last one, stopped at its start
+      if (dir > 0) m.audio.pause();
       m.audio.currentTime = 0;
     }
   }
@@ -2639,6 +2693,7 @@ class App {
     document.body.classList.add('has-mini-player');
     el.classList.toggle('mini-golden', pick.kind === 'golden');
     el.querySelector('.mini-title').textContent = bhajan.title;
+    document.getElementById('mini-info').setAttribute('aria-label', `Open ${bhajan.title}`);
     el.querySelector('.mini-sub').textContent = [
       MEDIA_KINDS[pick.kind].label, pick.track.label,
       queue.length > 1 ? `${index + 1} of ${queue.length}` : '',

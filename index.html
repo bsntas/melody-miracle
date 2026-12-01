@@ -310,11 +310,17 @@
     </main>
 
     <!-- Mini-player: Listen mode's queue, docked above the bottom nav -->
-    <div id="mini-player" class="mini-player" hidden>
+    <div id="mini-player" class="mini-player" role="region" aria-label="Player" hidden>
       <div class="mini-progress"><span class="mini-progress-bar"></span></div>
+      <div class="mini-seek" id="mini-seek" role="slider" tabindex="0" aria-label="Seek"
+           aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-disabled="true"></div>
       <button type="button" class="mini-info" id="mini-info" aria-label="Open bhajan">
         <span class="mini-title"></span>
         <span class="mini-sub"></span>
+        <span class="mini-time" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="mini-btn" id="mini-prev" aria-label="Previous">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><polygon points="19 4 9 12 19 20 19 4" fill="currentColor"/><rect x="5" y="4" width="3" height="16" rx="1" fill="currentColor"/></svg>
       </button>
       <button type="button" class="mini-btn mini-play" id="mini-play" aria-label="Play">
         <svg class="mini-icon-play" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>

@@ -704,7 +704,7 @@ a.rank-name:hover { color: var(--saffron); }
   transition: border-color .15s, background-color .15s, color .15s;
 }
 .listen-chip-count { font-size: 0.7rem; font-weight: 600; color: var(--text-3); }
-.listen-chip[aria-pressed="true"] { border-color: var(--saffron); background: var(--saffron-bg); color: var(--saffron-dark); }
+.listen-chip[aria-pressed="true"] { border-color: var(--saffron); background: var(--saffron-bg); color: var(--saffron); }
 .listen-chip[aria-pressed="true"] .listen-chip-count { color: inherit; opacity: .75; }
 .listen-chip-golden { color: var(--gold); }
 .listen-chip-golden[aria-pressed="true"] { border-color: var(--gold); background: var(--gold); color: #fff; }
@@ -727,7 +727,7 @@ a.rank-name:hover { color: var(--saffron); }
 .listen-icon-pause, .listen-item.is-playing .listen-icon-play { display: none; }
 .listen-item.is-playing .listen-icon-pause { display: flex; }
 .listen-item.is-current .listen-play { background: var(--saffron); color: #fff; }
-.listen-item.is-current .bhajan-item-title { color: var(--saffron-dark); }
+.listen-item.is-current .bhajan-item-title { color: var(--saffron); }
 .listen-kinds { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; margin-top: 0.3rem; font-size: 0.72rem; color: var(--text-3); }
 .listen-kind + .listen-kind::before { content: '·'; margin-right: 0.5rem; }
 .listen-kind-golden { color: var(--gold); font-weight: 600; }
@@ -792,8 +792,18 @@ body.has-mini-player { --mini-offset: 68px; }
   .mini-player { bottom: 1rem; left: 50%; right: auto; transform: translateX(-50%); width: min(560px, calc(100vw - 2rem)); }
   .mini-player { animation: none; }
 }
-.mini-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--surface-2); }
+.mini-progress { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--surface-2); transition: height .15s ease; }
 .mini-progress-bar { display: block; height: 100%; width: 0; background: var(--saffron); transition: width .25s linear; }
+/* Tap / drag strip over the progress line; the line thickens while it's in use */
+.mini-seek { position: absolute; left: 0; right: 0; bottom: 0; height: 12px; z-index: 1; cursor: pointer; touch-action: none; }
+.mini-seek[aria-disabled="true"] { pointer-events: none; }
+.mini-info, .mini-btn { position: relative; z-index: 2; } /* the buttons win where the strip meets them */
+.mini-seek:focus-visible { outline: none; }
+.mini-player:has(.mini-seek:hover) .mini-progress,
+.mini-player:has(.mini-seek:focus-visible) .mini-progress,
+.mini-player.is-seeking .mini-progress { height: 6px; }
+.mini-player:has(.mini-seek:focus-visible) .mini-progress { box-shadow: 0 0 0 1px var(--saffron); }
+.mini-player.is-seeking .mini-progress-bar { transition: none; }
 .mini-golden .mini-progress-bar { background: var(--gold); }
 .mini-info {
   flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 1px;
@@ -801,7 +811,12 @@ body.has-mini-player { --mini-offset: 68px; }
 }
 .mini-title, .mini-sub { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .mini-title { font-size: 0.88rem; font-weight: 650; letter-spacing: -0.01em; }
-.mini-sub { font-size: 0.72rem; color: var(--text-3); }
+.mini-sub, .mini-time { font-size: 0.72rem; color: var(--text-3); }
+.mini-time { display: none; font-variant-numeric: tabular-nums; }
+.mini-player.is-seeking .mini-time,
+.mini-player:has(.mini-seek:focus-visible) .mini-time { display: block; }
+.mini-player.is-seeking .mini-sub,
+.mini-player:has(.mini-seek:focus-visible) .mini-sub { display: none; }
 .mini-golden .mini-sub { color: var(--gold); }
 .mini-btn {
   flex-shrink: 0; width: 2.5rem; height: 2.5rem; border-radius: 50%;
