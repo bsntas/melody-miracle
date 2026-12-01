@@ -64,6 +64,8 @@ Mother Sai is the mother of the Universe. She is known by names like Durga, Bha
 - [▶ 1595 - Soothing Devi Bhajans Vol - 9 |  Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vWyGZUk5M_g&t=978s) · 16:18–18:49
 - [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=1959s) · 32:39–35:02
 - [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=1933s) · 32:13–34:33
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=389s) · 6:29–8:50
+- [▶ 905 - Devi Aradhana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NEWV17qL6rc&t=757s) · 12:37–14:59
 
 ## Media Centre
 

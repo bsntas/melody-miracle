@@ -61,6 +61,10 @@ Many repeated salutations to You Lord Sai, the refuge of the forlorn. You were 
 - [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=0s) · 0:00–6:35
 - [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=4250s) · 1:10:50–1:17:24
 - [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=951s) · 15:51–22:18
+- [▶ 2445 - Heart Touching Melodies Vol - 3 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQPWHP65cc4&t=892s) · 14:52–19:59
+- [▶ 2382 - Shakti Vol - 8 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TgYDsz2EkSk&t=806s) · 13:26–18:30
+- [▶ 2351 - Shakti Vol - 7 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=noI5tP91GcE&t=0s) · 0:00–5:06
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=883s) · 14:43–19:46
 
 ## Media Centre
 

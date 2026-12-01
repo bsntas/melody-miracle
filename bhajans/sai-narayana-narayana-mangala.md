@@ -61,6 +61,7 @@ The divine names of Sai Narayana and Sathya Narayana are most auspicious. Lor
 - [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=572s) · 9:32–13:06
 - [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=1071s) · 17:51–21:24
 - [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=1087s) · 18:07–21:36
+- [▶ 2393 - Narayana Nama Japam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oXVcnnNR0Sg&t=0s) · 0:00–3:31
 
 ## Media Centre
 

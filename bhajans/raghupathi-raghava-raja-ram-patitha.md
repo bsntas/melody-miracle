@@ -37,10 +37,6 @@ Sri Ram Jaya Ram Jaya Jaya Ram Sri Ram Jaya Ram Sathya Sai Ram
 
 Victory to Lord and King Sri Ram of Raghu lineage, the redeemer of the downtrodden, Lord of Mother Sita. Oh Lord! Bless us with wisdom. You are the very same God known by different names as Eshwar, Allah, Nanak, Yesu and Gautam. Victory to the personification of all forms, Sathya Sai Ram.
 
-## Video
-
-- [▶ Raghupati Raghava Raja Ram Patita Pavana Sita Ram](https://www.youtube.com/shorts/_WIBV-a7umY)
-
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

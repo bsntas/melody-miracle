@@ -62,6 +62,10 @@ Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles, the ele
 - [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1268s) · 21:08–24:40
 - [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=762s) · 12:42–16:16
 - [▶ 1624 - Soothing Melodies Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3dXmff0EFPc&t=0s) · 0:00–3:28
+- [▶ 1346 - Heart Touching Sai Bhajans Vol - 17 | Popular Sai Bhajans Collection](https://www.youtube.com/watch?v=t9xGCrhqT3A&t=0s) · 0:00–3:27
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1120s) · 18:40–22:06
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1241s) · 20:41–24:07
+- [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=600s) · 10:00–13:26
 
 ## Media Centre
 

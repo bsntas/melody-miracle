@@ -58,6 +58,16 @@ Our salutations at Your divine Lotus feet, Oh Lord Sai. You are our divine prece
 - [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=3084s) · 51:24–55:15
 - [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=206s) · 3:26–7:17
 - [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1506s) · 25:06–28:56
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1612s) · 26:52–30:42
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1990s) · 33:10–37:02
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=2340s) · 39:00–42:51
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=190s) · 3:10–7:03
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=630s) · 10:30–14:20
+- [▶ 1240 - Guru Sankirtan Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ctoAdcubdHg&t=769s) · 12:49–16:31
+- [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=1056s) · 17:36–21:18
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=894s) · 14:54–18:38
+- [▶ 1058 - Guru Krupa Vol  - 4  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4ZpSkvznPA&t=271s) · 4:31–8:15
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1729s) · 28:49–32:34
 
 ## Media Centre
 

@@ -52,6 +52,8 @@ Victory to Mother Sai, the One who confers all that is Auspicious, Supreme, the 
 - [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=2102s) · 35:02–37:46
 - [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=1499s) · 24:59–27:43
 - [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=281s) · 4:41–7:25
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1720s) · 28:40–31:24
+- [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=209s) · 3:29–6:15
 
 ## Media Centre
 

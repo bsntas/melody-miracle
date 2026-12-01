@@ -44,10 +44,6 @@ Understand O Mind, the Primordial Sound Om is that Effulgent pure Consciousness.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-tat-sat-hari.mp3)
 
-## Video
-
-- [▶ Hari Om Tat Sat](https://www.youtube.com/shorts/m_GWjCYyuJo)
-
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

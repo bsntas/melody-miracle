@@ -55,6 +55,8 @@ Sing the Glory of Lord Shankara (Shiva), the slayer of the three demons of Tri
 - [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=2430s) · 40:30–43:03
 - [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=1315s) · 21:55–24:31
 - [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=521s) · 8:41–11:08
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=1084s) · 18:04–20:41
+- [▶ 845 - Divinity Vol - 2 | Shiva Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AmIUA7jDEF0&t=966s) · 16:06–18:44
 
 ## Media Centre
 

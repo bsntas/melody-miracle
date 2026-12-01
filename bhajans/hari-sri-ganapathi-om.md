@@ -58,6 +58,9 @@ Glory to the Lord of Ganaas (Lord Shiva's army), Lord Ganesha, the valiant one w
 - [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=762s) · 12:42–15:50
 - [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=560s) · 9:20–12:32
 - [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=0s) · 0:00–3:10
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=28s) · 0:28–3:28
+- [▶ 927 - Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NcN8ZOlPMH4&t=484s) · 8:04–11:05
+- [▶ 844 - Vinayaka Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qt_7WzufHHc&t=707s) · 11:47–14:48
 
 ## Media Centre
 

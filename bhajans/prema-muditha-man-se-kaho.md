@@ -86,6 +86,14 @@ With the heart and mind full of love and devotion, recite the name of Lord Rama.
 - [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=149s) · 2:29–7:03
 - [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=1626s) · 27:06–31:40
 - [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=592s) · 9:52–14:26
+- [▶ 1845 - Prema Jyothi Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MG-tx3AlK3c&t=1916s) · 31:56–36:11
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=2310s) · 38:30–42:29
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=2259s) · 37:39–41:35
+- [▶ 1340 - Golden Voice Vol - 4 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=5P3LND7F1ec&t=412s) · 6:52–10:49
+- [▶ 1151 - The Golden Voice of Sai Rama | Rama Bhajans in His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fLthDsXO4o8&t=169s) · 2:49–6:44
+- [▶ 1127 - In His Divine Voice Vol -2 | Baba Sings #srisathyasaibaba](https://www.youtube.com/watch?v=ALr6GDaznxw&t=194s) · 3:14–7:12
+- [▶ 924 - Baba Sings Vol - 7 | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=my6x8J-MqiA&t=860s) · 14:20–18:27
+- [▶ 911 - Rama Bhajans by Bhagawan Sri Sathya Sai Baba | Baba Sings | Thursday Special Video](https://www.youtube.com/watch?v=1wE_OIi45xQ&t=519s) · 8:39–12:53
 
 ---
 

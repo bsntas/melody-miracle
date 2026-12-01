@@ -59,6 +59,11 @@ Incessantly worship Lord Rama who helps attain liberation. Victory to Lord Rama,
 - [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=1183s) · 19:43–23:08
 - [▶ 1610- Melodious Sai Bhajans Vol - 11 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=2YxJ7zQJNYY&t=475s) · 7:55–11:14
 - [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=475s) · 7:55–11:14
+- [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=260s) · 4:20–7:40
+- [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=477s) · 7:57–11:13
+- [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=859s) · 14:19–17:33
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=1814s) · 30:14–33:28
+- [▶ 896 - Ram Bhajan Kar Man Vol -  7 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vgp9pMSEW_k&t=297s) · 4:57–8:11
 
 ---
 

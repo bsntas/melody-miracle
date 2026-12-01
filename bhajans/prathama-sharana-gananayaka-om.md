@@ -57,6 +57,7 @@ Let us pay our foremost obeisance and surrender to the Lord of the divine force
 - [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=0s) · 0:00–3:11
 - [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=28s) · 0:28–3:38
 - [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=27s) · 0:27–3:34
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=26s) · 0:26–3:33
 
 ## Media Centre
 

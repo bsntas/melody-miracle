@@ -58,6 +58,8 @@ Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sus
 - [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=347s) · 5:47–11:53
 - [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=0s) · 0:00–6:04
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=0s) · 0:00–6:07
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=0s) · 0:00–6:04
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=2516s) · 41:56–48:12
 
 ## Media Centre
 

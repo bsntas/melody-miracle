@@ -58,6 +58,10 @@ Glory to Sai Ram who is an ocean of compassion and Lord of Parthi. He had incarn
 - [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=274s) · 4:34–10:05
 - [▶ 1266 - Divine Melodies Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l4fEbY1p4Fk&t=417s) · 6:57–12:12
 - [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=622s) · 10:22–15:35
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=1015s) · 16:55–26:36
+- [▶ 959 - 5 Vibrant Sarvadharma Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ullr-5yc0jQ&t=0s) · 0:00–5:13
+- [▶ 884 - Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pn5FTk9IGk0&t=28s) · 0:28–5:38
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=1932s) · 32:12–37:23
 
 ## Media Centre
 

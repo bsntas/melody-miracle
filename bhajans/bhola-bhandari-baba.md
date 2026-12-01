@@ -57,6 +57,7 @@ O Lord Sai Baba, You are the Lord who can be pleased easily, You are the treasu
 - [▶ 1286 - Shiva Vandana Vol - 2 | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X-UoevsAJCQ&t=763s) · 12:43–15:48
 - [▶ 1110 - Shiva Nama Japa | Popular Shiva Devotional Songs | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=5jNDn_i0DbI&t=224s) · 3:44–6:48
 - [▶ 999 - Meditative Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cCngWJsjOM&t=784s) · 13:04–16:09
+- [▶ 853 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jwblObvH6AQ&t=880s) · 14:40–17:38
 
 ## Media Centre
 

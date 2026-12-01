@@ -59,6 +59,11 @@ This song extols Lord Krishna as the blue, dark complexioned Shyama, the suprem
 - [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=814s) · 13:34–17:07
 - [▶ 1651 - Soothing Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tO0AkRvCG8&t=1195s) · 19:55–23:38
 - [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=605s) · 10:05–13:46
+- [▶ 1399 - Rejuvenating Sai Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HsaoHnprGi4&t=540s) · 9:00–12:33
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=444s) · 7:24–10:58
+- [▶ 1268 - Soothing Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HU6h6Okhnhs&t=540s) · 9:00–12:33
+- [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=887s) · 14:47–18:22
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=862s) · 14:22–17:54
 
 ## Media Centre
 

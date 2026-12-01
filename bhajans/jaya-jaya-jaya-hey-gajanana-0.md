@@ -58,6 +58,9 @@ Glory to the elephant-faced Lord Ganesha, the son of Mother Parvathi and Lord S
 - [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=450s) · 7:30–11:30
 - [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=290s) · 4:50–8:38
 - [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=0s) · 0:00–2:45
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=657s) · 10:57–14:45
+- [▶ 927 - Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NcN8ZOlPMH4&t=256s) · 4:16–8:04
+- [▶ 844 - Vinayaka Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qt_7WzufHHc&t=888s) · 14:48–17:41
 
 ---
 

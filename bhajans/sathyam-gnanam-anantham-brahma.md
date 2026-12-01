@@ -71,6 +71,12 @@ Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Et
 - [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=2260s) · 37:40–39:30
 - [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=1744s) · 29:04–31:03
 - [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=136s) · 2:16–4:10
+- [▶ 1265 - Golden Voice Vol - 3 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=UeqZxrYzKwQ&t=994s) · 16:34–18:38
+- [▶ 1097 - Golden Voice Vol - 2 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=cmME8t5xkrU&t=590s) · 9:50–11:44
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=1133s) · 18:53–21:02
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=1367s) · 22:47–24:46
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=1793s) · 29:53–31:51
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=2168s) · 36:08–38:00
 
 ---
 

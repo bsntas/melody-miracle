@@ -59,6 +59,11 @@ You are the Lord of every religion, O Sai. Devotees adore You as Ram, Rahim, Al
 - [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=405s) · 6:45–10:52
 - [▶ 1282 - Heart Touching Sai Bhajans Vol - 16 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=uBLz6Sr1gXY&t=1074s) · 17:54–22:07
 - [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=1074s) · 17:54–22:07
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=1152s) · 19:12–23:14
+- [▶ 1030 - 5 Vibrant Sarvadharma Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KfkoDpLibEY&t=28s) · 0:28–4:32
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=771s) · 12:51–16:55
+- [▶ 884 - Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pn5FTk9IGk0&t=338s) · 5:38–9:42
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=940s) · 15:40–19:45
 
 ## Media Centre
 

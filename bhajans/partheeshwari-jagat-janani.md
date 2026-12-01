@@ -60,6 +60,8 @@ Divine Mother of Parthi, Sai Ma, the One who sustains the Universe, victory to y
 - [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=1479s) · 24:39–29:57
 - [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=0s) · 0:00–5:24
 - [▶ 1115 - Meditative Devi bhajans vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjjYqWENgMc&t=0s) · 0:00–5:27
+- [▶ 1054 - Soothing Devi Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k4--1ULn6f8&t=0s) · 0:00–5:18
+- [▶ 986 - Divinity Vol - 7 | Sai Bhajans  for Inner Peace | Must Listen](https://www.youtube.com/watch?v=9m6tWhHrY2A&t=186s) · 3:06–8:21
 
 ## Media Centre
 

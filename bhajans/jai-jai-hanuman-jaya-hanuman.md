@@ -64,6 +64,8 @@ Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has th
 - [▶ 1315 - Hanuman Namasankirtan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z5djWPzuTbs&t=234s) · 3:54–7:20
 - [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=1047s) · 17:27–20:55
 - [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=0s) · 0:00–3:28
+- [▶ 1142 - Divine Melodies Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=NMuT0FnmJG4&t=806s) · 13:26–16:51
+- [▶ 990 - 3 Vibrant Hanuman Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xM6bo-1Dqf8&t=475s) · 7:55–11:31
 
 ## Media Centre
 

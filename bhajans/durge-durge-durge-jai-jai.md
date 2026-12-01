@@ -59,6 +59,14 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 - [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=2125s) · 35:25–38:49
 - [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=1218s) · 20:18–23:37
 - [▶ 5 Popular Durga Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kNRfN6DSjOU&t=1051s) · 17:31–21:03
+- [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=1355s) · 22:35–26:06
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=1865s) · 31:05–34:36
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=1285s) · 21:25–24:35
+- [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=1416s) · 23:36–30:51
+- [▶ 1094 - Rejuvenating Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmH6i1BaI_w&t=671s) · 11:11–14:30
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=408s) · 6:48–9:57
+- [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=1009s) · 16:49–19:59
+- [▶ 880 - Nagarasankirtan Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JIO9R96mu0w&t=1374s) · 22:54–26:04
 
 ## Media Centre
 

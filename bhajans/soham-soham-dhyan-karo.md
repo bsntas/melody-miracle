@@ -63,6 +63,11 @@ Meditate on the divine word 'Soham' which means 'I am That'. Meditate on Sai who
 - [▶ 1631 - Evergreen Melodies Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SwR5CELLl3g&t=0s) · 0:00–4:42
 - [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=1049s) · 17:29–22:10
 - [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=558s) · 9:18–14:00
+- [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=243s) · 4:03–8:45
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=28s) · 0:28–5:09
+- [▶ 1073 - Sublime Sai Bhajans Vol - 11  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z7S09TPlrsw&t=270s) · 4:30–9:12
+- [▶ 1058 - Guru Krupa Vol  - 4  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4ZpSkvznPA&t=668s) · 11:08–15:51
+- [▶ 921 - Long Drive Bhajans Playlist Vol- 6 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b3t6POuMxXY&t=1076s) · 17:56–22:38
 
 ## Media Centre
 

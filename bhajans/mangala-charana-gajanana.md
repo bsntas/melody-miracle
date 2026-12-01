@@ -64,6 +64,7 @@ Salutations to the Lotus Feet of the benevolent and goodness bestowing elephant-
 - [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=250s) · 4:10–7:20
 - [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=240s) · 4:00–7:06
 - [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=28s) · 0:28–3:36
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=28s) · 0:28–3:32
 
 ## Media Centre
 

@@ -52,6 +52,13 @@ I bow to Lord Panduranga Vittala, who is verily Lord Narayana, the director of t
 - [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=350s) · 5:50–11:06
 - [▶ 1791 - 5 Must Listen Narayana Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QGKWub_IM7E&t=197s) · 3:17–8:32
 - [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=134s) · 2:14–7:30
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=0s) · 0:00–5:34
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=1745s) · 29:05–34:08
+- [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=0s) · 0:00–5:12
+- [▶ 1362 - Vitthala NamaSankirtan Vol -3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Eve7F32Er4A&t=0s) · 0:00–5:11
+- [▶ 1290 - Vitthala Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOrK1N-rQeI&t=0s) · 0:00–5:11
+- [▶ 1036 - 5 Popular Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpnjnHcRSlU&t=28s) · 0:28–5:40
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=28s) · 0:28–5:30
 
 ---
 

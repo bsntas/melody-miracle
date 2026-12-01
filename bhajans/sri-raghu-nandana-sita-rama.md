@@ -61,6 +61,9 @@ Worship Lord Rama of Raghu Dynasty, the consort of Sita, the one with lotus eye
 - [▶ 1718 - Soothing Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6aqhbNQZojw&t=919s) · 15:19–19:43
 - [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=201s) · 3:21–7:31
 - [▶ 5 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=11r7v-zPKqo&t=1042s) · 17:22–21:42
+- [▶ 1603 - 5 Vibrant Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GSgGTQ7P-BY&t=0s) · 0:00–4:18
+- [▶ 1309 - Soothing Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fwgNMYnQYjU&t=0s) · 0:00–4:17
+- [▶ 970 - Relaxing Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AxRwJ9VKRQs&t=28s) · 0:28–4:40
 
 ## Media Centre
 

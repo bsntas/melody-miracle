@@ -60,6 +60,8 @@ The bow wielding Rama who destroys the evil effects of the Kali age, is compassi
 - [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=507s) · 8:27–12:48
 - [▶ 1278 - Rama Namasankirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5wXU0Pocz08&t=437s) · 7:17–11:45
 - [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=748s) · 12:28–17:01
+- [▶ 1028 - Classic Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fYDlAMBmTW4&t=29s) · 0:29–5:02
+- [▶ 5 Popular Rama Bhajans | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QP_38YBSBIE&t=610s) · 10:10–14:40
 
 ## Media Centre
 

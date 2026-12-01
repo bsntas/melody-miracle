@@ -56,6 +56,14 @@ Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Me
 - [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=669s) · 11:09–14:49
 - [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=323s) · 5:23–9:01
 - [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=0s) · 0:00–3:40
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=0s) · 0:00–3:40
+- [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=290s) · 4:50–8:30
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=840s) · 14:00–17:36
+- [▶ 1331 - Guru Sankirtan Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=51YsfSYdoIk&t=0s) · 0:00–3:33
+- [▶ 1310 - Guru Namasmarana Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YsTAD1LZMvU&t=515s) · 8:35–12:07
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=28s) · 0:28–3:55
+- [▶ 925 - 5 Soothing Guru Bhajans | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NMRAM9Yw3NY&t=327s) · 5:27–8:58
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1323s) · 22:03–25:33
 
 ## Media Centre
 

@@ -57,6 +57,8 @@ Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sin
 - [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=796s) · 13:16–16:24
 - [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=368s) · 6:08–9:19
 - [▶ 1066 - Bhajan Bliss Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gT_UvvMsFUM&t=580s) · 9:40–12:52
+- [▶ 935 - Drive with Sri Sathya Sai Vol - 2 | Road trip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bu20BBqNLpc&t=1391s) · 23:11–26:19
+- [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=644s) · 10:44–13:45
 
 ## Media Centre
 

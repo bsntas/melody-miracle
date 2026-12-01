@@ -63,6 +63,10 @@ Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the mo
 - [▶ 9 Vibrant Shiva Bhajans | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vaL3VwvASNU&t=823s) · 13:43–17:47
 - [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=1130s) · 18:50–22:50
 - [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=1710s) · 28:30–32:38
+- [▶ 10 Must Listen Bhajans | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0u9XFyO7v2o&t=1214s) · 20:14–24:20
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=1838s) · 30:38–34:39
+- [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=821s) · 13:41–17:52
+- [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=822s) · 13:42–17:52
 
 ## Media Centre
 

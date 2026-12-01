@@ -61,6 +61,8 @@ Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victor
 - [▶ 1274 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pxxZZc6tMqE&t=202s) · 3:22–8:59
 - [▶ 1099 -  5 Popular Krishna Bhajans Vol - 2 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mhwyrGqvE4A&t=240s) · 4:00–9:34
 - [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1693s) · 28:13–29:33
+- [▶ 921 - Long Drive Bhajans Playlist Vol- 6 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b3t6POuMxXY&t=1786s) · 29:46–35:21
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=2659s) · 44:19–49:54
 
 ## Media Centre
 

@@ -62,6 +62,19 @@ O Divine Mother, You are the nourisher and charmer of the Universe. You are the 
 - [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=989s) · 16:29–21:01
 - [▶ 2364 - Sai Mata Jagajjanani Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjGnl3343cY&t=869s) · 14:29–18:57
 - [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=1021s) · 17:01–21:32
+- [▶ 5 Popular Durga Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kNRfN6DSjOU&t=343s) · 5:43–10:15
+- [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=772s) · 12:52–17:20
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=1345s) · 22:25–26:57
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=1265s) · 21:05–25:38
+- [▶ 1661 - Sai Maa Vandana Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=_LHREi9ha5k&t=913s) · 15:13–19:45
+- [▶ 1358 - Meditative Devi bhajans vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W2hU11M4kdI&t=1064s) · 17:44–22:16
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=1342s) · 22:22–26:44
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=1551s) · 25:51–30:13
+- [▶ 1028 - Classic Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fYDlAMBmTW4&t=1021s) · 17:01–21:33
+- [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=1199s) · 19:59–24:32
+- [▶ 926 - Nagarasankirtan Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hC3UxPuwA7Q&t=275s) · 4:35–8:55
+- [▶ 898 - 5 Popular Durga Bhajans | Must Listen | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lRcZgRn-S9s&t=885s) · 14:45–19:19
+- [▶ 857 - Classic Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MjP6Sg8KrHc&t=700s) · 11:40–16:00
 
 ## Media Centre
 

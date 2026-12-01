@@ -57,6 +57,8 @@ Glory to Thee O Lord Sai of Parthi, You are none other than Lord Shiva. You ho
 - [▶ 1798 - Shiva Mahima Vol - 12 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2RHqfrUSfn8&t=1460s) · 24:20–27:08
 - [▶ 1059 - Divinity Vol - 8 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lwNEnXYk9SY&t=672s) · 11:12–13:50
 - [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=530s) · 8:50–11:29
+- [▶ 915 - Shivoham Vol - 2 | Shiva Consciousness | Shiva Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kX6Zeumw_bA&t=1549s) · 25:49–28:38
+- [▶ 845 - Divinity Vol - 2 | Shiva Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AmIUA7jDEF0&t=533s) · 8:53–11:30
 
 ## Media Centre
 

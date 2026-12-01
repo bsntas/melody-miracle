@@ -60,6 +60,18 @@ O Lord Sai of Shirdi and Parthi, You have incarnated from age to age, You are m
 - [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=534s) · 8:54–13:23
 - [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=596s) · 9:56–14:37
 - [▶ 1656 - Divine Meditation | #prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IQdIYfuDYdE&t=205s) · 3:25–7:58
+- [▶ 1635 - Pining Sai Bhajans Vol -12](https://www.youtube.com/watch?v=e0yYxHPTN2s&t=246s) · 4:06–8:43
+- [▶ 1604 - Meditative Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=D0RLHjf-3gI&t=482s) · 8:02–12:37
+- [▶ 1599 - Relaxing Sai Bhajans Vol - 17 _ Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Ax3uHYJRSM&t=0s) · 0:00–4:43
+- [▶ 1400 - Divine Ecstasy Vol - 6 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rvK8HJrjKI&t=394s) · 6:34–11:08
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=609s) · 10:09–14:46
+- [▶ 1262 - Hymns of Sai | Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=y_kxqxyhtlk&t=391s) · 6:31–11:06
+- [▶ 1153 - Lilting Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22QLC5VP47s&t=245s) · 4:05–8:43
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=1062s) · 17:42–22:15
+- [▶ 1021 - Avatara Vaibhavam Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JewUS5nyD8E&t=28s) · 0:28–5:06
+- [▶ 980 - Avatara Vaibhavam | Sri Sathya Sai Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=BAstJtpaM3k&t=1200s) · 20:00–24:30
+- [▶ 906 - Prathah Smaranam Sai Ramam Vol - 5 | Sai Bhajans for Early Morning Vibes](https://www.youtube.com/watch?v=7ZxLyhErVtY&t=887s) · 14:47–19:31
+- [▶ 883 - Bhajan Bliss Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Otb9lQHGHyE&t=28s) · 0:28–4:59
 
 ## Media Centre
 

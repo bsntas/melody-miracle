@@ -55,6 +55,11 @@ Chant the divine names of Govinda, Gopala, who lifted Govardhana mountain on his
 - [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=886s) · 14:46–19:25
 - [▶ 1055 - Relaxing Krishna Bhajans Vol - 1 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MOh9GOp66ts&t=647s) · 10:47–15:21
 - [▶ 1021 - Avatara Vaibhavam Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JewUS5nyD8E&t=539s) · 8:59–13:37
+- [▶ 980 - Avatara Vaibhavam | Sri Sathya Sai Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=BAstJtpaM3k&t=920s) · 15:20–20:00
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=1789s) · 29:49–33:07
+- [▶ 924 - Baba Sings Vol - 7 | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=my6x8J-MqiA&t=0s) · 0:00–3:11
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=261s) · 4:21–9:00
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=2562s) · 42:42–46:05
 
 ---
 

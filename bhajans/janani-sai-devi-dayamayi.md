@@ -58,6 +58,15 @@ Oh Mother Sathya Sai You are the One of compassion and personification of Love. 
 - [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=391s) · 6:31–10:28
 - [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=1209s) · 20:09–24:07
 - [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=286s) · 4:46–8:43
+- [▶ 2357 - Divine Devi Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bL1yvqoF9cQ&t=270s) · 4:30–8:28
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=573s) · 9:33–13:30
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=943s) · 15:43–28:24
+- [▶ 1719 - Melodies On Divine Mother Vol - 5 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HbSh6hP1is&t=1178s) · 19:38–23:36
+- [▶ 1697 - Devi Mahima Vol - 6 | Soulful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M3sfMxw-vuI&t=267s) · 4:27–8:14
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=567s) · 9:27–13:20
+- [▶ 1325 - Melodies On Divine Mother | Navaratri Special Must Listen Bhajans](https://www.youtube.com/watch?v=k0-OxWo6f6s&t=1598s) · 26:38–30:31
+- [▶ 1179 - Melodious Sai Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8OQC8Ec_-oc&t=260s) · 4:20–8:12
+- [▶ 967 - Guru Krupa Vol  - 3  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AJHy7tQ3sSE&t=508s) · 8:28–12:18
 
 ## Media Centre
 

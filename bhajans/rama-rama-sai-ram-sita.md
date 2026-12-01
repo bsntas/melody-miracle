@@ -58,6 +58,8 @@ Glory be to Lord Rama, son of Dasharatha and the consort of Mother Sita. Glory 
 - [▶ 2498 - Soothing Rama Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RxTXfAlq4Uc&t=313s) · 5:13–10:42
 - [▶ 2441 - Soothing Rama Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CA066ykOjrw&t=356s) · 5:56–11:31
 - [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=585s) · 9:45–15:15
+- [▶ 2339 - Divine Lullabies Vol - 2 | Relaxing Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZtAtmNcAVec&t=969s) · 16:09–21:45
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=1487s) · 24:47–30:23
 
 ## Media Centre
 

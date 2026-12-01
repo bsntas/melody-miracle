@@ -92,6 +92,7 @@ O Lord, You show the devotees the path of devotion through bhajan singing which 
 - [▶ 1184 - Sri Sathya Sai Avatar Bhajans Vol - 10 | Thursday Special Offering | Divine Healing](https://www.youtube.com/watch?v=usWbuYS4YVI&t=784s) · 13:04–20:52
 - [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=2410s) · 40:10–48:00
 - [▶ 920 - Samarpanam Vol - 2 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JM76LJVIVIE&t=788s) · 13:08–20:48
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=3404s) · 56:44–1:04:36
 
 ---
 

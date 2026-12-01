@@ -67,6 +67,12 @@ Understand O Mind, the Mantra 'Namah Shivaya' is the embodiment of that Suprem
 - [▶ 1686 - Soothing Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kwvOKiZqbMw&t=295s) · 4:55–9:40
 - [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=1302s) · 21:42–26:32
 - [▶ 1624 - Soothing Melodies Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3dXmff0EFPc&t=416s) · 6:56–11:47
+- [▶ 1346 - Heart Touching Sai Bhajans Vol - 17 | Popular Sai Bhajans Collection](https://www.youtube.com/watch?v=t9xGCrhqT3A&t=417s) · 6:57–11:47
+- [▶ 1237 - Meditative Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=siORX9PB0a4&t=748s) · 12:28–17:16
+- [▶ 1108 - Shiva Mahima | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans #shiv](https://www.youtube.com/watch?v=y0OmO_s-9XU&t=546s) · 9:06–13:54
+- [▶ 1087 - Classic Bhajans Vol - 17 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=T_VNrwP_5JU&t=458s) · 7:38–12:29
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=1013s) · 16:53–21:38
+- [▶ 1032 - Divine Ecstasy Vol - 5 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cGuNprvGp5E&t=762s) · 12:42–17:32
 
 ## Media Centre
 

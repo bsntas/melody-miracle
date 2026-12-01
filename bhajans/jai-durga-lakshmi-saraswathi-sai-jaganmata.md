@@ -61,6 +61,19 @@ Glory to Goddesses Durga, Lakshmi, Saraswathi and Mother Sai, the Divine Mother
 - [▶ 2423 - Top 5 Devi Bhajans on Veena | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kOCVbGYgot8&t=855s) · 14:15–17:35
 - [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=1339s) · 22:19–24:31
 - [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=299s) · 4:59–7:17
+- [▶ 2323 - Sai Bhajans on Veena | Meditative Instrumental Bliss | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7nBn56-no9Q&t=1318s) · 21:58–25:21
+- [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=1040s) · 17:20–19:40
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=1933s) · 32:13–34:40
+- [▶ 1661 - Sai Maa Vandana Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=_LHREi9ha5k&t=780s) · 13:00–15:13
+- [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=1620s) · 27:00–29:12
+- [▶ 1248 - Nagarasankirtan Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DSW8y1iavVE&t=190s) · 3:10–5:17
+- [▶ 1224 - Simple Namavalis Vol - 9 | Sri Sathya Sai Bhajans #worldmusicday](https://www.youtube.com/watch?v=EPL6tnISjK4&t=291s) · 4:51–7:03
+- [▶ 1088 - Saraswathi Aradhana | Vasant Panchami Special | Sri Sathya Sai Bhajans #vasantpanchami](https://www.youtube.com/watch?v=wVo3edSxmfA&t=1077s) · 17:57–20:11
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=414s) · 6:54–9:04
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=1015s) · 16:55–20:05
+- [▶ 919 - Sri Varamahalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pQARbd3VHK4&t=1007s) · 16:47–19:07
+- [▶ 895 - Nagarasankirtan Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7VTd7ix9WsU&t=371s) · 6:11–8:21
+- [▶ 842 - Saraswathi Vandana  Vol  - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QoVM1Wj2-1E&t=505s) · 8:25–10:44
 
 ## Media Centre
 

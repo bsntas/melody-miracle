@@ -63,6 +63,7 @@ O Lord Sai, uplift and help us cross the ocean of life and death. You are Alla
 - [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=937s) · 15:37–19:55
 - [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=932s) · 15:32–20:00
 - [▶ 1251 - Sai Glory Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uK7Q7WWlW_A&t=423s) · 7:03–11:18
+- [▶ 1107 - Bhajan Bliss Vol - 12 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=XtCtcsnI5YQ&t=628s) · 10:28–14:44
 
 ## Media Centre
 

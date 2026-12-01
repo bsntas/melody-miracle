@@ -58,6 +58,10 @@ Victory to goddess Durga, glorified by the names Amba and Bhavani, the annihilat
 - [▶ 1612 - Sai Kirtan Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GYfMg8TH6K4&t=1107s) · 18:27–21:12
 - [▶ 1414- Melodious Sai Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=-7-2U6OuR5I&t=599s) · 9:59–12:45
 - [▶ 1320 - Hymns of Sai | Vol - 7 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=LQlgI3Q0GXU&t=600s) · 10:00–12:45
+- [▶ 1161 - Soothing Devi Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_BmhMYgJE2c&t=1019s) · 16:59–19:53
+- [▶ 1074 - Rare Old Melodies Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=w-xcNtJ76Sg&t=600s) · 10:00–12:46
+- [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=843s) · 14:03–16:49
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=400s) · 6:40–9:25
 
 ## Media Centre
 

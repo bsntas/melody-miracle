@@ -57,6 +57,10 @@ Sing the glory of Rama who is the resident of Ayodhya, Krishna the resident of D
 - [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=302s) · 5:02–8:54
 - [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=439s) · 7:19–11:16
 - [▶ 1285 - Moving Melodies Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BhjgTesdF8I&t=691s) · 11:31–15:28
+- [▶ 1278 - Rama Namasankirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5wXU0Pocz08&t=200s) · 3:20–7:17
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=1314s) · 21:54–25:49
+- [▶ 1007 - Ram Bhajan Kar Man Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BZj_Hd6QaqA&t=1140s) · 19:00–23:02
+- [▶ 5 Popular Rama Bhajans | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QP_38YBSBIE&t=374s) · 6:14–10:10
 
 ## Media Centre
 

@@ -55,6 +55,12 @@ Sing the praises of Lord Vittala, standing on a brick. Victory to Lord Panduran
 - [▶ 2375 - Vitthala Nama Kirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R1xrTVyOd2E&t=929s) · 15:29–17:48
 - [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=1771s) · 29:31–31:52
 - [▶ 1634 - Vibrant Sai Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VNqvka6PwV4&t=608s) · 10:08–12:25
+- [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=1044s) · 17:24–19:39
+- [▶ 1341 - Vibrant Vitthala Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YTsucZzOvik&t=623s) · 10:23–12:36
+- [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=521s) · 8:41–10:54
+- [▶ 1070 - Vitthala Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBdn--jbF0U&t=624s) · 10:24–12:36
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=1329s) · 22:09–24:21
+- [▶ 843 - Panduranga Namavali Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OmcGUWJgkw4&t=28s) · 0:28–2:38
 
 ## Media Centre
 

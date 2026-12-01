@@ -60,6 +60,8 @@ Oh Mother Sai! You are that Pure Consciousness, Mother of the entire universe an
 - [▶ 1392 - Devi Mahima Vol -2  | Soulful Devi Bhajans](https://www.youtube.com/watch?v=DQSETmCoKyA&t=805s) · 13:25–17:41
 - [▶ 1269 - 5 Popular Devi Bhajans | Sri Varamahalakshmi Pooja Special #varalakshmipooja](https://www.youtube.com/watch?v=utOBRkNATXQ&t=805s) · 13:25–17:41
 - [▶ 1181 - Sai Maa Vandana Vol - 2 | Must Listen Special Devi Bhajans](https://www.youtube.com/watch?v=pYOw7wLDE2o&t=778s) · 12:58–17:16
+- [▶ 1136 - Sai Maa Vandana | Special Devi Bhajans #meditative](https://www.youtube.com/watch?v=UgejCZE1KmE&t=491s) · 8:11–12:28
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=440s) · 7:20–11:35
 
 ## Media Centre
 

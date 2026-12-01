@@ -53,6 +53,9 @@ Chant the name of Lord Krishna, the one with flute with His consort Radha, the 
 - [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=674s) · 11:14–13:41
 - [▶ 1361 - Moving Melodies Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AulPrMu8UBQ&t=259s) · 4:19–6:46
 - [▶ 1334 - Rejuvenating Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9JCmZdfIxwc&t=259s) · 4:19–6:46
+- [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=673s) · 11:13–13:42
+- [▶ 1142 - Divine Melodies Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=NMuT0FnmJG4&t=260s) · 4:20–6:47
+- [▶ 1077 - Blissful Krishna Bhajans | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=FFHNPdMC0gw&t=0s) · 0:00–2:27
 
 ## Media Centre
 

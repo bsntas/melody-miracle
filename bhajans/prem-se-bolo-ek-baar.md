@@ -62,6 +62,9 @@ Chant the Holy name of Lord Sai Ram with love. Chant the name of Lord Rama, of t
 - [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=1871s) · 31:11–37:08
 - [▶ 1845 - Prema Jyothi Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MG-tx3AlK3c&t=862s) · 14:22–20:24
 - [▶ 1776 - Sai Bhakti Geet Vol - 5 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HcigqMjtLYY&t=236s) · 3:56–9:57
+- [▶ 1365 - Relaxing Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XkzMot3zugc&t=704s) · 11:44–17:39
+- [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=300s) · 5:00–10:55
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=2132s) · 35:32–41:28
 
 ## Media Centre
 

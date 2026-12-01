@@ -58,6 +58,8 @@ Salutations to Mother Parvathi, the Goddess of the whole Universe and the conso
 - [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=423s) · 7:03–11:10
 - [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=294s) · 4:54–9:00
 - [▶ 1269 - 5 Popular Devi Bhajans | Sri Varamahalakshmi Pooja Special #varalakshmipooja](https://www.youtube.com/watch?v=utOBRkNATXQ&t=294s) · 4:54–8:58
+- [▶ 1136 - Sai Maa Vandana | Special Devi Bhajans #meditative](https://www.youtube.com/watch?v=UgejCZE1KmE&t=0s) · 0:00–4:08
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=2393s) · 39:53–43:59
 
 ## Media Centre
 

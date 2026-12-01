@@ -60,6 +60,10 @@ Some may call God as Hari while some others may call Ram. Some may say Durga Kaa
 - [▶ 1355 - Peaceful Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K8xAVxx1rmQ&t=486s) · 8:06–12:57
 - [▶ 1247 - 5 Popular Sarvadharma Bhajans Vol - 3 | Must Listen | Devotional](https://www.youtube.com/watch?v=S75rlgjr9hU&t=281s) · 4:41–9:31
 - [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=1707s) · 28:27–33:17
+- [▶ 1016 - Bhajan Bliss Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CiRxRxDg4aA&t=517s) · 8:37–13:27
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=1754s) · 29:14–34:03
+- [▶ 5 Popular Sarvadharma Bhajans | Must Listen | Devotional](https://www.youtube.com/watch?v=QcAn-CebpT8&t=577s) · 9:37–14:28
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=784s) · 13:04–17:55
 
 ## Media Centre
 

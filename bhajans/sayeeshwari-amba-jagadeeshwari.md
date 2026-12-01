@@ -57,6 +57,9 @@ Salutations to Mother Sai whose abode is Parthi, who is the mother to this entir
 - [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=1273s) · 21:13–24:37
 - [▶ 1238 - Soothing Devi Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2DKSoes4ahE&t=800s) · 13:20–16:38
 - [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=919s) · 15:19–18:46
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=955s) · 15:55–19:12
+- [▶ 1032 - Divine Ecstasy Vol - 5 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cGuNprvGp5E&t=566s) · 9:26–12:42
+- [▶ 996 - Blissful Devi Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHQrjTBRO1Q&t=627s) · 10:27–13:43
 
 ## Media Centre
 

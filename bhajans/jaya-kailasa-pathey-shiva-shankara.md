@@ -67,6 +67,11 @@ Glory to the Lord of Kailasa Mountains, Lord Shiva, who is Shiva and Shakthi (
 - [▶ 1852 - Salutations to the Lingodbhavakara | MahaShivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lAoDJ1Uj_tk&t=746s) · 12:26–18:50
 - [▶ 1686 - Soothing Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kwvOKiZqbMw&t=818s) · 13:38–19:56
 - [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=480s) · 8:00–14:23
+- [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=559s) · 9:19–15:41
+- [▶ 1109 - Shiva Vandana | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vmTOJLjCTUs&t=825s) · 13:45–20:07
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=248s) · 4:08–10:30
+- [▶ 1048 - Shivoham Vol - 4 | Shiva Consciousness | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-spZLSvU6js&t=28s) · 0:28–6:50
+- [▶ 873 - Soothing Shiva Bhajans | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQcMkpl80Po&t=28s) · 0:28–6:46
 
 ## Media Centre
 

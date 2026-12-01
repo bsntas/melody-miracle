@@ -58,6 +58,8 @@ Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely
 - [▶ 1409 - Divinity Vol - 16 | Sai Bhajans for Inner Peace | Must Listen](https://www.youtube.com/watch?v=hMRxr7QfroQ&t=0s) · 0:00–4:09
 - [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=0s) · 0:00–4:10
 - [▶ 1321 - Simple Namavalis Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ZRnOqGYTVDI&t=0s) · 0:00–4:08
+- [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=0s) · 0:00–4:10
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1963s) · 32:43–36:50
 
 ## Media Centre
 

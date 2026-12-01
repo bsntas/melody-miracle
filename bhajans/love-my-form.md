@@ -52,6 +52,20 @@ Shirdi Baba, Sathya Baba, Prema Baba Jai Jai
 - [▶ 2510 - Sacred Melodies | Christmas Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j7hxVT4jGQ&t=0s) · 0:00–3:05
 - [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=3404s) · 56:44–59:46
 - [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=954s) · 15:54–18:08
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=2940s) · 49:00–52:56
+- [▶ 1628 - Long Drive Bhajans Playlist Vol - 12 | Roadtrip #longdrive](https://www.youtube.com/watch?v=xXNxLFeHFpQ&t=0s) · 0:00–2:07
+- [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=0s) · 0:00–2:03
+- [▶ 1340 - Golden Voice Vol - 4 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=5P3LND7F1ec&t=799s) · 13:19–16:24
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=2495s) · 41:35–45:33
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=1453s) · 24:13–28:21
+- [▶ 1184 - Sri Sathya Sai Avatar Bhajans Vol - 10 | Thursday Special Offering | Divine Healing](https://www.youtube.com/watch?v=usWbuYS4YVI&t=547s) · 9:07–13:04
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=682s) · 11:22–13:26
+- [▶ 1127 - In His Divine Voice Vol -2 | Baba Sings #srisathyasaibaba](https://www.youtube.com/watch?v=ALr6GDaznxw&t=432s) · 7:12–11:09
+- [▶ 1097 - Golden Voice Vol - 2 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=cmME8t5xkrU&t=411s) · 6:51–9:50
+- [▶ 1046 - Hymns of Sai | Christmas Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4DCKroT8osI&t=231s) · 3:51–5:55
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=1171s) · 19:31–23:38
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=1658s) · 27:38–29:42
+- [▶ 924 - Baba Sings Vol - 7 | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=my6x8J-MqiA&t=443s) · 7:23–10:30
 
 ## Media Centre
 

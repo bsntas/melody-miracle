@@ -59,6 +59,7 @@ Glory to Lord Shiva, the most auspicious one who is adorned with the crescent mo
 - [▶ 1069 - Shiva Namasmarana | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mYDpMplVnuE&t=265s) · 4:25–8:40
 - [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=581s) · 9:41–13:56
 - [▶ 5 Popular Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hys1vZEDffM&t=1055s) · 17:35–22:05
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=1445s) · 24:05–28:20
 
 ## Media Centre
 

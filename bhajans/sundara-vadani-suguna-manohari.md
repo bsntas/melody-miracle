@@ -61,6 +61,9 @@ Chant the name 'Om Shakthi Om' repeatedly, which extols the Divine Mother as Ma
 - [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=1475s) · 24:35–28:44
 - [▶ 1226- Soulful Prayer Vol - 6 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_Od2nncRxhM&t=781s) · 13:01–17:00
 - [▶ 1054 - Soothing Devi Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k4--1ULn6f8&t=318s) · 5:18–9:17
+- [▶ 996 - Blissful Devi Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHQrjTBRO1Q&t=943s) · 15:43–19:50
+- [▶ 947 - Devi Aradhana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zr-kSETaLVc&t=1060s) · 17:40–21:48
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=253s) · 4:13–8:12
 
 ## Media Centre
 

@@ -61,6 +61,10 @@ We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva,
 - [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=1835s) · 30:35–34:57
 - [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=596s) · 9:56–14:08
 - [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=0s) · 0:00–4:14
+- [▶ 978 - Blissful Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D_2Ok5eLd6E&t=28s) · 0:28–4:36
+- [▶ 943 - Hindustani Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ix_Vky0dyoI&t=27s) · 0:27–4:33
+- [▶ 5 Popular Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hys1vZEDffM&t=270s) · 4:30–8:40
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=1849s) · 30:49–35:00
 
 ## Media Centre
 

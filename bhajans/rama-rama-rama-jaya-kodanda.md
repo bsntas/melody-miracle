@@ -61,6 +61,9 @@ Victory to Lord Rama, the one with the famous bow, Kodanda. Victory to Him, the 
 - [▶ 2354 - Sri Rama Namam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZNzRchp2X-k&t=493s) · 8:13–11:49
 - [▶ 2312 - Sri Rama Namam  Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=14jgNW18FcA&t=696s) · 11:36–15:12
 - [▶ 1278 - Rama Namasankirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5wXU0Pocz08&t=965s) · 16:05–19:45
+- [▶ 1086 - Blissful Bhajans Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OVPjkrO9IoQ&t=273s) · 4:33–8:05
+- [▶ 1063 - 5 Vibrant Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GNm15gDjfJM&t=458s) · 7:38–11:06
+- [▶ 880 - Nagarasankirtan Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JIO9R96mu0w&t=736s) · 12:16–15:45
 
 ## Media Centre
 

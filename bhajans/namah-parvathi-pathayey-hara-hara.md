@@ -66,6 +66,7 @@ Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or d
 - [▶ 1069 - Shiva Namasmarana | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mYDpMplVnuE&t=936s) · 15:36–19:03
 - [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=992s) · 16:32–20:02
 - [▶ 936 - 5 Vibrant Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=45NXbw7PV4c&t=27s) · 0:27–3:48
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=2612s) · 43:32–46:50
 
 ## Media Centre
 

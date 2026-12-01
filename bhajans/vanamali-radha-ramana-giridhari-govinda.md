@@ -63,6 +63,8 @@ Chant the name of Lord Govinda (Krishna) who wears a garland of forest flowe
 - [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=2593s) · 43:13–47:57
 - [▶ 1156 - Sai Nithya Smaranam | Tamil New Year Special | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=GlvUDRg15GI&t=809s) · 13:29–18:25
 - [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=585s) · 9:45–14:34
+- [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=864s) · 14:24–19:17
+- [▶ 950 - Top 10 Most Popular Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=Vu7Xrjz9Tmk&t=2238s) · 37:18–42:03
 
 ## Media Centre
 

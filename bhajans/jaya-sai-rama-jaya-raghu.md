@@ -58,6 +58,9 @@ Sing the glory of Lord Sai and the scion of Raghu Clan, Lord Rama. Sai Rama is 
 - [▶ 2312 - Sri Rama Namam  Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=14jgNW18FcA&t=0s) · 0:00–4:46
 - [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=0s) · 0:00–4:38
 - [▶ 1126 - Rama Namasankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aNgCAWSuFE4&t=361s) · 6:01–10:41
+- [▶ 1016 - Bhajan Bliss Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CiRxRxDg4aA&t=1028s) · 17:08–22:00
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=292s) · 4:52–9:29
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1344s) · 22:24–27:02
 
 ## Media Centre
 

@@ -54,6 +54,14 @@ Glory to the revered preceptor Mahadeva, who is the embodiment of Mother, Father
 - [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=0s) · 0:00–5:04
 - [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1029s) · 17:09–22:16
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1681s) · 28:01–33:10
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=1197s) · 19:57–25:05
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=775s) · 12:55–18:07
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=261s) · 4:21–9:25
+- [▶ 1331 - Guru Sankirtan Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=51YsfSYdoIk&t=501s) · 8:21–13:24
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=590s) · 9:50–14:54
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=523s) · 8:43–13:46
+- [▶ 925 - 5 Soothing Guru Bhajans | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NMRAM9Yw3NY&t=27s) · 0:27–5:27
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=491s) · 8:11–13:13
 
 ## Media Centre
 

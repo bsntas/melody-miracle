@@ -36,10 +36,6 @@ Jagadharani Mata Bhava Haarini Mata
 
 O Mother Sai, the mother of the Universe, the mother of auspiciousness, the one who fulfills all our wishes and liberate us from this materialistic world, who is none other than the Mother Earth, our salutations to You.
 
-## Video
-
-- [▶ Sai Mata Jagan Mata](https://www.youtube.com/shorts/2tw9mSolJiA)
-
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

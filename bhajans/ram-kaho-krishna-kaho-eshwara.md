@@ -66,6 +66,11 @@ Chant the name of all the Gods - Rama, Krishna, Eshwara (Shiva) or Allah. Chan
 - [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=1240s) · 20:40–25:00
 - [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=1735s) · 28:55–33:18
 - [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=882s) · 14:42–19:04
+- [▶ 1592 - Avatara Vaibhavam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NUDom8fxoaM&t=1209s) · 20:09–24:30
+- [▶ 1235 - Vibrant Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UVhJ3IugaBI&t=409s) · 6:49–11:06
+- [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=935s) · 15:35–20:02
+- [▶ 959 - 5 Vibrant Sarvadharma Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ullr-5yc0jQ&t=313s) · 5:13–9:28
+- [▶ 884 - Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pn5FTk9IGk0&t=582s) · 9:42–13:57
 
 ## Media Centre
 

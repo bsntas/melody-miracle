@@ -55,6 +55,13 @@ Salutations to Lord Sathya Narayana, also known as Govinda, Madhava, Narayana, K
 - [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=1931s) · 32:11–36:21
 - [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=1462s) · 24:22–28:25
 - [▶ 1628 - Long Drive Bhajans Playlist Vol - 12 | Roadtrip #longdrive](https://www.youtube.com/watch?v=xXNxLFeHFpQ&t=626s) · 10:26–14:31
+- [▶ 1360 - 5 Must Listen Narayana Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uEvvQrKFtng&t=968s) · 16:08–20:09
+- [▶ 1337 - Sublime Sai Bhajans Vol - 13  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Qz1fOI9EtXw&t=191s) · 3:11–7:16
+- [▶ 1291 - 5 Must Listen Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=unHBvQbiFtA&t=185s) · 3:05–7:06
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=1309s) · 21:49–25:51
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=2357s) · 39:17–43:19
+- [▶ 1042 - 5 Popular Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gM9FqcLLs-Y&t=668s) · 11:08–15:10
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=208s) · 3:28–7:30
 
 ## Media Centre
 

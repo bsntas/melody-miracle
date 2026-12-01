@@ -57,6 +57,7 @@ Glory to Lord Narayana, the one who resides in the heart of Nara (man) who is 
 - [▶ 1102 - Divine Melodies Vol - 2  | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=YJo-lfIx4s4&t=169s) · 2:49–7:54
 - [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=1745s) · 29:05–34:07
 - [▶ 938 -5 Popular Krishna Bhajans | Soothing | Must Listen](https://www.youtube.com/watch?v=p6iuAfMFQYQ&t=806s) · 13:26–18:26
+- [▶ 893 - Narayana Namavalis Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lWiafea0Zwc&t=96s) · 1:36–5:02
 
 ## Media Centre
 

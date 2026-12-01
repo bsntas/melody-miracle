@@ -56,6 +56,8 @@ Salutations to Mother Kaali, the dark complexioned, ferocious, wearing a garland
 - [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=1203s) · 20:03–22:59
 - [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=960s) · 16:00–18:53
 - [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=290s) · 4:50–7:43
+- [▶ 933 - 5 Soothing Devi Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=gkARm-i9GOc&t=467s) · 7:47–10:38
+- [▶ 898 - 5 Popular Durga Bhajans | Must Listen | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lRcZgRn-S9s&t=712s) · 11:52–14:45
 
 ## Media Centre
 

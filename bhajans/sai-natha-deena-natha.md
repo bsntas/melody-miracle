@@ -58,10 +58,6 @@ O Sai who is the Lord of the destitute, the very form of Brahman, the supreme Lo
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575135368.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-deena-natha-bramha-roopa-sadguru-sung-by-siddhartha-raju)
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873190777.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-deena-natha-bramha-roopa-sadguru-sung-by-srishanth-shetty)
 
-## Video
-
-- [▶ Sai Nath Deena Nath - Avatar Day Special | #shorts](https://www.youtube.com/shorts/x13il8-_2I0)
-
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -59,6 +59,7 @@ O Lord Shiva, the one who holds the Holy Ganges in Your locks of hair, shower Y
 - [▶ 978 - Blissful Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D_2Ok5eLd6E&t=276s) · 4:36–9:22
 - [▶ 943 - Hindustani Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ix_Vky0dyoI&t=273s) · 4:33–9:21
 - [▶ 5 Popular Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hys1vZEDffM&t=767s) · 12:47–17:35
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=1350s) · 22:30–27:18
 
 ## Media Centre
 

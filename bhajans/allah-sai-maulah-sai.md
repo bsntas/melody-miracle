@@ -60,6 +60,13 @@ O Lord Sai, You are Allah, the all pervading Divine Teacher, You are Guru Nanak
 - [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=2048s) · 34:08–37:28
 - [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=273s) · 4:33–7:58
 - [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=271s) · 4:31–7:56
+- [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=0s) · 0:00–3:27
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=570s) · 9:30–12:56
+- [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=740s) · 12:20–15:46
+- [▶ 1175 - Eid-Ul-Fitr Offering | Sarvadharma Bhajans Vol - 10 | Must Listen](https://www.youtube.com/watch?v=kdEH3gvjzNQ&t=0s) · 0:00–3:30
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=567s) · 9:27–12:51
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=1014s) · 16:54–20:18
+- [▶ 884 - Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pn5FTk9IGk0&t=837s) · 13:57–17:21
 
 ---
 

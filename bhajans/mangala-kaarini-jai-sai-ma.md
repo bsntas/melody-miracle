@@ -62,6 +62,8 @@ Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroye
 - [▶ 1638 - Divya Namasankirtan | Vol - 8 Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=NMtCU4hK-sc&t=417s) · 6:57–11:38
 - [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=2023s) · 33:43–38:25
 - [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=1862s) · 31:02–35:44
+- [▶ 974 - Sri Mahalakshmi Aradhana | Maha Navami  Special | Navaratri](https://www.youtube.com/watch?v=6Ml6HLGgv2A&t=1222s) · 20:22–25:16
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=1595s) · 26:35–31:17
 
 ## Media Centre
 

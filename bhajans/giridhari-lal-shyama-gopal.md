@@ -62,6 +62,8 @@ Chant the name of the handsome boy Gopala (Krishna) who is the supreme dancer a
 - [▶ 1626 - Krishna Namasankirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5fXO6HUNpz0&t=0s) · 0:00–4:00
 - [▶ 1372 - Soothing Sai Bhajans Vol - 9  | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=vKIcfwHzWrg&t=1008s) · 16:48–20:59
 - [▶ 1099 -  5 Popular Krishna Bhajans Vol - 2 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mhwyrGqvE4A&t=0s) · 0:00–4:00
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=616s) · 10:16–14:16
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=2639s) · 43:59–47:59
 
 ## Media Centre
 

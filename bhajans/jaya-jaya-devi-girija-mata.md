@@ -56,6 +56,13 @@ Praises be to the Universal Mother Girija, the embodiment of the Primordial Soun
 - [▶ 2343 - Popular Devi Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UA9FZGPymlk&t=1443s) · 24:03–27:20
 - [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=1653s) · 27:33–30:33
 - [▶ 1697 - Devi Mahima Vol - 6 | Soulful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M3sfMxw-vuI&t=755s) · 12:35–15:24
+- [▶ 1609 - Blissful Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=FnDllgkuzxk&t=556s) · 9:16–12:15
+- [▶ 1413 - Devi Aradhana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dDoQ-GKfmDQ&t=0s) · 0:00–2:57
+- [▶ 1381 - Soothing Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CqbubbuVMTw&t=321s) · 5:21–8:16
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=2319s) · 38:39–41:40
+- [▶ 1171 - Sai Glory Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WSeVfrEKqfU&t=182s) · 3:02–5:57
+- [▶ 1115 - Meditative Devi bhajans vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjjYqWENgMc&t=327s) · 5:27–8:22
+- [▶ 1031 - Devi Aradhana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-np6TQeiRN8&t=28s) · 0:28–3:25
 
 ## Media Centre
 

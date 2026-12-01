@@ -64,6 +64,8 @@ O Lord Shiva, You are the destroyer of all fear, the one who resides in the hol
 - [▶ 1686 - Soothing Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kwvOKiZqbMw&t=1550s) · 25:50–28:23
 - [▶ 1594 - Shiva Namasmarana Vol - 7 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d9tUV9foJVM&t=591s) · 9:51–12:24
 - [▶ 1313 - Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F-7ez7wKaSs&t=421s) · 7:01–9:25
+- [▶ 1145 - Bhajan Bliss Vol - 13 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=sQMjmJxtMiQ&t=952s) · 15:52–18:23
+- [▶ 915 - Shivoham Vol - 2 | Shiva Consciousness | Shiva Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kX6Zeumw_bA&t=275s) · 4:35–7:01
 
 ## Media Centre
 

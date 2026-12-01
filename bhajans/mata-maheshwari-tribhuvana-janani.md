@@ -58,6 +58,9 @@ The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) wh
 - [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=5089s) · 1:24:49–1:29:31
 - [▶ 2501 - Divine Devi Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y8RHw_oWOYk&t=653s) · 10:53–15:24
 - [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=628s) · 10:28–15:09
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=668s) · 11:08–15:48
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=760s) · 12:40–17:20
+- [▶ 2343 - Popular Devi Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UA9FZGPymlk&t=0s) · 0:00–4:40
 
 ## Media Centre
 

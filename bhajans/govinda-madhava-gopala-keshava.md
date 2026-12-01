@@ -70,6 +70,13 @@ Chant the divine names of Govinda and Madhava (names of Lord Krishna) who prot
 - [▶ 1771 - Krishna Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xtcW1KEGHV4&t=830s) · 13:50–18:18
 - [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=2248s) · 37:28–42:20
 - [▶ 1185 - Soothing Krishna Bhajans Vol -  2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LMMrySwIyb8&t=0s) · 0:00–4:25
+- [▶ 1157 - Divya Nama Japam | Vishu Special Bhajans | Must Listen](https://www.youtube.com/watch?v=zM7Pv_tdc7M&t=416s) · 6:56–11:53
+- [▶ 1130 - Peaceful Sai Bhajans Vol - 13 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9_Xb8tCi39k&t=225s) · 3:45–8:42
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=259s) · 4:19–9:11
+- [▶ 1051 - Heart Touching Sai Bhajans Vol - 13 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6z7bZIoEAZY&t=393s) · 6:33–10:53
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=1390s) · 23:10–27:32
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=1065s) · 17:45–22:43
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=3140s) · 52:20–56:44
 
 ---
 

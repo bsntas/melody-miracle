@@ -54,6 +54,7 @@ Chant Lord Srinivasa, Sri Venkatesha who took ten forms. He is also adored as Pu
 - [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=846s) · 14:06–16:47
 - [▶ 1041 - Rejuvenating Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l6Ku8B-e9FU&t=578s) · 9:38–12:18
 - [▶ 986 - Divinity Vol - 7 | Sai Bhajans  for Inner Peace | Must Listen](https://www.youtube.com/watch?v=9m6tWhHrY2A&t=649s) · 10:49–13:29
+- [▶ 961 - Blissful Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WIcbbgnCCQg&t=756s) · 12:36–15:16
 
 ---
 

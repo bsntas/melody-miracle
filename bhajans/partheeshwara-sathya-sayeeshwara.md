@@ -60,6 +60,13 @@ Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. 
 - [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=1750s) · 29:10–33:35
 - [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1171s) · 19:31–23:54
 - [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=1978s) · 32:58–37:23
+- [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=1575s) · 26:15–30:40
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=396s) · 6:36–11:00
+- [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=817s) · 13:37–18:00
+- [▶ 1271 - 5 Vibrant Narayana Bhajans  Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LV8Mq7KDpPs&t=0s) · 0:00–4:23
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=362s) · 6:02–10:25
+- [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=1627s) · 27:07–29:37
+- [▶ 1066 - Bhajan Bliss Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gT_UvvMsFUM&t=167s) · 2:47–7:10
 
 ## Media Centre
 

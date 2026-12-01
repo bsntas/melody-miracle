@@ -57,6 +57,9 @@ O Lord Ganesha, the elephant-faced Lord, the son of Mother Parvathi, You are ex
 - [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=4003s) · 1:06:43–1:10:07
 - [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=792s) · 13:12–16:26
 - [▶ 2404 - Ganapathi Vandana Vol - 11 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h-kPPNCruwI&t=433s) · 7:13–10:27
+- [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=690s) · 11:30–14:45
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=0s) · 0:00–3:11
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=2002s) · 33:22–36:42
 
 ## Media Centre
 

@@ -59,6 +59,13 @@ The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and 
 - [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1237s) · 20:37–25:06
 - [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=760s) · 12:40–17:09
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1135s) · 18:55–23:24
+- [▶ 1638 - Divya Namasankirtan | Vol - 8 Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=NMtCU4hK-sc&t=0s) · 0:00–4:24
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=569s) · 9:29–13:53
+- [▶ 1249 - Moving Melodies Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S28P_pXgxUw&t=798s) · 13:18–17:39
+- [▶ 1156 - Sai Nithya Smaranam | Tamil New Year Special | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=GlvUDRg15GI&t=302s) · 5:02–9:26
+- [▶ 1119 - Sai Glory Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZZLWDg8tM-g&t=223s) · 3:43–8:09
+- [▶ 1016 - Bhajan Bliss Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CiRxRxDg4aA&t=28s) · 0:28–4:48
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=793s) · 13:13–17:34
 
 ## Media Centre
 

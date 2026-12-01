@@ -57,6 +57,8 @@ Show us Your compassion, O Lord Shankara, the blue-throated one who adorns the s
 - [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=2800s) · 46:40–52:48
 - [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=1587s) · 26:27–32:36
 - [▶ 2402 - Powerful Shankara Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aWeCUvQVzFk&t=0s) · 0:00–6:05
+- [▶ 2374 - Powerful Shankara Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aul6KJBumGI&t=210s) · 3:30–9:34
+- [▶ 2318 - Pining Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s_nomu1ueY8&t=1220s) · 20:20–26:20
 
 ## Media Centre
 

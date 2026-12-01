@@ -59,6 +59,10 @@ Madhusudhana, Muralidhara, Madhava, Keshava, Mana Mohana are different names of 
 - [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=1490s) · 24:50–29:01
 - [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=324s) · 5:24–9:35
 - [▶ 1171 - Sai Glory Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WSeVfrEKqfU&t=357s) · 5:57–10:10
+- [▶ 1116 - Blissful Krishna Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=Wyh6dpHJNW4&t=306s) · 5:06–9:20
+- [▶ 1025 - Krishna Kirtan Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NneLlgBSLpU&t=361s) · 6:01–10:10
+- [▶ 984 - Melodious Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mazP3IMU-Ks&t=26s) · 0:26–4:34
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=1638s) · 27:18–31:28
 
 ## Media Centre
 

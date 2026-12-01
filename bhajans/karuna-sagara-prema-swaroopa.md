@@ -61,6 +61,14 @@ Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and 
 - [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=615s) · 10:15–15:08
 - [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=376s) · 6:16–11:09
 - [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=528s) · 8:48–13:41
+- [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=1160s) · 19:20–24:07
+- [▶ 1845 - Prema Jyothi Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MG-tx3AlK3c&t=1419s) · 23:39–28:33
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=416s) · 6:56–11:37
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=864s) · 14:24–19:14
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=1007s) · 16:47–21:33
+- [▶ 1249 - Moving Melodies Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S28P_pXgxUw&t=1059s) · 17:39–22:34
+- [▶ 1138 - Avatara Vaibhavam Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=Og2lZi3n17w&t=0s) · 0:00–4:46
+- [▶ 961 - Blissful Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WIcbbgnCCQg&t=222s) · 3:42–8:27
 
 ## Media Centre
 

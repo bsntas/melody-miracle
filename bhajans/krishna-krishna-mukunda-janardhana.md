@@ -57,6 +57,11 @@ Chant the different names of the imperishable Lord Krishna - Mukunda, Janardhan
 - [▶ 2344 - Soulful Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOJ3PpgrDoE&t=1373s) · 22:53–26:01
 - [▶ 5 Popular Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zvSh7dK1fag&t=876s) · 14:36–17:41
 - [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=1094s) · 18:14–21:09
+- [▶ 1608 - Sree Krishna Keerthanam Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=Nw52VanHNyA&t=646s) · 10:46–13:38
+- [▶ Samarpanam Vol - 3 | Onam Special Offering | Sri Sathya Sai Bhajans #onam2022](https://www.youtube.com/watch?v=_X97QK2Vd7s&t=374s) · 6:14–9:05
+- [▶ 1157 - Divya Nama Japam | Vishu Special Bhajans | Must Listen](https://www.youtube.com/watch?v=zM7Pv_tdc7M&t=244s) · 4:04–6:56
+- [▶ 1077 - Blissful Krishna Bhajans | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=FFHNPdMC0gw&t=646s) · 10:46–13:38
+- [▶ 920 - Samarpanam Vol - 2 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JM76LJVIVIE&t=614s) · 10:14–13:08
 
 ## Media Centre
 

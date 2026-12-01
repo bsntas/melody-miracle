@@ -67,6 +67,8 @@ Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who 
 - [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=1124s) · 18:44–21:23
 - [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=654s) · 10:54–13:43
 - [▶ 991 - Vitthala Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bn_Y_hyT-d0&t=28s) · 0:28–3:06
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=1133s) · 18:53–21:32
+- [▶ 895 - Nagarasankirtan Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7VTd7ix9WsU&t=822s) · 13:42–16:22
 
 ## Media Centre
 

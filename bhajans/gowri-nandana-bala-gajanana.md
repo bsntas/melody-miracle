@@ -58,6 +58,8 @@ Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who h
 - [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=440s) · 7:20–10:40
 - [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=440s) · 7:20–10:41
 - [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=0s) · 0:00–3:21
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=2210s) · 36:50–40:17
+- [▶ 844 - Vinayaka Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qt_7WzufHHc&t=280s) · 4:40–7:58
 
 ---
 

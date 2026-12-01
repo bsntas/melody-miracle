@@ -60,6 +60,7 @@ Grant me protection, oh Goddess Durga, who rides the lion. Oh Sai Narayani, the
 - [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=493s) · 8:13–13:48
 - [▶ 1079 - Adorable Sai Bhajans Vol - 4 | Bhajans with Soulful Preludes | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mHwBsd5kVDc&t=510s) · 8:30–14:10
 - [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=0s) · 0:00–5:35
+- [▶ 947 - Devi Aradhana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zr-kSETaLVc&t=27s) · 0:27–5:59
 
 ## Media Centre
 

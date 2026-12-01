@@ -58,6 +58,7 @@ Praise be to Lord Narayana who is Supreme Bliss personified, who incarnated as 
 - [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=1161s) · 19:21–22:10
 - [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=1997s) · 33:17–36:08
 - [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=1379s) · 22:59–25:49
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=970s) · 16:10–18:59
 
 ## Media Centre
 

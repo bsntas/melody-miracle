@@ -58,6 +58,11 @@ Chant the Holy name of Sai who is our father and mother and who is the protector
 - [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=656s) · 10:56–15:40
 - [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=860s) · 14:20–19:10
 - [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=1473s) · 24:33–29:05
+- [▶ 1604 - Meditative Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=D0RLHjf-3gI&t=0s) · 0:00–4:37
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=284s) · 4:44–9:19
+- [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=28s) · 0:28–4:58
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=455s) · 7:35–12:09
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=284s) · 4:44–9:18
 
 ## Media Centre
 

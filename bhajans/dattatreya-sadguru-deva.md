@@ -60,6 +60,13 @@ Oh God and Noble teacher Dattatreya, grant us to serve Your Feet. You are Brahma
 - [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=401s) · 6:41–11:28
 - [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=763s) · 12:43–17:25
 - [▶ 10 Must Listen Bhajans | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0u9XFyO7v2o&t=641s) · 10:41–15:28
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=970s) · 16:10–20:51
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=291s) · 4:51–9:32
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=309s) · 5:09–9:50
+- [▶ 1039 - Datta Guru Vandana | Sri Dattatreya Jayanthi Special | Must Listen](https://www.youtube.com/watch?v=IEsxSrF67Ys&t=181s) · 3:01–7:40
+- [▶ 1032 - Divine Ecstasy Vol - 5 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cGuNprvGp5E&t=284s) · 4:44–9:26
+- [▶ 925 - 5 Soothing Guru Bhajans | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NMRAM9Yw3NY&t=538s) · 8:58–13:38
+- [▶ 853 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jwblObvH6AQ&t=312s) · 5:12–9:50
 
 ## Media Centre
 

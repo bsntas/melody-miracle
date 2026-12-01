@@ -56,6 +56,13 @@ Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Part
 - [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=312s) · 5:12–8:42
 - [▶ 1341 - Vibrant Vitthala Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YTsucZzOvik&t=0s) · 0:00–3:32
 - [▶ 1306 - Vitthala NamaSankirtan Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kmp2ZK4rcE8&t=0s) · 0:00–3:31
+- [▶ 1270 - Sai Namasmarana Vol - 8 | Sri Sathya Sai Bhajans #Must listen](https://www.youtube.com/watch?v=y0nrhHvxxdo&t=0s) · 0:00–3:32
+- [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=550s) · 9:10–12:40
+- [▶ 1193 - Soothing Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JlnlldoKQRs&t=0s) · 0:00–3:32
+- [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=0s) · 0:00–3:30
+- [▶ 1107 - Bhajan Bliss Vol - 12 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=XtCtcsnI5YQ&t=0s) · 0:00–3:36
+- [▶ 1070 - Vitthala Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBdn--jbF0U&t=0s) · 0:00–3:32
+- [▶ 1029 - Pining Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6dOQ7-haDOY&t=918s) · 15:18–18:54
 
 ## Media Centre
 

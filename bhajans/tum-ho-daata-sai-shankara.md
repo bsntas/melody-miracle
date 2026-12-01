@@ -57,6 +57,7 @@ O Lord Sai who is verily Lord Shiva, You are the one who bestows everything. W
 - [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=1203s) · 20:03–23:59
 - [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=552s) · 9:12–13:01
 - [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=252s) · 4:12–7:57
+- [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=26s) · 0:26–4:07
 
 ## Media Centre
 

@@ -56,6 +56,9 @@ Salutations to Lord Rama, who confers bliss and causes the welfare of the world.
 - [▶ 2445 - Heart Touching Melodies Vol - 3 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQPWHP65cc4&t=1381s) · 23:01–27:39
 - [▶ 2431 - Rama Nama Smarana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22QGdrkGbU4&t=285s) · 4:45–8:39
 - [▶ 2396 - Rama Nama Smarana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lop7DeSnva8&t=264s) · 4:24–8:09
+- [▶ 2382 - Shakti Vol - 8 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TgYDsz2EkSk&t=1110s) · 18:30–23:09
+- [▶ 2354 - Sri Rama Namam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZNzRchp2X-k&t=0s) · 0:00–3:50
+- [▶ 5 Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vyD-tXGAEDs&t=678s) · 11:18–15:52
 
 ## Media Centre
 

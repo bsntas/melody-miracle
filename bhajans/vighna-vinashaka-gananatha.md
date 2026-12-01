@@ -58,6 +58,11 @@ The elephant faced Lord Ganesha is the leader of ganaas (the attendants of Lord 
 - [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=498s) · 8:18–12:42
 - [▶ 1695- Peaceful Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-r6sGoxe1A&t=0s) · 0:00–4:17
 - [▶ 1361 - Moving Melodies Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AulPrMu8UBQ&t=0s) · 0:00–4:19
+- [▶ 1334 - Rejuvenating Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9JCmZdfIxwc&t=0s) · 0:00–4:19
+- [▶ 1142 - Divine Melodies Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=NMuT0FnmJG4&t=0s) · 0:00–4:20
+- [▶ 1032 - Divine Ecstasy Vol - 5 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cGuNprvGp5E&t=28s) · 0:28–4:44
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=28s) · 0:28–4:39
+- [▶ 844 - Vinayaka Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qt_7WzufHHc&t=28s) · 0:28–4:40
 
 ## Media Centre
 

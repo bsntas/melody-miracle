@@ -59,6 +59,11 @@ Glory to Goddess Bhavani, the Mother of Universe and the destroyer of cycle of b
 - [▶ 2357 - Divine Devi Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bL1yvqoF9cQ&t=508s) · 8:28–12:25
 - [▶ 2322 - Divine Devi Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=64ZiykyQFLw&t=1138s) · 18:58–22:55
 - [▶ 1609 - Blissful Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=FnDllgkuzxk&t=325s) · 5:25–9:16
+- [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=292s) · 4:52–8:40
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=1110s) · 18:30–22:22
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=269s) · 4:29–8:20
+- [▶ 971 - Meditative Devi Bhajans | Navaratri | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0Pvc99RAS1E&t=292s) · 4:52–8:40
+- [▶ 905 - Devi Aradhana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NEWV17qL6rc&t=528s) · 8:48–12:37
 
 ## Media Centre
 

@@ -59,6 +59,10 @@ Prostrations to Lord Sathya Sai Rama, the Divine Preceptor of the Universe. He
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=3798s) · 1:03:18–1:06:51
 - [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=2128s) · 35:28–39:00
 - [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=197s) · 3:17–6:33
+- [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=537s) · 8:57–12:20
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=1328s) · 22:08–25:33
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=214s) · 3:34–6:54
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=208s) · 3:28–6:48
 
 ## Media Centre
 

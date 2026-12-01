@@ -56,6 +56,10 @@ Protect me Oh Lord Ganesha, the destroyer of all obstacles, the son of Parvathi,
 - [▶ 5 Popular Ganesha Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4i83jwhJEf0&t=310s) · 5:10–9:03
 - [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=0s) · 0:00–3:50
 - [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=493s) · 8:13–12:05
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=420s) · 7:00–10:40
+- [▶ 1236 - Peaceful Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S5f5pLjWQLQ&t=0s) · 0:00–3:48
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1447s) · 24:07–27:53
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=279s) · 4:39–8:26
 
 ## Media Centre
 

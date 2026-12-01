@@ -63,6 +63,7 @@ O Supreme Lord Sai, O Incarnation of this Kali Age, You are the protector of
 - [▶ 1103 - Hymns of Sai Vol - 2 | Sri Sathya Sai Bhajans #hymns](https://www.youtube.com/watch?v=Jnc-IOkfa9k&t=290s) · 4:50–10:59
 - [▶ 980 - Avatara Vaibhavam | Sri Sathya Sai Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=BAstJtpaM3k&t=0s) · 0:00–6:05
 - [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=674s) · 11:14–17:28
+- [▶ 892 - Guru Krupa | Guru Poornima Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmAZSjyVOOs&t=1084s) · 18:04–24:12
 
 ## Media Centre
 

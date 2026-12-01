@@ -57,6 +57,7 @@ Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and t
 - [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=575s) · 9:35–12:56
 - [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=465s) · 7:45–11:03
 - [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=663s) · 11:03–14:24
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=736s) · 12:16–15:36
 
 ## Media Centre
 

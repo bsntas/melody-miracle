@@ -54,6 +54,12 @@ Obeisance to the Goddess who bestows Knowledge and who plays musical instruments
 - [▶ 1609 - Blissful Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=FnDllgkuzxk&t=735s) · 12:15–15:28
 - [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=1030s) · 17:10–20:33
 - [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=937s) · 15:37–18:49
+- [▶ 1238 - Soothing Devi Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2DKSoes4ahE&t=610s) · 10:10–13:20
+- [▶ 1106 - Moving Melodies Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1sJYKlpJlo&t=632s) · 10:32–13:46
+- [▶ 1088 - Saraswathi Aradhana | Vasant Panchami Special | Sri Sathya Sai Bhajans #vasantpanchami](https://www.youtube.com/watch?v=wVo3edSxmfA&t=878s) · 14:38–17:57
+- [▶ 976 - Soothing Saraswathi Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AiHyzrrEo4c&t=624s) · 10:24–13:34
+- [▶ 971 - Meditative Devi Bhajans | Navaratri | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0Pvc99RAS1E&t=1029s) · 17:09–20:33
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=593s) · 9:53–13:04
 
 ## Media Centre
 

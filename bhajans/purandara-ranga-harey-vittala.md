@@ -57,6 +57,10 @@ Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the L
 - [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=1390s) · 23:10–28:53
 - [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=413s) · 6:53–9:38
 - [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1738s) · 28:58–31:42
+- [▶ 1290 - Vitthala Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOrK1N-rQeI&t=513s) · 8:33–11:11
+- [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=210s) · 3:30–6:07
+- [▶ 1036 - 5 Popular Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpnjnHcRSlU&t=542s) · 9:02–11:39
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1622s) · 27:02–29:39
 
 ## Media Centre
 

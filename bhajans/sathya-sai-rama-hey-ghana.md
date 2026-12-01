@@ -56,6 +56,7 @@ O Lord Sathya Sai, the most venerable one, shower on us Your immense love and b
 - [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=1394s) · 23:14–26:50
 - [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=1601s) · 26:41–30:05
 - [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=890s) · 14:50–18:14
+- [▶ 851- Bhajan Bliss Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sDjv2hQSPQA&t=576s) · 9:36–13:01
 
 ## Media Centre
 

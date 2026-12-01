@@ -58,6 +58,10 @@ Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obst
 - [▶ 2361 - Soothing Ganesha Bhajans Vol - 3 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UhdjvM7-uAw&t=0s) · 0:00–3:31
 - [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=255s) · 4:15–7:46
 - [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=0s) · 0:00–3:27
+- [▶ 1094 - Rejuvenating Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmH6i1BaI_w&t=0s) · 0:00–3:28
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=27s) · 0:27–3:52
+- [▶ 1006 - 5 Popular Ganesha Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wYkzmwj_ugg&t=690s) · 11:30–14:54
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=990s) · 16:30–19:57
 
 ## Media Centre
 

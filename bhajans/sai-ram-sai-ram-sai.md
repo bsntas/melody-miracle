@@ -60,6 +60,11 @@ Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Bu
 - [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=1674s) · 27:54–31:50
 - [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=1505s) · 25:05–29:16
 - [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=900s) · 15:00–18:56
+- [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=478s) · 7:58–11:56
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1122s) · 18:42–22:37
+- [▶ 1124 - 5 Popular Sarvadharma Bhajans Vol - 2 | Must Listen #bhajans](https://www.youtube.com/watch?v=j0M82a8mOPE&t=1126s) · 18:46–22:48
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=818s) · 13:38–17:08
+- [▶ 852 - Moving Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JoDP26USYrs&t=306s) · 5:06–9:03
 
 ## Media Centre
 

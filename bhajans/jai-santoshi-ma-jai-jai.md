@@ -54,6 +54,7 @@ Glory be to Mother Santoshi, who removes misfortune of Her devotees and promotes
 - [▶ 1267 - Prasanthi Mandir Bhajans Vol - 8 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4JXpXEui5TA&t=622s) · 10:22–13:25
 - [▶ 1244 - Rejuvenating Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2xQOS1A7VP4&t=412s) · 6:52–9:58
 - [▶ 1181 - Sai Maa Vandana Vol - 2 | Must Listen Special Devi Bhajans](https://www.youtube.com/watch?v=pYOw7wLDE2o&t=1300s) · 21:40–24:51
+- [▶ 1115 - Meditative Devi bhajans vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjjYqWENgMc&t=799s) · 13:19–16:25
 
 ## Media Centre
 

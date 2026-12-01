@@ -53,6 +53,9 @@ O Lord Sai, Your Divine abodes are Puttaparthi and Kailasa, You are the Form of 
 - [▶ 1602 - Blissful Shiva Bhajans Vol - 4](https://www.youtube.com/watch?v=lXIPcQAh0ME&t=924s) · 15:24–18:42
 - [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=221s) · 3:41–6:33
 - [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=1571s) · 26:11–29:05
+- [▶ 1048 - Shivoham Vol - 4 | Shiva Consciousness | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-spZLSvU6js&t=596s) · 9:56–13:08
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=544s) · 9:04–11:54
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=2046s) · 34:06–37:19
 
 ---
 

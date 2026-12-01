@@ -58,6 +58,8 @@ Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the
 - [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1618s) · 26:58–30:37
 - [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=1725s) · 28:45–32:16
 - [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=873s) · 14:33–18:19
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=330s) · 5:30–9:05
+- [▶ 878 - Classic Bhajans Vol -13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c-xxST1RwDk&t=28s) · 0:28–4:00
 
 ## Media Centre
 

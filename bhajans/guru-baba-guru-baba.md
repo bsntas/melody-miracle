@@ -67,6 +67,16 @@ Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, 
 - [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=187s) · 3:07–5:27
 - [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1991s) · 33:11–35:32
 - [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=1508s) · 25:08–27:27
+- [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=1697s) · 28:17–30:46
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=2261s) · 37:41–40:01
+- [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=2186s) · 36:26–39:51
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=833s) · 13:53–16:13
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=1293s) · 21:33–23:53
+- [▶ 1336 - Sai Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Tde3ky5c7x4&t=1052s) · 17:32–19:58
+- [▶ 1191 - Sai Bliss Vol -2 | Must Listen | Thursday Special Video](https://www.youtube.com/watch?v=5gDNh6gAkWk&t=1051s) · 17:31–19:57
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=287s) · 4:47–7:05
+- [▶ 926 - Nagarasankirtan Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hC3UxPuwA7Q&t=136s) · 2:16–4:35
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=2111s) · 35:11–37:39
 
 ## Media Centre
 

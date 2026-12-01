@@ -59,6 +59,7 @@ Chant the name of the dark-hued Lord Krishna, protector of cows and the beloved 
 - [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=2601s) · 43:21–47:05
 - [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=1131s) · 18:51–22:24
 - [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=613s) · 10:13–13:46
+- [▶ 2403 - Soulful Krishna Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obHbn0rmV88&t=180s) · 3:00–6:34
 
 ## Media Centre
 

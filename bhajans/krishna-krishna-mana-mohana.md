@@ -57,6 +57,12 @@ O Lord Krishna of the Yadu clan, You have an enchanting form, You are the ve
 - [▶ 2449 - Soulful Krishna Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNhb92PXXFc&t=1659s) · 27:39–30:21
 - [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=1909s) · 31:49–34:41
 - [▶ 1853 - Sai Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=grlO8zHtYbU&t=1497s) · 24:57–27:32
+- [▶ 1771 - Krishna Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xtcW1KEGHV4&t=1098s) · 18:18–20:54
+- [▶ 1692 - Krishna Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Gxdyk_QEumM&t=412s) · 6:52–9:20
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=1443s) · 24:03–26:32
+- [▶ 1277 - Sublime Sai Bhajans Vol - 12  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IVCs5NWeZKs&t=591s) · 9:51–12:24
+- [▶ 1104 - Divinity Vol - 9 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=ujpF3F03iOE&t=591s) · 9:51–12:24
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=1492s) · 24:52–27:21
 
 ## Media Centre
 

@@ -58,6 +58,10 @@ Glory to Mother who confers Love and Peace and grants Liberation. Shower your me
 - [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=499s) · 8:19–11:25
 - [▶ 2351 - Shakti Vol - 7 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=noI5tP91GcE&t=937s) · 15:37–18:57
 - [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=0s) · 0:00–6:56
+- [▶ 1375 - Shakti Vol - 2 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FNNspvwsq0o&t=0s) · 0:00–3:11
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=0s) · 0:00–4:54
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=437s) · 7:17–12:14
+- [▶ 921 - Long Drive Bhajans Playlist Vol- 6 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b3t6POuMxXY&t=303s) · 5:03–9:57
 
 ## Media Centre
 

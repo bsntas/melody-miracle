@@ -64,6 +64,7 @@ Let us chant and meditate on Lord Rama whose consort is Mother Sita, and Lord Sh
 - [▶ 1400 - Divine Ecstasy Vol - 6 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rvK8HJrjKI&t=668s) · 11:08–14:05
 - [▶ 1266 - Divine Melodies Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l4fEbY1p4Fk&t=921s) · 15:21–18:29
 - [▶ 1153 - Lilting Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22QLC5VP47s&t=523s) · 8:43–11:42
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=2481s) · 41:21–44:19
 
 ---
 

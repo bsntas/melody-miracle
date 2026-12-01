@@ -60,6 +60,7 @@ Always remember the name of the son of Kausalya, Lord Rama, who is the beloved o
 - [▶ 1347 - Vibrant Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=oNkInQGIIUE&t=407s) · 6:47–10:09
 - [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=475s) · 7:55–11:12
 - [▶ 896 - Ram Bhajan Kar Man Vol -  7 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vgp9pMSEW_k&t=491s) · 8:11–11:25
+- [▶ 851- Bhajan Bliss Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sDjv2hQSPQA&t=382s) · 6:22–9:36
 
 ---
 

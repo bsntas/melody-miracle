@@ -64,6 +64,7 @@ Victory to Thee, O Lord Ganesha. We pray to You to protect us.
 - [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1112s) · 18:32–21:08
 - [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=27s) · 0:27–2:53
 - [▶ 963 - Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=suL_3Kwxaho&t=27s) · 0:27–2:52
+- [▶ 927 - Vinayaka Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NcN8ZOlPMH4&t=902s) · 15:02–17:41
 
 ## Media Centre
 

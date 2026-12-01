@@ -56,6 +56,8 @@ Glory to Lord Ganesha, the bestower of auspiciousness, Lord of the Ganaas, the v
 - [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=225s) · 3:45–7:18
 - [▶ 1276 - Peaceful Ganesha Bhajans Vol - 2 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=dTQiWD_WZ0k&t=0s) · 0:00–3:34
 - [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=207s) · 3:27–7:02
+- [▶ 1006 - 5 Popular Ganesha Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wYkzmwj_ugg&t=284s) · 4:44–8:17
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=27s) · 0:27–4:00
 
 ## Media Centre
 

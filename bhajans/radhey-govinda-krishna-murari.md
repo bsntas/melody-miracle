@@ -59,6 +59,7 @@ O blue-complexioned Lord Krishna, beloved of Radha, You are the destroyer of t
 - [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=1136s) · 18:56–21:51
 - [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1357s) · 22:37–25:32
 - [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=627s) · 10:27–13:24
+- [▶ 865 - Krishna Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=82cJshYmDWA&t=524s) · 8:44–11:38
 
 ## Media Centre
 

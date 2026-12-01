@@ -50,6 +50,12 @@ O Lord Sai, I offer million salutations at Thy Lotus feet. Please show mercy O m
 - [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=132s) · 2:12–7:03
 - [▶ 1331 - Guru Sankirtan Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=51YsfSYdoIk&t=213s) · 3:33–8:21
 - [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=1491s) · 24:51–29:40
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=449s) · 7:29–12:17
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=1462s) · 24:22–29:13
+- [▶ 1100 - Sai Glory | Thursday Special Video | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=AsPP9w9o7QE&t=537s) · 8:57–13:51
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=235s) · 3:55–8:43
+- [▶ 965 - Pining Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K9cUoEyWRc0&t=406s) · 6:46–11:34
+- [▶ 937 - Heart Touching Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RAIFoHMw40I&t=315s) · 5:15–10:05
 
 ---
 

@@ -42,10 +42,6 @@ Victory to Lord Rama, the embodiment of auspiciousness, the very life of Janaki 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ram-jaya-ram-jaya-0.mp3)
 
-## Video
-
-- [▶ Sri Ram Jaya Ram Jaya Jaya](https://www.youtube.com/shorts/vrNQBetxS7E)
-
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

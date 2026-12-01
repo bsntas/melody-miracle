@@ -58,6 +58,11 @@ Chant the various names of Lord Krishna, the divine flutist and the beautiful so
 - [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=0s) · 0:00–5:44
 - [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=870s) · 14:30–20:03
 - [▶ 1281 -  5 Popular Krishna Bhajans Vol - 3 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qm18Cpw8Jto&t=430s) · 7:10–12:49
+- [▶ 1147 - Soothing Krishna Bhajans | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=0E1Gte7_Bw0&t=520s) · 8:40–14:19
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=1782s) · 29:42–33:31
+- [▶ 950 - Top 10 Most Popular Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=Vu7Xrjz9Tmk&t=976s) · 16:16–21:49
+- [▶ 938 -5 Popular Krishna Bhajans | Soothing | Must Listen](https://www.youtube.com/watch?v=p6iuAfMFQYQ&t=472s) · 7:52–13:26
+- [▶ 854 - Heart Touching Sai Bhajans Vol - 10 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oSyR4_YU2LY&t=28s) · 0:28–5:57
 
 ## Media Centre
 

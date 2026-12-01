@@ -60,6 +60,9 @@ O Lord Sai, chanting Your name purifies the downtrodden. O the ever merciful
 - [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=1290s) · 21:30–26:18
 - [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=284s) · 4:44–9:38
 - [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=625s) · 10:25–15:11
+- [▶ 1049 - 5 Popular Rama Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4gENOCtYVV4&t=290s) · 4:50–9:33
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=564s) · 9:24–14:08
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=545s) · 9:05–13:48
 
 ## Media Centre
 

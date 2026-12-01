@@ -73,6 +73,13 @@ Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who
 - [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=715s) · 11:55–16:37
 - [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=1370s) · 22:50–27:46
 - [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=0s) · 0:00–4:52
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=2079s) · 34:39–39:33
+- [▶ 1381 - Soothing Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CqbubbuVMTw&t=496s) · 8:16–13:17
+- [▶ 1358 - Meditative Devi bhajans vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W2hU11M4kdI&t=252s) · 4:12–9:06
+- [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=0s) · 0:00–4:55
+- [▶ 1115 - Meditative Devi bhajans vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjjYqWENgMc&t=502s) · 8:22–13:19
+- [▶ 1079 - Adorable Sai Bhajans Vol - 4 | Bhajans with Soulful Preludes | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mHwBsd5kVDc&t=0s) · 0:00–4:58
+- [▶ 971 - Meditative Devi Bhajans | Navaratri | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0Pvc99RAS1E&t=0s) · 0:00–4:52
 
 ---
 

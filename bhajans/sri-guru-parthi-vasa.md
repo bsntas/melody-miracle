@@ -58,6 +58,11 @@ Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zo
 - [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=978s) · 16:18–19:35
 - [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=1150s) · 19:10–22:32
 - [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=298s) · 4:58–8:10
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=0s) · 0:00–3:17
+- [▶ 1263 - Relaxing Sai Bhajans Vol - 11 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ5pDyIYCQE&t=480s) · 8:00–11:15
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=241s) · 4:01–7:17
+- [▶ 1093 - Guru Krupa Vol  - 5  | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=psc7IyZrqEI&t=0s) · 0:00–3:17
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1533s) · 25:33–28:49
 
 ## Media Centre
 

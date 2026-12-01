@@ -58,6 +58,10 @@ O Lord Sai, our Divine Preceptor, You are the personification of Truth, Righteo
 - [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=1224s) · 20:24–23:04
 - [▶ 1662 - Sai Samarpayami | Special Sai Bhajans | Golden Jubilee SSSCT](https://www.youtube.com/watch?v=1241WPIanCo&t=1652s) · 27:32–30:20
 - [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=984s) · 16:24–19:18
+- [▶ 1310 - Guru Namasmarana Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YsTAD1LZMvU&t=999s) · 16:39–19:37
+- [▶ 1093 - Guru Krupa Vol  - 5  | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=psc7IyZrqEI&t=652s) · 10:52–13:40
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=1078s) · 17:58–20:55
+- [▶ 890 - Peaceful Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o1oiUkefEyo&t=780s) · 13:00–15:52
 
 ## Media Centre
 

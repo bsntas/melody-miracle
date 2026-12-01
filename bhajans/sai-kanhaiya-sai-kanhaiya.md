@@ -51,6 +51,11 @@ Glory to Lord Sai Kanhaiya (Krishna)Glory to the merry mischief maker Lord Krish
 - [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=252s) · 4:12–8:44
 - [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=302s) · 5:02–9:37
 - [▶ 2316 - Soulful Krishna Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XLSpZfT0lp0&t=0s) · 0:00–4:33
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=278s) · 4:38–9:13
+- [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=445s) · 7:25–11:53
+- [▶ 1216 - Divine Melodies Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBjdkV3OTmk&t=521s) · 8:41–13:07
+- [▶ 1077 - Blissful Krishna Bhajans | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=FFHNPdMC0gw&t=147s) · 2:27–6:53
+- [▶ 984 - Melodious Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mazP3IMU-Ks&t=551s) · 9:11–13:38
 
 ---
 

@@ -56,6 +56,13 @@ Prostrations to Shiva, One who has the moon on his crown of hair, One who is the
 - [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=840s) · 14:00–18:43
 - [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=451s) · 7:31–12:03
 - [▶ 30 Minutes Of Peace | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TIImAqJEk9I&t=1201s) · 20:01–24:32
+- [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=256s) · 4:16–9:00
+- [▶ 1636 - Shiva Vandana Vol - 9 | Start the day with Shiva | Sri Sathya Sai Bhajans #popular](https://www.youtube.com/watch?v=1QFXcPNzOHw&t=248s) · 4:08–8:50
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=1348s) · 22:28–27:06
+- [▶ 1354 - Divine Melodies Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPj5nQqC1Yc&t=506s) · 8:26–13:02
+- [▶ 1285 - Moving Melodies Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BhjgTesdF8I&t=0s) · 0:00–4:37
+- [▶ 1226- Soulful Prayer Vol - 6 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_Od2nncRxhM&t=506s) · 8:26–13:01
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=1298s) · 21:38–26:11
 
 ---
 

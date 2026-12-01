@@ -63,6 +63,7 @@ O Lord Sai, our divine Preceptor who dispells the darkness of ignorance, the
 - [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=4688s) · 1:18:08–1:24:49
 - [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=0s) · 0:00–6:41
 - [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=0s) · 0:00–6:41
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=0s) · 0:00–6:41
 
 ## Media Centre
 

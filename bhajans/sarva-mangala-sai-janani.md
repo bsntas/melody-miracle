@@ -59,6 +59,11 @@ Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily 
 - [▶ 1630 - Meditative Devi bhajans vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vi7XqC9al8I&t=747s) · 12:27–16:36
 - [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=520s) · 8:40–12:48
 - [▶ 1406 - Blissful Devi Bhajans Vol -3 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=awazXom5Zpo&t=747s) · 12:27–16:37
+- [▶ 1358 - Meditative Devi bhajans vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W2hU11M4kdI&t=0s) · 0:00–4:12
+- [▶ 1325 - Melodies On Divine Mother | Navaratri Special Must Listen Bhajans](https://www.youtube.com/watch?v=k0-OxWo6f6s&t=2243s) · 37:23–41:34
+- [▶ 1136 - Sai Maa Vandana | Special Devi Bhajans #meditative](https://www.youtube.com/watch?v=UgejCZE1KmE&t=748s) · 12:28–16:37
+- [▶ 971 - Meditative Devi Bhajans | Navaratri | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0Pvc99RAS1E&t=520s) · 8:40–12:48
+- [▶ 960 - Soulful Sai Bhajans Vol - 9 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cb7Q4UDeI6g&t=337s) · 5:37–9:47
 
 ## Media Centre
 

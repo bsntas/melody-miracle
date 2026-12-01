@@ -58,6 +58,11 @@ Glory to Lord Sai Baba, who is the Protector of the universe. Glory to Lord Sai,
 - [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=1764s) · 29:24–35:18
 - [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=1567s) · 26:07–31:54
 - [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=932s) · 15:32–21:25
+- [▶ 1634 - Vibrant Sai Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VNqvka6PwV4&t=0s) · 0:00–5:46
+- [▶ 10 Must Listen Bhajans | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0u9XFyO7v2o&t=0s) · 0:00–5:55
+- [▶ 1372 - Soothing Sai Bhajans Vol - 9  | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=vKIcfwHzWrg&t=0s) · 0:00–5:39
+- [▶ 1240 - Guru Sankirtan Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ctoAdcubdHg&t=991s) · 16:31–22:08
+- [▶ 1227 - Soothing Melodies Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlsVVFSSSNU&t=0s) · 0:00–5:42
 
 ---
 

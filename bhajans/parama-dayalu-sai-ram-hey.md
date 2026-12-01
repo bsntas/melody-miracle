@@ -61,6 +61,7 @@ O Lord Sai, You are the most merciful Lord who incarnated as Rama, son of
 - [▶ 1255 - Lilting Sai Bhajans Vol - 12 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=yWXq6Bahi-s&t=135s) · 2:15–6:35
 - [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=1102s) · 18:22–22:57
 - [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=926s) · 15:26–19:54
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=310s) · 5:10–9:35
 
 ## Media Centre
 

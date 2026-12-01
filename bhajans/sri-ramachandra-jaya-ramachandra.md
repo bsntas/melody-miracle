@@ -59,6 +59,8 @@ Victory to Lord Rama, the valiant hero of the battlefield, the son of Dasharatha
 - [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=500s) · 8:20–12:28
 - [▶ 1064 - Moving Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GyUDix41hfs&t=312s) · 5:12–9:18
 - [▶ 1007 - Ram Bhajan Kar Man Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BZj_Hd6QaqA&t=28s) · 0:28–4:30
+- [▶ 956 - Soothing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hZUexrNuQgg&t=291s) · 4:51–8:57
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=695s) · 11:35–15:40
 
 ## Media Centre
 

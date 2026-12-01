@@ -68,6 +68,9 @@ Salutations to Lord Shiva, also known as Maheshwara, who resides in the holy mou
 - [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=3441s) · 57:21–1:00:46
 - [▶ 1728 - Shiva Mahima Vol - 10 | Soulful Shiva Bhajans](https://www.youtube.com/watch?v=3ZT6UWRoJjM&t=808s) · 13:28–16:53
 - [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=676s) · 11:16–14:42
+- [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=1656s) · 27:36–30:56
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=2207s) · 36:47–40:10
+- [▶ 859 - Shiva Aradhana Vol - 10 | Sri Sathya Sai Bhajans | Monday Special Video](https://www.youtube.com/watch?v=8Ie-ffKvulw&t=415s) · 6:55–10:14
 
 ## Media Centre
 

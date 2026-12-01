@@ -60,6 +60,10 @@ Glory to Lord Shankara, the consort of Mother Shankari (Parvathi) and the One wh
 - [▶ 1671 - Shiva Vandana Vol - 10 | Popular Shiva Bhajans](https://www.youtube.com/watch?v=xTL9urlxRtI&t=282s) · 4:42–8:03
 - [▶ 1592 - Avatara Vaibhavam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NUDom8fxoaM&t=656s) · 10:56–15:38
 - [▶ 1370- Meditative Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=MS44PIoqrdo&t=297s) · 4:57–8:23
+- [▶ 1034 - Blissful Shiva Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JztP77yO7oU&t=325s) · 5:25–8:51
+- [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=247s) · 4:07–7:31
+- [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=442s) · 7:22–10:44
+- [▶ 857 - Classic Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MjP6Sg8KrHc&t=28s) · 0:28–3:50
 
 ---
 

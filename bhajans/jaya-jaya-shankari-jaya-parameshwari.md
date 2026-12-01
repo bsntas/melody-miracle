@@ -60,6 +60,9 @@ Victory to Mother Shankari (Parvathi), Goddess of the Universe, who is besmeared
 - [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=0s) · 0:00–4:59
 - [▶ 1325 - Melodies On Divine Mother | Navaratri Special Must Listen Bhajans](https://www.youtube.com/watch?v=k0-OxWo6f6s&t=1305s) · 21:45–26:38
 - [▶ 1238 - Soothing Devi Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2DKSoes4ahE&t=321s) · 5:21–10:10
+- [▶ 1081 - Melodious Sai Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=ln863O87cDs&t=423s) · 7:03–11:53
+- [▶ 1047 - Melodious Sai Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7uStNlL7src&t=530s) · 8:50–13:41
+- [▶ 1029 - Pining Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6dOQ7-haDOY&t=622s) · 10:22–15:18
 
 ## Media Centre
 

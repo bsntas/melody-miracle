@@ -58,6 +58,10 @@ Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lor
 - [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=290s) · 4:50–8:19
 - [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=1144s) · 19:04–22:34
 - [▶ 1362 - Vitthala NamaSankirtan Vol -3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Eve7F32Er4A&t=311s) · 5:11–8:35
+- [▶ 1306 - Vitthala NamaSankirtan Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kmp2ZK4rcE8&t=211s) · 3:31–6:54
+- [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=1283s) · 21:23–24:47
+- [▶ 1070 - Vitthala Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBdn--jbF0U&t=212s) · 3:32–6:54
+- [▶ 1032 - Divine Ecstasy Vol - 5 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cGuNprvGp5E&t=1674s) · 27:54–31:18
 
 ## Media Centre
 

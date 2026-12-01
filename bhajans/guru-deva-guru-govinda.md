@@ -59,6 +59,10 @@ Glory to the Lord Sai of Shirdi and Parthi. Glory to Lord Vishnu, the benevolen
 - [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=1270s) · 21:10–25:48
 - [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=2140s) · 35:40–40:16
 - [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=352s) · 5:52–10:30
+- [▶ 1331 - Guru Sankirtan Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=51YsfSYdoIk&t=804s) · 13:24–21:55
+- [▶ 1310 - Guru Namasmarana Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YsTAD1LZMvU&t=243s) · 4:03–8:35
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=826s) · 13:46–18:17
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=323s) · 5:23–9:53
 
 ## Media Centre
 

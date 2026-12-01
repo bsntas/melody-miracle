@@ -53,6 +53,11 @@ Goddess Meenakshi has Her Abode in Madurai while Kamakshi has Her Abode in Kanch
 - [▶ 1327 - Sai Maa Vandana | Navaratri Special Offering](https://www.youtube.com/watch?v=wY8ss-GVCRs&t=954s) · 15:54–18:45
 - [▶ 1280- Soulful Prayer Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BaGy18O0VoY&t=629s) · 10:29–13:24
 - [▶ 1136 - Sai Maa Vandana | Special Devi Bhajans #meditative](https://www.youtube.com/watch?v=UgejCZE1KmE&t=997s) · 16:37–19:37
+- [▶ 1031 - Devi Aradhana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-np6TQeiRN8&t=915s) · 15:15–18:13
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=472s) · 7:52–10:30
+- [▶ 919 - Sri Varamahalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pQARbd3VHK4&t=212s) · 3:32–6:23
+- [▶ 890 - Peaceful Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o1oiUkefEyo&t=275s) · 4:35–7:26
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=292s) · 4:52–7:27
 
 ## Media Centre
 

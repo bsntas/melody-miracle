@@ -60,6 +60,10 @@ O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us
 - [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=277s) · 4:37–8:27
 - [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=0s) · 0:00–3:51
 - [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=1366s) · 22:46–26:48
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=1685s) · 28:05–32:02
+- [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=191s) · 3:11–7:09
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=473s) · 7:53–11:48
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=1033s) · 17:13–21:09
 
 ## Media Centre
 

@@ -74,6 +74,9 @@ Oh Mother Sai! You have neither beginning nor end. Kindly illumine our soul and 
 - [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=378s) · 6:18–10:47
 - [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=1752s) · 29:12–33:43
 - [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=269s) · 4:29–8:57
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=658s) · 10:58–15:28
+- [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=0s) · 0:00–4:32
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=477s) · 7:57–12:25
 
 ---
 

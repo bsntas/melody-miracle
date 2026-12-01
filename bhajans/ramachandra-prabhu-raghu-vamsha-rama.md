@@ -60,6 +60,9 @@ Oh Lord Rama! In the Raghu Dynasty You have incarnated as Lord Ramachandra, the 
 - [▶ 5 Vibrant Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=soRcadXAlJE&t=912s) · 15:12–19:44
 - [▶ 1221 - Relaxing Sai Bhajans Vol - 10 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tjv0H5Pcv3I&t=884s) · 14:44–19:10
 - [▶ 1092 - 5 Popular Rama Bhajans Vol -3 | Sri Sathya Sai Bhajans #popularbhajans](https://www.youtube.com/watch?v=CBwK6er5OJ4&t=510s) · 8:30–12:57
+- [▶ 1007 - Ram Bhajan Kar Man Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BZj_Hd6QaqA&t=875s) · 14:35–19:00
+- [▶ 956 - Soothing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hZUexrNuQgg&t=27s) · 0:27–4:51
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=828s) · 13:48–18:14
 
 ## Media Centre
 

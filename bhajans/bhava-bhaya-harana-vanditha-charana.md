@@ -59,6 +59,9 @@ O Lord, we worship Your Holy Feet that frees us from the continuous cycle of bir
 - [▶ 5 Popular Krishna Bhajans Vol - 5 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1C3frnTNzlA&t=827s) · 13:47–16:30
 - [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=1266s) · 21:06–23:32
 - [▶ 1037 - Sri Sathya Sai Avatar Bhajans Vol - 9 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=blIFty7ndOo&t=852s) · 14:12–17:01
+- [▶ 946 - Baba Sings Krishna Bhajans Vol - 2 | Thursday Special Video](https://www.youtube.com/watch?v=kopz8LcNjgw&t=581s) · 9:41–12:30
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=1263s) · 21:03–23:30
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=1092s) · 18:12–20:37
 
 ## Media Centre
 

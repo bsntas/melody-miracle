@@ -59,6 +59,8 @@ Repeat the sacred name of Sai, the Lord of the Universe, the refuge of the forlo
 - [▶ 1344 - Sai Melodies Vol - 2 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ydGQ-1kFc_g&t=977s) · 16:17–20:53
 - [▶ 1215 - Vibrant Krishna Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ARk8xUudeDk&t=0s) · 0:00–4:33
 - [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=575s) · 9:35–14:09
+- [▶ 880 - Nagarasankirtan Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JIO9R96mu0w&t=29s) · 0:29–5:02
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=2335s) · 38:55–43:32
 
 ## Media Centre
 

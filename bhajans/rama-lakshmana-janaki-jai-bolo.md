@@ -65,6 +65,10 @@ Victory to Lord Rama, Lakshmana, Sita and Hanuman. Victory to the mighty son of 
 - [▶ 1267 - Prasanthi Mandir Bhajans Vol - 8 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4JXpXEui5TA&t=1455s) · 24:15–27:10
 - [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=1721s) · 28:41–32:08
 - [▶ 1150 - Bliss in 15 minutes | Sri Hanuman Vandana | Rare Bhajan in His Divine Voice #dailyprayer](https://www.youtube.com/watch?v=P6vmrV_BEkA&t=656s) · 10:56–14:05
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=807s) · 13:27–14:38
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=1450s) · 24:10–27:29
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=1461s) · 24:21–27:41
+- [▶ 880 - Nagarasankirtan Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JIO9R96mu0w&t=1564s) · 26:04–29:39
 
 ---
 

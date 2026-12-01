@@ -63,6 +63,11 @@ Sing the praises of Lord Krishna, the very soul of His devotee Radha. Lord Kris
 - [▶ 30 Minutes Of Peace | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TIImAqJEk9I&t=934s) · 15:34–20:01
 - [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=553s) · 9:13–13:37
 - [▶ 1249 - Moving Melodies Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S28P_pXgxUw&t=0s) · 0:00–4:30
+- [▶ 1147 - Soothing Krishna Bhajans | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=0E1Gte7_Bw0&t=249s) · 4:09–8:40
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1136s) · 18:56–20:20
+- [▶ 1047 - Melodious Sai Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7uStNlL7src&t=261s) · 4:21–8:50
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=708s) · 11:48–16:17
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=540s) · 9:00–13:31
 
 ## Media Centre
 

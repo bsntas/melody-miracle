@@ -61,6 +61,10 @@ Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced
 - [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=30s) · 0:30–4:50
 - [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=0s) · 0:00–4:24
 - [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=682s) · 11:22–15:45
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=28s) · 0:28–4:51
+- [▶ 1059 - Divinity Vol - 8 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lwNEnXYk9SY&t=0s) · 0:00–4:23
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=27s) · 0:27–4:50
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=705s) · 11:45–16:08
 
 ## Media Centre
 

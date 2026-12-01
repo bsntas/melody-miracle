@@ -59,6 +59,9 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 - [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=1650s) · 27:30–30:20
 - [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=437s) · 7:17–10:02
 - [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=620s) · 10:20–13:06
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=630s) · 10:30–13:17
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=463s) · 7:43–10:27
+- [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=1490s) · 24:50–27:33
 
 ## Media Centre
 

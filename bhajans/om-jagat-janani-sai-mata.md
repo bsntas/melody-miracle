@@ -58,6 +58,12 @@ Oh Mother of the Universe, Sai. Your form is the Pranava, Mother Sai. You are th
 - [▶ 1697 - Devi Mahima Vol - 6 | Soulful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M3sfMxw-vuI&t=0s) · 0:00–4:27
 - [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=452s) · 7:32–11:55
 - [▶ 1595 - Soothing Devi Bhajans Vol - 9 |  Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vWyGZUk5M_g&t=243s) · 4:03–8:34
+- [▶ 1405 - Lilting Sai Bhajans Vol - 14 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=BXETRzMflqw&t=0s) · 0:00–4:27
+- [▶ 1327 - Sai Maa Vandana | Navaratri Special Offering](https://www.youtube.com/watch?v=wY8ss-GVCRs&t=0s) · 0:00–4:28
+- [▶ 1252 - Meditative Devi bhajans vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o5rso34TYjw&t=337s) · 5:37–10:04
+- [▶ 1231 - Sai Maa Vandana Vol - 3 | Special Devi Bhajans](https://www.youtube.com/watch?v=GJVp3_i9whg&t=590s) · 9:50–14:15
+- [▶ 947 - Devi Aradhana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zr-kSETaLVc&t=601s) · 10:01–14:26
+- [▶ 891 - Heart Touching Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qVuBAe7CNCk&t=28s) · 0:28–4:52
 
 ## Media Centre
 

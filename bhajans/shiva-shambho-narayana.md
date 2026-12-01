@@ -56,6 +56,8 @@ We pray to our Lord Sai who is the embodiment of Lord Shiva and Lord Narayana wh
 - [▶ 1384 - Shiva Kirtan Vol - 5 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=go_R8NPNpKY&t=0s) · 0:00–3:08
 - [▶ 1262 - Hymns of Sai | Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=y_kxqxyhtlk&t=0s) · 0:00–3:06
 - [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=0s) · 0:00–3:06
+- [▶ 1048 - Shivoham Vol - 4 | Shiva Consciousness | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-spZLSvU6js&t=410s) · 6:50–9:56
+- [▶ 915 - Shivoham Vol - 2 | Shiva Consciousness | Shiva Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kX6Zeumw_bA&t=421s) · 7:01–10:06
 
 ## Media Centre
 

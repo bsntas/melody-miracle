@@ -64,6 +64,8 @@ Save me Lord Ganesh, the one with a big belly and the son of Mother Gowri. Prote
 - [▶ 1593 - Divine Ecstasy Vol - 8 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LFfO7Kdrg8E&t=0s) · 0:00–2:50
 - [▶ 1294 - Ganesh Vandana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lyFg3HY_n0I&t=390s) · 6:30–9:16
 - [▶ 1066 - Bhajan Bliss Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gT_UvvMsFUM&t=0s) · 0:00–2:47
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=2333s) · 38:53–41:39
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=827s) · 13:47–16:30
 
 ## Media Centre
 

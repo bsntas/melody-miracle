@@ -58,6 +58,9 @@ Oh Lord Sai Narayana you are the Mother, Father, Guru, Kith and Kin. You are non
 - [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=708s) · 11:48–16:18
 - [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=1138s) · 18:58–23:28
 - [▶ 1218 - Sarvadharma Bhajans Vol - 11 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=Pk79-vto95Y&t=574s) · 9:34–14:02
+- [▶ 1100 - Sai Glory | Thursday Special Video | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=AsPP9w9o7QE&t=1103s) · 18:23–22:59
+- [▶ 925 - 5 Soothing Guru Bhajans | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NMRAM9Yw3NY&t=818s) · 13:38–18:06
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1054s) · 17:34–22:03
 
 ---
 

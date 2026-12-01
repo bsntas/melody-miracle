@@ -54,6 +54,8 @@ Chant the name of the merciful Lord, Radha Krishna. He is Radhey Govinda and Mur
 - [▶ 1302- Sai Melodies | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=2FOzcsBkXMk&t=984s) · 16:24–18:33
 - [▶ 1094 - Rejuvenating Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmH6i1BaI_w&t=549s) · 9:09–11:11
 - [▶ 1041 - Rejuvenating Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l6Ku8B-e9FU&t=1008s) · 16:48–18:56
+- [▶ 1001 - Krishna Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uVeDipOFxqc&t=608s) · 10:08–12:10
+- [▶ 963 - Namasmarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=suL_3Kwxaho&t=748s) · 12:28–14:38
 
 ## Media Centre
 

@@ -63,6 +63,13 @@ Salutations to the Supreme Noble Teacher, Lord Sai, the Supreme Lord, the Lord w
 - [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=515s) · 8:35–13:10
 - [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1336s) · 22:16–26:52
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=2507s) · 41:47–46:24
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=1852s) · 30:52–35:28
+- [▶ 1359 - Avatara Vaibhavam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FsmgCGodMlY&t=525s) · 8:45–13:16
+- [▶ 1216 - Divine Melodies Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBjdkV3OTmk&t=252s) · 4:12–8:41
+- [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=218s) · 3:38–8:10
+- [▶ 1073 - Sublime Sai Bhajans Vol - 11  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z7S09TPlrsw&t=0s) · 0:00–4:30
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=510s) · 8:30–12:58
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=295s) · 4:55–9:25
 
 ## Media Centre
 

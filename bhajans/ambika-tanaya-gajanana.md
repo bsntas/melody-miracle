@@ -63,6 +63,10 @@ O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protec
 - [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=0s) · 0:00–4:24
 - [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=880s) · 14:40–19:03
 - [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=878s) · 14:38–19:02
+- [▶ 1339- Peaceful Ganesha Bhajans Vol - 3 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=1uUlwIFgOUc&t=214s) · 3:34–7:52
+- [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=879s) · 14:39–19:02
+- [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=806s) · 13:26–17:54
+- [▶ 858 - Ganesh Vandana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZflxruMAsSY&t=270s) · 4:30–8:48
 
 ## Media Centre
 

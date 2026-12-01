@@ -53,6 +53,11 @@ Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower o
 - [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=620s) · 10:20–14:57
 - [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=1622s) · 27:02–31:40
 - [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=138s) · 2:18–6:45
+- [▶ 1392 - Devi Mahima Vol -2  | Soulful Devi Bhajans](https://www.youtube.com/watch?v=DQSETmCoKyA&t=539s) · 8:59–13:25
+- [▶ 1358 - Meditative Devi bhajans vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W2hU11M4kdI&t=796s) · 13:16–17:44
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=606s) · 10:06–14:34
+- [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=0s) · 0:00–4:29
+- [▶ 1269 - 5 Popular Devi Bhajans | Sri Varamahalakshmi Pooja Special #varalakshmipooja](https://www.youtube.com/watch?v=utOBRkNATXQ&t=538s) · 8:58–13:25
 
 ## Media Centre
 

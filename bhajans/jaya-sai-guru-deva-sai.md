@@ -65,6 +65,14 @@ There is no salvation without Your Service, O Preceptor Sai. Grace me with You
 - [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=1842s) · 30:42–36:06
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=3027s) · 50:27–55:55
 - [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=1173s) · 19:33–25:01
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1665s) · 27:45–33:11
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=495s) · 8:15–13:34
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=292s) · 4:52–10:20
+- [▶ 1338 - Sai Namasmarana Vol - 9 | Sri Sathya Sai Bhajans #Mustlisten](https://www.youtube.com/watch?v=SZunu7VkNkA&t=1311s) · 21:51–27:15
+- [▶ 1240 - Guru Sankirtan Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ctoAdcubdHg&t=210s) · 3:30–8:51
+- [▶ 1024 - Drive with Sri Sathya Sai Vol - 4 | Roadtrip Playlist | Must Listen](https://www.youtube.com/watch?v=F8w_UNtaF1M&t=632s) · 10:32–15:52
+- [▶ 967 - Guru Krupa Vol  - 3  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AJHy7tQ3sSE&t=186s) · 3:06–8:28
+- [▶ 925 - 5 Soothing Guru Bhajans | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NMRAM9Yw3NY&t=1086s) · 18:06–23:43
 
 ## Media Centre
 

@@ -59,6 +59,8 @@ Chant the name of Lord Shiva, the destroyer of sins and the cycle of birth an
 - [▶ 2346 - Vibrant Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dk1eNnasxm0&t=1487s) · 24:47–28:33
 - [▶ 1798 - Shiva Mahima Vol - 12 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2RHqfrUSfn8&t=617s) · 10:17–13:52
 - [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=2258s) · 37:38–41:11
+- [▶ 1195 - Shiva Kirtan Vol - 3 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=oaMsWeIc0gk&t=893s) · 14:53–18:27
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=628s) · 10:28–13:52
 
 ---
 

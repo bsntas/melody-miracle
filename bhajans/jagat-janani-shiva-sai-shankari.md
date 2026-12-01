@@ -61,6 +61,8 @@ Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who 
 - [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=1301s) · 21:41–26:04
 - [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=1082s) · 18:02–22:25
 - [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=1604s) · 26:44–31:02
+- [▶ 1287 - Blissful Devi Bhajans Vol -2 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=un0Q9o8H8iA&t=0s) · 0:00–4:14
+- [▶ 933 - 5 Soothing Devi Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=gkARm-i9GOc&t=26s) · 0:26–4:39
 
 ## Media Centre
 

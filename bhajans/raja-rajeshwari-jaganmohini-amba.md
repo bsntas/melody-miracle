@@ -56,6 +56,11 @@ Effulgent and beautiful Goddess Amba enchants the world and bestows auspiciousne
 - [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=540s) · 9:00–12:14
 - [▶ 1289 - Divinity Vol - 14 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=tWiKZV85jrQ&t=854s) · 14:14–17:28
 - [▶ 1252 - Meditative Devi bhajans vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o5rso34TYjw&t=604s) · 10:04–13:18
+- [▶ 1191 - Sai Bliss Vol -2 | Must Listen | Thursday Special Video](https://www.youtube.com/watch?v=5gDNh6gAkWk&t=631s) · 10:31–13:46
+- [▶ 1062 - Divine Melodies | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2Z3nJ9eUko&t=326s) · 5:26–8:43
+- [▶ 974 - Sri Mahalakshmi Aradhana | Maha Navami  Special | Navaratri](https://www.youtube.com/watch?v=6Ml6HLGgv2A&t=687s) · 11:27–14:39
+- [▶ 947 - Devi Aradhana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zr-kSETaLVc&t=866s) · 14:26–17:40
+- [▶ 856 - Lilting Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hWlCLLFPxAA&t=876s) · 14:36–17:50
 
 ## Media Centre
 

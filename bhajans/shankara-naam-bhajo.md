@@ -57,6 +57,7 @@ Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the o
 - [▶ 1338 - Sai Namasmarana Vol - 9 | Sri Sathya Sai Bhajans #Mustlisten](https://www.youtube.com/watch?v=SZunu7VkNkA&t=994s) · 16:34–19:37
 - [▶ 1270 - Sai Namasmarana Vol - 8 | Sri Sathya Sai Bhajans #Must listen](https://www.youtube.com/watch?v=y0nrhHvxxdo&t=403s) · 6:43–9:46
 - [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=186s) · 3:06–6:08
+- [▶ 1017 - Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fv-lCRDaRGw&t=391s) · 6:31–9:32
 
 ## Media Centre
 

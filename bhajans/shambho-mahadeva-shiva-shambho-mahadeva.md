@@ -84,6 +84,13 @@ Sing the glory of Lord Shiva who is also called Shambho and Mahadeva. He is th
 - [▶ 1849 -  Immerse Yourself in Sai Shiva | 3D Audio Shiva Bhajans | Listen with Headphones](https://www.youtube.com/watch?v=-poCugDwMi8&t=1104s) · 18:24–22:42
 - [▶ 1686 - Soothing Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kwvOKiZqbMw&t=580s) · 9:40–13:38
 - [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=1193s) · 19:53–23:51
+- [▶ 10 Most Popular Shiva Bhajans | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tQ0S2ZBoV_4&t=1056s) · 17:36–21:42
+- [▶ 1286 - Shiva Vandana Vol - 2 | Must Listen | Start the day with Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X-UoevsAJCQ&t=0s) · 0:00–4:01
+- [▶ 1108 - Shiva Mahima | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans #shiv](https://www.youtube.com/watch?v=y0OmO_s-9XU&t=1104s) · 18:24–22:29
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=1594s) · 26:34–30:05
+- [▶ 1034 - Blissful Shiva Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JztP77yO7oU&t=876s) · 14:36–18:23
+- [▶ 999 - Meditative Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cCngWJsjOM&t=28s) · 0:28–4:23
+- [▶ 873 - Soothing Shiva Bhajans | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQcMkpl80Po&t=1033s) · 17:13–21:13
 
 ---
 

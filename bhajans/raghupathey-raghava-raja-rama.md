@@ -64,6 +64,10 @@ Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and
 - [▶ 5 Vibrant Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=soRcadXAlJE&t=0s) · 0:00–4:42
 - [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=460s) · 7:40–12:17
 - [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=974s) · 16:14–20:50
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=2007s) · 33:27–38:09
+- [▶ 1007 - Ram Bhajan Kar Man Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BZj_Hd6QaqA&t=603s) · 10:03–14:35
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=1218s) · 20:18–24:52
+- [▶ 896 - Ram Bhajan Kar Man Vol -  7 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vgp9pMSEW_k&t=28s) · 0:28–4:57
 
 ## Media Centre
 

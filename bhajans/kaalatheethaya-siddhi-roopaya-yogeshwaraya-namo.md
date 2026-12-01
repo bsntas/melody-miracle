@@ -60,6 +60,8 @@ We bow to the Lord of Yogis, Lord Sai who is beyond time and who is the embodime
 - [▶ 1602 - Blissful Shiva Bhajans Vol - 4](https://www.youtube.com/watch?v=lXIPcQAh0ME&t=0s) · 0:00–4:45
 - [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=1973s) · 32:53–37:39
 - [▶ 1347 - Vibrant Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=oNkInQGIIUE&t=885s) · 14:45–19:40
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=1813s) · 30:13–34:56
+- [▶ 1076 - Shiva Kirtan | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=lN6V1pHEFss&t=0s) · 0:00–4:45
 
 ## Media Centre
 

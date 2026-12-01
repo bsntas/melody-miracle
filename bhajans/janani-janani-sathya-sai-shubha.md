@@ -57,6 +57,13 @@ Let us sing the glory of Mother Sathya Sai, the one who personifies auspiciousne
 - [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=1569s) · 26:09–30:16
 - [▶ 1619 - Sai Maa Vandana Vol - 5 | Special Devi Bhajans](https://www.youtube.com/watch?v=34A2oO2aL2M&t=1720s) · 28:40–32:57
 - [▶ 1612 - Sai Kirtan Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GYfMg8TH6K4&t=0s) · 0:00–4:11
+- [▶ 1358 - Meditative Devi bhajans vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W2hU11M4kdI&t=546s) · 9:06–13:16
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=1035s) · 17:15–21:25
+- [▶ 1263 - Relaxing Sai Bhajans Vol - 11 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ5pDyIYCQE&t=864s) · 14:24–18:40
+- [▶ 1145 - Bhajan Bliss Vol - 13 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=sQMjmJxtMiQ&t=0s) · 0:00–4:11
+- [▶ 1083 - Simple Namavalis Vol - 7 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=CP8Lv3Ojf0A&t=149s) · 2:29–6:39
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=1888s) · 31:28–35:37
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=1415s) · 23:35–27:46
 
 ## Media Centre
 

@@ -69,6 +69,8 @@ Glory to Lord Sathya Sai who fosters all faiths and religions. He is verily the 
 - [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=900s) · 15:00–18:10
 - [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=1844s) · 30:44–33:53
 - [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=729s) · 12:09–15:18
+- [▶ 930 - Classic Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kkVrIdlAE-Y&t=485s) · 8:05–11:13
+- [▶ 5 Popular Sarvadharma Bhajans | Must Listen | Devotional](https://www.youtube.com/watch?v=QcAn-CebpT8&t=1135s) · 18:55–22:10
 
 ## Media Centre
 

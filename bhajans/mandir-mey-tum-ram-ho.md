@@ -62,6 +62,7 @@ You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You
 - [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=273s) · 4:33–7:58
 - [▶ 1124 - 5 Popular Sarvadharma Bhajans Vol - 2 | Must Listen #bhajans](https://www.youtube.com/watch?v=j0M82a8mOPE&t=924s) · 15:24–18:46
 - [▶ 883 - Bhajan Bliss Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Otb9lQHGHyE&t=671s) · 11:11–14:35
+- [▶ 851- Bhajan Bliss Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sDjv2hQSPQA&t=781s) · 13:01–16:35
 
 ---
 

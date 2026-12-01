@@ -68,6 +68,7 @@ Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Ses
 - [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=450s) · 7:30–12:28
 - [▶ 1290 - Vitthala Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOrK1N-rQeI&t=796s) · 13:16–18:15
 - [▶ 1036 - 5 Popular Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpnjnHcRSlU&t=825s) · 13:45–18:44
+- [▶ 998 - Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K46CLSdf_vA&t=739s) · 12:19–17:20
 
 ## Media Centre
 

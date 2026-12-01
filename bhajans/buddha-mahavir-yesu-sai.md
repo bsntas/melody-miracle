@@ -63,6 +63,13 @@ O mind, chant the name of Vahey Guru, Buddha, Mahavir, Jesus and the Divine 
 - [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=4309s) · 1:11:49–1:16:27
 - [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=298s) · 4:58–9:36
 - [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=940s) · 15:40–20:17
+- [▶ 2380 - Sai Naam Sumiran Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gpJ_ssBRksY&t=1760s) · 29:20–33:57
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=821s) · 13:41–18:17
+- [▶ 1696 - Soothing Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YheVn6nKsQA&t=962s) · 16:02–20:29
+- [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=396s) · 6:36–11:08
+- [▶ 1188 - Buddham Sharanam Gacchami | Buddha Poornima Special Bhajans #buddhapoornima](https://www.youtube.com/watch?v=VeXomgGx5PI&t=53s) · 0:53–5:24
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=297s) · 4:57–9:27
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=2879s) · 47:59–52:20
 
 ---
 

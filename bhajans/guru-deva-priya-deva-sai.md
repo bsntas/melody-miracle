@@ -63,6 +63,9 @@ Lord Sai is the merciful and enchanting Guru who is verily Lord Shiva, adorned 
 - [▶ 1628 - Long Drive Bhajans Playlist Vol - 12 | Roadtrip #longdrive](https://www.youtube.com/watch?v=xXNxLFeHFpQ&t=127s) · 2:07–7:27
 - [▶ 1625 - Meditative Guru Bhajans Vol - 3 | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=utpP03LBIWs&t=768s) · 12:48–18:10
 - [▶ 1163 - Sai Bliss | Must Listen Unplugged | Thursday Special Video](https://www.youtube.com/watch?v=woGLu5fff4o&t=0s) · 0:00–5:25
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=0s) · 0:00–5:22
+- [▶ 1067 - Soulful Prayer Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PoOFwryPhy0&t=289s) · 4:49–10:11
+- [▶ 892 - Guru Krupa | Guru Poornima Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmAZSjyVOOs&t=763s) · 12:43–18:04
 
 ## Media Centre
 

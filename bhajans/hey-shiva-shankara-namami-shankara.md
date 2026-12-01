@@ -64,6 +64,17 @@ Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He i
 - [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=720s) · 12:00–15:41
 - [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=443s) · 7:23–10:19
 - [▶ 2402 - Powerful Shankara Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aWeCUvQVzFk&t=632s) · 10:32–13:27
+- [▶ 2374 - Powerful Shankara Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aul6KJBumGI&t=1117s) · 18:37–21:49
+- [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=2431s) · 40:31–43:39
+- [▶ 1728 - Shiva Mahima Vol - 10 | Soulful Shiva Bhajans](https://www.youtube.com/watch?v=3ZT6UWRoJjM&t=1013s) · 16:53–19:50
+- [▶ 1707 - Shiva Vandana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F5lfQd9VTdQ&t=1085s) · 18:05–21:00
+- [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=395s) · 6:35–10:16
+- [▶ 1412 - Shiva Mahima Vol - 5 | Soulful Shiva Bhajans](https://www.youtube.com/watch?v=M41g6CmhvX8&t=396s) · 6:36–9:20
+- [▶ 1370- Meditative Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=MS44PIoqrdo&t=503s) · 8:23–11:09
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=660s) · 11:00–13:46
+- [▶ 1069 - Shiva Namasmarana | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mYDpMplVnuE&t=772s) · 12:52–15:36
+- [▶ 1034 - Blissful Shiva Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JztP77yO7oU&t=531s) · 8:51–11:37
+- [▶ 936 - 5 Vibrant Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=45NXbw7PV4c&t=423s) · 7:03–9:47
 
 ## Media Centre
 

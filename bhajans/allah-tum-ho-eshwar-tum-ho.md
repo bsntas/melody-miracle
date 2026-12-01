@@ -66,6 +66,9 @@ Oh Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zohrashtra, Maha
 - [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=858s) · 14:18–17:23
 - [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=476s) · 7:56–11:00
 - [▶ 1175 - Eid-Ul-Fitr Offering | Sarvadharma Bhajans Vol - 10 | Must Listen](https://www.youtube.com/watch?v=kdEH3gvjzNQ&t=921s) · 15:21–18:34
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=835s) · 13:55–16:59
+- [▶ 937 - Heart Touching Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RAIFoHMw40I&t=1053s) · 17:33–20:48
+- [▶ 926 - Nagarasankirtan Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hC3UxPuwA7Q&t=701s) · 11:41–14:45
 
 ## Media Centre
 

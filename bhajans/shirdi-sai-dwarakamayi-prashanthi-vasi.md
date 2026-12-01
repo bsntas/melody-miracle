@@ -59,6 +59,7 @@ Salutations to Lord Shirdi Baba, the Lord of Dwarakamayi and to the Lord of Pras
 - [▶ 9 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XntTmFBZaA&t=1449s) · 24:09–28:08
 - [▶ 1706 - Avatara Vaibhavam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hnciAxJv5Pw&t=803s) · 13:23–17:23
 - [▶ 1352 - Sai Glory Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U9nIUEhHSP4&t=943s) · 15:43–19:52
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=714s) · 11:54–15:52
 
 ## Media Centre
 

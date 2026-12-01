@@ -65,6 +65,8 @@ Sing the Glory of Mother Sai - the embodiment of truth and bliss, the one who sh
 - [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=2875s) · 47:55–52:47
 - [▶ 2419 - Sai Jagajjanani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDVRlfDwdRE&t=1395s) · 23:15–28:09
 - [▶ 2417 - Divine Devi Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Nrxmz-x05nk&t=1166s) · 19:26–24:21
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=1914s) · 31:54–36:43
+- [▶ 1736 - Avatara Vaibhavam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ocNAe7COHSs&t=1596s) · 26:36–31:39
 
 ## Media Centre
 

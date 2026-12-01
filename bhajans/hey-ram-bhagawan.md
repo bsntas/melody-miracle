@@ -66,6 +66,8 @@ Let Your benedictions be on us devotees, O Lord Rama. You are the ocean of comp
 - [▶ 1397 - Meditative Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EfJeRe5R2q8&t=256s) · 4:16–9:30
 - [▶ 1145 - Bhajan Bliss Vol - 13 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=sQMjmJxtMiQ&t=251s) · 4:11–9:26
 - [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=19s) · 0:19–3:22
+- [▶ 934 - Pining Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3IwzXozIICs&t=27s) · 0:27–5:37
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=270s) · 4:30–9:43
 
 ## Media Centre
 

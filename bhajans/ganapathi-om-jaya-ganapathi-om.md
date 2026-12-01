@@ -62,6 +62,11 @@ Glory to Thee, O Ganesha, the elephant faced one, the bestower of boons, the one
 - [▶ 2327 - Ganapathi Vandana Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvzIUM599z4&t=0s) · 0:00–4:27
 - [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=1178s) · 19:38–24:05
 - [▶ 1695- Peaceful Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-r6sGoxe1A&t=698s) · 11:38–15:52
+- [▶ 1616- Peaceful Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=5CuWSfeSuQE&t=0s) · 0:00–4:22
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=27s) · 0:27–4:44
+- [▶ 1294 - Ganesh Vandana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lyFg3HY_n0I&t=0s) · 0:00–4:21
+- [▶ 1006 - 5 Popular Ganesha Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wYkzmwj_ugg&t=28s) · 0:28–4:44
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=28s) · 0:28–4:44
 
 ## Media Centre
 

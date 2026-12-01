@@ -58,6 +58,18 @@ Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned wit
 - [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=563s) · 9:23–13:31
 - [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=3421s) · 57:01–1:00:11
 - [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=3454s) · 57:34–1:01:42
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=4632s) · 1:17:12–1:20:22
+- [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=1876s) · 31:16–35:25
+- [▶ 2357 - Divine Devi Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bL1yvqoF9cQ&t=745s) · 12:25–16:33
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=1617s) · 26:57–31:05
+- [▶ 1327 - Sai Maa Vandana | Navaratri Special Offering](https://www.youtube.com/watch?v=wY8ss-GVCRs&t=268s) · 4:28–8:30
+- [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=2073s) · 34:33–37:35
+- [▶ 1156 - Sai Nithya Smaranam | Tamil New Year Special | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=GlvUDRg15GI&t=566s) · 9:26–13:29
+- [▶ 1097 - Golden Voice Vol - 2 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=cmME8t5xkrU&t=226s) · 3:46–6:51
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=814s) · 13:34–16:55
+- [▶ 955 - Drive with Sri Sathya Sai Vol - 3 | Roadtrip Playlist | Special Video](https://www.youtube.com/watch?v=3GIAQHuL-MI&t=2011s) · 33:31–36:47
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=847s) · 14:07–17:08
+- [▶ 842 - Saraswathi Vandana  Vol  - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QoVM1Wj2-1E&t=263s) · 4:23–8:25
 
 ## Media Centre
 

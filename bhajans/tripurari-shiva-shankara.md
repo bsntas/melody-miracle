@@ -57,6 +57,12 @@ Oh Lord Shiva (also called Shankara), the slayer of the demons of Tripura, the o
 - [▶ 2402 - Powerful Shankara Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aWeCUvQVzFk&t=992s) · 16:32–19:36
 - [▶ 2374 - Powerful Shankara Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aul6KJBumGI&t=933s) · 15:33–18:37
 - [▶ 10 Meditative Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaesBgMJ3LY&t=2243s) · 37:23–40:31
+- [▶ 1370- Meditative Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=MS44PIoqrdo&t=669s) · 11:09–14:08
+- [▶ 1342 - Shiva Namasmarana Vol - 2 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hztoOadGeXw&t=930s) · 15:30–18:39
+- [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=972s) · 16:12–19:12
+- [▶ 1082 - Sai Namasmarana Vol - 4 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=KxfsBtDNEv8&t=272s) · 4:32–7:31
+- [▶ 1034 - Blissful Shiva Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JztP77yO7oU&t=697s) · 11:37–14:36
+- [▶ 873 - Soothing Shiva Bhajans | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQcMkpl80Po&t=1764s) · 29:24–32:21
 
 ## Media Centre
 

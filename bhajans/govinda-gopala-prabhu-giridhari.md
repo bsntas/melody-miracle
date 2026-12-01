@@ -65,6 +65,7 @@ Glory to Lord Krishna, who is the protector of cows, the one who lifted the Gova
 - [▶ 1296 - In His Divine Voice vol - 3 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2iM0Va0mic&t=0s) · 0:00–3:37
 - [▶ 1265 - Golden Voice Vol - 3 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=UeqZxrYzKwQ&t=0s) · 0:00–3:37
 - [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=2289s) · 38:09–41:12
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=434s) · 7:14–10:16
 
 ## Media Centre
 

@@ -56,6 +56,11 @@ Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the
 - [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1499s) · 24:59–27:45
 - [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=1952s) · 32:32–35:06
 - [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=2338s) · 38:58–41:35
+- [▶ 1284- Rare Old Melodies Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jxr_oE40BzQ&t=0s) · 0:00–2:38
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=1296s) · 21:36–24:13
+- [▶ 1039 - Datta Guru Vandana | Sri Dattatreya Jayanthi Special | Must Listen](https://www.youtube.com/watch?v=IEsxSrF67Ys&t=26s) · 0:26–3:01
+- [▶ 904 - Guru Vandana Vol - 8 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vBOnPeoEH4I&t=690s) · 11:30–14:07
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1954s) · 32:34–35:11
 
 ## Media Centre
 

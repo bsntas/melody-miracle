@@ -59,6 +59,7 @@ Oh Sainath Bhagawan! Help me to cross the ocean of continuous passage of life an
 - [▶ 1232 - Rejuvenating Sai Bhajans Vol 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GvfUBi6E8Q8&t=0s) · 0:00–4:32
 - [▶ 1124 - 5 Popular Sarvadharma Bhajans Vol - 2 | Must Listen #bhajans](https://www.youtube.com/watch?v=j0M82a8mOPE&t=378s) · 6:18–10:50
 - [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=28s) · 0:28–4:57
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=26s) · 0:26–4:55
 
 ## Media Centre
 

@@ -55,6 +55,7 @@ Sing the glory of the Lord Vittala, also known as Panduranga, the Lord of Pandha
 - [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=1501s) · 25:01–27:04
 - [▶ 1036 - 5 Popular Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpnjnHcRSlU&t=699s) · 11:39–13:45
 - [▶ 991 - Vitthala Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bn_Y_hyT-d0&t=594s) · 9:54–12:10
+- [▶ 843 - Panduranga Namavali Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OmcGUWJgkw4&t=358s) · 5:58–8:01
 
 ## Media Centre
 

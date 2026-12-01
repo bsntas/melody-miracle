@@ -61,6 +61,15 @@ O Lord Rama, the ever Compassionate one, the real friend of the devotee and des
 - [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=0s) · 0:00–5:15
 - [▶ 1607 - Divya Nama Japam - 7 | Must Listen](https://www.youtube.com/watch?v=nmosGW5rA5g&t=0s) · 0:00–5:15
 - [▶ 1388 - Sai Nithya Smaranam | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=N9JVEyvnYyA&t=497s) · 8:17–13:32
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=1184s) · 19:44–24:57
+- [▶ 1336 - Sai Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Tde3ky5c7x4&t=0s) · 0:00–5:15
+- [▶ 1292 - Rejuvenating Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qdngju0qq4Y&t=241s) · 4:01–9:14
+- [▶ 1191 - Sai Bliss Vol -2 | Must Listen | Thursday Special Video](https://www.youtube.com/watch?v=5gDNh6gAkWk&t=0s) · 0:00–5:15
+- [▶ 1064 - Moving Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GyUDix41hfs&t=0s) · 0:00–5:12
+- [▶ 1019 - Melodious Sai Bhajans Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jk0An1MTNiM&t=295s) · 4:55–10:08
+- [▶ 965 - Pining Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K9cUoEyWRc0&t=694s) · 11:34–16:46
+- [▶ 934 - Pining Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3IwzXozIICs&t=337s) · 5:37–10:49
+- [▶ 860 - Divinity Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=856KAPwKAoo&t=258s) · 4:18–9:30
 
 ---
 

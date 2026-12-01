@@ -50,6 +50,7 @@ Chant the sacred mantra, Om Nama Shivaya; Chant the sacred name Narayana and bow
 - [▶ 1277 - Sublime Sai Bhajans Vol - 12  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IVCs5NWeZKs&t=429s) · 7:09–9:51
 - [▶ 1104 - Divinity Vol - 9 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=ujpF3F03iOE&t=429s) · 7:09–9:51
 - [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=918s) · 15:18–17:53
+- [▶ 886 - Relaxing Sai Bhajans Vol - 9 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SV_HGd1-SNQ&t=554s) · 9:14–11:46
 
 ## Media Centre
 

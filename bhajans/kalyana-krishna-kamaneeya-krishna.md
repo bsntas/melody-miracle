@@ -60,6 +60,13 @@ We bow to the enchanting form of Krishna born to redeem the world of its negativ
 - [▶ 2449 - Soulful Krishna Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNhb92PXXFc&t=550s) · 9:10–14:16
 - [▶ 2403 - Soulful Krishna Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obHbn0rmV88&t=977s) · 16:17–21:23
 - [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=805s) · 13:25–18:30
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=960s) · 16:00–21:10
+- [▶ 1626 - Krishna Namasankirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5fXO6HUNpz0&t=240s) · 4:00–8:57
+- [▶ 1393 - Soothing Krishna Bhajans Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5goQXb221Ko&t=0s) · 0:00–5:06
+- [▶ 1382 - Sri Krishna Keerthanam Vol - 3 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=WOKYa6rR9Eg&t=0s) · 0:00–5:06
+- [▶ 1185 - Soothing Krishna Bhajans Vol -  2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LMMrySwIyb8&t=265s) · 4:25–9:27
+- [▶ 1116 - Blissful Krishna Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans #krishnabhajan](https://www.youtube.com/watch?v=Wyh6dpHJNW4&t=0s) · 0:00–5:06
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=1075s) · 17:55–22:53
 
 ## Media Centre
 

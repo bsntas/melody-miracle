@@ -61,6 +61,11 @@ Victory to Mother Bhavani who has the lion as Her vehicle, who holds the Tride
 - [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=712s) · 11:52–17:01
 - [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=967s) · 16:07–21:16
 - [▶ 1647 - Soothing Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ptqDb7atQYk&t=937s) · 15:37–20:41
+- [▶ 1619 - Sai Maa Vandana Vol - 5 | Special Devi Bhajans](https://www.youtube.com/watch?v=34A2oO2aL2M&t=1418s) · 23:38–28:40
+- [▶ 1609 - Blissful Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=FnDllgkuzxk&t=928s) · 15:28–20:34
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=734s) · 12:14–17:15
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=294s) · 4:54–9:56
+- [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=687s) · 11:27–16:26
 
 ## Media Centre
 

@@ -59,6 +59,8 @@ Glory to the Lord of Ganaas, Ganesha, the destroyer of obstacles, who has the h
 - [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=0s) · 0:00–4:58
 - [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=640s) · 10:40–15:35
 - [▶ 1221 - Relaxing Sai Bhajans Vol - 10 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tjv0H5Pcv3I&t=0s) · 0:00–5:00
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1432s) · 23:52–28:51
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=28s) · 0:28–5:23
 
 ## Media Centre
 

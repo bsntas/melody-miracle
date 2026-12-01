@@ -58,6 +58,8 @@ Victory to the Universal Lord Mahesha (Shiva), who dwells at Mountain Kailasa a
 - [▶ 1195 - Shiva Kirtan Vol - 3 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=oaMsWeIc0gk&t=181s) · 3:01–7:13
 - [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=0s) · 0:00–4:12
 - [▶ 937 - Heart Touching Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RAIFoHMw40I&t=801s) · 13:21–17:33
+- [▶ 915 - Shivoham Vol - 2 | Shiva Consciousness | Shiva Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kX6Zeumw_bA&t=27s) · 0:27–4:35
+- [▶ 873 - Soothing Shiva Bhajans | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQcMkpl80Po&t=1512s) · 25:12–29:24
 
 ## Media Centre
 

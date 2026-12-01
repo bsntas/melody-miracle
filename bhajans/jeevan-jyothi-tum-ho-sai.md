@@ -59,6 +59,9 @@ You are the Lamp of Life O Lord Sai, light in us the lamp of Love. Enlighten o
 - [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=0s) · 0:00–6:18
 - [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=1780s) · 29:40–35:56
 - [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=737s) · 12:17–18:34
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=1753s) · 29:13–35:32
+- [▶ 994 - Prema Jyothi | Lamp of Love | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HeqMAFBIDeQ&t=28s) · 0:28–6:41
+- [▶ 876 - Divya Jyothi | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=adyhlD4Kh3I&t=323s) · 5:23–11:40
 
 ## Media Centre
 

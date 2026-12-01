@@ -61,6 +61,12 @@ The feet of Sai are beautiful. The feet, which are soft like Lotus petals reliev
 - [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=1236s) · 20:36–25:15
 - [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=648s) · 10:48–15:32
 - [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=922s) · 15:22–20:06
+- [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=0s) · 0:00–4:44
+- [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=278s) · 4:38–9:13
+- [▶ 1227 - Soothing Melodies Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlsVVFSSSNU&t=602s) · 10:02–14:40
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=1690s) · 28:10–32:44
+- [▶ 1100 - Sai Glory | Thursday Special Video | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=AsPP9w9o7QE&t=258s) · 4:18–8:57
+- [▶ 913 - Carnatic Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6en6LSdM3Y&t=248s) · 4:08–8:42
 
 ## Media Centre
 

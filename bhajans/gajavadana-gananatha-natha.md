@@ -57,6 +57,11 @@ O Ganesha, the elephant-faced Lord, You are the Lord of the Divine Forces. O be
 - [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=0s) · 0:00–3:25
 - [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=0s) · 0:00–3:20
 - [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=0s) · 0:00–3:26
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=194s) · 3:14–6:32
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=1494s) · 24:54–28:20
+- [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=0s) · 0:00–3:26
+- [▶ 2404 - Ganapathi Vandana Vol - 11 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h-kPPNCruwI&t=0s) · 0:00–3:23
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=28s) · 0:28–1:40
 
 ---
 

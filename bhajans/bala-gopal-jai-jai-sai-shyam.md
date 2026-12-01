@@ -62,6 +62,9 @@ Victory to Sai Shyama, the Infant Gopala, our Beloved Lord. Saturate our hearts 
 - [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=507s) · 8:27–13:08
 - [▶ 1605 - Soothing Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6WqQ6JmSJFU&t=522s) · 8:42–13:25
 - [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=1244s) · 20:44–25:30
+- [▶ 1352 - Sai Glory Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U9nIUEhHSP4&t=440s) · 7:20–12:02
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=28s) · 0:28–5:10
+- [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=298s) · 4:58–9:41
 
 ## Media Centre
 

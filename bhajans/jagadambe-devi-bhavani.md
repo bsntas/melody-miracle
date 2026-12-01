@@ -59,6 +59,14 @@ Bhavani or Durga is the Goddess and Mother of the entire Universe. Chant the var
 - [▶ 2322 - Divine Devi Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=64ZiykyQFLw&t=444s) · 7:24–13:30
 - [▶ 1697 - Devi Mahima Vol - 6 | Soulful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M3sfMxw-vuI&t=1107s) · 18:27–25:22
 - [▶ 1395- Soulful Prayer Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AolynZTCKJM&t=0s) · 0:00–6:07
+- [▶ 1376 - Simple Namavalis Vol - 12 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=l7efuqmUerw&t=0s) · 0:00–6:06
+- [▶ 1305 - Bhajan Bliss Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDImNyx4-q8&t=485s) · 8:05–14:10
+- [▶ 1289 - Divinity Vol - 14 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=tWiKZV85jrQ&t=0s) · 0:00–6:07
+- [▶ 1118 - Sai Kirtan | Connect to Sai | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hGgg__kP9AY&t=485s) · 8:05–14:09
+- [▶ 996 - Blissful Devi Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHQrjTBRO1Q&t=265s) · 4:25–10:27
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=425s) · 7:05–13:07
+- [▶ 871 - Prathah Smaranam Sai Ramam Vol - 4 | Sai Bhajans for Early Morning Vibes](https://www.youtube.com/watch?v=ZbfO9GYBEsM&t=28s) · 0:28–6:28
+- [▶ 856 - Lilting Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hWlCLLFPxAA&t=28s) · 0:28–6:30
 
 ## Media Centre
 

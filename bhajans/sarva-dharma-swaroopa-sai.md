@@ -60,6 +60,9 @@ Glory to Lord Sai of Shirdi and Parthi who is the embodiment of all religions an
 - [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=1806s) · 30:06–34:41
 - [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=0s) · 0:00–4:34
 - [▶ 1193 - Soothing Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JlnlldoKQRs&t=401s) · 6:41–11:10
+- [▶ 1030 - 5 Vibrant Sarvadharma Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KfkoDpLibEY&t=981s) · 16:21–20:54
+- [▶ 950 - Top 10 Most Popular Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=Vu7Xrjz9Tmk&t=2523s) · 42:03–46:32
+- [▶ 5 Popular Sarvadharma Bhajans | Must Listen | Devotional](https://www.youtube.com/watch?v=QcAn-CebpT8&t=868s) · 14:28–18:55
 
 ## Media Centre
 

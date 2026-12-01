@@ -58,6 +58,8 @@ Our first prayers to the Lord of the ganaas, the elephant-faced Lord Ganesh who�
 - [▶ 1263 - Relaxing Sai Bhajans Vol - 11 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ5pDyIYCQE&t=0s) · 0:00–3:34
 - [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=28s) · 0:28–4:01
 - [▶ 1087 - Classic Bhajans Vol - 17 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=T_VNrwP_5JU&t=0s) · 0:00–3:36
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=280s) · 4:40–8:14
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1919s) · 31:59–35:33
 
 ## Media Centre
 

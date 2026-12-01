@@ -57,6 +57,8 @@ Victory to Goddess Bhavani, the very existence. Victory to Divine Mother Sathy
 - [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=596s) · 9:56–15:16
 - [▶ 1607 - Divya Nama Japam - 7 | Must Listen](https://www.youtube.com/watch?v=nmosGW5rA5g&t=595s) · 9:55–15:15
 - [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=919s) · 15:19–20:37
+- [▶ 1120 - Sai Namasmarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WQ8Fq3HQ40I&t=265s) · 4:25–9:43
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=1073s) · 17:53–23:10
 
 ## Media Centre
 

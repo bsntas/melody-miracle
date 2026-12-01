@@ -56,6 +56,11 @@ We offer our obeisance to You, Mother Durga (Sister of Vishnu), Jagad Ambe (the
 - [▶ 2323 - Sai Bhajans on Veena | Meditative Instrumental Bliss | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7nBn56-no9Q&t=0s) · 0:00–4:07
 - [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=0s) · 0:00–4:05
 - [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=326s) · 5:26–9:33
+- [▶ 1595 - Soothing Devi Bhajans Vol - 9 |  Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vWyGZUk5M_g&t=0s) · 0:00–4:03
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=874s) · 14:34–18:30
+- [▶ 1252 - Meditative Devi bhajans vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o5rso34TYjw&t=798s) · 13:18–17:15
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=1640s) · 27:20–31:27
+- [▶ 846 - Prathah Smaranam Sai Ramam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZGmlCQ7XB6U&t=870s) · 14:30–18:42
 
 ## Media Centre
 

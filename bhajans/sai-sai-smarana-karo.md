@@ -83,6 +83,10 @@ Chant the name of Lord Sai, meditate upon His Lotus Feet, sing the glory of Kesh
 - [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=3633s) · 1:00:33–1:03:18
 - [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=553s) · 9:13–12:00
 - [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1902s) · 31:42–34:26
+- [▶ 1361 - Moving Melodies Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AulPrMu8UBQ&t=645s) · 10:45–13:25
+- [▶ 1344 - Sai Melodies Vol - 2 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ydGQ-1kFc_g&t=817s) · 13:37–16:17
+- [▶ 1334 - Rejuvenating Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9JCmZdfIxwc&t=645s) · 10:45–13:26
+- [▶ 1142 - Divine Melodies Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=NMuT0FnmJG4&t=645s) · 10:45–13:26
 
 ---
 
