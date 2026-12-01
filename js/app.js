@@ -2822,7 +2822,7 @@ class App {
   // (scripts/fetch-mediacentre.py). Regular recordings sit behind a track picker
   // (main selected first); Swami's own voice and the Mandir recordings get a
   // quick-pick switch beside them rather than dropdown entries, ordered Swami's
-  // Voice, Prasanthi, Recordings; the player starts on the first one present.
+  // Voice, Prasanthi, Sai Rhythms; the player starts on the first one present.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
     const tracks = b.audio_tracks?.length ? b.audio_tracks
@@ -2857,7 +2857,7 @@ class App {
 
     const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
     const SOURCES = {
-      regular: `${ICONS.music}Recordings`,
+      regular: `${ICONS.music}Sai Rhythms`,
       mandir: `${ICONS.temple}Prasanthi`,
       golden: `${ICONS.star}Swami's Voice`,
     };
