@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261201.4">
+  <link rel="stylesheet" href="css/style.css?v=20261201.5">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -229,6 +229,9 @@
           <div class="browse-listen-bar hidden" id="browse-listen-bar">
             <button type="button" class="btn btn-primary btn-sm browse-play-all" id="browse-play-all">
               <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>Play all
+            </button>
+            <button type="button" class="btn btn-outline btn-sm browse-playlist-btn hidden" id="browse-playlist-btn" aria-label="Open playlist">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h13M3 12h13M3 18h8"/><path d="M19 15v6M16 18h6"/></svg>Playlist<span class="browse-playlist-count" id="browse-playlist-count">0</span>
             </button>
             <div class="browse-listen-chips" id="browse-listen-chips"></div>
           </div>
@@ -960,6 +963,26 @@
     </div>
   </div>
 
+  <!-- Playlist (bottom sheet): Listen's temporary queue, kept for this tab only -->
+  <div id="modal-playlist" class="modal-overlay hidden">
+    <div class="modal-box">
+      <div class="modal-drag-handle" aria-hidden="true"></div>
+      <div class="modal-header">
+        <h3 class="modal-title">Playlist <span class="playlist-title-count" id="playlist-title-count"></span></h3>
+        <button class="modal-close" id="playlist-close" aria-label="Close playlist"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <p class="playlist-hint" id="playlist-hint-saved">Saved to your account, on every device you sign in on. Plays the recording kinds picked on the Listen bar.</p>
+        <p class="playlist-hint hidden" id="playlist-hint-temp">Lasts until you close the app — <button type="button" class="link-btn" id="playlist-signin">sign in</button> to keep it. Plays the recording kinds picked on the Listen bar.</p>
+        <ol class="playlist-list" id="playlist-list"></ol>
+      </div>
+      <div class="fmodal-actions">
+        <button class="btn btn-outline" id="playlist-clear">Clear</button>
+        <button class="btn btn-primary" id="playlist-play">Play</button>
+      </div>
+    </div>
+  </div>
+
   <!-- Filter Modal (bottom sheet) -->
   <div id="modal-filters" class="modal-overlay hidden">
     <div class="modal-box">
@@ -1183,7 +1206,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261201.4"></script>
+  <script type="module" src="js/app.js?v=20261201.5"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

@@ -14,6 +14,10 @@
 //       }
 //     }
 //   }
+//
+// PlaylistStore keeps each user's one Listen playlist alongside, covered by the
+// same $uid rule:
+//   melody-miracle/users/{uid}/playlist: { items: [bhajanId, …], updatedAt }
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
@@ -88,5 +92,48 @@ export class FavouritesStore {
       await set(r, true);
       return true;  // added
     }
+  }
+}
+
+// ─── PlaylistStore ────────────────────────────────────────────────────────────
+// The signed-in user's Listen playlist: an ordered list of bhajan ids, written
+// whole on each change (it's short), and watched so other devices' edits arrive.
+
+export class PlaylistStore {
+  constructor() {
+    this._ref   = null;
+    this._unsub = null;
+    this.uid    = null;
+  }
+
+  // Resolves with the saved items; `onUpdate(items)` then fires on every change
+  async load(uid, onUpdate) {
+    this.unload();
+    this.uid  = uid;
+    this._ref = ref(getDatabase(_getApp()), `${FAV_BASE}/${uid}/playlist`);
+    const items = PlaylistStore._items((await get(this._ref)).val());
+    this._unsub = onValue(this._ref, snap => onUpdate?.(PlaylistStore._items(snap.val())));
+    return items;
+  }
+
+  unload() {
+    if (this._unsub) { this._unsub(); this._unsub = null; }
+    this._ref = null;
+    this.uid  = null;
+  }
+
+  get loaded() { return !!this._ref; }
+
+  async save(items) {
+    if (!this._ref) return;
+    if (!items.length) await remove(this._ref);
+    else await set(this._ref, { items, updatedAt: Date.now() });
+  }
+
+  // Firebase hands an array back as an object when keys have gaps
+  static _items(val) {
+    const items = val?.items;
+    const list = Array.isArray(items) ? items : Object.values(items || {});
+    return list.filter(id => typeof id === 'string');
   }
 }
