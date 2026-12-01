@@ -2,7 +2,7 @@ import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, mon
 import { GitHubStore } from './github-store.js?v=20260922.1';
 import { LiveSession, listOpenSessions } from './live.js?v=20260811.3';
 import { AuthManager } from './auth.js?v=20260818.3';
-import { FavouritesStore } from './favourites.js?v=20260806.2';
+import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20260903.1';
 
 console.log('[MM] app.js v20261128.2 loaded');
@@ -154,6 +154,9 @@ const ICONS = {
   heartLg:      `<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   musicLg:      `<svg width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
   chevronLeft:  `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>`,
+  plus:         `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>`,
+  arrowUp:      `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg>`,
+  arrowDown:    `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>`,
   chevronRight: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>`,
 };
 
@@ -187,6 +190,13 @@ class App {
     this.auth        = null;
     this._userProfile = null;  // { singerName, displayName, email, photoURL }
     this.favourites  = new FavouritesStore();
+    this.playlistStore = new PlaylistStore();
+    // Listen playlist; sessionStorage holds this tab's copy (see _setPlaylist)
+    this._playlist = [];
+    try {
+      const saved = JSON.parse(sessionStorage.getItem('mm-playlist') || '[]');
+      if (Array.isArray(saved)) this._playlist = saved.filter(id => typeof id === 'string');
+    } catch {}
 
     // Funds
     this._fundsData    = null;   // { cashier, rate, startWeek, households[], payments[] } from GitHub
@@ -769,6 +779,7 @@ class App {
       btn.addEventListener('click', () => this._setBrowseMode(btn.dataset.mode)));
     document.getElementById('browse-play-all')?.addEventListener('click', () => this._playBrowseQueue(0));
     this._initMiniPlayer();
+    this._initPlaylist();
 
     // History
     document.getElementById('btn-add-backdated')?.addEventListener('click', () => this._openNewSession(this._selectedSeries, true));
@@ -2473,6 +2484,10 @@ class App {
       item.addEventListener('click', () => this._openBhajanModal(item.dataset.id, { bhajans: allIds, index: idx },
         { playVideo: mode === 'watch' }));
     });
+    el.querySelectorAll('.listen-add').forEach(btn => btn.addEventListener('click', e => {
+      e.stopPropagation();
+      this._togglePlaylist(btn.dataset.add);
+    }));
     el.querySelectorAll('.listen-play').forEach(btn => btn.addEventListener('click', e => {
       e.stopPropagation();
       const mini = this._mini;
@@ -2599,6 +2614,9 @@ class App {
         </div>
         <div class="listen-kinds">${kinds.map(k => `<span class="listen-kind${k === 'golden' ? ' listen-kind-golden' : ''}">${escHtml(MEDIA_KINDS[k].label)}</span>`).join('')}</div>
       </div>
+      <button type="button" class="listen-add" data-add="${b.id}" aria-pressed="false" aria-label="Add ${escHtml(b.title)} to playlist">
+        <span class="listen-icon-add">${ICONS.plus}</span><span class="listen-icon-added">${ICONS.check}</span>
+      </button>
     </div>`;
   }
 
@@ -2723,11 +2741,168 @@ class App {
   }
 
   _playBrowseQueue(index) {
-    const queue = (this._browseFiltered || []).map(b => b.id);
+    this._playQueue((this._browseFiltered || []).map(b => b.id), index);
+  }
+
+  // Play `queue` (bhajan ids) from `index`, picking tracks by the Listen kinds.
+  // `fromPlaylist` keeps the queue following edits to the playlist.
+  _playQueue(queue, index, fromPlaylist = false) {
     if (!this._mini || !queue.length) return;
     const kinds = this._mediaFilter().filter(k => AUDIO_KINDS.includes(k));
-    Object.assign(this._mini, { queue, kinds, errors: 0 });
+    Object.assign(this._mini, { queue: [...queue], kinds, errors: 0, fromPlaylist });
     this._miniLoad(Math.max(0, index));
+  }
+
+  // ─── Playlist ─────────────────────────────────────────────────────────────
+  // One queue built from Listen rows (+). Signed out, it's temporary: kept in
+  // sessionStorage, so it lasts while the app is open. Signed in, it's saved to
+  // the account (PlaylistStore) and follows the user across devices; a
+  // temporary playlist built before signing in is added onto the saved one.
+  // The sheet reorders, removes and plays; edits carry into the mini-player
+  // when it's playing the playlist.
+
+  _initPlaylist() {
+    document.getElementById('browse-playlist-btn')?.addEventListener('click', () => this._openPlaylist());
+    document.getElementById('playlist-close')?.addEventListener('click', () => this._closeModal('modal-playlist'));
+    document.getElementById('modal-playlist')?.addEventListener('click', e => {
+      if (e.target.id === 'modal-playlist') this._closeModal('modal-playlist');
+    });
+    document.getElementById('playlist-play')?.addEventListener('click', () => {
+      this._closeModal('modal-playlist');
+      this._playQueue(this._playlist, 0, true);
+    });
+    document.getElementById('playlist-clear')?.addEventListener('click', async () => {
+      if (!this._playlist.length) return;
+      if (!await this._confirm('Clear playlist?', `Remove all ${this._playlist.length} bhajans from the playlist?`, 'Clear', { danger: true })) return;
+      this._setPlaylist([]);
+    });
+    document.getElementById('playlist-signin')?.addEventListener('click', () => this._handleSignIn());
+    document.getElementById('playlist-list')?.addEventListener('click', e => {
+      const btn = e.target.closest('[data-act]');
+      if (!btn) return;
+      const i = Number(btn.closest('[data-index]').dataset.index);
+      const list = [...this._playlist];
+      if (btn.dataset.act === 'play') {
+        this._closeModal('modal-playlist');
+        this._playQueue(list, i, true);
+        return;
+      }
+      if (btn.dataset.act === 'remove') list.splice(i, 1);
+      const j = btn.dataset.act === 'up' ? i - 1 : btn.dataset.act === 'down' ? i + 1 : -1;
+      if (j >= 0 && j < list.length) [list[i], list[j]] = [list[j], list[i]];
+      this._setPlaylist(list);
+      // Keep focus on the moved row's same button for keyboard reordering
+      const at = btn.dataset.act === 'remove' ? Math.min(i, list.length - 1) : j;
+      document.querySelector(`#playlist-list [data-index="${at}"] [data-act="${btn.dataset.act}"]`)?.focus();
+    });
+    this._syncPlaylistUI();
+  }
+
+  _togglePlaylist(id) {
+    const has = this._playlist.includes(id);
+    this._setPlaylist(has ? this._playlist.filter(x => x !== id) : [...this._playlist, id]);
+    if (!has) this._toast('Added to playlist');
+  }
+
+  async _loadAccountPlaylist(uid) {
+    try {
+      const saved = await this.playlistStore.load(uid, items => {
+        // Another device's edit (our own writes echo back unchanged)
+        if (items.join() !== this._playlist.join()) this._setPlaylist(items, { remote: true });
+      });
+      // Only a temporary playlist is added on; a copy cached from an account
+      // (this tab, before a reload) is stale next to the saved one
+      const temp = sessionStorage.getItem('mm-playlist-owner') ? [] : this._playlist;
+      const merged = [...saved, ...temp.filter(id => !saved.includes(id))];
+      this._setPlaylist(merged, { remote: merged.length === saved.length });
+    } catch (e) {
+      console.warn('Playlist load failed:', e);
+    }
+  }
+
+  // `remote`: the list came from the account, so don't write it back
+  _setPlaylist(list, { remote = false } = {}) {
+    this._playlist = list;
+    try {
+      sessionStorage.setItem('mm-playlist', JSON.stringify(list));
+      sessionStorage.setItem('mm-playlist-owner', this.playlistStore.uid || '');
+    } catch {}
+    if (!remote && this.playlistStore.loaded) {
+      this.playlistStore.save(list).catch(e => {
+        console.warn('Playlist save failed:', e);
+        this._toast("Couldn't save the playlist to your account", 'error');
+      });
+    }
+    // A playing playlist follows the edit: same bhajan carries on, and if it
+    // was removed, the next one up plays after it
+    const m = this._mini;
+    if (m?.fromPlaylist && m.queue.length) {
+      const cur = m.queue[m.index];
+      const at = list.indexOf(cur);
+      if (at >= 0) Object.assign(m, { queue: [...list], index: at });
+      else {
+        const before = m.queue.slice(0, m.index).filter(id => list.includes(id)).length;
+        Object.assign(m, { queue: [...list.slice(0, before), cur, ...list.slice(before)], index: before });
+      }
+      this._renderMiniPlayer();
+    }
+    this._syncPlaylistUI();
+  }
+
+  _openPlaylist() {
+    this._renderPlaylist();
+    this._openModal('modal-playlist');
+  }
+
+  _renderPlaylist() {
+    const el = document.getElementById('playlist-list');
+    if (!el) return;
+    const list = this._playlist;
+    const kinds = this._mediaFilter().filter(k => AUDIO_KINDS.includes(k));
+    const m = this._mini;
+    const curId = m?.fromPlaylist && m.queue.length ? m.queue[m.index] : null;
+    el.innerHTML = list.length ? list.map((id, i) => {
+      const b = this.bhajans.getById(id);
+      if (!b) return '';
+      const pick = this._pickTrack(b, kinds);
+      const sub = pick ? [MEDIA_KINDS[pick.kind].label, pick.track.label].filter(Boolean).join(' · ') : 'No recording of the picked kinds — skipped';
+      return `<li class="playlist-row${id === curId ? ' is-current' : ''}${pick ? '' : ' is-unplayable'}" data-index="${i}">
+        <button type="button" class="playlist-main" data-act="play" aria-label="Play from ${escHtml(b.title)}">
+          <span class="playlist-num">${i + 1}</span>
+          <span class="playlist-text"><span class="playlist-name">${escHtml(b.title)}</span><span class="playlist-sub">${escHtml(sub)}</span></span>
+        </button>
+        <button type="button" class="playlist-btn" data-act="up" aria-label="Move up" ${i === 0 ? 'disabled' : ''}>${ICONS.arrowUp}</button>
+        <button type="button" class="playlist-btn" data-act="down" aria-label="Move down" ${i === list.length - 1 ? 'disabled' : ''}>${ICONS.arrowDown}</button>
+        <button type="button" class="playlist-btn playlist-remove" data-act="remove" aria-label="Remove ${escHtml(b.title)}">${ICONS.xSm}</button>
+      </li>`;
+    }).join('') : `<li class="playlist-empty">Tap <span class="playlist-empty-plus">${ICONS.plus}</span> on a recording in Listen to add it here.</li>`;
+    document.getElementById('playlist-title-count').textContent = list.length ? `· ${list.length}` : '';
+    const play = document.getElementById('playlist-play');
+    if (play) { play.disabled = !list.length; play.textContent = list.length ? `Play ${list.length}` : 'Play'; }
+    const clear = document.getElementById('playlist-clear');
+    if (clear) clear.disabled = !list.length;
+    const saved = this.playlistStore.loaded;
+    document.getElementById('playlist-hint-saved')?.classList.toggle('hidden', !saved);
+    document.getElementById('playlist-hint-temp')?.classList.toggle('hidden', saved);
+  }
+
+  // Bar button + count, the rows' + / ✓, and the open sheet
+  _syncPlaylistUI() {
+    const n = this._playlist?.length || 0;
+    document.getElementById('browse-playlist-btn')?.classList.toggle('hidden', !n);
+    const count = document.getElementById('browse-playlist-count');
+    if (count && count.textContent !== String(n)) {
+      count.textContent = n;
+      count.classList.remove('bump'); void count.offsetWidth; count.classList.add('bump');
+    }
+    const ids = new Set(this._playlist || []);
+    document.querySelectorAll('#browse-list .listen-add').forEach(btn => {
+      const on = ids.has(btn.dataset.add);
+      btn.setAttribute('aria-pressed', String(on));
+      const title = btn.closest('.listen-item')?.querySelector('.bhajan-item-title')?.textContent || '';
+      btn.setAttribute('aria-label', `${on ? 'Remove' : 'Add'} ${title} ${on ? 'from' : 'to'} playlist`);
+    });
+    if (!document.getElementById('modal-playlist')?.classList.contains('hidden')) this._renderPlaylist();
   }
 
   // Load the queue's track at `index`, passing over (in `dir`) any bhajan
@@ -2769,7 +2944,7 @@ class App {
     document.getElementById('mini-info').setAttribute('aria-label', `Open ${bhajan.title}`);
     el.querySelector('.mini-sub').textContent = [
       MEDIA_KINDS[pick.kind].label, pick.track.label,
-      queue.length > 1 ? `${index + 1} of ${queue.length}` : '',
+      queue.length > 1 ? `${this._mini.fromPlaylist ? 'Playlist ' : ''}${index + 1} of ${queue.length}` : '',
     ].filter(Boolean).join(' · ');
     el.querySelector('.mini-progress-bar').style.width = '0%';
     document.getElementById('mini-next').disabled = index >= queue.length - 1;
@@ -2821,6 +2996,7 @@ class App {
       const title = row.querySelector('.bhajan-item-title')?.textContent || '';
       row.querySelector('.listen-play')?.setAttribute('aria-label', `${cur && playing ? 'Pause' : 'Play'} ${title}`);
     });
+    this._syncPlaylistUI();
   }
 
   _bhajanItemHTML(b) {
@@ -6295,6 +6471,7 @@ class App {
           this._saveSeriesPreference(this._selectedSeries);
         }
       }
+      this._loadAccountPlaylist(user.uid);
       try {
         await this.favourites.load(user.uid, () => this._syncFavUI());
         this._syncFavUI();
@@ -6315,6 +6492,11 @@ class App {
       this._renderAuthButton(user);
       this.favourites.unload();
       this._syncFavUI();
+      // The saved playlist stays with the account: drop it from this device
+      if (this.playlistStore.loaded) {
+        this.playlistStore.unload();
+        this._setPlaylist([], { remote: true });
+      }
       // Tear down any access-grant watcher
       if (this._accessGrantWatcher) { this._accessGrantWatcher(); this._accessGrantWatcher = null; }
       // If the session was using a Firebase-sourced PAT (no local PAT), revert to local store
