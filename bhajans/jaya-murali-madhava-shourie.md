@@ -40,10 +40,6 @@ Sri Ranga (Sai) Natha Hrudayanta Ranga
 
 Chant the different names of the Lord Krishna, Madhava the valorous one, Murali with the Flute in His Hand, Pandari Natha the Lord of Pandharpur. He is Vittala, the Supreme Consciousness and the highly sacred one and Lord of Purandara and Ranganatha, the indweller of the Heart.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_394_JAYA_MURALI_MADHAVA.mp3)
-
 ## Media Centre
 
 - **Prasanthi Mandir** (23 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758629750077.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-murali-madhava-shourie)

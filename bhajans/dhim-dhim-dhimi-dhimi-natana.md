@@ -44,13 +44,6 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dhim-dhim-dhimi-dhimi-natana.mp3)
-- **Karaoke** (Reference Track 1 Pancham / C): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 1 Pancham / C (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_C_Pancham.mp3)
-- **Karaoke** (Gents Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_B_Pancham.mp3)
-- **Karaoke** (Gents Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_A_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4.5 Pancham / F# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_F_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_F_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_E_Pancham.mp3)
 
 ## Video
 
@@ -78,6 +71,13 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 - **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415337228.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-sung-by-srinivasulu)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_310_SHIVA_DHIM%20DHIM%20DHIMI%20DHIMI.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-5f6d81e29e4c999cabb08b81)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SHIVA_OM%20DHIM%20DHIM.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-5f6d81e29e4c999cabb098c3)
+- **Karaoke** (Gents karaoke · A# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634031880186.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-a-pancham)
+- **Karaoke** (Gents karaoke · B# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032999782.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-b-pancham)
+- **Karaoke** (Gents karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634035440000.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-c-pancham)
+- **Karaoke** (Ladies karaoke · E Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634621845214.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-e-pancham)
+- **Karaoke** (Ladies karaoke · F Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622482306.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham-616e5c1279fc847ed0778878)
+- **Karaoke** (Ladies karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622569932.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032572050.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-reference-track)
 
 ---
 

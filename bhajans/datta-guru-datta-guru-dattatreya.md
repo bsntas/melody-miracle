@@ -42,10 +42,6 @@ Sai Nath Guru
 
 Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the ever pure and spotless names of the Noble Teacher Lord Dattatreya and Lord Sainath, destroys the fear of the bondage of birth and death.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_461_DUTTA_GURU_DUTTA_GURU_DATTATREYA.mp3)
-
 ## Video
 
 - [▶ 79 - Datta Guru Datta Guru | Radio Sai Bhajans](https://www.youtube.com/watch?v=J3AOJsqZZNA)

@@ -41,10 +41,6 @@ Pranavakaara Pashupathi Tanaya [ Vighna Harana ... ]
 
 Glory be to the Lord of the Ganas, Lord Ganesha, the remover of obstacles, son of Mother Parvathi and Lord Shiva, one who removes our impurities and bestows us with power and wisdom, the very embodiment of the Pranava (Om).
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_464_LAMBODARA_HE_VINAYAKA.mp3)
-
 ## Video
 
 - [▶ 155 - Lambodara Hey Vinayaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=7UnBk6IElAw)

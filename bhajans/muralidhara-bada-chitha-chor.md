@@ -40,10 +40,6 @@ Rhuma Jhuma Rhuma Jhuma Payal Baajey
 
 Glory to the beautiful Flutist Lord Krishna, the stealer of hearts, the one who lifted the Govardhana mountain and the beloved son of Nanda. Dance, dear Lord, may the anklets that adorn Your Holy Feet play mellifluous music.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_382_MURALIDHARA_BADA_CHITACHOR.mp3)
-
 ## Media Centre
 
 - **Prasanthi Mandir** (8 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754625323577.mp3) · [Source](https://www.sssmediacentre.org/listen/07-muralidhara-bada-chittachor)

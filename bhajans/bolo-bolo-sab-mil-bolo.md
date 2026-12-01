@@ -50,13 +50,6 @@ Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the be
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-bolo-sab-mil-bolo.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-bolo-sab-mil-bolo_1.mp3)
-- **Karaoke** (Reference Track 1 Pancham / C): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 1 Pancham / C (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_C_Pancham.mp3)
-- **Karaoke** (Gents Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_B_Pancham.mp3)
-- **Karaoke** (Gents Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_A_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_G_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 5 Pancham / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_G_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4.5 Pancham / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_F_Sharp_Pancham.mp3)
 
 ## Media Centre
 
@@ -75,6 +68,13 @@ Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the be
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BALVIKAS_05_06_02_BOLO_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo)
 - **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL02_04_BOLO_BOLO_SAB_MIL_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-5f6d81e29e4c999cabb08a9d)
 - **Album** (Sai Smaranam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SMARANAM_VOL01_04_SHIVA_BOLO_BOLO_SAB_MIL_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-5f6d81e29e4c999cabb08a9e)
+- **Karaoke** (Gents karaoke · A# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840508147.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-a-pancham)
+- **Karaoke** (Gents karaoke · B Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611841554622.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-b-pancham)
+- **Karaoke** (Gents karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842418280.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-c-pancham)
+- **Karaoke** (Ladies karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842550440.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-f-pancham)
+- **Karaoke** (Ladies karaoke · G Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842630053.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham-6012c4462e259ee6d8edd1e3)
+- **Karaoke** (Ladies karaoke · G# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842903709.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840371923.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-reference-track)
 
 ---
 

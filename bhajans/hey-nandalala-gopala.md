@@ -41,7 +41,6 @@ Sing the Glory of Lord Gopala (Krishna) who is of dark complexion, the dear son
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-nandalala-gopala.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_390_HEY_NANDLALA_GOPALA.mp3)
 
 ## Media Centre
 

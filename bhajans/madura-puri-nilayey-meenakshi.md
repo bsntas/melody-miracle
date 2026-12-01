@@ -39,10 +39,6 @@ Parthi Puradheeshwari Sayeeshwari
 
 Goddess Meenakshi has Her Abode in Madurai while Kamakshi has Her Abode in Kancheepuram, Vishweshwari has Her Abode in Kashi and Sayeeshwari has Her Abode in Parthi.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_419_MADURAIPURI_NILAYE_MEENAKSHI.mp3)
-
 ## Video
 
 - [▶ Madurapuri Nilaye Meenakshi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #3](https://www.youtube.com/watch?v=Ee8kNnlrcf8)

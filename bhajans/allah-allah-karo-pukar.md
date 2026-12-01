@@ -47,13 +47,6 @@ Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embod
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-allah-karo-pukar.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-allah-karo-pukar_1.mp3)
-- **Karaoke** (Reference Track 5 Pancham / G): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 5 Pancham / G (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_G_Pancham.mp3)
-- **Karaoke** (Gents Pitch 4.5 Pancham / F# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 4 Pancham / F (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 1.5 Pancham / C# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_B_Pancham.mp3)
 
 ## Video
 
@@ -82,6 +75,13 @@ Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embod
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167982646.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779181474.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-srishanth-shetty)
 - **Album** (Universal Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_01_ALLAH%20ALLAH%20KARO%20PUKA.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892b)
+- **Karaoke** (Gents karaoke · F Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607080252964.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham-5fca193d74493f7ee42d2df9)
+- **Karaoke** (Gents karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711488412.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham)
+- **Karaoke** (Gents karaoke · G Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711877032.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-g-pancham)
+- **Karaoke** (Ladies karaoke · B Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712357220.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-b-pancham)
+- **Karaoke** (Ladies karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712663687.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham-60018657b31c2059eb97ed0a)
+- **Karaoke** (Ladies karaoke · C# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712769816.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607077776131.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-reference-track)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_286_ALLA_ALLA_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb08930)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_159_ALLAH_ALLAH_KAROPUKAR_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_152_ALLA_ALLA_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb08931)

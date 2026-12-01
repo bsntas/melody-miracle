@@ -43,7 +43,6 @@ Glory be to Lord Sai of Puttaparthi, the Mother Goddess, who is the source, supp
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhairavi-ambe-bhavani.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_427_BHAIRAVI_AMBE_BHAVANI.mp3)
 
 ## Video
 

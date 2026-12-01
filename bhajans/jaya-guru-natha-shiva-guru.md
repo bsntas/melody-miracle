@@ -42,7 +42,6 @@ Salutations to the venerable Preceptor Sathya Sai, who is the Sovereign Lord, th
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-guru-natha-shiva-guru.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_403_JAYA_GURUNATHA_SHIVA.mp3)
 
 ## Media Centre
 

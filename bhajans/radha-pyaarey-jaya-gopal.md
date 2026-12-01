@@ -42,10 +42,6 @@ Jaya Gopal Jaya Gopal (4)
 
 Victory to Lord Krishna, the universal Protector and the beloved of Radha. Victory to Lord Gopal of Brindavan, the one who enchants with the Divine Flute.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_398_RADHA_PYARE_JAYA_GOPAL.mp3)
-
 ## Video
 
 - [▶ 2747 - Radha Pyare Jaya Gopal | Unplugged | Ladies Day Special | Soothing Krishna Bhajan](https://www.youtube.com/watch?v=ZQGWSeOIeyo)

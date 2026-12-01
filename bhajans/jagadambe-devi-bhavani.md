@@ -44,7 +44,6 @@ Bhavani or Durga is the Goddess and Mother of the entire Universe. Chant the var
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadambe-devi-bhavani.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_462_JAGADAMBE_DEVI_BHAVANI.mp3)
 
 ## Video
 

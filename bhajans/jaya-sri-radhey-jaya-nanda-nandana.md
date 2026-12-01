@@ -44,10 +44,6 @@ Vittala Vittala Vittala Pandhari Natha Vittala
 
 Victory to Lord Krishna, the Lord of Radha and the son of Nanda of the Yadu clan. Victory to the Lord Panduranga (Vittala) of Pandharpur.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_460_JAI_SHRI_RADHE_JAI.mp3)
-
 ## Video
 
 - [▶ 2820 - Jaya Sri Radhe Jaya Nanda Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tZHnnuq4ZsE)

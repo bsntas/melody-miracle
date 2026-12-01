@@ -40,10 +40,6 @@ Sri Partheeshwari Sai Namo
 
 Salutations to the Divine Mother Sai, the Goddess of Parthi, the embodiment of pure consciousness and the protector of all those to surrender to Her.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_456_NAMO_NAMO_SHRI_DEVI_NAMO.mp3)
-
 ## Media Centre
 
 - **Prasanthi Mandir** (19 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758285373987.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namo-namo-sri-devi-namo)

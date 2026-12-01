@@ -45,13 +45,6 @@ Worship the elephant-faced Ganesha, the Lord of the demigods, the son of Lord S
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajavadana-gananatha-gajavadana-vinayaka.mp3)
-- **Karaoke** (Reference Track 4.5 Pancham / F#): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 4.5 Pancham / F# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_F_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_F_Pancham.mp3)
-- **Karaoke** (Gents Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_E_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 1 Pancham / C (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_C_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_B_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (unison)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Gajavadana%20Gananatha%20-%20Unison%20-%201P%20Cmaj.mp3)
 
 ## Video
@@ -83,6 +76,13 @@ Worship the elephant-faced Ganesha, the Lord of the demigods, the son of Lord S
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172788926.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431848371.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-sung-by-siddhartha-raju)
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781168607.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-sung-by-srishanth-shetty)
+- **Karaoke** (Gents karaoke · E Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626370070.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-e-pancham)
+- **Karaoke** (Gents karaoke · F Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626422700.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-f-pancham-616e6b7679fc84703c77888a)
+- **Karaoke** (Gents karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626474098.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-f-pancham)
+- **Karaoke** (Ladies karaoke · A# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626550784.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-a-pancham)
+- **Karaoke** (Ladies karaoke · B Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626654860.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-b-pancham)
+- **Karaoke** (Ladies karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626749712.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-c-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626298835.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-reference)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_195_GAJAVADANA_GANANATHA_NATHA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-bhajan-tutor-telugu)
 
 ---

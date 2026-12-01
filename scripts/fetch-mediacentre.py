@@ -221,10 +221,10 @@ def track(post):
 
 def karaoke_label(title):
     """The pitch a karaoke track is in, from its title: "… Jai Ma - Gents - G# - Pancham"
-    → "Gents · G# Pancham"; "… - Reference Track" → "Reference Track"."""
+    → "Gents karaoke · G# Pancham"; "… - Reference Track" → "Reference Track"."""
     m = re.search(r'-\s*(Gents|Ladies)\s*-\s*([A-G][#b]?)\s*-?\s*(Pancham|Madhyam)\s*$', title, re.I)
     if m:
-        return f'{m.group(1).title()} · {m.group(2)} {m.group(3).title()}'
+        return f'{m.group(1).title()} karaoke · {m.group(2)} {m.group(3).title()}'
     return 'Reference Track' if re.search(r'-\s*Reference(?: Track)?\s*$', title, re.I) else ''
 
 
@@ -232,6 +232,27 @@ def file_key(name):
     """A recording's file name, comparable across hosts and re-uploads."""
     name = re.sub(r'\.mp3$', '', name.rsplit('/', 1)[-1], flags=re.I)
     return re.sub(r'[^A-Z0-9]', '', name.upper()).replace('SAIPRASAD', '')
+
+
+# Kinds Sai Rhythms also links, as radiosai's copy of the Media Centre's file
+SHARED = {'karaoke', 'tutorial'}
+SHARED_LINE = re.compile(r'^- \*\*(Karaoke|Tutorial)\*\*(?: \(.*\))?: \[▶ Listen\]\((\S+)\)$')
+
+
+def drop_shared(content, keys):
+    """Remove the ## Audio lines whose file is one of `keys` (a Media Centre track
+    the bhajan has). Returns the new content and how many lines went."""
+    sec = re.search(r'(## Audio\r?\n\r?\n)(.*?)(?=\r?\n## |\r?\n---|\Z)', content, re.S)
+    if not sec or not keys:
+        return content, 0
+    lines = sec.group(2).split('\n')
+    keep = [ln for ln in lines
+            if not ((m := SHARED_LINE.match(ln.strip())) and file_key(m.group(2)) in keys)]
+    if len(keep) == len(lines):
+        return content, 0
+    if not any(ln.strip() for ln in keep):  # nothing left: drop the heading too
+        return content[:sec.start(1)] + content[sec.end(2):].lstrip('\r\n'), len(lines) - len(keep)
+    return content[:sec.start(2)] + '\n'.join(keep) + content[sec.end(2):], len(lines) - len(keep)
 
 
 def dedupe_key(t, post):
@@ -357,10 +378,7 @@ def write(dry=False):
     rank = {'golden': 0, 'mandir': 1, 'album': 2, 'instrumental': 3, 'karaoke': 4, 'tutorial': 5}
     result = {}
     for b_id, items in per_bhajan.items():
-        # Sai Rhythms already links radiosai's copies of the same karaoke tracks
-        seen = {('karaoke', file_key(t['url'])) for t in by_id[b_id].get('audio_tracks') or []
-                if t.get('type') == 'karaoke' and 'sssmediacentre' not in t['url']}
-        tracks = []
+        seen, tracks = set(), []
         # posts with the long-lived Audio_96 copy first, so they win the dedupe
         for t, p in sorted(items, key=lambda x: 'Audio_96' not in x[0]['url']):
             k = dedupe_key(t, p)
@@ -368,22 +386,26 @@ def write(dry=False):
                 seen.add(k); tracks.append(t)
         tracks.sort(key=lambda t: (rank[t['type']], t['type'] != 'mandir' or not t['sort'],
                                    ''.join(chr(255 - ord(c)) for c in t['sort']), t['label']))
-        result[b_id] = (tracks, fill_values([p for _, p in items]))
+        # karaoke tracks and lessons that Sai Rhythms also links (radiosai's copy of
+        # the same file): Sai Rhythms took them from here, so they stay here only
+        dups = {file_key(p['meta']['file_name']) for t, p in items
+                if t['type'] in SHARED and p.get('meta', {}).get('file_name')}
+        result[b_id] = (tracks, fill_values([p for _, p in items]), dups)
 
-    kinds = Counter(t['type'] for tr, _ in result.values() for t in tr)
+    kinds = Counter(t['type'] for tr, _, _ in result.values() for t in tr)
     print(f'{len(posts)} posts fetched → {sum(kinds.values())} recordings for {len(result)} bhajans '
           f'({", ".join(f"{n} {k}" for k, n in kinds.most_common())})')
     for g, n in skipped.most_common(12):
         print(f'  skipped {n:5} {g}')
 
-    filled, changed = Counter(), []
+    filled, changed, dropped = Counter(), [], 0
     for b in catalog:
         path = os.path.join(BHAJANS, b['id'] + '.md')
         if not os.path.exists(path):
             continue
         with open(path, encoding='utf-8') as f:
             content = f.read()
-        tracks, values = result.get(b['id'], ([], {}))
+        tracks, values, dups = result.get(b['id'], ([], {}, set()))
         old = re.search(r'\n## Media Centre\r?\n\r?\n.*?(?=\n## |\n---|\Z)', content, re.S)
         noted = re.search(r'^- Filled in from here: (.+)$', old.group(0), re.M) if old else None
         done = [x.strip() for x in noted.group(1).split(',')] if noted else []
@@ -399,11 +421,14 @@ def write(dry=False):
         if lines and done:
             lines.append(f'- Filled in from here: {", ".join(dict.fromkeys(done))}')
         new = replace_section(new, HEADING, lines)
+        new, n = drop_shared(new, dups)
+        dropped += n
         if new != content:
             changed.append(b['id'])
             if not dry:
                 with open(path, 'w', encoding='utf-8') as f:
                     f.write(new)
+    print(f'Dropped {dropped} Sai Rhythms tracks that duplicate a Media Centre one')
     print(f'Filled in: {", ".join(f"{k} {n}" for k, n in filled.most_common()) or "nothing"}')
     print(f'{len(changed)} markdown files {"would change" if dry else "updated"}')
     if dry:

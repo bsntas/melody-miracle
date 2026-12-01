@@ -2079,11 +2079,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ajanu-bahum-aravinda-netram_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_489_AJANU_BAHUM_ARARAVINDA_NETRAM.mp3"
-      },
-      {
         "type": "mandir",
         "label": "15 Sep 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757938112425.mp3",
@@ -2188,11 +2183,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/akhanda-jyothi-jalao-sai.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_288_AKHANDA_JYOTI_JALAO.mp3"
       },
       {
         "type": "mandir",
@@ -2786,41 +2776,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-allah-karo-pukar_1.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 5 Pancham / G",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 5 Pancham / G (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_G_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 4.5 Pancham / F# (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 4 Pancham / F (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 1.5 Pancham / C# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 1 Pancham / C (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 7 Pancham / B (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_B_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "8 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754625200957.mp3",
@@ -2945,6 +2900,48 @@
         "label": "Universal Bhajans",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_01_ALLAH%20ALLAH%20KARO%20PUKA.mp3",
         "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892b"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607080252964.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham-5fca193d74493f7ee42d2df9"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711488412.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · G Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711877032.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-g-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · B Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712357220.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-b-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · C Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712663687.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham-60018657b31c2059eb97ed0a"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · C# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712769816.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607077776131.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-reference-track"
       },
       {
         "type": "tutorial",
@@ -3465,41 +3462,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-ho-akbar.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 6.5 Pancham / B Flat",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_Ho_Akbar_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 6.5 Pancham / B Flat (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_akbar_Gents_Karaoke_A_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 6 Pancham / A (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Gents_Karaoke_A_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 5.5 Pancham / G# (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Gents_Karaoke_G_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4.5 Pancham / F# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_F_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4 Pancham / F (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_F_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 3 Pancham / E (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_E_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "1 Apr 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743511176207.mp3",
@@ -3618,6 +3580,48 @@
         "label": "Universal Bhajans",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_06_ALLAH%20HO%20AKBAR.mp3",
         "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-5f6d81e29e4c999cabb08942"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · A Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779618485.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-a-pancham-60028be2b31c205fb597ed0d"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · A# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779765709.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-a-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · E Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730228588.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-e-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730356045.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-f-pancham-60110db4da02038496f98e77"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730485012.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · G# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779864141.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-g-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610778146540.mp3",
+        "source": "https://www.sssmediacentre.org/listen/allah-ho-akbar-reference-track"
       },
       {
         "type": "tutorial",
@@ -6415,11 +6419,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anandamey-sai-naamamey.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_426_ANANDAME_SAI_NAMAME.mp3"
-      },
-      {
         "type": "golden",
         "label": "I am I",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_ANANDAME%20SAINAMAME.mp3",
@@ -7567,11 +7566,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/antaranga-sai-anatha-natha-sai.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_189_ANTARANGA_SAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "28 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756352559811.mp3",
@@ -7888,11 +7882,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anupama-sundara-nanda-kishora.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_271_ANUPAM_SUNDAR.mp3"
       },
       {
         "type": "mandir",
@@ -8502,11 +8491,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/aruna-ramana-sri-guru-deva.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_272_ARUNA_RAMANA.mp3"
       },
       {
         "type": "mandir",
@@ -9153,11 +9137,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-jyothi-namo.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_472_ATMA_JYOTI_NAMO.mp3"
-      },
-      {
         "type": "mandir",
         "label": "1 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754021664438.mp3",
@@ -9513,11 +9492,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-ram-ananda-dham_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_445_ATMARAM_ANAND_DHAM.mp3"
       },
       {
         "type": "mandir",
@@ -12529,11 +12503,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhairavi-ambe-bhavani.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_427_BHAIRAVI_AMBE_BHAVANI.mp3"
       },
       {
         "type": "mandir",
@@ -16173,41 +16142,6 @@
         "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_035_Bhasma_Bhooshitanga_Sai_Chandrashekara.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 2 Pancham / D",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 2 Pancham / D (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_D_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 1.5 Pancham / C# (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_C_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 1 Pancham / C (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_C_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 5.5 Pancham / G# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_G_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 5 Pancham / G (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_G_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4.5 Pancham / F# (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_F_Sharp_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "5 Oct 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759637256523.mp3",
@@ -16386,6 +16320,48 @@
         "label": "Veena",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_12_SHIVA_BHASMA_BHUSHITANGA.mp3",
         "source": "https://www.sssmediacentre.org/listen/bhasma-bhushitanga"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · C Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611837790476.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-c-pancham-6012b15e2e259e3819edd1d2"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · C# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611838017093.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-c-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · D Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611838930828.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-d-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611839057452.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · G Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611839930680.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-g-pancham-6012b9ba2e259e33f9edd1d6"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · G# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840176531.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-g-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611837359109.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-reference-track"
       },
       {
         "type": "tutorial",
@@ -17735,11 +17711,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhuvana-bandhava-sai-bhagawan_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_226_BHUVANA_BANDHAVA_SAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "12 Oct 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760241463735.mp3",
@@ -18173,41 +18144,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-bolo-sab-mil-bolo_1.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 1 Pancham / C",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 1 Pancham / C (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_C_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 7 Pancham / B (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_B_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 6.5 Pancham / B Flat (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Gents_Karoake_A_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 5.5 Pancham / G# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_G_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 5 Pancham / G (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_G_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4.5 Pancham / F# (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Bolo_Bolo_Sab_Mil_Bolo_Ladies_Karoake_F_Sharp_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "10 Nov 2024 · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731468081444.mp3",
@@ -18296,6 +18232,48 @@
         "label": "Sai Smaranam",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SMARANAM_VOL01_04_SHIVA_BOLO_BOLO_SAB_MIL_BOLO.mp3",
         "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-5f6d81e29e4c999cabb08a9e"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · A# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840508147.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-a-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · B Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611841554622.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-b-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · C Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842418280.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-c-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842550440.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · G Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842630053.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham-6012c4462e259ee6d8edd1e3"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · G# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842903709.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840371923.mp3",
+        "source": "https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-reference-track"
       }
     ],
     "lyrics_script": "Devanagari",
@@ -18510,11 +18488,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bolo-jai-sai-ram.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_317_BOLO_JAI_SAI_RAM.mp3"
       },
       {
         "type": "mandir",
@@ -20677,11 +20650,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_399_CHANDRASHEKHARA_SAISHAWARA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "26 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756209889783.mp3",
@@ -21271,11 +21239,6 @@
         "type": "instrumental",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/chitha-chora-yashoda-ke-bal_3.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_504_CHITTA_CHORA_YASHODA_KE_BAL.mp3"
       },
       {
         "type": "golden",
@@ -23076,11 +23039,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dasharatha-ram-janaki-ram.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_420_DASHARATHA_RAM_JANAKI_RAM.mp3"
-      },
-      {
         "type": "mandir",
         "label": "14 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749872688189.mp3",
@@ -23183,11 +23141,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_461_DUTTA_GURU_DUTTA_GURU_DATTATREYA.mp3"
-      },
       {
         "type": "mandir",
         "label": "9 Nov 2024 · Students",
@@ -23297,11 +23250,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dattatreya-sadguru-deva.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_261_DATTATREYA_SADGURU_DEVA.mp3"
       },
       {
         "type": "mandir",
@@ -25238,11 +25186,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-bandhu-vittala-jai.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_229_DEENA_BANDHU_VITTHALA.mp3"
-      },
-      {
         "type": "karaoke",
         "label": "Reference Track 4 Pancham / F",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Deena%20Bandhu%20Vithala%20Jai.mp3"
@@ -25517,11 +25460,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-dayala-sri-sai-rama.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_406_DEENA_DAYALA_SHRI.mp3"
       },
       {
         "type": "mandir",
@@ -27865,41 +27803,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dhim-dhim-dhimi-dhimi-natana.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 1 Pancham / C",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 1 Pancham / C (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_C_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 7 Pancham / B (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_B_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 6.5 Pancham / B Flat (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Gents_Karaoke_A_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4.5 Pancham / F# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_F_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 4 Pancham / F (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_F_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 3 Pancham / E (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Dhim_Dhim_Dhimi_Dhimi_Natana_Shiva_Ladies_Karaoke_E_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "21 Oct 2025 · evening · Devotees",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1761050746496.mp3",
@@ -28018,6 +27921,48 @@
         "label": "Students",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SHIVA_OM%20DHIM%20DHIM.mp3",
         "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-5f6d81e29e4c999cabb098c3"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · A# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634031880186.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-a-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · B# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032999782.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-b-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · C Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634035440000.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-c-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · E Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634621845214.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-e-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · F Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622482306.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham-616e5c1279fc847ed0778878"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622569932.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032572050.mp3",
+        "source": "https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-reference-track"
       }
     ],
     "lyrics_script": "Devanagari",
@@ -29087,41 +29032,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/durge-durge-durge-jai-jai.mp3"
       },
       {
-        "type": "karaoke",
-        "label": "Reference Track 6 Pancham / A",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 6 Pancham / A (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_A_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 5.5 Pancham / G# (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_G_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 5 Pancham / G (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_G_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 3 Pancham / E (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_E_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 2.5 Pancham / E Flat (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 2 Pancham / D (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Pancham.mp3"
-      },
-      {
         "type": "mandir",
         "label": "8 Sep 2025 · evening",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757334888495.mp3",
@@ -29318,6 +29228,48 @@
         "label": "",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_08_DURGE_DURGE_DURGE_JAI_JAI_MAA.mp3",
         "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · A Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625901801.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-a-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · G Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625955145.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham-616e69a379fc845c05778883"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · G# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626007605.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · D Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626059508.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham-616e6a0b79fc845350778885"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · D# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626100821.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · E Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626172982.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-e-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634624208051.mp3",
+        "source": "https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-reference-track"
       },
       {
         "type": "tutorial",
@@ -30398,11 +30350,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/eshwaramba-priya-tanaya-0.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_347_EISHWARAMBA_PRIYA_TANAYA_EISHA_MAHESHA.mp3"
       },
       {
         "type": "mandir",
@@ -32573,41 +32520,6 @@
       },
       {
         "type": "karaoke",
-        "label": "Reference Track 4.5 Pancham / F#",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Reference_Track.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 4.5 Pancham / F# (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_F_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 4 Pancham / F (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_F_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Gents Pitch 3 Pancham / E (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Gents_Karaoke_E_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 1 Pancham / C (reference)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_C_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 7 Pancham / B (half note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_B_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
-        "label": "Ladies Pitch 6.5 Pancham / B Flat (one note lower)",
-        "url": "https://media.radiosai.org/www/mp3download/Gajavadana_Gananatha_Gajavadana_Vinayaka_Ladies_Karaoke_A_Sharp_Pancham.mp3"
-      },
-      {
-        "type": "karaoke",
         "label": "Ladies Pitch 1 Pancham / C (unison)",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Gajavadana%20Gananatha%20-%20Unison%20-%201P%20Cmaj.mp3"
       },
@@ -32748,6 +32660,48 @@
         "label": "Sreeshant · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781168607.mp3",
         "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-sung-by-srishanth-shetty"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · E Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626370070.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-e-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626422700.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-f-pancham-616e6b7679fc84703c77888a"
+      },
+      {
+        "type": "karaoke",
+        "label": "Gents karaoke · F# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626474098.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-gents-f-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · A# Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626550784.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-a-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · B Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626654860.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-b-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Ladies karaoke · C Pancham",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626749712.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-ladies-c-pancham"
+      },
+      {
+        "type": "karaoke",
+        "label": "Reference Track",
+        "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626298835.mp3",
+        "source": "https://www.sssmediacentre.org/listen/gajavadana-gananatha-gajavadana-vinayaka-reference"
       },
       {
         "type": "tutorial",
@@ -33351,11 +33305,6 @@
         "type": "instrumental",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ganapathi-om-jaya-ganapathi-om_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_043_Ganapathi_Om_Jaya_Ganapathi_Om.mp3"
       },
       {
         "type": "mandir",
@@ -35598,11 +35547,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/giridhara-bala-gopala-harey.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_444_GIRIDHAR_BALA_GOPALA.mp3"
       },
       {
         "type": "mandir",
@@ -38538,11 +38482,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gopala-gopala-radhey-nandalala.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_457_GOPAL_GOPALA_RADHE.mp3"
-      },
-      {
         "type": "mandir",
         "label": "4 Oct 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759489026777.mp3",
@@ -39420,11 +39359,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-gopal-jaya-narayana.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_475_GOVINDA_GOPAL_JAYA_NARAYAN_GOPAL.mp3"
-      },
-      {
         "type": "mandir",
         "label": "17 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750133100493.mp3",
@@ -40092,11 +40026,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-govinda.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_436_GOVINDA_GOVINDA.mp3"
       },
       {
         "type": "mandir",
@@ -42287,11 +42216,6 @@
         "type": "golden",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govindethi-sada-snanam.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_449_GOVINDETI_SADA.mp3"
       },
       {
         "type": "golden",
@@ -45488,11 +45412,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-hara-gangey-hara-hara.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_201_HARA_HARA_GANGEY.mp3"
-      },
-      {
         "type": "mandir",
         "label": "2 Oct 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759384726050.mp3",
@@ -46137,11 +46056,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hara-hara-shambho.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_373_HARA_HARA_SHAMBHO.mp3"
       },
       {
         "type": "mandir",
@@ -47205,11 +47119,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-madhusudhana.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_441_HARE_KRISHNA_MADHUSUDANA.mp3"
       },
       {
         "type": "tutorial",
@@ -49471,11 +49380,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-naam-gaate-chalo-sai.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_331_HARI_NAM_GATE_CHALO.mp3"
-      },
-      {
         "type": "mandir",
         "label": "23 Jul 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753243450960.mp3",
@@ -50057,11 +49961,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-ananda-narayana.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_368_HARI_OM_ANAND_NARAYANA.mp3"
       },
       {
         "type": "mandir",
@@ -50908,11 +50807,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_483_HARI_SHRI_GANAPATHI_OM.mp3"
-      },
       {
         "type": "mandir",
         "label": "16 Oct 2025 · evening · Students",
@@ -52612,11 +52506,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-govinda-hey-ananda-nanda_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_081_Hey_Govinda_Hey_Ananda_Nanda_Gopala.mp3"
-      },
-      {
         "type": "mandir",
         "label": "16 Oct 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760617566221.mp3",
@@ -52988,11 +52877,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-kamala-vadana-sai-ranga.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_458_HEY_KAMAL_VADAN_SAI_RANGA.mp3"
       },
       {
         "type": "mandir",
@@ -53626,11 +53510,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-nandalala-gopala.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_390_HEY_NANDLALA_GOPALA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "10 Apr 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744257458206.mp3",
@@ -53861,11 +53740,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-nirakari-allah-hey-avatari.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_258_HEY_NIRAKARI_ALLAH.mp3"
       },
       {
         "type": "mandir",
@@ -54975,11 +54849,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-sai-ranga-hey-panduranga.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_497_HEY_SAI_RANGA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "27 Nov 2013 · Students",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_27_02_KRISHNA_HE_SAI_RANGA_HE_PANDURANGA.mp3",
@@ -55815,11 +55684,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-vishwa-janani-sri-sai-janani_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_292_HE_VISHWA_JANANI.mp3"
       },
       {
         "type": "mandir",
@@ -60048,11 +59912,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadambe-devi-bhavani.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_462_JAGADAMBE_DEVI_BHAVANI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "24 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750736558843.mp3",
@@ -60228,11 +60087,6 @@
         "type": "instrumental",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadashraya-sri-raghu-rama_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_242_JAGADASHRAYA_SHRI_RAGHURAMA.mp3"
       },
       {
         "type": "mandir",
@@ -60886,11 +60740,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagadeeshwari-jaya-mata-bhavani.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_264_JAGADEESHWARI_JAI_MATA.mp3"
       },
       {
         "type": "mandir",
@@ -61708,11 +61557,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagat-palana-jaganmohana.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_496_JAGAT_PALANA_JAGANMOHANA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "1 May 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746071069728.mp3",
@@ -61971,11 +61815,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jago-jago-jago-shankara.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_435_JAGO_JAGO_SHANKARA.mp3"
       },
       {
         "type": "mandir",
@@ -64330,11 +64169,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_448_JAI_JAI_JAI_NARAYANA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "19 Jul 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752897635147.mp3",
@@ -65526,11 +65360,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_450_JANAKI_JEEVAN_RAM.mp3"
-      },
-      {
         "type": "mandir",
         "label": "Aswath Narayan",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043637074.mp3",
@@ -66471,11 +66300,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-devi-bhavani-ma.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_336_JAYA_DEVI_BHAVANI_MA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "19 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750305040281.mp3",
@@ -67339,11 +67163,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-guru-natha-shiva-guru.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_403_JAYA_GURUNATHA_SHIVA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "17 Jul 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752724789803.mp3",
@@ -68003,11 +67822,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-ho-jaya-ho-gopalana.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_411_JAYA_HO_JAYA_HO_GOPALANA.mp3"
       },
       {
         "type": "mandir",
@@ -69800,11 +69614,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-gajanana-gananatha.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_104_Jaya_Jaya_Gajanana_Gananatha.mp3"
       },
       {
         "type": "mandir",
@@ -71808,11 +71617,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-sadguru-sai-sadashiva_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_405_JAI_JAI_SADGURU_SAI_SADASHIV.mp3"
-      },
-      {
         "type": "mandir",
         "label": "18 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755488461863.mp3",
@@ -73502,11 +73306,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_394_JAYA_MURALI_MADHAVA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "23 Sep 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758629750077.mp3",
@@ -73797,11 +73596,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_330_JAYA_NARAYAN_SADGURU_DEVA.mp3"
-      },
       {
         "type": "mandir",
         "label": "15 May 2025 · morning · Students",
@@ -74396,11 +74190,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-raghu-nandana-jaya-jaya.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_491_JAYA_RAGHUNANDANA_JAYA_JAYA_RAMA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "9 Sep 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757389693883.mp3",
@@ -74669,11 +74458,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-rama-janaki-rama.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_473_JAYA_RAM_JANAKI_RAMA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "17 Oct 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760704202244.mp3",
@@ -74838,11 +74622,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-rama-raghu-rama.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_433_JAYA_RAMA_RAGHURAMA.mp3"
       },
       {
         "type": "mandir",
@@ -75328,11 +75107,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-sai-rama-jaya-raghu.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_185_JAI_SAIRAMA_JAI_RAGHURAMA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "13 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755086861976.mp3",
@@ -75423,11 +75197,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-sai-shankara-jaya-abhayankara.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_141_Jaya_Sai_Shankara_Jaya_Abhayankara.mp3"
       },
       {
         "type": "mandir",
@@ -75931,11 +75700,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_460_JAI_SHRI_RADHE_JAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "29 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756440308296.mp3",
@@ -76016,11 +75780,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-vallabha-gananayaka.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_429_JAYA_VALLABHA_GANANAYAKA.mp3"
       },
       {
         "type": "mandir",
@@ -76241,11 +76000,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jayatu-jayatu-rama.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_381_JAYATU_JAYATU_RAMA.mp3"
       },
       {
         "type": "mandir",
@@ -77992,11 +77746,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalavathi-kali-kapalini.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_471_KALAVATI_KALI_KAPALINI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "21 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755748291422.mp3",
@@ -78817,11 +78566,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kamala-nayana-prabhu-kamala-pathey_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_463_KAMAL_NAYAN_PRABHU.mp3"
       },
       {
         "type": "mandir",
@@ -80781,11 +80525,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kashaya-vesha-dharana.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_387_KASHAYA_VESHA_DHARANA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "18 Jun 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750248599540.mp3",
@@ -81058,11 +80797,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kausalya-nandana-vaidehi-mohana.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_207_KAUSALYA_NANDANA.mp3"
       },
       {
         "type": "mandir",
@@ -83133,11 +82867,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_388_KRISHNA_KRISHNA_RADHA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "13 Oct 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760328001207.mp3",
@@ -85100,11 +84829,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_464_LAMBODARA_HE_VINAYAKA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "19 Apr 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745033986226.mp3",
@@ -86046,11 +85770,6 @@
         "type": "instrumental",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/lingodhbhavakara-lingeshwara_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_440_LINGODBHAVAKARA_LINGESHWARA.mp3"
       },
       {
         "type": "mandir",
@@ -88099,11 +87818,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-harey-madhusudhana-harey.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_465_MADHAVA_HARE_MADHUSUDANA_HARE.mp3"
-      },
-      {
         "type": "mandir",
         "label": "25 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756094059388.mp3",
@@ -89972,11 +89686,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_419_MADURAIPURI_NILAYE_MEENAKSHI.mp3"
-      },
       {
         "type": "mandir",
         "label": "2 Sep 2025 · morning · Students",
@@ -92468,11 +92177,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mangala-charana-gajanana.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_279_MANGAL_CHARANA_GAJANANA.mp3"
-      },
-      {
         "type": "karaoke",
         "label": "Reference Track 5 Pancham / G",
         "url": "https://media.radiosai.org/www/mp3download/Mangala_Charana_Gajanana_Reference_Track.mp3"
@@ -93228,11 +92932,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mangala-shubhakari-mata-maheshwari.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_178_MANGALA_SHUBAKARI_MATA_MAHESHWARI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "28 Sep 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759064648896.mp3",
@@ -93781,11 +93480,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_415_MATA_BHAVANI_JAGADAMBE.mp3"
-      },
       {
         "type": "mandir",
         "label": "4 Jun 2025 · evening · Students",
@@ -95888,11 +95582,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mohana-raghurama-ati-sundara-sri.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_437_MOHAN_RAGHURAMA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "20 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755691882907.mp3",
@@ -96704,11 +96393,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mukunda-murari-murari-gopal.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_421_MUKUNDA_MURARI_MURARI_GOPAL.mp3"
-      },
-      {
         "type": "mandir",
         "label": "1 Jul 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751341963726.mp3",
@@ -97053,11 +96737,6 @@
       },
       {
         "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_434_MURALI_MANOHAR_NATAVARALAL.mp3"
-      },
-      {
-        "type": "tutorial",
         "label": "Bhajan Tutor",
         "url": "https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_434_MURALI_MANOHAR_NATAVARALAL.mp3",
         "source": "https://www.sssmediacentre.org/listen/murali-manohara-natawaralal"
@@ -97329,11 +97008,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_382_MURALIDHARA_BADA_CHITACHOR.mp3"
-      },
       {
         "type": "mandir",
         "label": "8 Aug 2025 · morning · Students",
@@ -98150,11 +97824,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/naada-brahma-sayeeshwara.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_166_NADA_BRAMHA_SAISHWARA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "3 Sep 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756871258031.mp3",
@@ -98567,11 +98236,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_431_NACHE_TRIBHANG_KRISHNA.mp3"
-      },
       {
         "type": "mandir",
         "label": "14 Jun 2025 · morning · Students",
@@ -100269,11 +99933,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_456_NAMO_NAMO_SHRI_DEVI_NAMO.mp3"
-      },
-      {
         "type": "mandir",
         "label": "19 Sep 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758285373987.mp3",
@@ -100346,11 +100005,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/namo-sharada-namo-sharada-namo.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_303_NAMO_SHARDA.mp3"
       },
       {
         "type": "mandir",
@@ -100575,11 +100229,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_453_NANDAGOPAL_NANDAGOPAL.mp3"
-      },
       {
         "type": "mandir",
         "label": "6 Sep 2025 · morning",
@@ -100935,11 +100584,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_408_NAND_KISHORA_JAI_GOPAL.mp3"
-      },
       {
         "type": "mandir",
         "label": "10 Oct 2025 · morning · Students",
@@ -102622,11 +102266,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandi-vahana-nataraja-harey.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_162_Nandi_Vahana_Nataraja_Harey.mp3"
       },
       {
         "type": "mandir",
@@ -105661,11 +105300,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_386_NEELAKANTHA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "22 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750564936817.mp3",
@@ -105784,11 +105418,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_432_NEELAKANTHA_MAHADEV.mp3"
-      },
       {
         "type": "mandir",
         "label": "Sreeshant · Students",
@@ -114816,11 +114445,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pavana-sutha-hanuman-ki-jai.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_245_PAVANA_SUTA_HANUMAN_KI_JAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "29 Jul 2025 · evening",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753792837725.mp3",
@@ -117067,11 +116691,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathama-vandana-gananatha.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_370_PRATHAM_VANDANA_GANANATHA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "24 Mar 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742787349845.mp3",
@@ -117920,11 +117539,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prema-sai-parthi-sai.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_389_PREM_SAI_PARTI_SAI.mp3"
       },
       {
         "type": "mandir",
@@ -119361,11 +118975,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_385_RADHA_LOLA_RAMYA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "14 Oct 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760443990348.mp3",
@@ -119614,11 +119223,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_398_RADHA_PYARE_JAYA_GOPAL.mp3"
-      },
-      {
         "type": "mandir",
         "label": "25 Sep 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758773003909.mp3",
@@ -119727,11 +119331,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radha-radha-gokula-bala​.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_455_RADHA_RADHA_GOKUL.mp3"
-      },
-      {
         "type": "mandir",
         "label": "26 Mar 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742993898967.mp3",
@@ -119794,11 +119393,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radha-radha-radha-krishna-radha.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_396_RADHA_RADHA_RADHAKRISHNA_RADHA.mp3"
       },
       {
         "type": "karaoke",
@@ -120198,11 +119792,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-govinda-jai-jai-radhey.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_423_RADHE_GOVINDA_JAI.mp3"
       },
       {
         "type": "mandir",
@@ -120724,11 +120313,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-mukunda-murari-govinda.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_467_RADHE_MUKUND_MURARI_GOVIND.mp3"
-      },
-      {
         "type": "mandir",
         "label": "12 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755000906099.mp3",
@@ -120885,11 +120469,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_417_RADHE_RADHE_GOVIND_GOPAL_RADHE.mp3"
-      },
       {
         "type": "mandir",
         "label": "16 Oct 2025 · morning · Students",
@@ -123790,11 +123369,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raksha-karo-bhagawan-sathya-sai.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_400_RAKSHA_KARO_BHAGVAN.mp3"
       },
       {
         "type": "mandir",
@@ -127642,11 +127216,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sita-0.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_402_RAM_RAM_RAM_SITA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "Ameya Deshpandey",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413701681.mp3",
@@ -128695,11 +128264,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ramachandra-raghuveera-ramachandra-ranadheera.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_278_RAMCHANDRA_RAGHUVEERA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "2 Oct 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759384857278.mp3",
@@ -129236,11 +128800,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ravikula-mandana-rajeeva-lochana-raghava.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_477_RAVIKULA_MANDANA_RAJIVA_LOCHANA.mp3"
       },
       {
         "type": "mandir",
@@ -130231,11 +129790,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_451_SADA_SHIV_RANJANI_SAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "7 Sep 2025 · morning · Devotees",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757218318161.mp3",
@@ -130360,11 +129914,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sadguru-brahma-sanathana-hey.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_056_Sadguru_Bramha_Sanathana_Hey.mp3"
       },
       {
         "type": "mandir",
@@ -131807,11 +131356,6 @@
         "type": "instrumental",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-tera-naam-sathya_1.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_442_SAI_BABA_TERA_NAM.mp3"
       },
       {
         "type": "mandir",
@@ -134602,11 +134146,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-narayana-narayana-mangala.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_479_SAI_NARAYANA_NARAYANA_MANGALA_NAM.mp3"
-      },
-      {
         "type": "mandir",
         "label": "2 Sep 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756785529478.mp3",
@@ -136176,11 +135715,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-ram-0.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_238_SAI_RAM_SAI_RAM_GAYEN_GEET.mp3"
-      },
-      {
         "type": "mandir",
         "label": "13 Jun 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749816278054.mp3",
@@ -136321,11 +135855,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-ram-sai.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/SHORT_BHAJAN_TUTOR_139_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3"
       },
       {
         "type": "mandir",
@@ -138613,11 +138142,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/samba-vinodini-shiva-sai-shankari_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_269_SAMBA_VINODINI_SHIV_SAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "25 Sep 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758772647925.mp3",
@@ -140319,11 +139843,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-dharma-shanthi-prema-swaroopa.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_127_Sathya_Dharma_Shanthi_Prema_Swarupa.mp3"
-      },
-      {
         "type": "karaoke",
         "label": "Reference Track 2.5 Pancham / E Flat",
         "url": "https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Reference_Track.mp3"
@@ -141109,11 +140628,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-sai-padambujam-bhajorey-manasa.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_168_SATHYA_SAI_PADAMBUJAM.mp3"
       },
       {
         "type": "mandir",
@@ -144803,11 +144317,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-sadashiva-sabha-pathey-manohara.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_217_SHANKARA_SADASHIVA_SABHAPATE.mp3"
-      },
-      {
         "type": "mandir",
         "label": "18 Oct 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760760010527.mp3",
@@ -145520,11 +145029,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankara-shankara-shankara-shankara-shambho.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_515_SHANKARA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "27 Sep 2025 · evening · Sri Sathya Sai Baba",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758978110766.mp3",
@@ -145945,11 +145449,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankaram-bhajey-shankaram-bhajey.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_474_SHANKARAM_BHAJE.mp3"
-      },
-      {
         "type": "mandir",
         "label": "20 Sep 2025 · morning",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758340968539.mp3",
@@ -146062,11 +145561,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankari-bhaktha-vashankari-ma.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_482_SHANKARI_BHAKTAVA_SHANKARI_MA.mp3"
       },
       {
         "type": "mandir",
@@ -146360,11 +145854,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sharadey-jaya-sharadey-vaagvilasini-sharadey.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_492_SHARADE_JAYA_SHARADE.mp3"
       },
       {
         "type": "mandir",
@@ -147483,11 +146972,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shirdi-nivasa-sai-shankara.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_064_Shirdi_Nivasa_Sai_Shankara.mp3"
       },
       {
         "type": "mandir",
@@ -149775,11 +149259,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shambho-mahesha-girisha.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/SHORT_BHAJAN_TUTOR_010_SHIVA_SHIVA_SHAMBHO.mp3"
       },
       {
         "type": "mandir",
@@ -152443,11 +151922,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/simha-vahini-sai-narayani.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_314_SIMHAVAHINI_SAI.mp3"
-      },
-      {
         "type": "mandir",
         "label": "23 Jun 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750650594093.mp3",
@@ -153017,11 +152491,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_395_SITARAM_NAM_BHAJO.mp3"
-      },
-      {
         "type": "mandir",
         "label": "12 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755001808215.mp3",
@@ -153557,11 +153026,6 @@
     ],
     "type": "bhajan",
     "audio_tracks": [
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_469_SOHAM_SOHAM_DHYAN_KARO.mp3"
-      },
       {
         "type": "karaoke",
         "label": "Reference Track 1.5 Pancham / C#",
@@ -155388,11 +154852,6 @@
     "type": "bhajan",
     "audio_tracks": [
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_490_SHRI_RAGHUNANDANA_RAMA_HARE.mp3"
-      },
-      {
         "type": "mandir",
         "label": "23 May 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748005146599.mp3",
@@ -155677,11 +155136,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-ram-jaya-ram-jaya-jaya-ram.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_375_SHRI_RAM_JAI_RAM_JAI.mp3"
       },
       {
         "type": "mandir",
@@ -163302,11 +162756,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tripura-sundari-ma-amba-daya.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_249_TRIPURA_SUNDARI_MA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "16 May 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747398696728.mp3",
@@ -163457,11 +162906,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/tripurari-shiva-shankara.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_407_TRIPURARI_SHIV_SHANKARA.mp3"
       },
       {
         "type": "mandir",
@@ -165775,11 +165219,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vanamali-radha-ramana-giridhari-govinda.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_309_VANAMALI_RADHA_RAMANA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "11 Aug 2025 · morning · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754884967312.mp3",
@@ -165894,11 +165333,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vanamali-vasudeva-jaganmohana-radha-ramana.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_277_VANAMALI_VASUDEVA_JAGANMOHAN.mp3"
       },
       {
         "type": "mandir",
@@ -168885,11 +168319,6 @@
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vittala-narayana_1.mp3"
       },
       {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_289_VITTHALA_NARAYANA.mp3"
-      },
-      {
         "type": "mandir",
         "label": "18 Aug 2025 · evening · Students",
         "url": "https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755519232246.mp3",
@@ -169315,11 +168744,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vittobha-vittala-panduranga.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_454_VITHOBA_VITHALA_PANDURANGA.mp3"
       },
       {
         "type": "mandir",
@@ -171700,11 +171124,6 @@
         "type": "main",
         "label": "",
         "url": "https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/yadu-nandana-yashoda-bala.mp3"
-      },
-      {
-        "type": "tutorial",
-        "label": "",
-        "url": "https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_446_YADU_NANDANA_YASHODA_BALA.mp3"
       },
       {
         "type": "mandir",

@@ -43,7 +43,6 @@ Chant the name of Lord Krishna, Govinda (foster of cow herd) who gives liberatio
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-govinda.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_436_GOVINDA_GOVINDA.mp3)
 
 ## Media Centre
 

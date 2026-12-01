@@ -42,10 +42,6 @@ Partheeshwara Parameshwara Jagadheesha Pathey
 
 Hail Lord Shankara, the bestower of auspiciousness, the Lord of Uma and whose abode is Kailasa. The blue-throated Lord Shiva is the protector of one and all, who swallowed the poison that rose during the churning of the ocean. Praise the Lord who took all suffering on Himself for the welfare of all beings. He helped Bhagirath to bring river Ganges from heaven and in the process became Gangadhara. He grants bliss by playing the Damaru (drums) and performing the cosmic dance, Tandava. We bow to Lord Shiva, the Lord of the universe, who incarnated at Shirdi and at Parthi as our Sathya Sai. Prayers to Him to bless us all at all times.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_386_NEELAKANTHA.mp3)
-
 ## Video
 
 - [▶ 1512 - Neelakantha Gangadhara Hara Uma Pate | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TA-vNlaf9m8)

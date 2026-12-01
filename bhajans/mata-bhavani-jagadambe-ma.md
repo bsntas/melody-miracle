@@ -39,10 +39,6 @@ Katyayani Karuna Sadani [ O Ma ... ]
 
 Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower of Power, the embodiment of bliss and the very abode of compassion.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_415_MATA_BHAVANI_JAGADAMBE.mp3)
-
 ## Video
 
 - [▶ 1128 - Mata Bhavani Jagadambe Maa | Sri Sathya Sai Bhajans | #mustlisten](https://www.youtube.com/watch?v=CfhPK8KX_5g)

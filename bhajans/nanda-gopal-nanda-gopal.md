@@ -42,10 +42,6 @@ Sai Gopal (Sathya) Sai Gopal
 
 Glory to the son of Nanda, Lord Krishna, whose is dark-complexioned, the one who is the liberator and the Lord of Radha. He is none other than Lord Sathya Sai of Parthi who fosters His devotees.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_453_NANDAGOPAL_NANDAGOPAL.mp3)
-
 ## Video
 
 - [▶ 192 - Nandagopal Nandagopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=vT_sf0YKnws)

@@ -40,10 +40,6 @@ Raasa Vilola Radhey Gopal
 
 Victory be to the beloved son of Nanda, the dark-hued Lord Krishna, the one who stole butter (analogy for a devotee's heart) and the one who lifted the Govardhana hill. He is the Lord of Meera and Radha and the one who performed the Raasa Leela dance with the Gopikas.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_408_NAND_KISHORA_JAI_GOPAL.mp3)
-
 ## Video
 
 - [▶ 85 - Nanda Kishora Jaya Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=ro5_YmtoUp8)

@@ -40,10 +40,6 @@ Radha Ramana Shyama Harey
 
 Glory to Lord Rama of Raghu dynasty and the beloved of Mother Sita. Glory to Lord Krishna of Yadu dynasty and the beloved of Radha.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_490_SHRI_RAGHUNANDANA_RAMA_HARE.mp3)
-
 ## Video
 
 - [▶ 102 - Sri Raghu Nandana Rama Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=tzVN01gXvjs)

@@ -42,7 +42,6 @@ Always immerse (wash sins away) yourself in the name of Lord Govinda. Always cha
 ## Audio
 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govindethi-sada-snanam.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_449_GOVINDETI_SADA.mp3)
 
 ## Video
 

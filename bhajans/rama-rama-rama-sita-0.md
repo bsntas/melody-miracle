@@ -43,7 +43,6 @@ Protect me O Lord Rama, the consort of Sita. Protect me O Lord Krishna, the son 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sita-0.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_402_RAM_RAM_RAM_SITA.mp3)
 
 ## Media Centre
 

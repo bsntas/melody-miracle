@@ -48,7 +48,6 @@ Sing the various names of the Lord Krishna, Gopala, Keshava, Govinda, Janardhan
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jagat-palana-jaganmohana.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_496_JAGAT_PALANA_JAGANMOHANA.mp3)
 
 ## Media Centre
 

@@ -52,13 +52,6 @@ Allah is the Supreme. He is also Jesus Christ, Shirdi Sai, Parthi Sai, Guru Nana
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-ho-akbar.mp3)
-- **Karaoke** (Reference Track 6.5 Pancham / B Flat): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Ho_Akbar_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 6.5 Pancham / B Flat (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_akbar_Gents_Karaoke_A_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 6 Pancham / A (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Gents_Karaoke_A_Pancham.mp3)
-- **Karaoke** (Gents Pitch 5.5 Pancham / G# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Gents_Karaoke_G_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4.5 Pancham / F# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_F_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4 Pancham / F (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_F_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 3 Pancham / E (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_ho_Akbar_Ladies_Karaoke_E_Pancham.mp3)
 
 ## Media Centre
 
@@ -82,6 +75,13 @@ Allah is the Supreme. He is also Jesus Christ, Shirdi Sai, Parthi Sai, Guru Nana
 - **Album** (Eternally Yours): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_ETERNALLY_YOURS_05_ALLAH_HO_AKBAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-5f6d81e29e4c999cabb08943)
 - **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_02_SARVA%20DHARMA_ALLAH_HO_AKBAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-5f6d81e29e4c999cabb08945)
 - **Album** (Universal Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_06_ALLAH%20HO%20AKBAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-5f6d81e29e4c999cabb08942)
+- **Karaoke** (Gents karaoke · A Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779618485.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-a-pancham-60028be2b31c205fb597ed0d)
+- **Karaoke** (Gents karaoke · A# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779765709.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-a-pancham)
+- **Karaoke** (Gents karaoke · E Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730228588.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-e-pancham)
+- **Karaoke** (Gents karaoke · F Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730356045.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-f-pancham-60110db4da02038496f98e77)
+- **Karaoke** (Gents karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611730485012.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-f-pancham)
+- **Karaoke** (Gents karaoke · G# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610779864141.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-gents-g-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610778146540.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-reference-track)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_009_ALLAH_HO_AKBAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-akbar-5f6d81e29e4c999cabb0894b)
 
 ---

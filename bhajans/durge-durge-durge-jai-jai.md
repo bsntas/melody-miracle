@@ -44,13 +44,6 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/durge-durge-durge-jai-jai.mp3)
-- **Karaoke** (Reference Track 6 Pancham / A): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 6 Pancham / A (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_A_Pancham.mp3)
-- **Karaoke** (Gents Pitch 5.5 Pancham / G# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_G_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 5 Pancham / G (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Gents_Karaoke_G_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 3 Pancham / E (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_E_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 2.5 Pancham / E Flat (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 2 Pancham / D (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Durge_Durge_Durge_Jai_Jai_Maa_Ladies_Karaoke_D_Pancham.mp3)
 
 ## Video
 
@@ -91,6 +84,13 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431763588.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-sung-by-siddhartha-raju)
 - **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_09_DEVI_DURGE_DURGE.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-5f6d81e29e4c999cabb08b92)
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_08_DURGE_DURGE_DURGE_JAI_JAI_MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai)
+- **Karaoke** (Gents karaoke · A Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625901801.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-a-pancham)
+- **Karaoke** (Gents karaoke · G Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625955145.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham-616e69a379fc845c05778883)
+- **Karaoke** (Gents karaoke · G# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626007605.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham)
+- **Karaoke** (Ladies karaoke · D Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626059508.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham-616e6a0b79fc845350778885)
+- **Karaoke** (Ladies karaoke · D# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626100821.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham)
+- **Karaoke** (Ladies karaoke · E Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626172982.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-e-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634624208051.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-reference-track)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_091_Durgey_3_Jai%20Jai%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma)
 
 ---

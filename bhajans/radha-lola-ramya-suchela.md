@@ -39,10 +39,6 @@ Vedagama Moola Gopala
 
 O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who adored by Radha, You are embellished with a garland of flowers from the vines of the forest. You are the beautiful player of the flute, the victorious Gopala and You are the origin of the Vedas.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_385_RADHA_LOLA_RAMYA.mp3)
-
 ## Video
 
 - [▶ 92 - Radha Lola Ramya Suchela | Radio Sai Bhajans](https://www.youtube.com/watch?v=VyKgMnjd8VM)

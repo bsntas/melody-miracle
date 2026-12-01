@@ -40,10 +40,6 @@ Phaala Netra Uma Kantha Parama Pavana
 
 O God of Gods, Mahadeva (Shiva), the blue-throated one, You are worshipped by the Divine Mother Gowri. You are adorned with the moon on Your tresses, You bless the Nandi (the great bull) as Your vehicle. You are full of compassion. You carry the Trident and wear the snake as ornament. With Mother Uma as consort, You are adorned with the third eye and the purest of the Pure. Bless us all at all times.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_432_NEELAKANTHA_MAHADEV.mp3)
-
 ## Video
 
 - [▶ 523 - Neelakantha Mahadeva Gowri Vandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nd5aJi2khZE)

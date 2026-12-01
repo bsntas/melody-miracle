@@ -40,10 +40,6 @@ Alakh Niranjana Rama [ Jaya Bhuvaneshwara ... ]
 
 Victory to Lord Rama of the Raghu clan, who is the very life of Mother Janaki (Sita), the one who is the Lord of the Earth and beauty personified. Glory be to the one who is the descendant of the Solar dynasty and who rooted out the demonic forces to protect the devotees.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_450_JANAKI_JEEVAN_RAM.mp3)
-
 ## Media Centre
 
 - **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043637074.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-sung-by-aswath-narayan)

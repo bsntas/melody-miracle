@@ -49,7 +49,6 @@ Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankari-bhaktha-vashankari-ma.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_482_SHANKARI_BHAKTAVA_SHANKARI_MA.mp3)
 
 ## Media Centre
 

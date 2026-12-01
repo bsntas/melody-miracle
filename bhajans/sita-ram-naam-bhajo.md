@@ -37,10 +37,6 @@ Radhey Shyam Naam Bhajo [ Madhura Madhura ... ]
 
 Sing the Name and Glory of Lord Rama (Sita Ram), Lord Krishna (Radhey Shyam) and Lord Sai whose names are the sweetest of all.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_395_SITARAM_NAM_BHAJO.mp3)
-
 ## Video
 
 - [▶ 15 - Sita Ram Nam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlJwUlZ3x6k)

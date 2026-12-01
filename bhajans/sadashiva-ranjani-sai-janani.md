@@ -39,10 +39,6 @@ Mata Maheshwari Narayani
 
 Sing the glory of Mother Durga, the eternal joy of Lord Shiva, the giver of life, the Mother of all worlds, the queen of queens. She is Mother Parvathi, the sister of Lord Vishnu. She is none other than Mother Sai.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_451_SADA_SHIV_RANJANI_SAI.mp3)
-
 ## Video
 
 - [▶ 108 - Sada Shivaranjani Sai Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=JPWHnnPcnPo)

@@ -44,7 +44,6 @@ Glory be to the incarnations of Kali Age, Shirdi Sai and Sathya Sai who has donn
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kashaya-vesha-dharana.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_387_KASHAYA_VESHA_DHARANA.mp3)
 
 ## Media Centre
 

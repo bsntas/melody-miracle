@@ -44,10 +44,6 @@ Veera Ganapathi Om Om Om
 
 Glory to the Lord of Ganaas (Lord Shiva's army), Lord Ganesha, the valiant one who is the very basis of the universe and who is the remover of obstacles.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_483_HARI_SHRI_GANAPATHI_OM.mp3)
-
 ## Video
 
 - [▶ 669 - Hari Sri Ganapathi Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cN0CFGYX2ag)

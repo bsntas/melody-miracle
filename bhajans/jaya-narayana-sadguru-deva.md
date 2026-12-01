@@ -41,10 +41,6 @@ Parthi Pureeshwara Sai Mahadeva
 
 Victory to the Divine Preceptor Sai who is none other than Lord Narayana and Lord Mahadeva. Glory to the one who delights in soulful music and dance. O Lord Sai, You are both the Form and Formless divinity and the Incarnation of God in its Totality. You are the Lord of Parthi.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_330_JAYA_NARAYAN_SADGURU_DEVA.mp3)
-
 ## Media Centre
 
 - **Prasanthi Mandir** (15 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747280383061.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-narayana-sadguru-deva)

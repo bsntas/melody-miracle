@@ -48,13 +48,6 @@ Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the mo
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhasma-bhooshitanga-sai-chandrashekara.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhasma-bhooshitanga-sai-chandrashekara_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_035_Bhasma_Bhooshitanga_Sai_Chandrashekara.mp3)
-- **Karaoke** (Reference Track 2 Pancham / D): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 2 Pancham / D (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_D_Pancham.mp3)
-- **Karaoke** (Gents Pitch 1.5 Pancham / C# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_C_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 1 Pancham / C (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Gents_Karaoke_C_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_G_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 5 Pancham / G (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_G_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 4.5 Pancham / F# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Bhasmabhushitanga_Sai_Ladies_Karaoke_F_Sharp_Pancham.mp3)
 
 ## Video
 
@@ -92,6 +85,13 @@ Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the mo
 - **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL01_11_SHIVA_ANOOP_JALOTA_BHASMA_BHUSHITANGA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-5f6d81e29e4c999cabb08a60)
 - **Instrumental** (Saxophone): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_SAXOPHONE_BHASMA%20BHOOSHITANGA%20SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai)
 - **Instrumental** (Veena): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_12_SHIVA_BHASMA_BHUSHITANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhushitanga)
+- **Karaoke** (Gents karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611837790476.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-c-pancham-6012b15e2e259e3819edd1d2)
+- **Karaoke** (Gents karaoke · C# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611838017093.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-c-pancham)
+- **Karaoke** (Gents karaoke · D Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611838930828.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-gents-d-pancham)
+- **Karaoke** (Ladies karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611839057452.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-f-pancham)
+- **Karaoke** (Ladies karaoke · G Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611839930680.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-g-pancham-6012b9ba2e259e33f9edd1d6)
+- **Karaoke** (Ladies karaoke · G# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840176531.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-ladies-g-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611837359109.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-reference-track)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_035_Bhasma%20Bhooshitanga%20Sai%20Chandrashekara.mp3) · [Source](https://www.sssmediacentre.org/listen/bhasma-bhooshitanga-sai-chandrashekhara-5f6d81e29e4c999cabb08a65)
 
 ---

@@ -42,10 +42,6 @@ Prashanthi Nilaya Hara Shankara
 
 Glory to Lord Sai who is none other than Lord Shiva who wears the crescent moon on His head. He is also the Lord who resides in the Heart. He is Parameshwara, the greatest Lord who grants love to all. He is our Lord Sathya Sai whose abode is Prashanthi Nilayam.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_399_CHANDRASHEKHARA_SAISHAWARA.mp3)
-
 ## Video
 
 - [▶ 56 - Chandrashekhara Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCh_YhAIq3U)
