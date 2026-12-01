@@ -207,7 +207,7 @@ def track(post):
         label = '' if album.lower() in PRASANTHI_ALBUMS else album
         return {'type': 'golden', 'label': label, 'sort': '', **src}
     if re.search(r'karaoke', f'{album} {sub}', re.I):  # practice tracks, with Sai Rhythms' karaoke
-        return {'type': 'karaoke', 'label': album, 'sort': '', **src}
+        return {'type': 'karaoke', 'label': karaoke_label(post['title']) or album, 'sort': '', **src}
     key, date = recording_date(meta.get('file_name'))
     # the Institute's students sing in the Mandir; their albums count as Prasanthi too
     prasanthi = (key or album.lower() in PRASANTHI_ALBUMS or sub.lower() in PRASANTHI_ALBUMS
@@ -219,11 +219,25 @@ def track(post):
     return {'type': 'mandir' if prasanthi else 'album', 'label': label, 'sort': key, **src}
 
 
+def karaoke_label(title):
+    """The pitch a karaoke track is in, from its title: "… Jai Ma - Gents - G# - Pancham"
+    → "Gents · G# Pancham"; "… - Reference Track" → "Reference Track"."""
+    m = re.search(r'-\s*(Gents|Ladies)\s*-\s*([A-G][#b]?)\s*-?\s*(Pancham|Madhyam)\s*$', title, re.I)
+    if m:
+        return f'{m.group(1).title()} · {m.group(2)} {m.group(3).title()}'
+    return 'Reference Track' if re.search(r'-\s*Reference(?: Track)?\s*$', title, re.I) else ''
+
+
+def file_key(name):
+    """A recording's file name, comparable across hosts and re-uploads."""
+    name = re.sub(r'\.mp3$', '', name.rsplit('/', 1)[-1], flags=re.I)
+    return re.sub(r'[^A-Z0-9]', '', name.upper()).replace('SAIPRASAD', '')
+
+
 def dedupe_key(t, post):
     """The same recording is sometimes posted twice (an old and a re-uploaded
     copy); their file names agree once spacing and the extension are dropped."""
-    fn = re.sub(r'\.mp3$', '', post.get('meta', {}).get('file_name', ''), flags=re.I)
-    fn = re.sub(r'[^A-Z0-9]', '', fn.upper()).replace('SAIPRASAD', '')
+    fn = file_key(post.get('meta', {}).get('file_name', ''))
     if t['type'] == 'tutorial':
         return ('tutorial', t['label'])  # one lesson per language
     return (t['type'], fn or t['url'])
@@ -343,7 +357,10 @@ def write(dry=False):
     rank = {'golden': 0, 'mandir': 1, 'album': 2, 'instrumental': 3, 'karaoke': 4, 'tutorial': 5}
     result = {}
     for b_id, items in per_bhajan.items():
-        seen, tracks = set(), []
+        # Sai Rhythms already links radiosai's copies of the same karaoke tracks
+        seen = {('karaoke', file_key(t['url'])) for t in by_id[b_id].get('audio_tracks') or []
+                if t.get('type') == 'karaoke' and 'sssmediacentre' not in t['url']}
+        tracks = []
         # posts with the long-lived Audio_96 copy first, so they win the dedupe
         for t, p in sorted(items, key=lambda x: 'Audio_96' not in x[0]['url']):
             k = dedupe_key(t, p)

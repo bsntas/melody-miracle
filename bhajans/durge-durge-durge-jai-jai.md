@@ -91,13 +91,6 @@ Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is 
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431763588.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-sung-by-siddhartha-raju)
 - **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_09_DEVI_DURGE_DURGE.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-5f6d81e29e4c999cabb08b92)
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_08_DURGE_DURGE_DURGE_JAI_JAI_MAA.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625901801.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-a-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634625955145.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham-616e69a379fc845c05778883)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626007605.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-gents-g-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626059508.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham-616e6a0b79fc845350778885)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626100821.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-d-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634626172982.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-ladies-e-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634624208051.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma-reference-track)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_091_Durgey_3_Jai%20Jai%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/durge-durge-durge-jai-jai-ma)
 
 ---

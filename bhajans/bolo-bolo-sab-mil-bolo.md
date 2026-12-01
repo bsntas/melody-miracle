@@ -75,13 +75,6 @@ Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the be
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BALVIKAS_05_06_02_BOLO_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo)
 - **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL02_04_BOLO_BOLO_SAB_MIL_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-5f6d81e29e4c999cabb08a9d)
 - **Album** (Sai Smaranam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SMARANAM_VOL01_04_SHIVA_BOLO_BOLO_SAB_MIL_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-5f6d81e29e4c999cabb08a9e)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840508147.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-a-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611841554622.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-b-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842418280.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-gents-c-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842550440.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-f-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842630053.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham-6012c4462e259ee6d8edd1e3)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842903709.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840371923.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-reference-track)
 
 ---
 

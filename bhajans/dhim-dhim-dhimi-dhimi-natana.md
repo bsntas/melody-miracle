@@ -78,13 +78,6 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 - **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415337228.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-sung-by-srinivasulu)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_310_SHIVA_DHIM%20DHIM%20DHIMI%20DHIMI.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-5f6d81e29e4c999cabb08b81)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SHIVA_OM%20DHIM%20DHIM.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-5f6d81e29e4c999cabb098c3)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634031880186.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-a-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032999782.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-b-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634035440000.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-gents-c-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634621845214.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-e-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622482306.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham-616e5c1279fc847ed0778878)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634622569932.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-ladies-f-pancham)
-- **Karaoke** (Sai Bhajan Karaoke): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1634032572050.mp3) · [Source](https://www.sssmediacentre.org/listen/dhim-dhim-dhimi-dhimi-natana-shiva-reference-track)
 
 ---
 
