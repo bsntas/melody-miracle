@@ -61,6 +61,10 @@ Glory to Lord Rama who bears the bow and arrow, the crowned King of Ayodhya, who
 ## Video
 
 - [▶ 457 - Rama Kodanda Rama | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8rm8bRkkAmM)
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=791s) · 13:11–16:58
+- [▶ 1151 - The Golden Voice of Sai Rama | Rama Bhajans in His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fLthDsXO4o8&t=639s) · 10:39–14:27
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=385s) · 6:25–10:03
+- [▶ 911 - Rama Bhajans by Bhagawan Sri Sathya Sai Baba | Baba Sings | Thursday Special Video](https://www.youtube.com/watch?v=1wE_OIi45xQ&t=172s) · 2:52–6:32
 
 ## Media Centre
 

@@ -42,6 +42,11 @@ O lotus-eyed Lord Rama, the Crown Prince of Solar dynasty, the resident of the 
 ## Video
 
 - [▶ 62 - Rama Rama Ravikula Soma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_oHWPkFdwVQ)
+- [▶ 2746 - Rama Nama Smarana Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vsIA4tBch70&t=1100s) · 18:20–20:38
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=4101s) · 1:08:21–1:10:32
+- [▶ 2365 - Pining Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-mQf430akg&t=534s) · 8:54–11:01
+- [▶ 1092 - 5 Popular Rama Bhajans Vol -3 | Sri Sathya Sai Bhajans #popularbhajans](https://www.youtube.com/watch?v=CBwK6er5OJ4&t=1010s) · 16:50–19:02
+- [▶ 944 - 5 Vibrant Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xd4Z0zJDE3w&t=486s) · 8:06–10:12
 
 ## Media Centre
 

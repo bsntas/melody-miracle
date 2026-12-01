@@ -50,6 +50,14 @@ Glory to Lord Shiva who is also known as Mahadeva and Shambho, the one who ado
 ## Video
 
 - [▶ 782 - Shambho Mahadeva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kvbiG6VEslU)
+- [▶ 2752 - Energetic Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZyqO3PLjnbk&t=454s) · 7:34–11:22
+- [▶ 2682 - Energetic Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WEx8YTQAwj4&t=813s) · 13:33–17:20
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=2607s) · 43:27–47:14
+- [▶ 2388 - Energetic Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SzD95phLKjQ&t=292s) · 4:52–8:38
+- [▶ 1594 - Shiva Namasmarana Vol - 7 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d9tUV9foJVM&t=194s) · 3:14–7:00
+- [▶ 1370- Meditative Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=MS44PIoqrdo&t=848s) · 14:08–17:55
+- [▶ 978 - Blissful Shiva Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D_2Ok5eLd6E&t=986s) · 16:26–20:14
+- [▶ 852 - Moving Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JoDP26USYrs&t=543s) · 9:03–12:30
 
 ## Media Centre
 

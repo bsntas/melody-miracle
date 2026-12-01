@@ -48,6 +48,20 @@ Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He perfo
 ## Video
 
 - [▶ 14 - Dhim Dhim Dhimi Dhimi Natana Shiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6ppe5DDVXI)
+- [▶ 2780 - Vibrant Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZmkK01LqwFQ&t=1008s) · 16:48–19:35
+- [▶ 2682 - Energetic Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WEx8YTQAwj4&t=1040s) · 17:20–20:19
+- [▶ 2633 - Vibrant Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AH3LiP0u2fg&t=1137s) · 18:57–21:44
+- [▶ 2577 - Energetic Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ajcO5Q4qi3c&t=1021s) · 17:01–19:59
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=2922s) · 48:42–51:29
+- [▶ 2430 - Vibrant Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xkd2roFEB_A&t=1308s) · 21:48–24:46
+- [▶ 2367 - Vibrant Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=---_WU40DW4&t=165s) · 2:45–5:31
+- [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=863s) · 14:23–17:08
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=1650s) · 27:30–30:20
+- [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=437s) · 7:17–10:02
+- [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=620s) · 10:20–13:06
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=630s) · 10:30–13:17
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=463s) · 7:43–10:27
+- [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=1490s) · 24:50–27:33
 
 ## Media Centre
 

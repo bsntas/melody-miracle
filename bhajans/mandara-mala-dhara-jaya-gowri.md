@@ -47,6 +47,15 @@ Victory to Lord Shankara, the consort of Gowri, who adorns the garland of 'Manda
 ## Video
 
 - [▶ 306 - Mandaramala Dhara Jaya Gowri Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=kd2u2wv299I)
+- [▶ 2759 - Pining Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1zzPrWrmmY&t=993s) · 16:33–19:55
+- [▶ 2668 - Energetic Shankara Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyQ6Kdg7Fag&t=283s) · 4:43–8:04
+- [▶ 2507 - Powerful Shankara Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cFzaqbYLP88&t=762s) · 12:42–16:03
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=1998s) · 33:18–36:39
+- [▶ 5 Must Listen Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rjFmuR5EbZc&t=562s) · 9:22–12:43
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=3245s) · 54:05–57:21
+- [▶ 1707 - Shiva Vandana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F5lfQd9VTdQ&t=596s) · 9:56–13:04
+- [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=1030s) · 17:10–20:19
+- [▶ 859 - Shiva Aradhana Vol - 10 | Sri Sathya Sai Bhajans | Monday Special Video](https://www.youtube.com/watch?v=8Ie-ffKvulw&t=614s) · 10:14–13:27
 
 ## Media Centre
 

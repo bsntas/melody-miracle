@@ -49,6 +49,20 @@ Glory to Lord Sai of Shirdi and Parthi who is the embodiment of all religions an
 ## Video
 
 - [▶ 163 - Sarvadharma Swarupa Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qefkO04zrsU)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=752s) · 12:32–17:06
+- [▶ 2694 - Soothing Sarvadharma Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_7a19fboczM&t=1260s) · 21:00–25:39
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mEU72naD_2c&t=557s) · 9:17–13:51
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bz2uVrN6prk&t=281s) · 4:41–9:16
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=2585s) · 43:05–47:39
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=1267s) · 21:07–25:47
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=2980s) · 49:40–54:14
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=1097s) · 18:17–22:49
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=1806s) · 30:06–34:41
+- [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=0s) · 0:00–4:34
+- [▶ 1193 - Soothing Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JlnlldoKQRs&t=401s) · 6:41–11:10
+- [▶ 1030 - 5 Vibrant Sarvadharma Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KfkoDpLibEY&t=981s) · 16:21–20:54
+- [▶ 950 - Top 10 Most Popular Bhajans | Must Listen | Special Video](https://www.youtube.com/watch?v=Vu7Xrjz9Tmk&t=2523s) · 42:03–46:32
+- [▶ 5 Popular Sarvadharma Bhajans | Must Listen | Devotional](https://www.youtube.com/watch?v=QcAn-CebpT8&t=868s) · 14:28–18:55
 
 ## Media Centre
 

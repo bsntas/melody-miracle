@@ -43,6 +43,9 @@ Victory be to the beloved son of Nanda, the dark-hued Lord Krishna, the one who 
 ## Video
 
 - [▶ 85 - Nanda Kishora Jaya Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=ro5_YmtoUp8)
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=0s) · 0:00–2:33
+- [▶ 1405 - Lilting Sai Bhajans Vol - 14 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=BXETRzMflqw&t=1050s) · 17:30–20:03
+- [▶ 891 - Heart Touching Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qVuBAe7CNCk&t=1075s) · 17:55–20:28
 
 ## Media Centre
 

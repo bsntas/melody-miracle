@@ -53,6 +53,18 @@ Salutations to the Lotus Feet of the benevolent and goodness bestowing elephant-
 ## Video
 
 - [▶ 298 - Mangala Charana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=37sT47HkFfY)
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=251s) · 4:11–7:28
+- [▶ 2677 - Ganapathi Prarthana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDh7xAEa8xE&t=260s) · 4:20–7:36
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=0s) · 0:00–3:17
+- [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=0s) · 0:00–3:08
+- [▶ 1600 - 5 Popular Ganesha Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fBMk-T_xDtk&t=250s) · 4:10–7:22
+- [▶ 1391- Peaceful Ganesha Bhajans Vol - 4 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=pD4A0YgsxyU&t=250s) · 4:10–7:20
+- [▶ 1337 - Sublime Sai Bhajans Vol - 13  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Qz1fOI9EtXw&t=0s) · 0:00–3:11
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=438s) · 7:18–10:24
+- [▶ 1134 - 5 Popular Ganesha Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WkqWpTBpGVQ&t=250s) · 4:10–7:20
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=240s) · 4:00–7:06
+- [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=28s) · 0:28–3:36
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=28s) · 0:28–3:32
 
 ## Media Centre
 

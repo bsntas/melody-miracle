@@ -52,6 +52,17 @@ Meditate incessantly upon the most holy and auspicious Lotus Feet of Lord Sathya
 ## Video
 
 - [▶ 117 - Sathya Sai Padambujam | Radio Sai Bhajans](https://www.youtube.com/watch?v=A2HnBGtXgnU)
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=1178s) · 19:38–23:32
+- [▶ 2713 - Bhakti Ki Shakti Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h9UFRd6UCCQ&t=1740s) · 29:00–32:52
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=2149s) · 35:49–39:46
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=2381s) · 39:41–43:35
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=2332s) · 38:52–42:46
+- [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=2290s) · 38:10–42:04
+- [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=788s) · 13:08–16:46
+- [▶ 1344 - Sai Melodies Vol - 2 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=ydGQ-1kFc_g&t=359s) · 5:59–9:47
+- [▶ 1235 - Vibrant Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UVhJ3IugaBI&t=0s) · 0:00–3:49
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=2697s) · 44:57–48:51
+- [▶ 1021 - Avatara Vaibhavam Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JewUS5nyD8E&t=983s) · 16:23–20:18
 
 ## Media Centre
 

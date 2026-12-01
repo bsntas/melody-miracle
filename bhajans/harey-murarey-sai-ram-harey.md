@@ -45,6 +45,11 @@ Glory be to Lord Sai Ram, the one who is supremely auspicious who is glorified b
 ## Video
 
 - [▶ 521 - Hare Murare Sai Ram Hare Murare Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g8nG5TPCXw0)
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=2030s) · 33:50–37:48
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=2090s) · 34:50–38:52
+- [▶ 1292 - Rejuvenating Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qdngju0qq4Y&t=911s) · 15:11–19:16
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=832s) · 13:52–17:42
+- [▶ 860 - Divinity Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=856KAPwKAoo&t=925s) · 15:25–19:31
 
 ## Media Centre
 

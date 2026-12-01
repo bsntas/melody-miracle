@@ -45,6 +45,12 @@ Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the conso
 ## Video
 
 - [▶ 532 - Ayodhyavasi Ram Ram Ram Dasharatha Nandana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jsAidBSQzhY)
+- [▶ 2645 - Jai Sri Ram Vol - 9 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BdWNXtMY01A&t=904s) · 15:04–18:56
+- [▶ 2585 - Jai Sri Ram Vol - 8 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3uLjkL_M3g&t=645s) · 10:45–14:35
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=4165s) · 1:09:25–1:13:16
+- [▶ 10 Most Popular Rama Bhajans | Sri Rama Navami Festival Special | Must listen](https://www.youtube.com/watch?v=kzwfqSrUHOQ&t=2008s) · 33:28–37:16
+- [▶ 1082 - Sai Namasmarana Vol - 4 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=KxfsBtDNEv8&t=451s) · 7:31–11:15
+- [▶ 1049 - 5 Popular Rama Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4gENOCtYVV4&t=1089s) · 18:09–21:59
 
 ## Media Centre
 

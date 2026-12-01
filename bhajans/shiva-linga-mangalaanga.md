@@ -46,6 +46,11 @@ Salutations to the most auspicious Form of Lord Shiva, the Shiva Linga. Glory to
 ## Video
 
 - [▶ 1591 - Shiva Linga Mangalanga | Baba Sings | Rare Must Listen  Bhajan](https://www.youtube.com/watch?v=sbYhC_lt6iU)
+- [▶ 2563 - Shiva Bhajans in His Divine Voice | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4BQ5unEstME&t=673s) · 11:13–13:25
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=1259s) · 20:59–23:12
+- [▶ 1852 - Salutations to the Lingodbhavakara | MahaShivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lAoDJ1Uj_tk&t=1130s) · 18:50–21:14
+- [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=0s) · 0:00–2:18
+- [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=0s) · 0:00–2:16
 
 ## Media Centre
 

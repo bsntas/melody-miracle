@@ -55,6 +55,10 @@ How much we love You is something that You alone know, dear Lord Sai. You Sai, a
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hum-ko-tum-se-pyaar.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hum-ko-tum-se-pyaar_1.mp3)
 
+## Video
+
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=2100s) · 35:00–39:53
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

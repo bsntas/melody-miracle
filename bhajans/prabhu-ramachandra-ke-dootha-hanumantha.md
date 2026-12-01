@@ -45,6 +45,12 @@ Lord Hanumantha Oh! Anjaneya, Son of Anjana Devi and Pavana (Wind God); The mess
 ## Video
 
 - [▶ 88 - Prabhu Ramachandra Ke Doota | Radio Sai Bhajans](https://www.youtube.com/watch?v=-8xmejFVBfs)
+- [▶ 2608 - Most Popular Hanuman Bhajans | Hanuman Jayanthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1y1MXoG6f3k&t=236s) · 3:56–7:24
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=579s) · 9:39–13:18
+- [▶ 1729 - Hanuman Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uT1F40nsQpg&t=0s) · 0:00–3:40
+- [▶ 1389 - Hanuman Namasankirtan Vol- 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IWQKJTkB6qI&t=444s) · 7:24–11:04
+- [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=444s) · 7:24–11:03
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=1487s) · 24:47–28:24
 
 ## Media Centre
 

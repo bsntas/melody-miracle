@@ -46,6 +46,11 @@ Oh Lord Sai! Chanting Your divine name is true bliss and singing Your glory con
 ## Video
 
 - [▶ 1326 - Anandame Sai Namame | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ayyVnBE3GGQ)
+- [▶ 2751 - The Voice of Yuga Avatar Vol - 9 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUMdWoDUKo4&t=590s) · 9:50–12:12
+- [▶ 2594 - Sai Dhyanam Vol - 3 | Ugadi Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FkDzHOz7rUU&t=2603s) · 43:23–45:45
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=3877s) · 1:04:37–1:06:57
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=1922s) · 32:02–34:17
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=2037s) · 33:57–36:14
 
 ## Media Centre
 

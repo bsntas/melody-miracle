@@ -47,6 +47,19 @@ Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sus
 ## Video
 
 - [▶ 1941 - Sathya Sai Smaranam Smaranam Parthi Sai Smaranam | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNu46Dsu_OY)
+- [▶ 2769 - Sai Naam Sumiran Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tNGhF1mPRI4&t=217s) · 3:37–9:43
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=0s) · 0:00–6:06
+- [▶ 2720 - Divya Namasankirtan Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yl6HCo8BzBU&t=0s) · 0:00–6:06
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=715s) · 11:55–18:00
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=0s) · 0:00–6:06
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=0s) · 0:00–6:08
+- [▶ 2517 - Divine Echoes | Bhajans for Inner Peace | New Year Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G_nmzISw4_8&t=480s) · 8:00–14:07
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=1778s) · 29:38–35:34
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=347s) · 5:47–11:53
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=0s) · 0:00–6:04
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=0s) · 0:00–6:07
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=0s) · 0:00–6:04
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=2516s) · 41:56–48:12
 
 ## Media Centre
 

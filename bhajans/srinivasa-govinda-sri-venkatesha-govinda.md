@@ -49,6 +49,9 @@ Chant the divine names Srinivasa, Govinda, Venkatesha - various names of Lor
 ## Video
 
 - [▶ 1684 - Srinivasa Govinda Sri Venkatesha Govinda | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y71YAv53h2c)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=871s) · 14:31–19:42
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=2565s) · 42:45–47:55
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=2367s) · 39:27–44:39
 
 ## Media Centre
 

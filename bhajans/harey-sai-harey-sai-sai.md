@@ -50,6 +50,14 @@ Chant various names of the Lord Krishna - Achyutha, Keshava, Rama, Narayana, Da
 ## Video
 
 - [▶ 346 - Hare Sai Hare Sai Sai Sai Hare Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=D2met0aajrc)
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=1347s) · 22:27–26:31
+- [▶ 1606 - Sai Bhakti Geet  Vol - 3 | Devotional Hymns and Bhajans | Must Listen](https://www.youtube.com/watch?v=8nq-DrqyJAI&t=268s) · 4:28–8:33
+- [▶ 1593 - Divine Ecstasy Vol - 8 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LFfO7Kdrg8E&t=830s) · 13:50–17:54
+- [▶ 1353 - Soothing Krishna Bhajans Vol -  3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uH_BQQ3zogc&t=770s) · 12:50–16:56
+- [▶ 1179 - Melodious Sai Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8OQC8Ec_-oc&t=772s) · 12:52–16:59
+- [▶ 1064 - Moving Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GyUDix41hfs&t=739s) · 12:19–16:16
+- [▶ 913 - Carnatic Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6en6LSdM3Y&t=522s) · 8:42–12:39
+- [▶ 865 - Krishna Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=82cJshYmDWA&t=698s) · 11:38–15:44
 
 ## Media Centre
 

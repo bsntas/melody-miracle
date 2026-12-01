@@ -47,6 +47,23 @@ Victory to Lord Vighneshwara (Lord Ganesha) the son of Parvathi,, having a pleas
 ## Video
 
 - [▶ 110 - Vighneshwara Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=Yef4-nIY4dg)
+- [▶ 2754 - Vighneshwara Prarthana Vol - 6 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Tdqwa3dOy8&t=0s) · 0:00–4:27
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ur5JRdJOmBg&t=634s) · 10:34–15:01
+- [▶ 2649 - Soothing Ganesha Bhajans Vol - 7 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E7yY05YbjDI&t=1029s) · 17:09–21:37
+- [▶ 2607 - Soothing Ganesha Bhajans Vol - 5 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GctJJ-PGuqU&t=858s) · 14:18–18:29
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=392s) · 6:32–11:00
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=758s) · 12:38–17:05
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p9tXbAV3_JM&t=174s) · 2:54–7:22
+- [▶ 5 Popular Ganesha Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4i83jwhJEf0&t=543s) · 9:03–13:30
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=293s) · 4:53–9:21
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=1118s) · 18:38–22:50
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=28s) · 0:28–4:52
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=32s) · 0:32–4:54
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=858s) · 14:18–18:40
+- [▶ 1120 - Sai Namasmarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WQ8Fq3HQ40I&t=0s) · 0:00–4:25
+- [▶ 1038 - Ganesh Vandana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rz2QolNRVKs&t=544s) · 9:04–17:13
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=660s) · 11:00–15:22
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=29s) · 0:29–4:47
 
 ## Media Centre
 

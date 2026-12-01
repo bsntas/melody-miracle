@@ -48,6 +48,10 @@ Salutations to Lord Ganesha, the one with the face of elephant (Matanga), who i
 ## Video
 
 - [▶ 44 - Matanga Vadana Ananda Sadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8KwYjoyMhsE)
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=0s) · 0:00–4:11
+- [▶ 2488 - Ganesh Vandana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Yn7BHWnVwY&t=1027s) · 17:07–21:16
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=167s) · 2:47–6:57
+- [▶ 1365 - Relaxing Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XkzMot3zugc&t=0s) · 0:00–4:12
 
 ## Media Centre
 

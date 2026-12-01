@@ -39,6 +39,10 @@ Sayeeshwara Hari Om [ Narayana Hari Om ]
 
 O Lord Narayana, You are the resting place of all beings. O Lord Hari, You are the form of the primordial sound Om. You are the one with a divinely beautiful form. You are the form of divine light. You have now incarnated as Lord Sathya Sai. Salutations to You.
 
+## Video
+
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=1250s) · 20:50–23:25
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

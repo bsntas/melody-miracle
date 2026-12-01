@@ -45,6 +45,11 @@ Glory to Lord Ganesha, Lord of the Ganaas (Shiva's army) and the dear son of Mo
 ## Video
 
 - [▶ 381 - Hey Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=f0Xo3iS2XSw)
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=1098s) · 18:18–22:07
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=1509s) · 25:09–28:51
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=3877s) · 1:04:37–1:08:28
+- [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=950s) · 15:50–19:32
+- [▶ 1695- Peaceful Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-r6sGoxe1A&t=480s) · 8:00–11:38
 
 ## Media Centre
 

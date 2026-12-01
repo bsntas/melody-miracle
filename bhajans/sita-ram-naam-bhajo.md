@@ -40,6 +40,9 @@ Sing the Name and Glory of Lord Rama (Sita Ram), Lord Krishna (Radhey Shyam) and
 ## Video
 
 - [▶ 15 - Sita Ram Nam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlJwUlZ3x6k)
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=503s) · 8:23–10:47
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3089s) · 51:29–53:52
+- [▶ 1284- Rare Old Melodies Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jxr_oE40BzQ&t=158s) · 2:38–5:01
 
 ## Media Centre
 

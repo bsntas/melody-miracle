@@ -40,6 +40,17 @@ I worship Lord Ganesha every moment. He is the Lord of the Ganaas or the attend
 ## Video
 
 - [▶ 368 - Namami Nithyam Gananatham | Radio Sai Bhajans](https://www.youtube.com/watch?v=yOn9hRS3GeM)
+- [▶ 2719 - Ganapathi Vandana Vol - 13 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uZXTcQG6J3w&t=817s) · 13:37–15:58
+- [▶ 2656 - Ganapathi Vandana Vol - 12 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=naIupB7UGCs&t=729s) · 12:09–14:29
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=1496s) · 24:56–27:16
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=1897s) · 31:37–34:01
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=1436s) · 23:56–26:16
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=le1HgIJHA6g&t=1063s) · 17:43–20:03
+- [▶ 1616- Peaceful Ganesha Bhajans Vol - 6 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=5CuWSfeSuQE&t=262s) · 4:22–6:32
+- [▶ 1294 - Ganesh Vandana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lyFg3HY_n0I&t=261s) · 4:21–6:30
+- [▶ 1255 - Lilting Sai Bhajans Vol - 12 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=yWXq6Bahi-s&t=0s) · 0:00–2:15
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=2202s) · 36:42–38:53
+- [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=467s) · 7:47–10:00
 
 ## Media Centre
 

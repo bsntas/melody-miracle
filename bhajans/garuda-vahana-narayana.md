@@ -53,6 +53,17 @@ Glory to Lord Narayana, who is the beloved of His consort, Goddess Lakshmi, whos
 ## Video
 
 - [▶ 33 - Garuda Vahana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UzhHLon4ZHM)
+- [▶ 2502 - Narayana Nama Japam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6IwDllkFTY&t=968s) · 16:08–18:30
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=2299s) · 38:19–40:31
+- [▶ 2340 - Narayana Nama Japam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tN9w8HrlLG4&t=1098s) · 18:18–20:43
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=948s) · 15:48–18:00
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=776s) · 12:56–15:07
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=2554s) · 42:34–44:44
+- [▶ 1407 - 5 Must Listen Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S8Qt2i7lSFo&t=840s) · 14:00–16:21
+- [▶ 1248 - Nagarasankirtan Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DSW8y1iavVE&t=1152s) · 19:12–21:21
+- [▶ 1235 - Vibrant Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UVhJ3IugaBI&t=666s) · 11:06–13:16
+- [▶ 1040 - Divya Namasankirtan Vol - 2 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DkP8Vxxs32s&t=482s) · 8:02–10:12
+- [▶ 893 - Narayana Namavalis Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lWiafea0Zwc&t=835s) · 13:55–16:13
 
 ## Media Centre
 

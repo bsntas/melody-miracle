@@ -45,6 +45,14 @@ Chant the name of Giridhari Govinda who is the destroyer of the demon 'Mura' cha
 ## Video
 
 - [▶ 519 - Giridhari Murari Govinda | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hfcXkIW6gjw)
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=1556s) · 25:56–28:51
+- [▶ 1599 - Relaxing Sai Bhajans Vol - 17 _ Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Ax3uHYJRSM&t=498s) · 8:18–11:12
+- [▶ 1353 - Soothing Krishna Bhajans Vol -  3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uH_BQQ3zogc&t=429s) · 7:09–9:55
+- [▶ 1236 - Peaceful Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S5f5pLjWQLQ&t=958s) · 15:58–18:53
+- [▶ 1055 - Relaxing Krishna Bhajans Vol - 1 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MOh9GOp66ts&t=252s) · 4:12–6:57
+- [▶ 1019 - Melodious Sai Bhajans Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jk0An1MTNiM&t=829s) · 13:49–16:32
+- [▶ 883 - Bhajan Bliss Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Otb9lQHGHyE&t=507s) · 8:27–11:11
+- [▶ 865 - Krishna Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=82cJshYmDWA&t=359s) · 5:59–8:44
 
 ## Media Centre
 

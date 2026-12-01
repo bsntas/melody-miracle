@@ -36,6 +36,12 @@ Chant the various names of Lord Krishna - Govinda and Gopala, the one who is the
 ## Video
 
 - [▶ 304 - Radhe Radhe Govinda Gopala Radhe | Radio Sai Bhajans](https://www.youtube.com/watch?v=N00bwe_8NAU)
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=809s) · 13:29–16:07
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=1660s) · 27:40–30:19
+- [▶ 1228 - Sai Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xMCximlGoNM&t=533s) · 8:53–11:24
+- [▶ 1106 - Moving Melodies Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1sJYKlpJlo&t=477s) · 7:57–10:32
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=630s) · 10:30–13:00
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=1094s) · 18:14–20:52
 
 ## Media Centre
 

@@ -42,6 +42,16 @@ Chant the various names of the Lord Vishnu, namely Rama, Govinda, Hari and the s
 ## Video
 
 - [▶ 158 - Vishnu Satchidananda Venu Gopala Bala | Radio Sai Bhajans](https://www.youtube.com/watch?v=itelvRTl8PA)
+- [▶ 2638 - Vishnu Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NKy_-baMS_Y&t=285s) · 4:45–7:02
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=1980s) · 33:00–35:18
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=1296s) · 21:36–23:53
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=1145s) · 19:05–21:22
+- [▶ Samarpanam Vol - 3 | Onam Special Offering | Sri Sathya Sai Bhajans #onam2022](https://www.youtube.com/watch?v=_X97QK2Vd7s&t=241s) · 4:01–6:14
+- [▶ 1264 - Krishna Namasankirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RN8PhDWjxRA&t=720s) · 12:00–14:12
+- [▶ 1157 - Divya Nama Japam | Vishu Special Bhajans | Must Listen](https://www.youtube.com/watch?v=zM7Pv_tdc7M&t=713s) · 11:53–14:06
+- [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=1791s) · 29:51–32:12
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=2226s) · 37:06–39:17
+- [▶ 920 - Samarpanam Vol - 2 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JM76LJVIVIE&t=482s) · 8:02–10:14
 
 ---
 

@@ -47,6 +47,14 @@ Glory to Lord Krishna, the son of Nanda. Glory to the cowherd boy Krishna who g
 ## Video
 
 - [▶ 605 - Nandananda Mukunda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7QogZrQaLlk)
+- [▶ 2537 - Krishna Namamrutham Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EJOZ1nYOK08&t=744s) · 12:24–15:35
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=209s) · 3:29–6:41
+- [▶ 5 Popular Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zvSh7dK1fag&t=423s) · 7:03–10:14
+- [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=780s) · 13:00–16:14
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=1412s) · 23:32–26:36
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=804s) · 13:24–16:38
+- [▶ 968 - Vibrant Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EHtiMqbNrug&t=26s) · 0:26–3:29
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=1410s) · 23:30–26:35
 
 ## Media Centre
 

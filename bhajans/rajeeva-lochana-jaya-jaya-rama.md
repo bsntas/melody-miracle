@@ -46,6 +46,15 @@ Victory to Lord Rama, the lotus-eyed one, the crown jewel of Raghu dynasty, the 
 ## Video
 
 - [▶ 147 - Rajiva Lochana Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=WTIc9LR-Zak)
+- [▶ 2624 - Rama Nama Smarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0nZZTZyJPjw&t=539s) · 8:59–13:24
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=4657s) · 1:17:37–1:22:07
+- [▶ 2365 - Pining Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S-mQf430akg&t=661s) · 11:01–15:26
+- [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=1128s) · 18:48–23:14
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=4088s) · 1:08:08–1:12:34
+- [▶ 1606 - Sai Bhakti Geet  Vol - 3 | Devotional Hymns and Bhajans | Must Listen](https://www.youtube.com/watch?v=8nq-DrqyJAI&t=0s) · 0:00–4:28
+- [▶ 1179 - Melodious Sai Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8OQC8Ec_-oc&t=0s) · 0:00–4:20
+- [▶ 1102 - Divine Melodies Vol - 2  | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=YJo-lfIx4s4&t=687s) · 11:27–15:47
+- [▶ 854 - Heart Touching Sai Bhajans Vol - 10 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oSyR4_YU2LY&t=357s) · 5:57–10:16
 
 ## Media Centre
 

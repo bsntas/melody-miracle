@@ -48,6 +48,18 @@ O blue-complexioned Lord Krishna, beloved of Radha, You are the destroyer of t
 ## Video
 
 - [▶ 377 - Radhe Govinda Krishna Murari | Radio Sai Bhajans](https://www.youtube.com/watch?v=0-1C3RjxTAY)
+- [▶ 2769 - Sai Naam Sumiran Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tNGhF1mPRI4&t=1946s) · 32:26–35:31
+- [▶ 2627 - Krishna Namamrutham Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knhDrRQQOgg&t=1072s) · 17:52–20:57
+- [▶ 2592 - Sai Krishna Namamrutham Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I-1ixoniUVw&t=838s) · 13:58–17:02
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=3208s) · 53:28–56:33
+- [▶ 1692 - Krishna Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Gxdyk_QEumM&t=560s) · 9:20–12:13
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=1358s) · 22:38–25:42
+- [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=602s) · 10:02–13:00
+- [▶ 1353 - Soothing Krishna Bhajans Vol -  3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uH_BQQ3zogc&t=595s) · 9:55–12:50
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=1136s) · 18:56–21:51
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1357s) · 22:37–25:32
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=627s) · 10:27–13:24
+- [▶ 865 - Krishna Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=82cJshYmDWA&t=524s) · 8:44–11:38
 
 ## Media Centre
 

@@ -60,6 +60,24 @@ Oh Mother Sai! You have neither beginning nor end. Kindly illumine our soul and 
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468586276.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-abishek-h)
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909514533.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-viswanath-a-s)
 
+## Video
+
+- [▶ 995 - Antar Jyoth Jalao Sai | Diwali Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SleScDEbP94)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=1257s) · 20:57–25:28
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=29s) · 0:29–5:04
+- [▶ 2594 - Sai Dhyanam Vol - 3 | Ugadi Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FkDzHOz7rUU&t=538s) · 8:58–13:34
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=307s) · 5:07–9:43
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=1032s) · 17:12–21:48
+- [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=29s) · 0:29–5:04
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=622s) · 10:22–14:54
+- [▶ 1845 - Prema Jyothi Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MG-tx3AlK3c&t=0s) · 0:00–4:35
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=378s) · 6:18–10:47
+- [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=1752s) · 29:12–33:43
+- [▶ 1318- Melodious Sai Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=SW5D37aEMcg&t=269s) · 4:29–8:57
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=658s) · 10:58–15:28
+- [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=0s) · 0:00–4:32
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=477s) · 7:57–12:25
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,10 @@ Oh Lord Gopala, You are extolled by various names such as Govinda, Hari and Mur
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081276272.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-govinda-govinda-hare-murare-maayura-mukuta-pitambara-shawri-sung-by-viswanath-a-s)
 - Filled in from here: Tempo
 
+## Video
+
+- [▶ 1681- Rare Old Melodies Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JSfDnqbXCYE&t=1391s) · 23:11–26:18
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

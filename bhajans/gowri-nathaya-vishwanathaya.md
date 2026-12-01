@@ -52,6 +52,9 @@ Obeisance to Lord Shiva, who is the consort of Gowri and the Lord of the univer
 ## Video
 
 - [▶ 373 - Gowrinathaya Vishwanathaya Instrumental | Maha Shivarathri Special |  Radio Sai Bhajans](https://www.youtube.com/watch?v=3e1YG7sgdZU)
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=248s) · 4:08–8:06
+- [▶ 2514 - Instrumental Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-tutW7zZ-gw&t=264s) · 4:24–8:21
+- [▶ 2323 - Sai Bhajans on Veena | Meditative Instrumental Bliss | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7nBn56-no9Q&t=451s) · 7:31–11:28
 
 ---
 

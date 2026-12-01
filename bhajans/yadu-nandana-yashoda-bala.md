@@ -46,6 +46,8 @@ Glory be to You, Oh Lord Krishna, the son of Yadu dynasty, the son of Yashoda, Y
 ## Video
 
 - [▶ 1617 - Must Hear Soothing Krishna Bhajan | Yadunandana Yashoda Bala Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aYEunHwhy1s)
+- [▶ 5 Must Listen Krishna Bhajans | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KDQFV0HHAaM&t=807s) · 13:27–17:28
+- [▶ 2535 - Shakti Vol - 10 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vC7ZEprj4yk&t=280s) · 4:40–8:40
 
 ## Media Centre
 

@@ -46,6 +46,8 @@ Let the Mind dwell incessantly on the Lotus Feet of Hari, let the hands indulge 
 ## Video
 
 - [▶ 1958 - Hari Hari Hari Hari Smaran Karo | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ip2z4hwZx2E)
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=2431s) · 40:31–43:51
+- [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=390s) · 6:30–9:52
 
 ## Media Centre
 

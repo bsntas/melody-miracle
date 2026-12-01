@@ -47,6 +47,20 @@ The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) wh
 ## Video
 
 - [▶ 2276 - Mata Maheshwari Tribhuvana Janani | Eshwaramba Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uyTldtwk0aQ)
+- [▶ 2772 - Sai Bhajanamrutam Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0hh-npRRRM0&t=365s) · 6:05–10:48
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=1533s) · 25:33–30:13
+- [▶ 2707 - Popular Devi Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ph4KBobvytQ&t=329s) · 5:29–10:09
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=553s) · 9:13–13:54
+- [▶ 2641 - Sai Maa Krupa Vol - 4 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YaI08WWVUBs&t=649s) · 10:49–15:30
+- [▶ 2613 - Melodies On Divine Mother Vol - 10 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Gyfv2GnhHCM&t=766s) · 12:46–17:21
+- [▶ 2564 - Divine Devi Bhajans Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=632qXYzZFSI&t=526s) · 8:46–13:26
+- [▶ 2518 - Soothing Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vhdkq6uhKF4&t=1509s) · 25:09–29:50
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=5089s) · 1:24:49–1:29:31
+- [▶ 2501 - Divine Devi Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y8RHw_oWOYk&t=653s) · 10:53–15:24
+- [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=628s) · 10:28–15:09
+- [▶ 2422 - Sai Maa Krupa | Bhajans on Divine Mother | Navaratri Special Offering](https://www.youtube.com/watch?v=dAfJbTgY9iU&t=668s) · 11:08–15:48
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=760s) · 12:40–17:20
+- [▶ 2343 - Popular Devi Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UA9FZGPymlk&t=0s) · 0:00–4:40
 
 ## Media Centre
 

@@ -46,6 +46,18 @@ Let us pay our foremost obeisance and surrender to the Lord of the divine force
 ## Video
 
 - [▶ 55 - Prathama Sharana Gananayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=m8ydY_Vwpk8)
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=934s) · 15:34–18:48
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=0s) · 0:00–3:14
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=0s) · 0:00–3:14
+- [▶ 2488 - Ganesh Vandana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Yn7BHWnVwY&t=1276s) · 21:16–24:35
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=2596s) · 43:16–46:30
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=0s) · 0:00–3:12
+- [▶ 2313 - Melodious Vinayaka Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2KYrUZw33vM&t=878s) · 14:38–17:50
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=985s) · 16:25–19:38
+- [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=0s) · 0:00–3:11
+- [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=28s) · 0:28–3:38
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=27s) · 0:27–3:34
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=26s) · 0:26–3:33
 
 ## Media Centre
 

@@ -55,6 +55,14 @@ Awake us to the inner reality, O bestower of auspiciousness, the supreme Lord w
 ## Video
 
 - [▶ 537 - Jago Jago Jago Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fylNz5M_6RY)
+- [▶ 2745 - Energetic Shankara Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BTJozw1aBQc&t=0s) · 0:00–4:50
+- [▶ 2710 - Powerful Shankara Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nSvUlt96lXs&t=857s) · 14:17–19:08
+- [▶ 2647 - Powerful Shankara Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oMP6KDCij8A&t=0s) · 0:00–4:50
+- [▶ 2584 - Powerful Shankara Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aJfzmhE7P38&t=257s) · 4:17–9:08
+- [▶ 2507 - Powerful Shankara Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cFzaqbYLP88&t=0s) · 0:00–4:50
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=697s) · 11:37–16:27
+- [▶ 1139 - Shiva Kirtan Vol - 2 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=jwKLgiPLUe8&t=0s) · 0:00–4:42
+- [▶ 845 - Divinity Vol - 2 | Shiva Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AmIUA7jDEF0&t=28s) · 0:28–5:05
 
 ## Media Centre
 

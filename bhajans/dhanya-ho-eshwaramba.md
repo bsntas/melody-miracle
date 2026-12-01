@@ -56,6 +56,9 @@ Glory to Thee, O auspicious Mother Eshwaramba, You have gifted Lord Sai to th
 ## Video
 
 - [▶ 83 - Dhanya Ho Eshwaramba | Radio Sai Bhajans](https://www.youtube.com/watch?v=AfLDWmyCkyk)
+- [▶ 2642 - Eswaramma Day Special Offering | Sri Sathya Sai Bhajans #gratitude](https://www.youtube.com/watch?v=DGYmTY2_2hg&t=1241s) · 20:41–25:12
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=3988s) · 1:06:28–1:10:59
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=191s) · 3:11–7:32
 
 ## Media Centre
 

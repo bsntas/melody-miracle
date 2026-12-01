@@ -46,6 +46,24 @@ Chant the name of our dear Lord Sathya Sai. Chant the divine names Madhava, Ke
 ## Video
 
 - [▶ 81 - Sai Nam Bolo Sathya Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ef842UB28Lc)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=2050s) · 34:10–37:53
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=1828s) · 30:28–34:11
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=852s) · 14:12–17:56
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mEU72naD_2c&t=831s) · 13:51–17:35
+- [▶ 2566 - Sai Nama Sankirtana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fg-gtV1vV58&t=1640s) · 27:20–31:04
+- [▶ 2520 - Sai Nama Chintan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fMWgvpTGKoI&t=365s) · 6:05–9:49
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=3442s) · 57:22–1:01:06
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=2566s) · 42:46–46:31
+- [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=2434s) · 40:34–44:15
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=720s) · 12:00–15:43
+- [▶ 1388 - Sai Nithya Smaranam | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=N9JVEyvnYyA&t=812s) · 13:32–17:10
+- [▶ 1338 - Sai Namasmarana Vol - 9 | Sri Sathya Sai Bhajans #Mustlisten](https://www.youtube.com/watch?v=SZunu7VkNkA&t=619s) · 10:19–13:57
+- [▶ 1247 - 5 Popular Sarvadharma Bhajans Vol - 3 | Must Listen | Devotional](https://www.youtube.com/watch?v=S75rlgjr9hU&t=813s) · 13:33–17:12
+- [▶ 1167- Rejuvenating Sai Bhajans Vol 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXuCUqkSWlQ&t=538s) · 8:58–12:37
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=570s) · 9:30–13:06
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=1596s) · 26:36–30:12
+- [▶ 1017 - Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fv-lCRDaRGw&t=572s) · 9:32–13:08
+- [▶ 959 - 5 Vibrant Sarvadharma Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ullr-5yc0jQ&t=568s) · 9:28–13:04
 
 ## Media Centre
 

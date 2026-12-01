@@ -47,6 +47,14 @@ Worship Lord Sai Bhagawan, who has incarnated in the Kali Age to uplift humanity
 ## Video
 
 - [▶ 598 - Bhajo Bhajo Ram Sathya Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UiX56GdWKRE)
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=1674s) · 27:54–31:56
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=1323s) · 22:03–26:05
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=3826s) · 1:03:46–1:07:47
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=732s) · 12:12–16:06
+- [▶ 1317 - Soothing Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYpiKgKINPo&t=0s) · 0:00–3:54
+- [▶ 1140 - Soothing Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b01vobgn4h8&t=0s) · 0:00–3:54
+- [▶ 1021 - Avatara Vaibhavam Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JewUS5nyD8E&t=306s) · 5:06–8:59
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=565s) · 9:25–13:15
 
 ## Media Centre
 

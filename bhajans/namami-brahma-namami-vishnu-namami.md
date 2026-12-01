@@ -44,6 +44,13 @@ I salute Brahma, the God of Creation, prostrate to Lord Vishnu, the God of suste
 ## Video
 
 - [▶ 172 - Namami Brahma Namami Vishnu Namami Maheshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=i7A_aqSzYeg)
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=994s) · 16:34–19:13
+- [▶ 2639 - Sai Naam Sumiran Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MgwOQcBIocM&t=1236s) · 20:36–23:15
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=487s) · 8:07–10:46
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=1282s) · 21:22–23:59
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=1980s) · 33:00–35:40
+- [▶ 1350 - Lilting Sai Bhajans Vol - 13 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hfe3__w9HEY&t=0s) · 0:00–2:32
+- [▶ 1183 - Simple Namavalis Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BPWS-0viAXc&t=0s) · 0:00–2:35
 
 ## Media Centre
 

@@ -47,6 +47,15 @@ We sing the glory of Lord Shiva (Shambho Mahadeva), the one who has consumed th
 ## Video
 
 - [▶ 76 - Shiva Shambho Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yx1UlZzIfso)
+- [▶ 2633 - Vibrant Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AH3LiP0u2fg&t=318s) · 5:18–9:28
+- [▶ 5 Must Listen Shiva Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tef4-IhgXI&t=592s) · 9:52–14:03
+- [▶ 2486 - Vibrant Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Uyuy_8uxs_E&t=253s) · 4:13–8:19
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=2536s) · 42:16–46:26
+- [▶ 2346 - Vibrant Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dk1eNnasxm0&t=766s) · 12:46–16:53
+- [▶ 1700 - Shiva Namasmarana Vol - 8 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o7TJEY4XeeI&t=225s) · 3:45–7:54
+- [▶ 1230 - Shiva Kirtan Vol - 4 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=XUWoV5zT2lk&t=246s) · 4:06–8:08
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=551s) · 9:11–13:18
+- [▶ 5 Popular Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hys1vZEDffM&t=28s) · 0:28–4:30
 
 ## Media Centre
 

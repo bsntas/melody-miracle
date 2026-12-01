@@ -41,6 +41,17 @@ Chant the name of Sai Narayani who rides on the Lion and who is known by many na
 ## Video
 
 - [▶ 234 - Simhavahini Sai Narayani | Radio Sai Bhajans](https://www.youtube.com/watch?v=e3eyG2D3fMc)
+- [▶ 2651 - Powerful Durga Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ_U3jdeoUE&t=1037s) · 17:17–21:16
+- [▶ 2611 - Sai Bhajanamrutam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ued528Z2fxs&t=1191s) · 19:51–23:44
+- [▶ 2546 - Popular Devi Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SJTLyebZn1s&t=477s) · 7:57–11:57
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=4292s) · 1:11:32–1:15:35
+- [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=275s) · 4:35–8:35
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=334s) · 5:34–9:23
+- [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=1237s) · 20:37–24:32
+- [▶ 1231 - Sai Maa Vandana Vol - 3 | Special Devi Bhajans](https://www.youtube.com/watch?v=GJVp3_i9whg&t=360s) · 6:00–9:50
+- [▶ 1106 - Moving Melodies Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1sJYKlpJlo&t=239s) · 3:59–7:57
+- [▶ 966 - Melodious Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Pfzd3LCYJg&t=185s) · 3:05–6:56
+- [▶ 898 - 5 Popular Durga Bhajans | Must Listen | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lRcZgRn-S9s&t=291s) · 4:51–8:44
 
 ## Media Centre
 

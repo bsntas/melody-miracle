@@ -48,6 +48,15 @@ Salutations to Lord Sai who is none other than Lord Shiva (Shankara), the one wh
 ## Video
 
 - [▶ 362 - Shankara Shankara Shankara Shankara Shambho Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=ACr_OPKIphQ)
+- [▶ 2696 - Energetic Shankara Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JJm-T6zuO7M&t=626s) · 10:26–15:13
+- [▶ 2661 - Vibrant Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8zVtJ8Gtuo&t=1134s) · 18:54–23:43
+- [▶ 2612 - Powerful Shankara Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eIAIUJ-U1Iw&t=464s) · 7:44–12:30
+- [▶ 2577 - Energetic Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ajcO5Q4qi3c&t=167s) · 2:47–7:35
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=0s) · 0:00–4:47
+- [▶ 2367 - Vibrant Shiva Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=---_WU40DW4&t=331s) · 5:31–10:19
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=797s) · 13:17–18:04
+- [▶ 1051 - Heart Touching Sai Bhajans Vol - 13 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6z7bZIoEAZY&t=928s) · 15:28–20:17
+- [▶ 954 - Shivoham Vol - 3 | Shiva Consciousness | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9BkzqLIO1jI&t=277s) · 4:37–9:18
 
 ## Media Centre
 

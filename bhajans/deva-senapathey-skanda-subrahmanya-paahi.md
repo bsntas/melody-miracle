@@ -46,6 +46,11 @@ O Lord Subrahmanya (son of Shiva), the chief of the battalion of Gods (Devas), 
 ## Video
 
 - [▶ 1878 - Deva Senapate Skanda Subrahmanya Pahimam | Soothing Muruga Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWBtiHTW5ew)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=3126s) · 52:06–57:23
+- [▶ 2622 - Prasanthi Mandir Bhajans Vol - 22 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AlanlxlYf0&t=2070s) · 34:30–39:46
+- [▶ 2538 - Sai Naam Sumiran Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CKeGyX8013Q&t=2633s) · 43:53–49:09
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=403s) · 6:43–11:50
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=0s) · 0:00–5:15
 
 ## Media Centre
 

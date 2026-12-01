@@ -45,6 +45,10 @@ Hail the Great God, master of the universe, Lord Sai. We pray to that Supreme Lo
 ## Video
 
 - [▶ 17 - Pahi Mahesha Hey Jagadeesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEzWO-_oOuU)
+- [▶ 2759 - Pining Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1zzPrWrmmY&t=802s) · 13:22–16:33
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3379s) · 56:19–59:29
+- [▶ 1263 - Relaxing Sai Bhajans Vol - 11 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WJ5pDyIYCQE&t=675s) · 11:15–14:24
+- [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=781s) · 13:01–16:12
 
 ## Media Centre
 

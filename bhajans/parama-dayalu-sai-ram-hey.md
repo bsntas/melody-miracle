@@ -50,6 +50,18 @@ O Lord Sai, You are the most merciful Lord who incarnated as Rama, son of
 ## Video
 
 - [▶ 282 - Paramadayalu Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=sJb6djtjMVo)
+- [▶ 2706 - Sai Nama Sankirtana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BHfPDBtibm4&t=0s) · 0:00–4:35
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=0s) · 0:00–4:36
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=519s) · 8:39–13:15
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=1450s) · 24:10–28:45
+- [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=339s) · 5:39–10:15
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=1704s) · 28:24–33:00
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=1276s) · 21:16–25:51
+- [▶ 1345 - Glory of Sri Sathya Sai Avatar | Avatar Declaration Day Special Bhajans](https://www.youtube.com/watch?v=kyQHseyTK04&t=1165s) · 19:25–23:55
+- [▶ 1255 - Lilting Sai Bhajans Vol - 12 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=yWXq6Bahi-s&t=135s) · 2:15–6:35
+- [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=1102s) · 18:22–22:57
+- [▶ 1162 - Evergreen Melodies Vol - 6 | Must Listen #evergreen](https://www.youtube.com/watch?v=1rBBeZwwFyk&t=926s) · 15:26–19:54
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=310s) · 5:10–9:35
 
 ## Media Centre
 

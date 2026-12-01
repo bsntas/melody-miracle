@@ -44,6 +44,12 @@ Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava (names
 ## Video
 
 - [▶ 311 - Rama Krishna Govinda Narayana Keshava | Radio Sai Bhajans](https://www.youtube.com/watch?v=qqPpVsfxFjI)
+- [▶ 2702 - Blissful Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jReYtPrSt68&t=1078s) · 17:58–21:04
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=1260s) · 21:00–24:06
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=3106s) · 51:46–54:52
+- [▶ 1235 - Vibrant Sai Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UVhJ3IugaBI&t=229s) · 3:49–6:49
+- [▶ 1081 - Melodious Sai Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans #melody](https://www.youtube.com/watch?v=ln863O87cDs&t=244s) · 4:04–7:03
+- [▶ 961 - Blissful Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WIcbbgnCCQg&t=916s) · 15:16–18:14
 
 ## Media Centre
 

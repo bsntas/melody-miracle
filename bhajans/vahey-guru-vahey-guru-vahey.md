@@ -64,6 +64,21 @@ Always chant the names of the Divine Preceptor Vahey Guru, Lords Rama, Krishna,
 - [▶ 2508 - Vaheguru Vaheguru Vaheguruji Bolo | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=waRVglKMPak)
 - [▶ 1927 - Vaheguru Vaheguru Vaheguru Ji Bolo|Buddha Poornima Special |Baba Sings|Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X4kh7By-XYg)
 - [▶ 262 - Vaheguru Vaheguru Vaheguruji Bolo | Radio Sai Bhajans](https://www.youtube.com/watch?v=1WhKbgW0BhU)
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=1668s) · 27:48–29:54
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=964s) · 16:04–19:22
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=1748s) · 29:08–33:01
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=2078s) · 34:38–38:30
+- [▶ 1607 - Divya Nama Japam - 7 | Must Listen](https://www.youtube.com/watch?v=nmosGW5rA5g&t=1356s) · 22:36–26:33
+- [▶ 1394 - Sai Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=67efP-T4khc&t=971s) · 16:11–20:12
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=1433s) · 23:53–27:44
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=2733s) · 45:33–49:34
+- [▶ 1245 - Sai Guru Prarthana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3S3Qk_NTVio&t=1267s) · 21:07–25:08
+- [▶ 1188 - Buddham Sharanam Gacchami | Buddha Poornima Special Bhajans #buddhapoornima](https://www.youtube.com/watch?v=VeXomgGx5PI&t=1276s) · 21:16–26:44
+- [▶ 1121 - Guru Sankirtan | Thursday Special Video #guruvar #gurubhajan](https://www.youtube.com/watch?v=keYxILHZiyM&t=971s) · 16:11–20:12
+- [▶ 1093 - Guru Krupa Vol  - 5  | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=psc7IyZrqEI&t=820s) · 13:40–17:41
+- [▶ 1039 - Datta Guru Vandana | Sri Dattatreya Jayanthi Special | Must Listen](https://www.youtube.com/watch?v=IEsxSrF67Ys&t=881s) · 14:41–18:42
+- [▶ 931 - Sri Sathya Sai Avatar Bhajans Vol - 8 | In His Divine Voice](https://www.youtube.com/watch?v=UQH2jakUTL8&t=1028s) · 17:08–21:06
+- [▶ 924 - Baba Sings Vol - 7 | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=my6x8J-MqiA&t=630s) · 10:30–14:20
 
 ## Media Centre
 

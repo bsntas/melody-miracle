@@ -56,6 +56,15 @@ O Lord Sai, You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavir, Rama, K
 ## Video
 
 - [▶ 721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8QdYCJW9Bk)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=1382s) · 23:02–25:33
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=1519s) · 25:19–27:48
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=329s) · 5:29–7:58
+- [▶ 1135 - Divinity Vol - 10 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=pE_yADx18lE&t=291s) · 4:51–7:10
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=1033s) · 17:13–19:31
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=1812s) · 30:12–32:32
+- [▶ 959 - 5 Vibrant Sarvadharma Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ullr-5yc0jQ&t=997s) · 16:37–19:07
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=995s) · 16:35–18:53
+- [▶ 884 - Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pn5FTk9IGk0&t=1041s) · 17:21–19:51
 
 ## Media Centre
 

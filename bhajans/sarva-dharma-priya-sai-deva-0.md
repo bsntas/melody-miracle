@@ -40,6 +40,16 @@ Sathya Dharma Shanthi Prema Dayi
 
 Glory to you Oh Lord Sai who protects and nourishes all faiths and religions. Glory to the Eternal one who is the embodiment of Christ, Mohammad, Buddha and Mahavira Nanak, Zohrashtra and Shankara. Glory to you Oh Lord Sai who bestows and sustains Truth, Peace and Love.
 
+## Video
+
+- [▶ 1529 - Sarvadharma priya Sai Deva | Sri Sathya Sai Bhajans #eid Special](https://www.youtube.com/watch?v=EMFjBUkhr2g)
+- [▶ 2694 - Soothing Sarvadharma Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_7a19fboczM&t=1047s) · 17:27–21:00
+- [▶ 2542 - Popular Multifaith Bhajans Vol - 7 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ilTJmiKoo40&t=742s) · 12:22–16:14
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=224s) · 3:44–7:36
+- [▶ 2326 - Soothing Sarvadharma Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vWc7ep0ZYTg&t=0s) · 0:00–3:52
+- [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=274s) · 4:34–8:26
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=1113s) · 18:33–22:20
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

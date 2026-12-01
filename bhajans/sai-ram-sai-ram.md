@@ -49,6 +49,10 @@ Chant the name of Lord Sai Ram who resides in Parthi. He is Lord Rama, the conso
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-ram.mp3)
 
+## Video
+
+- [▶ 1017 - Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fv-lCRDaRGw&t=28s) · 0:28–3:57
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

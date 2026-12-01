@@ -45,6 +45,22 @@ Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the
 ## Video
 
 - [▶ 79 - Datta Guru Datta Guru | Radio Sai Bhajans](https://www.youtube.com/watch?v=J3AOJsqZZNA)
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=4367s) · 1:12:47–1:15:31
+- [▶ 2671 - Divine Guru Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S7g2GaSCjeQ&t=1614s) · 26:54–29:38
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=1461s) · 24:21–27:05
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=3124s) · 52:04–54:46
+- [▶ 2405 - Guru Krupa Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C6R-bFFBb8o&t=1907s) · 31:47–34:27
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=2439s) · 40:39–43:20
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=4182s) · 1:09:42–1:12:26
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=2571s) · 42:51–45:34
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1499s) · 24:59–27:45
+- [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=1952s) · 32:32–35:06
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=2338s) · 38:58–41:35
+- [▶ 1284- Rare Old Melodies Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jxr_oE40BzQ&t=0s) · 0:00–2:38
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=1296s) · 21:36–24:13
+- [▶ 1039 - Datta Guru Vandana | Sri Dattatreya Jayanthi Special | Must Listen](https://www.youtube.com/watch?v=IEsxSrF67Ys&t=26s) · 0:26–3:01
+- [▶ 904 - Guru Vandana Vol - 8 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vBOnPeoEH4I&t=690s) · 11:30–14:07
+- [▶ 10 Popular Guru Bhajans | Thursday Special Video | Sai Bhajans](https://www.youtube.com/watch?v=oqrUtRiJhxs&t=1954s) · 32:34–35:11
 
 ## Media Centre
 

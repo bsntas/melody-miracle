@@ -47,6 +47,17 @@ O Lord Krishna, You are the Lord of Meera, You are the beloved of Radha and th
 ## Video
 
 - [▶ 2315 - Meera Nath Hare Giridhari | Soothing Must Hear Krishna Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rJrKThXoRSA)
+- [▶ 2774 - Krishna Namamrutham Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n_jvX_c42V0&t=0s) · 0:00–3:10
+- [▶ 2742 - Krishna Namamrutham Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UP0ji5FOt3k&t=312s) · 5:12–8:20
+- [▶ 2683 - Krishna Namamrutham Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6JScTITuMjo&t=650s) · 10:50–13:57
+- [▶ 2644 - Melodious Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IGB3F7Q5-7k&t=923s) · 15:23–18:31
+- [▶ 2606 - Melodious Krishna Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dQWACpQrDv0&t=0s) · 0:00–3:00
+- [▶ 2572 - Krishna Namamrutham Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX2JFp7_MEY&t=0s) · 0:00–3:09
+- [▶ 2515 - Top 10 Bhajans Of 2025 | New Year Special Offering | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GaoKCkQBqRU&t=2413s) · 40:13–43:21
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=0s) · 0:00–3:07
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=0s) · 0:00–3:08
+- [▶ 2403 - Soulful Krishna Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obHbn0rmV88&t=0s) · 0:00–3:00
+- [▶ 2334 - Melodious Krishna Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wSH-4BHTu7M&t=1210s) · 20:10–23:12
 
 ## Media Centre
 

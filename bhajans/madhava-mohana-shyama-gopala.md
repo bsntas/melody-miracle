@@ -59,6 +59,10 @@ Lord Gopala who had taken birth in the Dwapara age, Lord of Meera, son of Nanda 
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707849031343.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-shyama-gopala)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_219_MADHAV_MOHAN_SHYAM_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-mohana-shyama-gopala-5f6d81e29e4c999cabb090f0)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=896s) · 14:56–17:15
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

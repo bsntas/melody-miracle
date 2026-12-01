@@ -59,6 +59,15 @@ O merciful Lord Rama, beloved son of King Dasharatha, You are an ocean of merc
 - **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414990988.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-dasha-mukha-sung-by-srinivasulu)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_06_DASARATHA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-dasha-mukha-5f6d81e29e4c999cabb08b02)
 
+## Video
+
+- [▶ 1732 - Dasharatha Nandana Rama Dayasagara Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jh2G-vH_2nw)
+- [▶ 2732 - Pining Rama Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sISK6seyBKU&t=638s) · 10:38–15:12
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=2358s) · 39:18–43:52
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=4355s) · 1:12:35–1:17:09
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=3618s) · 1:00:18–1:04:51
+- [▶ 2452 - Rama Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XCxDTCNcbLE&t=745s) · 12:25–16:59
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

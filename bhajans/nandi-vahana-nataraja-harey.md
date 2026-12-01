@@ -54,6 +54,12 @@ O Lord Shiva who rides the divine bull Nandi, You are the Lord of cosmic dance
 ## Video
 
 - [▶ 341 - Nandi Vahana Nataraja Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=PmKMsUa0Z0w)
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=165s) · 2:45–7:01
+- [▶ 21 Popular Shiva Bhajans | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ifaq-GQS4JI&t=2544s) · 42:24–46:40
+- [▶ 1637 - Peaceful Sai Bhajans Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ncMRYMmhy6Y&t=652s) · 10:52–15:06
+- [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=299s) · 4:59–9:12
+- [▶ 961 - Blissful Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WIcbbgnCCQg&t=507s) · 8:27–12:36
+- [▶ 853 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jwblObvH6AQ&t=1058s) · 17:38–21:55
 
 ## Media Centre
 

@@ -46,6 +46,17 @@ Victory to Mother Sharada (Saraswathi) who resides in our speech, who is the em
 ## Video
 
 - [▶ 39 - Sharade Jaya Sharade Vagvilasini  Sharade­ | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_aYglQ_8Wo4)
+- [▶ 2539 - Sri Saraswathi Vandana | Vasant Panchami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y7PLd03tjSA&t=1458s) · 24:18–27:24
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=3866s) · 1:04:26–1:07:32
+- [▶ 1719 - Melodies On Divine Mother Vol - 5 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HbSh6hP1is&t=1543s) · 25:43–28:58
+- [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=997s) · 16:37–19:40
+- [▶ 1647 - Soothing Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ptqDb7atQYk&t=388s) · 6:28–9:33
+- [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=388s) · 6:28–9:33
+- [▶ 1227 - Soothing Melodies Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlsVVFSSSNU&t=1103s) · 18:23–21:36
+- [▶ 1216 - Divine Melodies Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBjdkV3OTmk&t=787s) · 13:07–16:11
+- [▶ 1088 - Saraswathi Aradhana | Vasant Panchami Special | Sri Sathya Sai Bhajans #vasantpanchami](https://www.youtube.com/watch?v=wVo3edSxmfA&t=1577s) · 26:17–29:29
+- [▶ 1073 - Sublime Sai Bhajans Vol - 11  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z7S09TPlrsw&t=848s) · 14:08–17:14
+- [▶ 976 - Soothing Saraswathi Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AiHyzrrEo4c&t=814s) · 13:34–16:39
 
 ## Media Centre
 

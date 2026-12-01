@@ -51,6 +51,14 @@ O Lord Sai, hear my prayers, You are the boon bestowing Lord of Parthi and Bri
 ## Video
 
 - [▶ 288 - O Bhagawan O Bhagawan Araj Suno Mere Sai Bhagawan | Radio Sai Bhajans](https://www.youtube.com/watch?v=XdgTBmNS7-8)
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=1052s) · 17:32–22:08
+- [▶ 2583 - Sai Nama Chintan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yiRrGyBgd0A&t=1365s) · 22:45–27:20
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=2795s) · 46:35–51:10
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=2015s) · 33:35–38:10
+- [▶ 1397 - Meditative Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EfJeRe5R2q8&t=810s) · 13:30–18:00
+- [▶ 1100 - Sai Glory | Thursday Special Video | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=AsPP9w9o7QE&t=831s) · 13:51–18:23
+- [▶ 1029 - Pining Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6dOQ7-haDOY&t=349s) · 5:49–10:22
+- [▶ 934 - Pining Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3IwzXozIICs&t=649s) · 10:49–15:17
 
 ## Media Centre
 

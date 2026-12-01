@@ -47,6 +47,10 @@ Victory to Lord Rama, who was born in Raghu dynasty and who held the great Kodan
 ## Video
 
 - [▶ 96 - Kodanda Rama Raghava | Sri Sathya Sai Bhajans | Narasimha Jayanthi](https://www.youtube.com/watch?v=VghBQnxXKzo)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=4469s) · 1:14:29–1:18:10
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=2307s) · 38:27–42:08
+- [▶ 1660 - Sai Guru Prarthana Vol - 5 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JB3YTGvDeVw&t=174s) · 2:54–6:31
+- [▶ 1280- Soulful Prayer Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BaGy18O0VoY&t=804s) · 13:24–17:09
 
 ## Media Centre
 

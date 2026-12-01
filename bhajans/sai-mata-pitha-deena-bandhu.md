@@ -60,6 +60,11 @@ O Lord Sai, You are the mother, father, kith, kin and friend of the forlorn. A
 ## Video
 
 - [▶ 2200 - Sai Mata Pita Deena Bandhu Sakha - Unplugged | Ladies day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXzF-SVqKqE)
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=534s) · 8:54–13:29
+- [▶ 5 Must Listen Ladies Day Special Offerings Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qQqk4chbszc&t=822s) · 13:42–18:18
+- [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=685s) · 11:25–15:54
+- [▶ 2382 - Shakti Vol - 8 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TgYDsz2EkSk&t=0s) · 0:00–4:31
+- [▶ 2339 - Divine Lullabies Vol - 2 | Relaxing Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZtAtmNcAVec&t=693s) · 11:33–16:09
 
 ## Media Centre
 

@@ -50,6 +50,18 @@ O Lord, we worship Your Holy Feet that frees us from the continuous cycle of bir
 - [▶ 2173 - Bhava Bhaya Harana Vandita Charana | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BsLAyAsIRzE)
 - [▶ 409 - Bhava Bhaya Harana | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=IkP9vzFnKKo)
 - [▶ 54 - Bhava Bhaya Harana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ewq4wIimHWo)
+- [▶ 2782 - Baba Sings Vol - 5 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pTCLyV3TzuU&t=929s) · 15:29–18:12
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=661s) · 11:01–13:27
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=4819s) · 1:20:19–1:23:04
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=2447s) · 40:47–43:16
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=800s) · 13:20–15:46
+- [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=866s) · 14:26–16:52
+- [▶ 5 Popular Krishna Bhajans Vol - 5 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1C3frnTNzlA&t=827s) · 13:47–16:30
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=1266s) · 21:06–23:32
+- [▶ 1037 - Sri Sathya Sai Avatar Bhajans Vol - 9 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=blIFty7ndOo&t=852s) · 14:12–17:01
+- [▶ 946 - Baba Sings Krishna Bhajans Vol - 2 | Thursday Special Video](https://www.youtube.com/watch?v=kopz8LcNjgw&t=581s) · 9:41–12:30
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=1263s) · 21:03–23:30
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=1092s) · 18:12–20:37
 
 ## Media Centre
 

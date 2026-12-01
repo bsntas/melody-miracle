@@ -45,6 +45,21 @@ Protect me Oh Lord Ganesha, the destroyer of all obstacles, the son of Parvathi,
 ## Video
 
 - [▶ 89 - Tum Ho Vighna Vinasha Ganesha | Radio Sai Bhajans](https://www.youtube.com/watch?v=FUwEgxkcefs)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=876s) · 14:36–18:27
+- [▶ 2712 - Vighneshwara Prarthana Vol - 5 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=duP24cqCGAw&t=0s) · 0:00–3:51
+- [▶ 2649 - Soothing Ganesha Bhajans Vol - 7 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E7yY05YbjDI&t=1297s) · 21:37–25:32
+- [▶ 5 Popular Ganesha Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hQisv-aR9Os&t=404s) · 6:44–10:34
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_I8rJMrnzOA&t=852s) · 14:12–18:02
+- [▶ 2488 - Ganesh Vandana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Yn7BHWnVwY&t=631s) · 10:31–14:19
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=798s) · 13:18–17:08
+- [▶ 2404 - Ganapathi Vandana Vol - 11 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h-kPPNCruwI&t=203s) · 3:23–7:13
+- [▶ 5 Popular Ganesha Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4i83jwhJEf0&t=310s) · 5:10–9:03
+- [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=0s) · 0:00–3:50
+- [▶ 1772 - Ganesh Vandana Vol - 8 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=M109ScV_SSQ&t=493s) · 8:13–12:05
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=420s) · 7:00–10:40
+- [▶ 1236 - Peaceful Sai Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S5f5pLjWQLQ&t=0s) · 0:00–3:48
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1447s) · 24:07–27:53
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=279s) · 4:39–8:26
 
 ## Media Centre
 

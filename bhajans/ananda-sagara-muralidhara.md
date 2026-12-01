@@ -47,6 +47,8 @@ O Lord Krishna, You are the ocean of bliss and the one who plays captivating mu
 ## Video
 
 - [▶ 2490 - Ananda Sagara Muralidhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E3hnQ18gOhQ)
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=1256s) · 20:56–24:20
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=4644s) · 1:17:24–1:20:48
 
 ## Media Centre
 

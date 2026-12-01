@@ -55,6 +55,16 @@ Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth
 ## Video
 
 - [▶ 1871 - Sathya Dharma Shanthi Prema Swaroopa Prasanthi Nilaya Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JljNT5cROO0)
+- [▶ 2681 - Sai Nama Sankirtana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rj4KVXhNKbI&t=1953s) · 32:33–36:57
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=8776s) · 2:26:16–2:30:40
+- [▶ 2542 - Popular Multifaith Bhajans Vol - 7 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ilTJmiKoo40&t=1250s) · 20:50–25:14
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=151s) · 2:31–6:43
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=2403s) · 40:03–44:27
+- [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=2118s) · 35:18–39:42
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=1989s) · 33:09–37:33
+- [▶ 2373 - Sai Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TMX7yjzipG8&t=2367s) · 39:27–43:48
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=2361s) · 39:21–43:59
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=620s) · 10:20–14:43
 
 ## Media Centre
 

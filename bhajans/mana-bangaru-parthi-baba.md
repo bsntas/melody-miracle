@@ -45,6 +45,9 @@ Our dearest Baba of Parthi, the indweller of all beings, has a charming face and
 ## Video
 
 - [▶ 1144 - Mana Bangaru Parthi Baba | Ugadi Festival Special | #ugadi2022](https://www.youtube.com/watch?v=2AkLMggkLfU)
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=1970s) · 32:50–36:31
+- [▶ 2594 - Sai Dhyanam Vol - 3 | Ugadi Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FkDzHOz7rUU&t=0s) · 0:00–4:14
+- [▶ 1266 - Divine Melodies Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l4fEbY1p4Fk&t=0s) · 0:00–3:35
 
 ## Media Centre
 

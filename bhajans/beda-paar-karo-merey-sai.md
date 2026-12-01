@@ -52,6 +52,18 @@ O Lord Sai, uplift and help us cross the ocean of life and death. You are Alla
 ## Video
 
 - [▶ 153 - Beda Par Karo Mere Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=t-LSINbw8yo)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=1121s) · 18:41–23:02
+- [▶ 2706 - Sai Nama Sankirtana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BHfPDBtibm4&t=275s) · 4:35–8:57
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=1236s) · 20:36–24:58
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=1038s) · 17:18–21:40
+- [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=1503s) · 25:03–29:24
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=2290s) · 38:10–42:32
+- [▶ 1724 - Sai Nithya Smaranam Vol - 6  | Contemplate On Sai Through Bhajans | Guruvar Special](https://www.youtube.com/watch?v=HcDDa6IkZ1o&t=1438s) · 23:58–28:14
+- [▶ 1687 - Divya Namasankirtan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ycOx1nxj10&t=0s) · 0:00–4:21
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=937s) · 15:37–19:55
+- [▶ 1410 - 5 Vibrant Sarvadharma Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HudDPgsKoI&t=932s) · 15:32–20:00
+- [▶ 1251 - Sai Glory Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uK7Q7WWlW_A&t=423s) · 7:03–11:18
+- [▶ 1107 - Bhajan Bliss Vol - 12 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=XtCtcsnI5YQ&t=628s) · 10:28–14:44
 
 ## Media Centre
 

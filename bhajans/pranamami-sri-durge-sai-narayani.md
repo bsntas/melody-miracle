@@ -47,6 +47,20 @@ We offer our obeisance to You, Mother Durga (Sister of Vishnu), Jagad Ambe (the
 - [▶ 1219 - Pranamami Sri Durge Sai Narayani | Soothing Devi Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ylrw5gge65k)
 - [▶ 702 - Pranamami Sri Durge | Soothing Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cn0IijUG3bE)
 - [▶ Pranamami Sri Durge | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #9](https://www.youtube.com/watch?v=Oz3Mw2_3V9g)
+- [▶ 2714 - Powerful Durga Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jknIV_fBu18&t=0s) · 0:00–4:05
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=1267s) · 21:07–25:12
+- [▶ 2658 - Divine Darshan | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AnFyiHRPt4I&t=0s) · 0:00–4:08
+- [▶ 2564 - Divine Devi Bhajans Vol - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=632qXYzZFSI&t=284s) · 4:44–8:46
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=2827s) · 47:07–51:11
+- [▶ 2427 - Salutations to Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHnmu_vwtkU&t=302s) · 5:02–9:05
+- [▶ 2323 - Sai Bhajans on Veena | Meditative Instrumental Bliss | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7nBn56-no9Q&t=0s) · 0:00–4:07
+- [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=0s) · 0:00–4:05
+- [▶ 1774 - Blissful Devi Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayerful](https://www.youtube.com/watch?v=XT26UBv69z8&t=326s) · 5:26–9:33
+- [▶ 1595 - Soothing Devi Bhajans Vol - 9 |  Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vWyGZUk5M_g&t=0s) · 0:00–4:03
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=874s) · 14:34–18:30
+- [▶ 1252 - Meditative Devi bhajans vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o5rso34TYjw&t=798s) · 13:18–17:15
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=1640s) · 27:20–31:27
+- [▶ 846 - Prathah Smaranam Sai Ramam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZGmlCQ7XB6U&t=870s) · 14:30–18:42
 
 ## Media Centre
 

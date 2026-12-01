@@ -47,6 +47,8 @@ Glory to You, Lord Krishna. You are the slayer of demon Mura and the one who m
 ## Video
 
 - [▶ 1866 - Madhuvana Sanchari Shyama Murari | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmARB5_av6k)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=712s) · 11:52–14:31
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=0s) · 0:00–2:31
 
 ## Media Centre
 

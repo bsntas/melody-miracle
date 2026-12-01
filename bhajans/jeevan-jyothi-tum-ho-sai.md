@@ -48,6 +48,20 @@ You are the Lamp of Life O Lord Sai, light in us the lamp of Love. Enlighten o
 ## Video
 
 - [▶ 257 - Jeevan Jyothi Tum Ho Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=VcjX3n8NOc4)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=1528s) · 25:28–31:47
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=1715s) · 28:35–35:00
+- [▶ 2653 - Divya Namasankirtan Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qDr8rU60-v4&t=302s) · 5:02–11:27
+- [▶ 2534 - Sai Bhakti Geet Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VFOKn6XlBI&t=611s) · 10:11–16:36
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=275s) · 4:35–11:00
+- [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=304s) · 5:04–11:28
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=527s) · 8:47–15:12
+- [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=1582s) · 26:22–32:32
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=0s) · 0:00–6:18
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=1780s) · 29:40–35:56
+- [▶ 1261 - Guru Krupa Vol - 7 | Thursday Special Video | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=gqZc1Yw1pnw&t=737s) · 12:17–18:34
+- [▶ 10 Most Popular Sai Bhajans | Must Listen | Aradhana Day Eve Offering](https://www.youtube.com/watch?v=A78nCWJfK6s&t=1753s) · 29:13–35:32
+- [▶ 994 - Prema Jyothi | Lamp of Love | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HeqMAFBIDeQ&t=28s) · 0:28–6:41
+- [▶ 876 - Divya Jyothi | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=adyhlD4Kh3I&t=323s) · 5:23–11:40
 
 ## Media Centre
 

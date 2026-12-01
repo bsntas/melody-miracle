@@ -49,6 +49,21 @@ O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us
 ## Video
 
 - [▶ 351 - Baba Aao Mere Kirtan Mein | Radio Sai Bhajans](https://www.youtube.com/watch?v=fzNBP7CXKWE)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=2138s) · 35:38–39:37
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=1727s) · 28:47–32:50
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=1543s) · 25:43–29:47
+- [▶ 2534 - Sai Bhakti Geet Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VFOKn6XlBI&t=2148s) · 35:48–39:51
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=2601s) · 43:21–47:28
+- [▶ 2394 - Sai Smaran Vol - 8 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FVUCFsQmmQA&t=994s) · 16:34–20:36
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=2552s) · 42:32–46:35
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=576s) · 9:36–13:40
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=277s) · 4:37–8:27
+- [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=0s) · 0:00–3:51
+- [▶ 1590 - Bhajan Bliss Vol - 20 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=k23lx8UkKSk&t=1366s) · 22:46–26:48
+- [▶ 1349 - Atma Jyothi | Diwali Special Bhajans | Must Listen](https://www.youtube.com/watch?v=fgfoeso9a0g&t=1685s) · 28:05–32:02
+- [▶ 1177 - Hymns of Sai | Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XIVpmieVfNw&t=191s) · 3:11–7:09
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=473s) · 7:53–11:48
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=1033s) · 17:13–21:09
 
 ## Media Centre
 

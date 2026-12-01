@@ -43,6 +43,11 @@ We praise the Lord Sathya Sai Shiva Shankara-The One who is Auspicious, Captivat
 ## Video
 
 - [▶ 530 - Gangadhara Hara Gangadhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AE0qsxTfqIg)
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=3836s) · 1:03:56–1:06:51
+- [▶ 9 Vibrant Shiva Bhajans | Sri Sathya Sai Bhajans | Must Listen](https://www.youtube.com/watch?v=vaL3VwvASNU&t=1661s) · 27:41–30:35
+- [▶ 1707 - Shiva Vandana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F5lfQd9VTdQ&t=925s) · 15:25–18:05
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=2043s) · 34:03–36:50
+- [▶ 935 - Drive with Sri Sathya Sai Vol - 2 | Road trip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bu20BBqNLpc&t=1089s) · 18:09–20:55
 
 ## Media Centre
 

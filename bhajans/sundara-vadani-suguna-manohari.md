@@ -50,6 +50,20 @@ Chant the name 'Om Shakthi Om' repeatedly, which extols the Divine Mother as Ma
 ## Video
 
 - [▶ 115 - Sundara Vadani Suguna Manohari | Radio Sai Bhajans](https://www.youtube.com/watch?v=wph2ZBqizE8)
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=2548s) · 42:28–46:34
+- [▶ 2616 - Popular Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KCx_BeyEYLU&t=302s) · 5:02–9:09
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=1923s) · 32:03–36:09
+- [▶ 2427 - Salutations to Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHnmu_vwtkU&t=1288s) · 21:28–25:34
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=2961s) · 49:21–53:45
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=1687s) · 28:07–32:13
+- [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=1180s) · 19:40–23:45
+- [▶ 1354 - Divine Melodies Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPj5nQqC1Yc&t=782s) · 13:02–17:00
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=1475s) · 24:35–28:44
+- [▶ 1226- Soulful Prayer Vol - 6 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_Od2nncRxhM&t=781s) · 13:01–17:00
+- [▶ 1054 - Soothing Devi Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k4--1ULn6f8&t=318s) · 5:18–9:17
+- [▶ 996 - Blissful Devi Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHQrjTBRO1Q&t=943s) · 15:43–19:50
+- [▶ 947 - Devi Aradhana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zr-kSETaLVc&t=1060s) · 17:40–21:48
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=253s) · 4:13–8:12
 
 ## Media Centre
 

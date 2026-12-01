@@ -45,6 +45,29 @@ Our Salutations to the Preceptor and Lord of Lords Sathya Sai. Protect me O Shi
 ## Video
 
 - [▶ 344 - Jaya Guru Deva Prabhu Sai Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=UqhKx6R9h3Q)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=470s) · 7:50–11:26
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=1899s) · 31:39–35:15
+- [▶ 2671 - Divine Guru Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S7g2GaSCjeQ&t=219s) · 3:39–7:15
+- [▶ 2552 - Guru Krupa Vol - 15 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0E3xvE2u8u8&t=1131s) · 18:51–22:25
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=944s) · 15:44–19:19
+- [▶ 2440 - Guru Krupa Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E9FBYqzvvV4&t=538s) · 8:58–12:33
+- [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=2037s) · 33:57–37:32
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=1636s) · 27:16–30:52
+- [▶ 1786 - Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NOSB8uL6C_M&t=1087s) · 18:07–21:41
+- [▶ 1773 - Sai Guru Chintanam Vol - 7 | Sri Sathya Sai Bhajans | Thursday Special](https://www.youtube.com/watch?v=ftuNDnnEkF4&t=470s) · 7:50–11:26
+- [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=512s) · 8:32–12:08
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=1352s) · 22:32–26:08
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=1268s) · 21:08–24:33
+- [▶ 1665 - Guru Vandana | Teachers Day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-6NEQRtecig&t=553s) · 9:13–12:43
+- [▶ 1625 - Meditative Guru Bhajans Vol - 3 | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=utpP03LBIWs&t=1840s) · 30:40–34:09
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=1626s) · 27:06–30:38
+- [▶ 1394 - Sai Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=67efP-T4khc&t=760s) · 12:40–16:11
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=760s) · 12:40–16:10
+- [▶ 1240 - Guru Sankirtan Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ctoAdcubdHg&t=0s) · 0:00–3:30
+- [▶ 1170 - Meditative Guru Bhajans vol - 2 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iQJsZIM2xRk&t=1118s) · 18:38–22:08
+- [▶ 1121 - Guru Sankirtan | Thursday Special Video #guruvar #gurubhajan](https://www.youtube.com/watch?v=keYxILHZiyM&t=761s) · 12:41–16:11
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=191s) · 3:11–6:40
+- [▶ 859 - Shiva Aradhana Vol - 10 | Sri Sathya Sai Bhajans | Monday Special Video](https://www.youtube.com/watch?v=8Ie-ffKvulw&t=208s) · 3:28–6:55
 
 ## Media Centre
 

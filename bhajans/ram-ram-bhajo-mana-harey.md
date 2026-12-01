@@ -50,6 +50,13 @@ O mind, worship Lord Rama of the Raghu Dynasty. The Lord of Sita, Lord Rama, d
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ram_Ram_Bhajoman_Hare_Hare_Karaoke_Ladies_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Ram_Ram_Bhajoman_Hare_Hare_Karaoke_Ladies_A_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 286 - Ram Ram Bhajoman Hare Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=votjQoQqhiQ)
+- [▶ 2645 - Jai Sri Ram Vol - 9 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BdWNXtMY01A&t=1136s) · 18:56–22:33
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=2410s) · 40:10–43:48
+- [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=895s) · 14:55–18:33
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

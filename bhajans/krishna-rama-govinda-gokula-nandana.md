@@ -47,6 +47,19 @@ Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the
 ## Video
 
 - [▶ 401 - Krishna Rama Govinda Gokula Nandana Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=VQNIxDfHeo0)
+- [▶ 2644 - Melodious Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IGB3F7Q5-7k&t=699s) · 11:39–15:23
+- [▶ 2618 - Divya Namasankirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejnKEsWTRsE&t=1787s) · 29:47–32:31
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=1805s) · 30:05–33:45
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=586s) · 9:46–13:25
+- [▶ 2522 - Krishna Namamrutham | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ppk0kMbVs38&t=1009s) · 16:49–20:32
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=3789s) · 1:03:09–1:06:53
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=1706s) · 28:26–32:07
+- [▶ 9 Must Listen Sai Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=x6FBctNrdUA&t=1035s) · 17:15–20:56
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1618s) · 26:58–30:37
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=1725s) · 28:45–32:16
+- [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=873s) · 14:33–18:19
+- [▶ 912 - Bhajan Bliss Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ai3X_ZPRsLY&t=330s) · 5:30–9:05
+- [▶ 878 - Classic Bhajans Vol -13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c-xxST1RwDk&t=28s) · 0:28–4:00
 
 ## Media Centre
 

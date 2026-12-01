@@ -42,6 +42,14 @@ Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let t
 ## Video
 
 - [▶ 51 - Nache Tribhanga Krishna Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sXYLyt7ga6s)
+- [▶ 2522 - Krishna Namamrutham | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ppk0kMbVs38&t=845s) · 14:05–16:49
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=1793s) · 29:53–32:37
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=705s) · 11:45–14:30
+- [▶ 1168 - Blissful Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ImLJaFC_viw&t=231s) · 3:51–6:34
+- [▶ 1099 -  5 Popular Krishna Bhajans Vol - 2 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mhwyrGqvE4A&t=758s) · 12:38–15:20
+- [▶ 1001 - Krishna Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uVeDipOFxqc&t=262s) · 4:22–7:03
+- [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=711s) · 11:51–14:33
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=2090s) · 34:50–37:37
 
 ## Media Centre
 

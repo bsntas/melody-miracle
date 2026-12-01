@@ -54,6 +54,10 @@ Sing in praise of Lord Gopala (Krishna), the playful son of Nanda and the one
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472145420.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-prabhu-giridhari-natavara-nandalala-sung-by-abishek-h)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_08_JAI_JAI_PRABHU_GIRIDHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-prabhu-giridhari-5f6d81e29e4c999cabb08ec0)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1773s) · 29:33–30:37
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

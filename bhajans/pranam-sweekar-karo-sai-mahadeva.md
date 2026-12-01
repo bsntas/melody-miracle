@@ -47,6 +47,16 @@ Accept our salutations O Sai, the Lord of Gods, You are verily the Supreme One,
 ## Video
 
 - [▶ 300 - Pranam Sweekar Karo Sai Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=xq2xowYGs8o)
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=651s) · 10:51–16:27
+- [▶ 5 Must Listen Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AY-RntY9s8k&t=246s) · 4:06–9:43
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=425s) · 7:05–12:42
+- [▶ 2388 - Energetic Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SzD95phLKjQ&t=518s) · 8:38–14:14
+- [▶ 2345 - Sai Nithya Smaranam Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EYMpInBgSp8&t=2030s) · 33:50–39:21
+- [▶ 1366 - Divinity Vol - 15 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=yyI0Jnweupc&t=0s) · 0:00–5:30
+- [▶ 1302- Sai Melodies | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=2FOzcsBkXMk&t=0s) · 0:00–5:27
+- [▶ 1217 - Top 10 Most Viewed Bhajans | Popular Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=V3t1yqKklpw&t=1950s) · 32:30–37:57
+- [▶ 1171 - Sai Glory Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WSeVfrEKqfU&t=610s) · 10:10–15:38
+- [▶ 1041 - Rejuvenating Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l6Ku8B-e9FU&t=26s) · 0:26–5:51
 
 ## Media Centre
 

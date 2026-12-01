@@ -55,6 +55,13 @@ This song extols the attributes associated with Lord Sai who is none other than
 ## Video
 
 - [▶ 104 -  Shiva Shiva Shambho Tandava Priyakara | Radio Sai Bhajans](https://www.youtube.com/watch?v=hdhdU5PMUKI)
+- [▶ 2724 - Vibrant Shiva Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lYHw7MoUgk4&t=1316s) · 21:56–24:50
+- [▶ 2577 - Energetic Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ajcO5Q4qi3c&t=0s) · 0:00–2:47
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=4011s) · 1:06:51–1:09:37
+- [▶ 1350 - Lilting Sai Bhajans Vol - 13 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hfe3__w9HEY&t=327s) · 5:27–8:08
+- [▶ 1183 - Simple Namavalis Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BPWS-0viAXc&t=330s) · 5:30–8:11
+- [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=941s) · 15:41–18:30
+- [▶ 915 - Shivoham Vol - 2 | Shiva Consciousness | Shiva Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kX6Zeumw_bA&t=606s) · 10:06–12:45
 
 ## Media Centre
 

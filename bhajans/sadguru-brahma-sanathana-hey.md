@@ -53,6 +53,22 @@ Worship the most merciful Divine Preceptor, Lord Sai, who is the Supreme Soul 
 ## Video
 
 - [▶ 107 - Sadguru Brahma Sanathana Hey | Radio Sai Bhajans](https://www.youtube.com/watch?v=KYzqSx1o5g8)
+- [▶ 2755 - Divine Guru Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NC_lu_ydCMM&t=1500s) · 25:00–29:36
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=1624s) · 27:04–31:39
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=1436s) · 23:56–28:31
+- [▶ 2615 - Divine Guru Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KwIMDIr4iic&t=537s) · 8:57–13:34
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=496s) · 8:16–12:52
+- [▶ 2524 - Divine Guru Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=p5d2TaIJtfA&t=1584s) · 26:24–31:00
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=203s) · 3:23–7:59
+- [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=1762s) · 29:22–33:57
+- [▶ 2370 - Divine Guru Bhajans Vol - 6 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2zIZqzY0Azs&t=484s) · 8:04–12:40
+- [▶ 18 Most Popular Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=08pt2Gu3Jh8&t=1404s) · 23:24–28:01
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=0s) · 0:00–4:38
+- [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=0s) · 0:00–4:36
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=1568s) · 26:08–30:46
+- [▶ 1354 - Divine Melodies Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPj5nQqC1Yc&t=235s) · 3:55–8:26
+- [▶ 1226- Soulful Prayer Vol - 6 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_Od2nncRxhM&t=240s) · 4:00–8:26
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=232s) · 3:52–8:25
 
 ## Media Centre
 

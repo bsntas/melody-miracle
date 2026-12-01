@@ -45,6 +45,15 @@ Oh Lord Sai, be with us through many lives. You are the Formless Allah, Guru Nan
 ## Video
 
 - [▶ 210 - Hey Nirakari Allah | Radio Sai Bhajans](https://www.youtube.com/watch?v=C-BUIDX2b4U)
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=1287s) · 21:27–25:28
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bz2uVrN6prk&t=776s) · 12:56–16:56
+- [▶ 2491 - Sarvadharma Bhajans Vol - 15 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WtRf5Um6fzw&t=571s) · 9:31–13:31
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=3893s) · 1:04:53–1:08:54
+- [▶ 1388 - Sai Nithya Smaranam | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=N9JVEyvnYyA&t=270s) · 4:30–8:17
+- [▶ 1364 - Guru Kirtan | Guru Nanak Jayanthi Special](https://www.youtube.com/watch?v=JQVPwe9y9PI&t=776s) · 12:56–16:47
+- [▶ 1149 - Heart Touching Sai Bhajans Vol - 15 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=O32qGljM368&t=949s) · 15:49–19:48
+- [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=1235s) · 20:35–24:20
+- [▶ 903 - Divine Ecstasy Vol - 3 | Blissful Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbdenRrugi8&t=1030s) · 17:10–20:55
 
 ## Media Centre
 

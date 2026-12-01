@@ -49,6 +49,17 @@ Sing the glory of the Lord of Parthi, Sri Sai The darling son of Mother Eshwaram
 ## Video
 
 - [▶ 98 - Parthishwara Sri Sai Prabho | Radio Sai Bhajans](https://www.youtube.com/watch?v=aQ3oC9xZB28)
+- [▶ 2642 - Eswaramma Day Special Offering | Sri Sathya Sai Bhajans #gratitude](https://www.youtube.com/watch?v=DGYmTY2_2hg&t=1512s) · 25:12–29:42
+- [▶ 2558 - Blissful Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y4O4kCzVOMU&t=1328s) · 22:08–26:37
+- [▶ 2531 - Sai Bhajanamrutam Vol - 11 | Sankranthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KgHAADoVcxY&t=1232s) · 20:32–25:02
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=2112s) · 35:12–39:39
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=2703s) · 45:03–49:32
+- [▶ 2391 - Sai Nama Kirtan Vol - 14 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YvIYfZwq6vg&t=1129s) · 18:49–23:18
+- [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=1728s) · 28:48–33:16
+- [▶ 9 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XntTmFBZaA&t=1181s) · 19:41–24:09
+- [▶ 1149 - Heart Touching Sai Bhajans Vol - 15 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=O32qGljM368&t=0s) · 0:00–4:27
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=1739s) · 28:59–33:27
+- [▶ 1028 - Classic Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fYDlAMBmTW4&t=491s) · 8:11–12:38
 
 ## Media Centre
 

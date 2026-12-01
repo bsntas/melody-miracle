@@ -42,6 +42,14 @@ O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who ad
 ## Video
 
 - [▶ 92 - Radha Lola Ramya Suchela | Radio Sai Bhajans](https://www.youtube.com/watch?v=VyKgMnjd8VM)
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=1373s) · 22:53–26:01
+- [▶ 2606 - Melodious Krishna Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dQWACpQrDv0&t=527s) · 8:47–11:56
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=1452s) · 24:12–27:21
+- [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=1366s) · 22:46–25:55
+- [▶ 2344 - Soulful Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOJ3PpgrDoE&t=242s) · 4:02–7:10
+- [▶ 5 Popular Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zvSh7dK1fag&t=234s) · 3:54–7:03
+- [▶ 1281 -  5 Popular Krishna Bhajans Vol - 3 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qm18Cpw8Jto&t=248s) · 4:08–7:10
+- [▶ 1064 - Moving Melodies Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GyUDix41hfs&t=558s) · 9:18–12:19
 
 ## Media Centre
 

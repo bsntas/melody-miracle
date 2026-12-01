@@ -49,6 +49,7 @@ Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and i
 ## Video
 
 - [▶ 431 - Jai Ganaraya Sri Ganaraya Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NxkjIQqNqo4)
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=0s) · 0:00–3:45
 
 ## Media Centre
 

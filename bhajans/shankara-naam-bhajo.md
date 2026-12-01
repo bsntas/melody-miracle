@@ -46,6 +46,18 @@ Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the o
 ## Video
 
 - [▶ 223 - Shankara Nam Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=PS5uJfvvz28)
+- [▶ 2668 - Energetic Shankara Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyQ6Kdg7Fag&t=1204s) · 20:04–23:16
+- [▶ 2619 - Energetic Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RXu29ukwkJQ&t=653s) · 10:53–14:03
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=1739s) · 28:59–32:09
+- [▶ 2388 - Energetic Shiva Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SzD95phLKjQ&t=1322s) · 22:02–25:27
+- [▶ 2332 - Powerful Shankara Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTzIJCmGzAY&t=828s) · 13:48–16:57
+- [▶ 1606 - Sai Bhakti Geet  Vol - 3 | Devotional Hymns and Bhajans | Must Listen](https://www.youtube.com/watch?v=8nq-DrqyJAI&t=513s) · 8:33–11:50
+- [▶ 1384 - Shiva Kirtan Vol - 5 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=go_R8NPNpKY&t=486s) · 8:06–11:11
+- [▶ 1356 - Shiva Vandana Vol - 3 | Start the day with Shiva | Sri Sathya Sai Bhajans #popular](https://www.youtube.com/watch?v=8XMZle7sM18&t=1237s) · 20:37–23:41
+- [▶ 1338 - Sai Namasmarana Vol - 9 | Sri Sathya Sai Bhajans #Mustlisten](https://www.youtube.com/watch?v=SZunu7VkNkA&t=994s) · 16:34–19:37
+- [▶ 1270 - Sai Namasmarana Vol - 8 | Sri Sathya Sai Bhajans #Must listen](https://www.youtube.com/watch?v=y0nrhHvxxdo&t=403s) · 6:43–9:46
+- [▶ 1146 - Shiva Mahima Vol - 2 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5OZy_D-PkhM&t=186s) · 3:06–6:08
+- [▶ 1017 - Namasmarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fv-lCRDaRGw&t=391s) · 6:31–9:32
 
 ## Media Centre
 

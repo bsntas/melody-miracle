@@ -51,6 +51,10 @@ You are embodiment of Divine Love, O Sai, Mother of the Universe. Humble saluta
 
 - [▶ 2807 - Premaswaroopini Janani Ma - Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GLK5owLcHtM)
 - [▶ 1556 - Premaswaroopini Janani Maa | Must Hear Soothing Bhajan #soothing](https://www.youtube.com/watch?v=EJCpgTxeHYA)
+- [▶ 2535 - Shakti Vol - 10 | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vC7ZEprj4yk&t=1016s) · 16:56–21:43
+- [▶ 2424 - Most Popular Devi Bhajans | Unplugged | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=idd0cXnh8t8&t=0s) · 0:00–4:41
+- [▶ 5 Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyOJEwlPO08&t=166s) · 2:46–7:27
+- [▶ 1845 - Prema Jyothi Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MG-tx3AlK3c&t=275s) · 4:35–9:21
 
 ## Media Centre
 

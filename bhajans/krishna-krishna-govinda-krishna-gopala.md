@@ -46,6 +46,14 @@ Glory to Lord Krishna, the son of Nanda and the one who is dear to His devotee
 ## Video
 
 - [▶ 329 - Krishna Krishna Govinda Krishna | Radio Sai Bhajans](https://www.youtube.com/watch?v=tn5eBKw4NrU)
+- [▶ 2774 - Krishna Namamrutham Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n_jvX_c42V0&t=1053s) · 17:33–20:22
+- [▶ 2669 - Krishna Namamrutham Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pjbXTJbN1qM&t=645s) · 10:45–13:34
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=2304s) · 38:24–41:13
+- [▶ 1692 - Krishna Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Gxdyk_QEumM&t=952s) · 15:52–18:30
+- [▶ 1187 - Divinity Vol - 11 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=lg5qUBJsN-Q&t=337s) · 5:37–8:35
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=936s) · 15:36–18:17
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=2257s) · 37:37–40:25
+- [▶ 854 - Heart Touching Sai Bhajans Vol - 10 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oSyR4_YU2LY&t=1226s) · 20:26–23:18
 
 ## Media Centre
 

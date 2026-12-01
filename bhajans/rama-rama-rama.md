@@ -43,6 +43,10 @@ Rama Rama Rama Rama Rama Rama Ram (Sri)
 
 Salutaions to You, Lord Rama, the refuge of the downtrodden and the protector of the destitute. You are the slayer of the ten headed Ravana. You are worshipped and attended by Brother Lakshmana and You are the enchanter of Goddess Lakshmi.
 
+## Video
+
+- [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=1549s) · 25:49–28:10
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

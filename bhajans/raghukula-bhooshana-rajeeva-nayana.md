@@ -51,6 +51,14 @@ Glory to the jewel of the Raghu dynasty, the lotus-eyed Lord Rama. He is none o
 ## Video
 
 - [▶ 671 - Raghukula Bhushana Rajiva Nayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y6jrsvHgfeg)
+- [▶ 2766 - Soulful Bhajans For Meditation Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pcrYXCzc_54&t=378s) · 6:18–10:57
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=1437s) · 23:57–28:35
+- [▶ 2481 - Nostalgic Recall Vol - 23 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=4f6lGa2H2O4&t=1037s) · 17:17–21:55
+- [▶ 2333 - Pining Rama Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zSqbrj6kxjY&t=318s) · 5:18–9:57
+- [▶ 1675 - Soothing Rama Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lNTuE9n2iNM&t=0s) · 0:00–4:28
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=0s) · 0:00–4:34
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=30s) · 0:30–4:52
+- [▶ 916 - Soothing Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=puV2T2FoAuU&t=26s) · 0:26–4:52
 
 ## Media Centre
 

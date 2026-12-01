@@ -55,6 +55,13 @@ Chant the name of Lord Sai Rama. O Lord, You are the salvation of the fallen a
 ## Video
 
 - [▶ 597 - Raghupathi Raghava Raja Ram Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rU4C9lpASY)
+- [▶ 2743 - Vande Sai Maa | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B5Lu8wyvIU0&t=101s) · 1:41–4:46
+- [▶ 2542 - Popular Multifaith Bhajans Vol - 7 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ilTJmiKoo40&t=0s) · 0:00–3:04
+- [▶ 2512 - Heart Touching Melodies Vol - 4 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eLhyZjUynqE&t=743s) · 12:23–15:28
+- [▶ 2378 - Vande Sai Jaganmata | Independence Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uFvOmkPWTlI&t=101s) · 1:41–4:46
+- [▶ 5 Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vyD-tXGAEDs&t=492s) · 8:12–11:18
+- [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=0s) · 0:00–3:02
+- [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=0s) · 0:00–3:05
 
 ## Media Centre
 

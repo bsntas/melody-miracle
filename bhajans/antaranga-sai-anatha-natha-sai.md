@@ -46,6 +46,12 @@ O Lord Sai, You are love and bliss personified, repository of compassion and ki
 ## Video
 
 - [▶ 2636 - Antaranga Sai Anatha Natha Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tyy_AYCGOnQ)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=395s) · 6:35–10:42
+- [▶ 9 Must Listen Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=USvV7XuztnQ&t=0s) · 0:00–4:06
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=1234s) · 20:34–24:39
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=273s) · 4:33–8:38
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=1397s) · 23:17–26:28
+- [▶ 2330 - 5 Heart Touching Melodies Vol - 4 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mcCSWZOSpi0&t=600s) · 10:00–13:12
 
 ## Media Centre
 

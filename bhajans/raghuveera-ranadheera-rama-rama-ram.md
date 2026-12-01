@@ -47,6 +47,10 @@ Let us sing the glories of Lord Rama, the champion of Raghu dynasty, the one who
 ## Video
 
 - [▶ 99 - Raghuveera Ranadheera Rama Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=XB4gk5U15DY)
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=2972s) · 49:32–51:53
+- [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=1138s) · 18:58–21:19
+- [▶ 2319 - Jai Sri Ram Vol - 5 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8lQnqRelZUE&t=1221s) · 20:21–22:39
+- [▶ 1094 - Rejuvenating Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JmH6i1BaI_w&t=409s) · 6:49–9:09
 
 ## Media Centre
 

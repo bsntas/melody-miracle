@@ -45,6 +45,7 @@ Protect us, O Lord of the Universe, Lord Sai. Protect us, O Lord of Parthi a
 ## Video
 
 - [▶ 2045 - Raksha Raksha Jagadeeshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HYsmQp-3xqo)
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=4572s) · 1:16:12–1:18:47
 
 ## Media Centre
 

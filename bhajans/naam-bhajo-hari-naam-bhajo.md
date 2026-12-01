@@ -48,6 +48,14 @@ Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son 
 ## Video
 
 - [▶ 538 - Nam Bhajo Hari Nam Bhajo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2NkD0jyFhKY)
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=250s) · 4:10–8:23
+- [▶ 2639 - Sai Naam Sumiran Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MgwOQcBIocM&t=986s) · 16:26–20:36
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=987s) · 16:27–20:39
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=281s) · 4:41–8:50
+- [▶ 1694 - Divine Ecstasy Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8itF4TsAasM&t=1354s) · 22:34–26:47
+- [▶ 1635 - Pining Sai Bhajans Vol -12](https://www.youtube.com/watch?v=e0yYxHPTN2s&t=0s) · 0:00–4:06
+- [▶ 1153 - Lilting Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22QLC5VP47s&t=0s) · 0:00–4:05
+- [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=672s) · 11:12–15:19
 
 ## Media Centre
 

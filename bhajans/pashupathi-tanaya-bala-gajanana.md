@@ -50,6 +50,21 @@ Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced
 ## Video
 
 - [▶ 02 - Pashupati Tanaya Bala Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YyDptN7bgA)
+- [▶ 2705 - Ganesh Vandana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rdWprr5bwHQ&t=0s) · 0:00–4:24
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=211s) · 3:31–7:55
+- [▶ 2628 - Soothing Ganesha Bhajans Vol - 6 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2cL17rVXqAE&t=0s) · 0:00–4:24
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=0s) · 0:00–4:24
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=191s) · 3:11–7:34
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=0s) · 0:00–4:23
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=0s) · 0:00–4:24
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=1616s) · 26:56–31:15
+- [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=30s) · 0:30–4:50
+- [▶ 1588 - Pining Sai Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YVmAoQAPWiY&t=0s) · 0:00–4:24
+- [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=682s) · 11:22–15:45
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=28s) · 0:28–4:51
+- [▶ 1059 - Divinity Vol - 8 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lwNEnXYk9SY&t=0s) · 0:00–4:23
+- [▶ 1033 - Sublime Sai Bhajans Vol - 10  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGzJd4wqM_k&t=27s) · 0:27–4:50
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=705s) · 11:45–16:08
 
 ## Media Centre
 

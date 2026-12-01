@@ -45,6 +45,8 @@ Salutations to the great Lord of Ganaas, Ganesha, the elephant headed son of Par
 ## Video
 
 - [▶ 187 - Mahaganapathe Namostute Matangamukha Namostute | Radio Sai Bhajans](https://www.youtube.com/watch?v=sloJBbAi3tM)
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=1009s) · 16:49–19:37
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=4022s) · 1:07:02–1:09:45
 
 ## Media Centre
 

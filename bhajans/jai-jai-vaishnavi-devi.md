@@ -50,6 +50,20 @@ Victory to Mother Sai, Mother of the Universe. She is none other than Mother Vai
 ## Video
 
 - [▶ 387 - Jai Jai Vaishnavi Devi Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=c8DKiyj95zg)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=3729s) · 1:02:09–1:05:34
+- [▶ 2707 - Popular Devi Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ph4KBobvytQ&t=1073s) · 17:53–21:18
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=509s) · 8:29–11:50
+- [▶ 2578 - Powerful Durga Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JF8Bhhp3wbk&t=1012s) · 16:52–20:17
+- [▶ 2553 - Powerful Durga Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2u5EwnZSxV8&t=811s) · 13:31–16:56
+- [▶ 2511 - Popular Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aKK7xh0t9Us&t=1679s) · 27:59–31:29
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=569s) · 9:29–12:53
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=3596s) · 59:56–1:03:21
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=499s) · 8:19–11:45
+- [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=393s) · 6:33–9:47
+- [▶ 1172 - Nagarasankirtan Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-xm8XM0-nE&t=463s) · 7:43–11:00
+- [▶ 1054 - Soothing Devi Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k4--1ULn6f8&t=779s) · 12:59–16:15
+- [▶ 961 - Blissful Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WIcbbgnCCQg&t=27s) · 0:27–3:42
+- [▶ 878 - Classic Bhajans Vol -13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c-xxST1RwDk&t=864s) · 14:24–17:49
 
 ## Media Centre
 

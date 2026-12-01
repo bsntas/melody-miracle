@@ -46,6 +46,18 @@ O Lord Sai who is verily Lord Shiva, You are the one who bestows everything. W
 ## Video
 
 - [▶ 737 - Tum Ho Data Sai Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uAWy2oEmRlg)
+- [▶ 2783 - Bhakti Ki Shakti Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=76vIF0qVG2s&t=1029s) · 17:09–20:57
+- [▶ 2713 - Bhakti Ki Shakti Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=h9UFRd6UCCQ&t=322s) · 5:22–9:09
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=3168s) · 52:48–56:44
+- [▶ 2583 - Sai Nama Chintan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yiRrGyBgd0A&t=655s) · 10:55–14:52
+- [▶ 2534 - Sai Bhakti Geet Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VFOKn6XlBI&t=1611s) · 26:51–30:48
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=1823s) · 30:23–34:19
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=911s) · 15:11–19:07
+- [▶ 2395 - Pining Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCkzug7RP98&t=773s) · 12:53–16:41
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=1203s) · 20:03–23:59
+- [▶ 1111 - 9 Most Popular Shiva Bhajans | Must Listen | Mahashivaratri Festival Special #shivratri](https://www.youtube.com/watch?v=0z_ifp9e2yA&t=552s) · 9:12–13:01
+- [▶ 1044 - Top 10 Bhajans of 2021 | Must Watch | New Year Special Offering | 2021 Hits](https://www.youtube.com/watch?v=HheXLxkLq9g&t=252s) · 4:12–7:57
+- [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=26s) · 0:26–4:07
 
 ## Media Centre
 

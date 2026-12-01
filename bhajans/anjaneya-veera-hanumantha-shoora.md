@@ -46,6 +46,16 @@ Victory to the brave and powerful Lord Anjaneya (Hanuman), the offspring of t
 ## Video
 
 - [▶ 224 - Anjaneya Veera Hanumantha Shoora | Radio Sai Bhajans](https://www.youtube.com/watch?v=YmXlvj-vqKM)
+- [▶ 2608 - Most Popular Hanuman Bhajans | Hanuman Jayanthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1y1MXoG6f3k&t=1015s) · 16:55–20:44
+- [▶ 2569 - Long Drive Bhajans Playlist Vol - 20 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZKjkqIQY6uc&t=2859s) · 47:39–51:40
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=1929s) · 32:09–36:10
+- [▶ 1733 - Akhanda Nama Smarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LtTt4uaKZVk&t=1707s) · 28:27–32:28
+- [▶ 1389 - Hanuman Namasankirtan Vol- 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IWQKJTkB6qI&t=208s) · 3:28–7:24
+- [▶ 1343- Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-OM3RJkOMvw&t=756s) · 12:36–16:38
+- [▶ 1315 - Hanuman Namasankirtan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z5djWPzuTbs&t=0s) · 0:00–3:54
+- [▶ 1220 - Divinity Vol - 12 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=Ds5djcjqarU&t=765s) · 12:45–16:52
+- [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=208s) · 3:28–7:24
+- [▶ 990 - 3 Vibrant Hanuman Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xM6bo-1Dqf8&t=28s) · 0:28–4:19
 
 ## Media Centre
 

@@ -39,6 +39,16 @@ Victory to Lord Rama, the consort of Mother Sita.
 ## Video
 
 - [▶ 140 - Rama Rama Jaya Raja Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=tEe4neW3EME)
+- [▶ 2746 - Rama Nama Smarana Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vsIA4tBch70&t=355s) · 5:55–9:54
+- [▶ 2624 - Rama Nama Smarana Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0nZZTZyJPjw&t=1024s) · 17:04–21:01
+- [▶ 2568 - Rama Nama Smarana Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sWUFQfgSuIM&t=1312s) · 21:52–25:57
+- [▶ 2536 - Sri Rama Namam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MpmL7OELXQk&t=1323s) · 22:03–26:05
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=3094s) · 51:34–55:31
+- [▶ 2312 - Sri Rama Namam  Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=14jgNW18FcA&t=1117s) · 18:37–22:47
+- [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=874s) · 14:34–18:32
+- [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=431s) · 7:11–11:03
+- [▶ 945 - Nagarasankirtan Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YXn8F_7-7X4&t=1097s) · 18:17–22:09
+- [▶ 861 - Ram Bhajan Kar Man Vol - 6 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kgxihh1vuBY&t=794s) · 13:14–17:11
 
 ## Media Centre
 

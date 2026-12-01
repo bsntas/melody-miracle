@@ -53,6 +53,13 @@ The name of Ram is highly auspicious. Lord Rama is the life of the universal Mot
 ## Video
 
 - [▶ 208 - Ram Ram Ram Paramasumangala Ram Ram Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=A_4IpZ_rCpQ)
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=1889s) · 31:29–33:59
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=3617s) · 1:00:17–1:02:43
+- [▶ 2429 - Sai Naam Sumiran Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2dpYqg8I26U&t=2382s) · 39:42–42:09
+- [▶ 1244 - Rejuvenating Sai Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2xQOS1A7VP4&t=778s) · 12:58–15:25
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=1312s) · 21:52–24:12
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=1228s) · 20:28–22:47
+- [▶ 896 - Ram Bhajan Kar Man Vol -  7 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vgp9pMSEW_k&t=909s) · 15:09–17:38
 
 ## Media Centre
 

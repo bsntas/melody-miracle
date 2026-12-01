@@ -37,6 +37,10 @@ Bhagawan, Sai Ram, Be With Me My Lord
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhagawan-sri-sathya-sai-baba.mp3)
 
+## Video
+
+- [▶ 1325 - Melodies On Divine Mother | Navaratri Special Must Listen Bhajans](https://www.youtube.com/watch?v=k0-OxWo6f6s&t=0s) · 0:00–5:37
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

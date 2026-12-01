@@ -48,6 +48,15 @@ Chant the names of Lord Gopala (Krishna), the one who tends to cows, Lord of Ra
 ## Video
 
 - [▶ 260 - Radhey Govinda Gopala Jaya Govinda Radhey Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=H6Or8JReXf4)
+- [▶ 2599 - Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KbztTHK0RYg&t=603s) · 10:03–14:21
+- [▶ 2505 - Soulful Krishna Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ERs-1RiSbiI&t=1200s) · 20:00–24:18
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=1204s) · 20:04–24:22
+- [▶ 9 Must Listen Krishna Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpB-TsL7Rvo&t=1110s) · 18:30–22:46
+- [▶ 2316 - Soulful Krishna Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XLSpZfT0lp0&t=273s) · 4:33–8:46
+- [▶ 1281 -  5 Popular Krishna Bhajans Vol - 3 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qm18Cpw8Jto&t=769s) · 12:49–17:01
+- [▶ 1147 - Soothing Krishna Bhajans | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=0E1Gte7_Bw0&t=859s) · 14:19–18:31
+- [▶ 1055 - Relaxing Krishna Bhajans Vol - 1 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MOh9GOp66ts&t=0s) · 0:00–4:12
+- [▶ 938 -5 Popular Krishna Bhajans | Soothing | Must Listen](https://www.youtube.com/watch?v=p6iuAfMFQYQ&t=1106s) · 18:26–22:46
 
 ## Media Centre
 

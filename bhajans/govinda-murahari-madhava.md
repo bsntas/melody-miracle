@@ -44,6 +44,16 @@ Glory to Lord Narayana who is known by many names - Govinda, Gopala, Madhava, Ke
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-murahari-madhava.mp3)
 
+## Video
+
+- [▶ 1273 - Govinda Murari Madhava | Sri Sathya Sai Bhajans #popularsaibhajan](https://www.youtube.com/watch?v=NfUs0M4IARw)
+- [▶ 2673 - Govinda Namam Vol - 6 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UUqXSQLzmIU&t=550s) · 9:10–12:14
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=967s) · 16:07–19:11
+- [▶ 2547 - Govinda Namam Vol - 3 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d0esMbBVzKA&t=1081s) · 18:01–21:05
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=3467s) · 57:47–1:00:49
+- [▶ 9 Must Listen Krishna Bhajans | Popular Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lFipBaHGwvg&t=2082s) · 34:42–37:56
+- [▶ 1372 - Soothing Sai Bhajans Vol - 9  | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=vKIcfwHzWrg&t=832s) · 13:52–16:48
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

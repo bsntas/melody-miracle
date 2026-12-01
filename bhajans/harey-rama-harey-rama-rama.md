@@ -45,6 +45,15 @@ Chant incessantly the holy names of Lord Hari, Lord Rama and Lord Krishna. Good
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-rama-harey-rama-rama-0_1.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-rama-harey-rama-rama-0_2.mp3)
 
+## Video
+
+- [▶ 1989 - Hare Rama Hare Rama Rama Rama Hare Hare | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GJILZPEAKJQ)
+- [▶ 433 - Hare Rama Hare Rama Rama Rama Hare Hare | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=V3suTCVDNcw)
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=463s) · 7:43–11:01
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=369s) · 6:09–8:36
+- [▶ 1727 - Sai Bhakti Geet Vol - 4 | Devotional Hymns and Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=goCKTlRWPpM&t=2157s) · 35:57–38:27
+- [▶ 1037 - Sri Sathya Sai Avatar Bhajans Vol - 9 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=blIFty7ndOo&t=714s) · 11:54–14:12
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

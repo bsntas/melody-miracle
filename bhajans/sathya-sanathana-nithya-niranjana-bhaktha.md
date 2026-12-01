@@ -46,6 +46,9 @@ Glory to You, O Lord Sai of Parthi, You are verily Lord Narayana. You are the 
 ## Video
 
 - [▶ 1963 - Sathya Sanathana Nithya Niranjana Bhaktha Parayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5esvok40u4)
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=8204s) · 2:16:44–2:20:21
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=2631s) · 43:51–47:18
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=1823s) · 30:23–33:58
 
 ## Media Centre
 

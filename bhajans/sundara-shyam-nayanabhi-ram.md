@@ -48,6 +48,22 @@ This song extols Lord Krishna as the blue, dark complexioned Shyama, the suprem
 ## Video
 
 - [▶ 1065 - Sundara Shyam Nayanabhi Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Od2RcUbwe5g)
+- [▶ 2695 - Sai Dhyanam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GBmdAJjSXlE&t=682s) · 11:22–15:05
+- [▶ 2667 - Soulful Bhajans For Meditation Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lxbPXej150M&t=957s) · 15:57–19:40
+- [▶ 2583 - Sai Nama Chintan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yiRrGyBgd0A&t=1142s) · 19:02–22:45
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=368s) · 6:08–9:46
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=2327s) · 38:47–42:29
+- [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=577s) · 9:37–13:16
+- [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=516s) · 8:36–12:20
+- [▶ 1769 - Divine Meditation Vol - 3 | Prayer | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H3dIBPYk898&t=1430s) · 23:50–27:33
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=814s) · 13:34–17:07
+- [▶ 1651 - Soothing Melodies Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5tO0AkRvCG8&t=1195s) · 19:55–23:38
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=605s) · 10:05–13:46
+- [▶ 1399 - Rejuvenating Sai Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HsaoHnprGi4&t=540s) · 9:00–12:33
+- [▶ 1275 - Soothing Melodies Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A12vVJ9I9q0&t=444s) · 7:24–10:58
+- [▶ 1268 - Soothing Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HU6h6Okhnhs&t=540s) · 9:00–12:33
+- [▶ 1194 - Peaceful Sai Bhajans Vol - 14 | Must-listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0et8B87iP4&t=887s) · 14:47–18:22
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=862s) · 14:22–17:54
 
 ## Media Centre
 

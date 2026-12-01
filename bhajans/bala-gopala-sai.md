@@ -56,6 +56,10 @@ Chant the names of Lord Gopala (Krishna). Gopala is the dear son of Mother Deva
 - **Album** (Mata Mata): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_MATA_MATA_03_BALA_GOPALA_SAI_BALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala-5f6d81e29e4c999cabb089f6)
 - **Album** (Sai Suman): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMAN_07_SAI_BALA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala)
 
+## Video
+
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1285s) · 21:25–23:09
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

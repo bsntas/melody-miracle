@@ -50,6 +50,11 @@ Meditate on the various names of the Lord such as Shyam (Krishna), Ram and Pa
 ## Video
 
 - [▶ 1673 - Manuva Bolo Radhe Radhe Radhe Radhe Shyam Naam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mXplPbZr1cA)
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=1076s) · 17:56–22:04
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=2008s) · 33:28–37:36
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=1795s) · 29:55–34:01
+- [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=891s) · 14:51–18:58
+- [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=0s) · 0:00–4:12
 
 ## Media Centre
 

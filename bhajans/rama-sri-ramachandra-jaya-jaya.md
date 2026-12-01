@@ -52,6 +52,15 @@ Pray to Lord Rama, who shines like the full moon, the compassionate, the attra
 ## Video
 
 - [▶ 18 - Rama Sri Ramachandra Jaya Jaya Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TNM-abT9rrg)
+- [▶ 2676 - Pining Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5Pfe7F4swkU&t=1285s) · 21:25–25:38
+- [▶ 2526 - Jai Sri Ram Vol - 7 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JjtI4vN1DVE&t=0s) · 0:00–4:00
+- [▶ 2498 - Soothing Rama Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RxTXfAlq4Uc&t=1259s) · 20:59–25:10
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=3569s) · 59:29–1:03:29
+- [▶ 2396 - Rama Nama Smarana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lop7DeSnva8&t=1182s) · 19:42–23:59
+- [▶ 2354 - Sri Rama Namam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZNzRchp2X-k&t=1637s) · 27:17–31:33
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=4994s) · 1:23:14–1:27:13
+- [▶ 1676 - Nagarasankirtan Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzic5qOCftM&t=1177s) · 19:37–23:34
+- [▶ 916 - Soothing Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=puV2T2FoAuU&t=970s) · 16:10–20:16
 
 ## Media Centre
 

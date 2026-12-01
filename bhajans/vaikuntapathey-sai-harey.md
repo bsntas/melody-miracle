@@ -46,6 +46,12 @@ Glory to Lord Sai who is verily Lord Narayana of Vaikunta, who wears the Vaijay
 ## Video
 
 - [▶ 169 - Vaikunthapathey Sai Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=0ndTAB8p8XM)
+- [▶ 2772 - Sai Bhajanamrutam Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0hh-npRRRM0&t=886s) · 14:46–19:32
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=273s) · 4:33–9:19
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=4201s) · 1:10:01–1:14:52
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=0s) · 0:00–4:46
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=1397s) · 23:17–27:56
+- [▶ 1179 - Melodious Sai Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8OQC8Ec_-oc&t=492s) · 8:12–12:52
 
 ## Media Centre
 

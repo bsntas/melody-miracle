@@ -46,6 +46,11 @@ Victory to Lord Ganesha, the big-bellied one, the Lord of the Ganas (Shiva's ar
 ## Video
 
 - [▶ 222 - Lambodara Jaya Gowri Suta | Radio Sai Bhajans](https://www.youtube.com/watch?v=Uc38QW5VbqM)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=0s) · 0:00–2:52
+- [▶ 2565 - Ganapathi Prarthana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YrMiuDki7-0&t=1174s) · 19:34–22:26
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=1567s) · 26:07–28:59
+- [▶ 2418 - Gowri Putram Bhaje | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rs7aEo54TZI&t=866s) · 14:26–17:18
+- [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=833s) · 13:53–16:46
 
 ---
 

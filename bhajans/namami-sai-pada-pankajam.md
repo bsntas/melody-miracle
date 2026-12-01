@@ -46,6 +46,17 @@ Let us worship the Lotus Feet of Lord Sai, meditate upon the nectar of His Name,
 ## Video
 
 - [▶ 228 - Namami Sai Padapankajam | Radio Sai Bhajans](https://www.youtube.com/watch?v=89TpiETnR14)
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=1491s) · 24:51–26:57
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=1905s) · 31:45–33:51
+- [▶ 2611 - Sai Bhajanamrutam Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ued528Z2fxs&t=1853s) · 30:53–32:54
+- [▶ 2520 - Sai Nama Chintan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fMWgvpTGKoI&t=1895s) · 31:35–33:41
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=2808s) · 46:48–48:54
+- [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=2272s) · 37:52–39:59
+- [▶ 1687 - Divya Namasankirtan Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ycOx1nxj10&t=1143s) · 19:03–21:09
+- [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=1255s) · 20:55–23:03
+- [▶ 1408 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #thursday special](https://www.youtube.com/watch?v=DFZz_bIvWZ0&t=1530s) · 25:30–27:32
+- [▶ 1225 - Garland of Nine Vol - 8 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZReTuG0wNoE&t=1380s) · 23:00–25:02
+- [▶ 930 - Classic Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kkVrIdlAE-Y&t=366s) · 6:06–8:05
 
 ## Media Centre
 

@@ -46,6 +46,10 @@ Welcome, O beloved Lord Sai, I sing Your glory. O Supreme Lord, You are the 
 ## Video
 
 - [▶ 1987 - Aao Aao Sai Pyare Unplugged | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5cLpjbpMlY0)
+- [▶ 2662 - Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HlVhnYNa7Wo&t=616s) · 10:16–13:33
+- [▶ 2512 - Heart Touching Melodies Vol - 4 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eLhyZjUynqE&t=928s) · 15:28–18:46
+- [▶ 2445 - Heart Touching Melodies Vol - 3 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQPWHP65cc4&t=695s) · 11:35–14:52
+- [▶ 2339 - Divine Lullabies Vol - 2 | Relaxing Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZtAtmNcAVec&t=1305s) · 21:45–25:08
 
 ## Media Centre
 

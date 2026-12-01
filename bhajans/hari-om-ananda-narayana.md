@@ -46,6 +46,18 @@ Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and t
 ## Video
 
 - [▶ 389 - Hari Om Ananda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iVzns_yDPbs)
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=365s) · 6:05–9:33
+- [▶ 2529 - Narayana Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2ilbKiVJ7sA&t=579s) · 9:39–13:08
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=975s) · 16:15–19:44
+- [▶ 2399 - Samarpanam Vol - 5 | Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aen17IvcWn0&t=342s) · 5:42–9:06
+- [▶ 2393 - Narayana Nama Japam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oXVcnnNR0Sg&t=1086s) · 18:06–21:44
+- [▶ 2340 - Narayana Nama Japam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tN9w8HrlLG4&t=224s) · 3:44–7:12
+- [▶ 1791 - 5 Must Listen Narayana Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QGKWub_IM7E&t=512s) · 8:32–12:00
+- [▶ 1291 - 5 Must Listen Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=unHBvQbiFtA&t=712s) · 11:52–15:22
+- [▶ 1254 - Divinity Vol - 13 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=BLYPMBnhCJE&t=575s) · 9:35–12:56
+- [▶ 1096 - Garland of Nine Vol - 6 | Special Video | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=s6F-O8RybUE&t=465s) · 7:45–11:03
+- [▶ 1035 - Vibrant Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jpg01Jca_Hk&t=663s) · 11:03–14:24
+- [▶ 849 - Narayana Namavalis Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L3rvFezTspI&t=736s) · 12:16–15:36
 
 ## Media Centre
 

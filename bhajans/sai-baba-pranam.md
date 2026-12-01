@@ -55,6 +55,16 @@ Kindly accept my offering of salutations, O indweller of my heart, Lord Sai Bab
 ## Video
 
 - [▶ 159 - Sai Baba Pranam | Radio Sai Bhajans](https://www.youtube.com/watch?v=hrs1bCT-gSQ)
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=2181s) · 36:21–40:18
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=1217s) · 20:17–24:14
+- [▶ 2545 - Sai Nama Kirtan Vol - 15 | Guruvar Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DQ_tsumEHUE&t=1565s) · 26:05–30:02
+- [▶ 2520 - Sai Nama Chintan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fMWgvpTGKoI&t=1003s) · 16:43–20:40
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=2118s) · 35:18–39:15
+- [▶ 2436 - Sai Namasmarana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAKMgGpl774&t=1069s) · 17:49–21:46
+- [▶ 2317 - Sai Nama Sankirtana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rqHvbnuyPfY&t=1837s) · 30:37–34:30
+- [▶ 1277 - Sublime Sai Bhajans Vol - 12  |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IVCs5NWeZKs&t=744s) · 12:24–16:21
+- [▶ 1104 - Divinity Vol - 9 | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans #calm](https://www.youtube.com/watch?v=ujpF3F03iOE&t=744s) · 12:24–16:21
+- [▶ 1011 - 5 Popular Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPpuGKa1EiI&t=849s) · 14:09–17:58
 
 ## Media Centre
 

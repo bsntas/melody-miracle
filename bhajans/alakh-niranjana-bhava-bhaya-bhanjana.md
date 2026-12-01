@@ -47,6 +47,15 @@ O Lord Narayana, the one who is free of all blemishes and the remover of fear a
 - **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737345866712.mp3) · [Source](https://www.sssmediacentre.org/listen/09-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-678db9d0f96871645cfb9992)
 - **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733142968221.mp3) · [Source](https://www.sssmediacentre.org/listen/13-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-674340831aa2411b96c55bd9)
 
+## Video
+
+- [▶ 1174 - Alakh Niranjana Bhava Bhaya Bhanjana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wGvoNASJDsU)
+- [▶ 2544 - Prasanthi Mandir Bhajans Vol - 21 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uaL9BO93eZQ&t=1494s) · 24:54–27:41
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=2065s) · 34:25–37:17
+- [▶ 9 Must Listen Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z2m9ufrnJQM&t=1914s) · 31:54–34:52
+- [▶ 1308 - Nagarasankirtan Bhajans Vol -12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eJBck5GpTYw&t=1897s) · 31:37–34:23
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=1857s) · 30:57–39:42
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

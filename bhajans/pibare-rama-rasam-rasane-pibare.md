@@ -46,6 +46,13 @@ Drinking in the nectar of Lord Rama's name by chanting His name helps us escape 
 ## Video
 
 - [▶ 413 - Pibare Rama Rasam | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=PCBrvUK9zpo)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=392s) · 6:32–9:23
+- [▶ 2557 - Sri Rama Namam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3yh7l5SVjo&t=1458s) · 24:18–27:16
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=0s) · 0:00–2:49
+- [▶ 1357 - The Voice of Yuga Avatar Vol - 1 | Baba Sings | Popular Bhajans](https://www.youtube.com/watch?v=K37X5C1Gnvg&t=370s) · 6:10–8:56
+- [▶ 1151 - The Golden Voice of Sai Rama | Rama Bhajans in His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fLthDsXO4o8&t=0s) · 0:00–2:49
+- [▶ 1037 - Sri Sathya Sai Avatar Bhajans Vol - 9 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=blIFty7ndOo&t=352s) · 5:52–8:37
+- [▶ 911 - Rama Bhajans by Bhagawan Sri Sathya Sai Baba | Baba Sings | Thursday Special Video](https://www.youtube.com/watch?v=1wE_OIi45xQ&t=0s) · 0:00–2:52
 
 ## Media Centre
 

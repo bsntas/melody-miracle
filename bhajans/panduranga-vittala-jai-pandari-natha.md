@@ -46,6 +46,24 @@ Victory to the Lord of Pandari, Lord Vittala, who waited patiently for His devot
 ## Video
 
 - [▶ 525 - Panduranga Vitthala Jai Pandharinatha Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BINfnSuzjP4)
+- [▶ 2785 - Panduranga Bhajans Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kqYQgF_ZZ9A&t=406s) · 6:46–10:24
+- [▶ 2684 - Panduranga Bhajans Vol - 8 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nbwj-BCPFUM&t=218s) · 3:38–7:15
+- [▶ 2610 - Vitthal Naam Jap Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gQ2xc7_vZ9M&t=0s) · 0:00–3:31
+- [▶ 2554 - Vitthala Nama Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OAHRNZFTlyQ&t=0s) · 0:00–3:36
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=2876s) · 47:56–51:31
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=1602s) · 26:42–30:15
+- [▶ 2375 - Vitthala Nama Kirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R1xrTVyOd2E&t=299s) · 4:59–8:33
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=1552s) · 25:52–29:31
+- [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=962s) · 16:02–19:40
+- [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=578s) · 9:38–13:17
+- [▶ 1341 - Vibrant Vitthala Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YTsucZzOvik&t=415s) · 6:55–10:23
+- [▶ 1306 - Vitthala NamaSankirtan Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kmp2ZK4rcE8&t=414s) · 6:54–10:22
+- [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=915s) · 15:15–18:44
+- [▶ 1232 - Rejuvenating Sai Bhajans Vol 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GvfUBi6E8Q8&t=498s) · 8:18–11:47
+- [▶ 1117 - Vibrant Sai Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4rUi4wre-Y&t=375s) · 6:15–9:45
+- [▶ 1070 - Vitthala Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FBdn--jbF0U&t=414s) · 6:54–10:24
+- [▶ 991 - Vitthala Kirtan Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bn_Y_hyT-d0&t=387s) · 6:27–9:54
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=1652s) · 27:32–31:00
 
 ## Media Centre
 

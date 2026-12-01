@@ -49,6 +49,20 @@ I propitiate Mother Maheshwari (Parvathi), who bestows auspiciousness, Mother B
 
 - [▶ Mangala Shubhakari | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #10](https://www.youtube.com/watch?v=keeWxla4BzU)
 - [▶ 199 - Mangala Shubhakari Mata Maheshwari | Radio Sai Bhajans](https://www.youtube.com/watch?v=4Hwz9wRxA6s)
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=1536s) · 25:36–29:25
+- [▶ 2571 - Soothing Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BlgEIrkcQDc&t=1572s) · 26:12–30:08
+- [▶ 2501 - Divine Devi Bhajans Vol - 10 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y8RHw_oWOYk&t=1114s) · 18:34–22:25
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=1648s) · 27:28–31:17
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=3801s) · 1:03:21–1:07:10
+- [▶ 2392 - Soothing Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EUmjKC7BzCQ&t=1516s) · 25:16–29:20
+- [▶ 2364 - Sai Mata Jagajjanani Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjGnl3343cY&t=1137s) · 18:57–22:43
+- [▶ 1719 - Melodies On Divine Mother Vol - 5 | Must Listen Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HbSh6hP1is&t=498s) · 8:18–12:06
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=1964s) · 32:44–35:58
+- [▶ 1161 - Soothing Devi Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_BmhMYgJE2c&t=796s) · 13:16–16:59
+- [▶ 1068 - Nagarasankirtan Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oYCs7GUUlKg&t=406s) · 6:46–10:28
+- [▶ 1054 - Soothing Devi Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k4--1ULn6f8&t=557s) · 9:17–12:59
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=1887s) · 31:27–34:49
+- [▶ 935 - Drive with Sri Sathya Sai Vol - 2 | Road trip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bu20BBqNLpc&t=1579s) · 26:19–29:43
 
 ## Media Centre
 

@@ -49,6 +49,16 @@ Victory to Lord Ganesha, son of Girija (Mother Parvathi) and Lord Shankara. W
 ## Video
 
 - [▶ 312 - Jaya Jaya Girija Bala Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=6uGfEZ0HCVk)
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=609s) · 10:09–13:30
+- [▶ 2670 - Melodious Vinayaka Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Z-e-jQb9So&t=1173s) · 19:33–22:58
+- [▶ 2472- Nostalgic Recall Vol - 15 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=hZbR79GmUbE&t=3292s) · 54:52–58:13
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=1862s) · 31:02–34:38
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=1806s) · 30:06–33:27
+- [▶ 1730 - 5 Popular Ganesha Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTQX3YnkpXg&t=976s) · 16:16–19:37
+- [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1786s) · 29:46–32:58
+- [▶ 1280- Soulful Prayer Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BaGy18O0VoY&t=0s) · 0:00–3:15
+- [▶ 1006 - 5 Popular Ganesha Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wYkzmwj_ugg&t=497s) · 8:17–11:30
+- [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=2133s) · 35:33–38:45
 
 ## Media Centre
 

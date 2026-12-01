@@ -47,6 +47,16 @@ Salutations to You O Lord Rama of Vaikunta, beloved of Vaidehi / Janaki (other
 ## Video
 
 - [▶ 1569 - Vaidehi Priya Vaikuntha Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8AO0P52F-mI)
+- [▶ 2771 - Pining Rama Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dhz-K94Aolg&t=0s) · 0:00–5:18
+- [▶ 2732 - Pining Rama Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sISK6seyBKU&t=320s) · 5:20–10:38
+- [▶ 2676 - Pining Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5Pfe7F4swkU&t=0s) · 0:00–5:18
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=320s) · 5:20–10:38
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=941s) · 15:41–20:59
+- [▶ 2452 - Rama Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XCxDTCNcbLE&t=0s) · 0:00–5:17
+- [▶ 21 Popular Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N_Sp3Ho9q1U&t=1691s) · 28:11–33:28
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=743s) · 12:23–19:45
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=697s) · 11:37–16:37
+- [▶ 1623 - Garland of Nine Vol - 10 |  Exclusive Collection of Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=DD3YSOEERo8&t=260s) · 4:20–9:27
 
 ## Media Centre
 

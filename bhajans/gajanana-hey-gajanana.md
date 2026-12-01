@@ -50,6 +50,13 @@ Glory to Lord Gajanana (Ganesha), beloved son of Mother Gowri (Parvathi). O 
 ## Video
 
 - [▶ 50 - Gajanana Hey Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=34CLnb-xwGk)
+- [▶ 2761 - Ganapathi Vandana Vol - 14 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iR_A5jAk-8A&t=195s) · 3:15–7:23
+- [▶ 2677 - Ganapathi Prarthana Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDh7xAEa8xE&t=456s) · 7:36–11:46
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=1546s) · 25:46–29:53
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=2007s) · 33:27–37:47
+- [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=1000s) · 16:40–20:42
+- [▶ 5 Soothing Ganesha Bhajans Vol 2 | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ejC36IT0pIU&t=589s) · 9:49–13:53
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=1367s) · 22:47–26:51
 
 ## Media Centre
 

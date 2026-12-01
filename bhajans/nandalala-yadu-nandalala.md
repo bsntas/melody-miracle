@@ -48,6 +48,10 @@ O Lord Krishna, child of Nanda, You are the darling of the Yadava (cowherd) ch
 ## Video
 
 - [▶ 2355 - Nandalala Yadu Nandalala | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ovVM8A2CVM4)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=1182s) · 19:42–22:34
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=413s) · 6:53–9:32
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=1287s) · 21:27–24:06
+- [▶ 2381 - The Voice of Yuga Avatar Vol - 07 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DEKNSGVgcek&t=1012s) · 16:52–19:30
 
 ## Media Centre
 

@@ -53,6 +53,18 @@ Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to
 - **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300643604.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-balaram-khamari)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/170_Govinda%20Krishna%20Jai%20Gopala%20Krishna%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda)
 
+## Video
+
+- [▶ 2020 - Govinda Krishna Jai Gopala Krishna Jai | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z8uGK-pvFWQ)
+- [▶ 170 - Govinda Krishna Jai | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=Q1EMg8KTOEc)
+- [▶ 2782 - Baba Sings Vol - 5 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pTCLyV3TzuU&t=569s) · 9:29–12:50
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=5472s) · 1:31:12–1:34:42
+- [▶ 2659 - Baba Sings Vol - 4 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lt6GIWd9S28&t=1210s) · 20:10–23:41
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=0s) · 0:00–3:32
+- [▶ 1658 - Samarpanam | Holy Onam Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M31F1X-brhM&t=1728s) · 28:48–32:09
+- [▶ 929 - Krishna Kirtan | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5hi97rli8kI&t=0s) · 0:00–3:24
+- [▶ 848 - Sri Sathya Sai Avatar Bhajans Vol - 7 | Baba Sings | Divine Healing](https://www.youtube.com/watch?v=Rj1vuv31Dhw&t=410s) · 6:50–10:13
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -52,6 +52,13 @@ Victory to Lord Sai, the Lord and Redeemer of the Universe. Lord Sathya Sai is t
 ## Video
 
 - [▶ 127 - Jagadeesha Hare Jaya Ho | Radio Sai Bhajans](https://www.youtube.com/watch?v=nQG4GFztgYc)
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=0s) · 0:00–4:31
+- [▶ 1854 - Divine Ecstasy Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3Q18hZ84EDc&t=2159s) · 35:59–40:40
+- [▶ 1604 - Meditative Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans #guruvar](https://www.youtube.com/watch?v=D0RLHjf-3gI&t=934s) · 15:34–20:13
+- [▶ 1411 - Joy to the World | Sai Filled Christmas | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kTG9rRI1G60&t=1043s) · 17:23–21:50
+- [▶ 1400 - Divine Ecstasy Vol - 6 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rvK8HJrjKI&t=845s) · 14:05–18:36
+- [▶ 1262 - Hymns of Sai | Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=y_kxqxyhtlk&t=844s) · 14:04–18:33
+- [▶ 1030 - 5 Vibrant Sarvadharma Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KfkoDpLibEY&t=548s) · 9:08–13:35
 
 ## Media Centre
 

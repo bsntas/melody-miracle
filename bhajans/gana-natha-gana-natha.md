@@ -30,6 +30,13 @@ Sharanam Sharanam Gana Natha
 
 Surrender to Lord Ganesha, Lord of the Ganaas, the one who rides the Mooshika (mouse) and who gives us all types of auspiciousness. He is the son of goddess Parvathi and He uplifts the whole world.
 
+## Video
+
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=2334s) · 38:54–43:48
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=1276s) · 21:16–26:10
+- [▶ 889 - Divinity Vol - 4 | Sai Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c2kXGCodips&t=28s) · 0:28–5:11
+- [▶ 858 - Ganesh Vandana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZflxruMAsSY&t=741s) · 12:21–17:05
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

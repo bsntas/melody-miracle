@@ -48,6 +48,14 @@ Victory to Lord Sai who is verily Lord Narayana, the primordial one. O Lord, Yo
 ## Video
 
 - [▶ 232 - Adi Narayana Sai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=GkobUfU_G5g)
+- [▶ 2621 - Narayana Nama Sankirtana Vol - 4 | Vishu Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmjRE66NbKw&t=0s) · 0:00–6:05
+- [▶ 2529 - Narayana Nama Sankirtana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2ilbKiVJ7sA&t=0s) · 0:00–6:05
+- [▶ 2468 - Nostalgic Recall Vol - 11 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=13hAM4nTfAo&t=3611s) · 1:00:11–1:06:15
+- [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=0s) · 0:00–6:07
+- [▶ 1360 - 5 Must Listen Narayana Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uEvvQrKFtng&t=304s) · 5:04–10:59
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=0s) · 0:00–6:36
+- [▶ 1042 - 5 Popular Narayana Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gM9FqcLLs-Y&t=0s) · 0:00–6:00
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=0s) · 0:00–5:58
 
 ## Media Centre
 

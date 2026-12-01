@@ -53,6 +53,9 @@ Sing the names of Lord Srinivasa, Venkatesha (names of Lord Vishnu) and Lord 
 ## Video
 
 - [▶ 425 - Srinivasa Venkatesha Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=TTdUqRFThc0)
+- [▶ 2725 - Divine Darshan Vol - 2 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=O-6D3kdbMtY&t=1073s) · 17:53–21:48
+- [▶ 1156 - Sai Nithya Smaranam | Tamil New Year Special | Contemplate On Sai Through Bhajans](https://www.youtube.com/watch?v=GlvUDRg15GI&t=0s) · 0:00–3:45
+- [▶ 921 - Long Drive Bhajans Playlist Vol- 6 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b3t6POuMxXY&t=1561s) · 26:01–29:46
 
 ## Media Centre
 

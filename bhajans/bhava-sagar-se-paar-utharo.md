@@ -48,6 +48,18 @@ Oh Sainath Bhagawan! Help me to cross the ocean of continuous passage of life an
 ## Video
 
 - [▶ 328 - Bhava Sagar Se Par Utharo | Radio Sai Bhajans](https://www.youtube.com/watch?v=b6NvTOko1KY)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=1089s) · 18:09–22:47
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=0s) · 0:00–4:39
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mEU72naD_2c&t=0s) · 0:00–4:40
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=2026s) · 33:46–38:24
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=1195s) · 19:55–24:27
+- [▶ 1601 - Guru Namasmarana | Guru Poornima Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BmgRMtuIkoQ&t=1631s) · 27:11–31:47
+- [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=207s) · 3:27–8:00
+- [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=0s) · 0:00–4:33
+- [▶ 1232 - Rejuvenating Sai Bhajans Vol 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GvfUBi6E8Q8&t=0s) · 0:00–4:32
+- [▶ 1124 - 5 Popular Sarvadharma Bhajans Vol - 2 | Must Listen #bhajans](https://www.youtube.com/watch?v=j0M82a8mOPE&t=378s) · 6:18–10:50
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=28s) · 0:28–4:57
+- [▶ 939 - Guru Krupa Vol - 2 | Sai Bhajans | Thursday Special Video](https://www.youtube.com/watch?v=r0NbV5vBk0I&t=26s) · 0:26–4:55
 
 ## Media Centre
 

@@ -51,6 +51,10 @@ The nectarine words of wisdom and the melodies that flow from Lord Sai Baba conf
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234014154.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-madhuram-madhuram-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694574839864.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-madhuram-madhuram-sung-by-siddhartha-raju)
 
+## Video
+
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=1677s) · 27:57–30:49
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

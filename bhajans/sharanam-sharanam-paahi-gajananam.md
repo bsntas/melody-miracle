@@ -47,6 +47,14 @@ Surrender to Lord Gajanana, who removes and destroys all obstacles in our path t
 ## Video
 
 - [▶ 2153 - Sharanam Sharanam Pahi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FKoFhVsUxnI)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=295s) · 4:55–9:25
+- [▶ 2734 - 9 Must Listen Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lq1bkWhSa8M&t=0s) · 0:00–4:31
+- [▶ 2593 - Ganapathi Prarthana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pun5mXUI9w4&t=531s) · 8:51–13:21
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=1744s) · 29:04–33:35
+- [▶ 2439 - Ganapathi Prarthana Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3dchdeJTTs&t=0s) · 0:00–4:30
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=263s) · 4:23–8:52
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knQIZma2NXg&t=264s) · 4:24–8:55
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=294s) · 4:54–9:24
 
 ## Media Centre
 

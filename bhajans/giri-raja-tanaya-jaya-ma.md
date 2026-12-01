@@ -43,6 +43,16 @@ Victory to Mother Durga, the daughter of the King of mountains (Himalayas). O Mo
 ## Video
 
 - [▶ 620 - Giriraja Tanaya Jaya Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IaIKCsCsQm8)
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=2094s) · 34:54–39:29
+- [▶ 2455 - Divine Devi Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EQE_KbYeg3U&t=1518s) · 25:18–29:53
+- [▶ 2421 - Nava Durga | 9 Powerful Devi Bhajans | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6x7fgRBlwhY&t=0s) · 0:00–4:35
+- [▶ 2385 - Powerful Durga Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfUPNVlxZi4&t=702s) · 11:42–16:09
+- [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=437s) · 7:17–11:52
+- [▶ 1787 - Powerful Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xracFGJwiC8&t=245s) · 4:05–8:41
+- [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=1958s) · 32:38–37:15
+- [▶ 10 Must Listen Durga Bhajans | Durgashtami | Navaratri Special Video](https://www.youtube.com/watch?v=VBu3UfPN84U&t=339s) · 5:39–10:06
+- [▶ 973 - Sri Durga Vandana | Durgashtami | Dasara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxsBKfm8OwE&t=335s) · 5:35–10:01
+- [▶ 898 - 5 Popular Durga Bhajans | Must Listen | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lRcZgRn-S9s&t=28s) · 0:28–4:51
 
 ## Media Centre
 

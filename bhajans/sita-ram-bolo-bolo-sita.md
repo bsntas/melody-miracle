@@ -42,6 +42,14 @@ Sing the names of Lord Rama, the consort of Mother Sita. Chant the names of Lor
 ## Video
 
 - [▶ 2118 - Sita Ram Bolo Bolo Sita Ram Radhe Shyam Bolo Bolo Radhe Shyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2YTX6Phu6c4)
+- [▶ 2734 - 9 Must Listen Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lq1bkWhSa8M&t=578s) · 9:38–14:13
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=540s) · 9:00–13:34
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=6699s) · 1:51:39–1:56:12
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=1223s) · 20:23–24:56
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=1328s) · 22:08–26:42
+- [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=1313s) · 21:53–26:27
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=550s) · 9:10–13:44
+- [▶ 2356 - Meditative Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sTzp6zt_GII&t=1989s) · 33:09–37:36
 
 ## Media Centre
 

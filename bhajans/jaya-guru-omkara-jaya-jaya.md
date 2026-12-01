@@ -54,6 +54,14 @@ Venerable salutations to our Preceptor Lord Sai, who is the form of the primordi
 ## Video
 
 - [▶ 323 - Jaya Guru Omkara Jaya Jaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=OS8onGcX3Cs)
+- [▶ 21 Must Listen Guru Bhajans | Guru Poornima Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3c3yJYqM5dE&t=3790s) · 1:03:10–1:05:25
+- [▶ 2671 - Divine Guru Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S7g2GaSCjeQ&t=1039s) · 17:19–19:34
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=1049s) · 17:29–19:44
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=1892s) · 31:32–33:47
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=970s) · 16:10–18:24
+- [▶ 2328 - Divine Guru Bhajans Vol - 5 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8cVrcClkk8&t=1501s) · 25:01–27:16
+- [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=0s) · 0:00–2:12
+- [▶ 967 - Guru Krupa Vol  - 3  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AJHy7tQ3sSE&t=963s) · 16:03–18:12
 
 ## Media Centre
 

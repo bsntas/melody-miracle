@@ -52,6 +52,15 @@ O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are t
 ## Video
 
 - [▶ 1633 - Akhila Jagat Ke Data Sai | Soothing Sai Bhajan](https://www.youtube.com/watch?v=Ntwqx--WtVg)
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=383s) · 6:23–12:07
+- [▶ 2630 - Sai Aradhanam | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VtI8JzRfKKQ&t=1966s) · 32:46–38:31
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=756s) · 12:36–18:21
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=0s) · 0:00–5:43
+- [▶ 2499 - Nostalgic Recall Vol - 28 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gPEPPG4mYUw&t=1392s) · 23:12–28:55
+- [▶ 2444 - Glory of Sri Sathya Sai | Avatar Declaration Day Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EnEtlGlgj5c&t=693s) · 11:33–17:15
+- [▶ 2366 - Sai Bhajanamrutam Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cfea0CbGUQE&t=0s) · 0:00–5:44
+- [▶ 2331 - Sai Bhakti Geet Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lENEx6sonrg&t=0s) · 0:00–5:44
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=1185s) · 19:45–22:29
 
 ## Media Centre
 

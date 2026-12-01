@@ -44,6 +44,23 @@ Sing the glory of Mother Sai, Mother of the Universe. She is the embodiment of M
 
 - [▶ Maa Hey Maa | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #7](https://www.youtube.com/watch?v=-PlWCC12dk0)
 - [▶ 237 - Maa Hey Maa | Sri Sathya Sai Bhajans | Varalakshmi Special](https://www.youtube.com/watch?v=vDcCdNG0ul8)
+- [▶ 2777 - Sai Mata Jagajjanani Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wNF4mkLStn0&t=284s) · 4:44–10:50
+- [▶ 2641 - Sai Maa Krupa Vol - 4 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YaI08WWVUBs&t=0s) · 0:00–6:07
+- [▶ 2543 - Sai Maa Krupa Vol - 2 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=irV3cROOTXQ&t=0s) · 0:00–6:06
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=591s) · 9:51–15:57
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=923s) · 15:23–21:30
+- [▶ 2423 - Top 5 Devi Bhajans on Veena | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kOCVbGYgot8&t=425s) · 7:05–10:35
+- [▶ 2371 - Sri Varalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z0uEh71vDvE&t=33s) · 0:33–6:38
+- [▶ 2364 - Sai Mata Jagajjanani Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XjGnl3343cY&t=0s) · 0:00–6:04
+- [▶ 2323 - Sai Bhajans on Veena | Meditative Instrumental Bliss | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7nBn56-no9Q&t=688s) · 11:28–14:58
+- [▶ 1661 - Sai Maa Vandana Vol - 6 | Sri Sathya Sai Bhajans #devotional](https://www.youtube.com/watch?v=_LHREi9ha5k&t=417s) · 6:57–13:00
+- [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=295s) · 4:55–10:55
+- [▶ 1231 - Sai Maa Vandana Vol - 3 | Special Devi Bhajans](https://www.youtube.com/watch?v=GJVp3_i9whg&t=0s) · 0:00–6:00
+- [▶ 1103 - Hymns of Sai Vol - 2 | Sri Sathya Sai Bhajans #hymns](https://www.youtube.com/watch?v=Jnc-IOkfa9k&t=659s) · 10:59–17:04
+- [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=2630s) · 43:50–47:18
+- [▶ 974 - Sri Mahalakshmi Aradhana | Maha Navami  Special | Navaratri](https://www.youtube.com/watch?v=6Ml6HLGgv2A&t=0s) · 0:00–6:00
+- [▶ 972 - Nadasudha | 10 Devi Bhajans in Veena | Navaratri Special](https://www.youtube.com/watch?v=XUBcoTnUKR0&t=1205s) · 20:05–23:37
+- [▶ 919 - Sri Varamahalakshmi Aradhana | Varalakshmi Pooja Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pQARbd3VHK4&t=383s) · 6:23–12:23
 
 ## Media Centre
 

@@ -49,6 +49,17 @@ O Lord Sathya Sai, You are the very embodiment of the Primordial sound 'Om'. You
 ## Video
 
 - [▶ 59 - Pranava Swarupa Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o9dMjtPb8po)
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=395s) · 6:35–11:18
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=3435s) · 57:15–1:01:57
+- [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=590s) · 9:50–14:33
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=304s) · 5:04–9:45
+- [▶ 2362 - Vishnu Nama Smarana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G4u8m2aYu50&t=0s) · 0:00–4:41
+- [▶ 2335 - Sai Bhajanamrutam Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ot80nG43OsY&t=1447s) · 24:07–28:48
+- [▶ 1282 - Heart Touching Sai Bhajans Vol - 16 | Popular Sai Bhajans Collection | Thursday Special Video](https://www.youtube.com/watch?v=uBLz6Sr1gXY&t=376s) · 6:16–10:56
+- [▶ 1229 - 5 Popular Narayana Bhajans  Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HkNeo8y58o&t=0s) · 0:00–4:37
+- [▶ 1133 - Hymns of Sai | Vol - 3 | Sri Sathya Sai Bhajans #soothing](https://www.youtube.com/watch?v=IuBMic-uNUU&t=322s) · 5:22–10:02
+- [▶ 998 - Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K46CLSdf_vA&t=334s) · 5:34–10:11
+- [▶ 921 - Long Drive Bhajans Playlist Vol- 6 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b3t6POuMxXY&t=799s) · 13:19–17:56
 
 ## Media Centre
 

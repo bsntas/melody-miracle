@@ -51,6 +51,12 @@ Chant the name of Lord Govinda, the Supreme Lord who is extolled in the Vedas,�
 ## Video
 
 - [▶ 47 - Sarvatra Govinda Nama Sankeertana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sJ7Ts29V5T0)
+- [▶ 2639 - Sai Naam Sumiran Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MgwOQcBIocM&t=1732s) · 28:52–31:54
+- [▶ 2500 - Celebrating Divine Grace | The 2500th Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEJoorgz6Xo&t=3906s) · 1:05:06–1:08:08
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=920s) · 15:20–18:21
+- [▶ 1224 - Simple Namavalis Vol - 9 | Sri Sathya Sai Bhajans #worldmusicday](https://www.youtube.com/watch?v=EPL6tnISjK4&t=650s) · 10:50–13:54
+- [▶ 3 Most Popular Playlists of 2021 | New Year Special | 2021 Hits](https://www.youtube.com/watch?v=aaQhdR855Lc&t=2047s) · 34:07–37:06
+- [▶ 880 - Nagarasankirtan Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JIO9R96mu0w&t=302s) · 5:02–8:02
 
 ## Media Centre
 

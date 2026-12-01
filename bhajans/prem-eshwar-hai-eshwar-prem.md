@@ -65,6 +65,12 @@ God is Love; Love is God. Lord Sai is the indweller of the heart and is the sus
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_73_PREM_ESWAR_HAI_ESWAR_PREM_HAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_050_PREM_ISHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939e)
 
+## Video
+
+- [▶ 2596 - Darshan Music Vol - 6 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cCV1R1Z7J_g&t=293s) · 4:53–10:04
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=265s) · 4:25–9:30
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=728s) · 12:08–17:13
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

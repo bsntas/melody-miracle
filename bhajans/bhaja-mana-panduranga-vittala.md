@@ -45,6 +45,15 @@ Oh Mind! Worship Lord Panduranga Vittala, Lord Purandara Vittala. Victory to Vit
 ## Video
 
 - [▶ 103 - Bhaja Mana Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=VSxo9AGMsJ8)
+- [▶ 2721 - Panduranga Bhajans Vol - 9 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZpKdESYyxzc&t=912s) · 15:12–17:53
+- [▶ 2461 - Nostalgic Recall Vol - 5 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jP4l85v0-iw&t=3849s) · 1:04:09–1:06:51
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=2084s) · 34:44–37:26
+- [▶ 1722 - Vitthala Nama Sankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kO6l-3mmqVM&t=252s) · 4:12–6:53
+- [▶ 1597 - Vitthala Nama Sankirtan | Ashadi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5N-yv08rKI&t=522s) · 8:42–11:16
+- [▶ 1405 - Lilting Sai Bhajans Vol - 14 | Sathya Sai Bhajans](https://www.youtube.com/watch?v=BXETRzMflqw&t=893s) · 14:53–17:30
+- [▶ 1243 - Vitthala Nama Sankirtan | Ashadi Ekadashi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pt1KUTHaecY&t=760s) · 12:40–15:15
+- [▶ 1169 - Vibrant Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xVR8rKcw5NU&t=367s) · 6:07–8:41
+- [▶ 1075 - Long Drive Bhajans Playlist Vol - 8 | Roadtrip Songs | #longdrive](https://www.youtube.com/watch?v=sSGcEKdCzq0&t=1777s) · 29:37–32:14
 
 ## Media Centre
 

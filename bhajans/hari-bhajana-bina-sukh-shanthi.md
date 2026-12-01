@@ -61,6 +61,13 @@ O Mind, understand that there is no peace without chanting the glory of the Lord
 
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20050_07_HARI%20BHAJANA%20BINA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-bhajana-bina)
 
+## Video
+
+- [▶ 2690 - Hari Bhajan Bina Sukh Shanthi Nahin  | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GO55CB87vE8)
+- [▶ 688 - Hari Bhajan Bina Sukh Shanthi Nahin | Baba Sings | Sri Sathya Sai Bhajans | New Year Special](https://www.youtube.com/watch?v=0hDBmS62fPY)
+- [▶ 627 - Hari Bhajan Bina Sukh Shanti Nahin | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=35VaARPaTGw)
+- [▶ 01 - Hari Bhajan Bina Sukh Shanti Nahin | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RpOGZGsbEK0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

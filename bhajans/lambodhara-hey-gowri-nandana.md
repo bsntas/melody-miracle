@@ -50,6 +50,11 @@ Glory to Lord Vinayaka (Ganesha), the son of Gowri, the one who removes obstac
 
 - [▶ 2460 - Lambodara Hey Gowri Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lZ_oTWPeSsM)
 - [▶ 1679 - Lambodara Hey Gowri Nandana | Ganesh Chaturthi Special | Fusion #ganeshutsav](https://www.youtube.com/watch?v=xn6bjWofzMw)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=3112s) · 51:52–56:36
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=984s) · 16:24–21:08
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=3711s) · 1:01:51–1:06:35
+- [▶ 2445 - Heart Touching Melodies Vol - 3 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQPWHP65cc4&t=0s) · 0:00–3:00
+- [▶ 5 Heart Touching Melodies Vol - 5 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vyD-tXGAEDs&t=0s) · 0:00–3:00
 
 ---
 

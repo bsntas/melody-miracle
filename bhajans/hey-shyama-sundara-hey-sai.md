@@ -45,6 +45,11 @@ Glory to the Lord Sai who has charming looks and is the Lord of Parthi. He has t
 ## Video
 
 - [▶ 2665 - Hey Shyama Sundara Hey Sai Sundara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rg1AGI1Usmw)
+- [▶ 10 Most Popular Krishna Bhajans | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7gynQfLEeEw&t=541s) · 9:01–15:22
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=1596s) · 26:36–32:58
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=402s) · 6:42–13:06
+- [▶ 2702 - Blissful Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jReYtPrSt68&t=0s) · 0:00–6:23
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=0s) · 0:00–6:23
 
 ## Media Centre
 

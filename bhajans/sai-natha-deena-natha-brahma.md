@@ -47,6 +47,17 @@ Salutations to You, O Lord Sai, the Supreme Guru, who is the protector of the w
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-natha-deena-natha-brahma.mp3)
 
+## Video
+
+- [▶ 1190 - Sai Nath Deena Nath Brahma Roopa Sadguru Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P7mSdKZ_POE)
+- [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=401s) · 6:41–10:31
+- [▶ 5 Heart Touching Melodies Vol - 6 | Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LyOJEwlPO08&t=845s) · 14:05–18:13
+- [▶ 1849 -  Immerse Yourself in Sai Shiva | 3D Audio Shiva Bhajans | Listen with Headphones](https://www.youtube.com/watch?v=-poCugDwMi8&t=874s) · 14:34–18:24
+- [▶ 1731 - Sai Guru Chintanam Vol - 6 | Sri Sathya Sai Bhajans | Thursday special](https://www.youtube.com/watch?v=Zvrbe_wpPrc&t=276s) · 4:36–8:32
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=2020s) · 33:40–37:41
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=284s) · 4:44–8:27
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=1099s) · 18:19–22:17
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

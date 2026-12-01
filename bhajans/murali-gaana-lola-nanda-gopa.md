@@ -48,6 +48,13 @@ Welcome O Lord Krishna, Nanda's Son, the beloved of Radha. In the Age of Treta
 ## Video
 
 - [▶ 1234 - Murali Gaana Lola Nanda Gopa Bala | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oUn0uqB6i6E)
+- [▶ 2598 - Baba Sings Vol - 3 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jSTBhSFADQw&t=563s) · 9:23–11:52
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=3317s) · 55:17–57:47
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=0s) · 0:00–2:29
+- [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=250s) · 4:10–6:35
+- [▶ 1341 - Vibrant Vitthala Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YTsucZzOvik&t=212s) · 3:32–6:55
+- [▶ 1340 - Golden Voice Vol - 4 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=5P3LND7F1ec&t=265s) · 4:25–6:52
+- [▶ 1296 - In His Divine Voice vol - 3 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2iM0Va0mic&t=414s) · 6:54–9:27
 
 ## Media Centre
 

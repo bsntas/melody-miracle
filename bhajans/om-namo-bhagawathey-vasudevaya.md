@@ -44,6 +44,15 @@ I bow down to Thee, O Lord Krishna, son of Vasudeva. I bow down to Lord Shiva, 
 ## Video
 
 - [▶ 173 - Om Namo Bhagavathe Vasudevaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=z2Dd6zbAfis)
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=2235s) · 37:15–40:29
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=646s) · 10:46–13:59
+- [▶ 2433 - Sai Bhajanamrutam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D3YcILT99HE&t=2396s) · 39:56–43:10
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=1731s) · 28:51–31:54
+- [▶ 1638 - Divya Namasankirtan | Vol - 8 Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=NMtCU4hK-sc&t=912s) · 15:12–18:25
+- [▶ 1267 - Prasanthi Mandir Bhajans Vol - 8 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4JXpXEui5TA&t=1101s) · 18:21–21:28
+- [▶ 1229 - 5 Popular Narayana Bhajans  Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0HkNeo8y58o&t=277s) · 4:37–7:43
+- [▶ 1004 - Sai Namasmarana Vol - 1 | Global Akhanda Bhajan Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fwt-vXV2300&t=2210s) · 36:50–39:55
+- [▶ 895 - Nagarasankirtan Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7VTd7ix9WsU&t=636s) · 10:36–13:42
 
 ## Media Centre
 

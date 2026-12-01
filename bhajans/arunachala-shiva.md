@@ -61,6 +61,10 @@ Glory to Lord Shiva who resides in the Arunachala Hill, along with His consort, 
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_87_ARUNACHALA_ARUNACHALA_SHIVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_103_ARUNACHAL_SHIV.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-5f6d81e29e4c999cabb089c5)
 
+## Video
+
+- [▶ 1370- Meditative Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=MS44PIoqrdo&t=0s) · 0:00–4:57
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

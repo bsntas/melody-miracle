@@ -52,6 +52,13 @@ Chant the divine names Allah, Maulah, Nanak, Mahavir, Buddha, Shirdi Sai Baba, R
 - **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738295365169.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo)
 - **Prasanthi Mandir** (21 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734753099923.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo-6760e4081aa2418cccc55f3a)
 
+## Video
+
+- [▶ 2352 - Popular Multifaith Bhajans Vol - 5 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k2cyOL5ykDQ&t=1630s) · 27:10–31:01
+- [▶ 1386 - Sarvadharma Bhajans Vol - 12 | Sri Sathya Sai Bhajans | Unity of all Religions](https://www.youtube.com/watch?v=vwSFINdkSoY&t=480s) · 8:00–11:48
+- [▶ 1175 - Eid-Ul-Fitr Offering | Sarvadharma Bhajans Vol - 10 | Must Listen](https://www.youtube.com/watch?v=kdEH3gvjzNQ&t=531s) · 8:51–12:38
+- [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=396s) · 6:36–10:22
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

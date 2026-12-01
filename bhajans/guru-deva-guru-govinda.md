@@ -48,6 +48,21 @@ Glory to the Lord Sai of Shirdi and Parthi. Glory to Lord Vishnu, the benevolen
 ## Video
 
 - [▶ 135 - Guru Deva Guru Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=T2IsBh5N7ko)
+- [▶ 2776 - Melodious Guru Bhajans Vol - 14 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hVrenXPMP-8&t=1205s) · 20:05–24:42
+- [▶ 2741 - Melodious Guru Bhajans Vol - 13 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ib0uXR1Sqdo&t=652s) · 10:52–15:29
+- [▶ 2650 - Melodious Guru Bhajans Vol - 12 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t50pdBQifU0&t=849s) · 14:09–18:46
+- [▶ 2559 - Divine Guru Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL-AGTkyfDQ&t=220s) · 3:40–8:16
+- [▶ 2489 - Divine Guru Bhajans Vol - 8 | Dattatreya Jayanthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N0V2AfC9slE&t=529s) · 8:49–13:26
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=1647s) · 27:27–32:03
+- [▶ 2398 - Divine Guru Bhajans Vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zGF9mR0azpQ&t=951s) · 15:51–20:27
+- [▶ 9 Must Listen Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z2m9ufrnJQM&t=0s) · 0:00–4:37
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=1270s) · 21:10–25:48
+- [▶ 1766 - Sai Nithya Smaranam Vol - 7 | Contemplate On Sai Through Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rmQpVnrVSms&t=2140s) · 35:40–40:16
+- [▶ 1717 - Guru Vandana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DCr38fpP7J4&t=352s) · 5:52–10:30
+- [▶ 1331 - Guru Sankirtan Vol - 3 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=51YsfSYdoIk&t=804s) · 13:24–21:55
+- [▶ 1310 - Guru Namasmarana Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YsTAD1LZMvU&t=243s) · 4:03–8:35
+- [▶ 1023 - Meditative Guru Bhajans | Guruvar Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZedavuUmUaI&t=826s) · 13:46–18:17
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=323s) · 5:23–9:53
 
 ## Media Centre
 

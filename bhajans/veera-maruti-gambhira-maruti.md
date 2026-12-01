@@ -48,6 +48,14 @@ Maruti, the son of Wind God, is one of supreme valor, courage and is highly tale
 ## Video
 
 - [▶ 370 - Veera Maruti Gambheera Maruti | Radio Sai Bhajans](https://www.youtube.com/watch?v=iI0sOI_3R8M)
+- [▶ 2608 - Most Popular Hanuman Bhajans | Hanuman Jayanthi Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1y1MXoG6f3k&t=617s) · 10:17–13:35
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=1730s) · 28:50–32:22
+- [▶ 1631 - Evergreen Melodies Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SwR5CELLl3g&t=500s) · 8:20–11:50
+- [▶ 1389 - Hanuman Namasankirtan Vol- 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IWQKJTkB6qI&t=664s) · 11:04–14:31
+- [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=895s) · 14:55–18:28
+- [▶ 1186 - Garland of Nine Vol - 7 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YfyKoEuau3M&t=2096s) · 34:56–38:23
+- [▶ 1158 - Sri Hanuman Jayanti  Bhajans | Energetic Must Listen Bhajans](https://www.youtube.com/watch?v=KjDgyaHxbj0&t=663s) · 11:03–14:29
+- [▶ 949 - Bhajan Bliss Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NsLimJK6Rro&t=1092s) · 18:12–21:45
 
 ## Media Centre
 

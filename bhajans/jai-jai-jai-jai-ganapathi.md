@@ -46,6 +46,14 @@ Glory to the elephant-faced Lord of Ganaas (Shiva's tribe) whose Mother is Parva
 ## Video
 
 - [▶ 22 - Jai Jai Jai Jai Ganapati Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9yJGk_x1yAA)
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ur5JRdJOmBg&t=1937s) · 32:17–34:56
+- [▶ 2656 - Ganapathi Vandana Vol - 12 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=naIupB7UGCs&t=1040s) · 17:20–19:55
+- [▶ 2565 - Ganapathi Prarthana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YrMiuDki7-0&t=1346s) · 22:26–25:07
+- [▶ 2457 - Nostalgic Recall Vol - 2 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ly8RDYxKDA8&t=0s) · 0:00–2:30
+- [▶ 1795 - Nagarasankirtan Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3cCRLqRaccw&t=27s) · 0:27–3:07
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=1698s) · 28:18–31:05
+- [▶ 1695- Peaceful Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-r6sGoxe1A&t=952s) · 15:52–18:30
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=28s) · 0:28–2:55
 
 ## Media Centre
 

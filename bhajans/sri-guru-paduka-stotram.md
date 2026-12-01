@@ -166,6 +166,10 @@ Salutations again and again unto the holy Padukas of the Guru.
 
 - [▶ Karaoke | SAMA - 01 | Sri Guru Paduka Stotram | Guru Purnima Special](https://www.youtube.com/watch?v=OTvrU9E-qpo)
 - [▶ SAMA - 01 | Sri Guru Paduka Stotram | Guru Purnima Special](https://www.youtube.com/watch?v=EYfLp_uOVgg)
+- [▶ 1394 - Sai Guru Prarthana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=67efP-T4khc&t=0s) · 0:00–6:21
+- [▶ 1300 - Sai Guru Chintanam | Sri Sathya Sai Bhajans #teachersday special](https://www.youtube.com/watch?v=_onMkBMzj4w&t=0s) · 0:00–6:20
+- [▶ 1121 - Guru Sankirtan | Thursday Special Video #guruvar #gurubhajan](https://www.youtube.com/watch?v=keYxILHZiyM&t=0s) · 0:00–6:21
+- [▶ 997 - Soulful Prayer Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYmsHe3Ll8Y&t=0s) · 0:00–6:19
 
 ---
 

@@ -57,6 +57,18 @@ Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Ses
 ## Video
 
 - [▶ 149 - Vitthala Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=7hBsfoswiJA)
+- [▶ 2708 - Vitthal Naam Jap Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTG2BJLQND0&t=171s) · 2:51–7:50
+- [▶ 2610 - Vitthal Naam Jap Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gQ2xc7_vZ9M&t=554s) · 9:14–14:09
+- [▶ 2582 - Vitthala Nama Kirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sgofPcB6AYU&t=734s) · 12:14–17:14
+- [▶ 2533 - Panduranga Bhajans Vol - 7 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HUpBBsWAoBY&t=953s) · 15:53–20:55
+- [▶ 2495 - Vitthala Nama Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hFtoITGTXgE&t=526s) · 8:46–13:44
+- [▶ 2464 - Nostalgic Recall Vol - 8 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YJOUgNATTHw&t=164s) · 2:44–7:43
+- [▶ 2375 - Vitthala Nama Kirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R1xrTVyOd2E&t=0s) · 0:00–4:59
+- [▶ 2337 - Vitthala Nama Kirtan | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LOUnSIzs9bY&t=875s) · 14:35–19:35
+- [▶ 1788 - Vibrant Vitthala Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfK-oOkSLxA&t=450s) · 7:30–12:28
+- [▶ 1290 - Vitthala Kirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOrK1N-rQeI&t=796s) · 13:16–18:15
+- [▶ 1036 - 5 Popular Vitthala Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hpnjnHcRSlU&t=825s) · 13:45–18:44
+- [▶ 998 - Narayana Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K46CLSdf_vA&t=739s) · 12:19–17:20
 
 ## Media Centre
 

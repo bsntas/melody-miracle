@@ -43,6 +43,13 @@ Chant the divine names of Radhey Govinda and Gopala. He is the one who attracts 
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707924001479.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_212_RADHE_GOVIND_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-govinda-gopala-5f6d81e29e4c999cabb093ef)
 
+## Video
+
+- [▶ 1792 - Divine Ecstasy Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ui6qKtpgNiE&t=1548s) · 25:48–30:06
+- [▶ 1283 - Sree Krishna Keerthanam | Krishnajanmashtami Special Video #krishnashtami](https://www.youtube.com/watch?v=mOccSlqIeOQ&t=1676s) · 27:56–32:09
+- [▶ 1089 - Prasanthi Mandir Bhajans Vol - 4 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xRd4KarY_ZM&t=490s) · 8:10–12:21
+- [▶ 10 Popular Krishna Bhajans | Must Listen | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xpBVWHY2nwE&t=811s) · 13:31–17:45
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

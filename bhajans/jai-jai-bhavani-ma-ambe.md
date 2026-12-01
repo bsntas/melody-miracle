@@ -46,6 +46,13 @@ Victory to Divine Mother Parvathi who is hailed as Ambe and Bhavani and who is�
 ## Video
 
 - [▶ 129 - Jai Jai Bhavani Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=WQu1bVH7xYA)
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=2090s) · 34:50–37:18
+- [▶ 2616 - Popular Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KCx_BeyEYLU&t=1120s) · 18:40–21:07
+- [▶ 2581 - Popular Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CGxQzFEFevY&t=1437s) · 23:57–26:28
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=463s) · 7:43–10:07
+- [▶ 2329 - Powerful Durga Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sRGqUyU5nYQ&t=1292s) · 21:32–24:05
+- [▶ 1279 - Sai Mata Jagajjanani Vol - 01 | 75th Independence day Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l9jd9Ajw0gE&t=1797s) · 29:57–32:13
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=385s) · 6:25–8:41
 
 ## Media Centre
 

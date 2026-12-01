@@ -60,6 +60,14 @@ Worship the Holy Feet of Lord Rama, the son of Kausalya and the enchanter of Vai
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/266_Kousalyatmaja%20Ram%20Charan.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalyatmaja-rama-charan)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705069165.mp3) · [Source](https://www.sssmediacentre.org/listen/kausalyatmaja-rama-charan-sung-by-s-ravi-kumar-and-team)
 
+## Video
+
+- [▶ 266 - Kousalyatmaja Ram Charan | Radio Sai Bhajan](https://www.youtube.com/watch?v=HJZ8VYGKE60)
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=2590s) · 43:10–46:34
+- [▶ 1278 - Rama Namasankirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5wXU0Pocz08&t=0s) · 0:00–3:20
+- [▶ 1167- Rejuvenating Sai Bhajans Vol 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXuCUqkSWlQ&t=194s) · 3:14–6:32
+- [▶ 1063 - 5 Vibrant Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GNm15gDjfJM&t=0s) · 0:00–3:18
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

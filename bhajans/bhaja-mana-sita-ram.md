@@ -46,6 +46,13 @@ O mind, meditate and sing the glory of Mother Sita and Lord Rama of Raghu d
 ## Video
 
 - [▶ 766 - Bhaja Mana Sita Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vxa3Sr5hXNI)
+- [▶ 2739 - Soothing Rama Bhajans Vol - 17 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3MnxFaX3rl4&t=1046s) · 17:26–20:16
+- [▶ 2666 - Rama Nama Smarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=msCT17nVGyo&t=1068s) · 17:48–20:38
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=663s) · 11:03–13:52
+- [▶ 1363 - Soothing Rama Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pOnl-Q7xtAY&t=737s) · 12:17–14:55
+- [▶ 1153 - Lilting Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22QLC5VP47s&t=977s) · 16:17–19:06
+- [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=836s) · 13:56–16:32
+- [▶ 913 - Carnatic Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6en6LSdM3Y&t=759s) · 12:39–15:16
 
 ## Media Centre
 

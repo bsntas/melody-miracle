@@ -46,6 +46,8 @@ Victory to Lord Krishna who is known by many names: Gopala, Madhava and Keshav
 ## Video
 
 - [▶ 336 - Jai Jai Jai Manamohana | Radio Sai Bhajans](https://www.youtube.com/watch?v=6ciyj5CthYk)
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=3635s) · 1:00:35–1:03:11
+- [▶ 1215 - Vibrant Krishna Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ARk8xUudeDk&t=566s) · 9:26–11:55
 
 ## Media Centre
 

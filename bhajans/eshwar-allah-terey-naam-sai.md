@@ -50,6 +50,14 @@ O Lord Sai, Eshwara is your name, so is the name Allah (the names Eshwar and A
 ## Video
 
 - [▶ 240 - Eshwar Allah Tere Nam Sai Tere Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=548o25QadaA)
+- [▶ 2729 - Popular Multifaith Bhajans Vol - 9 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yfdS0En735E&t=533s) · 8:53–12:32
+- [▶ 2680 - Popular Multifaith Bhajans Vol - 8 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XwldYNaLzjc&t=855s) · 14:15–17:56
+- [▶ 5 Vibrant Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bz2uVrN6prk&t=556s) · 9:16–12:56
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=1491s) · 24:51–28:32
+- [▶ 1638 - Divya Namasankirtan | Vol - 8 Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=NMtCU4hK-sc&t=698s) · 11:38–15:12
+- [▶ 1188 - Buddham Sharanam Gacchami | Buddha Poornima Special Bhajans #buddhapoornima](https://www.youtube.com/watch?v=VeXomgGx5PI&t=835s) · 13:55–17:31
+- [▶ 1020 - 9 Popular Sarvadharma Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gPiV-XNtzy4&t=1952s) · 32:32–36:15
+- [▶ 959 - 5 Vibrant Sarvadharma Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ullr-5yc0jQ&t=784s) · 13:04–16:37
 
 ## Media Centre
 

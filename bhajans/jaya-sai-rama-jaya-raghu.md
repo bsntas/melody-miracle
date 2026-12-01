@@ -47,6 +47,20 @@ Sing the glory of Lord Sai and the scion of Raghu Clan, Lord Rama. Sai Rama is 
 ## Video
 
 - [▶ 254 - Jaya Sai Rama Jaya Raghu Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=dMwUpNzgmD8)
+- [▶ 25 Must Listen Sai Bhajans | Celebrating 25 Years of SSSMC | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUIpf14SCVU&t=3443s) · 57:23–1:02:09
+- [▶ 2701 - Pining Rama Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oQmO9rSbHLY&t=915s) · 15:15–20:01
+- [▶ 2667 - Soulful Bhajans For Meditation Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lxbPXej150M&t=1487s) · 24:47–29:34
+- [▶ 2646 - Sai Bhajanamrutam Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jzsT_eazSXA&t=1084s) · 18:04–22:50
+- [▶ 2590 - Blissful Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXSieqs3KH8&t=0s) · 0:00–4:47
+- [▶ 2550 - Soothing Rama Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0jbiBx89_5Y&t=0s) · 0:00–4:47
+- [▶ 2519 - Rama Nama Smarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3lQsmiHmiE&t=0s) · 0:00–4:47
+- [▶ 2469 - Nostalgic Recall Vol - 12 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=5zOSGHQKOiY&t=4875s) · 1:21:15–1:26:01
+- [▶ 2312 - Sri Rama Namam  Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=14jgNW18FcA&t=0s) · 0:00–4:46
+- [▶ 1312 - Relaxing Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BS8L69mElMQ&t=0s) · 0:00–4:38
+- [▶ 1126 - Rama Namasankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aNgCAWSuFE4&t=361s) · 6:01–10:41
+- [▶ 1016 - Bhajan Bliss Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CiRxRxDg4aA&t=1028s) · 17:08–22:00
+- [▶ 989 - Relaxing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bysz6mkm2OE&t=292s) · 4:52–9:29
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=1344s) · 22:24–27:02
 
 ## Media Centre
 

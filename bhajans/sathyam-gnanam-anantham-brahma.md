@@ -57,6 +57,27 @@ Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Et
 
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V061_09_SATYAM%20GNANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/satyam-gnanam)
 
+## Video
+
+- [▶ 2540 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I0nZTpaQxYA)
+- [▶ 1387 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dUS3IrXABT0)
+- [▶ 474 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tlMbSu9fksE)
+- [▶ 145 - Sathyam Jnanam Anantam Brahma | Radio Sai Bhajans](https://www.youtube.com/watch?v=WKBNIFloTkg)
+- [▶ 2751 - The Voice of Yuga Avatar Vol - 9 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUMdWoDUKo4&t=732s) · 12:12–14:48
+- [▶ 2629 - The Voice of Yuga Avatar Vol - 08 | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MiM5eMbQh58&t=807s) · 13:27–16:04
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=1018s) · 16:58–19:08
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=4349s) · 1:12:29–1:14:33
+- [▶ 2443 - Sai Jeevana Jyothi | Deepavali Special Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rlGOiwnc4m8&t=1517s) · 25:17–27:06
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=2260s) · 37:40–39:30
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=1744s) · 29:04–31:03
+- [▶ 1622 - Golden Voice Vol - 6 | Sri Sathya Sai Bhajans | Baba Sings | #devotional](https://www.youtube.com/watch?v=MIWRJDJ1vcY&t=136s) · 2:16–4:10
+- [▶ 1265 - Golden Voice Vol - 3 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=UeqZxrYzKwQ&t=994s) · 16:34–18:38
+- [▶ 1097 - Golden Voice Vol - 2 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=cmME8t5xkrU&t=590s) · 9:50–11:44
+- [▶ 1008 - Blissful Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mygMZ-xWphU&t=1133s) · 18:53–21:02
+- [▶ 1003 - Nagarasankirtan Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fU2zzNhH9js&t=1367s) · 22:47–24:46
+- [▶ 932 - Prasanthi Mandir Bhajans Vol - 3 | Soothing | Thursday Special](https://www.youtube.com/watch?v=oNcfdFUtJfk&t=1793s) · 29:53–31:51
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=2168s) · 36:08–38:00
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

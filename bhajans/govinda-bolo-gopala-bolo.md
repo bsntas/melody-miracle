@@ -58,6 +58,24 @@ Sing the glorious names of Govinda, Gopala, Rama, Hari, Allah, Sai, Yesu, Nanak,
 
 - [▶ 417 - Govinda Bolo Gopala Bolo Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=ik5jhsJnI1k)
 - [▶ 05 - Govinda Bolo Gopala Bolo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SqdJ8-J7JnY)
+- [▶ 2767 - Soothing Sarvadharma Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbs195HRiVA&t=577s) · 9:37–14:19
+- [▶ 2725 - Divine Darshan Vol - 2 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=O-6D3kdbMtY&t=599s) · 9:59–14:11
+- [▶ 2694 - Soothing Sarvadharma Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_7a19fboczM&t=0s) · 0:00–4:38
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=331s) · 5:31–10:11
+- [▶ 9 Must Listen Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wJIRKjH-TvE&t=0s) · 0:00–4:39
+- [▶ 2596 - Darshan Music Vol - 6 | Instrumental Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cCV1R1Z7J_g&t=604s) · 10:04–14:17
+- [▶ 2542 - Popular Multifaith Bhajans Vol - 7 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ilTJmiKoo40&t=461s) · 7:41–12:22
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=883s) · 14:43–19:23
+- [▶ 9 Must Listen Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z2m9ufrnJQM&t=277s) · 4:37–9:17
+- [▶ 2326 - Soothing Sarvadharma Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vWc7ep0ZYTg&t=232s) · 3:52–8:34
+- [▶ 1668 - Sai Glory Vol - 8 | Must Hear | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fTzxnL6cQ3Y&t=231s) · 3:51–8:27
+- [▶ 1596 - 5 Vibrant Sarvadharma Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ja9SxX9Yxdg&t=0s) · 0:00–4:41
+- [▶ 1247 - 5 Popular Sarvadharma Bhajans Vol - 3 | Must Listen | Devotional](https://www.youtube.com/watch?v=S75rlgjr9hU&t=0s) · 0:00–4:41
+- [▶ 1188 - Buddham Sharanam Gacchami | Buddha Poornima Special Bhajans #buddhapoornima](https://www.youtube.com/watch?v=VeXomgGx5PI&t=324s) · 5:24–10:04
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=786s) · 13:06–17:13
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=977s) · 16:17–20:56
+- [▶ 930 - Classic Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kkVrIdlAE-Y&t=673s) · 11:13–22:53
+- [▶ 5 Popular Sarvadharma Bhajans | Must Listen | Devotional](https://www.youtube.com/watch?v=QcAn-CebpT8&t=28s) · 0:28–5:05
 
 ## Media Centre
 

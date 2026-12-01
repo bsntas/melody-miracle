@@ -51,6 +51,17 @@ Chant the name of Lord Sai, the Lord of this Universe. O Sai, You are my moth
 ## Video
 
 - [▶ 52 - Bhuvana Bandhava | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dcnVdZQkVEo)
+- [▶ 2637 - Buddham Sharanam Gachchami | Buddha Poornima Special Bhajans](https://www.youtube.com/watch?v=CvXKyqktX2Q&t=611s) · 10:11–14:12
+- [▶ 9 Must Listen Sai Bhajans Vol - 7 | Ratha Saptami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ca87gzPZvs4&t=1648s) · 27:28–31:29
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=1957s) · 32:37–36:38
+- [▶ 9 Must Listen Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XntTmFBZaA&t=659s) · 10:59–14:59
+- [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=506s) · 8:26–12:29
+- [▶ 1627 - Popular Multifaith Bhajans | Muharram Special | Sri Sathya Sai Bhajans #mulltifaith](https://www.youtube.com/watch?v=swUclTPofYs&t=1910s) · 31:50–35:53
+- [▶ 1288 - 5 Vibrant Sarvadharma Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9pVFZAOCetE&t=716s) · 11:56–15:58
+- [▶ 1247 - 5 Popular Sarvadharma Bhajans Vol - 3 | Must Listen | Devotional](https://www.youtube.com/watch?v=S75rlgjr9hU&t=571s) · 9:31–13:33
+- [▶ 1045 - Sarvadharma Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yErNT9Cecd4&t=28s) · 0:28–4:25
+- [▶ 1000th Offering | Milestone | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=30xU9QAqExQ&t=1526s) · 25:26–29:26
+- [▶ 870 - Soothing Sai Bhajans Vol - 6 | Relaxing | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cY-e1vWvIU4&t=2137s) · 35:37–39:37
 
 ## Media Centre
 

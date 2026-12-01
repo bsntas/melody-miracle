@@ -45,6 +45,15 @@ Victory to the son of Shiva and Parvathi who moves on a mouse and the one who is
 ## Video
 
 - [▶ 264 - Jaya Ho Jaya Ho Mooshika Vahana | Radio Sai Bhajans](https://www.youtube.com/watch?v=-2cm6G9yr5k)
+- [▶ 2470 - Nostalgic Recall Vol - 13 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=qZ7NNJl697c&t=2171s) · 36:11–39:50
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nC1GuLIQ8uw&t=532s) · 8:52–12:28
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=213s) · 3:33–7:00
+- [▶ 1371 - Ganesh Vandana Vol - 7 | Sri Sathya Sai Bhajans #dailyprayers](https://www.youtube.com/watch?v=H4nEmV2Wfo8&t=470s) · 7:50–11:22
+- [▶ 1339- Peaceful Ganesha Bhajans Vol - 3 | Sri Sathya Sai Bhajans #ganeshbhajan](https://www.youtube.com/watch?v=1uUlwIFgOUc&t=472s) · 7:52–11:34
+- [▶ 1228 - Sai Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xMCximlGoNM&t=0s) · 0:00–3:33
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=470s) · 7:50–9:06
+- [▶ 5 Soothing Ganesha Bhajans | Ganesha Devotional Music | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u7N8_8tcC0c&t=494s) · 8:14–11:45
+- [▶ 858 - Ganesh Vandana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZflxruMAsSY&t=528s) · 8:48–12:21
 
 ## Media Centre
 

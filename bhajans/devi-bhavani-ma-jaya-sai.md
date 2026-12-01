@@ -54,6 +54,16 @@ Victory to Mother Sai, the destroyer of the cycle of birth and death. O Mother 
 ## Video
 
 - [▶ 206 - Devi Bhavani Maa Jaya Sai Bhavani Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=J9uCGhnWkJc)
+- [▶ 2648 - Popular Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fq_nEny53Yw&t=329s) · 5:29–9:31
+- [▶ 2609 - Powerful Durga Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TI49JWAHA2I&t=893s) · 14:53–18:50
+- [▶ 2581 - Popular Devi Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CGxQzFEFevY&t=1196s) · 19:56–23:57
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=3253s) · 54:13–58:15
+- [▶ 2419 - Sai Jagajjanani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDVRlfDwdRE&t=2204s) · 36:44–40:54
+- [▶ 2357 - Divine Devi Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bL1yvqoF9cQ&t=1186s) · 19:46–23:53
+- [▶ 2322 - Divine Devi Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=64ZiykyQFLw&t=1375s) · 22:55–27:05
+- [▶ 1327 - Sai Maa Vandana | Navaratri Special Offering](https://www.youtube.com/watch?v=wY8ss-GVCRs&t=1125s) · 18:45–22:41
+- [▶ 1225 - Garland of Nine Vol - 8 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZReTuG0wNoE&t=210s) · 3:30–7:26
+- [▶ 905 - Devi Aradhana Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NEWV17qL6rc&t=899s) · 14:59–19:00
 
 ## Media Centre
 

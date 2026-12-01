@@ -46,6 +46,15 @@ Salutations to the Divine Mother who is adored by the entire Universe, the indw
 ## Video
 
 - [▶ 660 - Jaya Jaya Jaya Jagavandini Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gGOQ1a75vMo)
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=3232s) · 53:52–58:28
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=4030s) · 1:07:10–1:11:47
+- [▶ 1681- Rare Old Melodies Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JSfDnqbXCYE&t=199s) · 3:19–7:44
+- [▶ 1678 - Melodies on Divine Mother  Vol - 4 | Must Listen](https://www.youtube.com/watch?v=Ri5z3EW1j_A&t=186s) · 3:06–7:32
+- [▶ 1593 - Divine Ecstasy Vol - 8 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LFfO7Kdrg8E&t=336s) · 5:36–10:14
+- [▶ 1366 - Divinity Vol - 15 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=yyI0Jnweupc&t=716s) · 11:56–16:26
+- [▶ 1302- Sai Melodies | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=2FOzcsBkXMk&t=714s) · 11:54–16:24
+- [▶ 1161 - Soothing Devi Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_BmhMYgJE2c&t=256s) · 4:16–8:48
+- [▶ 1041 - Rejuvenating Sai Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l6Ku8B-e9FU&t=738s) · 12:18–16:48
 
 ## Media Centre
 

@@ -50,6 +50,16 @@ We pray to Lord Ganesha to protect us - the unprotected. O Lord, with Your shini
 ## Video
 
 - [▶ 202 - Pahi Gajanana Deenavana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iXOlPP_bVkQ)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=0s) · 0:00–4:55
+- [▶ 2593 - Ganapathi Prarthana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pun5mXUI9w4&t=0s) · 0:00–4:54
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uLxe7babel8&t=0s) · 0:00–4:54
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=2268s) · 37:48–42:41
+- [▶ 9 Must Listen Sai Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=x6FBctNrdUA&t=0s) · 0:00–4:52
+- [▶ 2320 - Soothing Ganesha Bhajans Vol - 2 | Must Listen |  Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HHqVjG_G8fU&t=0s) · 0:00–4:54
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=109s) · 1:49–4:53
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=0s) · 0:00–4:44
+- [▶ 1620 - Sri Ganapathi Nama Japam Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFhA3BVNW9w&t=0s) · 0:00–4:50
+- [▶ 940 - Ganesha Pooja Special Bhajans Vol - 1 | Ganesh Chaturthi Special](https://www.youtube.com/watch?v=tRqjyceSJQc&t=367s) · 6:07–10:57
 
 ## Media Centre
 

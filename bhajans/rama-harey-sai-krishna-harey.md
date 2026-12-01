@@ -57,6 +57,15 @@ Glory to Rama, glory to Krishna, glory to Lord Sai, who loves all religions equa
 ## Video
 
 - [▶ 392 - Rama Hare Sai Krishna Hare Sarvadharma Priya Sai Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=rUSAl2FJNhI)
+- [▶ 2476 - Nostalgic Recall Vol - 19 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ghvZGZqxZ38&t=1617s) · 26:57–30:38
+- [▶ 2453 - Popular Multifaith Bhajans Vol - 6 | Unity of all Religions | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X0sbyIDiVOE&t=576s) · 9:36–13:18
+- [▶ 2384 - Sai Nama Chintan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vudqtgipT2c&t=1353s) · 22:33–26:14
+- [▶ 2326 - Soothing Sarvadharma Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vWc7ep0ZYTg&t=791s) · 13:11–16:52
+- [▶ 1768 - 5 Vibrant Sarvadharma Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQsRW7x8HUI&t=749s) · 12:29–16:10
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=1051s) · 17:31–21:06
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=1507s) · 25:07–28:41
+- [▶ 1078 - Sarvadharma Bhajans Vol - 9 | Sri Sathya Sai Bhajans #republicday](https://www.youtube.com/watch?v=R6KUdamopXM&t=185s) · 3:05–6:36
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=1049s) · 17:29–21:03
 
 ## Media Centre
 

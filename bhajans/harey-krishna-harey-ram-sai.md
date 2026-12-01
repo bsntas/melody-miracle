@@ -48,6 +48,14 @@ Chant the names of the Lord Krishna, Rama, Gopala, Govinda, Madhava and Mukunda�
 ## Video
 
 - [▶ 193 - Hare Krishna Hare Ram Sairam Sairam | Radio Sai Bhajans](https://www.youtube.com/watch?v=3tSAVjqUtkE)
+- [▶ 2756 - Bhaja Gopalam Vol - 2 | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Myy2AY6Db7E&t=830s) · 13:50–17:21
+- [▶ 2657 - Sai Nama Sankirtana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iBRO-_B6tG4&t=1699s) · 28:19–31:45
+- [▶ 2627 - Krishna Namamrutham Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knhDrRQQOgg&t=1257s) · 20:57–24:28
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=1669s) · 27:49–31:09
+- [▶ 2466 - Nostalgic Recall Vol - 10 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=RkHZlheUG8s&t=464s) · 7:44–11:09
+- [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=2023s) · 33:43–37:15
+- [▶ 1120 - Sai Namasmarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WQ8Fq3HQ40I&t=856s) · 14:16–16:57
+- [▶ 1119 - Sai Glory Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZZLWDg8tM-g&t=710s) · 11:50–15:11
 
 ## Media Centre
 

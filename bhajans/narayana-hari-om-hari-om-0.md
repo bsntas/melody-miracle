@@ -48,6 +48,16 @@ O Lord Narayana, You are the Lord Sai who is the incarnation of Hari. You are 
 ## Video
 
 - [▶ 665 - Narayana Hari Om Hari Om Hari Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=itey_ss7Okw)
+- [▶ 2638 - Vishnu Nama Smarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NKy_-baMS_Y&t=897s) · 14:57–18:14
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=4570s) · 1:16:10–1:19:33
+- [▶ 2428 - Narayana Nama Japam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RTp3qZ0ySI8&t=873s) · 14:33–17:51
+- [▶ 2393 - Narayana Nama Japam Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oXVcnnNR0Sg&t=552s) · 9:12–12:26
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=612s) · 10:12–13:30
+- [▶ 1324 - Saptaha Jnana Yagnam Special Bhajans | Bhajans To Extol The Vedapurusha #Dasara2022](https://www.youtube.com/watch?v=onoWxTKLlMY&t=970s) · 16:10–19:21
+- [▶ 1307 - Evergreen Melodies Vol - 7 | Must Listen #evergreen](https://www.youtube.com/watch?v=ZI9inSwDt-Q&t=1311s) · 21:51–24:59
+- [▶ 1271 - 5 Vibrant Narayana Bhajans  Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LV8Mq7KDpPs&t=486s) · 8:06–11:19
+- [▶ 1239 - Prasanthi Mandir Bhajans Vol - 7 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GQeXuzFidKc&t=1532s) · 25:32–28:40
+- [▶ 969 - Bhajans to extol the Vedapurusha | Saptaha Jnana Yagnam Special Bhajans | Dasara](https://www.youtube.com/watch?v=92qW2NPtS7c&t=1139s) · 18:59–22:17
 
 ## Media Centre
 

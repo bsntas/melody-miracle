@@ -44,6 +44,17 @@ Let us chant the divine names of Shiva or Shambho who is the consort of Uma, the
 ## Video
 
 - [▶ 768 - Hara Bholanatha Umapathe Shambho Shankara Pashupathe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PWxVpSbUswY)
+- [▶ 2745 - Energetic Shankara Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BTJozw1aBQc&t=992s) · 16:32–19:46
+- [▶ 2647 - Powerful Shankara Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oMP6KDCij8A&t=290s) · 4:50–8:04
+- [▶ 2612 - Powerful Shankara Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eIAIUJ-U1Iw&t=278s) · 4:38–7:44
+- [▶ 2549 - Vibrant Shiva Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W8RKHmoQ8WY&t=807s) · 13:27–16:39
+- [▶ 2507 - Powerful Shankara Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cFzaqbYLP88&t=290s) · 4:50–8:06
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=832s) · 13:52–17:06
+- [▶ 2374 - Powerful Shankara Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Aul6KJBumGI&t=574s) · 9:34–12:46
+- [▶ 1139 - Shiva Kirtan Vol - 2 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=jwKLgiPLUe8&t=722s) · 12:02–15:05
+- [▶ 1138 - Avatara Vaibhavam Vol - 3 | Sri Sathya Sai Bhajans #mustwatch](https://www.youtube.com/watch?v=Og2lZi3n17w&t=655s) · 10:55–13:57
+- [▶ 954 - Shivoham Vol - 3 | Shiva Consciousness | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9BkzqLIO1jI&t=706s) · 11:46–14:47
+- [▶ 935 - Drive with Sri Sathya Sai Vol - 2 | Road trip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bu20BBqNLpc&t=718s) · 11:58–14:59
 
 ## Media Centre
 

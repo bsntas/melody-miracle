@@ -42,6 +42,10 @@ Pundarikaaksha Hari Om Hari Om
 
 O Lord Narayana, You rescue us once we call out Your name. O Lord Hari, You are the protector of the three worlds and the most compassionate one. You have Garuda, the mighty Divine Eagle as Your vehicle. Prostrations to Thee, Lord Hari, the lotus-eyed one.
 
+## Video
+
+- [▶ 11 Must Listen Narayana Bhajans | Vaikuntha Ekadashi Special #vaikunthaekadashi](https://www.youtube.com/watch?v=R585f0EbZSQ&t=612s) · 10:12–13:30
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

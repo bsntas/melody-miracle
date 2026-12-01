@@ -46,6 +46,16 @@ Lord Krishna is described as the one having a dark blue complexion like that of
 ## Video
 
 - [▶ 73 - Ghana Ghana Neela Vadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6K4swJ1_tG8)
+- [▶ 2316 - Soulful Krishna Bhajans Vol - 5 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XLSpZfT0lp0&t=704s) · 11:44–15:53
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=768s) · 12:48–16:54
+- [▶ 1395- Soulful Prayer Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AolynZTCKJM&t=367s) · 6:07–10:15
+- [▶ 1376 - Simple Namavalis Vol - 12 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=l7efuqmUerw&t=366s) · 6:06–10:14
+- [▶ 1289 - Divinity Vol - 14 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=tWiKZV85jrQ&t=367s) · 6:07–10:15
+- [▶ 1281 -  5 Popular Krishna Bhajans Vol - 3 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qm18Cpw8Jto&t=0s) · 0:00–4:08
+- [▶ 1147 - Soothing Krishna Bhajans | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=0E1Gte7_Bw0&t=0s) · 0:00–4:09
+- [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=25s) · 0:25–4:30
+- [▶ 943 - Hindustani Sai Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ix_Vky0dyoI&t=561s) · 9:21–13:26
+- [▶ 856 - Lilting Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hWlCLLFPxAA&t=390s) · 6:30–10:40
 
 ## Media Centre
 

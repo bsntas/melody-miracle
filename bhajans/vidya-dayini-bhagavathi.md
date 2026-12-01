@@ -43,6 +43,23 @@ Obeisance to the Goddess who bestows Knowledge and who plays musical instruments
 ## Video
 
 - [▶ 289 - Vidyadayini Bhagawati | Radio Sai Bhajans](https://www.youtube.com/watch?v=3PT6kzyDO4o)
+- [▶ 2681 - Sai Nama Sankirtana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rj4KVXhNKbI&t=1484s) · 24:44–28:04
+- [▶ 2616 - Popular Devi Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KCx_BeyEYLU&t=743s) · 12:23–15:42
+- [▶ 2539 - Sri Saraswathi Vandana | Vasant Panchami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y7PLd03tjSA&t=889s) · 14:49–18:09
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=3070s) · 51:10–54:30
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=2946s) · 49:06–52:25
+- [▶ 1780 - Soothing Melodies Vol - 9 | Guruvar Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=248ATFy7K78&t=1840s) · 30:40–34:00
+- [▶ 1767 - Sai Maa Vandana Vol - 7 | Special Devi Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kK44lsHIqPs&t=858s) · 14:18–17:39
+- [▶ 1703 - Sai Guru Prarthana Vol - 6 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ISzK0BWtQF8&t=308s) · 5:08–8:15
+- [▶ 1609 - Blissful Devi Bhajans Vol - 7 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=FnDllgkuzxk&t=735s) · 12:15–15:28
+- [▶ 1598 - Devi Mahima Vol - 5 | Soulful Devi Bhajans](https://www.youtube.com/watch?v=mfvgUB8OPwU&t=1030s) · 17:10–20:33
+- [▶ 1330 - Saraswathi Namastubhyam | Vijayadashami Special Offering | Navaratri | Dasara 2022](https://www.youtube.com/watch?v=o_idw59oTyc&t=937s) · 15:37–18:49
+- [▶ 1238 - Soothing Devi Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2DKSoes4ahE&t=610s) · 10:10–13:20
+- [▶ 1106 - Moving Melodies Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d1sJYKlpJlo&t=632s) · 10:32–13:46
+- [▶ 1088 - Saraswathi Aradhana | Vasant Panchami Special | Sri Sathya Sai Bhajans #vasantpanchami](https://www.youtube.com/watch?v=wVo3edSxmfA&t=878s) · 14:38–17:57
+- [▶ 976 - Soothing Saraswathi Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AiHyzrrEo4c&t=624s) · 10:24–13:34
+- [▶ 971 - Meditative Devi Bhajans | Navaratri | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0Pvc99RAS1E&t=1029s) · 17:09–20:33
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=593s) · 9:53–13:04
 
 ## Media Centre
 

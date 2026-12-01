@@ -44,6 +44,19 @@ Sing the Glory of Lord Shankara (Shiva), the slayer of the three demons of Tri
 ## Video
 
 - [▶ 369 - Shambho Murare Shankara Murare | Radio Sai Bhajans](https://www.youtube.com/watch?v=JGPEIIcIGoI)
+- [▶ 2752 - Energetic Shiva Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZyqO3PLjnbk&t=299s) · 4:59–7:34
+- [▶ 2710 - Powerful Shankara Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nSvUlt96lXs&t=703s) · 11:43–14:17
+- [▶ 2696 - Energetic Shankara Bhajans Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JJm-T6zuO7M&t=913s) · 15:13–17:48
+- [▶ 2647 - Powerful Shankara Bhajans Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oMP6KDCij8A&t=742s) · 12:22–14:57
+- [▶ 2605 - Vibrant Shiva Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bLaJAcRCM3c&t=934s) · 15:34–18:04
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=1576s) · 26:16–28:50
+- [▶ 2346 - Vibrant Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dk1eNnasxm0&t=1334s) · 22:14–24:47
+- [▶ 1000 Mothers' Love  Vol - 2 | Thursday Special Offering #guruvar](https://www.youtube.com/watch?v=g33pFtohh50&t=2792s) · 46:32–49:00
+- [▶ 1639 - Bhakti Ki Shakti Vol - 2  | Guruvar Special Offering #bhajans](https://www.youtube.com/watch?v=SK1bLRbJp3I&t=2430s) · 40:30–43:03
+- [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=1315s) · 21:55–24:31
+- [▶ 1212 - Nagarasankirtan Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bOZ67d2bgcc&t=521s) · 8:41–11:08
+- [▶ 1090 - Meditative Shiva Bhajans Vol - 6 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=SNGUguRGFPQ&t=1084s) · 18:04–20:41
+- [▶ 845 - Divinity Vol - 2 | Shiva Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AmIUA7jDEF0&t=966s) · 16:06–18:44
 
 ## Media Centre
 

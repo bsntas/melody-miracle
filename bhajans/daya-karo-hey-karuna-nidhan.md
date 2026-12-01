@@ -45,6 +45,9 @@ Oh Lord Sai, the treasure house of Grace and compassion, kindly bless us with Yo
 ## Video
 
 - [▶ 335 - Daya Karo Hey Karuna Nidhan Sai Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=QwRhmCOYakw)
+- [▶ 2473 - Nostalgic Recall Vol - 16 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ln7mhcEiSP0&t=3495s) · 58:15–1:00:35
+- [▶ 1163 - Sai Bliss | Must Listen Unplugged | Thursday Special Video](https://www.youtube.com/watch?v=woGLu5fff4o&t=492s) · 8:12–10:37
+- [▶ 1051 - Heart Touching Sai Bhajans Vol - 13 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6z7bZIoEAZY&t=252s) · 4:12–6:33
 
 ## Media Centre
 

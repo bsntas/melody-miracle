@@ -48,6 +48,18 @@ Glory to Lord Shiva, the most auspicious one who is adorned with the crescent mo
 ## Video
 
 - [▶ 775 - Shankara Shankara Samba Sadashiva Shankara Shankara Shambho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y-8S9Le5gr4)
+- [▶ 2745 - Energetic Shankara Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BTJozw1aBQc&t=724s) · 12:04–16:32
+- [▶ 2612 - Powerful Shankara Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eIAIUJ-U1Iw&t=750s) · 12:30–16:51
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=1771s) · 29:31–33:59
+- [▶ 2402 - Powerful Shankara Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aWeCUvQVzFk&t=365s) · 6:05–10:32
+- [▶ 2346 - Vibrant Shiva Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dk1eNnasxm0&t=259s) · 4:19–8:43
+- [▶ 1798 - Shiva Mahima Vol - 12 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2RHqfrUSfn8&t=1192s) · 19:52–24:20
+- [▶ 1655 - Prasanthi Mandir Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6nKfXQcrOdo&t=897s) · 14:57–19:25
+- [▶ 1139 - Shiva Kirtan Vol - 2 | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=jwKLgiPLUe8&t=282s) · 4:42–8:58
+- [▶ 1069 - Shiva Namasmarana | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mYDpMplVnuE&t=265s) · 4:25–8:40
+- [▶ 993 - Classic Bhajans Vol - 15 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SPDBJu0FCzU&t=581s) · 9:41–13:56
+- [▶ 5 Popular Shiva Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Hys1vZEDffM&t=1055s) · 17:35–22:05
+- [▶ 841 - Evergreen Melodies Vol - 4 | Thursday Special Bhajans Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3W_3DkpvdlE&t=1445s) · 24:05–28:20
 
 ## Media Centre
 

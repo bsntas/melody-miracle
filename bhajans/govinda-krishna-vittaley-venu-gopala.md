@@ -43,6 +43,11 @@ Sing the Glory of Govinda, Krishna, Vittala. Sing the Glory of Venugopala, the o
 ## Video
 
 - [▶ 2386 - Govinda Krishna Vitthale Venu Gopala Krishna Vitthale | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c7x6gmAd0Ik)
+- [▶ 2708 - Vitthal Naam Jap Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTG2BJLQND0&t=910s) · 15:10–17:47
+- [▶ 2652 - Vitthal Naam Jap Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c3URhNwqxfQ&t=1040s) · 17:20–19:57
+- [▶ 2610 - Vitthal Naam Jap Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gQ2xc7_vZ9M&t=1011s) · 16:51–19:29
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=1344s) · 22:24–24:54
+- [▶ 2447 - Baba Sings Vol - 2 | Bhajans In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EbfhnfRgIRs&t=423s) · 7:03–9:33
 
 ## Media Centre
 

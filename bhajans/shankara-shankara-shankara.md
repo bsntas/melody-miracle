@@ -36,6 +36,10 @@ Paahi Maam Sayeeshwara
 
 We seek your protection Oh Lord Sai who in the form of Lord Shankara gives succor to all.
 
+## Video
+
+- [▶ 1629 - Meditative Shiva Bhajans Vol - 11 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=EVlZargOBMU&t=1028s) · 17:08–21:55
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

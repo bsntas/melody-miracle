@@ -46,6 +46,16 @@ Glory to the dark-hued Lord Krishna who wears a garland of flowers and plays the
 ## Video
 
 - [▶ 604 - Vaijayanthidhara Vanamaladhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o0-M6jSZTuc)
+- [▶ 10 Most Popular Krishna Bhajans | Sri Krishna Janmashtami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7gynQfLEeEw&t=1609s) · 26:49–30:17
+- [▶ 2480 - Nostalgic Recall Vol - 22 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=Q71HTW6nrOA&t=0s) · 0:00–3:29
+- [▶ 1372 - Soothing Sai Bhajans Vol - 9  | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=vKIcfwHzWrg&t=633s) · 10:33–13:52
+- [▶ 1317 - Soothing Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYpiKgKINPo&t=691s) · 11:31–14:51
+- [▶ 1301 - Divya Namasankirtan Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GZGIeyRklQw&t=850s) · 14:10–17:31
+- [▶ 1233 - Avatara Vaibhavam Vol - 4 | Thursday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G0LqN82KBEQ&t=1214s) · 20:14–23:36
+- [▶ 1140 - Soothing Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b01vobgn4h8&t=690s) · 11:30–14:50
+- [▶ 1091 - Peaceful Sai Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T_P_PYuMwtw&t=272s) · 4:32–7:55
+- [▶ 907 - Prasanthi Mandir Bhajans Vol - 2 | Soothing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SAc50jf_h7E&t=848s) · 14:08–17:29
+- [▶ 889 - Divinity Vol - 4 | Sai Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c2kXGCodips&t=571s) · 9:31–12:51
 
 ---
 

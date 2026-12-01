@@ -52,6 +52,26 @@ O Lord Sai, please grant us peace, bliss and love. O Lord, You are an ocean of
 ## Video
 
 - [▶ 137 - Sai Prem De Shanti De Anand De | Radio Sai Bhajans](https://www.youtube.com/watch?v=wo_TU8_ij6E)
+- [▶ 2779 - Sai Nama Sankirtana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NCYOedxGizI&t=1805s) · 30:05–34:10
+- [▶ 2692 - Bhakti Ki Shakti Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o2ZlLNGKcm8&t=1707s) · 28:27–32:31
+- [▶ 2674 - Prasanthi Mandir Bhajans Vol - 23 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IiP9D58kMFU&t=1554s) · 25:54–29:58
+- [▶ 2632 - Bhakti Ki Shakti Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oA8sD-78oZc&t=194s) · 3:14–7:18
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=1101s) · 18:21–22:25
+- [▶ 2555 - Sai Nama Chintan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D-0Q_T25Igg&t=724s) · 12:04–16:07
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=622s) · 10:22–14:22
+- [▶ 2463 - Nostalgic Recall Vol - 7 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OQSvMDPVR5U&t=2171s) · 36:11–40:15
+- [▶ 2450 - Sai Nama Chintan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=97M_SrVlx1w&t=2098s) · 34:58–39:03
+- [▶ 1653 - Guru Aradhana | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5ecDhBqT1I&t=1465s) · 24:25–28:30
+- [▶ 1397 - Meditative Sai Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EfJeRe5R2q8&t=570s) · 9:30–13:30
+- [▶ 1395- Soulful Prayer Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AolynZTCKJM&t=615s) · 10:15–14:14
+- [▶ 1376 - Simple Namavalis Vol - 12 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=l7efuqmUerw&t=614s) · 10:14–14:14
+- [▶ 1355 - Peaceful Sai Bhajans Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K8xAVxx1rmQ&t=777s) · 12:57–16:57
+- [▶ 1293 - Avatara Vaibhavam Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ikWmgl3-7xk&t=683s) · 11:23–15:17
+- [▶ 1289 - Divinity Vol - 14 | Sai Bhajans for Inner Peace | #Thursday Special](https://www.youtube.com/watch?v=tWiKZV85jrQ&t=615s) · 10:15–14:14
+- [▶ 1240 - Guru Sankirtan Vol - 2 | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ctoAdcubdHg&t=531s) · 8:51–12:49
+- [▶ 1029 - Pining Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6dOQ7-haDOY&t=1134s) · 18:54–22:58
+- [▶ 886 - Relaxing Sai Bhajans Vol - 9 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SV_HGd1-SNQ&t=706s) · 11:46–15:40
+- [▶ 856 - Lilting Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hWlCLLFPxAA&t=640s) · 10:40–14:36
 
 ## Media Centre
 

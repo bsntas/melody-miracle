@@ -50,6 +50,13 @@ Meditate on the form of Lord Rama, whose abode is the heart of devotees, whose a
 ## Video
 
 - [▶ 527 - Ajanubahum Aravindanetram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cwAunZCowb8)
+- [▶ 2576 - Sai Bhajanamrutam Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cAD4cJ68FvY&t=526s) · 8:46–12:38
+- [▶ 2477 - Nostalgic Recall Vol - 20 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=uW8KW22dpfo&t=3091s) · 51:31–55:23
+- [▶ 1336 - Sai Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Tde3ky5c7x4&t=826s) · 13:46–17:32
+- [▶ 1191 - Sai Bliss Vol -2 | Must Listen | Thursday Special Video](https://www.youtube.com/watch?v=5gDNh6gAkWk&t=826s) · 13:46–17:31
+- [▶ 1019 - Melodious Sai Bhajans Vol - 3 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jk0An1MTNiM&t=608s) · 10:08–13:49
+- [▶ 984 - Melodious Sai Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mazP3IMU-Ks&t=818s) · 13:38–17:20
+- [▶ 913 - Carnatic Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6en6LSdM3Y&t=27s) · 0:27–4:08
 
 ## Media Centre
 

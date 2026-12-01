@@ -60,6 +60,16 @@ Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_89_SHANKARA_SADASIVA_SABHAPATE_MANOHARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_076_SHANKARA_SADASHIVA_SABHAPATE.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-5f6d81e29e4c999cabb0969c)
 
+## Video
+
+- [▶ 1602 - Blissful Shiva Bhajans Vol - 4](https://www.youtube.com/watch?v=lXIPcQAh0ME&t=495s) · 8:15–11:46
+- [▶ 1342 - Shiva Namasmarana Vol - 2 | Monday Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hztoOadGeXw&t=538s) · 8:58–12:28
+- [▶ 1258 - Shiva Mahima Vol - 3 | Soulful Shiva Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=alOeCN7kKfM&t=786s) · 13:06–16:41
+- [▶ 1237 - Meditative Shiva Bhajans Vol - 7 | Sri Sathya Sai Bhajans #prayer](https://www.youtube.com/watch?v=siORX9PB0a4&t=1036s) · 17:16–20:52
+- [▶ 1113 - Soothing Shiva Bhajans vol - 2 | Devotional | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gbqnf-MMnGI&t=680s) · 11:20–14:56
+- [▶ 1076 - Shiva Kirtan | Sri Sathya Sai Bhajans #shivbhajan](https://www.youtube.com/watch?v=lN6V1pHEFss&t=495s) · 8:15–11:45
+- [▶ 866 - Meditative Shiva Bhajans Vol - 3 | Relaxing | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0eRy8VpQrFc&t=288s) · 4:48–8:15
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

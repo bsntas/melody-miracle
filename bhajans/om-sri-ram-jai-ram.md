@@ -45,6 +45,11 @@ Victory to Lord Rama, the Lord of Sita and Shyam, the beloved of Radha. Chant th
 ## Video
 
 - [▶ 808 - Om Sri Ram Jai Ram Jai Jai Ram | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ahvdw5PE1KU)
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=4028s) · 1:07:08–1:09:44
+- [▶ 1357 - The Voice of Yuga Avatar Vol - 1 | Baba Sings | Popular Bhajans](https://www.youtube.com/watch?v=K37X5C1Gnvg&t=692s) · 11:32–13:57
+- [▶ 1126 - Rama Namasankirtan Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aNgCAWSuFE4&t=809s) · 13:29–16:05
+- [▶ 956 - Soothing Rama Bhajans Vol - 2 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hZUexrNuQgg&t=1107s) · 18:27–21:06
+- [▶ 944 - 5 Vibrant Rama Bhajans | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xd4Z0zJDE3w&t=806s) · 13:26–16:04
 
 ## Media Centre
 

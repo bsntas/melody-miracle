@@ -44,6 +44,13 @@ Praise be to the Lord Krishna who raised the Govardhana Hill on His little fing
 ## Video
 
 - [▶ 2131 - Jai Hari Krishna Jai Hari Krishna Govardhana Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nPU6p-hGxgo)
+- [▶ 2774 - Krishna Namamrutham Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n_jvX_c42V0&t=1222s) · 20:22–22:46
+- [▶ 2736 - Sai Krishna Namamrutham Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kXJbDWsVCHQ&t=1160s) · 19:20–21:42
+- [▶ 2606 - Melodious Krishna Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dQWACpQrDv0&t=1146s) · 19:06–21:34
+- [▶ 2522 - Krishna Namamrutham | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ppk0kMbVs38&t=1359s) · 22:39–25:03
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=1602s) · 26:42–29:04
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=1067s) · 17:47–20:09
+- [▶ 2334 - Melodious Krishna Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wSH-4BHTu7M&t=881s) · 14:41–17:00
 
 ## Media Centre
 

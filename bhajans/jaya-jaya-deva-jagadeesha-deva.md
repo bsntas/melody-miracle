@@ -47,6 +47,11 @@ Oh Lord Sai, You are the ocean of compassion. You are verily the lotus-eyed N
 ## Video
 
 - [▶ 188 - Jaya Jaya Deva Jagadeesha Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=_JftuoWEK18)
+- [▶ 2538 - Sai Naam Sumiran Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CKeGyX8013Q&t=0s) · 0:00–3:56
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=4185s) · 1:09:45–1:13:40
+- [▶ 1849 -  Immerse Yourself in Sai Shiva | 3D Audio Shiva Bhajans | Listen with Headphones](https://www.youtube.com/watch?v=-poCugDwMi8&t=635s) · 10:35–14:34
+- [▶ 1313 - Soulful Prayer Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F-7ez7wKaSs&t=0s) · 0:00–3:48
+- [▶ 997 - Soulful Prayer Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYmsHe3Ll8Y&t=565s) · 9:25–13:14
 
 ## Media Centre
 

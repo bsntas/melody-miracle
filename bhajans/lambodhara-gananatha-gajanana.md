@@ -51,6 +51,15 @@ Protect me Lord Ganesha, the Lord of Ganaas, who has an elephant head and is th
 
 - [▶ 410 - Lambodara Gananatha Gajanana Instrumental | Radio Sai Bhajans](https://www.youtube.com/watch?v=AQ1XLCIYGVo)
 - [▶ 342 - Lambodara Gananatha Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=S834O7wirCs)
+- [▶ 2649 - Soothing Ganesha Bhajans Vol - 7 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E7yY05YbjDI&t=309s) · 5:09–9:30
+- [▶ 2607 - Soothing Ganesha Bhajans Vol - 5 | Must Listen  | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GctJJ-PGuqU&t=1109s) · 18:29–22:37
+- [▶ 2517 - Divine Echoes | Bhajans for Inner Peace | New Year Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=G_nmzISw4_8&t=0s) · 0:00–4:21
+- [▶ 2474 - Nostalgic Recall Vol - 17 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=d4s_HHhVJqQ&t=421s) · 7:01–11:22
+- [▶ 5 Popular Ganesha Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4i83jwhJEf0&t=810s) · 13:30–17:51
+- [▶ 1689- Meditative Sai Bhajans vol - 7 | Thursday Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c4HHTqUpREk&t=28s) · 0:28–4:37
+- [▶ 1103 - Hymns of Sai Vol - 2 | Sri Sathya Sai Bhajans #hymns](https://www.youtube.com/watch?v=Jnc-IOkfa9k&t=1024s) · 17:04–21:17
+- [▶ 1051 - Heart Touching Sai Bhajans Vol - 13 | Popular Sai Bhajans Collection | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6z7bZIoEAZY&t=0s) · 0:00–4:12
+- [▶ 909 - Vinayaka Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yqVEsY0LpDc&t=216s) · 3:36–7:47
 
 ## Media Centre
 

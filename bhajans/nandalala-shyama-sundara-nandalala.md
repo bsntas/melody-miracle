@@ -51,6 +51,12 @@ This song praises Lord Sai Krishna as the one who is most charming, the one who
 ## Video
 
 - [▶ 2414 - Nandalala Shyama Sundara Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T3GU8Zuj33g)
+- [▶ 2736 - Sai Krishna Namamrutham Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kXJbDWsVCHQ&t=0s) · 0:00–6:18
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=649s) · 10:49–17:08
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=1958s) · 32:38–38:56
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=1048s) · 17:28–23:33
+- [▶ 2449 - Soulful Krishna Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNhb92PXXFc&t=1098s) · 18:18–24:36
+- [▶ 1056 - 3 Vibrant Bhajan Medleys Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iipue_NWDJk&t=1389s) · 23:09–25:15
 
 ## Media Centre
 

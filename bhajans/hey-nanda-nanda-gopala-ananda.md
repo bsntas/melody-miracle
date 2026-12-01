@@ -42,6 +42,10 @@ Glory to the divine child Gopala (Krishna), the one who gives delight to Nand
 ## Video
 
 - [▶ 2159 - Hey Nanda Nanda Gopala Ananda Nanda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fK2BPQVUelo)
+- [▶ 2727 - Sai Smaran Vol - 9 | Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ccOG4RfaBo&t=2451s) · 40:51–44:18
+- [▶ 2691 - Bhaja Gopalam | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9op0cp8sQWc&t=926s) · 15:26–18:51
+- [▶ 2579 - Soulful Krishna Bhajans Vol - 11 | Holi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Nv-Wfgmez0&t=1293s) · 21:33–24:57
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=2015s) · 33:35–36:59
 
 ## Media Centre
 

@@ -67,6 +67,10 @@ Lord Sai, Love personified, Sai, the Cosmic consciousness, Sai, who endows one w
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_017_PREMAMAYI_SAIMAA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mayi-sai-ma-5f6d81e29e4c999cabb093ba)
 - Filled in from here: Tempo
 
+## Video
+
+- [▶ 1180 - Long Drive Bhajans Playlist Vol - 19 | Roadtrip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=13fNudhwnMM&t=232s) · 3:52–6:40
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -58,6 +58,20 @@ Recite the pure and holy name of Lord Sai Rama. Glory to the names of the Lord R
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_09_PUNYA_NAM_PAVITRA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_008_Punya%20Naam%20Pavithra%20Naam.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d5)
 
+## Video
+
+- [▶ 08 - Punya Nam Pavithra Nam Ram Nam Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KeS9-GnQRy4)
+- [▶ 2748 - Sai Bhajanamrutam Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5rxkEgN3WfQ&t=1635s) · 27:15–29:46
+- [▶ 2699 - Divya Nama Japam - 12 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qP0qOdWql5U&t=1339s) · 22:19–24:51
+- [▶ 2639 - Sai Naam Sumiran Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MgwOQcBIocM&t=1582s) · 26:22–28:52
+- [▶ 9 Must Listen Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wJIRKjH-TvE&t=1852s) · 30:52–33:22
+- [▶ 2566 - Sai Nama Sankirtana Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fg-gtV1vV58&t=1490s) · 24:50–27:20
+- [▶ 2456 - Nostalgic Recall Vol - 1 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=05QaHca3-vU&t=1580s) · 26:20–28:51
+- [▶ 2349 - Sai Naam Sumiran Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ts1lK4Vn60&t=2795s) · 46:35–49:06
+- [▶ 1228 - Sai Kirtan Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xMCximlGoNM&t=385s) · 6:25–8:53
+- [▶ 1043 - Nagarasankirtan Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fNlEKIZzgqI&t=1300s) · 21:40–24:10
+- [▶ 930 - Classic Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kkVrIdlAE-Y&t=28s) · 0:28–2:57
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,12 @@ Victory to Lord Rama who is difficult to attain when sought externally but easi
 ## Video
 
 - [▶ 2434 - Govinda Rama Jai Jai Gopala Rama | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=xCaGcReLfTo)
+- [▶ 2734 - 9 Must Listen Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lq1bkWhSa8M&t=2322s) · 38:42–41:45
+- [▶ 2691 - Bhaja Gopalam | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9op0cp8sQWc&t=742s) · 12:22–15:26
+- [▶ 2678 - Sai Naam Sumiran Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zA37FtQZKA4&t=2051s) · 34:11–37:15
+- [▶ 2538 - Sai Naam Sumiran Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CKeGyX8013Q&t=1568s) · 26:08–29:11
+- [▶ 2513 - Nostalgic Recall Vol - 31 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=091-QZAY5WM&t=2950s) · 49:10–52:13
+- [▶ 2496 - Sai Bhajanamrutam Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TpVLYr4qyG4&t=2029s) · 33:49–36:42
 
 ## Media Centre
 

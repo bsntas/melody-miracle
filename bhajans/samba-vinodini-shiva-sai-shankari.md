@@ -47,6 +47,19 @@ Salutations to Mother Parvathi, the Goddess of the whole Universe and the conso
 ## Video
 
 - [▶ 744 - Samba Vinodini Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bGR8UAr8EpU)
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=0s) · 0:00–4:12
+- [▶ 2546 - Popular Devi Bhajans Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SJTLyebZn1s&t=0s) · 0:00–4:11
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=2965s) · 49:25–53:37
+- [▶ 2425 - Devi Prarthana | Navaratri Pooja Special Bhajans | Navaratri Special Offering](https://www.youtube.com/watch?v=spE7hHJUBuU&t=30s) · 0:30–4:39
+- [▶ 2322 - Divine Devi Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=64ZiykyQFLw&t=0s) · 0:00–4:12
+- [▶ 1630 - Meditative Devi bhajans vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vi7XqC9al8I&t=0s) · 0:00–4:04
+- [▶ 1406 - Blissful Devi Bhajans Vol -3 | Sri Sathya Sai Bhajans #Prayerful](https://www.youtube.com/watch?v=awazXom5Zpo&t=0s) · 0:00–4:07
+- [▶ 1392 - Devi Mahima Vol -2  | Soulful Devi Bhajans](https://www.youtube.com/watch?v=DQSETmCoKyA&t=294s) · 4:54–8:59
+- [▶ 1373 - Namasmarana Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ec_5fZ2asWY&t=423s) · 7:03–11:10
+- [▶ 1323 - Devi Mahima | Soulful Devi Bhajans | Navaratri Festival Special](https://www.youtube.com/watch?v=RNmxurqBJP4&t=294s) · 4:54–9:00
+- [▶ 1269 - 5 Popular Devi Bhajans | Sri Varamahalakshmi Pooja Special #varalakshmipooja](https://www.youtube.com/watch?v=utOBRkNATXQ&t=294s) · 4:54–8:58
+- [▶ 1136 - Sai Maa Vandana | Special Devi Bhajans #meditative](https://www.youtube.com/watch?v=UgejCZE1KmE&t=0s) · 0:00–4:08
+- [▶ 864 - Long Drive Bhajans Playlist Vol - 4 | Road trip Songs | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rzq4Qm455vI&t=2393s) · 39:53–43:59
 
 ## Media Centre
 

@@ -43,6 +43,9 @@ O elephant-faced Lord Ganesha, protect me. O beloved son of Lord Shiva and Go
 ## Video
 
 - [▶ 180 - Matanga Vadana Mam Palaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=iz80KtK7pnA)
+- [▶ 2740 - Ganapathi Prarthana Vol - 16 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_ehpXJQhFoM&t=448s) · 7:28–10:09
+- [▶ 2465 - Nostalgic Recall Vol - 9 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=YiJ1DItQ03E&t=2228s) · 37:08–39:49
+- [▶ 2380 - Sai Naam Sumiran Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gpJ_ssBRksY&t=0s) · 0:00–2:41
 
 ## Media Centre
 

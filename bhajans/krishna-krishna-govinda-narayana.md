@@ -46,6 +46,16 @@ Chant the Name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krish
 ## Video
 
 - [▶ 763 - Krishna Krishna Govinda Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_L0zymFEOWQ)
+- [▶ 2736 - Sai Krishna Namamrutham Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kXJbDWsVCHQ&t=628s) · 10:28–13:31
+- [▶ 2634 - Govinda Namam Vol - 5 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cbYHv9uP0SE&t=617s) · 10:17–13:20
+- [▶ 2547 - Govinda Namam Vol - 3 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d0esMbBVzKA&t=263s) · 4:23–7:27
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=215s) · 3:35–6:39
+- [▶ 2449 - Soulful Krishna Bhajans Vol - 9 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNhb92PXXFc&t=1476s) · 24:36–27:39
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=516s) · 8:36–11:37
+- [▶ Samarpanam Vol - 3 | Onam Special Offering | Sri Sathya Sai Bhajans #onam2022](https://www.youtube.com/watch?v=_X97QK2Vd7s&t=789s) · 13:09–16:08
+- [▶ 1072 - Evergreen Melodies Vol - 5 | Thursday Special Bhajans Video | Must Listen #evergreen](https://www.youtube.com/watch?v=LbaGcApfCDU&t=696s) · 11:36–14:31
+- [▶ 1025 - Krishna Kirtan Vol - 4 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NneLlgBSLpU&t=610s) · 10:10–13:04
+- [▶ 958 - Krishna Kirtan Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xf7W5Zqz2xw&t=537s) · 8:57–11:51
 
 ## Media Centre
 

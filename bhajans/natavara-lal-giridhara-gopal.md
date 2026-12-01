@@ -46,6 +46,13 @@ Sing the glory of the mischievous child Lord Krishna, the protector of Gokula, t
 ## Video
 
 - [▶ 114 - Natawara Lal Giridhara Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=aDkzXbPbKLw)
+- [▶ 2462 - Nostalgic Recall Vol - 6 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dM-nTT8S328&t=1745s) · 29:05–32:03
+- [▶ 1853 - Sai Krishna Namamrutham Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=grlO8zHtYbU&t=1652s) · 27:32–30:29
+- [▶ 1293 - Avatara Vaibhavam Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ikWmgl3-7xk&t=917s) · 15:17–17:59
+- [▶ 1215 - Vibrant Krishna Bhajans Vol -2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ARk8xUudeDk&t=273s) · 4:33–7:14
+- [▶ 997 - Soulful Prayer Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYmsHe3Ll8Y&t=794s) · 13:14–16:02
+- [▶ 886 - Relaxing Sai Bhajans Vol - 9 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SV_HGd1-SNQ&t=940s) · 15:40–18:22
+- [▶ 840 - Soulful Sai Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jI2HrtaKquk&t=568s) · 9:28–12:31
 
 ## Media Centre
 

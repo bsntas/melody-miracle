@@ -53,6 +53,11 @@ Chant victory to Lord Sai Rama whose form is Truth and who is the dweller of Tem
 ## Video
 
 - [▶ 1948 - Bolo Jai Sai Ram Bolo Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HoO-_wnQ9_c)
+- [▶ 2580 - Sai Naam Sumiran Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kx7vjS9qydI&t=2028s) · 33:48–38:51
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=2134s) · 35:34–40:31
+- [▶ 2401 - Sai Bhajanamrutam Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u5y5yTFrG9c&t=2178s) · 36:18–41:20
+- [▶ 2314 - Sai Naam Sumiran Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MlCA1TysF-4&t=2655s) · 44:15–49:15
+- [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=1186s) · 19:46–24:47
 
 ## Media Centre
 

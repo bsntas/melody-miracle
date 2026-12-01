@@ -59,6 +59,10 @@ Victory to Lord Gopala (Krishna), the consort of Radha. Victory to Lord Sai 
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAO_KRISHNA_JAYA%20GOPALA%20JAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gopala-jaya-gopala-5f6d81e29e4c999cabb08ef6)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954736606.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gopala-jaya-gopala-sung-by-sumukh-nandan)
 
+## Video
+
+- [▶ 868 - Divine Ecstasy Vol - 2 | Blissful Sai Bhajans | Special Video](https://www.youtube.com/watch?v=dO4wonYGBDA&t=886s) · 14:46–18:12
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

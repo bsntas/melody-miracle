@@ -3104,7 +3104,8 @@ class App {
 
   // Videos of the bhajan on the Sri Sathya Sai Bhajans YouTube channel
   // (scripts/fetch-youtube.py). Shows the thumbnail only; the YouTube embed is
-  // loaded on tap, so opening a bhajan never pulls in YouTube.
+  // loaded on tap, so opening a bhajan never pulls in YouTube. A video with
+  // start / end is a compilation, played from this bhajan's chapter only.
   _videoHTML(b) {
     const videos = (b.videos || []).filter(v => /^[\w-]{11}$/.test(v.id));
     if (!videos.length) return '';
@@ -3115,12 +3116,22 @@ class App {
           ${videos.length > 1 ? `
             <div class="bd-track-slot"><div class="bd-track-picker">
               <select class="bd-track-select bd-video-select" aria-label="Video">
-                ${videos.map((v, i) => `<option value="${i}">${escHtml(v.title)}</option>`).join('')}
+                ${videos.map((v, i) => `<option value="${i}">${escHtml(this._videoLabel(v))}</option>`).join('')}
               </select>
-            </div></div>` : `<span class="bd-track-name">${escHtml(videos[0].title)}</span>`}
+            </div></div>` : `<span class="bd-track-name">${escHtml(this._videoLabel(videos[0]))}</span>`}
         </div>
         <div class="bd-video-frame"></div>
       </section>`;
+  }
+
+  _videoLabel(v) {
+    return v.start != null ? `${v.title} · ${this._clock(v.start)}` : v.title;
+  }
+
+  _clock(t) {
+    const s = Math.floor(t);
+    const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, ss = String(s % 60).padStart(2, '0');
+    return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
   }
 
   _bindVideoPlayer(root) {
@@ -3136,14 +3147,17 @@ class App {
         <button type="button" class="bd-video-poster" aria-label="Play video: ${escHtml(v.title)}">
           <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy">
           <span class="bd-video-play"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><polygon points="8 5 19 12 8 19 8 5" fill="currentColor"/></svg></span>
+          ${v.start != null ? `<span class="bd-video-at">${this._clock(v.start)}${v.end ? `–${this._clock(v.end)}` : ''}</span>` : ''}
         </button>`;
       frame.querySelector('button').addEventListener('click', play);
     };
     const play = () => {
       // One thing at a time: recordings (here and in the mini-player) stop while the video plays
       document.querySelectorAll('audio').forEach(a => a.pause());
-      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${videos[idx].id}?autoplay=1&rel=0&playsinline=1"
-        title="${escHtml(videos[idx].title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+      const v = videos[idx];
+      const range = v.start != null ? `&start=${Math.floor(v.start)}${v.end ? `&end=${Math.ceil(v.end)}` : ''}` : '';
+      frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&rel=0&playsinline=1${range}"
+        title="${escHtml(v.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
         allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
     };
     el._reset = poster;

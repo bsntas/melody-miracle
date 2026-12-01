@@ -48,6 +48,19 @@ Glory to the Lord of Ganaas, Ganesha, the destroyer of obstacles, who has the h
 ## Video
 
 - [▶ 738 - Jaya Sri Ganesha Vighnanasha Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pqgGpCGcyT0)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=1365s) · 22:45–27:55
+- [▶ 2754 - Vighneshwara Prarthana Vol - 6 | Must Listen Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Tdqwa3dOy8&t=267s) · 4:27–9:36
+- [▶ 9 Must Listen Ganapati Bhajans Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1gSwdIA3dzw&t=0s) · 0:00–5:10
+- [▶ 2586 - Ganesh Vandana Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSIj9Nsxgho&t=205s) · 3:25–8:35
+- [▶ 2488 - Ganesh Vandana Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7Yn7BHWnVwY&t=329s) · 5:29–10:31
+- [▶ 2483 - Nostalgic Recall Vol - 24 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=jUN6VCZ-fwg&t=2059s) · 34:19–39:28
+- [▶ 2369 - Ganapathi Prarthana Vol - 11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YATqoKhUDXU&t=455s) · 7:35–12:42
+- [▶ 1779 - Sri Ganapathi Nama Japam Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sn4YJ_cby7U&t=561s) · 9:21–14:32
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=0s) · 0:00–4:58
+- [▶ 10 Most Popular Ganesha Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zdR46I90jiY&t=640s) · 10:40–15:35
+- [▶ 1221 - Relaxing Sai Bhajans Vol - 10 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tjv0H5Pcv3I&t=0s) · 0:00–5:00
+- [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1432s) · 23:52–28:51
+- [▶ 885 - Prasanthi Mandir Bhajans | Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bPhoLw_6QUQ&t=28s) · 0:28–5:23
 
 ## Media Centre
 

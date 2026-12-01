@@ -48,6 +48,10 @@ Repeat the name of Sai Rama, the redeemer of the forlorn, the ever compassionate
 ## Video
 
 - [▶ 376 - Hey Deena Dayalu Sai Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=0D8T0Lg7bpE)
+- [▶ 2664 - Bhakti Ki Shakti Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkZtgHIJapU&t=1589s) · 26:29–29:54
+- [▶ 2587 - Sai Nama Sankirtana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RWA-Y00Q1eE&t=1600s) · 26:40–30:05
+- [▶ 2475 - Nostalgic Recall Vol - 18 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=QM-NEJCllYk&t=3003s) · 50:03–53:28
+- [▶ 1704 - Soulful Prayer Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hbF014x6hEA&t=1693s) · 28:13–31:37
 
 ## Media Centre
 

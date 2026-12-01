@@ -55,6 +55,14 @@ O beloved Prince of King Dasharatha, Lord Rama, You are the crown jewel of th
 
 - [▶ 778 - Chanda Kirana Kula Mandana Ram | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AaxctMLg2KA)
 - [▶ 601 - Chanda Kirana Kula Mandana Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qvMDTqJwV7g)
+- [▶ 2687 - Jai Sri Ram Vol - 10 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kf3wz8AvPOI&t=458s) · 7:38–10:53
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=2186s) · 36:26–38:25
+- [▶ 2479 - Nostalgic Recall Vol - 21 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=sMtbyctD9EI&t=4237s) · 1:10:37–1:13:51
+- [▶ 1225 - Garland of Nine Vol - 8 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZReTuG0wNoE&t=824s) · 13:44–16:58
+- [▶ 1151 - The Golden Voice of Sai Rama | Rama Bhajans in His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fLthDsXO4o8&t=404s) · 6:44–8:32
+- [▶ 935 - Drive with Sri Sathya Sai Vol - 2 | Road trip playlist | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bu20BBqNLpc&t=526s) · 8:46–11:58
+- [▶ 913 - Carnatic Sai Bhajans Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6en6LSdM3Y&t=916s) · 15:16–18:38
+- [▶ 889 - Divinity Vol - 4 | Sai Bhajans For Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c2kXGCodips&t=1003s) · 16:43–20:06
 
 ## Media Centre
 

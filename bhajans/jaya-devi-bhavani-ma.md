@@ -46,6 +46,19 @@ Victory to Goddess Bhavani, the very existence. Victory to Divine Mother Sathy
 ## Video
 
 - [▶ 280 - Jaya Devi Bhavani Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=tMz4SvlT2KM)
+- [▶ 2700 - Sai Maa Krupa Vol - 5 | Bhajans on Divine Mother | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n6ymwm2u3Z0&t=325s) · 5:25–10:52
+- [▶ 9 Must Listen Durga Bhajans Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j8DyPecNuhY&t=1765s) · 29:25–34:50
+- [▶ 2571 - Soothing Devi Bhajans Vol - 14 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BlgEIrkcQDc&t=804s) · 13:24–18:48
+- [▶ 2511 - Popular Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aKK7xh0t9Us&t=600s) · 10:00–15:25
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=835s) · 13:55–19:20
+- [▶ 2419 - Sai Jagajjanani | Navaratri Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDVRlfDwdRE&t=1689s) · 28:09–33:33
+- [▶ 2417 - Divine Devi Bhajans Vol - 8 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Nrxmz-x05nk&t=249s) · 4:09–9:33
+- [▶ 2343 - Popular Devi Bhajans Vol - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UA9FZGPymlk&t=852s) · 14:12–19:33
+- [▶ 1659 - Soulful Prayer Vol - 13 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Iuo7BvZtjQo&t=596s) · 9:56–15:16
+- [▶ 1607 - Divya Nama Japam - 7 | Must Listen](https://www.youtube.com/watch?v=nmosGW5rA5g&t=595s) · 9:55–15:15
+- [▶ 1322 - Shakti Vol - 1 | Navaratri Special Devi Bhajans | Must Listen](https://www.youtube.com/watch?v=a2rgpgF4qn0&t=919s) · 15:19–20:37
+- [▶ 1120 - Sai Namasmarana Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WQ8Fq3HQ40I&t=265s) · 4:25–9:43
+- [▶ 957 - Divine Ecstasy Vol - 4 | Soothing Devotional | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gDKEuC9a5u4&t=1073s) · 17:53–23:10
 
 ## Media Centre
 

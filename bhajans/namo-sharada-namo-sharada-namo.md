@@ -64,6 +64,10 @@ I bow down to Mother Sharada (Saraswathi), the one who bestows education, knowl
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_176_NAMO_SHARADA_NAMO_SHARADA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-sharada-namo-sharada-namo-sharada-mata-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_119_NAMO_SHARDA.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-sharada-namo-sharada-namo-sharada-mata-5f6d81e29e4c999cabb09224)
 
+## Video
+
+- [▶ 1647 - Soothing Devi Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ptqDb7atQYk&t=0s) · 0:00–6:28
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

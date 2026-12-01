@@ -46,6 +46,12 @@ Victory to Lord Giridhari (Krishna, who lifted the Govardhana mountain), the o
 ## Video
 
 - [▶ 783 - Giridhari Jaya Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CmSX2R7NOME)
+- [▶ 2484 - Nostalgic Recall Vol - 25 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OHc8b_dfRcU&t=2834s) · 47:14–50:46
+- [▶ 1681- Rare Old Melodies Vol - 13 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JSfDnqbXCYE&t=0s) · 0:00–3:19
+- [▶ 1646 - Meditative Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans #guruvarspecial](https://www.youtube.com/watch?v=gPWIsi6PGfM&t=966s) · 16:06–19:30
+- [▶ 1248 - Nagarasankirtan Bhajans Vol -11 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DSW8y1iavVE&t=317s) · 5:17–8:36
+- [▶ 1062 - Divine Melodies | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2Z3nJ9eUko&t=718s) · 11:58–15:24
+- [▶ 910 - Nagarasankirtan Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FO2msu5a0Sc&t=795s) · 13:15–16:35
 
 ## Media Centre
 

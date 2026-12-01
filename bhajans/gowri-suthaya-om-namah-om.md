@@ -46,6 +46,11 @@ We bow to Lord Ganesha, son of Mother Gowri, remover of obstacles and destroyer 
 ## Video
 
 - [▶ 75 - Gowri Sutaya Om Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fSe_NLQkaWg)
+- [▶ 9 Most Popular Ganesha Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X66n03ZFLes&t=1841s) · 30:41–33:16
+- [▶ 2459 - Nostalgic Recall Vol - 4 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=OyVdm1vu2X8&t=2384s) · 39:44–42:16
+- [▶ 1159 - Sai Namasmarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vYgHSQI-ZJY&t=0s) · 0:00–2:30
+- [▶ 1083 - Simple Namavalis Vol - 7 | Sri Sathya Sai Bhajans #mustlisten](https://www.youtube.com/watch?v=CP8Lv3Ojf0A&t=0s) · 0:00–2:29
+- [▶ 858 - Ganesh Vandana Vol - 4 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZflxruMAsSY&t=1025s) · 17:05–19:35
 
 ---
 

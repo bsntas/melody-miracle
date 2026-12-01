@@ -52,6 +52,12 @@ O adorable Lord Krishna, You are the son of Nanda, the brother of Balaram, the 
 ## Video
 
 - [▶ 2301 - Madhuvan Ke Mohana Murali Bajaiyya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=drsHVxofOU0)
+- [▶ 2718 - Krishna Namamrutham Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vvam7FDR4jc&t=494s) · 8:14–12:15
+- [▶ 2617 - Soulful Krishna Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W3_-7dlu3y4&t=809s) · 13:29–17:31
+- [▶ 2537 - Krishna Namamrutham Vol - 2 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EJOZ1nYOK08&t=290s) · 4:50–8:51
+- [▶ 2506 - Nostalgic Recall Vol - 30 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=gCrjV_tP9t4&t=5371s) · 1:29:31–1:33:37
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=826s) · 13:46–17:47
+- [▶ 2344 - Soulful Krishna Bhajans Vol - 6 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vOJ3PpgrDoE&t=0s) · 0:00–4:02
 
 ## Media Centre
 

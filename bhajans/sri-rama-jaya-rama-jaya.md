@@ -49,6 +49,16 @@ Victory to Lord Rama, the most beautiful one whose name is auspicious, the one 
 
 - [▶ 2215 - Sri Rama Jaya Rama Jaya Jaya Ram Govinda Gopala Hey Ghanashyam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_OcFJBBURVQ)
 - [▶ 296 - Shri Rama Jaya Rama Jaya Jaya Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=NSuEu_PLL_E)
+- [▶ 2645 - Jai Sri Ram Vol - 9 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BdWNXtMY01A&t=671s) · 11:11–15:04
+- [▶ 21 Must Listen Rama Bhajans | Sri Rama Navami Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8mBotwlsE9c&t=4122s) · 1:08:42–1:12:35
+- [▶ 2585 - Jai Sri Ram Vol - 8 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3uLjkL_M3g&t=270s) · 4:30–8:22
+- [▶ 2526 - Jai Sri Ram Vol - 7 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JjtI4vN1DVE&t=1394s) · 23:14–27:09
+- [▶ 2519 - Rama Nama Smarana Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3lQsmiHmiE&t=967s) · 16:07–20:01
+- [▶ 2471- Nostalgic Recall Vol - 14 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=3vQ6NdeDJOI&t=4433s) · 1:13:53–1:17:43
+- [▶ 2319 - Jai Sri Ram Vol - 5 | Sri Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8lQnqRelZUE&t=995s) · 16:35–20:21
+- [▶ 1259 - GARLAND OF NINE VOL - 9 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JvoFOa90sDQ&t=1284s) · 21:24–25:07
+- [▶ 967 - Guru Krupa Vol  - 3  | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AJHy7tQ3sSE&t=738s) · 12:18–16:03
+- [▶ 896 - Ram Bhajan Kar Man Vol -  7 | Delightful Rama Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vgp9pMSEW_k&t=685s) · 11:25–15:09
 
 ## Media Centre
 

@@ -53,6 +53,15 @@ Sing the glory of Hari Vittala, also known as Panduranga Vittala, Purandara Vitt
 ## Video
 
 - [▶ 43  - Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MN7mfQxKf1Y)
+- [▶ 2785 - Panduranga Bhajans Vol - 10 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kqYQgF_ZZ9A&t=970s) · 16:10–19:09
+- [▶ 2750 - Vitthala Nama Kirtan Vol - 8 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QtJZh5TKo3g&t=758s) · 12:38–15:38
+- [▶ 2708 - Vitthal Naam Jap Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qTG2BJLQND0&t=743s) · 12:23–15:10
+- [▶ 2582 - Vitthala Nama Kirtan Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sgofPcB6AYU&t=1247s) · 20:47–23:48
+- [▶ 2554 - Vitthala Nama Kirtan Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OAHRNZFTlyQ&t=902s) · 15:02–17:58
+- [▶ 2458 - Nostalgic Recall Vol - 3 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ARcHMI7Zcwk&t=0s) · 0:00–2:47
+- [▶ 2338 - Vitthala Nama Kirtan Vol - 2 | Ashadi Ekadashi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=klb7mUDlK6o&t=1279s) · 21:19–24:07
+- [▶ 1267 - Prasanthi Mandir Bhajans Vol - 8 | #dailyprayers | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4JXpXEui5TA&t=1288s) · 21:28–24:15
+- [▶ 1057 - Garland of Nine Vol - 5 | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=39VwngikI7o&t=1678s) · 27:58–30:44
 
 ## Media Centre
 

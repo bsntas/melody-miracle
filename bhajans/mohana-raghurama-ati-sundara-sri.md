@@ -49,6 +49,10 @@ Chant the name of the enchanting Lord Rama of Raghu dynasty, the ever beautifu
 ## Video
 
 - [▶ 1433 - Mohana Raghurama | Must Listen Soothing Bhajan | Sri Sathya Sai Bhajans #bhajans](https://www.youtube.com/watch?v=Q6hVg3ie8v8)
+- [▶ 2548 - Divine Echoes Vol - 2 | Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e_dihz_4YJc&t=343s) · 5:43–9:02
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=4230s) · 1:10:30–1:13:52
+- [▶ 1781 - Top 10 Bhajans Of 2023 | Must Listen | Exclusive Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dH5iTpq5hIY&t=0s) · 0:00–3:23
+- [▶ 5 Vibrant Rama Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=soRcadXAlJE&t=486s) · 8:06–11:30
 
 ## Media Centre
 

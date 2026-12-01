@@ -1,11 +1,11 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261201.2'; // Browse Listen / Watch modes and the mini-player
+const CACHE = 'melody-miracle-20261201.3'; // YouTube compilation chapters in the Watch card
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261201.2'; // app.js (Browse All / Listen / Watch, Media filter, mini-player with seek)
+const V_APP        = '20261201.3'; // app.js (Watch card plays a compilation's chapter: start / end, time label)
 const V_GH         = '20260922.1'; // github-store.js (merge remote payments on conflict to prevent overwrite)
-const V_CSS        = '20261201.2'; // style.css (Listen chips, Watch grid, media icons, mini-player)
+const V_CSS        = '20261201.3'; // style.css (time badge on a compilation chapter's thumbnail)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)

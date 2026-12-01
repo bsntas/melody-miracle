@@ -47,6 +47,9 @@ Glory to Lord Sathya Sai who has no parallel and who is the source of pure and
 ## Video
 
 - [▶ 1166 - Nirupama Guna Sadana | Aradhana Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=__rKKc7umaE)
+- [▶ 2492 - Nostalgic Recall Vol - 27 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=dMRU_INQkQ0&t=1804s) · 30:04–34:25
+- [▶ 1589 - Divine Meditation | Exclusive Bhajans | Yoga Day Special #meditation](https://www.youtube.com/watch?v=N_McVh3xy-M&t=2684s) · 44:44–49:05
+- [▶ 1340 - Golden Voice Vol - 4 | Sri Sathya Sai Bhajans | Baba Sings  #mustwatch](https://www.youtube.com/watch?v=5P3LND7F1ec&t=0s) · 0:00–4:25
 
 ## Media Centre
 

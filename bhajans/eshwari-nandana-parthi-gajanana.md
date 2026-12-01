@@ -42,6 +42,10 @@ O Lord Sai, son of Mother Eshwaramba, You are verily Lord Ganesha, the elephant
 ## Video
 
 - [▶ 1934 - Eshwari Nandana Parthi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cOCKGOSiw50)
+- [▶ 21 Must Listen Ganapathi Bhajans | Ganesh Chaturthi Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=doFEaal8Vpk&t=2145s) · 35:45–38:54
+- [▶ 2719 - Ganapathi Vandana Vol - 13 | Divine Melodies | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uZXTcQG6J3w&t=243s) · 4:03–7:12
+- [▶ 2503 - Nostalgic Recall Vol - 29 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=ek1hjwTaUyo&t=1597s) · 26:37–29:38
+- [▶ 2439 - Ganapathi Prarthana Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3dchdeJTTs&t=270s) · 4:30–7:38
 
 ## Media Centre
 

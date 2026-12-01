@@ -44,6 +44,16 @@ Sing the name of Lord Krishna - Govinda, Gopala and worship the Lord of Radha.
 ## Video
 
 - [▶ 1122 - Govinda Govinda Gaayiye Re Bhajo Radhe Gopala Krishna Gaayiye | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bZUsdgWFBeo)
+- [▶ 2774 - Krishna Namamrutham Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n_jvX_c42V0&t=375s) · 6:15–10:38
+- [▶ 2691 - Bhaja Gopalam | Uplifting Rhythmic Krishna Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9op0cp8sQWc&t=479s) · 7:59–12:22
+- [▶ 2627 - Krishna Namamrutham Vol - 5 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=knhDrRQQOgg&t=810s) · 13:30–17:52
+- [▶ 2589 - Govinda Namam Vol - 4 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d7PI3-q18LU&t=276s) · 4:36–8:59
+- [▶ 2547 - Govinda Namam Vol - 3 | Divine Govinda Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d0esMbBVzKA&t=819s) · 13:39–18:01
+- [▶ 2485 - Nostalgic Recall Vol - 26 | Collection Of Single Bhajans In The Order Of Release](https://www.youtube.com/watch?v=_fOy_CYCzWs&t=3432s) · 57:12–1:01:34
+- [▶ 9 Must Listen Krishna Bhajans Vol - 3 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CuG8oNJjUkc&t=1209s) · 20:09–24:31
+- [▶ 2358 - Soulful Krishna Bhajans Vol - 7 | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzHDec6YxIU&t=1153s) · 19:13–23:29
+- [▶ 1702 - Sai Kirtan Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HLgLb7TO8Tk&t=1479s) · 24:39–28:50
+- [▶ 1285 - Moving Melodies Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BhjgTesdF8I&t=928s) · 15:28–19:40
 
 ## Media Centre
 
