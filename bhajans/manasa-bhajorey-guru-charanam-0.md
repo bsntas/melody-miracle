@@ -47,7 +47,10 @@ Oh Mind, sing the glory of Guru and adhere to the feet of Sathya Sai, the one se
 
 ## Video
 
+- [▶ 2228 - Manasa Bhajare Guru Charanam | Indonesian Version | Ladies Day Special](https://www.youtube.com/watch?v=1KDBGkknKso)
 - [▶ 1710 - Manasa Bhajare Guru Charanam Sai Charanam Pranamamyaham Unplugged | Ladies Day Special](https://www.youtube.com/watch?v=_GwNlL5YdZU)
+- [▶ 621 - Manasa Bhajare Guru Charanam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f13VWWOCn-k)
+- [▶ 03 - Manasa Bhajare Guru Charanam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mlD15kV2-x0)
 
 ## Media Centre
 

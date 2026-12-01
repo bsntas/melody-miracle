@@ -55,6 +55,10 @@ O charming and sweet Lord Rama, You annihilated the demons (Danavas). Victory to
 - **Prasanthi Mandir** (26 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735216827608.mp3) · [Source](https://www.sssmediacentre.org/listen/13-danava-bhanjana-rama-sai-shyamala-komala-ram)
 - **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_07_RAMA_DANAVA_BHANJANA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/danava-bhanjana-ram)
 
+## Video
+
+- [▶ 1368 - Danava Bhanjana Ram Sai | Fusion | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vne1gAV3lJ4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

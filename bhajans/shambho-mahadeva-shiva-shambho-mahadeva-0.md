@@ -57,6 +57,10 @@ Sing the glory of the Lord who is worshipped in the form of Lord Shambho, Mahade
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_074_Shambo%20Mahadeva%20Shiva%20Shambo%20Mahadeva.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-samba-sada-shiva)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_32_SHAMBHO_MAHADEVA_SHIVA_SHAMBHO_MAHADEVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-samba-sada-shiva-bhajan-tutor-telugu)
 
+## Video
+
+- [▶ 205 - Shambho Mahadeva Shiva Shambho Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=kuNsZBnAs1I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

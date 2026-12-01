@@ -48,6 +48,10 @@ Chant the divine names of the Lord - Allah, Rama, Krishna, Guru Nanak, Buddha, Z
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-bhajo-maulah-bhajo.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_066_Allah_Bhajo_Maulah_Bhajo.mp3)
 
+## Video
+
+- [▶ 105 - Allah Bhajo Maula Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=Fx22mXdtD88)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

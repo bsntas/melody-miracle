@@ -47,6 +47,10 @@ Worship Lord Shiva with the mantra "Shivaya Namah Om Haraya Namah Om". Pray to L
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shiva-shiva-shivaya.mp3)
 
+## Video
+
+- [▶ 594 - Shiva Shiva Shiva Shiva Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W1pCRXsGUzI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

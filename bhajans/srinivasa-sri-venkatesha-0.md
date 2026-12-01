@@ -40,6 +40,10 @@ Govinda Hari ( Sai ) Govinda (2)
 
 Chant Lord Srinivasa, Sri Venkatesha who took ten forms. He is also adored as Pundarikaksha. He resides at Parthi. HE is Govinda, Hari and Sai Govinda. (All are names of Krishna)
 
+## Video
+
+- [▶ 331 - Srinivasa Sri Venkatesha | Radio Sai Bhajans](https://www.youtube.com/watch?v=Oaj70eKbFpQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -30,6 +30,11 @@ Sri Sayeeshwari Shwetambari
 
 Worship the supreme teacher, Sai, the embodiment of Saraswathi with all knowledge and wisdom. A lover of music, She is also full of peace. She plays beautiful melodies on the Veena and She is the embodiment of eternal sound of creation. As Sai of Parthi, wearing a white robe, She personifies love.
 
+## Video
+
+- [▶ Sadguru Sai Saraswathi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #4](https://www.youtube.com/watch?v=GOtJgX1jxL0)
+- [▶ 283 - Sadguru Sai Saraswati | Radio Sai Bhajans](https://www.youtube.com/watch?v=CeVEWc7qc6w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -62,6 +62,10 @@ Aadaramuga Vibheeshanu Brochina [ Rama, Rama ... ]
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sita.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sita_1.mp3)
 
+## Video
+
+- [▶ 720 - Rama Rama Rama Sita | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U0MiNF6ZXec)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

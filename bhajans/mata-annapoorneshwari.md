@@ -41,6 +41,10 @@ Sri Sathya Sayeeshwari
 
 Pray to Mother Annapoorneshwari, who is none other than Sathya Sayeeshwari, who is also Mother Saraswathi (who bestows knowledge) and Mother Lakshmi (who bestows wealth). Mother Sai is also the embodiment of Shiva Shakti.
 
+## Video
+
+- [▶ Mata Annapoorneshwari #navarathri](https://www.youtube.com/shorts/xlmgiqtU4aE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

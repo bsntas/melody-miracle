@@ -65,6 +65,10 @@ Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the nam
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_147_Sai%20Naam%20Bolo%20Govinda%20Naam%20Bolo.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09578)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_27_SAI_NAAMA_BOLO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-bhajan-tutor-telugu)
 
+## Video
+
+- [▶ Sai Nam Bolo Govinda Nam Bolo](https://www.youtube.com/shorts/12Mr0dRv25c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

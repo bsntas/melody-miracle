@@ -43,6 +43,11 @@ Glory to the elephant-faced Lord Ganesha, the Lord of the demigods and the be
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajavadana-gananatha-natha-0.mp3)
 
+## Video
+
+- [▶ 2525 - Gajavadana Gananatha Natha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AR8d10rCfHg)
+- [▶ 2390 - Gajavadana Gananatha Natha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WTmx2SMauww)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

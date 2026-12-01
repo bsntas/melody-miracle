@@ -42,6 +42,10 @@ I bow to the little Krishna, the son of Nanda and the consort of Radha and the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/krishnam-vande-nanda-kumaram.mp3)
 
+## Video
+
+- [▶ 165 - Krishnam Vande Nandakumaram | Radio Sai Bhajans](https://www.youtube.com/watch?v=cDv8ha5enxw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

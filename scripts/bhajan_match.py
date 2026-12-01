@@ -8,6 +8,7 @@ bhajans in the catalog, tolerating the many ways a title gets transliterated.
 
 import os
 import re
+from difflib import SequenceMatcher
 
 # Bhajans whose titles are everyday phrases that turn up in unrelated titles
 # ("Start the day with Shiva"); only a source's hand-pinned list can link these
@@ -25,8 +26,11 @@ CREDIT = re.compile(r'\s(?:by|sung by)\s.*$', re.I)  # "… by Bhagawan Sri Sath
 
 MIN_KEY = 8      # squashed letters; shorter bhajan titles must match a whole segment
 MIN_PARTIAL = 12  # a video title this long may name just the start of a catalog title
-# Compilations ("Must Listen Rama Bhajans", "Vol - 6") are never one bhajan's recording
-COMPILATION = re.compile(r'\bvol\b|volume|playlist|\btop\s+\d|jukebox|non\s*-?stop|medley|'
+MIN_FUZZY = 10    # loose matching may also place a title this long that's spelled a little differently
+FUZZY = 0.87      # … if it's this similar to one catalog title (difflib ratio) and clearly closer than the rest,
+FUZZY_PREFIX = 0.93  # or, compared on its first words only, this similar
+# Compilations ("Must Listen Rama Bhajans", "Vol - 6") and series episodes are never one bhajan's recording
+COMPILATION = re.compile(r'\bvol\b|volume|playlist|\btop\s+\d|jukebox|non\s*-?stop|medley|\bepisode\b|\bpromo\b|'
                          r'(?<!sathya sai )(?<!radio sai )(?<!sai )\bbhajans\b', re.I)
 # Languages these sources don't sing in: a same-titled bhajan in one of these
 # (e.g. the Japanese "Guru Baba Guru Baba") never competes for a match
@@ -34,10 +38,17 @@ FOREIGN = re.compile(r'english|spanish|japanese|chinese|french|german|italian|po
                      r'dutch|greek|hebrew|indonesian|malay|swahili|thai|vietnamese|polish|croatian', re.I)
 
 
-def squash(text):
+def squash(text, loose=False):
     """Spelling-tolerant key: transliterations of the same word vary a lot
-    ("Shree"/"Sri", "Gajaanana"/"Gajanana", "Vittala"/"Vitthala")."""
-    s = re.sub(r'ey\b', 'e', text.lower())   # "Harey" → "Hare"
+    ("Shree"/"Sri", "Gajaanana"/"Gajanana", "Vittala"/"Vitthala"). Loose keys
+    also drop a word's final "a" ("Bhajan"/"Bhajana", "Ram"/"Rama") and read
+    "Mein" as "Mey", which
+    places more titles but makes more of them collide."""
+    s = text.lower()
+    if loose:
+        s = re.sub(r'(?<=[a-z]{3})a\b', '', s)
+        s = re.sub(r'\bmein\b', 'mey', s)   # "Mandir Mein" / "Mandir Mey"
+    s = re.sub(r'ey\b', 'e', s)   # "Harey" → "Hare"
     s = re.sub(r'bhajore\b', 'bhajare', s)
     s = re.sub(r'[^a-z]', '', s)
     s = s.replace('shree', 'sri').replace('shri', 'sri')
@@ -48,29 +59,29 @@ def squash(text):
     return s
 
 
-def candidates(title):
+def candidates(title, loose=False):
     """Squashed keys for the parts of a title that could be the song name."""
     clean = NOISE.sub(' ', title)
     parts = [p for p in SEPARATORS.split(clean) if p and p.strip()]
-    keys = [squash(CREDIT.sub('', p)) for p in parts]
+    keys = [squash(CREDIT.sub('', p), loose) for p in parts]
     return [k for k in keys if k]
 
 
-def build_index(catalog):
+def build_index(catalog, loose=False):
     by_key = {}
     for b in catalog:
         if b['id'] in NEVER:
             continue
         if b.get('type') not in (None, 'bhajan', 'stotram', 'prayer', 'arathi', 'kriti'):
             continue
-        k = squash(b['title'])
+        k = squash(b['title'], loose)
         if k:
             by_key.setdefault(k, []).append(b)
     return by_key
 
 
-def lyrics_key(b):
-    return squash(b.get('lyrics') or '')
+def lyrics_key(b, loose=False):
+    return squash(b.get('lyrics') or '', loose)
 
 
 def is_compilation(title):
@@ -79,18 +90,21 @@ def is_compilation(title):
     return bool(COMPILATION.search(re.sub(r'\s+', ' ', t)))
 
 
-def match(title, by_key):
+def match(title, by_key, loose=False, ties=False):
     """The bhajan a title is of, or None. A segment matches a bhajan whose
     squashed title equals it, or is a prefix of it (catalog titles are the
     opening words of the first line; other sources often spell out the whole line).
     The longest matching title wins. Failing that, a long enough segment
     may be the start of a catalog title, if only one title starts that way.
     Ties between same-titled bhajans are broken by how far the title follows
-    each one's lyrics."""
+    each one's lyrics; with ties=True, bhajans that still tie (the same opening
+    words sung to different tunes) are all returned, as a list. by_key must be
+    built with the same loose setting, which also allows near-spellings
+    (fuzzy())."""
     if is_compilation(title):
-        return None
+        return [] if ties else None
     best = None
-    segs = candidates(title)
+    segs = candidates(title, loose)
     for seg in segs:
         for k, bs in by_key.items():
             if seg == k or (len(k) >= MIN_KEY and seg.startswith(k)):
@@ -104,23 +118,61 @@ def match(title, by_key):
             if len(keys) == 1:
                 best = (keys[0], by_key[keys[0]], seg)
                 break
+    if not best and loose:
+        best = fuzzy(segs, by_key)
     if not best:
-        return None
+        return [] if ties else None
     k, bs, seg = best
     if len(bs) > 1:
         bs = [b for b in bs if not FOREIGN.search(b.get('language') or '')] or bs
     if len(bs) == 1:
-        return bs[0]
-    scored = sorted(((len(os.path.commonprefix([seg, lyrics_key(b)])), b['id'], b) for b in bs), reverse=True)
+        return bs if ties else bs[0]
+    scored = sorted(((len(os.path.commonprefix([seg, lyrics_key(b, loose)])), b['id'], b) for b in bs),
+                    key=lambda r: (r[0], r[1]), reverse=True)
     if scored[0][0] > scored[1][0]:
-        return scored[0][2]
+        return [scored[0][2]] if ties else scored[0][2]
+    if ties:
+        return [b for n, _, b in scored if n == scored[0][0]]
     return None  # same-titled bhajans the title can't tell apart
+
+
+def fuzzy(segs, by_key):
+    """(key, bhajans, segment) for the catalog title a segment is a near-spelling
+    of ("Mandir Mein Aao Madhava" / "Mandir Mey Aao Madhava"), or None. A segment
+    longer than the title is compared on its first words only, as titles are the
+    opening words of the first line, and must then be closer still."""
+    scores = {}
+    for seg in segs:
+        if len(seg) < MIN_FUZZY:
+            continue
+        for k in by_key:
+            if len(k) < MIN_FUZZY or k[:2] != seg[:2]:
+                continue
+            if len(seg) > len(k):
+                r = SequenceMatcher(None, seg[:len(k)], k).ratio()
+                r = r if r >= FUZZY_PREFIX else 0
+            else:
+                r = SequenceMatcher(None, seg, k).ratio()
+            if r > scores.get(k, (0,))[0]:
+                scores[k] = (r, seg)
+    ranked = sorted(scores.items(), key=lambda kv: kv[1][0], reverse=True)
+    if not ranked or ranked[0][1][0] < FUZZY:
+        return None
+    if len(ranked) > 1 and ranked[1][1][0] > ranked[0][1][0] - 0.04:
+        return None  # two titles about as close: can't tell which
+    k, (_, seg) = ranked[0]
+    return k, by_key[k], seg
 
 
 def replace_section(content, heading, lines):
     """content with its "## <heading>" section replaced by these lines (dropped
-    when there are none), placed before the closing "---" footer."""
-    new = re.sub(r'\n## ' + re.escape(heading) + r'\r?\n\r?\n.*?(?=\n## |\n---|\Z)', '', content, flags=re.DOTALL)
+    when there are none). An existing section is replaced where it stands; a
+    new one goes before the closing "---" footer."""
+    pattern = r'\n## ' + re.escape(heading) + r'\r?\n\r?\n.*?(?=\n## |\n---|\Z)'
+    if lines and re.search(pattern, content, flags=re.DOTALL):
+        section = f'\n## {heading}\n\n' + '\n'.join(lines) + '\n'
+        return re.sub(pattern, lambda _: section, content, count=1, flags=re.DOTALL)
+    new = re.sub(pattern, '', content, flags=re.DOTALL)
     if lines:
         section = f'\n## {heading}\n\n' + '\n'.join(lines) + '\n'
         m = re.search(r'\n---\s*\n', new)

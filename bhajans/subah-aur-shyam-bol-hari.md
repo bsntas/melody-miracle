@@ -43,6 +43,10 @@ Chant the name of Lord Hari day in and day out. Chant Gopi, Gopala, Ghana Shya
 
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/271_Subah%20Aur%20Shyam%20Bol%20Hari%20Nam.mp3) · [Source](https://www.sssmediacentre.org/listen/subah-aur-shyam-bol-hari-nam)
 
+## Video
+
+- [▶ 271  - Subah Aur Shaam Bol Hari Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=UYw5gYWTRjA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

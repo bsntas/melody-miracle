@@ -53,6 +53,11 @@ Glory to Thee O Lord Krishna who is known by many names - Govinda, Madhava, G
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129296430.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-madhava-gopala-keshava-krishna-krishna-radha-krishna-sung-by-prajal-chettri)
 - **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696555527636.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-madhava-gopala-keshava-krishna-krishna-radha-krishna-sung-by-s-aravind-sai)
 
+## Video
+
+- [▶ 277 - Govinda Madhava Gopala Keshava | Radio Sai Bhajans](https://www.youtube.com/watch?v=75KbPPNXDcA)
+- [▶ 11 - Govinda Madhava Gopala Keshava | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MeB3Nk8mRZk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -33,6 +33,10 @@ Shivaya Namah Om Namah Shivaya (2)
 
 Chant the mantra 'Om Namah Shivaya' - I bow down to Lord Shiva, the bestower of Liberation.
 
+## Video
+
+- [▶ 663 - Om Namah Shivaya Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zah1WA4c38Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

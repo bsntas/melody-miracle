@@ -36,6 +36,11 @@ Victory to Lord Rama, Lakshmana, Sita. Victory to Hanuman (monkey devotee of Lor
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-lakshmana-janaki-jai-bolo-0.mp3)
 
+## Video
+
+- [▶ 1084 - Rama Lakshmana Janaki Jai Bolo Hanuman Ki | Rare Bhajan #mustwatch](https://www.youtube.com/watch?v=0cPfH8mye6U)
+- [▶ 214 - Rama Lakshmana Janaki Jai Bolo Hanuman Ki | Radio Sai Bhajans](https://www.youtube.com/watch?v=igzmVXY5FkM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -60,6 +60,11 @@ Victory be to Krishna, the Lord of Radha; Victory be to the beloved Lord who wea
 - **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571355502.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-ananth-v-s)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889071731.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-sumukh-nandan)
 
+## Video
+
+- [▶ 2020 - Govinda Krishna Jai Gopala Krishna Jai | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z8uGK-pvFWQ)
+- [▶ 170 - Govinda Krishna Jai | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=Q1EMg8KTOEc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

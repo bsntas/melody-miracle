@@ -48,6 +48,10 @@ You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mandir-mey-tum-ram-ho.mp3)
 
+## Video
+
+- [▶ 395 - Mandir Mein Tum Ram Ho Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=E2FIMrLtJYY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

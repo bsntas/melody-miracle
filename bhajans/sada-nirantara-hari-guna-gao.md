@@ -45,6 +45,10 @@ Always sing the glory of our Lord; Let them resound with love and devotion; Com
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sada-nirantara-hari-guna-gao.mp3)
 
+## Video
+
+- [▶ 607 - Sada Nirantara Hari Gun Gao | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlMwAwFZDts)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

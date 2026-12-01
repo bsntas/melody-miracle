@@ -57,6 +57,10 @@ O Lord Sai, You are the Truth, Auspiciousness and Beauty. I take refuge in Budd
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234447385.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958719913.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-sumukh-nandan)
 
+## Video
+
+- [▶ 95 - Sai Nath Bhagawan | Radio Sai Bhajans](https://www.youtube.com/watch?v=c5_g5HqIsM8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

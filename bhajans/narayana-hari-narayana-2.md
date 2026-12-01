@@ -40,6 +40,10 @@ Narayana Sai Narayana
 
 Oh Narayana, you are the resting place of all creation! Oh Hari you are the lion-faced Lord Narahari. Oh Lord! You are the one reclining on the serpent Adi Sesha. You are the primeval Lord Vishnu. You are The lotus eyed Lord! The Lord of Goddess Lakshmi and the Lord of Puttaparthi! You are the Lord Sai, Who is the incarnation of Narayana.
 
+## Video
+
+- [▶ 606 - Narayana Hari Narayana Narahari Roopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=950U3kiZKXY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

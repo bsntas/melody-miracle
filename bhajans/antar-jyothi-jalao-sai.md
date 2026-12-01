@@ -60,6 +60,10 @@ Oh Mother Sai! You have neither beginning nor end. Kindly illumine our soul and 
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468586276.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-abishek-h)
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909514533.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-viswanath-a-s)
 
+## Video
+
+- [▶ 995 - Antar Jyoth Jalao Sai | Diwali Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SleScDEbP94)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

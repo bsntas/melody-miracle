@@ -46,6 +46,10 @@ Jai Jai Shankara Hara Hara Shankara (6)
 
 Glory to Lord Shankara, the consort of Mother Shankari (Parvathi) and the One who holds the Ganges in His Locks, who is as beautiful as the Moon and has Lotus eyes, who adorns serpents as ornaments and who holds the crescent Moon, We pray and offer our salutations to Thee.
 
+## Video
+
+- [▶ 762 - Shankara Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ABhS7M_NqOE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -30,6 +30,10 @@ Vahey Guru Vahey Guru Nanak Naam
 
 Let us all sing the name of the Lord who is our Preceptor, Sathya Sai, who has many names: Allah, Hari, Buddha, Zoroaster, Yeshu (Jesus), Mahavir, and Nanak.
 
+## Video
+
+- [▶ 183 - Allah Eshwar Ek Hi Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=bG4-GW0qRmA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

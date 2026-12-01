@@ -64,6 +64,10 @@ O Lord Sai Ram, we sing forever Your glory from dawn to dusk. We sing Your glor
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_68_SAI_RAM_SAI_RAM_GAYEN_GEETH_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-sai-ram-gayen-geet-sada-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_012_SAIRAM_SAIRAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-sai-ram-gayen-geet-sada-5f6d81e29e4c999cabb095b1)
 
+## Video
+
+- [▶ Sairam Sairam #sathyasaibaba](https://www.youtube.com/shorts/jtzmAk52ZbI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

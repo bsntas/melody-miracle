@@ -30,6 +30,11 @@ Satatamu Ni Nama Smaranamu Make (2)
 
 The darling Son of mother Eshwaramba, Lord Sri Sathya Sai. Your Divine Story, the one who reads or listens. the one who listens or reads is blissful. He is full of compassion and merciful. Oh Lord with Compassion, show the mercy. We need the chanting of your name always.
 
+## Video
+
+- [▶ 542 - Eshwaramba Priya Tanaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NupmD6WhUiM)
+- [▶ 82 - Eshwaramba Priya Tanaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=XQ6H16H6QSw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

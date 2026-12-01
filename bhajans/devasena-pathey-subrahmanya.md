@@ -49,6 +49,10 @@ Lord Subrahmanya is the consort of Valli and Devasena, and the son of Mother Gow
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/devasena-pathey-subrahmanya.mp3)
 
+## Video
+
+- [▶ Deva Senapathe Subrahmanya #thaipoosam](https://www.youtube.com/shorts/rfYhqPMC9RA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

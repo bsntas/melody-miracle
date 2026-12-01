@@ -44,6 +44,10 @@ Oh Lord Sai Narayana you are the Mother, Father, Guru, Kith and Kin. You are non
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mata-pitha-guru-bandhu-sakha-0.mp3)
 
+## Video
+
+- [▶ 386 - Mata Pita Guru Bandhu Sakha Hari | Radio Sai Bhajans](https://www.youtube.com/watch?v=iMfVSAWSXJc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

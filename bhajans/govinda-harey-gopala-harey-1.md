@@ -56,6 +56,10 @@ Glory to Govinda, Gopala, the one who plays the flute and the one is dark comple
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406399646.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-siddhartha-raju)
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469726353.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-abishek-h)
 
+## Video
+
+- [▶ 384 - Govinda Hare Gopala Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=2DI1irQB0eI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

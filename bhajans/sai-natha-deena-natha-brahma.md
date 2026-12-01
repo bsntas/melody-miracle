@@ -47,6 +47,10 @@ Salutations to You, O Lord Sai, the Supreme Guru, who is the protector of the w
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-natha-deena-natha-brahma.mp3)
 
+## Video
+
+- [▶ 1190 - Sai Nath Deena Nath Brahma Roopa Sadguru Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P7mSdKZ_POE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

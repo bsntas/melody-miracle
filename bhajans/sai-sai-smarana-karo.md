@@ -69,6 +69,10 @@ Chant the name of Lord Sai, meditate upon His Lotus Feet, sing the glory of Kesh
 - **Prasanthi Mandir** (9 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736395285403.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-sai-smarana-karo-677b43e3f9687146eafb97d6)
 - **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734525058177.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sai-sai-smarana-karo-675eec8d1aa241fd77c55ee5)
 
+## Video
+
+- [▶ 198 - Sai Sai Smaran Karo | Radio Sai Bhajans](https://www.youtube.com/watch?v=q-cvC1-XSM8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

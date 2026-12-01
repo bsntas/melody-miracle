@@ -50,6 +50,10 @@ Protect me O Lord Rama, the consort of Sita. Protect me O Lord Krishna, the son 
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_402_RAM_RAM_RAM_SITA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-sita-ramchandra-pahimam-5f6d81e29e4c999cabb094e6)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_181_RAM_RAM_RAM_SITA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-sita-ramchandra-pahimam)
 
+## Video
+
+- [▶ 720 - Rama Rama Rama Sita | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U0MiNF6ZXec)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

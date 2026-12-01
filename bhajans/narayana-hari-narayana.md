@@ -54,6 +54,10 @@ Glory to You O Lord Narayana, You are the final refuge of all beings, the lion
 - **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400891727.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-narahari-roopa-namo-narayana-sung-by-prabhakar)
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697500836.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-narahari-roopa-namo-narayana-sung-by-prajal-chettri)
 
+## Video
+
+- [▶ 606 - Narayana Hari Narayana Narahari Roopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=950U3kiZKXY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

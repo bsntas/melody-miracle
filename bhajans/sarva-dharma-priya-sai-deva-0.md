@@ -40,6 +40,10 @@ Sathya Dharma Shanthi Prema Dayi
 
 Glory to you Oh Lord Sai who protects and nourishes all faiths and religions. Glory to the Eternal one who is the embodiment of Christ, Mohammad, Buddha and Mahavira Nanak, Zohrashtra and Shankara. Glory to you Oh Lord Sai who bestows and sustains Truth, Peace and Love.
 
+## Video
+
+- [▶ 1529 - Sarvadharma priya Sai Deva | Sri Sathya Sai Bhajans #eid Special](https://www.youtube.com/watch?v=EMFjBUkhr2g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

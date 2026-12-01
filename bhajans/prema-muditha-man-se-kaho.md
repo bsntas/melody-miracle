@@ -72,6 +72,14 @@ With the heart and mind full of love and devotion, recite the name of Lord Rama.
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_100_PREMA_MUDITHA_MANASE_KAHO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_069_PREMA_MUDITA_MANA_SE_KAHO.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c4)
 
+## Video
+
+- [▶ 2325 - Prema Mudita Manase Kaho Ram Ram Ram | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZlU5NX88dm4)
+- [▶ 2263 - Prema Mudita Manase Kaho Rama Rama Ram | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xP3IXQdyDR8)
+- [▶ 2107 - Prema Mudita Manase Kaho | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=r0_lgAr1jv0)
+- [▶ 992 - Prema Mudita Manase Kaho | In His Divine Voice | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-fGj51ddxjw)
+- [▶ 49 - Prema Mudita Manase Kaho | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E6FoqcNmmN0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

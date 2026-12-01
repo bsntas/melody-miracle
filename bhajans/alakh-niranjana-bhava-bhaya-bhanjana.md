@@ -47,6 +47,10 @@ O Lord Narayana, the one who is free of all blemishes and the remover of fear a
 - **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737345866712.mp3) · [Source](https://www.sssmediacentre.org/listen/09-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-678db9d0f96871645cfb9992)
 - **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733142968221.mp3) · [Source](https://www.sssmediacentre.org/listen/13-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-674340831aa2411b96c55bd9)
 
+## Video
+
+- [▶ 1174 - Alakh Niranjana Bhava Bhaya Bhanjana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wGvoNASJDsU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

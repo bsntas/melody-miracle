@@ -22,6 +22,10 @@ To show man the path
 The path of Truth, the path of Peace
 The path Eternal that man does seek
 
+## Video
+
+- [▶ Buddham Sharanam Gacchami](https://www.youtube.com/shorts/17h0pDPu2f4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

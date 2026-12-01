@@ -30,6 +30,10 @@ Sharanam Sharanam Gana Natha
 
 Surrender to Lord Ganesha, Lord of the Ganaas, the one who rides the Mooshika (mouse) and who gives us all types of auspiciousness. He is the son of goddess Parvathi and He uplifts the whole world.
 
+## Video
+
+- [▶ Gananatha Gananatha](https://www.youtube.com/shorts/cWdn9mmB6R8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,10 @@ Dance O Krishna, the son of Nanda; dance, the one who holds the flute, moving
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhuvana-ke-muraliwala.mp3)
 
+## Video
+
+- [▶ 141 - Madhuvan Ke Muraliwala | Radio Sai Bhajans](https://www.youtube.com/watch?v=eTYWm57Z9jQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

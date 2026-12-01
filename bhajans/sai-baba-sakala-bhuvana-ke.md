@@ -44,6 +44,10 @@ Glory to Lord Sai Baba, who is the Protector of the universe. Glory to Lord Sai,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-sakala-bhuvana-ke.mp3)
 
+## Video
+
+- [▶ 1164 - Sai Baba Sakala Bhuvan Ke Data | Soothing Sai Bhajan #popular](https://www.youtube.com/watch?v=7A3TOfrTMRU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

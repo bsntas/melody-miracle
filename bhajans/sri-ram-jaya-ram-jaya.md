@@ -34,6 +34,10 @@ Sri Ram Jaya Ram Sri Ram Jaya Ram Sathya Sai Ram
 
 Chant the glory of Lord Rama. Victory to Lord Sathya Sai Ram.
 
+## Video
+
+- [▶ Sri Ram Jaya Ram Jaya Jaya](https://www.youtube.com/shorts/vrNQBetxS7E)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

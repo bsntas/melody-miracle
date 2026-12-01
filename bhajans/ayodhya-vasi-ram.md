@@ -38,6 +38,10 @@ Bhaktha Vatsala Ram Bhaktha Vatsala Ram [ Dasharatha Nandana ... ]
 
 Victory to Lord Rama, son of Dasharatha, the resident of Ayodhya, the consort of Janaki (Sita), the redeemer of Ahalya and the beloved of all devotees.
 
+## Video
+
+- [▶ Ayodhyavasi Ram Ram Dasharatha Nandana Ram #sathyasaibhajans #ram #rambhajan #ramlala](https://www.youtube.com/shorts/rgWtUzGcyJ4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,6 +43,10 @@ Let us chant the name Sai Ram who is the Lord of all. He is Lord Rama, Lord Kri
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhajorey-bhai-sai-ram.mp3)
 
+## Video
+
+- [▶ 128 - Bhajore Bhai Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=mffR8sEcYy8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

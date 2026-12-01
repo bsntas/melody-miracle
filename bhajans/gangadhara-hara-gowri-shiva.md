@@ -39,6 +39,10 @@ Samba Shiva Sai Shiva (2)
 
 Glory to the Lord Sathya Sai, who is the very form and embodiment of the Trinity - Brahma, Vishnu and Shiva. He is verily Lord Shiva who bears the Ganges on His head and the consort of Mother Parvathi. Lord Sai is the most compassionate one who confers happiness and prosperity and is very dear to all His devotees.
 
+## Video
+
+- [▶ 111 - Gangadhara Hara Gowri Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=ef3OH4maW6M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

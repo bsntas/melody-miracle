@@ -26,6 +26,10 @@ Hara Hara Gangey Mahadeva (2)
 
 Worship and chant the names of Lord Mahadeva (Shiva) who bears the Holy Ganges, of Lord Sai of Shirdi and Parthi.
 
+## Video
+
+- [▶ Hara Hara Mahadeva! #shivratri](https://www.youtube.com/shorts/OaNpkZSjyBE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

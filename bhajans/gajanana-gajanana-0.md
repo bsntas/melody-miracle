@@ -37,6 +37,10 @@ Parama Dayakara Sai Gajanana
 
 O Lord Ganesha, elephant-faced one, You are verily Lord Sai, the Lord of Parthi. O Son of Mother Parvathi, You are the conferrer of boons and are supremely compassionate.
 
+## Video
+
+- [▶ 340 - Gajanana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=sIhDhKtZLlY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

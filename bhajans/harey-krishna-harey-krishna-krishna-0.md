@@ -43,6 +43,10 @@ Chant the names of Lord Hari (Narayana), Lord Krishna, Lord Rama incessantly. Gl
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-krishna-harey-krishna-krishna-0.mp3)
 
+## Video
+
+- [▶ 36 - Hare Krishna Hare Krishna Krishna Krishna Hare Hare | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8XRtbSWTJKY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

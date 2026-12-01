@@ -45,6 +45,11 @@ Victory to Lord Narayana (Hari) who is worshipped by even the Lord of creati
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-narayana-jaya-hari-om-0.mp3)
 
+## Video
+
+- [▶ 398 - Jaya Narayana Jaya Hari Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=zeKnk4sleKo)
+- [▶ 130 - Jaya Narayana Jaya Hari Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=BCJ68cUOj08)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ O Lord Krishna, You are the one who is adorned with the crown of peacock feath
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/parthi-puri-mey-janam-liya.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/parthi-puri-mey-janam-liya_1.mp3)
 
+## Video
+
+- [▶ 1998 - Parthipuri Mein Janam Liya Jo Sai Baba Nam Hain | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wnJ7KpDhcyY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

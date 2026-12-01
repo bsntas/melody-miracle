@@ -55,6 +55,10 @@ Chant the mantra "Hari Om Namah Shivaya". Let us offer our obeisance to Lord Shi
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784804030.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namah-shivaya-shiva-shiva-shankara-hara-parameswara-sung-by-srishanth-shetty)
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697082147516.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namah-shivaya-shiva-shiva-shankara-hara-parameswara-sung-by-viswanath-a-s)
 
+## Video
+
+- [▶ 292 - Hari Om Namah Shivaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=bjqWscTtdu4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

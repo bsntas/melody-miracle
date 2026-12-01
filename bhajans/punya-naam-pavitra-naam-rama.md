@@ -58,6 +58,10 @@ Recite the pure and holy name of Lord Sai Rama. Glory to the names of the Lord R
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_09_PUNYA_NAM_PAVITRA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_008_Punya%20Naam%20Pavithra%20Naam.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d5)
 
+## Video
+
+- [▶ 08 - Punya Nam Pavithra Nam Ram Nam Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KeS9-GnQRy4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -36,6 +36,10 @@ Sai Sparshanam Moksha Dayakam
 
 Always worship Lord Rama who helps to liberate oneself. Incessantly chant the liberating name of Rama. The darshan (sight) of Sai liberates one from all sins. The touch of Sai bestows enlightenment.
 
+## Video
+
+- [▶ 714 - Rama Nama Tarakam Sada Bhajore | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=naI6VDJJVPQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -53,6 +53,10 @@ I invite You in the temple of my heart, O Madhava, Keshava (names of Lord Kris
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mandir-mey-aao-madhava.mp3)
 
+## Video
+
+- [▶ 2372 - Mandir Mein Aao Madhava | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZLesz7MVEQQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

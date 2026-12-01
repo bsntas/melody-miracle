@@ -46,6 +46,10 @@ Victory to the Divine Mother Shankari (Parvathi), the consort of Shiva, who prot
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaganmatey-jagat-janani-0.mp3)
 
+## Video
+
+- [▶ 178 - Jaganmathe Jagat Janani | Radio Sai Bhajans](https://www.youtube.com/watch?v=7wRJxtVqLFI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

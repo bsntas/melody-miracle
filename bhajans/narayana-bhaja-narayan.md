@@ -78,6 +78,10 @@ O Lord, You show the devotees the path of devotion through bhajan singing which 
 - **Prasanthi Mandir** (Akhanda Bhajan 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731468377516.mp3) · [Source](https://www.sssmediacentre.org/listen/91-narayana-bhaja-narayana-in-swamy-voice-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL54_02_NARAYANA%20BHAJA%20NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-bhaja-narayan-5f6d81f39e4c999cabb0f4f1)
 
+## Video
+
+- [▶ 139 - Narayan Bhaja Narayan | Radio Sai Bhajans](https://www.youtube.com/watch?v=Ylz7aQ2ngVM)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

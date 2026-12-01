@@ -43,6 +43,10 @@ Hara Hara Hara Hara Hara Shambho
 
 Glory to Lord Shankara who holds the mighty Ganges in His Matted Locks, who is the consort of Mother Gowri (Girija).
 
+## Video
+
+- [▶ 762 - Shankara Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ABhS7M_NqOE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

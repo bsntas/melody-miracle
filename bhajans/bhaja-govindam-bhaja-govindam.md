@@ -37,6 +37,10 @@ Satatam Bhaja Bhajarey Manasa
 
 Oh mind! Chant the divine name of Govinda, Partheesha Rama incessantly, which redeems the down trodden.
 
+## Video
+
+- [▶ 443 - Bhaja Govindam Bhaja Govindam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iz-XcEK3_KY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

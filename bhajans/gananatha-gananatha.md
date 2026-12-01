@@ -47,6 +47,10 @@ Oh Lord of the Lords, Ganesha, victory to Thee whose vehicle is a mouse. You a
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gananatha-gananatha.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_230_GANANATHA_GANANATHA.mp3)
 
+## Video
+
+- [▶ Gananatha Gananatha](https://www.youtube.com/shorts/cWdn9mmB6R8)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

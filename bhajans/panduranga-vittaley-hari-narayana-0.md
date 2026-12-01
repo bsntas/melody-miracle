@@ -38,6 +38,10 @@ Parthi Ranga Vittaley Sathya Narayana (2)
 
 I bow to Lord Panduranga Vittala, who is verily Lord Narayana, the director of the drama of life. Victory to Narayana, I bow to Thee, who is none other than our Lord Sathya Narayana of Parthi.
 
+## Video
+
+- [▶ 150 - Panduranga Vitthale Hari Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=uJM_0_ty38k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

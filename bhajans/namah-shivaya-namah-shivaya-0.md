@@ -42,6 +42,10 @@ Esha Sayeesha Shirdeesha (2)
 
 Prostrations to Shiva, One who has the moon on his crown of hair, One who is the great dancer of the Tandava (cosmic dance), who as Sathya Sai creates the divine Linga, Prostrations to that Sai Natha, Smeared in beautiful vibhuti, The one and only Lord, He is Sai of Shirdi.
 
+## Video
+
+- [▶ 374 - Namah Shivaya Namah Shivaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=pws6LgYcCHc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

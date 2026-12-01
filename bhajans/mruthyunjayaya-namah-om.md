@@ -61,6 +61,10 @@ Humble salutations to Lord Sayeeshwara who is none other than Lord Shiva also kn
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SRIRAM_SHIVA_MRITYUNJAYAAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091c9)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_067_Mrithyum%20Jayaya%20Namah%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/mruthyunjayaya-namah-om-5f6d81e29e4c999cabb091ca)
 
+## Video
+
+- [▶ 132 - Mrityunjayaya Namah Om | Radio Sai Bhajans](https://www.youtube.com/watch?v=-qqeMT7LrbU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

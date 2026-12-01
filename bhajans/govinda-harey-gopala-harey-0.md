@@ -41,6 +41,10 @@ Govinda Harey Gopala Harey (3)
 
 Chant the divine names of Govinda, Gopala, who lifted Govardhana mountain on his finger tips to save Gopis and Gopas of Gokula. He is the captivating Lord of them.
 
+## Video
+
+- [▶ 384 - Govinda Hare Gopala Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=2DI1irQB0eI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

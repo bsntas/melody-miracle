@@ -45,6 +45,11 @@ Chant incessantly the holy names of Lord Hari, Lord Rama and Lord Krishna. Good
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-rama-harey-rama-rama-0_1.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/harey-rama-harey-rama-rama-0_2.mp3)
 
+## Video
+
+- [▶ 1989 - Hare Rama Hare Rama Rama Rama Hare Hare | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GJILZPEAKJQ)
+- [▶ 433 - Hare Rama Hare Rama Rama Rama Hare Hare | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=V3suTCVDNcw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

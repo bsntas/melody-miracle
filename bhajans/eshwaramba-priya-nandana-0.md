@@ -49,6 +49,7 @@ Glory to Lord Sathya Sai, the beloved son of Mother Eshwaramba. Glory to the cro
 
 ## Video
 
+- [▶ 2111 - Eshwaramba Priya Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHK4GJhHWVI)
 - [▶ 1910 - Eshwaramba Priya Nandana Ratnakarakula Bhushana | Easwaramma Day Special Offering](https://www.youtube.com/watch?v=SClbk5Y2_OE)
 
 ---

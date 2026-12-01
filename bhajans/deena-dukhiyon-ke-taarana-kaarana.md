@@ -47,6 +47,10 @@ O Lord Sai Baba, You are the destroyer of the miseries and pain of the destitut
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_506_DEENADUKHIYON_KE_TARAN_KARAN.mp3)
 
+## Video
+
+- [▶ 295 - Deena Dukhiyon Ke Taran Karan | Radio Sai Bhajans](https://www.youtube.com/watch?v=4v_OJHDIvWo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

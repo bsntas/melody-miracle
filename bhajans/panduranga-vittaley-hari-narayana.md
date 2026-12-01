@@ -37,6 +37,10 @@ Jaya Hari Vittala Jaya Sai Vittala
 
 Oh Lord Panduranga, the dweller of Pandharpur, thou art Lord Hari. Oh Lord of Pandharpur, Oh Sathya Narayana, the enchanting director of the drama of life, victory to You, Oh Sai Vittala.
 
+## Video
+
+- [▶ 150 - Panduranga Vitthale Hari Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=uJM_0_ty38k)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

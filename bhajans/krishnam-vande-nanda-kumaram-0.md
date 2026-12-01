@@ -41,6 +41,10 @@ Gopi Vallabha Nanda Kishoram
 
 I bow to the little Krishna, the son of Nanda, consort of Radha, the one who stole butter, who plays the flute and had a tender body, was the beloved guardian of Gopikas. I bow to Rama, the son of Dasharatha, consort of Sita and the crown of the Raghu dynasty.
 
+## Video
+
+- [▶ 165 - Krishnam Vande Nandakumaram | Radio Sai Bhajans](https://www.youtube.com/watch?v=cDv8ha5enxw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

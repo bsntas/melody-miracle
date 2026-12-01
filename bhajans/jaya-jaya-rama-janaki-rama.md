@@ -46,6 +46,10 @@ Sada Smarami Rama
 
 Always remember the name of the son of Kausalya, Lord Rama, who is the beloved of Mother Janaki and who belongs to the Raghu dynasty. Lord Rama's name liberates us from the cycle of birth and death. He fulfills the desires of devotees. He is all mercy for the hapless and got Ahalya liberated from the curse.
 
+## Video
+
+- [▶ 678 - Jaya Jaya Rama Janaki Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qbgyuAi_35Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

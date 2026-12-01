@@ -35,6 +35,10 @@ Sathya Narayana Hare Hare
 
 Chant incessantly the names of Govinda, Hari, Mukunda, Rama, Narayana and Sai which will give us supreme bliss.
 
+## Video
+
+- [▶ 443 - Bhaja Govindam Bhaja Govindam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iz-XcEK3_KY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -42,6 +42,10 @@ Oh Lord Gopala, You are the son of Nanda and Yashoda and of the Yadava lineage. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-brij-bal-yadu-nanda.mp3)
 
+## Video
+
+- [▶ 263 - Hey Brajabal Yadunanda Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=P-FKuuHwU-E)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

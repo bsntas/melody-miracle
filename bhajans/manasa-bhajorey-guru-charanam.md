@@ -80,6 +80,12 @@ O mind, adhere to the feet of the Guru by singing His glory and take refuge unde
 - **Album** (Chaitanya Jyothi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_CHAITANYA_JYOTI_0303_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915b)
 - **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_05_03_SAI_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915d)
 
+## Video
+
+- [▶ 2228 - Manasa Bhajare Guru Charanam | Indonesian Version | Ladies Day Special](https://www.youtube.com/watch?v=1KDBGkknKso)
+- [▶ 621 - Manasa Bhajare Guru Charanam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f13VWWOCn-k)
+- [▶ 03 - Manasa Bhajare Guru Charanam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mlD15kV2-x0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

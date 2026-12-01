@@ -45,6 +45,10 @@ Incessantly worship Lord Rama who helps attain liberation. Victory to Lord Rama,
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-naama-tarakam-sada-bhajorey-0.mp3)
 
+## Video
+
+- [▶ 714 - Rama Nama Tarakam Sada Bhajore | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=naI6VDJJVPQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

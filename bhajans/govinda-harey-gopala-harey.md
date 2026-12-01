@@ -53,6 +53,10 @@ Chant the name of Govinda, who is of dark blue complexion, holding the enchantin
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173935269.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889044678.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-muralidhara-hey-ghana-shyama-hare-sung-by-sumukh-nandan)
 
+## Video
+
+- [▶ 384 - Govinda Hare Gopala Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=2DI1irQB0eI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

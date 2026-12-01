@@ -47,6 +47,10 @@ O Lord Shankara (Shiva), dance in rhythm with the Damaru (drum), You are the on
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dama-dama-dama-dama-damaru.mp3)
 
+## Video
+
+- [▶ 125 - Dam Dam Dam Dam Damaru Baje | Radio Sai Bhajans](https://www.youtube.com/watch?v=OHYwHPfsfSc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

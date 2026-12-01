@@ -32,6 +32,10 @@ Ghana Shyama Radha Karuna Kataksha [ Radhey Govinda ... ]
 
 Chant the name of Lord Krishna who plays the enchanting flute, who fosters cows and people. He is Govinda with dark blue-complexion and the compassionate beloved of Radha. He is the son of Nanda and the stealer of butter.
 
+## Video
+
+- [▶ 123 - Krishna Bhajo Krishna Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=36yc9T8Ebuo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

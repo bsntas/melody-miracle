@@ -39,6 +39,10 @@ Gangadhari Tum Ho Sai
 
 O Lord Sai, Your Divine abodes are Puttaparthi and Kailasa, You are the Form of Lord Shiva (Shankara) who holds the river Ganges on Your head. Glory be to Thee O Lord Sai.
 
+## Video
+
+- [▶ 97 - Shankara Shiva Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=RvJOwuj228M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

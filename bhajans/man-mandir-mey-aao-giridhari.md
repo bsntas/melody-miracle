@@ -42,6 +42,10 @@ O Lord Krishna, the one who lifted the Govardhana hill, please be seated in o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/man-mandir-mey-aao-giridhari.mp3)
 
+## Video
+
+- [▶ 2686 - Man Mandir Mein Aao Giridhari | Ladies Day Special | Unplugged](https://www.youtube.com/watch?v=RDgL5AKCt6I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

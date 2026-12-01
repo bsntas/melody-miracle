@@ -67,6 +67,10 @@ Salutations to Lord Shankara, also known as Shiva and Shambho who dances to the 
 - **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_11_SHANKARA_SHIVA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ab)
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BALVIKAS_05_06_03_SANKARA_SIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho)
 
+## Video
+
+- [▶ 97 - Shankara Shiva Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=RvJOwuj228M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

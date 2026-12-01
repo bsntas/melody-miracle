@@ -57,6 +57,10 @@ Victory to Lord Sai who protects the destitute and who is the real friend in tim
 - **Karaoke** (Ladies Pitch 7 Madhyam / E (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Sai_Ram_Jai_Sai_Ram_Ladies_Karaoke_E_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Madhyam / E Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Jai_Sai_Ram_Jai_Sai_Ram_Ladies_Karaoke_D_Sharp_Pancham.mp3)
 
+## Video
+
+- [▶ 19 - Jai Sai Ram Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T8WTamyoBRU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

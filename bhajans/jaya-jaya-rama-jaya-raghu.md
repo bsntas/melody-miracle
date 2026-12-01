@@ -50,6 +50,10 @@ Deena Bandho Sathya Sai Ram
 
 Rama is the friend of the forlorn and takes care of His devotees. He is lotus eyed, the occean of compassion and is verily Lord Sathya Sai who is Ocean of Supreme Love.
 
+## Video
+
+- [▶ 196 - Jaya Jaya Rama Jaya Raghu Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=PcYJKRWPmAE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

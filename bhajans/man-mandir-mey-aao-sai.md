@@ -45,6 +45,10 @@ Come and grant me Your Vision in the altar of my mind, O Sai Bhagawan. Chant th
 - **Karaoke** (Reference Track 5 Pancham / G): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Man%20Mandir%20Mein%20Aao%20Sai.mp3)
 - **Karaoke** (Ladies Pitch 5 Pancham / G (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Man%20Mandir%20Mein%20Ao%20Sai%20-%20Karaoke%20-%205P%20Gmaj.mp3)
 
+## Video
+
+- [▶ 592 - Man Mandir Mein Aao Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wDjNMp4fCQg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

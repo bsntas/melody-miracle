@@ -44,6 +44,10 @@ Glory to the elephant-faced Lord Ganesha, the son of Mother Parvathi and Lord S
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-jaya-hey-gajanana-0.mp3)
 
+## Video
+
+- [▶ 730 - Jaya Jaya Jaya Hey Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Wz7eA_nVMOk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

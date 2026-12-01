@@ -50,6 +50,10 @@ Let us chant and meditate on Lord Rama whose consort is Mother Sita, and Lord Sh
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228177494.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam-sung-by-s-ravi-kumar)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL2_07_MANUVA_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo)
 
+## Video
+
+- [▶ 610 - Manva Bolo Jai Sita Ram Bolo | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e80uV9wPr2Y)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

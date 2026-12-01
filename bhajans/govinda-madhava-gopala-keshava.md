@@ -56,6 +56,11 @@ Chant the divine names of Govinda and Madhava (names of Lord Krishna) who prot
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081664851.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-madhava-gopala-keshava-jaya-nanda-mukunda-sung-by-viswanath-a-s)
 - **Album** (Sai Smaranam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SMARANAM_VOL04_05_KRISHNA_GOVINDA_MADHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-madhava-gopala-keshava-jaya-nanda-mukunda-5f6d81e29e4c999cabb08cd1)
 
+## Video
+
+- [▶ 277 - Govinda Madhava Gopala Keshava | Radio Sai Bhajans](https://www.youtube.com/watch?v=75KbPPNXDcA)
+- [▶ 11 - Govinda Madhava Gopala Keshava | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MeB3Nk8mRZk)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

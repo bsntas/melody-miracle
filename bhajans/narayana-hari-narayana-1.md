@@ -43,6 +43,10 @@ Narayana Veda Parayana (Sai Narayana)
 
 Glory to Lord Narayana, the ultimate destination of all creation, O Lord, You took the form of the lion-faced Lord Narasimha. O resident of Vaikunta, prostrations to You. You were the favorite of Mother Sita when You incarnated as Rama. Salutations to You, O Lord Sai, You are the incarnation of Lord Vishnu.
 
+## Video
+
+- [▶ 606 - Narayana Hari Narayana Narahari Roopa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=950U3kiZKXY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

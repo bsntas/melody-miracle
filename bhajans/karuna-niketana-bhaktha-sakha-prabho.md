@@ -47,6 +47,10 @@ O Lord Rama, the ever Compassionate one, the real friend of the devotee and des
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/karuna-niketana-bhaktha-sakha-prabho.mp3)
 
+## Video
+
+- [▶ 603 - Karuna Niketana Bhaktha Sakha Prabhu | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uADtASmorDo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

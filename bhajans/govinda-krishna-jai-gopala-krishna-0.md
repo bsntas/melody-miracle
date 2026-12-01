@@ -53,6 +53,11 @@ Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to
 - **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300643604.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-balaram-khamari)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/170_Govinda%20Krishna%20Jai%20Gopala%20Krishna%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda)
 
+## Video
+
+- [▶ 2020 - Govinda Krishna Jai Gopala Krishna Jai | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z8uGK-pvFWQ)
+- [▶ 170 - Govinda Krishna Jai | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=Q1EMg8KTOEc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

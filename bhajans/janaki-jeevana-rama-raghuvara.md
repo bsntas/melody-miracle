@@ -48,6 +48,10 @@ Victory to Lord Rama of the Raghu clan, who is the very life of Mother Janaki�
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_450_JANAKI_JEEVAN_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-5f6d81e29e4c999cabb08edc)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_291_JANAKI_JEEVAN_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-5f6d81e29e4c999cabb08edd)
 
+## Video
+
+- [▶ 1506 - Janaki Jeevana Rama Raghuveera | Sri Rama Navami Special](https://www.youtube.com/watch?v=vpHW_c8e7GU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

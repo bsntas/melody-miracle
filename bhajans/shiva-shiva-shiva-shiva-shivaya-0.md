@@ -46,6 +46,10 @@ Prostrations to You, O Lord Shiva, the destroyer of sins and evils. Let us ch
 - **Prasanthi Mandir** (12 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744463858622.mp3) · [Source](https://www.sssmediacentre.org/listen/22-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
 - **Prasanthi Mandir** (12 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739331926534.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
 
+## Video
+
+- [▶ 594 - Shiva Shiva Shiva Shiva Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W1pCRXsGUzI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

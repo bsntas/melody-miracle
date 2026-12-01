@@ -62,6 +62,10 @@ Glory to Lord Sai Shankara who is the embodiment of Music and the Vedas and who 
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235750317.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-sai-shankara-nada-sareera-sung-by-s-ravi-kumar)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL3_01_SANKARA_SANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-sai-shankara-5f6d81e29e4c999cabb096a4)
 
+## Video
+
+- [▶ 762 - Shankara Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ABhS7M_NqOE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

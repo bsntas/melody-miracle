@@ -42,6 +42,10 @@ Bhola Bandari Bhola Bandari Bhola Bandari Bhola [ Bholarey Bhola ... ]
 
 Sing the glory of Lord Shiva, the imperceptible and flawless one who destroys our attachment to worldly things, breaking the root cause of sorrows. Victory to the one who is easily pleased, Lord Shiva, the auspicious one who is eternally peaceful. Chant the name of the Lord of Parthi, Lord Sai Baba, the most profound and yet the simplest of Beings and who is verily Lord Shiva.
 
+## Video
+
+- [▶ 1174 - Alakh Niranjana Bhava Bhaya Bhanjana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wGvoNASJDsU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

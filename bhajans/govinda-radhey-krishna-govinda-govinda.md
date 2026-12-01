@@ -42,6 +42,10 @@ Chant the names of the Lord Govinda and Gopala, the handsome boy Krishna who is 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-radhey-krishna-govinda-govinda.mp3)
 
+## Video
+
+- [▶ 189 - Govinda Sai Krishna Govinda Govinda | Radio Sai Bhajans](https://www.youtube.com/watch?v=jFPr7vX6vvc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

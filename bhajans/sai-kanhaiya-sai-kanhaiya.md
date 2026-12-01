@@ -37,6 +37,10 @@ Yuga Avatara Sai Kanhaiya
 
 Glory to Lord Sai Kanhaiya (Krishna)Glory to the merry mischief maker Lord Krishna Kanhaiya Glory to Lord Kanhaiya who lifted the mountain Govardhana to protect his Gopis and Gopikas (cowherds) Glory to Lord Sai who is the very incarnation of Lord Krishna.
 
+## Video
+
+- [▶ 256 - Sai Kanhaiya Sai Kanhaiya | Radio Sai Bhajans](https://www.youtube.com/watch?v=pdVx_HPkjh0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

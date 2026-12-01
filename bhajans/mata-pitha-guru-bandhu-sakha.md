@@ -39,6 +39,10 @@ Lakshmi Ramana Narayana
 
 O Lord Narayana, You are my mother, father, preceptor, kith and kin. You are Lord Rama, the very life of Mother Janaki. You are the consort of Lakshmi and is none other than Lord Sai.
 
+## Video
+
+- [▶ 386 - Mata Pita Guru Bandhu Sakha Hari | Radio Sai Bhajans](https://www.youtube.com/watch?v=iMfVSAWSXJc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

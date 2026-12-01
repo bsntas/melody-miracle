@@ -40,6 +40,10 @@ Daya Karo Krupa Karo Narayana (Sai)
 
 O Lord Sai Narayana, please shower Your mercy on us. O Baba, please confer Your compassion on us. O Lord, the companion of the forlorn and the refuge to the destitute, O Sai Narayana, grant us mercy and compassion.
 
+## Video
+
+- [▶ 218 - Daya Karo Sai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=FjOXPy_fK84)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

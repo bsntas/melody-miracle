@@ -59,6 +59,10 @@ Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who
 - **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649311982.mp3) · [Source](https://www.sssmediacentre.org/listen/shankari-bhaktha-vashankari-ma-sung-by-ananth-v-s)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_482_SHANKARI_BHAKTAVA_SHANKARI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankari-bhaktha-vashankari-ma)
 
+## Video
+
+- [▶ 674 - Shankari Bhaktha Vashamkari Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YQI6FeT9yho)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

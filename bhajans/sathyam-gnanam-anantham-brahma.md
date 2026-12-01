@@ -57,6 +57,13 @@ Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Et
 
 - **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V061_09_SATYAM%20GNANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/satyam-gnanam)
 
+## Video
+
+- [▶ 2540 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I0nZTpaQxYA)
+- [▶ 1387 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dUS3IrXABT0)
+- [▶ 474 - Sathyam Jnanam Anantham Brahma | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tlMbSu9fksE)
+- [▶ 145 - Sathyam Jnanam Anantam Brahma | Radio Sai Bhajans](https://www.youtube.com/watch?v=WKBNIFloTkg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

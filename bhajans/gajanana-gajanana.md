@@ -43,6 +43,10 @@ O Lord Ganesha, the elephant-faced one, You are the one whom all worship and p
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gajanana-gajanana.mp3)
 
+## Video
+
+- [▶ 340 - Gajanana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=sIhDhKtZLlY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

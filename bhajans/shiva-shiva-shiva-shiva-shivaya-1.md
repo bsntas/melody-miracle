@@ -45,6 +45,10 @@ Chant the name of Lord Shiva, the destroyer of sins and the cycle of birth an
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shiva-shiva-shivaya-1.mp3)
 
+## Video
+
+- [▶ 594 - Shiva Shiva Shiva Shiva Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=W1pCRXsGUzI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

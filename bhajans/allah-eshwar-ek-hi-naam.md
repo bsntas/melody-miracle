@@ -55,6 +55,10 @@ O mind, chant the names of Allah, Eshwar, Guru Nanak, Buddha, Jesus, Mahavira, 
 - **Prasanthi Mandir** (11 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741696342883.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam)
 - **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735819679193.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam-676424d11aa2413abac560c5)
 
+## Video
+
+- [▶ 183 - Allah Eshwar Ek Hi Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=bG4-GW0qRmA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

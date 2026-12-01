@@ -96,14 +96,14 @@ def parse_bhajan(filepath):
             audio_tracks.append({'type': 'main', 'label': '', 'url': t.group(1)})
     audio_url = next((t['url'] for t in audio_tracks if t['type'] == 'main'), None)
 
-    # YouTube videos — "- [▶ Title](https://www.youtube.com/watch?v=ID)" lines in
+    # YouTube videos — "- [▶ Title](https://www.youtube.com/watch?v=ID)" (or /shorts/ID) lines in
     # the ## Video section (scripts/fetch-youtube.py)
     videos = []
     m = re.search(r'## Video\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---|\Z)', content, re.DOTALL)
     for line in (m.group(1).splitlines() if m else []):
-        t = re.match(r'^- \[▶ (.*)\]\(https://www\.youtube\.com/watch\?v=([\w-]{11})\)$', line.strip())
+        t = re.match(r'^- \[▶ (.*)\]\(https://www\.youtube\.com/(watch\?v=|shorts/)([\w-]{11})\)$', line.strip())
         if t:
-            videos.append({'id': t.group(2), 'title': t.group(1)})
+            videos.append({'id': t.group(3), 'title': t.group(1), **({'short': True} if t.group(2) == 'shorts/' else {})})
 
     # Details table fields
     def get_field(field_name):

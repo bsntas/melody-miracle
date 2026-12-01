@@ -70,6 +70,10 @@ Sing the glory of Lord Shiva who is also called Shambho and Mahadeva. He is th
 - **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_65_SHIVA_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-hara-haraya-5f6d81e29e4c999cabb09665)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_079_Shambo%20Mahadeva%20Shiva%20Shambo%20Mahadeva.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-hara-haraya-5f6d81e29e4c999cabb0966c)
 
+## Video
+
+- [▶ 205 - Shambho Mahadeva Shiva Shambho Mahadeva | Radio Sai Bhajans](https://www.youtube.com/watch?v=kuNsZBnAs1I)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

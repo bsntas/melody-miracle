@@ -65,6 +65,10 @@ O Lord Narayana, show us Your mercy. You are the ocean of compassion, the lotu
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_NARAYANA_DAYA%20KARO%20SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb098b5)
 - **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_59_DAYA_KARO_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1b)
 
+## Video
+
+- [▶ 218 - Daya Karo Sai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=FjOXPy_fK84)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

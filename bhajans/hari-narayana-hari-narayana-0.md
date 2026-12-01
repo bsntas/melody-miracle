@@ -51,6 +51,10 @@ Glory to Lord Narayana, the eternally pure one who incarnated as Lord Narasimha.
 - **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743554417.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-narayana-hari-narayana-nitya-niranjana-sai-narayana-sung-by-ameya-deshpandey)
 - **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415677149.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-narayana-hari-narayana-nitya-niranjana-sai-narayana-sung-by-srinivasulu)
 
+## Video
+
+- [▶ 724 - Hari Narayana Hari Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P5E8TfOG8MY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -59,6 +59,10 @@ O merciful Lord Rama, beloved son of King Dasharatha, You are an ocean of merc
 - **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414990988.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-dasha-mukha-sung-by-srinivasulu)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_06_DASARATHA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-dasha-mukha-5f6d81e29e4c999cabb08b02)
 
+## Video
+
+- [▶ 1732 - Dasharatha Nandana Rama Dayasagara Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jh2G-vH_2nw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

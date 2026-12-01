@@ -44,6 +44,10 @@ Om Namah Shivaya Namah Om (2)
 
 Meditate on Shankara, the supreme deity. He is the Lord of Srisailam and Kailasa, whose consort is Mother Gowri. He saved the universe by swallowing the 'haalaa-hala' poison (which rested in his throat turning it blue), Who grants us the power to overcome the fear of death. He manifests in the Linga form. Oh Sai Shankara! Protect us and bless us.
 
+## Video
+
+- [▶ Om Namah Shivaya Namah Om](https://www.youtube.com/shorts/-X7S8TRTKFA)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

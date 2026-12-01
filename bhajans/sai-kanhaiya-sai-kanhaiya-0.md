@@ -45,6 +45,10 @@ Glory to You, O Lord Sai Kanhaiya (Krishna), ferry us across the ocean of Life
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-kanhaiya-sai-kanhaiya-0.mp3)
 
+## Video
+
+- [▶ 256 - Sai Kanhaiya Sai Kanhaiya | Radio Sai Bhajans](https://www.youtube.com/watch?v=pdVx_HPkjh0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

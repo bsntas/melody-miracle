@@ -41,6 +41,10 @@ Eshwara Allah Terey Naam Sab Ko Sanmati Dey Bhagawan
 
 Victory to You, Lord Rama, king of the Raghu dynasty, and the Lord of Sita, the protector of the poor and helpless. Sing praises to our beloved Lord Sita Ram, known also as Ishwara and Allah. O Lord, please endow us with intelligence.
 
+## Video
+
+- [▶ Raghupati Raghava Raja Ram Patita Pavana Sita Ram](https://www.youtube.com/shorts/_WIBV-a7umY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

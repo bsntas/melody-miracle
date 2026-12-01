@@ -44,6 +44,10 @@ Salutations to Lord Sai who is the embodiment of all religions and faiths. He is
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sarva-dharma-priya-sai-deva.mp3)
 
+## Video
+
+- [▶ 1529 - Sarvadharma priya Sai Deva | Sri Sathya Sai Bhajans #eid Special](https://www.youtube.com/watch?v=EMFjBUkhr2g)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

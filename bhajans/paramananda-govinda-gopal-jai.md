@@ -47,6 +47,10 @@ Glory to the supremely blissful Lord Govinda, Gopala, Mukunda, Keshava, Madhav
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/paramananda-govinda-gopal-jai.mp3)
 
+## Video
+
+- [▶ 677 - Paramananda Govinda Gopala Jai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1UfKvRSXKtg)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

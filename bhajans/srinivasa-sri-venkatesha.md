@@ -45,6 +45,10 @@ Chant the names of Lord Srinivasa of Tirupati also hailed as Venkatesha, Bala
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/srinivasa-sri-venkatesha.mp3)
 
+## Video
+
+- [▶ 331 - Srinivasa Sri Venkatesha | Radio Sai Bhajans](https://www.youtube.com/watch?v=Oaj70eKbFpQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

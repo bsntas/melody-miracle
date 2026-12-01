@@ -51,6 +51,10 @@ Lord Sai of Shirdi who resides in Dwarakamayi is my Lord and the Lord of all dev
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_083_SHIRDI_SAI_DWARAKAMAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-dwarakamai-5f6d81e29e4c999cabb096d5)
 - Filled in from here: Raga, Beat, Tempo, Gents Pitch, Ladies Pitch
 
+## Video
+
+- [▶ Shirdi Sai Dwarakamayi | Guruvar Darshan | Special Bhajan #shorts](https://www.youtube.com/shorts/s6SpDO54Eg0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

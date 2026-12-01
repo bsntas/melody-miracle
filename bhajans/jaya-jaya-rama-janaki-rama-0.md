@@ -43,6 +43,10 @@ Praise be to Lord Rama, the consort of Mother Janaki (Sita) and the Crown Jewe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-rama-janaki-rama-0.mp3)
 
+## Video
+
+- [▶ 678 - Jaya Jaya Rama Janaki Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qbgyuAi_35Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -52,6 +52,10 @@ Chant the name of Lord Krishna, the one holding the flute, the consort of Radh
 - **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746468757.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-bhajo-krishna-bhajo-murali-govinda-bhajo-sung-by-anish-tamang)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955930081.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-bhajo-krishna-bhajo-murali-govinda-bhajo-sung-by-sumukh-nandan)
 
+## Video
+
+- [▶ 123 - Krishna Bhajo Krishna Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=36yc9T8Ebuo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

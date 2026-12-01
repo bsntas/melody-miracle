@@ -76,6 +76,10 @@ Let us all chant together, "Om Namah Shivaya" and bow down to Lord Shiva, the be
 - **Karaoke** (Ladies karaoke · G# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611842903709.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-ladies-g-pancham)
 - **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611840371923.mp3) · [Source](https://www.sssmediacentre.org/listen/bolo-bolo-sab-mil-bolo-reference-track)
 
+## Video
+
+- [▶ 2562 - Bolo Bolo Sab Mil Bolo Om Namah Shivaya | Maha Shivaratri Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=w6wURvpU7Xw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

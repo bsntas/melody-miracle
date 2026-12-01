@@ -48,6 +48,11 @@ Worship the Supreme Teacher, Lord Sai who is verily Goddess Saraswathi, the co
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sadguru-sai-saraswathi.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sadguru-sai-saraswathi_1.mp3)
 
+## Video
+
+- [▶ Sadguru Sai Saraswathi | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #4](https://www.youtube.com/watch?v=GOtJgX1jxL0)
+- [▶ 283 - Sadguru Sai Saraswati | Radio Sai Bhajans](https://www.youtube.com/watch?v=CeVEWc7qc6w)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

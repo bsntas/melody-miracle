@@ -38,6 +38,10 @@ Shiva Sai Shankara Sada Bhajey
 
 Worship and chant the divine name of Lord Shiva, Shankara, the embodiment of auspiciousness who dances to the rhythm of Damaru, the drum that sounds "dama dama" and Ghanta, the bell that sounds "ghana ghana". Lord Sai is verily Lord Shiva.
 
+## Video
+
+- [▶ 125 - Dam Dam Dam Dam Damaru Baje | Radio Sai Bhajans](https://www.youtube.com/watch?v=OHYwHPfsfSc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -60,6 +60,10 @@ Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_89_SHANKARA_SADASIVA_SABHAPATE_MANOHARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_076_SHANKARA_SADASHIVA_SABHAPATE.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-5f6d81e29e4c999cabb0969c)
 
+## Video
+
+- [▶ Shankara Sadashiva Sabhapathe Manohara](https://www.youtube.com/shorts/Op2zlPIHxxE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

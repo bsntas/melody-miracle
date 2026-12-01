@@ -44,6 +44,10 @@ Glory be to the beautiful, compassionate and all pervading goddess Parvathi, th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/srikari-krupakari-kshemankari-sayeeshwari.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/srikari-krupakari-kshemankari-sayeeshwari_1.mp3)
 
+## Video
+
+- [▶ 25 - Srikari Kripakari Kshemankari Saishwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K_Ke8F-2AvI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

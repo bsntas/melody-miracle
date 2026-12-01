@@ -57,6 +57,10 @@ Glory to Thee, O Lord Rama, the darling son of King Dasharatha, You are an ocea
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887987865.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-sumukh-nandan)
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469058141.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-abishek-h)
 
+## Video
+
+- [▶ 1732 - Dasharatha Nandana Rama Dayasagara Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jh2G-vH_2nw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

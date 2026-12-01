@@ -46,6 +46,10 @@ Oh Sai! You are verily my Lord, for You are the indweller and champion of distra
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-anatha-nath-sai-tum.mp3)
 
+## Video
+
+- [▶ 1095 - Hey Anathnath Sai Tum Ho Antaryami | Sri Sathya Sai Bhajans #saibhajan](https://www.youtube.com/watch?v=d_DvWADb4kI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

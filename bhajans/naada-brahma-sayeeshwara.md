@@ -62,6 +62,10 @@ Glory to Lord Sai, the Lord of divine Music, the very embodiment of Lord Shiv
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_166_NADA_BRAMHA_SAISHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-5f6d81e29e4c999cabb091fd)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_157_NADA_BRAHMA_SAISWARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/nada-brahma-sayeeshwara-bhajan-tutor-telugu)
 
+## Video
+
+- [▶ 2744 - Nada Bramha Sayeeshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B7ZL9LC9_yE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

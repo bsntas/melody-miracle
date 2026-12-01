@@ -48,6 +48,10 @@ Glory to Lord Shiva, the one who has the river Ganges on His head and the cons
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gangadhara-hara-gowri-shiva-0.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gangadhara-hara-gowri-shiva-0_1.mp3)
 
+## Video
+
+- [▶ 111 - Gangadhara Hara Gowri Shiva | Radio Sai Bhajans](https://www.youtube.com/watch?v=ef3OH4maW6M)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

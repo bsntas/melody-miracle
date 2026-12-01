@@ -38,6 +38,10 @@ Chant "Hari Om Namah Shivaya". Lord Shiva is the embodiment of auspiciousness a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-namah-shivaya-2.mp3)
 
+## Video
+
+- [▶ 292 - Hari Om Namah Shivaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=bjqWscTtdu4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

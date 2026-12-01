@@ -57,6 +57,10 @@ Victory to Lord Sathya Sai, the incarnation of Supreme Love and the complete man
 - **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_21_RAMA_KRISHNA_SAI_JAI_SAI_RAM_2_PREMAVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-sai-ram-jai-sai-ram-premavatara-sai-avatara-5f6d81e29e4c999cabb08ed5)
 - **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046070436.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-sai-ram-jai-sai-ram-premavatara-sai-avatara-sung-by-ameya-deshpandey)
 
+## Video
+
+- [▶ 19 - Jai Sai Ram Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T8WTamyoBRU)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,10 @@ Sing the glory of Lord Narayana and Hari (names of Lord Vishnu). Victory to Lord
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_383_HARI_NARAYANA_HARI.mp3)
 
+## Video
+
+- [▶ 724 - Hari Narayana Hari Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P5E8TfOG8MY)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

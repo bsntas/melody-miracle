@@ -50,6 +50,10 @@ O Lord Sai, You give us Your strict fatherly love in order to guide us through i
 - **Album** (One to One): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_ONE%20TO%20ONE_08_OH%20BHAGAVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/o-bhagawan-o-bhagawan-5f6d81e29e4c999cabb092bd)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_078_O%20Bhagawan_O%20Bhagawan.mp3) · [Source](https://www.sssmediacentre.org/listen/o-bhagawan-o-bhagawan-5f6d81e29e4c999cabb092c4)
 
+## Video
+
+- [▶ O Bhagawan O Bhagawan #sathyasaibaba](https://www.youtube.com/shorts/6S70MUYi4VQ)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

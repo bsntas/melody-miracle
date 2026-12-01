@@ -61,6 +61,10 @@ Chant the mantra "Om Namah Shivaya". I bow down to Lord Shiva, who confers auspi
 - **Prasanthi Mandir** (28 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738068249218.mp3) · [Source](https://www.sssmediacentre.org/listen/26-om-namah-shivaya-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
 - **Prasanthi Mandir** (10 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736511678137.mp3) · [Source](https://www.sssmediacentre.org/listen/09-om-namah-shivaya-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om-677deb88f968717677fb9810)
 
+## Video
+
+- [▶ 663 - Om Namah Shivaya Shivaya Namah Om | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Zah1WA4c38Q)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

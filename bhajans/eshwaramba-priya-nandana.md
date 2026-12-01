@@ -61,6 +61,10 @@ O Lord Sai, You are the beloved son of Mother Eshwaramba. You are worshipped b
 - **Prasanthi Mandir** (29 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738155230521.mp3) · [Source](https://www.sssmediacentre.org/listen/27-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
 - **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736425220773.mp3) · [Source](https://www.sssmediacentre.org/listen/09-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
 
+## Video
+
+- [▶ 2111 - Eshwaramba Priya Nandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wHK4GJhHWVI)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

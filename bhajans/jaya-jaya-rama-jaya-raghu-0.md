@@ -55,6 +55,10 @@ Lord Rama was the descendant of the Raghu clan, the son of Dasharatha, who confe
 - **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594042523.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-rama-jaya-raghu-rama-dasaratha-nandana-raja-rama-sung-by-ananth-v-s)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226278524.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-rama-jaya-raghu-rama-dasaratha-nandana-raja-rama-sung-by-s-ravi-kumar)
 
+## Video
+
+- [▶ 196 - Jaya Jaya Rama Jaya Raghu Rama | Radio Sai Bhajans](https://www.youtube.com/watch?v=PcYJKRWPmAE)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

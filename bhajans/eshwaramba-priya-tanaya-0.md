@@ -58,6 +58,11 @@ Glory to the loving son of Mother Eshwaramba, Lord Sai, the embodiment of Lord 
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_347_EISHWARAMBA_PRIYA_TANAYA_EISHA_MAHESHA.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwaramba-priya-tanaya-esa-mahesha-5f6d81e29e4c999cabb08bbc)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_235_ESHWARAMBA_PRIYA_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwaramba-priya-tanaya-esa-mahesha-5f6d81e29e4c999cabb08bbd)
 
+## Video
+
+- [▶ 542 - Eshwaramba Priya Tanaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NupmD6WhUiM)
+- [▶ 82 - Eshwaramba Priya Tanaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=XQ6H16H6QSw)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*
