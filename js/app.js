@@ -27,6 +27,23 @@ const SONG_TYPES = {
   kriti: 'Kritis', carol: 'Carols', song: 'Devotional Songs',
 };
 
+// ─── Media kinds ───────────────────────────────────────────────────────────────
+// What Browse's Media filter and Listen / Watch modes sort a bhajan's media by.
+// `types` are audio_tracks types, in the order a kind's track is picked; video is
+// the bhajan's `videos` field. Audio kinds are listed in the order the detail
+// player offers its sources, which is also the order Listen picks a track in.
+const MEDIA_KINDS = {
+  golden:       { label: "Swami's Voice", types: ['golden'] },
+  mandir:       { label: 'Prasanthi',     types: ['mandir'] },
+  sairhythms:   { label: 'Sai Rhythms',   types: ['main', 'album'] },
+  karaoke:      { label: 'Karaoke',       types: ['karaoke'] },
+  tutorial:     { label: 'Bhajan Tutor',  types: ['tutorial'] },
+  instrumental: { label: 'Instrumental',  types: ['instrumental'] },
+  video:        { label: 'Video' },
+};
+const AUDIO_KINDS = Object.keys(MEDIA_KINDS).filter(k => MEDIA_KINDS[k].types);
+const BROWSE_MODES = ['all', 'listen', 'watch'];
+
 // ─── Pitch lookup ──────────────────────────────────────────────────────────────
 
 const PITCH_OPTIONS = [
@@ -96,6 +113,10 @@ const ICONS = {
   persons:      `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 20c0-3.3-2-5.6-4.5-6"/></svg>`,
   video:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>`,
   temple:       `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v3"/><path d="M8 9l4-4 4 4"/><path d="M5 21V11h14v10"/><path d="M3 21h18"/><path d="M10 21v-5a2 2 0 0 1 4 0v5"/></svg>`,
+  headphones:   `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>`,
+  mic:          `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4"/></svg>`,
+  play:         `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>`,
+  pause:        `<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></svg>`,
   music:        `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>`,
   heart:        `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
   heartFilled:  `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>`,
@@ -404,7 +425,10 @@ class App {
 
     switch (view) {
       case 'dashboard':     this._renderDashboard(); break;
-      case 'browse':        this._renderBrowse(); break;
+      case 'browse':
+        this._browseMode = BROWSE_MODES.includes(param) ? param : 'all';
+        this._renderBrowse();
+        break;
       case 'session':       this._renderSession(); break;
       case 'history':       this._renderHistory(); break;
       case 'singers':       this._renderSingers(); break;
@@ -730,6 +754,10 @@ class App {
     document.getElementById('filter-language')?.addEventListener('change', () => this._applyBrowseFilters());
     // filter-tempo and filter-level are hidden selects managed by chip buttons — no change listener needed
     // filter-sung is a hidden select managed by the filter modal — no change listener needed
+    document.querySelectorAll('.browse-mode-btn').forEach(btn =>
+      btn.addEventListener('click', () => this._setBrowseMode(btn.dataset.mode)));
+    document.getElementById('browse-play-all')?.addEventListener('click', () => this._playBrowseQueue(0));
+    this._initMiniPlayer();
 
     // History
     document.getElementById('btn-add-backdated')?.addEventListener('click', () => this._openNewSession(this._selectedSeries, true));
@@ -2037,6 +2065,16 @@ class App {
         levelChips.append(btn);
       }
     });
+
+    // Media: any number of kinds; a bhajan matches if it has any of them
+    const mediaChips = document.getElementById('fmodal-media-chips');
+    Object.entries(MEDIA_KINDS).forEach(([kind, { label }]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'fmodal-chip-btn';
+      btn.textContent = label; btn.dataset.kind = kind;
+      btn.addEventListener('click', () => this._toggleMediaFilter(kind));
+      mediaChips?.append(btn);
+    });
   }
 
   _renderBrowse() {
@@ -2120,19 +2158,6 @@ class App {
         });
         toggleRow.append(btn);
       }
-      {
-        const btn = document.createElement('button');
-        btn.type = 'button'; btn.className = 'fmodal-toggle-btn';
-        btn.id = 'fmodal-toggle-golden'; btn.innerHTML = `${ICONS.star} Swami's Voice`;
-        btn.addEventListener('click', () => {
-          const gEl = document.getElementById('filter-golden');
-          if (!gEl) return;
-          gEl.value = gEl.value ? '' : '1';
-          this._syncFilterModalUI();
-          this._applyBrowseFilters();
-        });
-        toggleRow.append(btn);
-      }
       const showSection = document.getElementById('fmodal-section-show');
       if (showSection) showSection.classList.toggle('hidden', !toggleRow.children.length);
     }
@@ -2148,12 +2173,17 @@ class App {
     const tempo    = document.getElementById('filter-tempo').value;
     const level    = document.getElementById('filter-level').value;
     const sung     = document.getElementById('filter-sung')?.value || '';
-    const golden   = !!document.getElementById('filter-golden')?.value;
+    const media    = this._mediaFilter();
     const type     = document.getElementById('filter-type')?.value || '';
+    const mode     = this._browseMode || 'all';
+    this._syncBrowseModeUI();
 
     if (sung === 'favourites' && !this.auth?.currentUser) {
       this._browseFiltered = [];
       document.getElementById('browse-count-badge').textContent = '0';
+      document.getElementById('browse-list').classList.remove('watch-grid');
+      if (mode === 'listen') this._renderListenChips([], media);
+      this._syncPlayAll();
       document.getElementById('browse-list').innerHTML = `
         <div class="empty-state">
           <div class="empty-icon">${ICONS.heartLg}</div>
@@ -2166,7 +2196,9 @@ class App {
 
     this._browseFiltered = this.bhajans.search(q, { deity, language, tempo, level });
     if (type) this._browseFiltered = this._browseFiltered.filter(b => (b.type || 'bhajan') === type);
-    if (golden) this._browseFiltered = this._browseFiltered.filter(b => (b.audio_tracks || []).some(t => t.type === 'golden'));
+    // Listen lists what can be played, Watch what has a video
+    if (mode === 'listen') this._browseFiltered = this._browseFiltered.filter(b => this._bhajanTracks(b).length);
+    if (mode === 'watch') this._browseFiltered = this._browseFiltered.filter(b => this._hasMedia(b, 'video'));
 
     if (sung) {
       const sungIds = this._sungIdsForFilter(sung);
@@ -2178,8 +2210,12 @@ class App {
       }
     }
 
+    if (mode === 'listen') this._renderListenChips(this._browseFiltered, media);
+    if (media.length) this._browseFiltered = this._browseFiltered.filter(b => media.some(k => this._hasMedia(b, k)));
+
     this._browsePage = 0;
     const count = this._browseFiltered.length;
+    this._syncPlayAll();
     document.getElementById('browse-count-badge').textContent = count;
 
     // Reflect active state on modal selects
@@ -2194,7 +2230,7 @@ class App {
     if (doneBtn) doneBtn.textContent = count ? `Show ${count} Results` : 'Show Results';
 
     // Update funnel/✕ button state
-    const hasActiveFilter = !!(q || deity || language || tempo || level || sung || golden || type);
+    const hasActiveFilter = !!(q || deity || language || tempo || level || sung || media.length || type);
     const clearBtn = document.getElementById('btn-clear-filters');
     if (clearBtn) {
       clearBtn.classList.toggle('active', hasActiveFilter);
@@ -2203,14 +2239,14 @@ class App {
     }
 
     // Render read-only active filter chips in the strip
-    this._renderActiveFilterChips({ q, deity, language, tempo, level, sung, golden, type });
+    this._renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type });
 
     this._renderBrowsePage();
   }
 
   _clearBrowseFilters() {
     document.getElementById('browse-search').value = '';
-    ['filter-sung', 'filter-deity', 'filter-language', 'filter-tempo', 'filter-level', 'filter-golden', 'filter-type'].forEach(id => {
+    ['filter-sung', 'filter-deity', 'filter-language', 'filter-tempo', 'filter-level', 'filter-media', 'filter-type'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });
@@ -2220,7 +2256,7 @@ class App {
     this._applyBrowseFilters();
   }
 
-  _renderActiveFilterChips({ q, deity, language, tempo, level, sung, golden, type }) {
+  _renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type }) {
     const strip = document.getElementById('browse-filter-chips');
     if (!strip) return;
     strip.innerHTML = '';
@@ -2236,7 +2272,9 @@ class App {
     if (tempo) labels.push(tempo);
     if (level) labels.push(level);
     if (type) labels.push(SONG_TYPES[type] || type);
-    if (golden) labels.push("Swami's Voice");
+    // Listen mode shows its audio kinds as chips of their own, so only Video is listed here
+    media.filter(k => this._browseMode !== 'listen' || !AUDIO_KINDS.includes(k))
+      .forEach(k => labels.push(MEDIA_KINDS[k].label));
     if (wrap) wrap.classList.toggle('hidden', labels.length === 0);
     if (labels.length === 0) return;
     const clearChip = document.createElement('button');
@@ -2263,8 +2301,9 @@ class App {
     if (sungBtn) sungBtn.classList.toggle('active', !!(mySingerName && sungVal === mySingerName));
     const allSungBtn = document.getElementById('fmodal-toggle-allsung');
     if (allSungBtn) allSungBtn.classList.toggle('active', sungVal === 'sung');
-    const goldenBtn = document.getElementById('fmodal-toggle-golden');
-    if (goldenBtn) goldenBtn.classList.toggle('active', !!document.getElementById('filter-golden')?.value);
+    const media = this._mediaFilter();
+    document.querySelectorAll('#fmodal-media-chips .fmodal-chip-btn')
+      .forEach(b => b.classList.toggle('active', media.includes(b.dataset.kind)));
 
     const isSingerToggle = sungVal === 'favourites' || sungVal === 'sung' || (mySingerName && sungVal === mySingerName);
     const bySingerEl = document.getElementById('filter-by-singer');
@@ -2353,15 +2392,361 @@ class App {
 
   _renderBrowseList(bhajans) {
     const el = document.getElementById('browse-list');
+    const mode = this._browseMode || 'all';
+    el.classList.toggle('watch-grid', mode === 'watch' && bhajans.length > 0);
     if (!bhajans.length) {
-      el.innerHTML = `<div class="empty-state"><div class="empty-icon">${ICONS.searchLg}</div><p>No bhajans match your search</p></div>`;
+      const empty = { all: 'No bhajans match your search', listen: 'No recordings match your search', watch: 'No videos match your search' };
+      el.innerHTML = `<div class="empty-state"><div class="empty-icon">${ICONS.searchLg}</div><p>${empty[mode]}</p></div>`;
       return;
     }
     const allIds = (this._browseFiltered || bhajans).map(b => b.id);
-    el.innerHTML = bhajans.map(b => this._bhajanItemHTML(b)).join('');
-    el.querySelectorAll('.bhajan-item').forEach(item => {
+    const itemHTML = { all: b => this._bhajanItemHTML(b), listen: b => this._listenItemHTML(b), watch: b => this._watchCardHTML(b) }[mode];
+    el.innerHTML = bhajans.map(itemHTML).join('');
+    el.querySelectorAll('[data-id]').forEach(item => {
+      if (item.classList.contains('listen-play')) return;
       const idx = allIds.indexOf(item.dataset.id);
-      item.addEventListener('click', () => this._openBhajanModal(item.dataset.id, { bhajans: allIds, index: idx }));
+      item.addEventListener('click', () => this._openBhajanModal(item.dataset.id, { bhajans: allIds, index: idx },
+        { playVideo: mode === 'watch' }));
+    });
+    el.querySelectorAll('.listen-play').forEach(btn => btn.addEventListener('click', e => {
+      e.stopPropagation();
+      const mini = this._mini;
+      if (mini?.queue[mini.index] === btn.dataset.id) mini.audio.paused ? mini.audio.play().catch(() => {}) : mini.audio.pause();
+      else this._playBrowseQueue(allIds.indexOf(btn.dataset.id));
+    }));
+    this._syncListenRows();
+  }
+
+  // ─── Browse modes: All / Listen / Watch ───────────────────────────────────
+  // One catalog, three lenses: Listen lists what can be played (row ▶ plays it in
+  // the mini-player, queued with the rest of the results), Watch shows video
+  // thumbnails. The mode lives in the hash (#browse/listen), and the Browse nav
+  // links follow it so the tab returns to the mode last used.
+
+  _setBrowseMode(mode) {
+    if (!BROWSE_MODES.includes(mode) || mode === this._browseMode) return;
+    this._browseMode = mode;
+    // Switching lenses isn't a navigation step, so Back still leaves Browse
+    history.replaceState(null, '', mode === 'all' ? '#browse' : `#browse/${mode}`);
+    this._applyBrowseFilters();
+  }
+
+  _syncBrowseModeUI() {
+    const mode = this._browseMode || 'all';
+    document.querySelectorAll('.browse-mode-btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
+    document.getElementById('browse-listen-bar')?.classList.toggle('hidden', mode !== 'listen');
+    document.querySelectorAll('a[data-view="browse"]').forEach(a => {
+      a.setAttribute('href', mode === 'all' ? '#browse' : `#browse/${mode}`);
+    });
+  }
+
+  _syncPlayAll() {
+    const btn = document.getElementById('browse-play-all');
+    if (btn) btn.disabled = !this._browseFiltered?.length;
+  }
+
+  // Selected media kinds, kept comma-separated in the modal's hidden #filter-media
+  _mediaFilter() {
+    const v = document.getElementById('filter-media')?.value || '';
+    return v.split(',').filter(k => MEDIA_KINDS[k]);
+  }
+
+  _toggleMediaFilter(kind) {
+    const el = document.getElementById('filter-media');
+    if (!el) return;
+    const media = this._mediaFilter();
+    el.value = (media.includes(kind) ? media.filter(k => k !== kind) : [...media, kind]).join(',');
+    this._syncFilterModalUI();
+    this._applyBrowseFilters();
+  }
+
+  // Listen mode's kind chips, each with how many of the current results have it
+  _renderListenChips(results, media) {
+    const el = document.getElementById('browse-listen-chips');
+    if (!el) return;
+    const counts = Object.fromEntries(AUDIO_KINDS.map(k => [k, results.filter(b => this._hasMedia(b, k)).length]));
+    el.innerHTML = AUDIO_KINDS.filter(k => counts[k] || media.includes(k)).map(k => `
+      <button type="button" class="listen-chip${k === 'golden' ? ' listen-chip-golden' : ''}" data-kind="${k}"
+              aria-pressed="${media.includes(k)}">${escHtml(MEDIA_KINDS[k].label)}<span class="listen-chip-count">${counts[k]}</span></button>`).join('');
+    el.querySelectorAll('.listen-chip').forEach(btn =>
+      btn.addEventListener('click', () => this._toggleMediaFilter(btn.dataset.kind)));
+  }
+
+  // A bhajan's recordings; older/hand-added entries only have audio_url
+  _bhajanTracks(b) {
+    return b.audio_tracks?.length ? b.audio_tracks
+      : b.audio_url ? [{ type: 'main', label: '', url: b.audio_url }] : [];
+  }
+
+  _hasMedia(b, kind) {
+    if (kind === 'video') return (b.videos || []).length > 0;
+    const types = MEDIA_KINDS[kind]?.types || [];
+    return this._bhajanTracks(b).some(t => types.includes(t.type));
+  }
+
+  // The track Listen plays for a bhajan: the first of `kinds` it has (in
+  // MEDIA_KINDS order), or of every audio kind when none are picked
+  _pickTrack(b, kinds = []) {
+    const tracks = this._bhajanTracks(b);
+    const order = AUDIO_KINDS.filter(k => !kinds.length || kinds.includes(k));
+    for (const kind of order) {
+      for (const type of MEDIA_KINDS[kind].types) {
+        const track = tracks.find(t => t.type === type);
+        if (track) return { kind, track };
+      }
+    }
+    return null;
+  }
+
+  // Small icons on All-mode rows: recordings, Swami's Voice, karaoke, video
+  _mediaIconsHTML(b) {
+    const icons = [
+      this._bhajanTracks(b).length && [ICONS.headphones, 'Recordings'],
+      this._hasMedia(b, 'golden') && [ICONS.star, "Swami's Voice", 'bhajan-media-golden'],
+      this._hasMedia(b, 'karaoke') && [ICONS.mic, 'Karaoke'],
+      this._hasMedia(b, 'video') && [ICONS.video, 'Video'],
+    ].filter(Boolean);
+    if (!icons.length) return '';
+    return `<span class="bhajan-media" role="img" aria-label="Has ${icons.map(i => i[1]).join(', ')}">
+      ${icons.map(([icon, title, cls]) => `<span class="bhajan-media-icon ${cls || ''}" title="${escHtml(title)}">${icon}</span>`).join('')}
+    </span>`;
+  }
+
+  _listenItemHTML(b) {
+    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    const kinds = AUDIO_KINDS.filter(k => this._hasMedia(b, k));
+    return `<div class="bhajan-item listen-item" data-id="${b.id}">
+      <button type="button" class="listen-play" data-id="${b.id}" aria-label="Play ${escHtml(b.title)}">
+        <span class="listen-icon-play">${ICONS.play}</span><span class="listen-icon-pause">${ICONS.pause}</span>
+      </button>
+      <div class="listen-body">
+        <div class="bhajan-item-header">
+          <div class="bhajan-item-title">${escHtml(b.title)}</div>
+          ${b.deity ? `<span class="deity-pill deity-${this._deitySlug(firstDeity)}" style="flex-shrink:0">${escHtml(b.deity)}</span>` : ''}
+        </div>
+        <div class="listen-kinds">${kinds.map(k => `<span class="listen-kind${k === 'golden' ? ' listen-kind-golden' : ''}">${escHtml(MEDIA_KINDS[k].label)}</span>`).join('')}</div>
+      </div>
+    </div>`;
+  }
+
+  _watchCardHTML(b) {
+    const videos = (b.videos || []).filter(v => /^[\w-]{11}$/.test(v.id));
+    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    return `<button type="button" class="watch-card" data-id="${b.id}" aria-label="Watch ${escHtml(b.title)}">
+      <span class="watch-thumb">
+        ${videos[0] ? `<img src="https://i.ytimg.com/vi/${videos[0].id}/mqdefault.jpg" alt="" loading="lazy">` : ''}
+        <span class="watch-play">${ICONS.play}</span>
+        ${videos.length > 1 ? `<span class="watch-count">${videos.length} videos</span>` : ''}
+      </span>
+      <span class="watch-title">${escHtml(b.title)}</span>
+      ${b.deity ? `<span class="deity-pill deity-${this._deitySlug(firstDeity)}">${escHtml(firstDeity)}</span>` : ''}
+    </button>`;
+  }
+
+  // ─── Mini-player ──────────────────────────────────────────────────────────
+  // Listen mode's player, docked above the bottom nav so playback carries on
+  // while browsing or moving around the app. It plays a queue (the results it
+  // was started from), using the Listen chips' kinds to pick each bhajan's
+  // track, and moves on when a track ends.
+
+  _initMiniPlayer() {
+    const el = document.getElementById('mini-player');
+    if (!el) return;
+    const audio = el.querySelector('audio');
+    this._mini = { el, audio, queue: [], index: 0, kinds: [], errors: 0 };
+    const playBtn = document.getElementById('mini-play');
+    const bar = el.querySelector('.mini-progress-bar');
+
+    playBtn.addEventListener('click', () => audio.paused ? audio.play().catch(() => {}) : audio.pause());
+    document.getElementById('mini-prev').addEventListener('click', () => this._miniStep(-1));
+    document.getElementById('mini-next').addEventListener('click', () => this._miniStep(1));
+    document.getElementById('mini-close').addEventListener('click', () => this._closeMiniPlayer());
+    document.getElementById('mini-info').addEventListener('click', () => {
+      const id = this._mini.queue[this._mini.index];
+      if (id) this._openBhajanModal(id);
+    });
+
+    const sync = () => {
+      el.classList.toggle('is-playing', !audio.paused);
+      playBtn.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+      this._syncListenRows();
+    };
+    audio.addEventListener('play', () => { sync(); this._miniMediaSession(); });
+    audio.addEventListener('pause', () => { sync(); el.classList.remove('is-loading'); });
+    audio.addEventListener('waiting', () => el.classList.add('is-loading'));
+    audio.addEventListener('playing', () => { el.classList.remove('is-loading'); this._mini.errors = 0; });
+    // Seek bar: the progress line, with a taller invisible strip over it to tap
+    // or drag (pointer events, as iOS doesn't jump a range input to a tap) and
+    // arrow keys for 5 s steps. While seeking, the time shows in place of the subtitle.
+    const seek = document.getElementById('mini-seek');
+    const time = el.querySelector('.mini-time');
+    const fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
+    const duration = () => (isFinite(audio.duration) && audio.duration > 0 ? audio.duration : 0);
+    let seeking = false;
+    const showTime = t => {
+      const d = duration();
+      bar.style.width = `${d ? Math.min(100, (t / d) * 100) : 0}%`;
+      time.textContent = d ? `${fmt(t)} / ${fmt(d)}` : '';
+      seek.setAttribute('aria-valuemax', String(Math.floor(d)));
+      seek.setAttribute('aria-valuenow', String(Math.floor(t)));
+      seek.setAttribute('aria-valuetext', d ? `${fmt(t)} of ${fmt(d)}` : 'Loading');
+      seek.setAttribute('aria-disabled', String(!d));
+    };
+    const timeAt = e => {
+      const r = seek.getBoundingClientRect();
+      return Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * duration();
+    };
+    const stopSeeking = () => { seeking = false; el.classList.remove('is-seeking'); };
+    seek.addEventListener('pointerdown', e => {
+      if (!duration()) return;
+      seeking = true;
+      el.classList.add('is-seeking');
+      seek.setPointerCapture(e.pointerId);
+      showTime(timeAt(e));
+    });
+    seek.addEventListener('pointermove', e => { if (seeking) showTime(timeAt(e)); });
+    seek.addEventListener('pointerup', e => {
+      if (!seeking) return;
+      stopSeeking();
+      audio.currentTime = timeAt(e);
+      showTime(audio.currentTime);
+    });
+    seek.addEventListener('pointercancel', () => { stopSeeking(); showTime(audio.currentTime); });
+    seek.addEventListener('keydown', e => {
+      const d = duration();
+      const steps = { ArrowLeft: -5, ArrowDown: -5, ArrowRight: 5, ArrowUp: 5, PageDown: -30, PageUp: 30 };
+      const t = e.key in steps ? audio.currentTime + steps[e.key] : e.key === 'Home' ? 0 : e.key === 'End' ? d : null;
+      if (!d || t === null) return;
+      e.preventDefault();
+      audio.currentTime = Math.min(d, Math.max(0, t));
+      showTime(audio.currentTime);
+    });
+    audio.addEventListener('timeupdate', () => { if (!seeking) showTime(audio.currentTime); });
+    audio.addEventListener('durationchange', () => { if (!seeking) showTime(audio.currentTime); });
+    audio.addEventListener('ended', () => this._miniStep(1));
+    audio.addEventListener('error', () => {
+      if (!audio.getAttribute('src')) return; // _closeMiniPlayer() clears src
+      el.classList.remove('is-loading');
+      // A few failures in a row is the connection, not the recordings: stop there
+      if (++this._mini.errors >= 3) {
+        this._toast("Recordings aren't loading — check your connection", 'error');
+        return;
+      }
+      this._toast("Couldn't load this recording — skipping");
+      this._miniStep(1);
+    });
+
+    // One thing plays at a time, app-wide: whichever player starts pauses the
+    // others, and the mini-player sends a playing bhajan video back to its thumbnail
+    document.addEventListener('play', e => {
+      document.querySelectorAll('audio').forEach(a => { if (a !== e.target) a.pause(); });
+      if (e.target === audio) {
+        document.querySelectorAll('#modal-bhajan .bd-video').forEach(v => { if (v.querySelector('iframe')) v._reset?.(); });
+      } else if ('mediaSession' in navigator) {
+        // The detail player has no queue, so the lock-screen skip buttons go
+        ['nexttrack', 'previoustrack'].forEach(a => { try { navigator.mediaSession.setActionHandler(a, null); } catch {} });
+      }
+    }, true);
+  }
+
+  _playBrowseQueue(index) {
+    const queue = (this._browseFiltered || []).map(b => b.id);
+    if (!this._mini || !queue.length) return;
+    const kinds = this._mediaFilter().filter(k => AUDIO_KINDS.includes(k));
+    Object.assign(this._mini, { queue, kinds, errors: 0 });
+    this._miniLoad(Math.max(0, index));
+  }
+
+  // Load the queue's track at `index`, passing over (in `dir`) any bhajan
+  // without one. Returns false when the queue runs out.
+  _miniLoad(index, dir = 1) {
+    const m = this._mini;
+    for (; index >= 0 && index < m.queue.length; index += dir) {
+      const b = this.bhajans.getById(m.queue[index]);
+      const pick = b && this._pickTrack(b, m.kinds);
+      if (!pick) continue;
+      Object.assign(m, { index, bhajan: b, pick });
+      m.audio.src = pick.track.url;
+      this._renderMiniPlayer();
+      m.audio.play().catch(() => {});
+      return true;
+    }
+    return false;
+  }
+
+  _miniStep(dir) {
+    const m = this._mini;
+    if (!m?.queue.length) return;
+    // Back restarts the track unless it has only just begun, as players do
+    if (dir < 0 && m.audio.currentTime > 3) { m.audio.currentTime = 0; return; }
+    if (!this._miniLoad(m.index + dir, dir)) {
+      // Back at the start of the queue restarts this track; past the end, it
+      // stays on the last one, stopped at its start
+      if (dir > 0) m.audio.pause();
+      m.audio.currentTime = 0;
+    }
+  }
+
+  _renderMiniPlayer() {
+    const { el, bhajan, pick, queue, index } = this._mini;
+    el.hidden = false;
+    document.body.classList.add('has-mini-player');
+    el.classList.toggle('mini-golden', pick.kind === 'golden');
+    el.querySelector('.mini-title').textContent = bhajan.title;
+    document.getElementById('mini-info').setAttribute('aria-label', `Open ${bhajan.title}`);
+    el.querySelector('.mini-sub').textContent = [
+      MEDIA_KINDS[pick.kind].label, pick.track.label,
+      queue.length > 1 ? `${index + 1} of ${queue.length}` : '',
+    ].filter(Boolean).join(' · ');
+    el.querySelector('.mini-progress-bar').style.width = '0%';
+    document.getElementById('mini-next').disabled = index >= queue.length - 1;
+    this._syncListenRows();
+  }
+
+  _closeMiniPlayer() {
+    const m = this._mini;
+    if (!m) return;
+    m.audio.pause();
+    m.audio.removeAttribute('src');
+    m.audio.load();
+    m.queue = [];
+    m.el.hidden = true;
+    m.el.classList.remove('is-playing', 'is-loading');
+    document.body.classList.remove('has-mini-player');
+    if ('mediaSession' in navigator) navigator.mediaSession.metadata = null;
+    this._syncListenRows();
+  }
+
+  _miniMediaSession() {
+    if (!('mediaSession' in navigator)) return;
+    const { bhajan, pick, audio } = this._mini;
+    if (window.MediaMetadata) {
+      navigator.mediaSession.metadata = new MediaMetadata({
+        title: bhajan.title,
+        artist: [MEDIA_KINDS[pick.kind].label, pick.track.label].filter(Boolean).join(' — '),
+        album: 'Melody Miracle',
+      });
+    }
+    const handlers = {
+      play: () => audio.play().catch(() => {}),
+      pause: () => audio.pause(),
+      nexttrack: () => this._miniStep(1),
+      previoustrack: () => this._miniStep(-1),
+    };
+    Object.entries(handlers).forEach(([a, fn]) => { try { navigator.mediaSession.setActionHandler(a, fn); } catch {} });
+  }
+
+  // Mark the Listen row that's loaded in the mini-player, and whether it's playing
+  _syncListenRows() {
+    const m = this._mini;
+    const id = m?.queue.length ? m.queue[m.index] : null;
+    const playing = !!(id && !m.audio.paused);
+    document.querySelectorAll('#browse-list .listen-item').forEach(row => {
+      const cur = row.dataset.id === id;
+      row.classList.toggle('is-current', cur);
+      row.classList.toggle('is-playing', cur && playing);
+      const title = row.querySelector('.bhajan-item-title')?.textContent || '';
+      row.querySelector('.listen-play')?.setAttribute('aria-label', `${cur && playing ? 'Pause' : 'Play'} ${title}`);
     });
   }
 
@@ -2390,6 +2775,7 @@ class App {
         ${b.tempo ? `<span class="bhajan-tag ${tempoClass}">${escHtml(b.tempo)}</span>` : ''}
         ${b.level ? `<span class="bhajan-tag ${levelClass}">${escHtml(b.level)}</span>` : ''}
         ${sungCount ? `<span class="bhajan-tag bhajan-tag-sung">${sungCount}× sung</span>` : ''}
+        ${this._mediaIconsHTML(b)}
       </div>
       ${b.raga || b.beat ? `<div class="bhajan-item-meta">${[b.raga ? b.raga.split('/')[0].replace(/^~\s*/, '').trim() : '', b.beat || ''].filter(Boolean).map(escHtml).join('<span aria-hidden="true"> · </span>')}</div>` : ''}
     </div>`;
@@ -2569,7 +2955,7 @@ class App {
 
   // ─── Bhajan Modal ─────────────────────────────────────────────────────────
 
-  _openBhajanModal(id, context = null) {
+  _openBhajanModal(id, context = null, { playVideo = false } = {}) {
     const b = this.bhajans.getById(id);
     if (!b) return;
 
@@ -2693,6 +3079,12 @@ class App {
     this._bindVideoPlayer(document.getElementById('mbhajan-body'));
     this._updateFavButton(id);
     this._openModal('modal-bhajan');
+    // From Watch: start the video straight away (still inside the tap, so autoplay is allowed)
+    if (playVideo) {
+      const poster = document.querySelector('#mbhajan-body .bd-video-poster');
+      poster?.click();
+      poster?.closest('.bd-video')?.scrollIntoView({ block: 'nearest' });
+    }
   }
 
   _closeBhajanModal() {
@@ -2748,8 +3140,8 @@ class App {
       frame.querySelector('button').addEventListener('click', play);
     };
     const play = () => {
-      // One thing at a time: the recordings player stops while the video plays
-      root.querySelectorAll('.bd-player audio').forEach(a => a.pause());
+      // One thing at a time: recordings (here and in the mini-player) stop while the video plays
+      document.querySelectorAll('audio').forEach(a => a.pause());
       frame.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${videos[idx].id}?autoplay=1&rel=0&playsinline=1"
         title="${escHtml(videos[idx].title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
         allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
@@ -2825,8 +3217,7 @@ class App {
   // Voice, Prasanthi, Sai Rhythms; the player starts on the first one present.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
-    const tracks = b.audio_tracks?.length ? b.audio_tracks
-      : b.audio_url ? [{ type: 'main', label: '', url: b.audio_url }] : [];
+    const tracks = this._bhajanTracks(b);
     if (!tracks.length) return '';
     const KIND = {
       main: 'Main recording', golden: 'Recording', instrumental: 'Instrumental',
@@ -5761,7 +6152,7 @@ class App {
       e.preventDefault();
       document.getElementById('auth-dropdown')?.classList.add('hidden');
       this._pendingBrowseFilter = 'favourites';
-      if (location.hash === '#browse') {
+      if (location.hash.startsWith('#browse')) {
         this._renderBrowse();
       } else {
         window.location.hash = '#browse';

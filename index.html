@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261201.1">
+  <link rel="stylesheet" href="css/style.css?v=20261201.2">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -198,6 +198,17 @@
             </div>
           </div>
 
+          <!-- Browse lens: every bhajan / ones with recordings / ones with videos -->
+          <div class="browse-modes" role="group" aria-label="Show">
+            <button type="button" class="browse-mode-btn" data-mode="all" aria-pressed="true">All</button>
+            <button type="button" class="browse-mode-btn" data-mode="listen" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>Listen
+            </button>
+            <button type="button" class="browse-mode-btn" data-mode="watch" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><polygon points="10 9 15 12 10 15 10 9" fill="currentColor"/></svg>Watch
+            </button>
+          </div>
+
           <div class="search-bar-wrap">
             <button class="filter-btn" id="btn-clear-filters" title="Open filters" aria-label="Open filters">
               <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
@@ -212,6 +223,14 @@
             <div class="filter-bar" id="browse-filter-chips">
               <!-- Active filter summary chips rendered here by JS -->
             </div>
+          </div>
+
+          <!-- Listen mode: Play all + recording-kind chips (rendered by JS) -->
+          <div class="browse-listen-bar hidden" id="browse-listen-bar">
+            <button type="button" class="btn btn-primary btn-sm browse-play-all" id="browse-play-all">
+              <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>Play all
+            </button>
+            <div class="browse-listen-chips" id="browse-listen-chips"></div>
           </div>
 
           <div id="browse-list" class="bhajan-list"></div>
@@ -289,6 +308,32 @@
       </div>
 
     </main>
+
+    <!-- Mini-player: Listen mode's queue, docked above the bottom nav -->
+    <div id="mini-player" class="mini-player" role="region" aria-label="Player" hidden>
+      <div class="mini-progress"><span class="mini-progress-bar"></span></div>
+      <div class="mini-seek" id="mini-seek" role="slider" tabindex="0" aria-label="Seek"
+           aria-valuemin="0" aria-valuemax="0" aria-valuenow="0" aria-disabled="true"></div>
+      <button type="button" class="mini-info" id="mini-info" aria-label="Open bhajan">
+        <span class="mini-title"></span>
+        <span class="mini-sub"></span>
+        <span class="mini-time" aria-hidden="true"></span>
+      </button>
+      <button type="button" class="mini-btn" id="mini-prev" aria-label="Previous">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><polygon points="19 4 9 12 19 20 19 4" fill="currentColor"/><rect x="5" y="4" width="3" height="16" rx="1" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="mini-btn mini-play" id="mini-play" aria-label="Play">
+        <svg class="mini-icon-play" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><polygon points="7 4 20 12 7 20 7 4" fill="currentColor"/></svg>
+        <svg class="mini-icon-pause" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="4" height="16" rx="1" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="mini-btn" id="mini-next" aria-label="Next">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><polygon points="5 4 15 12 5 20 5 4" fill="currentColor"/><rect x="16" y="4" width="3" height="16" rx="1" fill="currentColor"/></svg>
+      </button>
+      <button type="button" class="mini-btn" id="mini-close" aria-label="Close player">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <audio preload="none"></audio>
+    </div>
 
     <!-- Bottom nav (mobile) -->
     <nav id="bottom-nav">
@@ -928,10 +973,10 @@
         <select id="filter-sung" hidden></select>
         <select id="filter-tempo" hidden><option value=""></option></select>
         <select id="filter-level" hidden><option value=""></option></select>
-        <input type="hidden" id="filter-golden" value="">
+        <input type="hidden" id="filter-media" value="">
         <select id="filter-type" hidden><option value=""></option></select>
 
-        <!-- Show: My Favourites / Sung by Me / All Sung / Swami's Voice toggles -->
+        <!-- Show: My Favourites / Sung by Me / All Sung toggles -->
         <div class="fmodal-section" id="fmodal-section-show">
           <div class="fmodal-label">Show</div>
           <div class="fmodal-toggle-row" id="fmodal-toggle-row"></div>
@@ -959,6 +1004,12 @@
           <select class="fmodal-select" id="filter-language">
             <option value="">Any Language</option>
           </select>
+        </div>
+
+        <!-- Media chip buttons: Swami's Voice / Prasanthi / … / Video (added by JS; any of) -->
+        <div class="fmodal-section">
+          <div class="fmodal-label">Media</div>
+          <div class="fmodal-chip-group" id="fmodal-media-chips"></div>
         </div>
 
         <!-- Type chip buttons: bhajans / stotrams / prayers & mantras … (added by JS) -->
@@ -1125,7 +1176,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261201.1"></script>
+  <script type="module" src="js/app.js?v=20261201.2"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;
