@@ -2821,8 +2821,8 @@ class App {
   // Media Centre's Prasanthi Mandir recordings and Bhajan Tutor lessons
   // (scripts/fetch-mediacentre.py). Regular recordings sit behind a track picker
   // (main selected first); Swami's own voice and the Mandir recordings get a
-  // quick-pick switch beside them rather than dropdown entries. The player starts
-  // on Swami's Voice when the bhajan has it.
+  // quick-pick switch beside them rather than dropdown entries, ordered Swami's
+  // Voice, Prasanthi, Recordings; the player starts on the first one present.
   // Older/hand-added entries only have audio_url.
   _audioTracksHTML(b) {
     const tracks = b.audio_tracks?.length ? b.audio_tracks
@@ -2849,10 +2849,11 @@ class App {
       .map((t, i) => ({ t, i })).sort((x, y) => rank(x.t) - rank(y.t) || x.i - y.i).map(x => x.t));
     const mandir = named(tracks.filter(t => t.type === 'mandir'));
     const golden = named(tracks.filter(t => t.type === 'golden'));
-    const sets = { regular, mandir, golden };
+    // Sources in switch order: Swami's Voice, then Prasanthi Mandir, then the rest;
+    // the player starts on the first one the bhajan has
+    const sets = { golden, mandir, regular };
     const present = Object.keys(sets).filter(k => sets[k].length);
-    // Swami's own voice comes first when there is one
-    const start = ['golden', 'regular', 'mandir'].find(k => sets[k].length);
+    const start = present[0];
 
     const icon = (d, size = 20) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
     const SOURCES = {
