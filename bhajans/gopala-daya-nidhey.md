@@ -44,6 +44,12 @@ Sing the glory of Lord Gopala (Krishna), the treasure house of compassion who is
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gopala-daya-nidhey.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_379_GOPAL_DAYA_NIDHE.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753070758078.mp3) · [Source](https://www.sssmediacentre.org/listen/09-gopala-daya-nidhe-bala-gopala-daya-nidhe)
+- **Prasanthi Mandir** (18 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747540675795.mp3) · [Source](https://www.sssmediacentre.org/listen/06-gopala-daya-nidhe-bala-gopala-daya-nidhe)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_231_GOPAL_DAYA_NIDHE.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-daya-nidhe)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

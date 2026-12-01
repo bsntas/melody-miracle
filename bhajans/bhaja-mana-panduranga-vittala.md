@@ -46,6 +46,27 @@ Oh Mind! Worship Lord Panduranga Vittala, Lord Purandara Vittala. Victory to Vit
 
 - [▶ 103 - Bhaja Mana Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=VSxo9AGMsJ8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759839533982.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhaja-mana-panduranga-vitthala-jaya-vitthala)
+- **Prasanthi Mandir** (6 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751774661869.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhaja-mana-panduranga-vitthala-jaya-vitthala)
+- **Prasanthi Mandir** (30 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748609771526.mp3) · [Source](https://www.sssmediacentre.org/listen/10-bhaja-mana-panduranga-vitthala-jaya-vitthala)
+- **Prasanthi Mandir** (9 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744203327277.mp3) · [Source](https://www.sssmediacentre.org/listen/11-bhaja-mana-panduranga-vitthala-jaya-vitthala)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737462180212.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhaja-mana-panduranga-vitthala-jaya-vitthala-678e365af96871c716fb99b7)
+- **Prasanthi Mandir** (10 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_10_AKHANDA_BHAJAN_10_KRISHNA_ATP_PANDURANGA_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-5f6d81e29e4c999cabb08a10)
+- **Prasanthi Mandir** (7 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_07_15_KRISHNA_BHAJA_MANA_PANDURANGA_VITHALA_JAYA_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-5f6d81e29e4c999cabb08a0f)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17M_05_KRISHNA_OM_PRASAD_BHAJAMANA_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-5f6d81e29e4c999cabb08a0e)
+- **Prasanthi Mandir** (10 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_10_09_KRISHNA_PREETI_BHAJAMANA_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-5f6d81e29e4c999cabb08a0d)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520647278.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694679956195.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517116262.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/103_Bhajamana%20Panduranga%20Vitthala%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714703956315.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780120539.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414739466.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_305_BHAJAMANA%20PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-5f6d81e29e4c999cabb08a0b)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886760025.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-panduranga-vittala-jaya-vittala-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,15 @@ Chant the various names of Lord Krishna - Hari and Govinda. Glory to the beaut
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shyama-sundara-hari-govinda-bolo.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754914501450.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shyama-sundara-hari-govinda-bolo)
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745813085073.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shyama-sundara-hari-govinda-bolo)
+- **Prasanthi Mandir** (5 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743824924684.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shyama-sundara-hari-govinda-bolo)
+- **Prasanthi Mandir** (5 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_05M_05_KRISHNA_SHYAMA_SUNDARA_HARI_GOVINDA_BOL.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-hari-govinda-bolo)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649506692.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-hari-govinda-bolo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879281549.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-sundara-hari-govinda-bolo-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

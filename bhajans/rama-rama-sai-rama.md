@@ -59,6 +59,31 @@ Chant the name of Lord Rama and Lord Sai of Puttaparthi. O Lord Rama, nectarine
 
 - [▶ 26 - Rama Rama Sai Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_JTTjvdfU9A)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755088097371.mp3) · [Source](https://www.sssmediacentre.org/listen/10-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (9 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752064024713.mp3) · [Source](https://www.sssmediacentre.org/listen/07-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750249695818.mp3) · [Source](https://www.sssmediacentre.org/listen/11-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (6 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749216196878.mp3) · [Source](https://www.sssmediacentre.org/listen/08-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (9 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744203912601.mp3) · [Source](https://www.sssmediacentre.org/listen/14-rama-rama-sai-rama-parthipureesha-sai-ram-67f64ba5c944ee420ea9d479)
+- **Prasanthi Mandir** (7 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743999931253.mp3) · [Source](https://www.sssmediacentre.org/listen/15-rama-rama-sai-rama-parthipureesha-sai-ram-67f339f6c944ee04fda9d42a)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738499537853.mp3) · [Source](https://www.sssmediacentre.org/listen/11-rama-rama-sai-rama-parthipureesha-sai-ram-679c79e9f968718d56fb9b62)
+- **Prasanthi Mandir** (17 Jan 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737085886118.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (25 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735133328068.mp3) · [Source](https://www.sssmediacentre.org/listen/20-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734006665621.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (1 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733027914799.mp3) · [Source](https://www.sssmediacentre.org/listen/13-rama-rama-sai-rama-parthipureesha-sai-ram)
+- **Prasanthi Mandir** (25 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_25_07_RAMA_SITOKE_RAMA_RAMA_SAI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-5f6d81e29e4c999cabb094eb)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696648059993.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sita-rama-radhe-shyam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749380146.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/26_Rama%20Rama%20Sai%20Rama.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-5f6d81e29e4c999cabb098e0)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698924336.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233749177.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694574809542.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sita-rama-radhe-shyam-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408414318.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872567976.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sita-rama-radhe-shyam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872595640.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SUJITH_RAMA_RAMA%20RAMA%20SAI%20RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-sai-rama-5f6d81e29e4c999cabb094ec)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

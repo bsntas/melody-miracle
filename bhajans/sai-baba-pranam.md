@@ -56,6 +56,22 @@ Kindly accept my offering of salutations, O indweller of my heart, Lord Sai Bab
 
 - [▶ 159 - Sai Baba Pranam | Radio Sai Bhajans](https://www.youtube.com/watch?v=hrs1bCT-gSQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755779585672.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sai-baba-pranam-shirdi-baba-pranam)
+- **Prasanthi Mandir** (17 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755403191780.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-baba-pranam-shirdi-baba-pranam)
+- **Prasanthi Mandir** (14 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749873327884.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-baba-pranam-shirdi-baba-pranam-684cd3dcc944ee79a3a9dc52)
+- **Prasanthi Mandir** (11 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746967075814.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-baba-pranam-shirdi-baba-pranam)
+- **Prasanthi Mandir** (17 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742215433330.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-baba-pranam-shirdi-baba-pranam-67d80fc9c944eeecbca9d161)
+- **Prasanthi Mandir** (30 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738240940109.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-baba-pranam-shirdi-baba-pranam-679ae077f968714364fb9b00)
+- **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736424599998.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-baba-pranam-shirdi-baba-pranam-677c94baf96871f092fb97e8)
+- **Prasanthi Mandir** (27 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735303308077.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sai-baba-pranam-shirdi-baba-pranam)
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733543863062.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-baba-pranam-shirdi-baba-pranam-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (28 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_28_11_SAI_BABA_PRANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-pranam-5f6d81e29e4c999cabb09532)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/159_Sai%20Baba%20Pranam.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-pranam)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234040113.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-pranam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872832138.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-pranam-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,23 @@ Glory to Lord Sathya Sai who is the Creator, Sustainer and Destroyer and the Sup
 
 - [▶ 2697 - Hey Brahma Hey Vishnu | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fZM26F4HhJc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759579955095.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hey-brahma-hey-vishnu)
+- **Prasanthi Mandir** (19 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752928178559.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-brahma-hey-vishnu)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747400680717.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hey-brahma-hey-vishnu)
+- **Prasanthi Mandir** (8 Apr 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744084179827.mp3) · [Source](https://www.sssmediacentre.org/listen/04-hey-brahma-hey-vishnu)
+- **Prasanthi Mandir** (10 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736511089578.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hey-brahma-hey-vishnu-677deb02f968712756fb980d)
+- **Prasanthi Mandir** (7 Feb 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_02_07_07_SAI_SHIVA_HE_BRAHMA_HE_VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/he-brahma-he-vishnu-5f6d81e29e4c999cabb08dc4)
+- **Prasanthi Mandir** (2 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_02_04_SHIVA_SAI_ATP_HE_BRAHMA_HE_VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/he-brahma-he-vishnu-5f6d81e29e4c999cabb08dc3)
+- **Prasanthi Mandir** (11 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_11_05_SAI_TARASHANKAR_HE_BRAHMA_HE_VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/he-brahma-he-vishnu-5f6d81e29e4c999cabb08dc2)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412783470.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-brahma-hey-vishnu-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696592489861.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-brahma-hey-vishnu-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745988037.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-brahma-hey-vishnu-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175277352.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-brahma-hey-vishnu-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415726481.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-brahma-hey-vishnu-sung-by-srinivasulu)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V063_06_FLUTE_SITAR_HE%20BRAHMA%20HE%20VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/he-brahma-he-vishnu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

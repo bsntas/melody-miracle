@@ -37,6 +37,10 @@ Sai Natha Sai Natha, Jaya Jaya Hey Sai Natha
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/my-eyes-are-forever-seeing-your-form.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_09_MY_EYES_ARE_FOREVER.mp3) · [Source](https://www.sssmediacentre.org/listen/my-eyes-are-forever)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,26 @@ Oh Mother of the Universe, Sai. Your form is the Pranava, Mother Sai. You are th
 
 - [▶ 122 - Om Jagat Janani Sai Mata | Radio Sai Bhajans](https://www.youtube.com/watch?v=VYTXiSGSQTc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750390849763.mp3) · [Source](https://www.sssmediacentre.org/listen/02-om-jagat-janani-sai-mata-6854ca9dc944eedce8a9dcf0)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746707367639.mp3) · [Source](https://www.sssmediacentre.org/listen/03-om-jagat-janani-sai-mata)
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742387783365.mp3) · [Source](https://www.sssmediacentre.org/listen/04-om-jagat-janani-sai-mata)
+- **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736423934519.mp3) · [Source](https://www.sssmediacentre.org/listen/03-om-jagat-janani-sai-mata-677c91e6f968715e72fb97e6)
+- **Prasanthi Mandir** (13 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734061181932.mp3) · [Source](https://www.sssmediacentre.org/listen/02-om-jagat-janani-sai-mata-675874281aa241b5cfc55d98)
+- **Prasanthi Mandir** (17 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_17_02_DEVI_OM_JAGAJJANANI_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092cc)
+- **Prasanthi Mandir** (26 Sep 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_09_26_02_DEVI_OM_PRASAD_OM_JAGAJJANANI_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092cb)
+- **Prasanthi Mandir** (27 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_27_02_DEVI_RAVI_OM_JAGAJJANANI_SAI_MATA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092ca)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747964688.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/122_Om%20Jagatjanani%20Sai%20Mata%20.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321377577.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229977048.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-sung-by-s-ravi-kumar-64fbe5d92c913088af68e617)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230012013.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20005_02_DEVI_OM%20JAGAJJANANI%20SAI%20MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092c8)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_DEVI_OM%20JAGAJJANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092cd)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_12_DEVI_OM_JAGJANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092c9)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_115_Om%20Jagat%20Janani%20Sai%20Mata.mp3) · [Source](https://www.sssmediacentre.org/listen/om-jagat-janani-sai-mata-5f6d81e29e4c999cabb092ce)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

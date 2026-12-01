@@ -26,6 +26,12 @@ Uma Maheshwara Tava Sharanam
 
 Bow to Lord Shiva and take refuge in Him. He is the primeval power and Lord of Uma (Parvathi).
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jun 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1718714717442.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shiva-om-shiva-sung-by-s-ravi-kumar-and-team)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708192532650.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shiva-om-shiva)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_029_OMSHIVA_OMSHIVA_SATCHIDANANDASHIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/om-shiva-om-shiva-5f6d81e29e4c999cabb092e6)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

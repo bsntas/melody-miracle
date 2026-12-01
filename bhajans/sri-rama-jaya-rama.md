@@ -44,6 +44,10 @@ Victory to Sri Rama who responds to a devotee's yearning. You are Sai Rama of Pr
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_413_SHRI_RAMA_JAI_RAMA.mp3)
 
+## Media Centre
+
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_174_SHRI_RAMA_JAI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-jaya-rama-hey-bhava-priya)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

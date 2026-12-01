@@ -46,6 +46,20 @@ Oh Krishna! You are the cowherd boy, the one who grants liberation. You are the 
 
 - [▶ 287 - Nanda Mukunda Hari Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=_P4naMUpHKw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753446550852.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nanda-mukunda-hari-gopala)
+- **Prasanthi Mandir** (27 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743048052704.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nanda-mukunda-hari-gopala)
+- **Prasanthi Mandir** (6 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736166405026.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nanda-mukunda-hari-gopala-67662bd31aa2412067c56140)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_10_KRISHNA_NANDA_MUKUNDA_HARI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-5f6d81e29e4c999cabb09244)
+- **Prasanthi Mandir** (18 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_18_26_KRISHNA_NANDA_MUKUNDA_HARI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-5f6d81e29e4c999cabb09243)
+- **Prasanthi Mandir** (27 Aug 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_08_27_11_KRISHNA_OM_PRASAD_NANDA_MUKUNDA_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-5f6d81e29e4c999cabb09242)
+- **Prasanthi Mandir** (4 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_04_05_KRISHNA_LU_NANDA_MUKUNDA_HARI_GOPALA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-5f6d81e29e4c999cabb09241)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646171983.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/287_Nanda%20Mukunda%20Hari%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321093002.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956612091.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-mukunda-hari-gopala-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

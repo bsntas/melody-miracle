@@ -40,13 +40,21 @@ Raasa Vilola Radhey Gopal
 
 Victory be to the beloved son of Nanda, the dark-hued Lord Krishna, the one who stole butter (analogy for a devotee's heart) and the one who lifted the Govardhana hill. He is the Lord of Meera and Radha and the one who performed the Raasa Leela dance with the Gopikas.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_408_NAND_KISHORA_JAI_GOPAL.mp3)
-
 ## Video
 
 - [▶ 85 - Nanda Kishora Jaya Gopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=ro5_YmtoUp8)
+
+## Media Centre
+
+- **Prasanthi Mandir** (10 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760069100931.mp3) · [Source](https://www.sssmediacentre.org/listen/09-nanda-kishora-jaya-gopal)
+- **Prasanthi Mandir** (12 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749700780001.mp3) · [Source](https://www.sssmediacentre.org/listen/06-nanda-kishora-jaya-gopal)
+- **Prasanthi Mandir** (17 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747454579628.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nanda-kishora-jaya-gopal)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_12_KRISHNA_NANDA_KISHORA_JAYA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal-5f6d81e29e4c999cabb09238)
+- **Prasanthi Mandir** (5 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_05M_10_KRISHNA_SAI_KRISHNA_NANDAKISHORA_JAYA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal-5f6d81e29e4c999cabb09237)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/85_Nandakishora%20Jaya%20Gopal%20.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal-5f6d81e29e4c999cabb0991b)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_408_NAND_KISHORA_JAI_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal-5f6d81e29e4c999cabb09239)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707847758456.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_188_NAND_KISHORA_JAI_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-kishora-jaya-gopal-5f6d81e29e4c999cabb0923a)
 
 ---
 

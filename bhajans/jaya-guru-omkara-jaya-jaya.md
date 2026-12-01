@@ -55,6 +55,27 @@ Venerable salutations to our Preceptor Lord Sai, who is the form of the primordi
 
 - [▶ 323 - Jaya Guru Omkara Jaya Jaya | Radio Sai Bhajans](https://www.youtube.com/watch?v=OS8onGcX3Cs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758198576266.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (3 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756902271211.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (10 Aug 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754798537071.mp3) · [Source](https://www.sssmediacentre.org/listen/16-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (12 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749731797000.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-684a3dc8c944ee13e6a9dc24)
+- **Prasanthi Mandir** (6 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746536868941.mp3) · [Source](https://www.sssmediacentre.org/listen/13-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-6819ee8bc944ee1e9aa9d803)
+- **Prasanthi Mandir** (27 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743080038394.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-67e0c4b1c944eef90ba9d28d)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739277684447.mp3) · [Source](https://www.sssmediacentre.org/listen/14-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (25 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737807478626.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (12 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736688557540.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-6783328cf968717382fb9862)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736080135808.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-67661a8e1aa2419398c56124)
+- **Prasanthi Mandir** (15 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734265515374.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-675af90c1aa241299bc55e56)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734006404492.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om-67586da71aa2410a1fc55d81)
+- **Prasanthi Mandir** (8 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733630813046.mp3) · [Source](https://www.sssmediacentre.org/listen/17-jaya-guru-omkara-jaya-jaya-sadguru-omkara-om)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046250568.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-jaya-jaya-sadguru-omkara-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399558486.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-jaya-jaya-sadguru-omkara-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225675156.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-jaya-jaya-sadguru-omkara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786082750.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-jaya-jaya-sadguru-omkara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111695136.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-jaya-jaya-sadguru-omkara-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

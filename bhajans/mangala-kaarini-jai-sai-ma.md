@@ -52,6 +52,20 @@ Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroye
 
 - [▶ 595 - Mangala Karini Jai Sai Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pd4x6B8BLBY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760674864572.mp3) · [Source](https://www.sssmediacentre.org/listen/12-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (1 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759325369089.mp3) · [Source](https://www.sssmediacentre.org/listen/25-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (22 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758513916241.mp3) · [Source](https://www.sssmediacentre.org/listen/08-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (29 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753761603204.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (28 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748405685863.mp3) · [Source](https://www.sssmediacentre.org/listen/13-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (21 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745207419405.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (6 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741233142138.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mangala-karini-jai-sai-ma-67a81c7ff968718032fb9d0c)
+- **Prasanthi Mandir** (12 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739332942966.mp3) · [Source](https://www.sssmediacentre.org/listen/08-mangala-karini-jai-sai-ma-67a74980f96871d88cfb9ca7)
+- **Prasanthi Mandir** (16 Dec 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734352071291.mp3) · [Source](https://www.sssmediacentre.org/listen/10-mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (8 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_08M_08_DEVI_MANGALA_KARINI_JAI_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/mangala-karini-jai-sai-ma)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696918383.mp3) · [Source](https://www.sssmediacentre.org/listen/mangala-karini-jai-sai-ma-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

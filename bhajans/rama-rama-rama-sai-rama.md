@@ -52,6 +52,11 @@ I bow to Lord Rama, Krishna, Jesus Christ, Allah, Buddha, Zohrashtra, Mahavir�
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sai-rama.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sai-rama_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757390106821.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-rama-sai-rama-namo)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198241248.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-rama-rama-sai-rama-namo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

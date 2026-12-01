@@ -57,6 +57,36 @@ Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, 
 
 - [▶ 45 - Guru Baba Guru Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RruKFttNg0U)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760965015213.mp3) · [Source](https://www.sssmediacentre.org/listen/23-guru-baba-guru-baba)
+- **Prasanthi Mandir** (17 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758113574828.mp3) · [Source](https://www.sssmediacentre.org/listen/13-guru-baba-guru-baba)
+- **Prasanthi Mandir** (27 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753619302286.mp3) · [Source](https://www.sssmediacentre.org/listen/08-guru-baba-guru-baba)
+- **Prasanthi Mandir** (21 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753102895316.mp3) · [Source](https://www.sssmediacentre.org/listen/24-guru-baba-guru-baba)
+- **Prasanthi Mandir** (13 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752378417730.mp3) · [Source](https://www.sssmediacentre.org/listen/04-guru-baba-guru-baba)
+- **Prasanthi Mandir** (10 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752124951532.mp3) · [Source](https://www.sssmediacentre.org/listen/19-guru-baba-guru-baba-686f4e1791f404644d71eaf5)
+- **Prasanthi Mandir** (5 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749099966531.mp3) · [Source](https://www.sssmediacentre.org/listen/10-guru-baba-guru-baba-6840f852c944ee0abaa9db51)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745585718341.mp3) · [Source](https://www.sssmediacentre.org/listen/09-guru-baba-guru-baba)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743598796603.mp3) · [Source](https://www.sssmediacentre.org/listen/11-guru-baba-guru-baba)
+- **Prasanthi Mandir** (8 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741406355027.mp3) · [Source](https://www.sssmediacentre.org/listen/08-guru-baba-guru-baba-67c44c309e3684f643efe237)
+- **Prasanthi Mandir** (29 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738123172528.mp3) · [Source](https://www.sssmediacentre.org/listen/07-guru-baba-guru-baba)
+- **Prasanthi Mandir** (14 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736830910379.mp3) · [Source](https://www.sssmediacentre.org/listen/13-guru-baba-guru-baba-6785d06af96871b5e1fb989c)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735820052174.mp3) · [Source](https://www.sssmediacentre.org/listen/07-guru-baba-guru-baba-676424a11aa241fc34c560c3)
+- **Prasanthi Mandir** (26 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735216977246.mp3) · [Source](https://www.sssmediacentre.org/listen/14-guru-baba-guru-baba)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732711817474.mp3) · [Source](https://www.sssmediacentre.org/listen/10-guru-baba-guru-baba-6743dd401aa241043bc55c72)
+- **Prasanthi Mandir** (9 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_09_25_SAI_GURU_BABA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08cea)
+- **Prasanthi Mandir** (7 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_07_21_SAI_GURU_BABA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08ce9)
+- **Prasanthi Mandir** (17 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_17_07_SAI_KESHAV_PRASAD_GURU_BABA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08ce8)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741793309.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/45_Guru%20Baba%20(2).mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129324182.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174108027.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694485875810.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20003_05_GURU_GURU%20BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08ce7)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_247_GURU_BABA_GURU_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08ceb)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_76_GURU_BABA_GURU_BABA_CHARANA_NAMOSTUTE_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_047_GURU_BABA_GURU_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/guru-baba-guru-baba-5f6d81e29e4c999cabb08cec)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -57,6 +57,21 @@ With the heart and mind full of love and devotion, recite the name of Lord Rama.
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prema-muditha-man-se-kaho.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prema-muditha-man-se-kaho_1.mp3)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20001_01_BHAGAWAN_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bb)
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_18_BHAGAWAN_PREMA%20MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c0)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093be)
+- **Prasanthi Mandir** (8 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_08_14_RAMA_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c1)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/49_Prema%20Mudita%20Manase%20kaho_Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb098f7)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_PREMA_MUDITA_02.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c2)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20049_03_RAMA_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho)
+- **Album** (Chaitanya Jyothi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_CHAITANYA_JYOTI_0909_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bd)
+- **Album** (Pranavstuti): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_PRANAVSTUTI_10_RAMA_G_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bf)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_225_PREMA_MUDITA_MANA_SE_KAHO.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c3)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_100_PREMA_MUDITHA_MANASE_KAHO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_069_PREMA_MUDITA_MANA_SE_KAHO.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

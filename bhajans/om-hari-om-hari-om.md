@@ -43,6 +43,15 @@ Chant incessantly the divine names of Lord Hari, Narayana and Sai. Lord Sathy
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/om-hari-om-hari-om.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760618304264.mp3) · [Source](https://www.sssmediacentre.org/listen/12-om-hari-om-hari-om-bhajore-sada-om-hari-om-hari-om)
+- **Prasanthi Mandir** (15 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752551970701.mp3) · [Source](https://www.sssmediacentre.org/listen/07-om-hari-om-hari-om-bhajore-sada-om-hari-om-hari-om-6875bdc391f404acf071eb95)
+- **Prasanthi Mandir** (23 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742734855144.mp3) · [Source](https://www.sssmediacentre.org/listen/10-om-hari-om-hari-om-bhajore-sada-om-hari-om-hari-om)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733315707330.mp3) · [Source](https://www.sssmediacentre.org/listen/08-om-hari-om-hari-om-bhajore-sada-om-hari-om-hari-om)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_22_KRISHNA_SAI_ATP_OM_HARI_OM_2.mp3) · [Source](https://www.sssmediacentre.org/listen/om-hari-om-hari-om)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229948505.mp3) · [Source](https://www.sssmediacentre.org/listen/om-hari-om-hari-om-bhajore-sada-om-hari-om-om-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

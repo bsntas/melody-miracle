@@ -44,6 +44,13 @@ Chant the name of Lord Rama, also known as Raghava, who is the champion of the R
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/raghava-rama-raghuveera.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760759574098.mp3) · [Source](https://www.sssmediacentre.org/listen/04-raghava-rama-raghuveera)
+- **Prasanthi Mandir** (30 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746016920928.mp3) · [Source](https://www.sssmediacentre.org/listen/06-raghava-rama-raghuveera-68118252c944ee81d1a9d740)
+- **Prasanthi Mandir** (10 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741578817897.mp3) · [Source](https://www.sssmediacentre.org/listen/05-raghava-rama-raghuveera)
+- **Prasanthi Mandir** (29 Apr 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_04_29_04_RAMA_RAGHAVA_RAMA_RAGHUVEERA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghava-rama-raghuveera)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,12 @@ Victory to Lord Panduranga, the Lord of Pandari, the one who blessed Pundalika. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-pandari-natha-panduranga.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753416199620.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-pandhari-natha-panduranga-pundalika-varada)
+- **Prasanthi Mandir** (26 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742993179966.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-pandhari-natha-panduranga-pundalika-varada)
+- **Prasanthi Mandir** (20 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734667017747.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-pandhari-natha-panduranga-pundalika-varada-675fff7f1aa241505bc55f18)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

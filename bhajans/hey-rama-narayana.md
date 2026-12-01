@@ -44,6 +44,16 @@ Glory to Lord Rama and Krishna who are the incarnations of Lord Narayana. Lord 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-rama-narayana.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-rama-narayana_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736654223470.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-rama-narayana)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_13_KRISHNA_HE_RAMA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_25_KRISHNA_HE_RAMA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana-5f6d81e29e4c999cabb08e28)
+- **Prasanthi Mandir** (10 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_10M_08_ASHWATH_HE_RAMA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana-5f6d81e29e4c999cabb08e27)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694744053637.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746208238.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175997514.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-rama-narayana-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

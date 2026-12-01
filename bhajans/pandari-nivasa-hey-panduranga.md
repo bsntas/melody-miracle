@@ -46,6 +46,24 @@ Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Part
 
 - [▶ 356 - Pandhari Nivasa Hey Panduranga | Radio Sai Bhajans](https://www.youtube.com/watch?v=KUHWSSkjMsU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756383215506.mp3) · [Source](https://www.sssmediacentre.org/listen/06-pandhari-nivasa-hey-panduranga)
+- **Prasanthi Mandir** (21 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753101949367.mp3) · [Source](https://www.sssmediacentre.org/listen/18-pandhari-nivasa-hey-panduranga)
+- **Prasanthi Mandir** (5 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751721418275.mp3) · [Source](https://www.sssmediacentre.org/listen/15-pandhari-nivasa-hey-panduranga)
+- **Prasanthi Mandir** (2 May 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746190164483.mp3) · [Source](https://www.sssmediacentre.org/listen/08-pandhari-nivasa-hey-panduranga)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739448750501.mp3) · [Source](https://www.sssmediacentre.org/listen/06-pandhari-nivasa-hey-panduranga-67a74d57f968710e0efb9cc9)
+- **Prasanthi Mandir** (26 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732624205588.mp3) · [Source](https://www.sssmediacentre.org/listen/08-pandhari-nivasa-hey-panduranga-6743da421aa24176a1c55c56)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_20_KRISHNA_ATP_PANDARI_NIVASA_HE_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga-5f6d81e29e4c999cabb09313)
+- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_18_08_KRISHNA_PREETI_RANJAN_PANDARI_NIVASA_HE_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga-5f6d81e29e4c999cabb09312)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/356%20-%20Pandhari%20Nivasa%20Hey%20Panduranga.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401096037.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-hey-panduranga-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230640490.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-hey-panduranga-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957440480.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-hey-panduranga-sung-by-sumukh-nandan)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_46_PANDHARINIVASA_HE_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga-5f6d81e29e4c999cabb09311)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_319_PANDHARI_NIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga-5f6d81e29e4c999cabb09315)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_130_PANDHARI_NIVASA.mp3) · [Source](https://www.sssmediacentre.org/listen/pandari-nivasa-he-panduranga-5f6d81e29e4c999cabb09316)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,13 @@ O Lord Subrahmanya (son of Shiva), the chief of the battalion of Gods (Devas), 
 
 - [▶ 1878 - Deva Senapate Skanda Subrahmanya Pahimam | Soothing Muruga Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWBtiHTW5ew)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759808687752.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deva-senapate-skanda-subrahmanya-pahimam)
+- **Prasanthi Mandir** (11 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744375033213.mp3) · [Source](https://www.sssmediacentre.org/listen/04-deva-senapate-skanda-subrahmanya-pahimam-67f89bdfc944ee6b2aa9d4a7)
+- **Prasanthi Mandir** (11 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739245343267.mp3) · [Source](https://www.sssmediacentre.org/listen/02-deva-senapate-skanda-subrahmanya-pahimam)
+- **Prasanthi Mandir** (13 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734091403553.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deva-senapate-skanda-subrahmanya-pahimam-675877041aa241780dc55da6)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

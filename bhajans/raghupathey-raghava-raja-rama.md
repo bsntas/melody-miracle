@@ -54,6 +54,18 @@ Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and
 
 - [▶ 806 - Raghupathe Raghava Raja Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mOAUFmV26N4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760271053125.mp3) · [Source](https://www.sssmediacentre.org/listen/06-raghupate-raghava-raja-rama)
+- **Prasanthi Mandir** (18 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752810422526.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghupate-raghava-raja-rama-6879b01d91f404ed5b71ebe2)
+- **Prasanthi Mandir** (6 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743946276852.mp3) · [Source](https://www.sssmediacentre.org/listen/12-raghupate-raghava-raja-rama)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734782761621.mp3) · [Source](https://www.sssmediacentre.org/listen/04-raghupate-raghava-raja-rama)
+- **Prasanthi Mandir** (14 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_14M_04_RAMA_RAGHUPATE_RAGHAVA_RAJA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-raghava-raja-rama-5f6d81e29e4c999cabb0944c)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL10_04_RAGHUPATE_RAGHAVA_RAJA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-raghava-raja-rama)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748511295.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-raghava-raja-rama-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299648093.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-raghava-raja-rama-sung-by-balaram-khamari)
+- **Instrumental** (Flute, Sitar and Santoor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20068_01_FLUTE_SITAR_SANTOOR_RAGHUPATE%20RAGHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupate-raghava-5f6d81f39e4c999cabb0f4de)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

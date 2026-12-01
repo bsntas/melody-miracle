@@ -48,6 +48,30 @@ Victory to goddess Durga, glorified by the names Amba and Bhavani, the annihilat
 
 - [▶ 248 - Durga Amba Bhavani Jai Jai | Radio Sai Bhajans](https://www.youtube.com/watch?v=oclvoGJ8Jas)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760935022284.mp3) · [Source](https://www.sssmediacentre.org/listen/12-durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Prasanthi Mandir** (31 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756644085615.mp3) · [Source](https://www.sssmediacentre.org/listen/23-durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Prasanthi Mandir** (9 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754743117700.mp3) · [Source](https://www.sssmediacentre.org/listen/15-durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Prasanthi Mandir** (6 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754452430209.mp3) · [Source](https://www.sssmediacentre.org/listen/05-durga-amba-bhavani-jai-jai-durga-amba-bhavani-6892c51391f404553e71ee40)
+- **Prasanthi Mandir** (15 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749991369089.mp3) · [Source](https://www.sssmediacentre.org/listen/14-durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Prasanthi Mandir** (2 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748868940408.mp3) · [Source](https://www.sssmediacentre.org/listen/10-durga-amba-bhavani-jai-jai-durga-amba-bhavani-683a6b35c944eec94ea9db04)
+- **Prasanthi Mandir** (25 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748146213335.mp3) · [Source](https://www.sssmediacentre.org/listen/11-durga-amba-bhavani-jai-jai-durga-amba-bhavani-68329825c944ee4991a9d9f1)
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744807740833.mp3) · [Source](https://www.sssmediacentre.org/listen/07-durga-amba-bhavani-jai-jai-durga-amba-bhavani-67ff9465c944ee7eeaa9d54e)
+- **Prasanthi Mandir** (29 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743254870851.mp3) · [Source](https://www.sssmediacentre.org/listen/30-durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Prasanthi Mandir** (9 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739072999937.mp3) · [Source](https://www.sssmediacentre.org/listen/05-durga-amba-bhavani-jai-jai-durga-amba-bhavani-67a732cef968718ecbfb9c59)
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738554776373.mp3) · [Source](https://www.sssmediacentre.org/listen/05-durga-amba-bhavani-jai-jai-durga-amba-bhavani-679c7b49f9687118adfb9b6b)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467118582.mp3) · [Source](https://www.sssmediacentre.org/listen/41-durga-amba-bhavani-jai-jai-durga-amba-bhavani-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (27 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706358053984.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-02-january-76-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694578587964.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581063737.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/248_Durga%20Amba%20Bhavani%20Jai%20Jai%20.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-5f6d81e29e4c999cabb099be)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696478457880.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780921843.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910449358.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan A Day): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1690526976977.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani-jai-jai-durga-amba-bhavani)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704548585162.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-amba-bhavani)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

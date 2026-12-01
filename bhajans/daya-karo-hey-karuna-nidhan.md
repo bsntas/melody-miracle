@@ -46,6 +46,17 @@ Oh Lord Sai, the treasure house of Grace and compassion, kindly bless us with Yo
 
 - [▶ 335 - Daya Karo Hey Karuna Nidhan Sai Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=QwRhmCOYakw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744115344435.mp3) · [Source](https://www.sssmediacentre.org/listen/02-daya-karo-hey-karuna-nidhan-sai-67f4fb6fc944eece5ea9d453)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_04_SAI_DAYA_KARO_HE_KARUNA_NIDHAN_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-he-karuna-nidhan-sai-5f6d81e29e4c999cabb08b16)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_02_DAYA_KARO_HE_KARUNA_NIDHAN_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-he-karuna-nidhan-sai-5f6d81e29e4c999cabb08b15)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL03_04_SAI_DAYA_KARO_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-he-karuna-nidhan-sai-5f6d81e29e4c999cabb08b14)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/335_Daya%20Karo%20Hey%20Karuna%20Nidhan%20Sai%20Unplugged%20ABAD.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-he-karuna-nidhan-sai)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171646245.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-hey-karuna-nidhan-sai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406094018.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-hey-karuna-nidhan-sai-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469149376.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-hey-karuna-nidhan-sai-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

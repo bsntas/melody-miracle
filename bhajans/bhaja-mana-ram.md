@@ -46,6 +46,16 @@ Worship and chant the Holy names Ram, Panduranga, Madhava, Keshava, Mukunda, Gov
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-mana-ram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751026775461.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhaja-mana-ram-bhaja-mana-ram)
+- **Prasanthi Mandir** (19 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742356660742.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhaja-mana-ram-bhaja-mana-ram)
+- **Prasanthi Mandir** (5 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738758198700.mp3) · [Source](https://www.sssmediacentre.org/listen/13-bhaja-mana-ram-bhaja-mana-ram)
+- **Prasanthi Mandir** (18 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734494451251.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhaja-mana-ram-bhaja-mana-ram-675eead71aa2411608c55eda)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520674957.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886852965.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-ram-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909615145.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-ram-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

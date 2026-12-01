@@ -47,6 +47,14 @@ Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sin
 
 - [▶ 66 - Parthishwara Parameshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8t9EMjOmn_E)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756093503818.mp3) · [Source](https://www.sssmediacentre.org/listen/02-partheeshwara-parameshwara)
+- **Prasanthi Mandir** (15 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747281699808.mp3) · [Source](https://www.sssmediacentre.org/listen/08-partheeshwara-parameshwara)
+- **Prasanthi Mandir** (8 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736337785959.mp3) · [Source](https://www.sssmediacentre.org/listen/04-partheeshwara-parameshwara)
+- **Prasanthi Mandir** (26 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_26_03_SAI_PARTHEESHWARA_PARAMESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-parameshwara-5f6d81e29e4c999cabb0933c)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/66_Parthishwara%20Parameshwara.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-parameshwara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,16 @@ Victory to Lord Shankara, the consort of Gowri, who adorns the garland of 'Manda
 
 - [▶ 306 - Mandaramala Dhara Jaya Gowri Shankara | Radio Sai Bhajans](https://www.youtube.com/watch?v=kd2u2wv299I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_17_09_SHIVA_MANDARA_MALA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-5f6d81e29e4c999cabb09169)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_07_SHIVA_MANDARA_MALA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-5f6d81e29e4c999cabb09168)
+- **Prasanthi Mandir** (21 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_21_08_SHIVA_BHARAT_MANDARA_MALA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-5f6d81e29e4c999cabb09167)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/306_Mandaramala%20Dhara%20Jaya%20Gowri%20Shankara.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_227_MANDARA_MALA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-5f6d81e29e4c999cabb0916a)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_102_MANDARA_MALA_DHARA_JAYA_GOURI_SHANKARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_067_MANDARA_MALA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-mala-dhara-5f6d81e29e4c999cabb0916b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

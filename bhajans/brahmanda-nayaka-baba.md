@@ -48,6 +48,19 @@ Oh Baba, Creator of the entire Universe! You reside in Parthi (Prashanthi Nilaya
 
 - [▶ 406 - Brahmanda Nayaka Baba Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=0PkxFL_Nlho)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745152063352.mp3) · [Source](https://www.sssmediacentre.org/listen/02-brahmanda-nayaka-baba-parthi-pureeshwara-baba-6804557dc944ee95b2a9d5ae)
+- **Prasanthi Mandir** (12 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736653849797.mp3) · [Source](https://www.sssmediacentre.org/listen/02-brahmanda-nayaka-baba-parthi-pureeshwara-baba-6781e21cf968716d99fb9844)
+- **Prasanthi Mandir** (21 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_21_02_SAI_BRAHMANDA_NAYAKA_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-5f6d81e29e4c999cabb08abb)
+- **Prasanthi Mandir** (21 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_21_04_SAI_GURU_BRAHMANDA_NAYAKA_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-5f6d81e29e4c999cabb08aba)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL10_09_BRAHMANDA_NAYAKA_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-5f6d81e29e4c999cabb08ab8)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694518025296.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170539961.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468952369.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-sung-by-abishek-h)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_004_Bramhandanayaka%20Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-5f6d81e29e4c999cabb08abc)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_158_BRAMHANDA_NAYAKA_BABA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmanda-nayaka-baba-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

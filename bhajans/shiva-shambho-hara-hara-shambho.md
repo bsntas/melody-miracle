@@ -54,6 +54,25 @@ O Lord Shiva, You are the destroyer of all fear, the one who resides in the hol
 
 - [▶ 118 - Shiva Shambho Hara Hara Shambho | Radio Sai Bhajans](https://www.youtube.com/watch?v=wENj29QSaPM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760501092013.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shiva-shambho-hara-hara-shambho)
+- **Prasanthi Mandir** (31 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753934563952.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shambho-hara-hara-shambho)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746623020243.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shambho-hara-hara-shambho)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740974226701.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shiva-shambho-hara-hara-shambho)
+- **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738296307420.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shambho-hara-hara-shambho-679ae58ef96871951dfb9b19)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735388978781.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shambho-hara-hara-shambho-67629dd31aa2412167c56025)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_34_SHIVA_ATP_SHIVA_SHAMBHO_HARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb096f9)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_30_SHIVA_ATP_SHIVA_SHAMBHO_HARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb096f8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/118_Shiva%20Shambho%20Hara%20Hara%20Shambho.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497253964.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236155528.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575544490.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418269417.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_01_06_SHIVA_SHIVA%20SHAMBHO%20HARA%20HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb096f6)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_12_E_24_SHIVA_SHIVA%20SHAMBHO%20HARA%20HARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-5f6d81e29e4c999cabb096f7)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959331761.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shambho-hara-hara-shambho-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

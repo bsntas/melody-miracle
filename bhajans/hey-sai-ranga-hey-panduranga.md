@@ -43,7 +43,15 @@ O Lord Sai Ranga, You are infinitely merciful. Reciting Your name creates wave
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-sai-ranga-hey-panduranga.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_497_HEY_SAI_RANGA.mp3)
+
+## Media Centre
+
+- **Prasanthi Mandir** (27 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_27_02_KRISHNA_HE_SAI_RANGA_HE_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-sai-ranga-he-panduranga-5f6d81e29e4c999cabb08de8)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694744117331.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sai-ranga-hey-panduranga-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746236960.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sai-ranga-hey-panduranga-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696162452633.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sai-ranga-hey-panduranga-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695371279.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sai-ranga-hey-panduranga-sung-by-prajal-chettri)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_497_HEY_SAI_RANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-sai-ranga-he-panduranga)
 
 ---
 

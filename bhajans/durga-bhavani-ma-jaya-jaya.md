@@ -48,6 +48,25 @@ Victory to Mother Sai who is verily Mother Durga (Parvathi). Victory to the Divi
 - [▶ Durga Bhavani Ma Jaya Jaya Sai Ma | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #8](https://www.youtube.com/watch?v=-QJvifXeuLA)
 - [▶ 366 - Durga Bhavani Ma Jaya Jaya Sai Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=QPwrwHJcxdA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755262407207.mp3) · [Source](https://www.sssmediacentre.org/listen/13-durga-bhavani-ma-jaya-jaya-sai-ma)
+- **Prasanthi Mandir** (16 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752638192136.mp3) · [Source](https://www.sssmediacentre.org/listen/06-durga-bhavani-ma-jaya-jaya-sai-ma)
+- **Prasanthi Mandir** (11 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749614379179.mp3) · [Source](https://www.sssmediacentre.org/listen/07-durga-bhavani-ma-jaya-jaya-sai-ma-6848ee6dc944ee3bb9a9dbfd)
+- **Prasanthi Mandir** (7 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749269836337.mp3) · [Source](https://www.sssmediacentre.org/listen/08-durga-bhavani-ma-jaya-jaya-sai-ma)
+- **Prasanthi Mandir** (13 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744553941450.mp3) · [Source](https://www.sssmediacentre.org/listen/10-durga-bhavani-ma-jaya-jaya-sai-ma-67fbc7d5c944ee6ce2a9d500)
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742269832856.mp3) · [Source](https://www.sssmediacentre.org/listen/05-durga-bhavani-ma-jaya-jaya-sai-ma-67d8e81bc944eea95ca9d171)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739189976064.mp3) · [Source](https://www.sssmediacentre.org/listen/08-durga-bhavani-ma-jaya-jaya-sai-ma-67a743f8f968713933fb9c7f)
+- **Prasanthi Mandir** (12 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733975563863.mp3) · [Source](https://www.sssmediacentre.org/listen/05-durga-bhavani-ma-jaya-jaya-sai-ma-67586b801aa2418fb1c55d77)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_23_DEVI_DURGA_BHAVANI_MA_JAYA_2_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-5f6d81e29e4c999cabb08b90)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10_06_DEVI_SITOKE_DURGA_BHAVANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-5f6d81e29e4c999cabb08b8f)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/366%20-%20Durga%20Bhavani%20Ma%20Jaya%20Jaya%20Sai%20Ma.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395919464.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694774962794.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781008522.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910479602.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_059_Durga%20Bhavani%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/durga-bhavani-ma-jaya-jaya-sai-ma-5f6d81e29e4c999cabb08b91)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

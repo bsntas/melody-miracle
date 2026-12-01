@@ -51,6 +51,21 @@ Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who 
 
 - [▶ 534 - Jagat Janani Shiva Sai Shankari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csCZ8EoCq-8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754481636469.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jagat-janani-shiva-sai-shankari-6893424491f40483de71ee48)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740744053168.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jagat-janani-shiva-sai-shankari-67c119f79e3684e33fefe193)
+- **Prasanthi Mandir** (29 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732852391175.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jagat-janani-shiva-sai-shankari-6743eb8d1aa2413850c55ca7)
+- **Prasanthi Mandir** (22 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_22_02_DEVI_JAGAT_JANANI_SHIVA_SAI_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-5f6d81e29e4c999cabb08e7e)
+- **Prasanthi Mandir** (16 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_16M_02_DEVI_JAGAT_JANANI_SHIVA_SAI_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-5f6d81e29e4c999cabb08e7d)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01_02_DEVI_RAVI_JAGAT_JANANI_SHIVA_SAI_SHANKARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-5f6d81e29e4c999cabb08e7c)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045704965.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695506098.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176445345.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_322_JAGAT_JANANI_SHIV_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-5f6d81e29e4c999cabb08e7f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_188_JAGAT_JANANI_SHIVA_SAI_SHANKARI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_157_JAGAT_JANANI_SHIV_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-janani-shiva-sai-shankari-5f6d81e29e4c999cabb08e80)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

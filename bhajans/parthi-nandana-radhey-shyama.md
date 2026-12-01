@@ -45,6 +45,12 @@ Come O beautiful and charming Lord Krishna, the dark-hued one who has incarnat
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/parthi-nandana-radhey-shyama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_04_PARTHI_NANDANA_RADHEY_SHYAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/parthi-nandana-radhe-shyama)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401321004.mp3) · [Source](https://www.sssmediacentre.org/listen/parthi-nandana-radhe-shyama-sung-by-prabhakar)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417417437.mp3) · [Source](https://www.sssmediacentre.org/listen/parthi-nandana-radhe-shyama-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

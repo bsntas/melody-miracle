@@ -46,6 +46,15 @@ Chant "Victory to Lord Sai" blissfully and suffused in Love. Victory be to Mothe
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/anand-se-bolo-jai-baba-jai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759723026437.mp3) · [Source](https://www.sssmediacentre.org/listen/06-anand-se-bolo-jai-baba-jai-prem-se-bolo-jai-baba-jai)
+- **Prasanthi Mandir** (29 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751199697809.mp3) · [Source](https://www.sssmediacentre.org/listen/09-anand-se-bolo-jai-baba-jai-prem-se-bolo-jai-baba-jai)
+- **Prasanthi Mandir** (25 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742875220477.mp3) · [Source](https://www.sssmediacentre.org/listen/07-anand-se-bolo-jai-baba-jai-prem-se-bolo-jai-baba-jai)
+- **Prasanthi Mandir** (24 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735012823749.mp3) · [Source](https://www.sssmediacentre.org/listen/08-anand-se-bolo-jai-baba-jai-prem-se-bolo-jai-baba-jai)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520037766.mp3) · [Source](https://www.sssmediacentre.org/listen/anand-se-bolo-jai-baba-jai-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696158998981.mp3) · [Source](https://www.sssmediacentre.org/listen/anand-se-bolo-jai-baba-jai-sung-by-balaram-khamari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

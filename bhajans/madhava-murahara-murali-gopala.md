@@ -42,6 +42,18 @@ Victory to Govinda and Gopala (names of Lord Krishna), the one of unbounded com
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhava-murahara-murali-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747193988482.mp3) · [Source](https://www.sssmediacentre.org/listen/02-madhava-murahara-murali-gopala)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737374693636.mp3) · [Source](https://www.sssmediacentre.org/listen/04-madhava-murahara-murali-gopala)
+- **Prasanthi Mandir** (29 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_29_09_KRISHNA_MADHAVA_MURAHARA_MURALI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-5f6d81e29e4c999cabb090f6)
+- **Prasanthi Mandir** (25 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_25M_04_KRISHNA_PRABHAKAR_MADHAVA_MURAHARA_MURALI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-5f6d81e29e4c999cabb090f5)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL12_05_KRISHNA_MADHAVA_MURAHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-5f6d81e29e4c999cabb090f4)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407747933.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_SPRA_KRISHNAA_MADHAVA%20MURAHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-5f6d81e29e4c999cabb090f7)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio_Sai_Bhajan_Classroom_163_Madhava_Murahara_Murali_Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-5f6d81e29e4c999cabb090f9)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_152_MADHAVA_MURAHARA_MURALI_GOPALA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/madhava-murahara-murali-gopala-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -41,6 +41,10 @@ Yesu Buddha Tum Ho Sai Ram [ Hindu Muslim … ]
 
 Sing the glory of Lord Sai who fosters all religions. O Lord, You are worshipped by the people of all faiths. You are verily Lord Rama, Rahim (Allah) Krishna,  Zohrashtra, Mahavira, Jesus and Buddha.
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738554623447.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sairam-sarva-dharma-priya-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

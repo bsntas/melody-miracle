@@ -51,6 +51,12 @@ Truth, Righteousness, Peace, and Love are the guiding tools of the journey of li
 
 - [▶ 2239 - Sathya Dharmamu Shanthi Premalatho | In His Divine Voice | Ugadi Special](https://www.youtube.com/watch?v=ZnWLQJ5Nqmc)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_05_BHAGAWAN_SATHYA%20DHARMAMU.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharmamu-shanti-premalato)
+- **Prasanthi Mandir** (8 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733658713846.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sathya-dharmamu-shanti-premalato-nee-song-by-ranga-reddy-devotees)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V057_02_SATHYA%20DHARMAMU.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharmamu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

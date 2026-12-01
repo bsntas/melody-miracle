@@ -44,6 +44,13 @@ Oh Lord Sai, You are the kinsman of the destitute and the afflicted. Oh Lord of 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/deena-bandhava-sri-sai-deva.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747713008989.mp3) · [Source](https://www.sssmediacentre.org/listen/04-deena-bandhava-sri-sai-deva-daya-sagara-devadi-deva)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171824315.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-bandhava-sri-sai-deva-sung-by-s-ravi-kumar)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL3_03_DEENA_BANDHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-bandhava-sri-sai-deva)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_140_DEENA_BANDHAVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-bandhava-sri-sai-deva-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

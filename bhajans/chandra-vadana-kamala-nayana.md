@@ -45,6 +45,32 @@ Glory to Lord Narayana who has a face pleasing like the moon and whose eyes 
 
 - [▶ 221 - Chandravadana Kamalanayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=cqJyk3BYBgI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756471106011.mp3) · [Source](https://www.sssmediacentre.org/listen/15-chandra-vadana-kamala-nayana-68b19ee191f40432e671f138)
+- **Prasanthi Mandir** (25 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753446846789.mp3) · [Source](https://www.sssmediacentre.org/listen/13-chandra-vadana-kamala-nayana-68835f4e91f4046fc871ecdb)
+- **Prasanthi Mandir** (30 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748610070811.mp3) · [Source](https://www.sssmediacentre.org/listen/12-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (27 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748351902512.mp3) · [Source](https://www.sssmediacentre.org/listen/14-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (13 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744553980783.mp3) · [Source](https://www.sssmediacentre.org/listen/11-chandra-vadana-kamala-nayana-67fbc7fdc944ee225aa9d501)
+- **Prasanthi Mandir** (10 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744289633370.mp3) · [Source](https://www.sssmediacentre.org/listen/08-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741092661455.mp3) · [Source](https://www.sssmediacentre.org/listen/09-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735907506998.mp3) · [Source](https://www.sssmediacentre.org/listen/13-chandra-vadana-kamala-nayana-67642bce1aa2413e5dc560db)
+- **Prasanthi Mandir** (7 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733574946772.mp3) · [Source](https://www.sssmediacentre.org/listen/05-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (24 Nov 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732420632082.mp3) · [Source](https://www.sssmediacentre.org/listen/07-chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (4 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_04_10_KRISHNA_CHANDRA_VADANA_KAMALA_NAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08ad2)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02_17_KRISHNA_CHANDRA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08ad1)
+- **Prasanthi Mandir** (24 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_24_07_KRISHNA_CHANDRA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08ad0)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_22_KRISHNA_OM_PRASAD_CHANDRA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08acf)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/221_Chandravadana%20Kamalanayana.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694313953647.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395646539.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170717741.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780627104.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_NARAYANA_CHANDRA%20VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08ad3)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887921344.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910107607.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-sung-by-viswanath-a-s)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_18_KRISHNA_CHANDRA_VADNA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-vadana-kamala-nayana-5f6d81e29e4c999cabb08acd)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -53,6 +53,21 @@ In ecstacy, the drum (Damaru) beats "Dum Dum Dum". It plays in the worship of Lo
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dum_Dum_Dum_Dum_Damaru_Baje_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Dum_Dum_Dum_Dum_Damaru_Baje_Ladies_Karaoke_C_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756613505079.mp3) · [Source](https://www.sssmediacentre.org/listen/06-dum-dum-dum-dum-damaru-bhaje)
+- **Prasanthi Mandir** (4 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754310581692.mp3) · [Source](https://www.sssmediacentre.org/listen/16-dum-dum-dum-dum-damaru-bhaje-689094b291f404020471ee08)
+- **Prasanthi Mandir** (2 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751429033505.mp3) · [Source](https://www.sssmediacentre.org/listen/08-dum-dum-dum-dum-damaru-bhaje)
+- **Prasanthi Mandir** (17 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747487164406.mp3) · [Source](https://www.sssmediacentre.org/listen/13-dum-dum-dum-dum-damaru-bhaje-68286b9bc944ee0983a9d92f)
+- **Prasanthi Mandir** (26 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740544374478.mp3) · [Source](https://www.sssmediacentre.org/listen/17-dum-dum-dum-dum-damaru-bhaje)
+- **Prasanthi Mandir** (2 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735790196132.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dum-dum-dum-dum-damaru-bhaje)
+- **Prasanthi Mandir** (15 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734235407712.mp3) · [Source](https://www.sssmediacentre.org/listen/10-dum-dum-dum-dum-damaru-bhaje)
+- **Prasanthi Mandir** (8 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733630323793.mp3) · [Source](https://www.sssmediacentre.org/listen/14-dum-dum-dum-dum-damaru-bhaje-674305511aa2413aa3c55b24)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682109507.mp3) · [Source](https://www.sssmediacentre.org/listen/dum-dum-dum-dum-damaru-bhajey-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495248908.mp3) · [Source](https://www.sssmediacentre.org/listen/dum-dum-dum-dum-damaru-bhajey-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780893234.mp3) · [Source](https://www.sssmediacentre.org/listen/dum-dum-dum-dum-damaru-bhajey-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469266833.mp3) · [Source](https://www.sssmediacentre.org/listen/dum-dum-dum-dum-damaru-bhajey-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

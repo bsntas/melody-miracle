@@ -42,6 +42,12 @@ Victory to the enchanter with the flute, Lord Govinda, who lifted the mountain t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mohana-murali-govinda-jaya-radhey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753070207426.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mohana-murali-govinda-jaya-radhe-govinda)
+- **Prasanthi Mandir** (23 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734926154637.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mohana-murali-govinda-jaya-radhe-govinda-6761502b1aa2418323c55f75)
+- **Prasanthi Mandir** (14 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_14M_25_KRISHNA_MOHANA_MURALI_GOVINDA_JAYA_RADHE_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-murali-govinda-jaya-radhe-govinda)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

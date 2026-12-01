@@ -47,6 +47,13 @@ O Lord Sathya Sai Narayana, the three worlds pay obeisance to Thee. You are th
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-narayana-sathya-narayana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_392_SAI_NARAYANA_SATYA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746590493259.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-narayana-sathya-narayana)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_488_SAI_NARAYANA_SATHYA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-sathya-narayana-5f6d81e29e4c999cabb09587)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616821232504.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-sathya-narayana)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707449190045.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-satya-narayana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

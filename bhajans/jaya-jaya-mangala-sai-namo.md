@@ -47,6 +47,20 @@ Prostrations to Lord Sai, the Lord of Parthi, the embodiment of Shiva and Shakth
 
 - [▶ 383 - Jaya Jaya Mangala Sai Namo I Radio Sai Bhajans](https://www.youtube.com/watch?v=siLw-12j9LE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758716170769.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-jaya-mangala-sai-namo)
+- **Prasanthi Mandir** (4 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751601716953.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-jaya-mangala-sai-namo)
+- **Prasanthi Mandir** (16 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750077640795.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-jaya-mangala-sai-namo)
+- **Prasanthi Mandir** (30 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743385888167.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-jaya-mangala-sai-namo-67e8a295c944ee5653a9d2fa)
+- **Prasanthi Mandir** (25 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742907610967.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-jaya-mangala-sai-namo-67dffa32c944eea3f6a9d25f)
+- **Prasanthi Mandir** (14 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739540141776.mp3) · [Source](https://www.sssmediacentre.org/listen/19-jaya-jaya-mangala-sai-namo)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198902937.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jaya-jaya-mangala-sai-namo)
+- **Prasanthi Mandir** (17 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_17_11_SHIVA_JAYA_JAYA_MANGALA_SAI_NAMO.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mangala-sai-namo-5f6d81e29e4c999cabb08f5f)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696594004424.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mangala-sai-namo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696044020748.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mangala-sai-namo-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/383%20-%20Jaya%20Jaya%20Mangala%20Sai%20Namo.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mangala-sai-namo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

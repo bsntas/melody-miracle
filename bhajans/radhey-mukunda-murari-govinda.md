@@ -40,11 +40,16 @@ Chant the names of the Lord Krishna, the Lord of Radha, Mukunda - bestower of li
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-mukunda-murari-govinda.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_467_RADHE_MUKUND_MURARI_GOVIND.mp3)
 
 ## Video
 
 - [▶ 987 - Radhey Mukunda Murari Govinda | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f7eedCHLj6M)
+
+## Media Centre
+
+- **Prasanthi Mandir** (12 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755000906099.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radhe-mukunda-murari-govinda)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745585389065.mp3) · [Source](https://www.sssmediacentre.org/listen/07-radhe-mukunda-murari-govinda)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_467_RADHE_MUKUND_MURARI_GOVIND.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-mukunda-murari-govinda)
 
 ---
 

@@ -50,6 +50,22 @@ Victory to the merciful Lord Ramachandra, the darling son of Dasharatha. Glory t
 
 - [▶ 2016 - Rama Chandra Sri Ram | Ladies Day Special Offering | Fusion | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYt_cv6IYEs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757994085472.mp3) · [Source](https://www.sssmediacentre.org/listen/02-ramachandra-sri-rama)
+- **Prasanthi Mandir** (11 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749645708294.mp3) · [Source](https://www.sssmediacentre.org/listen/04-ramachandra-sri-rama)
+- **Prasanthi Mandir** (11 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741696111162.mp3) · [Source](https://www.sssmediacentre.org/listen/02-ramachandra-sri-rama-67cf99dec944ee53b0a9d06b)
+- **Prasanthi Mandir** (6 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738814038875.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ramachandra-sri-rama)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733228801983.mp3) · [Source](https://www.sssmediacentre.org/listen/02-ramachandra-sri-rama-67433d861aa2415b43c55bc6)
+- **Prasanthi Mandir** (29 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_29_02_RAMA_CHANDRA_SRI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-5f6d81e29e4c999cabb094ab)
+- **Prasanthi Mandir** (24 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_24_03_RAMA_CHANDRA_SRI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-5f6d81e29e4c999cabb094aa)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698818703.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705416806.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408385064.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872295670.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_252_RAMCHANDRA_SHRI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_042_RAMCHANDRA_SHRI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-chandra-sri-ram-5f6d81e29e4c999cabb094ad)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

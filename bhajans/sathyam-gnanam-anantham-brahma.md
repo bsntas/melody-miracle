@@ -53,6 +53,10 @@ Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Et
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathyam_Jnanam_Anantam_Brahma_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathyam_Jnanam_Anantam_Brahma_Ladies_Karaoke_B_Pancham.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V061_09_SATYAM%20GNANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/satyam-gnanam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

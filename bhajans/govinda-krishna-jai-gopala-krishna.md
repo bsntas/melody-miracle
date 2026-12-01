@@ -47,6 +47,19 @@ Victory be to Krishna, the Lord of Radha; Victory be to the beloved Lord who wea
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-krishna-jai-gopala-krishna_1.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_305_GOVIND_KRISHNA_JAI.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760704073989.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai)
+- **Prasanthi Mandir** (31 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756644127450.mp3) · [Source](https://www.sssmediacentre.org/listen/24-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai-in-divine-voice)
+- **Prasanthi Mandir** (11 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754915104251.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai)
+- **Prasanthi Mandir** (16 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742131114941.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai-in-divine-voice)
+- **Prasanthi Mandir** (6 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736136047635.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai)
+- **Prasanthi Mandir** (24 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735046420174.mp3) · [Source](https://www.sssmediacentre.org/listen/26-govinda-krishna-jai-gopala-krishna-jai-gopala-pala-bala-radha-krishna-jai)
+- **Prasanthi Mandir** (27 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706358839791.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-02-january-76-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412562345.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571355502.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889071731.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-gopala-bala-pala-radha-krishna-jai-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

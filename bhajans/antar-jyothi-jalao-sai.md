@@ -47,6 +47,19 @@ Oh Mother Sai! You have neither beginning nor end. Kindly illumine our soul and 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/antar-jyothi-jalao-sai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_02_DEVI_SAI_ATP_ANTAR_JYOTI_JALAO_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-5f6d81e29e4c999cabb0899a)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_02_DEVI_SAI_ANTAR_JYOTI_JALAO_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai)
+- **Prasanthi Mandir** (18 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_18_02_DEVI_ANTAR_JYOT_JALAO_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-5f6d81e29e4c999cabb08998)
+- **Prasanthi Mandir** (21 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_21_05_DEVI_ANTAR_JYOTI_JALAO_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-5f6d81e29e4c999cabb08997)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751542437.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168664966.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430844220.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886585850.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468586276.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-abishek-h)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909514533.mp3) · [Source](https://www.sssmediacentre.org/listen/antar-jyothi-jalao-sai-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

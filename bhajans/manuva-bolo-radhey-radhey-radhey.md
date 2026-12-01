@@ -51,6 +51,18 @@ Meditate on the various names of the Lord such as Shyam (Krishna), Ram and Pa
 
 - [▶ 1673 - Manuva Bolo Radhe Radhe Radhe Radhe Shyam Naam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mXplPbZr1cA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758543620038.mp3) · [Source](https://www.sssmediacentre.org/listen/07-manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746708117112.mp3) · [Source](https://www.sssmediacentre.org/listen/06-manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam)
+- **Prasanthi Mandir** (27 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743079888403.mp3) · [Source](https://www.sssmediacentre.org/listen/08-manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-67e0c49dc944ee43bfa9d28c)
+- **Prasanthi Mandir** (9 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739103412192.mp3) · [Source](https://www.sssmediacentre.org/listen/07-manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-67a74190f9687125b8fb9c65)
+- **Prasanthi Mandir** (7 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736252758345.mp3) · [Source](https://www.sssmediacentre.org/listen/06-manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-677b3e87f968717383fb97a6)
+- **Prasanthi Mandir** (24 Oct 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_10_24_09_KRISHNA_MANUVA_BOLO_RADHE_4_SHYAM_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696950283.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228236177.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956410678.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-radhe-radhe-radhe-radhe-shyam-nam-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -52,6 +52,20 @@ O Divine Mother, You are the nourisher and charmer of the Universe. You are the 
 
 - [▶ 723 - Jagadoddharini Mata Durga | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QOuCdasKTxI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Sep 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_09_07_08_DEVI_JAGADODHARINI_MATA_DURGA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-5f6d81e29e4c999cabb08e71)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412856221.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695475935.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176390466.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785590965.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415870686.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954521247.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472048343.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-sung-by-abishek-h)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_276_JAGADODDHARINI_MATA_DURGA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-5f6d81e29e4c999cabb08e72)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_37_JAGADODDHARINI_MATA_DURGA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_106_JAGADODDHARINI_MATA_DURGA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadodharini-mata-durga-5f6d81e29e4c999cabb08e73)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

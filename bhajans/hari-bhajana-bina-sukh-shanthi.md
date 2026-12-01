@@ -57,6 +57,10 @@ O Mind, understand that there is no peace without chanting the glory of the Lord
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bhajana-bina-sukh-shanthi_2.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_100_Hari_Bhajana_bina_Sukh_Shanti_Nahi.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20050_07_HARI%20BHAJANA%20BINA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-bhajana-bina)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

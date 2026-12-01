@@ -51,6 +51,16 @@ O Lord Sai, You are the beloved son of Mother Eshwaramba. You are worshipped b
 - **Karaoke** (Reference Track 5.5 Pancham / G#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Eshwaramba%20Priya%20Nandana.mp3)
 - **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Eshwaramba%20Priya%20Nandana%20-%20Karaoke%20-%205.5P%20G%23maj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753157354727.mp3) · [Source](https://www.sssmediacentre.org/listen/08-eshwaramba-priya-nandana-sai-jaya-jaga-vandana-687f02f991f40436e871ec68)
+- **Prasanthi Mandir** (3 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748954937921.mp3) · [Source](https://www.sssmediacentre.org/listen/07-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746505678611.mp3) · [Source](https://www.sssmediacentre.org/listen/10-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
+- **Prasanthi Mandir** (9 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741526362521.mp3) · [Source](https://www.sssmediacentre.org/listen/25-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
+- **Prasanthi Mandir** (7 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738900705459.mp3) · [Source](https://www.sssmediacentre.org/listen/07-eshwaramba-priya-nandana-sai-jaya-jaga-vandana-679d987ff968717caffb9bb1)
+- **Prasanthi Mandir** (29 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738155230521.mp3) · [Source](https://www.sssmediacentre.org/listen/27-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
+- **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736425220773.mp3) · [Source](https://www.sssmediacentre.org/listen/09-eshwaramba-priya-nandana-sai-jaya-jaga-vandana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

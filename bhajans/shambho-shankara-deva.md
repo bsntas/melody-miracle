@@ -47,6 +47,30 @@ Glory to Lord Shiva who bears the Holy river Ganga and who is the Lord of the Lo
 
 - [▶ 2400 - Shambho Shankara Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPMjYHVSXqw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756557486658.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shambho-shankara-deva)
+- **Prasanthi Mandir** (19 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755606875924.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shambho-shankara-deva)
+- **Prasanthi Mandir** (16 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750046716676.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shambho-shankara-deva)
+- **Prasanthi Mandir** (5 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746417999924.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shambho-shankara-deva)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740579418440.mp3) · [Source](https://www.sssmediacentre.org/listen/35-shambho-shankara-deva)
+- **Prasanthi Mandir** (24 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740376913768.mp3) · [Source](https://www.sssmediacentre.org/listen/14-shambho-shankara-deva)
+- **Prasanthi Mandir** (25 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737777826127.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shambho-shankara-deva-67945900f9687144fefb9a2f)
+- **Prasanthi Mandir** (27 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735303114875.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shambho-shankara-deva)
+- **Prasanthi Mandir** (13 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734062508621.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shambho-shankara-deva-675873ab1aa24173e2c55d92)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466799125.mp3) · [Source](https://www.sssmediacentre.org/listen/25-shambho-shankara-deva-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (4 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_04_32_SHIVA_SHAMBHO_SHANKARA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-5f6d81e29e4c999cabb0967b)
+- **Prasanthi Mandir** (17 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_17_AM_05_SHIVA_RAVI_SHAMBHO_SHANKARA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-5f6d81e29e4c999cabb0967a)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414161608.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749806682.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699919066.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235547339.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575374510.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873785249.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20004_03_SHIVA_SHAMBO%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-5f6d81e29e4c999cabb09676)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI1_SYDNEY_11_SHIVA_SHAMBHO_SHANKARA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-shankara-deva-5f6d81e29e4c999cabb09675)
+- **Instrumental** (Saxophone): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_SAXOPHONE_SHAMBO%20SHANKARA%20DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambo-shankara-deva)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

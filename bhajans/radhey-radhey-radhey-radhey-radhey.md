@@ -61,6 +61,12 @@ Chant continuously the name of Krishna - 'Radhey Govinda' signifying Radha (the
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/radhey-radhey-radhey-radhey-radhey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741957322843.mp3) · [Source](https://www.sssmediacentre.org/listen/16-radhe-radhe-radhe-radhe-radhe-govinda)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_33_KRISHNA_RADHE_5_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-radhe-radhe-radhe-radhe-govinda)
+- **Prasanthi Mandir** (22 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_22_15_KRISHNA_RADHE_5_GOVINDA_HE_BRINDAVANA_CHANDA.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-radhe-radhe-radhe-radhe-govinda-5f6d81e29e4c999cabb0940c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

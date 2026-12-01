@@ -36,6 +36,10 @@ Sai Gopal Bhajo Murali Gopal
 
 Salutations to The Cowherd who stole butter and butter-like hearts of people of Gokul. Known as Krishna, a darling of mother Yashoda. Sing the glory of our Sai Krishna, who manifests everywhere through the music of HIS divine flute.
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_06_26_KARAOKE_04_NAVANITHA_CHORA_BALA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/navanitha-chora-bala-gopal)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

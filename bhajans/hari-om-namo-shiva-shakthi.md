@@ -50,6 +50,27 @@ Let us offer our salutations to our sacred preceptor Sathya Sai who is none othe
 
 - [▶ 121 - Hari Om Namo Shiva Shakti Namo | Radio Sai Bhajans](https://www.youtube.com/watch?v=SlDikEhSp68)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753273314008.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hari-om-namo-shiva-shakti-namo)
+- **Prasanthi Mandir** (13 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749818265116.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hari-om-namo-shiva-shakti-namo)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746622634177.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hari-om-namo-shiva-shakti-namo-681acdc7c944ee5bf0a9d81d)
+- **Prasanthi Mandir** (17 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742215979369.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hari-om-namo-shiva-shakti-namo-67d81002c944ee3c74a9d164)
+- **Prasanthi Mandir** (13 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739449162044.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hari-om-namo-shiva-shakti-namo)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737548854415.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-om-namo-shiva-shakti-namo)
+- **Prasanthi Mandir** (16 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734321593262.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hari-om-namo-shiva-shakti-namo-675be05e1aa2418ca3c55e67)
+- **Prasanthi Mandir** (25 May 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_05_25_10_SHIVA_HARI_OM_NAMO_SHIVA_SHAKTHI_NAMO.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb08db0)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20_08_SHIVA_HARI_OM_NAMO_SHIVA_SHAKTHI_NAMO.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb08daf)
+- **Prasanthi Mandir** (9 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_09_07_SHIVA_PRABHAKAR_HARI_OM_NAMO_SHIVA_SHAKTHI_NAMO.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb08dae)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743614384.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696592456964.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/121_Hari%20Om%20Namo%20Shiva%20Shakti%20Namo.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb0993f)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694927387.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20002_10_SAI_HARI%20OM%20NAMO%20SHIVA%20SHAKTHI%20.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb08dad)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697104365871.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio_Sai_Bhajan_Classroom_122_Hari_Om_Namo_Shiva_Shakthi_Namo.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-5f6d81e29e4c999cabb08db1)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_11_HARI_OM_NAMO_SHIVA_SHAKTI_NAMO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-namo-shiva-shakthi-namo-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

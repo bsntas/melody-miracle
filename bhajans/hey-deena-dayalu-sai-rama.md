@@ -49,6 +49,20 @@ Repeat the name of Sai Rama, the redeemer of the forlorn, the ever compassionate
 
 - [▶ 376 - Hey Deena Dayalu Sai Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=0D8T0Lg7bpE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758081298937.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-deena-dayalu-sai-rama-ram)
+- **Prasanthi Mandir** (1 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746104061335.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-deena-dayalu-sai-rama-ram)
+- **Prasanthi Mandir** (5 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741179081631.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-deena-dayalu-sai-rama-ram-67a81bb6f96871abfefb9d03)
+- **Prasanthi Mandir** (9 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733716880028.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-deena-dayalu-sai-rama-ram-674301551aa2416a60c55b0d)
+- **Prasanthi Mandir** (2 Jan 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2010_01_02_AM_04_HE_DEENA_DAYALU_SAI_RAMA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694491294523.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/376%20-%20Hey%20Deena%20Dayalu%20Sai%20Rama%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-5f6d81e29e4c999cabb09a3e)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495518006.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694316929273.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694398855517.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954217733.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-deena-dayalu-sai-rama-ram-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

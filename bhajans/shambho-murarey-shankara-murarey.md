@@ -45,6 +45,16 @@ Sing the Glory of Lord Shankara (Shiva), the slayer of the three demons of Tri
 
 - [▶ 369 - Shambho Murare Shankara Murare | Radio Sai Bhajans](https://www.youtube.com/watch?v=JGPEIIcIGoI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746882082313.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shambho-murare-shankara-murare-681eb3acc944ee65d0a9d86d)
+- **Prasanthi Mandir** (24 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742788849090.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shambho-murare-shankara-murare-67dfee92c944ee7b98a9d235)
+- **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737345637208.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shambho-murare-shankara-murare-678db9bef968715addfb9991)
+- **Prasanthi Mandir** (18 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734525150919.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shambho-murare-shankara-murare)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732711914513.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shambho-murare-shankara-murare-6743dd0b1aa2414892c55c6f)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322842619.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-murare-shankara-murare-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235516907.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-murare-shankara-murare-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

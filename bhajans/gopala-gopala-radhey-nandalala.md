@@ -42,7 +42,16 @@ Chant the name of Gopala, the one who is the beloved of Radha and the darling so
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gopala-gopala-radhey-nandalala.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_457_GOPAL_GOPALA_RADHE.mp3)
+
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759489026777.mp3) · [Source](https://www.sssmediacentre.org/listen/09-gopala-gopala-radhe-nandalala)
+- **Prasanthi Mandir** (16 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755348867571.mp3) · [Source](https://www.sssmediacentre.org/listen/12-gopala-gopala-radhe-nandalala)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580409424.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-gopala-radhe-nandalala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173503509.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-gopala-radhe-nandalala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781655743.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-gopala-radhe-nandalala-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_457_GOPAL_GOPALA_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-gopala-radhe-nandalala-5f6d81e29e4c999cabb08c5b)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_284_GOPAL_GOPALA_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-gopala-radhe-nandalala)
 
 ---
 

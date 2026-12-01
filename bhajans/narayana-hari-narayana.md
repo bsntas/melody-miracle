@@ -45,6 +45,15 @@ Glory to You O Lord Narayana, You are the final refuge of all beings, the lion
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-hari-narayana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_401_NARAYANA_HARI_NARAYANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747195380103.mp3) · [Source](https://www.sssmediacentre.org/listen/09-narayana-hari-narayana-narahari-roopa-namo-narayana-6823f6e1c944ee3adea9d8d0)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739363367429.mp3) · [Source](https://www.sssmediacentre.org/listen/11-narayana-hari-narayana-narahari-roopa-namo-narayana)
+- **Prasanthi Mandir** (21 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737432179327.mp3) · [Source](https://www.sssmediacentre.org/listen/09-narayana-hari-narayana-narahari-roopa-namo-narayana-678e3566f968714658fb99ac)
+- **Prasanthi Mandir** (19 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734611350255.mp3) · [Source](https://www.sssmediacentre.org/listen/12-narayana-hari-narayana-narahari-roopa-namo-narayana)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400891727.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-narahari-roopa-namo-narayana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697500836.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-narahari-roopa-namo-narayana-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,11 +46,24 @@ Salutations to Lord Sai who is none other than Lord Shiva, the consort of Parvat
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shiva-shiva-shambho-mahesha-girisha.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/SHORT_BHAJAN_TUTOR_010_SHIVA_SHIVA_SHAMBHO.mp3)
 
 ## Video
 
 - [▶ 397 - Shiva Shiva Shambho Mahesha Gireesha | Radio Sai Bhajans](https://www.youtube.com/watch?v=9j9RRr9HBJ8)
+
+## Media Centre
+
+- **Prasanthi Mandir** (21 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758426870843.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (1 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751372990057.mp3) · [Source](https://www.sssmediacentre.org/listen/10-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745812856896.mp3) · [Source](https://www.sssmediacentre.org/listen/08-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741265839396.mp3) · [Source](https://www.sssmediacentre.org/listen/11-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740579088161.mp3) · [Source](https://www.sssmediacentre.org/listen/25-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733315726585.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shiva-shiva-shambo-mahesha-gireesha)
+- **Prasanthi Mandir** (1 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733056750184.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shiva-shiva-shambo-mahesha-gireesha-bhajan-by-sivam-bhajan-group)
+- **Prasanthi Mandir** (26 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_26_12_SHIVA_SHIVA_SHAMBHO_MAHESHA_GIRISHA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-mahesha-girisha-5f6d81e29e4c999cabb09708)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649367170.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-mahesha-girisha-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/397%20-%20Shiva%20Shiva%20Shambho%20Mahesha%20Gireesha.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-mahesha-girisha)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_010_SHIVA_SHIVA_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shambho-mahesha-girisha-5f6d81e29e4c999cabb09709)
 
 ---
 

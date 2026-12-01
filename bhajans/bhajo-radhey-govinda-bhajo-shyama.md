@@ -46,6 +46,21 @@ Worship by chanting the many names of the Lord Krishna - Govinda, Gopala, Murah
 
 - [▶ 94 - Bhajo Radhe Govinda Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=33tERjjj6ZU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751721570159.mp3) · [Source](https://www.sssmediacentre.org/listen/16-bhajo-radhe-govinda-bhajo-shyama-gopal-6868fb8491f404193971ea4e)
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748922731059.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhajo-radhe-govinda-bhajo-shyama-gopal)
+- **Prasanthi Mandir** (10 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739159675465.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhajo-radhe-govinda-bhajo-shyama-gopal)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02_12_KRISHNA_BHAJO_RADHE_GOVINDA_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-5f6d81e29e4c999cabb08a44)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02M_16_KRISHNA_KESHAV_PRASAD_BHAJO_RADHE_GOVINDA_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-5f6d81e29e4c999cabb08a43)
+- **Prasanthi Mandir** (15 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_15_06_KRISHNA_AMEY_BHAJO_RADHE_GOVINDA_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-5f6d81e29e4c999cabb08a42)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696159888160.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-shyama-gopal-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/94_Bhajo%20Radhey%20Govinda%20Bhajo.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694752014570.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-shyama-gopal-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431178950.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-shyama-gopal-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20002_05_KRISHNA_BHAJO%20RADHE%20GOVINDA%20BHA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-5f6d81e29e4c999cabb08a41)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887061743.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-radhe-govinda-bhajo-shyama-gopal-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

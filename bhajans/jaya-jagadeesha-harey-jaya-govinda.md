@@ -51,6 +51,26 @@ Glory to the Lord of the Universe, Govinda, Gopala who is the personification of
 
 - [▶ 372 - Jaya Jagadeesha Hare Jaya Govinda Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=ndX0Gw5cmbs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753358912416.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jagadeesha-hare-jaya-govinda-hare-688220c291f4044c6a71ecb0)
+- **Prasanthi Mandir** (2 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748867295777.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jagadeesha-hare-jaya-govinda-hare)
+- **Prasanthi Mandir** (21 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742528733437.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jagadeesha-hare-jaya-govinda-hare)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737374229892.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jagadeesha-hare-jaya-govinda-hare-678e2fc8f968717b05fb9996)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_05_DEVI_JAYA_JAGADEESHA_HARE_JAYA_GOVINDA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f1b)
+- **Prasanthi Mandir** (27 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_27_02_SHIVA_KRISHNA_DEVI_RAVI_JAYA_JAGADEEESHA_HARE_JAYA_GOVINDA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f1a)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593580023.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/372%20-%20Jaya%20Jagadeesha%20Hare%20Jaya%20Govinda%20Hare.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb09a3a)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495861125.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695841620.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225835119.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786225993.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20001_07_SAI_JAYA%20JAGADEESHA%20HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f18)
+- **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_06_SHIVA_JAYA_JAGADISHA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f19)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_296_JAI_JAGADEESH_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f1c)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708506171935.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_124_JAI_JAGADEESH_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-jaya-govinda-hare-5f6d81e29e4c999cabb08f1d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

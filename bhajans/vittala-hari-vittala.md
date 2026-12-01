@@ -54,6 +54,26 @@ Sing the glory of Hari Vittala, also known as Panduranga Vittala, Purandara Vitt
 
 - [▶ 43  - Vitthala Hari Vitthala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MN7mfQxKf1Y)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760241620791.mp3) · [Source](https://www.sssmediacentre.org/listen/08-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (15 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757939444612.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (9 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752038307248.mp3) · [Source](https://www.sssmediacentre.org/listen/15-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748923542420.mp3) · [Source](https://www.sssmediacentre.org/listen/10-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (27 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748352157158.mp3) · [Source](https://www.sssmediacentre.org/listen/16-vitthala-hari-vitthala-6835b522c944ee8f71a9da5e)
+- **Prasanthi Mandir** (31 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743426772649.mp3) · [Source](https://www.sssmediacentre.org/listen/24-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (22 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742648511458.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vitthala-hari-vitthala-67de2d8fc944ee44f5a9d207)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739277336271.mp3) · [Source](https://www.sssmediacentre.org/listen/12-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (2 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735790358229.mp3) · [Source](https://www.sssmediacentre.org/listen/08-vitthala-hari-vitthala-6763bf7d1aa2412e6bc560b1)
+- **Prasanthi Mandir** (24 Nov 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732421033625.mp3) · [Source](https://www.sssmediacentre.org/listen/09-vitthala-hari-vitthala)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751148721.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300439007.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/43_Vitthala%20Hari%20Vitthala.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246853700.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-sung-by-s-ravi-kumar)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_16_KRISHNA_VITHHALA_HARI_VITHHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-5f6d81e29e4c999cabb0985b)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_11_KRISHNA_VITHALA_HARI_VITHALA.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-5f6d81e29e4c999cabb0985c)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_03_06_VITTHALA_VITTHALA_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/vittala-hari-vittala-5f6d81e29e4c999cabb0985d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

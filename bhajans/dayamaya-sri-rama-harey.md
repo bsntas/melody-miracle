@@ -45,6 +45,15 @@ Chant the name of Rama, the compassionate one and Sai, who is highly merciful. R
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_346_DAYAMAYA_SHRI_RAM_HARE.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758686246141.mp3) · [Source](https://www.sssmediacentre.org/listen/06-dayamaya-sri-rama-hare-kripamaya-sri-sai-hare)
+- **Prasanthi Mandir** (2 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754107642385.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dayamaya-sri-rama-hare-kripamaya-sri-sai-hare)
+- **Prasanthi Mandir** (28 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745812242912.mp3) · [Source](https://www.sssmediacentre.org/listen/05-dayamaya-sri-rama-hare-kripamaya-sri-sai-hare)
+- **Prasanthi Mandir** (11 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741665250458.mp3) · [Source](https://www.sssmediacentre.org/listen/06-dayamaya-sri-rama-hare-kripamaya-sri-sai-hare-67cf993ac944ee3d1aa9d064)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737634345248.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dayamaya-sri-rama-hare)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707924805938.mp3) · [Source](https://www.sssmediacentre.org/listen/dayamaya-sri-rama-hare)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

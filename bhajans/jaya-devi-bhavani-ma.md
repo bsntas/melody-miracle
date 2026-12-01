@@ -42,11 +42,23 @@ Victory to Goddess Bhavani, the very existence. Victory to Divine Mother Sathy
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-devi-bhavani-ma.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_336_JAYA_DEVI_BHAVANI_MA.mp3)
 
 ## Video
 
 - [▶ 280 - Jaya Devi Bhavani Maa | Radio Sai Bhajans](https://www.youtube.com/watch?v=tMz4SvlT2KM)
+
+## Media Centre
+
+- **Prasanthi Mandir** (19 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750305040281.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-devi-bhavani-ma-68537702c944ee2e4aa9dcd8)
+- **Prasanthi Mandir** (4 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746330816027.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-devi-bhavani-ma-6816c854c944ee0a73a9d7a4)
+- **Prasanthi Mandir** (14 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741923911181.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-devi-bhavani-ma)
+- **Prasanthi Mandir** (26 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735185001404.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-devi-bhavani-ma-676233001aa2410eccc55fe2)
+- **Prasanthi Mandir** (18 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_18M_09_DEVI_JAYA_DEVI_BHAVANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-5f6d81e29e4c999cabb08eee)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696296797957.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/280_Jaya%20Devi%20Bhavani%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-5f6d81e29e4c999cabb099de)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486460922.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_336_JAYA_DEVI_BHAVANI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-5f6d81e29e4c999cabb08eef)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_197_JAYA_DEVI_BHAVANI_MA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-devi-bhavani-ma-bhajan-tutor-telugu)
 
 ---
 

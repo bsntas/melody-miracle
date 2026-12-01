@@ -45,6 +45,10 @@ Glory to Lord Sai, the very embodiment of Supreme Bliss. In the incarnation as 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/brahmananda-roopa-sri-sai-deva.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414925276.mp3) · [Source](https://www.sssmediacentre.org/listen/brahmananda-roopa-sri-sai-deva-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -44,6 +44,16 @@ Glory to Lord Krishna, the beloved son of the Yadhava clan, the one who vanqui
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-madhava-yadu-nandana.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_430_HE_MADHAVA_HE_YADUNANDANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760675315636.mp3) · [Source](https://www.sssmediacentre.org/listen/15-hey-madhava-yadu-nandana)
+- **Prasanthi Mandir** (7 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749270025886.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hey-madhava-yadu-nandana)
+- **Prasanthi Mandir** (14 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747228016623.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hey-madhava-yadu-nandana)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737634923497.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-madhava-yadu-nandana)
+- **Prasanthi Mandir** (9 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_09_08_KRISHNA_HE_MADHAVA_YADUNANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-madhava-yadu-nandana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695204216.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-madhava-yadu-nandana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175659130.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-madhava-yadu-nandana-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

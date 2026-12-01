@@ -40,6 +40,11 @@ Jagat Janani Jaya Jaya Ma
 
 Hail Praises on Mother who is Shankari at Shirdi and Eshwari at Parthi. Victory to the Universal Mother who is Shiva and Shakthi in One.
 
+## Media Centre
+
+- **Album** (Anand Swaroop Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1685787047151.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-anand-swaroop-sai)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708194858823.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

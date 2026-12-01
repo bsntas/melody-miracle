@@ -38,6 +38,10 @@ Prema Hrudaya Sanchari Parthi Puri Sri Sai [ Govardhana Giridhari ... ]
 
 Lord Krishna moves about in Brindavan and in the hearts of devotees filled with divine love and also on the banks of river Yamuna. The cute little Krishna who lifted the hillock Govardhana with his little finger, is the Sai of Parthi on the banks of the river Chitravathi.
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 May 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_05_28_06_KRISHNA_YAMUNA_TEERA_VIHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/yamuna-teera-vihari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

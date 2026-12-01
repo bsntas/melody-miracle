@@ -46,6 +46,13 @@ O Lord Shyama (Krishna), the dark complexioned one who plays the flute, You a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gokula-nandana-shyama-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754106773516.mp3) · [Source](https://www.sssmediacentre.org/listen/03-gokula-nandana-shyama-murari-makhana-chora-gopala-sai)
+- **Prasanthi Mandir** (13 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_13_02_KRISHNA_GOKULA_NANDANA_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/gokula-nandana-shyama-murari)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173426409.mp3) · [Source](https://www.sssmediacentre.org/listen/gokula-nandana-shyama-murari-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469607787.mp3) · [Source](https://www.sssmediacentre.org/listen/gokula-nandana-shyama-murari-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

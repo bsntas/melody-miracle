@@ -51,6 +51,20 @@ Victory to Lord Govinda (Krishna), the son of Nanda, and who is dear to Radh
 
 - [▶ 301 - Jaya Jaya Govinda Jaya Nandalala | Radio Sai Bhajans](https://www.youtube.com/watch?v=QMvl-uI6ULY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755056395101.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jaya-govinda-jaya-nandalala)
+- **Prasanthi Mandir** (29 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745930067738.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jaya-govinda-jaya-nandalala)
+- **Prasanthi Mandir** (5 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741177593470.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-jaya-govinda-jaya-nandalala-67a81b33f96871bb6dfb9cfb)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466861640.mp3) · [Source](https://www.sssmediacentre.org/listen/28-jaya-jaya-govinda-jaya-nandalala-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (1 Apr 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_04_01_02_KRISHNA_JAYA_2_GOVINDA_JAYA_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-5f6d81e29e4c999cabb08f41)
+- **Prasanthi Mandir** (22 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_22M_02_KRISHNA_JAYA_2_GOVINDA_JAYA_NANDALALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-5f6d81e29e4c999cabb08f40)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043905929.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/301_Jaya%20Jaya%20Govinda%20Jaya%20Nandalala.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694318289388.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696555953466.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111796852.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-govinda-jaya-nandalala-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

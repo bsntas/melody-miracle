@@ -46,6 +46,17 @@ Sing the praises of beautiful Lord Sai, who is none other than Lord Krishna als
 
 - [▶ 546 - Sundara Shyama Murari Sai | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=beD0wBdWW18)
 
+## Media Centre
+
+- **Prasanthi Mandir** (22 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758512948271.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sundara-shyama-murari-sai)
+- **Prasanthi Mandir** (25 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742874755697.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sundara-shyama-murari-sai)
+- **Prasanthi Mandir** (10 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_10_05_KRISHNA_SUNDARA_SHYAMA_MURARI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai-5f6d81e29e4c999cabb097c5)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17M_04_KRISHNA_JUSTA_SUNDARA_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai-5f6d81e29e4c999cabb097c4)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_62_KRISHNA_ATP_SUNDARA_SHYAMA_MURARI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai-5f6d81e29e4c999cabb097c3)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246088127.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_KRISHNA_SUNDARA%20SHYAMA%20MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959977567.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-shyama-murari-sai-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

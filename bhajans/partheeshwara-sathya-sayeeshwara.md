@@ -51,6 +51,23 @@ Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. 
 - [▶ 465 - Partheeshwara Sathya Saishwara Instrumental | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D97lUS0v_XY)
 - [▶ 64 - Parthishwara Sathya Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IxvgT0FiU9M)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756468857161.mp3) · [Source](https://www.sssmediacentre.org/listen/03-partheeshwara-sathya-sayeeshwara-68b18ff591f404383671f12c)
+- **Prasanthi Mandir** (26 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748263614166.mp3) · [Source](https://www.sssmediacentre.org/listen/06-partheeshwara-sathya-sayeeshwara)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737892675570.mp3) · [Source](https://www.sssmediacentre.org/listen/03-partheeshwara-sathya-sayeeshwara-679614b3f968710baffb9a54)
+- **Prasanthi Mandir** (15 Jul 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_07_15_03_SAI_OM_PRASAD_PARTHEESWARA_SATHYA_SAYEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-5f6d81e29e4c999cabb09340)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL06_12_SAI_SHYAM_PARTHEESWARA_SATHYA_SAYEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-5f6d81e29e4c999cabb0933e)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299589662.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/64_Partheeshwara%20Sathya%20Saishwara.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321560280.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401232618.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698163375.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694572913828.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-sung-by-siddhartha-raju)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_10_SAI_PARTHISHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-5f6d81e29e4c999cabb0933d)
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_08_SAI_PARTHISWARA_SATHYA_SAISWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/parthiswara-sathya-saiswara)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_002_Partheeswara%20Sathya%20Sayeeswara.mp3) · [Source](https://www.sssmediacentre.org/listen/partheeshwara-sathya-sayeeshwara-5f6d81e29e4c999cabb09342)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

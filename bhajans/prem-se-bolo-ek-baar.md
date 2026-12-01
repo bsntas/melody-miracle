@@ -52,6 +52,18 @@ Chant the Holy name of Lord Sai Ram with love. Chant the name of Lord Rama, of t
 
 - [▶ 354 - Prem Se Bolo Ek Bar Sairam | Radio Sai Bhajans](https://www.youtube.com/watch?v=SesTc2iokXk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755488768185.mp3) · [Source](https://www.sssmediacentre.org/listen/03-prem-se-bolo-ek-bar-sai-ram)
+- **Prasanthi Mandir** (30 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753878729057.mp3) · [Source](https://www.sssmediacentre.org/listen/10-prem-se-bolo-ek-bar-sai-ram)
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748923078988.mp3) · [Source](https://www.sssmediacentre.org/listen/07-prem-se-bolo-ek-bar-sai-ram)
+- **Prasanthi Mandir** (13 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741871261063.mp3) · [Source](https://www.sssmediacentre.org/listen/08-prem-se-bolo-ek-bar-sai-ram)
+- **Prasanthi Mandir** (18 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_18M_05_PREM_SE_BOLO_EK_BAR_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-bolo-ek-bar-sai-ram-5f6d81e29e4c999cabb093a1)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07_05_SAI_ASHWIN_PREM_SE_BOLO_EK_BAR_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-bolo-ek-bar-sai-ram-5f6d81e29e4c999cabb093a0)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/354%20-%20Prem%20Se%20Bolo%20Ek%20Bar%20Sai%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-bolo-ek-bar-sai-ram)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573190260.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-bolo-ek-bar-sai-ram-sung-by-siddhartha-raju)
+- **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_03_RAMA_PREM_SE_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-se-bolo-ek-bar-sai-ram-5f6d81e29e4c999cabb0939f)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

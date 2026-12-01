@@ -43,6 +43,14 @@ Hrudaya Nivasi Shyama Bhajo
 
 Chant the name and sing the glory of Lord Krishna, the dark-complexioned one who lifted the Govardhana mountain to protect His devotees. Chant the name of the Divine Flutist who enchants our mind, who resides in Brindavana and who moves about the forest inhabited by the demon Madhu. Chant the name of Lord Shyama (Krishna), the indweller of the heart who is verily the omniscient Lord Sai of Parthi.
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Aug 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754538541354.mp3) · [Source](https://www.sssmediacentre.org/listen/03-ghana-shyama-bhajo-giridhari-bhajo)
+- **Prasanthi Mandir** (22 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737517221011.mp3) · [Source](https://www.sssmediacentre.org/listen/02-ghana-shyama-bhajo-giridhari-bhajo)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564696213.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-bhajo-giridhari-bhajo-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581313597.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-bhajo-giridhari-bhajo-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081211285.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-bhajo-giridhari-bhajo-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

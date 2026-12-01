@@ -44,6 +44,12 @@ Victory to Lord Vighneshwara (Lord Ganesha), the Lord of Lords, the destroyer of
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighneshwara-maha-devadi-deva.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746070525201.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighneshwara-maha-devadi-deva-680ee715c944eeb84aa9d6a0)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737373825017.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighneshwara-maha-devadi-deva-678e2f71f9687189fafb9995)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418688358.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-maha-devadi-deva-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

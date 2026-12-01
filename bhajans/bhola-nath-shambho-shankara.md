@@ -43,6 +43,11 @@ Bhola Maheshwara Sai Shankara
 
 Chant the name of the easy to please Lord Shankara (Shiva), the conferrer of all prosperity. Lord Sai is the incarnate of Lord Shiva also known as Maheshwara (Greatest Lord), the destroyer of all that is transient. He is the enchanting dancer to the rhythmic beats of the Damaru (kettle-drum). He has won over death, He is the eternal one and the bestower of all auspiciousness and prosperity.
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745238360775.mp3) · [Source](https://www.sssmediacentre.org/listen/02-bhola-nath-shambho-shankara-680457d4c944ee9fd5a9d5c5)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732710561086.mp3) · [Source](https://www.sssmediacentre.org/listen/03-bhola-nath-shambho-shankara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

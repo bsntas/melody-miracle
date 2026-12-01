@@ -47,6 +47,19 @@ O Lord Sai who is verily Lord Shiva, You are the one who bestows everything. W
 
 - [▶ 737 - Tum Ho Data Sai Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uAWy2oEmRlg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750823152899.mp3) · [Source](https://www.sssmediacentre.org/listen/03-tum-ho-data-sai-shankara)
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743510971333.mp3) · [Source](https://www.sssmediacentre.org/listen/04-tum-ho-data-sai-shankara-67eb47fdc944ee5cb6a9d349)
+- **Prasanthi Mandir** (31 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738325020559.mp3) · [Source](https://www.sssmediacentre.org/listen/04-tum-ho-data-sai-shankara-679ae890f96871c3fffb9b20)
+- **Prasanthi Mandir** (15 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734234421294.mp3) · [Source](https://www.sssmediacentre.org/listen/05-tum-ho-data-sai-shankara)
+- **Prasanthi Mandir** (1 Apr 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_04_01_03_SHIVA_TUM_HO_DATA_SAI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara-5f6d81e29e4c999cabb097f7)
+- **Prasanthi Mandir** (17 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_17_AM_02_SHIVA_AMEY_TUM_HO_DATA.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara)
+- **Prasanthi Mandir** (19 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_19_M_16_ATP_SHIVA_TUM%20HO%20DATA.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara-5f6d81e29e4c999cabb097f5)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750527562.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246439724.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara-sung-by-s-ravi-kumar)
+- **Album** (Keerthanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_KEERTHANAM_09_TUM_HO_DATA_SAI_SANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/tum-ho-data-sai-shankara-5f6d81e29e4c999cabb097f4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

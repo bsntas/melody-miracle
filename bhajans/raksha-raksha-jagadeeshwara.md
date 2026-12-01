@@ -46,6 +46,28 @@ Protect us, O Lord of the Universe, Lord Sai. Protect us, O Lord of Parthi a
 
 - [▶ 2045 - Raksha Raksha Jagadeeshwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HYsmQp-3xqo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757768090087.mp3) · [Source](https://www.sssmediacentre.org/listen/14-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (9 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754743729643.mp3) · [Source](https://www.sssmediacentre.org/listen/20-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (29 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753761955192.mp3) · [Source](https://www.sssmediacentre.org/listen/08-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (2 May 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746190899222.mp3) · [Source](https://www.sssmediacentre.org/listen/12-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (16 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742097458872.mp3) · [Source](https://www.sssmediacentre.org/listen/10-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740579189653.mp3) · [Source](https://www.sssmediacentre.org/listen/27-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (22 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740204478362.mp3) · [Source](https://www.sssmediacentre.org/listen/13-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737375901758.mp3) · [Source](https://www.sssmediacentre.org/listen/11-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (4 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733285257724.mp3) · [Source](https://www.sssmediacentre.org/listen/09-raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_09_SHIVA_SAI_RAKSHA_2_JAGADEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-5f6d81e29e4c999cabb0946f)
+- **Prasanthi Mandir** (8 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_08_09_SHIVA_SAI_RAKSHA_2_JAGADEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara)
+- **Prasanthi Mandir** (27 Feb 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_02_27M_20_SHIVA_SAI_ERADI_RAKSHA_2_JAGADEESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-5f6d81e29e4c999cabb0946d)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694748539876.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322123346.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698688968.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694232176256.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573633398.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872222026.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958101276.mp3) · [Source](https://www.sssmediacentre.org/listen/raksha-raksha-jagadeeshwara-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

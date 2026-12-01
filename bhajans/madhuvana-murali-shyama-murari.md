@@ -43,6 +43,19 @@ O dear Lord Krishna who danced the Raasa leela (celestial dance), O dear chil
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhuvana-murali-shyama-murari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754481356085.mp3) · [Source](https://www.sssmediacentre.org/listen/02-madhuvana-murali-shyama-murari)
+- **Prasanthi Mandir** (22 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742646634098.mp3) · [Source](https://www.sssmediacentre.org/listen/03-madhuvana-murali-shyama-murari)
+- **Prasanthi Mandir** (20 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_20_05_KRISHNA_MADHUVANA_MURALI_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari)
+- **Prasanthi Mandir** (18 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_18M_02_KRISHNA_GURU_MADHUVANA_MURALI_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-5f6d81e29e4c999cabb09120)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_02_KRISHNA_ATP_MADHUVANA_MURALI_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-5f6d81e29e4c999cabb0911f)
+- **Prasanthi Mandir** (29 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_29_02_KRISHNA_RAVI_MADHUVANA_MURALI_SHYAMA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-5f6d81e29e4c999cabb0911e)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_12_MADHUVANA_MURALI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-5f6d81e29e4c999cabb0911d)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746746036.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-sung-by-anish-tamang)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320500726.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227822645.mp3) · [Source](https://www.sssmediacentre.org/listen/madhuvana-murali-shyama-murari-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

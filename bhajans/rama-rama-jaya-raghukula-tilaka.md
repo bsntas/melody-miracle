@@ -47,6 +47,23 @@ Worship the lotus-eyed Lord Rama, who is the auspicious symbol of the Raghu dyna
 
 - [▶ 708 - Rama Rama Jaya Raghukula Tilaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXigV6C_-gs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755230753505.mp3) · [Source](https://www.sssmediacentre.org/listen/13-rama-rama-jaya-raghukula-tilaka)
+- **Prasanthi Mandir** (11 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754884474290.mp3) · [Source](https://www.sssmediacentre.org/listen/07-rama-rama-jaya-raghukula-tilaka)
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746503622904.mp3) · [Source](https://www.sssmediacentre.org/listen/05-rama-rama-jaya-raghukula-tilaka)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740973424304.mp3) · [Source](https://www.sssmediacentre.org/listen/03-rama-rama-jaya-raghukula-tilaka)
+- **Prasanthi Mandir** (5 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_05_02_ESWARAMBA_RAMA_2_JAYA_RAGHUKULA_TILAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094dd)
+- **Prasanthi Mandir** (18 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_18M_04_ESWARAMBA_PRABHAKAR_RAMA_RAMA_JAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094dc)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_56_ESHWARAMMA_ATP_RAMA_2_JAYA_RAGHUKULA_TILAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094db)
+- **Prasanthi Mandir** (27 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_27M_02_ESHWARAMBA_GAJANAN_RAMA_RAMA_JAYA_RAGHUKULA_TILAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094da)
+- **Prasanthi Mandir** (9 Nov 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_11_09_02_ESWARAMBA_RAVI_RAMA_2_JAYA_RAGHUKULA_TILAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094d9)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233694856.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872448704.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-sung-by-srishanth-shetty)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20011_09_RAMA_RAMA%20RAMA%20JAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_117_Rama%20Rama%20Jaya%20Raghukula%20Thilaka.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-5f6d81e29e4c999cabb094de)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_09_RAMA_RAM_JAYA_RAGHUKULA_TILKA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-jaya-raghukula-tilaka-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

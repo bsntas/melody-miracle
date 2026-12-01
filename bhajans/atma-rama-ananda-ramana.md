@@ -51,6 +51,26 @@ O Lord Rama! You are indweller of hearts and You are the embodiment of bliss. Ch
 
 - [▶ 2467 - Atma Rama Ananda Ramana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3MrwG3Xb4I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759580462985.mp3) · [Source](https://www.sssmediacentre.org/listen/08-atma-rama-ananda-ramana)
+- **Prasanthi Mandir** (18 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758199126556.mp3) · [Source](https://www.sssmediacentre.org/listen/10-atma-rama-ananda-ramana)
+- **Prasanthi Mandir** (20 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755692522165.mp3) · [Source](https://www.sssmediacentre.org/listen/09-atma-rama-ananda-ramana)
+- **Prasanthi Mandir** (9 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744202481452.mp3) · [Source](https://www.sssmediacentre.org/listen/06-atma-rama-ananda-ramana-67f64acfc944ee15ada9d471)
+- **Prasanthi Mandir** (9 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739073204932.mp3) · [Source](https://www.sssmediacentre.org/listen/06-atma-rama-ananda-ramana-67a732def968711a14fb9c5a)
+- **Prasanthi Mandir** (18 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_18_09_RAMA_ATMA_RAM_ANANDA_DHAM.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-ram)
+- **Prasanthi Mandir** (28 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_28M_08_RAMA_ATMA_RAM_ANANDA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-ram-5f6d81e29e4c999cabb089cf)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20_04_RAMA_RAJ_BHUSHAN_ATMARAM_ANANDA_DHAM.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-ram-5f6d81e29e4c999cabb089ce)
+- **Prasanthi Mandir** (11 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_11M_06_RAMA_RAJEEV_ATMARAMA_ANANDA_RAMANA.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-5f6d81e29e4c999cabb089d3)
+- **Prasanthi Mandir** (18 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_18M_08_RAMA_LU_ATMA_RAMA_ANANDA_RAMANA.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-5f6d81e29e4c999cabb089d2)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696159470035.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694269137363.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414706070.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_LU_SAI_ATMA%20RAMA%20ANANTA_P%20.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-5f6d81e29e4c999cabb089d4)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_145_Atma%20Rama%20Ananda%20Ramana.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-5f6d81e29e4c999cabb089d5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_18_ATMA_RAMA_ANANTHA_RAMANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-ramana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_260_ATMARAM_ANAND_DHAM.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-ram-5f6d81e29e4c999cabb089d1)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

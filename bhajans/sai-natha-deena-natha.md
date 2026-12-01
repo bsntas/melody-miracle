@@ -52,6 +52,12 @@ We gather and surrender at Your feet
 
 O Sai who is the Lord of the destitute, the very form of Brahman, the supreme Lord, who is all knowing, please accept us at Thy Holy Feet and grant us liberation. O Lord Sai, You are pleased by truth, right conduct, peace, love and non-violence. Give us strength, devotion, bliss, peace and liberation from birth.
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_02_23_SAI_NATHA_DEENA_NATHA_BRAHMA_ROOPA_SADGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-deena-natha)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575135368.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-deena-natha-bramha-roopa-sadguru-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873190777.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-deena-natha-bramha-roopa-sadguru-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,19 @@ Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the
 
 - [▶ 401 - Krishna Rama Govinda Gokula Nandana Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=VQNIxDfHeo0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752898049794.mp3) · [Source](https://www.sssmediacentre.org/listen/09-krishna-rama-govinda-gokula-nandana-gopala)
+- **Prasanthi Mandir** (22 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742615992871.mp3) · [Source](https://www.sssmediacentre.org/listen/07-krishna-rama-govinda-gokula-nandana-gopala)
+- **Prasanthi Mandir** (26 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735185941431.mp3) · [Source](https://www.sssmediacentre.org/listen/07-krishna-rama-govinda-gokula-nandana-gopala-676232d01aa241f9f9c55fdf)
+- **Prasanthi Mandir** (1 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2014_01_01_05_KRISHNA_RAMA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_10_KRISHNA_RAMA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-5f6d81e29e4c999cabb090aa)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_42_KRISHNA_ATP_KRISHNA_RAMA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-5f6d81e29e4c999cabb090a9)
+- **Prasanthi Mandir** (6 Sep 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_09_06_05_KRISHNA_RAMA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-5f6d81e29e4c999cabb090a8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/401%20-%20Krishna%20Rama%20Govinda%20Gokula%20Nandana%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-5f6d81e39e4c999cabb09a57)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320336308.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695787299279.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-rama-govinda-gokula-nandana-gopala-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

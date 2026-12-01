@@ -39,6 +39,14 @@ O Lord Narayana, the one who is free of all blemishes and the remover of fear a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/alakh-niranjana-bhava-bhaya-bhanjana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1761019384583.mp3) · [Source](https://www.sssmediacentre.org/listen/08-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan)
+- **Prasanthi Mandir** (12 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754971534364.mp3) · [Source](https://www.sssmediacentre.org/listen/09-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741093221011.mp3) · [Source](https://www.sssmediacentre.org/listen/13-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan)
+- **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737345866712.mp3) · [Source](https://www.sssmediacentre.org/listen/09-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-678db9d0f96871645cfb9992)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733142968221.mp3) · [Source](https://www.sssmediacentre.org/listen/13-alakh-niranjana-bhava-bhaya-bhanjana-narayan-narayan-674340831aa2411b96c55bd9)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -47,6 +47,18 @@ O Lord Sai, You are the personification of all Names (of Gods), You live in eve
 - **Karaoke** (Reference Track 6 Pancham / A): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Sarva%20Naama%20Swaroopam%20Sai%20baba.mp3)
 - **Karaoke** (Gents Pitch 6 Pancham / A (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Sarva%20Naama%20Swaroopam%20Sai%20Baba%20-%20Karaoke%20-%206P%20Amaj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754655462461.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sarva-nama-swaroopam-sai-baba)
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742269617102.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sarva-nama-swaroopam-sai-baba)
+- **Prasanthi Mandir** (9 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731466509168.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sarva-nama-swaroopam-sai-baba-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (7 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_07_05_SARVA_NAMA_SWAROOPAM_SAI_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL13_07_SARVANAMA_SWARUPAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba-5f6d81e29e4c999cabb09608)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699691689.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705446307.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575256489.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873465832.mp3) · [Source](https://www.sssmediacentre.org/listen/sarva-nama-swaroopam-sai-baba-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

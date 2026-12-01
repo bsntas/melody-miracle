@@ -45,6 +45,16 @@ Glory to the Lord of Mathura, Lord Krishna, also known as Mukunda and Madhusud
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mathuradhipathey-krishna-mukunda.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745639178421.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mathuradhipate-krishna-mukunda-680c3dc8c944ee831ba9d651)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_08_KRISHNA_MATHURADHIPATE_KRISHNA_MUKUNDA.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda)
+- **Prasanthi Mandir** (28 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_28_03_KRISHNA_MATHURADHIPATE_KRISHNA_MUKUNDA.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda-5f6d81e29e4c999cabb091b2)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696645953768.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747019301.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697071625.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695864277026.mp3) · [Source](https://www.sssmediacentre.org/listen/mathuradhipate-krishna-mukunda-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

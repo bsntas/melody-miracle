@@ -47,6 +47,21 @@ Victory to the Lords of Lords, Lord Gajanana, the elephant-faced Lord, the belov
 
 - [▶ 278 - Gajavadana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=KxHIpegnt70)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750420260231.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajavadana-gajanana-gauri-tanaya-gajanana-jai-jai-jai-jai-gajanana-6810ae1bc944ee7046a9d721)
+- **Prasanthi Mandir** (28 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748405200320.mp3) · [Source](https://www.sssmediacentre.org/listen/10-gajavadana-gajanana-gauri-tanaya-gajanana-jai-jai-jai-jai-gajanana)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737633136623.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajavadana-gajanana-gauri-tanaya-gajanana-jai-jai-jai-jai-gajanana-678f7c0df96871c10bfb99e5)
+- **Prasanthi Mandir** (6 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_06_01_GANESHA_GAJAVADANA_GAJANANA_GOURI_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-5f6d81e29e4c999cabb08bd3)
+- **Prasanthi Mandir** (25 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_25M_01_GANESHA_JUSTA_GAJAVADANA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-5f6d81e29e4c999cabb08bd2)
+- **Prasanthi Mandir** (25 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_25_01_GANESHA_OM_PRASAD_GAJAVADANA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-5f6d81e29e4c999cabb08bd1)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/278_Gajavadana%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694396085166.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-jai-jai-jai-jai-gajanana-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775238617.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-jai-jai-jai-jai-gajanana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714704542934.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-jai-jai-jai-jai-gajanana-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081157412.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-jai-jai-jai-jai-gajanana-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_015_Gajavadhana%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/gajavadana-gajanana-gouri-tanaya-5f6d81e29e4c999cabb08bd4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

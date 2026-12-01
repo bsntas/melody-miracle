@@ -54,6 +54,24 @@ The name of Ram is highly auspicious. Lord Rama is the life of the universal Mot
 
 - [▶ 208 - Ram Ram Ram Paramasumangala Ram Ram Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=A_4IpZ_rCpQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757679715019.mp3) · [Source](https://www.sssmediacentre.org/listen/10-ram-ram-ram-parama-sumangala-ram-ram-ram)
+- **Prasanthi Mandir** (9 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754743337678.mp3) · [Source](https://www.sssmediacentre.org/listen/17-ram-ram-ram-parama-sumangala-ram-ram-ram)
+- **Prasanthi Mandir** (21 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753102001692.mp3) · [Source](https://www.sssmediacentre.org/listen/19-ram-ram-ram-parama-sumangala-ram-ram-ram-687e266791f40446c671ec58)
+- **Prasanthi Mandir** (9 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749474361305.mp3) · [Source](https://www.sssmediacentre.org/listen/13-ram-ram-ram-parama-sumangala-ram-ram-ram)
+- **Prasanthi Mandir** (7 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749301898304.mp3) · [Source](https://www.sssmediacentre.org/listen/12-ram-ram-ram-parama-sumangala-ram-ram-ram-68441edcc944ee7d86a9db9d)
+- **Prasanthi Mandir** (8 Apr 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744084725923.mp3) · [Source](https://www.sssmediacentre.org/listen/07-ram-ram-ram-parama-sumangala-ram-ram-ram-67f48d83c944ee4e03a9d44c)
+- **Prasanthi Mandir** (20 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742477699856.mp3) · [Source](https://www.sssmediacentre.org/listen/36-ram-ram-ram-parama-sumangala-ram-ram-ram)
+- **Prasanthi Mandir** (3 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738555384668.mp3) · [Source](https://www.sssmediacentre.org/listen/08-ram-ram-ram-parama-sumangala-ram-ram-ram)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737635221488.mp3) · [Source](https://www.sssmediacentre.org/listen/12-ram-ram-ram-parama-sumangala-ram-ram-ram-678f7d0ef96871227ffb99f0)
+- **Prasanthi Mandir** (16 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737032269510.mp3) · [Source](https://www.sssmediacentre.org/listen/13-ram-ram-ram-parama-sumangala-ram-ram-ram-6788a811f9687183b7fb990a)
+- **Prasanthi Mandir** (11 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733920642269.mp3) · [Source](https://www.sssmediacentre.org/listen/16-ram-ram-ram-parama-sumangala-ram-ram-ram-bhajan-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (3 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_03_41_RAMA_RAM_3_PARAMA_SUMANGALA_RAM_3.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-ram-ram-parama-sumangala-5f6d81e29e4c999cabb0949d)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749245971.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-ram-ram-parama-sumangala-ram-ram-ram-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/208_Ram%20Ram%20Ram%20Paramasumangala%20Ram%20Ram%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-ram-ram-parama-sumangala)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958331195.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-ram-ram-parama-sumangala-ram-ram-ram-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

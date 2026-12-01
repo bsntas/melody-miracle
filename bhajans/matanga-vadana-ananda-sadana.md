@@ -49,6 +49,25 @@ Salutations to Lord Ganesha, the one with the face of elephant (Matanga), who i
 
 - [▶ 44 - Matanga Vadana Ananda Sadana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8KwYjoyMhsE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757475431335.mp3) · [Source](https://www.sssmediacentre.org/listen/02-matanga-vadana-ananda-sadana)
+- **Prasanthi Mandir** (25 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745552252183.mp3) · [Source](https://www.sssmediacentre.org/listen/01-matanga-vadana-ananda-sadana-67de3033c944ee9b27a9d218)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741263899824.mp3) · [Source](https://www.sssmediacentre.org/listen/01-matanga-vadana-ananda-sadana-67a81e23f968712f87fb9d15)
+- **Prasanthi Mandir** (7 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736220964581.mp3) · [Source](https://www.sssmediacentre.org/listen/01-matanga-vadana-ananda-sadana-677a8b8ff9687167fcfb97a0)
+- **Prasanthi Mandir** (25 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732536993782.mp3) · [Source](https://www.sssmediacentre.org/listen/01-matanga-vadana-ananda-sadana-6743d70a1aa241653dc55c3f)
+- **Prasanthi Mandir** (10 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_10_01_GANESHA_MATANGA_VADANA_ANANDA_SADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-5f6d81e29e4c999cabb091a9)
+- **Prasanthi Mandir** (21 Apr 2002 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2002_04_21_01_GANESHA_MATANGA%20VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-5f6d81e29e4c999cabb091a5)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746961947.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/44_Matanga%20Vadana%20Ananda.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320706273.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228346391.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956512164.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-sung-by-sumukh-nandan)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_07_01_OMKAR_GANESHA_MATANGA_VADANA.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-5f6d81e29e4c999cabb091a6)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_082_Mathanga%20Vadhana%20Maam%20Palaya.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-5f6d81e29e4c999cabb091aa)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712263527.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_117_MATANG_VADANA_ANAND.mp3) · [Source](https://www.sssmediacentre.org/listen/matanga-vadana-ananda-sadana-5f6d81e29e4c999cabb091ac)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

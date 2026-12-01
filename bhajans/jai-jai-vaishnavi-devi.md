@@ -51,6 +51,27 @@ Victory to Mother Sai, Mother of the Universe. She is none other than Mother Vai
 
 - [▶ 387 - Jai Jai Vaishnavi Devi Ma | Radio Sai Bhajans](https://www.youtube.com/watch?v=c8DKiyj95zg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760271280394.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma)
+- **Prasanthi Mandir** (30 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759237302818.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma)
+- **Prasanthi Mandir** (3 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751545414795.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma-68665e6ec944ee4c4aa9dea3)
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747660001438.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma-6829b639c944ee56f3a9d95b)
+- **Prasanthi Mandir** (17 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744861669222.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma)
+- **Prasanthi Mandir** (3 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741004697033.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737893699747.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jai-jai-vaishnavi-devi-ma-jai-jai-vaishnavi-devi-ma-67961676f968714e63fb9a59)
+- **Prasanthi Mandir** (28 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_28_14_DEVI_JAI_2_VAISHNAVI_DEVI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08ecd)
+- **Prasanthi Mandir** (20 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_20_22_DEVI_JAI_JAI_VAISHNAVI_DEVI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08ecc)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694683255838.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/387%20-%20Jai%20Jai%20Vaishnavi%20Devi%20Ma.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb09a49)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225362587.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472207995.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-sung-by-abishek-h)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20011_07_DEVI_JAI%20JAI%20VAISHNAVI.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08eca)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL01_03_DEVI_SHREYA_JAI_JAI_VAISHNAVI.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08ecb)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_224_JAI_JAI_VAISHNAVI_DEVI.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08ece)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_98_JAI_JAI_VAISHNAVI_DEVI_MAA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_070_JAI_JAI_VAISHNAVI_DEVI.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-jai-vaishnavi-devi-ma-5f6d81e29e4c999cabb08ecf)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

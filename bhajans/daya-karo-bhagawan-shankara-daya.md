@@ -47,6 +47,13 @@ Show us Your compassion, O Lord Shankara, the blue-throated one who adorns the s
 
 - [▶ 2198 - Daya Karo Bhagawan Shankara Daya Karo Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uJ0jyROywg8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754827743988.mp3) · [Source](https://www.sssmediacentre.org/listen/05-daya-karo-bhagawan-shankara-daya-karo-bhagawan)
+- **Prasanthi Mandir** (20 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747713396095.mp3) · [Source](https://www.sssmediacentre.org/listen/06-daya-karo-bhagawan-shankara-daya-karo-bhagawan)
+- **Prasanthi Mandir** (14 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739539788009.mp3) · [Source](https://www.sssmediacentre.org/listen/16-daya-karo-bhagawan-shankara-daya-karo-bhagawan)
+- **Prasanthi Mandir** (21 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734753394073.mp3) · [Source](https://www.sssmediacentre.org/listen/06-daya-karo-bhagawan-shankara-daya-karo-bhagawan-6760e3f41aa2411e06c55f39)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

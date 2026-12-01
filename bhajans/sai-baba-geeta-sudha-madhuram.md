@@ -39,6 +39,18 @@ The nectarine words of wisdom and the melodies that flow from Lord Sai Baba conf
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-geeta-sudha-madhuram.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747971660285.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sai-baba-geeta-sudha-madhuram-madhuram-anandam-682a9389c944ee5381a9d999)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745584404700.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sai-baba-geeta-sudha-madhuram-madhuram-anandam)
+- **Prasanthi Mandir** (19 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734580185977.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sai-baba-geeta-sudha-madhuram-madhuram-anandam-675eefc21aa241e132c55efe)
+- **Prasanthi Mandir** (23 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_23M_02_SAI_ASHWATH_SAI_BABA_GEETHA_SUDHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-5f6d81e29e4c999cabb09530)
+- **Prasanthi Mandir** (108 Moments · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_108_MOMENTS_03_SAI_BABA_GITA_SUDHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-5f6d81e29e4c999cabb0952e)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL16_05_SAI_BABA_GEET_SUDHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233989360.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-madhuram-madhuram-sung-by-s-ravi-kumar-64fbf5852c913054f968e662)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234014154.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-madhuram-madhuram-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694574839864.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-geetha-sudha-madhuram-madhuram-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

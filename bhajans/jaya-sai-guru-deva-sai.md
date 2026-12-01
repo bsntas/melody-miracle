@@ -55,6 +55,20 @@ There is no salvation without Your Service, O Preceptor Sai. Grace me with You
 
 - [▶ 393 - Jaya Sai Guru Deva Sai Guru Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=bk0LKMmBGrc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758629610598.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-sai-gurudeva-sai-gurudeva)
+- **Prasanthi Mandir** (12 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752323844805.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-sai-gurudeva-sai-gurudeva)
+- **Prasanthi Mandir** (26 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750910689395.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-sai-gurudeva-sai-gurudeva-685caa42c944ee02aaa9ddc4)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747399474687.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-sai-gurudeva-sai-gurudeva)
+- **Prasanthi Mandir** (27 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740658431884.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-sai-gurudeva-sai-gurudeva-67c04bde9e3684298befe17e)
+- **Prasanthi Mandir** (20 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734697198116.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-sai-gurudeva-sai-gurudeva)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02M_07_JAYA_SAI_GURU_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-guru-deva-5f6d81e29e4c999cabb08fd8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/393%20-%20Jaya%20Sai%20Guru%20Deva%20Sai%20Guru%20Deva%20Radio%20Sai%20Bhajans.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-guru-deva-5f6d81e39e4c999cabb09a4f)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_241_JAYA_SAI_GURU_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-guru-deva-5f6d81e29e4c999cabb08fd9)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_70_JAYA_SAI_GURU_DEVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-guru-deva-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_053_JAYA_SAI_GURU_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-sai-guru-deva-5f6d81e29e4c999cabb08fda)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

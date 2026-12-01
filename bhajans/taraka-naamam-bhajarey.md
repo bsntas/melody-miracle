@@ -45,6 +45,10 @@ O Mind, chant the Holy Name of Lord Sai Rama that liberates one from the cycle o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/taraka-naamam-bhajarey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_08_12_SAI_TARAKA_NAMAM_BHAJARE_MANASA_SAI_RAM_3.mp3) · [Source](https://www.sssmediacentre.org/listen/taraka-namam-bhajare-manasa)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

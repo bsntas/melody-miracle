@@ -46,6 +46,16 @@ Chant the names of Lord Gopala (Krishna). Gopala is the dear son of Mother Deva
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bala-gopala-sai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752754709862.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bala-gopala-sai-bala-gopala)
+- **Prasanthi Mandir** (2 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746157903443.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bala-gopala-sai-bala-gopala)
+- **Prasanthi Mandir** (25 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_25_10_KRISHNA_BALAGOPALA_SAI_BALAGOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala-5f6d81e29e4c999cabb089f9)
+- **Prasanthi Mandir** (19 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_19_11_KRISHNA_BALAGOPALA_SAI_BALAGOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala-5f6d81e29e4c999cabb089f8)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468764658.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala-sung-by-abishek-h)
+- **Album** (Mata Mata): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_MATA_MATA_03_BALA_GOPALA_SAI_BALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala-5f6d81e29e4c999cabb089f6)
+- **Album** (Sai Suman): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMAN_07_SAI_BALA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bala-gopala-sai-bala-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

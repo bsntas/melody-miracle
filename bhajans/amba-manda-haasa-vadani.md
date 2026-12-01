@@ -49,6 +49,32 @@ Worship the auspicious Mother of the Universe, Mother Sai who has an enchanting 
 - [▶ 1137 - Amba Mandahasa Vadani Manohari Sai Jagat Janani | Sri Sathya Sai Bhajans #devibhajan](https://www.youtube.com/watch?v=3LBKWyIBRSs)
 - [▶ Amba Mandahasa Vadani | Instrumental Veena Devi Bhajans | Dasara Special | Nadasudha #1](https://www.youtube.com/watch?v=7-kCO2P1r9w)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757735338381.mp3) · [Source](https://www.sssmediacentre.org/listen/07-amba-mandahasa-vadani-manohari-sai-jagat-janani)
+- **Prasanthi Mandir** (31 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753934132283.mp3) · [Source](https://www.sssmediacentre.org/listen/05-amba-mandahasa-vadani-manohari-sai-jagat-janani)
+- **Prasanthi Mandir** (2 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746157258306.mp3) · [Source](https://www.sssmediacentre.org/listen/02-amba-mandahasa-vadani-manohari-sai-jagat-janani-68142c6dc944ee02d2a9d76a)
+- **Prasanthi Mandir** (17 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742214898134.mp3) · [Source](https://www.sssmediacentre.org/listen/03-amba-mandahasa-vadani-manohari-sai-jagat-janani)
+- **Prasanthi Mandir** (29 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735444077607.mp3) · [Source](https://www.sssmediacentre.org/listen/04-amba-mandahasa-vadani-manohari-sai-jagat-janani)
+- **Prasanthi Mandir** (26 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732623043529.mp3) · [Source](https://www.sssmediacentre.org/listen/03-amba-mandahasa-vadani-manohari-sai-jagat-janani-6743da951aa241792bc55c5b)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20M_04_DEVI_SUBASH_AMBA_MANDAHASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb08974)
+- **Prasanthi Mandir** (17 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_17M_04_DEVI_ASHWATH_AMBA_MANDAHASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb08973)
+- **Prasanthi Mandir** (16 Sep 2004): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TN_2004_09_16_03_DEVI_AMBA_MANDAHASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412125668.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694679584202.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694516911789.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694268645737.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714703852862.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430777211.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779328371.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886492912.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-sung-by-sumukh-nandan)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_06_DEVI_AMBA_MANDAHASA.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb0896f)
+- **Album** (Ocean of Love): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OCEAM_OF_LOVE_PREMA_08_DEVI_AMBA_MANDAHASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb08970)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_15_DEVI_AMBA_MANDA_HASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb08971)
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_12_DEVI_AMBA_MANDAHASA_VADANI.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81f39e4c999cabb0f57b)
+- **Instrumental** (Veena): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_03_DEVI_AMBA_MANDAHASA.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81f39e4c999cabb0f8de)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_048_Amba%20Mandahasa%20Vadhanee%20Manohari.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-mandahasa-vadani-5f6d81e29e4c999cabb08975)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

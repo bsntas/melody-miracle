@@ -42,12 +42,29 @@ Always immerse (wash sins away) yourself in the name of Lord Govinda. Always cha
 ## Audio
 
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govindethi-sada-snanam.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_449_GOVINDETI_SADA.mp3)
 
 ## Video
 
 - [▶ 1652 - Govindethi Sada Snanam | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RCknsZVn4GY)
 - [▶ 230 - Govindethi Sada Snanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=le0ZbmqsalU)
+
+## Media Centre
+
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1449300551_000020.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_GOVINDETI%20SADA.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-5f6d81e29e4c999cabb08ce4)
+- **Prasanthi Mandir** (24 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750768114868.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govindeti-sada-snanam)
+- **Prasanthi Mandir** (17 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744892296696.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govindeti-sada-snanam-in-divine-voice)
+- **Prasanthi Mandir** (26 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742994173550.mp3) · [Source](https://www.sssmediacentre.org/listen/13-govindeti-sada-snanam)
+- **Prasanthi Mandir** (26 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737894601118.mp3) · [Source](https://www.sssmediacentre.org/listen/15-govindeti-sada-snanam-in-divine-voice)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571694617.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/230_Govindethi%20Sada%20Snanam.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-5f6d81e29e4c999cabb099ac)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694156980.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784466749.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081753062.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_449_GOVINDETI_SADA.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-5f6d81e29e4c999cabb08ce5)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616568498442.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-605ae0b25fd1ed6f425fe849)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704545224064.mp3) · [Source](https://www.sssmediacentre.org/listen/govindethi-sada-snanam)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_285_GOVINDETI_SADA.mp3) · [Source](https://www.sssmediacentre.org/listen/govindeti-sada-snanam-5f6d81e29e4c999cabb08ce6)
 
 ---
 

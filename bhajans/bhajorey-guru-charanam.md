@@ -40,6 +40,10 @@ Sai Guru Charanam Sada Namami [ Sri Guru ... ]
 
 I worship and bow at the lotus feet of Sai Sadguru and always repeat His name mentally.
 
+## Media Centre
+
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL02_03_MANASA_BHAJARE_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-guru-charanam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,11 @@ Karunamayi Sathya Sayeeshwari
 
 O Mother Sai, You are the Mother to the entire world, You are the form of Pranava (Primordial Sound, Om) and You are the very life. O Embodiment of wisdom, You grant us the knowledge and wisdom. O Daughter of Dhaksha (Goddess Parvathi), You are the most beautiful one in all the three worlds. You are Bhagawathi, Bharati and Narayani. O Goddess of the entire world, You enchant the whole world. O Mother Sathya Sai, You are the embodiment of compassion.
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752667704193.mp3) · [Source](https://www.sssmediacentre.org/listen/04-devi-jagat-janani-sai-mata-6877814d91f4041ea171ebb8)
+- **Prasanthi Mandir** (20 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747744749349.mp3) · [Source](https://www.sssmediacentre.org/listen/03-devi-jagat-janani-sai-mata)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -51,11 +51,23 @@ Awake us to the inner reality, O bestower of auspiciousness, the supreme Lord w
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jago-jago-jago-shankara.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_435_JAGO_JAGO_SHANKARA.mp3)
 
 ## Video
 
 - [▶ 537 - Jago Jago Jago Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fylNz5M_6RY)
+
+## Media Centre
+
+- **Prasanthi Mandir** (13 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760326913453.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jago-jago-jago-shankara)
+- **Prasanthi Mandir** (26 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756180413738.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jago-jago-jago-shankara)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747399142767.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jago-jago-jago-shankara)
+- **Prasanthi Mandir** (21 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742560225133.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jago-jago-jago-shankara)
+- **Prasanthi Mandir** (5 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733370419094.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jago-jago-jago-shankara-6743354c1aa2413a71c55b98)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045828107.mp3) · [Source](https://www.sssmediacentre.org/listen/jago-jago-jago-shankara-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696040921165.mp3) · [Source](https://www.sssmediacentre.org/listen/jago-jago-jago-shankara-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695535587.mp3) · [Source](https://www.sssmediacentre.org/listen/jago-jago-jago-shankara-sung-by-prajal-chettri)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_435_JAGO_JAGO_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jago-jago-jago-shankara-5f6d81e29e4c999cabb08e8c)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_269_JAGO_JAGO_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jago-jago-jago-shankara)
 
 ---
 

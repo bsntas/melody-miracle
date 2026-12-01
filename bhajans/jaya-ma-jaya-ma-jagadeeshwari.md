@@ -48,6 +48,23 @@ Victory to Mother Sai who is the Goddess of the Universe. She is the Supreme One
 - [▶ 2077 - Jaya Maa Jaya Maa Jagadeeshwari Sai Maa | Ladies Day Special Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sCkMv4Dnrco)
 - [▶ 352 - Jaya Ma Jaya Ma Jagadeeshwari Sai Ma Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=dTVLs9KRd44)
 
+## Media Centre
+
+- **Prasanthi Mandir** (11 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749645518947.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-ma-jaya-ma-jagadeeshwari-sai-ma-68495d68c944ee3890a9dc04)
+- **Prasanthi Mandir** (18 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744979286058.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-ma-jaya-ma-jagadeeshwari-sai-ma-68023bcbc944eeb2faa9d588)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739275641483.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-ma-jaya-ma-jagadeeshwari-sai-ma-67a746daf96871b234fb9c94)
+- **Prasanthi Mandir** (13 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734091106595.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-ma-jaya-ma-jagadeeshwari-sai-ma-675877181aa241536cc55da7)
+- **Prasanthi Mandir** (22 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_22_02_DEVI_JAYA_MA_2_JAGADEESHWARI_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-5f6d81e29e4c999cabb08fab)
+- **Prasanthi Mandir** (30 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_30_03_DEVI_JAYA_MA_2_JAGADEESHWARI_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-5f6d81e29e4c999cabb08faa)
+- **Prasanthi Mandir** (3 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_03M_02_DEVI_ASHWATH_JAYA_MA_2_JAGADEESWARI_SAI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-5f6d81e29e4c999cabb08fa9)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/352%20-%20Jaya%20Ma%20Jaya%20Ma%20Jagadeeshwari%20Sai%20Ma.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694319046453.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226436640.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786546144.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_216_JAI_MA_JAI_MA_JAGADEESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-5f6d81e29e4c999cabb08fac)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_114_JAYA_MAA_JAYA_MAA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-bhajan-tutor-telugu-5ff5627774d48dd3c9beacc1)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_077_JAI_MA_JAI_MA_JAGADEESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ma-jaya-ma-jagadeeshwari-sai-ma-5f6d81e29e4c999cabb08fad)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,21 @@ Salutations to you Oh beautiful Lord Sai Krishna. you were worshipped by Gopikas
 
 - [▶ 1196 - Mukunda Madhava Murali Manohara Govardhana Giridhari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aj4QL0YHB0k)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756094695006.mp3) · [Source](https://www.sssmediacentre.org/listen/09-mukunda-madhava-murali-manohara-govardhana-giridhari)
+- **Prasanthi Mandir** (1 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738382517723.mp3) · [Source](https://www.sssmediacentre.org/listen/08-mukunda-madhava-murali-manohara-govardhana-giridhari)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467420581.mp3) · [Source](https://www.sssmediacentre.org/listen/56-mukunda-madhava-murali-manohara-gowardhana-giridhari-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (28 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_28_07_SAI_MURALI_KRISHNA_MUKUNDA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-5f6d81e29e4c999cabb091d2)
+- **Prasanthi Mandir** (4 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_04_37_KRISHNA_MUKUNDA_MADHAVA_MURALI_MANOHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-5f6d81e29e4c999cabb091d1)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_11_KRISHNA_MUKUNDA_MADHAVA_MURALI_MANOHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-5f6d81e29e4c999cabb091d0)
+- **Prasanthi Mandir** (8 Sep 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2003_09_08_DEVOTEES_07_MUKUNDA%20MADHAV.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320847425.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-gowardhana-giridhari-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695866422355.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-gowardhana-giridhari-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_174_MUKUNDA_MADAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-5f6d81e29e4c999cabb091d3)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_135_MUKUNDA_MADHAVA_MURALI_MANOHARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_018_MUKUNDAMADAVA_MURALIMANOHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mukunda-madhava-murali-manohara-5f6d81e29e4c999cabb091d4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

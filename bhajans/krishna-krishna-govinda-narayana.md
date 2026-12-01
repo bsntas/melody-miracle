@@ -47,6 +47,19 @@ Chant the Name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krish
 
 - [▶ 763 - Krishna Krishna Govinda Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_L0zymFEOWQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757678726274.mp3) · [Source](https://www.sssmediacentre.org/listen/05-krishna-krishna-govinda-narayana)
+- **Prasanthi Mandir** (5 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751688244822.mp3) · [Source](https://www.sssmediacentre.org/listen/16-krishna-krishna-govinda-narayana)
+- **Prasanthi Mandir** (13 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749817250909.mp3) · [Source](https://www.sssmediacentre.org/listen/07-krishna-krishna-govinda-narayana)
+- **Prasanthi Mandir** (7 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738930499111.mp3) · [Source](https://www.sssmediacentre.org/listen/05-krishna-krishna-govinda-narayana-679d9d3ff96871514bfb9bbe)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20M_07_KRISHNA_OM_PRASAD_KRISHNA_2_GOVINDA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana)
+- **Prasanthi Mandir** (18 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_18M_07_KRISHNA_SPRA_KRISHNA_2_GOVINDA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana-5f6d81e29e4c999cabb09083)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_08_KRISHNA_BRC_KRISHNA_KRISHNA_GOVINDA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana-5f6d81e29e4c999cabb09082)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227267369.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486903529.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695787153416.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-narayana-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

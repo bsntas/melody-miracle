@@ -52,6 +52,19 @@ Salutations at Your divine lotus feet Oh Lord Sai, You are the upholder of the "
 
 - [▶ 2679 - Sanathana Sarathe Sayeesha | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f8KPbDX2K9k)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759981312250.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sanathana-sarathe-sayeesha)
+- **Prasanthi Mandir** (26 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748231300079.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sanathana-sarathe-sayeesha-6833cd7bc944ee4537a9da02)
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724625867.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sanathana-sarathe-sayeesha)
+- **Prasanthi Mandir** (23 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737633310886.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sanathana-sarathe-sayeesha-678f7c39f968712001fb99e6)
+- **Prasanthi Mandir** (30 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_30_02_SAI_SANATHANA_SARATHE_SAYEESHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497034109.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958873378.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha-sung-by-sumukh-nandan-651647593343df4e9b43c3ba)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_206_SANATHANA_SARATHEY_SAYEESHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha-5f6d81e29e4c999cabb095e0)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_108_SANATHANA_SARATHE_SAYISHA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_088_SANATHANA_SARATHEY_SAYEESHA.mp3) · [Source](https://www.sssmediacentre.org/listen/sanathana-sarathe-sayeesha-5f6d81e29e4c999cabb095e1)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

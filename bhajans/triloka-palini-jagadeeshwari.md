@@ -47,6 +47,28 @@ Oh Mother Sayeeshwari, the protector of the three worlds, one who is always blis
 
 - [▶ 32 - Triloka Palini Jagadeeshwari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5A5lDzZ91ls)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759580982212.mp3) · [Source](https://www.sssmediacentre.org/listen/11-triloka-palini-jagadeeshwari)
+- **Prasanthi Mandir** (18 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755520015295.mp3) · [Source](https://www.sssmediacentre.org/listen/10-triloka-palini-jagadeeshwari)
+- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749388260684.mp3) · [Source](https://www.sssmediacentre.org/listen/12-triloka-palini-jagadeeshwari)
+- **Prasanthi Mandir** (29 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745898929462.mp3) · [Source](https://www.sssmediacentre.org/listen/06-triloka-palini-jagadeeshwari)
+- **Prasanthi Mandir** (5 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741147003252.mp3) · [Source](https://www.sssmediacentre.org/listen/06-triloka-palini-jagadeeshwari-67a81a7af968712d04fb9cf3)
+- **Prasanthi Mandir** (5 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736050400348.mp3) · [Source](https://www.sssmediacentre.org/listen/16-triloka-palini-jagadeeshwari-676507781aa24178e9c56107)
+- **Prasanthi Mandir** (18 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734494005618.mp3) · [Source](https://www.sssmediacentre.org/listen/06-triloka-palini-jagadeeshwari-675eeb101aa2418dacc55edc)
+- **Prasanthi Mandir** (11 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_11_AKHANDA_BHAJAN_18_DEVI_ATP_TRILOKA_PALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097db)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750434148.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-jagadeeshwari-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/32_Triloka%20Palini%20Jagadeeshwari.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb098e6)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694403578933.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-jagadeeshwari-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246233971.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-jagadeeshwari-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20001_04_DEVI_TRILOKA%20PALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097d8)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_28_DEVI_TRILOKA%20PALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097da)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_KARTHIK_DEVI_TRILOKA%20PAALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097dc)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_DEVI_TRILOKA%20PAALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097de)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_07_02_DEVI_TRILOKAPALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097d9)
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_11_DEVI_TRILOKA_PALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_009_Triloka%20Palini%20Jagadeeswaree.mp3) · [Source](https://www.sssmediacentre.org/listen/triloka-palini-5f6d81e29e4c999cabb097e0)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,17 @@ We bow to the Lord of Yogis, Lord Sai who is beyond time and who is the embodime
 
 - [▶ 1027 - Kalatitaya Siddhi Rupaya | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=53JSdhTdF70)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_02_24_SHIVA_ATP_KALATITAYA_SIDDHI_ROOPAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb0900e)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_15_SHIVA_KALATITAYA_SIDDHI_ROOPAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb0900d)
+- **Prasanthi Mandir** (24 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_24_05_SHIVA_KAALAATHEETHAAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb0900c)
+- **Prasanthi Mandir** (24 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_24_09_SHIVA_OM_PRASAD_KALATITAYA_SIDHIRUPAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb0900b)
+- **Prasanthi Mandir** (Bhajan Albums · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_1979_BRN_STUDENTS_05_KALATITAYA_SIDDHIRUPAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_361_KALATEETAYA_SIDDHI_ROOPAY.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb0900f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707923910790.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateetaya-siddi-roopaya)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_217_KALATEETAYA_SIDDHI_ROOPAY.mp3) · [Source](https://www.sssmediacentre.org/listen/kalateethaya-siddiroopaya-5f6d81e29e4c999cabb09010)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

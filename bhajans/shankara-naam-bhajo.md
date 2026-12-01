@@ -47,6 +47,17 @@ Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the o
 
 - [▶ 223 - Shankara Nam Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=PS5uJfvvz28)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_26_07_SHIVA_SHANKARA_NAM_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-5f6d81e29e4c999cabb0968b)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/223_Shankara%20Nam%20Bhajo.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497116059.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235638407.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_02_21_SHIVA_SHANKARA%20NAM%20BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-5f6d81e29e4c999cabb09689)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_ASHWIN_SHIVA_SHANKAR%20NAAM%20BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-5f6d81e29e4c999cabb0968c)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_142_Shankara%20Naam%20Bhajo.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-5f6d81e29e4c999cabb0968e)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_33_SHANKARA_NAMA_BHAJO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-nam-bhajo-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

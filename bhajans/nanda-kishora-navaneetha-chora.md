@@ -41,6 +41,10 @@ Brindavana Sai Kanhaiya [ Narayana Hari ... ]
 
 O Lord Krishna, the son of Nanda and the one who stole butter, You are the Lord in whom all beings take refuge. O Lord Vishnu, You are the Lord of Goddess Lakshmi. You play soulful music on the flute. You annihilated the demon Madhu. O Lord, You stole the hearts of the Gopis, You are the child of Brindavan and the one who has incarnated as Lord Sai.
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753675380450.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nanda-kishora-navaneeta-chora-narayana-hari-madhava)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

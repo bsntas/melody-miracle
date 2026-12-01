@@ -49,6 +49,14 @@ Victory to Lord Sathya Sai, the incarnation of Supreme Love and the complete man
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-sai-ram-jai-sai-0.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749216539392.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jai-sai-ram-jai-sai-ram-premavatara-sai-avatara)
+- **Prasanthi Mandir** (10 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746848589461.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jai-sai-ram-jai-sai-ram-premavatara-sai-avatara)
+- **Prasanthi Mandir** (28 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_28_07_JAI_SAI_RAM_2_PREMAVATARA_SAI_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-sai-ram-jai-sai-ram-premavatara-sai-avatara)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_21_RAMA_KRISHNA_SAI_JAI_SAI_RAM_2_PREMAVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-sai-ram-jai-sai-ram-premavatara-sai-avatara-5f6d81e29e4c999cabb08ed5)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046070436.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-sai-ram-jai-sai-ram-premavatara-sai-avatara-sung-by-ameya-deshpandey)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

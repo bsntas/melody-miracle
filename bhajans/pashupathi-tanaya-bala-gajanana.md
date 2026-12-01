@@ -51,6 +51,30 @@ Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced
 
 - [▶ 02 - Pashupati Tanaya Bala Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YyDptN7bgA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743046644857.mp3) · [Source](https://www.sssmediacentre.org/listen/01-pashupati-tanaya-bala-gajanana-67c51e519e36843106efe249)
+- **Prasanthi Mandir** (25 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737776209144.mp3) · [Source](https://www.sssmediacentre.org/listen/01-pashupati-tanaya-bala-gajanana-67945869f9687168fffb9a27)
+- **Prasanthi Mandir** (26 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735216430682.mp3) · [Source](https://www.sssmediacentre.org/listen/11-pashupati-tanaya-bala-gajanana)
+- **Prasanthi Mandir** (19 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734580175001.mp3) · [Source](https://www.sssmediacentre.org/listen/01-pashupati-tanaya-bala-gajanana-675eefde1aa2410599c55eff)
+- **Prasanthi Mandir** (4 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_04_01_GANESHA_PASHUPATI_TANAYA_BALA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-5f6d81e29e4c999cabb09362)
+- **Prasanthi Mandir** (25 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_25_01_GANESHA_PASHUPATI_TANAYA_BALA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-5f6d81e29e4c999cabb09361)
+- **Prasanthi Mandir** (27 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_27_01_GANESHA_OM_P_PASHUPATHI_TANAYA_BALA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-5f6d81e29e4c999cabb09360)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL10_01_GANESHA_PASHUPATI_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-5f6d81e29e4c999cabb0935e)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646615577.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/02_Pashupati%20Tanaya%20Bala%20Gajananana.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-5f6d81e29e4c999cabb098c8)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321656073.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698247942.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231096077.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957591331.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-sung-by-sumukh-nandan)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20055_02_GANESHA_PASUPATHI%20TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_01_GANESHA_PASHUPATI_TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-5f6d81e29e4c999cabb0935f)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V057_01_PASHUPATHI%20TANAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_268_PASHUPATI_TANAYA_BAAL_GAJANAN.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616655753980.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-605c358a5fd1ed74b25fe855)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_91_PASHUPATHI_TANAYA_BALA_GAJANANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupathi-tanaya-bala-gajanana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_098_PASHUPATI_TANAYA_BAAL_GAJANAN.mp3) · [Source](https://www.sssmediacentre.org/listen/pashupati-tanaya-bala-gajanana-5f6d81e29e4c999cabb09364)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

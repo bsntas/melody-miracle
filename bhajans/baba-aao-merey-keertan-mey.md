@@ -50,6 +50,16 @@ O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us
 
 - [▶ 351 - Baba Aao Mere Kirtan Mein | Radio Sai Bhajans](https://www.youtube.com/watch?v=fzNBP7CXKWE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744980208584.mp3) · [Source](https://www.sssmediacentre.org/listen/06-baba-aao-mere-keertan-mein-68023b83c944ee055aa9d584)
+- **Prasanthi Mandir** (20 Nov 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733969779073.mp3) · [Source](https://www.sssmediacentre.org/listen/02-baba-aao-mere-keertan-mein)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520462130.mp3) · [Source](https://www.sssmediacentre.org/listen/baba-aao-mere-keerthan-mein-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563390659.mp3) · [Source](https://www.sssmediacentre.org/listen/baba-aao-mere-keerthan-mein-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/351%20-%20Baba%20Aao%20Mere%20Kirtan%20Mein.mp3) · [Source](https://www.sssmediacentre.org/listen/baba-aao-mere-keerthan-mein-5f6d81e29e4c999cabb09a25)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751767480.mp3) · [Source](https://www.sssmediacentre.org/listen/baba-aao-mere-keerthan-mein-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169119023.mp3) · [Source](https://www.sssmediacentre.org/listen/baba-aao-mere-keerthan-mein-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

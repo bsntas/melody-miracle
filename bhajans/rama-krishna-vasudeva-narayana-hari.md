@@ -52,6 +52,27 @@ Chant the names of Lord Rama, Krishna, Vasudeva, Hari, Narayana, the all-pervadi
 
 - [▶ 40 - Rama Krishna Vasudeva Narayana Hari Hari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cx_17Dxl_ys)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755348720904.mp3) · [Source](https://www.sssmediacentre.org/listen/11-ramakrishna-vasudeva-narayana-hari-hari-68a0689691f4041e6471efa6)
+- **Prasanthi Mandir** (10 Aug 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754798420960.mp3) · [Source](https://www.sssmediacentre.org/listen/15-ramakrishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (5 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751687358810.mp3) · [Source](https://www.sssmediacentre.org/listen/10-ramakrishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (21 Jun 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750478181338.mp3) · [Source](https://www.sssmediacentre.org/listen/09-ramakrishna-vasudeva-narayana-hari-hari-6856199dc944eeabaea9dd13)
+- **Prasanthi Mandir** (31 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748695901075.mp3) · [Source](https://www.sssmediacentre.org/listen/08-ramakrishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (29 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743221653738.mp3) · [Source](https://www.sssmediacentre.org/listen/16-ramakrishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (4 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741061071410.mp3) · [Source](https://www.sssmediacentre.org/listen/10-ramakrishna-vasudeva-narayana-hari-hari-67c43e149e3684c2e8efe207)
+- **Prasanthi Mandir** (4 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735964034963.mp3) · [Source](https://www.sssmediacentre.org/listen/15-ramakrishna-vasudeva-narayana-hari-hari-67642e351aa24107a3c560f3)
+- **Prasanthi Mandir** (23 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734956736097.mp3) · [Source](https://www.sssmediacentre.org/listen/16-ramakrishna-vasudeva-narayana-hari-hari-6769415c1aa241cb76c56180)
+- **Prasanthi Mandir** (8 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733630171218.mp3) · [Source](https://www.sssmediacentre.org/listen/13-ramakrishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (27 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706358602982.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-02-january-76-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02M_12_RAMA_KRISHNA_VASUDEVA_NARAYANA_HARI_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-5f6d81e29e4c999cabb094d1)
+- **Prasanthi Mandir** (3 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_03M_06_KRISHNA_BHARATH_RAMA_KRISHNA_VASUDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-5f6d81e29e4c999cabb094d0)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/40_Ramakrishna%20Vasudeva.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322189604.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698849034.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872362314.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417955553.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-krishna-vasudeva-narayana-hari-hari-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

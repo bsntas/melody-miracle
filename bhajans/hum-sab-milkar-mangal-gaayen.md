@@ -53,6 +53,12 @@ Let us all sing together the glory of Lord Sathya Sai, the one who confers happi
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hum-sab-milkar-mangal-gaayen.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_280_HUM_SAB_MILKAR_MANGAL.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753330107029.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hum-sab-milkar-mangal-gayen)
+- **Prasanthi Mandir** (22 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745327051201.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hum-sab-milkar-mangal-gayen)
+- **Prasanthi Mandir** (6 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733487464388.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hum-sab-milkar-mangal-gayen)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

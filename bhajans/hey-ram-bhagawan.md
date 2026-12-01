@@ -56,6 +56,21 @@ Let Your benedictions be on us devotees, O Lord Rama. You are the ocean of comp
 
 - [▶ 664 - Hey Ram Bhagawan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ia9Mt1VUsZg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756698339269.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hey-ram-bhagawan-hey-karuna-sindhu-ram)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746708424069.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hey-ram-bhagawan-hey-karuna-sindhu-ram)
+- **Prasanthi Mandir** (28 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738035925090.mp3) · [Source](https://www.sssmediacentre.org/listen/03-hey-ram-bhagawan-hey-karuna-sindhu-ram-67961d31f968714370fb9a6e)
+- **Prasanthi Mandir** (25 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_25M_02_RAMA_ASHWATH_HE_RAM_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-5f6d81e29e4c999cabb08e23)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_10_HE_RAM_BHAGWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-5f6d81e29e4c999cabb08e21)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682899309.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746152948.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan Albums · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_1979_BRN_STUDENTS_07_HEY_RAM_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714704867523.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472021190.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-sung-by-abishek-h)
+- **Album** (Inner View): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_INNER%20VIEW_09_HEY%20RAM%20BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-5f6d81e29e4c999cabb08e20)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_02_04_RAMA_HEY_RAMA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-ram-bhagawan-5f6d81e29e4c999cabb08e22)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

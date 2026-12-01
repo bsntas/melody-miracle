@@ -47,6 +47,10 @@ O Lord Sai Baba, son of Eshwaramba, creator of the universe, dweller of Puttapa
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/eshwaramba-nandana-jagat-vidhata.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_09_ESHWARAMBA_NANDANA_JAGAT_VIDHATA.mp3) · [Source](https://www.sssmediacentre.org/listen/eshwaramba-nandana-jagat-vidhata)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

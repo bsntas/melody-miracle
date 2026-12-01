@@ -45,6 +45,12 @@ Glory to Lord Narayana, the abode of all beings. O Lord, You are Lord Hari, and
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/narayana-hari-narayana-0.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_378_NARAYANA_HARI_NARAYANA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747627092989.mp3) · [Source](https://www.sssmediacentre.org/listen/07-narayana-hari-narayana-nanda-govinda-ananda-narayana)
+- **Prasanthi Mandir** (30 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_30M_09_KRISHNA_NARAYANA_HARI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-nanda-govinda)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417243227.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-hari-narayana-nanda-govinda-ananda-narayana-sung-by-srinivasulu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

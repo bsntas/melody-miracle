@@ -48,6 +48,15 @@ Glory to Lord Krishna, the son of Nanda. Glory to the cowherd boy Krishna who g
 
 - [▶ 605 - Nandananda Mukunda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7QogZrQaLlk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756470947762.mp3) · [Source](https://www.sssmediacentre.org/listen/14-nanda-nanda-mukunda-gopala)
+- **Prasanthi Mandir** (9 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746795677459.mp3) · [Source](https://www.sssmediacentre.org/listen/13-nanda-nanda-mukunda-gopala)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741266090489.mp3) · [Source](https://www.sssmediacentre.org/listen/12-nanda-nanda-mukunda-gopala)
+- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_09_KRISHNA_NANDAA_NANDA_MUKUNDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nanda-mukunda-gopala)
+- **Prasanthi Mandir** (7 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_07_15_KRISHNA_NANDA_NANDA_MUKUNDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nanda-mukunda-gopala-5f6d81e29e4c999cabb09245)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229255393.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nanda-mukunda-gopala-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

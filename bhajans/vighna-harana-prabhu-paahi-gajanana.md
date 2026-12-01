@@ -44,6 +44,10 @@ Protect us, O elephant-faced Lord Ganesha, the remover of obstacles, the most co
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/vighna-harana-prabhu-paahi-gajanana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_01_OM_SLOKA_GANESHA_VIGHNA_HARANA_PRABHU.mp3) · [Source](https://www.sssmediacentre.org/listen/vighna-harana-prabhu-pahi-gajanana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

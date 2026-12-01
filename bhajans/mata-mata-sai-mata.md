@@ -54,6 +54,29 @@ Mother Sai is the mother of the Universe. She is known by names like Durga, Bha
 
 - [▶ 317 - Mata Mata Sai Mata | Radio Sai Bhajans](https://www.youtube.com/watch?v=c5p8VGzs-xg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759323977236.mp3) · [Source](https://www.sssmediacentre.org/listen/17-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (4 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754280142077.mp3) · [Source](https://www.sssmediacentre.org/listen/11-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata-6890157491f4042c9171edf1)
+- **Prasanthi Mandir** (20 Jul 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752983679944.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750249184376.mp3) · [Source](https://www.sssmediacentre.org/listen/08-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata-68529570c944ee41f7a9dccc)
+- **Prasanthi Mandir** (7 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746590049075.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (30 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743340984638.mp3) · [Source](https://www.sssmediacentre.org/listen/13-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (12 Mar 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741785436491.mp3) · [Source](https://www.sssmediacentre.org/listen/16-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (7 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738931739926.mp3) · [Source](https://www.sssmediacentre.org/listen/11-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata-679d9ee7f96871101cfb9bc4)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735906805099.mp3) · [Source](https://www.sssmediacentre.org/listen/09-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata)
+- **Prasanthi Mandir** (7 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733544016060.mp3) · [Source](https://www.sssmediacentre.org/listen/10-mata-mata-sai-mata-jagat-mata-sai-vishwa-mata-by-prasanthi-bhajan-group)
+- **Prasanthi Mandir** (2 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_02_31_DEVI_MATA_2_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-5f6d81e29e4c999cabb0919b)
+- **Prasanthi Mandir** (9 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_09_20_DEVI_MATA_2_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-5f6d81e29e4c999cabb0919a)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07M_07_DEVI_SAI_KRISHNA_MATA_MATA_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-5f6d81e29e4c999cabb09199)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746931023.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/317_Mata%20Mata%20Sai%20Mata.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697010091.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228290758.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487305093.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-sung-by-siddhartha-raju)
+- **Album** (Mata Mata): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_MATA_MATA_02_MATA_MATA_SAI_MATA.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-5f6d81e29e4c999cabb09198)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_136_Mata%20Mata%20Sai%20Mata.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-mata-sai-mata-5f6d81e29e4c999cabb0919c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

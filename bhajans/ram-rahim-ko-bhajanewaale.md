@@ -45,6 +45,12 @@ O Lord Sai Baba, for the devotees of Lord Rama (Hindus) and of Rahim (Islam), 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ram-rahim-ko-bhajanewaale.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ram-rahim-ko-bhajanewaale_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496952022.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-rahim-ko-bhajanevale-therey-pujari-baba-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694233560947.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-rahim-ko-bhajanevale-therey-pujari-baba-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958158571.mp3) · [Source](https://www.sssmediacentre.org/listen/ram-rahim-ko-bhajanevale-therey-pujari-baba-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

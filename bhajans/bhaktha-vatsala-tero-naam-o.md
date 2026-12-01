@@ -50,6 +50,11 @@ O Sai, the Lord of Parthi, we chant Your name, which is loved by Your devotees 
 - **Karaoke** (Reference Track 7 Pancham / B): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Bhagat%20Vatsala%20Tero%20Naam.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Bhagat%20Vatsala%20Tero%20Naam%207P%20Bmin.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742387287837.mp3) · [Source](https://www.sssmediacentre.org/listen/02-bhakta-vatsala-tero-nam-o-sai-67da2bd0c944ee2a32a9d193)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708014818293.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaktha-vatsala-thero-nam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

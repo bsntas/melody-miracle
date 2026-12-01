@@ -41,6 +41,16 @@ I worship Lord Ganesha every moment. He is the Lord of the Ganaas or the attend
 
 - [▶ 368 - Namami Nithyam Gananatham | Radio Sai Bhajans](https://www.youtube.com/watch?v=yOn9hRS3GeM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754366630141.mp3) · [Source](https://www.sssmediacentre.org/listen/10-namami-nityam-gananatham)
+- **Prasanthi Mandir** (27 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753619208107.mp3) · [Source](https://www.sssmediacentre.org/listen/07-namami-nityam-gananatham)
+- **Prasanthi Mandir** (3 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746243458923.mp3) · [Source](https://www.sssmediacentre.org/listen/01-namami-nityam-gananatham-680f58fbc944ee3f30a9d6b4)
+- **Prasanthi Mandir** (7 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743999208958.mp3) · [Source](https://www.sssmediacentre.org/listen/11-namami-nityam-gananatham)
+- **Prasanthi Mandir** (1 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738380935618.mp3) · [Source](https://www.sssmediacentre.org/listen/01-namami-nityam-gananatham-679c6ebaf9687115d3fb9b2d)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/368%20-%20Namami%20Nithyam%20Gananatham.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-nithyam-gananatham)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229092893.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-nityam-gananatham-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

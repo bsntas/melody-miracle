@@ -45,6 +45,18 @@ Glory to Lord Gopala, the dark complexioned one who captivates the mind and t
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ghana-shyama-gopala-ghana-shyama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751255858394.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ghana-shyama-gopala-ghana-shyama-gopala)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740974090399.mp3) · [Source](https://www.sssmediacentre.org/listen/06-ghana-shyama-gopala-ghana-shyama-gopala-67c43ba49e36848423efe1ea)
+- **Prasanthi Mandir** (24 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_24M_11_KRISHNA_GHANASHYAMA_GOPALA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_34_KRISHNA_ATP_GHANA_SHYAMA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-5f6d81e29e4c999cabb08c21)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694580243063.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696564724710.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581341973.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694397983903.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469468950.mp3) · [Source](https://www.sssmediacentre.org/listen/ghana-shyama-gopala-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

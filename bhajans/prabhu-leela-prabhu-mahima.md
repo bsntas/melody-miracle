@@ -47,6 +47,10 @@ Lord Sai Narayana, the incarnation of Kali age is the compassionate Lord who wor
 - **Karaoke** (Reference Track 1.5 Pancham / C#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Prabhu%20Leela%20Prabhu%20Mahima.mp3)
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Prabhu%20Leela%20Prabhu%20Mahima%201.5P%20C%23maj.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_04M_02_SAI_PRABHU_LEELA_PRABHU_MAHIMA.mp3) · [Source](https://www.sssmediacentre.org/listen/prabhu-leela-prabhu-mahima)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

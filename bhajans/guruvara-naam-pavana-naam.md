@@ -49,6 +49,10 @@ Sing the names of the Guru - Guru Nanak and Sai Baba; these names purify one's 
 
 - [▶ 400 - Guru Vara Nam Pavana Nam | Radio Sai Bhajans](https://www.youtube.com/watch?v=b2A_u90f0XU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746070768822.mp3) · [Source](https://www.sssmediacentre.org/listen/02-guruvara-nam-pavana-nam-6811832ec944ee369ba9d74a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

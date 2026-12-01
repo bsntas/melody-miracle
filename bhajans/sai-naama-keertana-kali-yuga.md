@@ -46,6 +46,12 @@ Singing the glory of Lord Sai is the penance for Kali Yuga. He is verily Lord K
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-naama-keertana-kali-yuga.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-naama-keertana-kali-yuga_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744430207295.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-nama-keertana-kali-yuga-sadhana)
+- **Prasanthi Mandir** (23 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_23_07_SAI_NAMA_KIRTANA_KALI_YUGA_SADHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nama-keerthana-kaliyuga-sadhana)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402228376.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nama-keerthana-kaliyuga-sadhana-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -40,6 +40,29 @@ Glory to Shankara who is beyond senses, Lord of Chidambaram (Holy place in India
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-shankara-bhaava-gochara-shiva.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752464742109.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-shankara-bhava-gochara-shiva-chidambara-omkara)
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750248499118.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-shankara-bhava-gochara-shiva-chidambara-omkara-68529514c944ee1c44a9dcc8)
+- **Prasanthi Mandir** (10 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746880295248.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-shankara-bhava-gochara-shiva-chidambara-omkara)
+- **Prasanthi Mandir** (14 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741924133626.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-shankara-bhava-gochara-shiva-chidambara-omkara)
+- **Prasanthi Mandir** (9 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739102431231.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-shankara-bhava-gochara-shiva-chidambara-omkara-67a74138f96871c471fb9c61)
+- **Prasanthi Mandir** (6 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733486680832.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-shankara-bhava-gochara-shiva-chidambara-omkara-67432dab1aa241dd24c55b6a)
+- **Prasanthi Mandir** (2 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_02_23_SHIVA_JAYA_SHANKARA_BHAVA_GOCHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08ff0)
+- **Prasanthi Mandir** (26 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_26_04_SHIVA_JAYA_SHANKARA_BHAVA_GOCHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fef)
+- **Prasanthi Mandir** (3 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_03_02_SHIVA_JAYA_SHANKARA_BHAVA_GOCHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fee)
+- **Prasanthi Mandir** (9 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_09_02_SHIVA_GURU_JAYA_SHANKARA_BHAVA_GOCHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fed)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694683467917.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/90_Jaya%20Shankara.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb09920)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400008869.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696129165.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226653433.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486781369.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786706348.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_SHIVA_JAYA%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955600977.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-sumukh-nandan)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_11_SHIVA_JAYA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fea)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

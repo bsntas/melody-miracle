@@ -52,6 +52,23 @@ Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles, the ele
 
 - [▶ 333 - Vinayaka Vinayaka Vighna Vinashaka | Radio Sai Bhajans](https://www.youtube.com/watch?v=6tinqMlACvE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Oct 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1761050443866.mp3) · [Source](https://www.sssmediacentre.org/listen/21-vinayaka-vinayaka-vigna-vinashaka-vinayaka)
+- **Prasanthi Mandir** (21 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755779236235.mp3) · [Source](https://www.sssmediacentre.org/listen/05-vinayaka-vinayaka-vigna-vinashaka-vinayaka)
+- **Prasanthi Mandir** (6 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751773993326.mp3) · [Source](https://www.sssmediacentre.org/listen/06-vinayaka-vinayaka-vigna-vinashaka-vinayaka)
+- **Prasanthi Mandir** (6 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743945850805.mp3) · [Source](https://www.sssmediacentre.org/listen/10-vinayaka-vinayaka-vigna-vinashaka-vinayaka)
+- **Prasanthi Mandir** (21 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742559655548.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vinayaka-vinayaka-vigna-vinashaka-vinayaka-67c44d669e3684472defe23e)
+- **Prasanthi Mandir** (24 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735011408717.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vinayaka-vinayaka-vigna-vinashaka-vinayaka-676154571aa241759fc55f98)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_01_GANESHA_VINAYAKA_2_WITH_ALAP.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vighna-vinashaka-5f6d81e29e4c999cabb0984b)
+- **Prasanthi Mandir** (19 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_19M_01_GANESHA_VINAYAKA_2_VIGHNA_VINASAKA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vighna-vinashaka-5f6d81e29e4c999cabb0984a)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07_01_GANESHA_ASHWATH_VINAYAKA_2_VIGHNAVINASAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vighna-vinashaka-5f6d81e29e4c999cabb09849)
+- **Prasanthi Mandir** (15 Apr 2003): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2003_04_15_VISHU_01_GANESA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vighna-vinashaka)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751116079.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vigna-vinashaka-vinayaka-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/333_Vinayaka%20Vinayaka%20Vighna%20Vinashaka.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vighna-vinashaka-5f6d81e29e4c999cabb09a13)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246771017.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vigna-vinashaka-vinayaka-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879630917.mp3) · [Source](https://www.sssmediacentre.org/listen/vinayaka-vinayaka-vigna-vinashaka-vinayaka-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

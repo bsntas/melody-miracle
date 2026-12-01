@@ -42,6 +42,13 @@ Salutations to the blemishless Mother Sai, the creator and bestower of life. The
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/niranjani-sai-bhavani.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1761018524682.mp3) · [Source](https://www.sssmediacentre.org/listen/04-niranjani-sai-bhavani)
+- **Prasanthi Mandir** (19 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752897253133.mp3) · [Source](https://www.sssmediacentre.org/listen/05-niranjani-sai-bhavani)
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742442232984.mp3) · [Source](https://www.sssmediacentre.org/listen/03-niranjani-sai-bhavani)
+- **Prasanthi Mandir** (4 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733284214719.mp3) · [Source](https://www.sssmediacentre.org/listen/04-niranjani-sai-bhavani-67433be21aa2416bbdc55bb5)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

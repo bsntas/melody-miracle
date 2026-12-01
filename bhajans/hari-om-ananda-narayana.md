@@ -42,11 +42,27 @@ Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and t
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-om-ananda-narayana.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_368_HARI_OM_ANAND_NARAYANA.mp3)
 
 ## Video
 
 - [▶ 389 - Hari Om Ananda Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=iVzns_yDPbs)
+
+## Media Centre
+
+- **Prasanthi Mandir** (15 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749960316420.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hari-om-ananda-narayana-684e320dc944ee2dada9dc6e)
+- **Prasanthi Mandir** (3 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735906190859.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hari-om-ananda-narayana)
+- **Prasanthi Mandir** (28 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732796949562.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hari-om-ananda-narayana-6743e96a1aa241aeacc55c92)
+- **Prasanthi Mandir** (24 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_24M_07_KRISHNA_HARI_OM_ANANDA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-5f6d81e29e4c999cabb08da1)
+- **Prasanthi Mandir** (6 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_06_07_KRISHNA_HARI_OM_ANANDA_NARAYANA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-5f6d81e29e4c999cabb08da0)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694743583764.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/389%20-%20Hari%20Om%20Ananda%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694899229.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175011978.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-sung-by-s-ravi-kumar-64fb0f242c9130aa4f68e55d)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175037262.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695784776799.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-sung-by-srishanth-shetty)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_03_KRISHNA_HARI_OM_ANANDA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-5f6d81e29e4c999cabb08d9f)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_368_HARI_OM_ANAND_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-5f6d81e29e4c999cabb08da2)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_220_HARI_OM_ANAND_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-om-ananda-narayana-5f6d81e29e4c999cabb08da3)
 
 ---
 

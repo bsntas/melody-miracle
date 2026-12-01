@@ -45,6 +45,19 @@ Lord Shiva, who is eternal and unchanging, wears the crescent moon on His head a
 
 - [▶ 670 - Chandrakaladhara Samba Sadashiva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Or_dcerjl4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749700021905.mp3) · [Source](https://www.sssmediacentre.org/listen/03-chandra-kaladhara-samba-sadashiva)
+- **Prasanthi Mandir** (1 May 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746071266607.mp3) · [Source](https://www.sssmediacentre.org/listen/04-chandra-kaladhara-samba-sadashiva-68118350c944eeca16a9d74c)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741089437606.mp3) · [Source](https://www.sssmediacentre.org/listen/02-chandra-kaladhara-samba-sadashiva)
+- **Prasanthi Mandir** (9 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739072535733.mp3) · [Source](https://www.sssmediacentre.org/listen/03-chandra-kaladhara-samba-sadashiva-67a732aef96871e12ffb9c57)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733141364025.mp3) · [Source](https://www.sssmediacentre.org/listen/02-chandra-kaladhara-samba-sadashiva-674341c81aa241b5a5c55be4)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170640292.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-kaladhara-sambha-sada-shiva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780600327.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-kaladhara-sambha-sada-shiva-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414958534.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-kaladhara-sambha-sada-shiva-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887842122.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-kaladhara-sambha-sada-shiva-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696910051877.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-kaladhara-sambha-sada-shiva-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

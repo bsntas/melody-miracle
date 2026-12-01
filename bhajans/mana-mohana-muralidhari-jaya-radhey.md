@@ -44,6 +44,12 @@ Glory be to Lord Krishna (Govinda) who is a delight to the Mind, the player of F
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mana-mohana-muralidhari-jaya-radhey.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756353721032.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mana-mohana-muralidhari-jaya-radhe-govinda)
+- **Prasanthi Mandir** (13 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752413224196.mp3) · [Source](https://www.sssmediacentre.org/listen/18-mana-mohana-muralidhari-jaya-radhe-govinda)
+- **Prasanthi Mandir** (24 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742788748985.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mana-mohana-muralidhari-jaya-radhe-govinda-67dfee6cc944eedf69a9d234)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

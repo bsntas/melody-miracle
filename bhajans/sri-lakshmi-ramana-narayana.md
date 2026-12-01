@@ -49,6 +49,18 @@ Salutation to Lord Narayana who is the beloved of Goddess Lakshmi. Salutations t
 
 - [▶ 10 - Sri Lakshmi Ramana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L9TLjZ8MSfE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754624740608.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sri-lakshmi-ramana-narayana)
+- **Prasanthi Mandir** (30 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745984542816.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sri-lakshmi-ramana-narayana)
+- **Prasanthi Mandir** (24 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_24_02_KRISHNA_ASHWATH_SRI_LAKSHMI_RAMANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-5f6d81e29e4c999cabb09753)
+- **Prasanthi Mandir** (4 Oct 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_10_04_02_KRISHNA_RAVI_SRI_LAKSHMI_RAMANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-5f6d81e29e4c999cabb09752)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/10_Srilakshmi%20Ramana%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323256848.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694245014599.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-sung-by-s-ravi-kumar-64fc20972c9130a58868e6ad)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694245060185.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959721366.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-lakshmi-ramana-narayana-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

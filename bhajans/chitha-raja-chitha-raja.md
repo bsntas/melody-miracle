@@ -49,6 +49,14 @@ O Sai, Lord of Parthi, You are the king of my mind (Chitha - the spiritual Hea
 
 - [▶ 1540 - Chitta Raja Chitta Raja | Heart Touching Bhajan | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obF8BXv0ndA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744862862349.mp3) · [Source](https://www.sssmediacentre.org/listen/09-chitta-raja-chitta-raja)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743598055896.mp3) · [Source](https://www.sssmediacentre.org/listen/07-chitta-raja-chitta-raja-67eb4a93c944ee6589a9d364)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696160718083.mp3) · [Source](https://www.sssmediacentre.org/listen/chitta-raja-chitta-raja-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495136649.mp3) · [Source](https://www.sssmediacentre.org/listen/chitta-raja-chitta-raja-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170960538.mp3) · [Source](https://www.sssmediacentre.org/listen/chitta-raja-chitta-raja-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

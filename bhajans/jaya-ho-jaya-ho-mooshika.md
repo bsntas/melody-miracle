@@ -46,6 +46,28 @@ Victory to the son of Shiva and Parvathi who moves on a mouse and the one who is
 
 - [▶ 264 - Jaya Ho Jaya Ho Mooshika Vahana | Radio Sai Bhajans](https://www.youtube.com/watch?v=-2cm6G9yr5k)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754139789139.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-ho-jaya-ho-mooshika-vahana)
+- **Prasanthi Mandir** (24 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750736535640.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-ho-jaya-ho-mooshika-vahana-68593adbc944ee7421a9dd75)
+- **Prasanthi Mandir** (26 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745638712317.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jaya-ho-jaya-ho-mooshika-vahana)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740972966928.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-ho-jaya-ho-mooshika-vahana-67a8193cf9687175f4fb9cea)
+- **Prasanthi Mandir** (12 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736652884998.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-ho-jaya-ho-mooshika-vahana-6781e1fbf9687185fffb9843)
+- **Prasanthi Mandir** (9 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_09M_01_GANESHA_JAYA_HO_2_MOOSHIKA_VAHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-5f6d81e29e4c999cabb08f0e)
+- **Prasanthi Mandir** (11 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_11M_01_GANESHA_LU_JAYA_HO_JAYA_HO_MOOSHIKA_VAHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-5f6d81e29e4c999cabb08f0d)
+- **Prasanthi Mandir** (17 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_17_01_GANESHA_PRABHAKAR_JAYA_HO_JAYA_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-5f6d81e29e4c999cabb08f0c)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046369165.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043721640.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696296892418.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/264_Jaya%20Ho%20Jaya%20Ho%20Mooshika%20Vahana.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695810071.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225781790.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786163821.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697111723297.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_344_JAY_HO_JAY_HO_MUSHIK_VAHAN.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-5f6d81e29e4c999cabb08f0f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712455121.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_239_JAY_HO_JAY_HO_MUSHIKA_VAHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-ho-jaya-ho-mooshika-vahana-5f6d81e29e4c999cabb08f10)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

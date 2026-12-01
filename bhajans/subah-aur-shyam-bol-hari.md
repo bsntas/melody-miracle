@@ -39,6 +39,10 @@ Shirdi Ke Dhaam Sathya Sai Ke Dham
 
 Chant the name of Lord Hari day in and day out. Chant Gopi, Gopala, Ghana Shyam (various names of Lord Krishna) and Sai who is verily Krishna. O Mind, let us proceed with our journey to the abodes of Shirdi Sai Baba and Sathya Sai Baba.
 
+## Media Centre
+
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/271_Subah%20Aur%20Shyam%20Bol%20Hari%20Nam.mp3) · [Source](https://www.sssmediacentre.org/listen/subah-aur-shyam-bol-hari-nam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

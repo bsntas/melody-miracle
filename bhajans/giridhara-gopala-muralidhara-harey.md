@@ -45,6 +45,20 @@ Chant the names of the Lord Krishna - Gopala, Giridhara. Glory to the One with
 
 - [▶ 126 - Giridhara Gopala Muralidhara Hare | Radio Sai Bhajans](https://www.youtube.com/watch?v=3tyl5PijADY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (31 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748664179414.mp3) · [Source](https://www.sssmediacentre.org/listen/08-giridhara-gopala-muralidhara-hare)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737461594742.mp3) · [Source](https://www.sssmediacentre.org/listen/06-giridhara-gopala-muralidhara-hare)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02_07_KRISHNA_GIRIDHARA_GOPALA_MURALIDHARA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-5f6d81e29e4c999cabb08c3f)
+- **Prasanthi Mandir** (15 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_15_10_KRISHNA_ASHWATH_GIRIDHARA_GOPALA_MURALIDHARA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-5f6d81e29e4c999cabb08c3e)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/126_Giridhara%20Gopala%20Muralidhara%20Hare.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173220928.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781599659.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20005_03_KRISHNA_GIRIDHAR%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-5f6d81e29e4c999cabb08c3b)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_303_KRISHNA_GIRIDHARA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-5f6d81e29e4c999cabb08c3c)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888781916.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_046_Giridhara%20Gopala%20Muraleedhara%20Hare.mp3) · [Source](https://www.sssmediacentre.org/listen/giridhara-gopala-muralidhara-hare-5f6d81e29e4c999cabb08c40)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

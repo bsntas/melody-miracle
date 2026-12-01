@@ -47,6 +47,18 @@ Salutations to Lord Hari who incarnated as Lord Krishna, the sweet one with the
 
 - [▶ 334 - Madhura Madhura Hey Muralidhari | Radio Sai Bhajans](https://www.youtube.com/watch?v=ymdR6Z0syZQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751721320474.mp3) · [Source](https://www.sssmediacentre.org/listen/14-madhura-madhura-hey-muralidhari)
+- **Prasanthi Mandir** (25 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750824008481.mp3) · [Source](https://www.sssmediacentre.org/listen/07-madhura-madhura-hey-muralidhari-685b53f8c944eea1a8a9dd9c)
+- **Prasanthi Mandir** (16 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747400339009.mp3) · [Source](https://www.sssmediacentre.org/listen/09-madhura-madhura-hey-muralidhari)
+- **Prasanthi Mandir** (23 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_23_08_KRISHNA_MADHURA_2_HE_MURALI_DHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-he-muralidhari-5f6d81e29e4c999cabb090fd)
+- **Prasanthi Mandir** (10 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_10_09_KRISHNA_MADHURA_2_HE_MURALI_DHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-he-muralidhari-5f6d81e29e4c999cabb090fc)
+- **Prasanthi Mandir** (8 Sep 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_09_08_05_KRISHNA_ASHWATH_MADHURA_MADHURA_HE.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-he-muralidhari-5f6d81e29e4c999cabb090fb)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/334_Madhura%20Madhura%20Hey%20Muralidhari.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-he-muralidhari)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227645081.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-hey-muralidhari-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956107818.mp3) · [Source](https://www.sssmediacentre.org/listen/madhura-madhura-hey-muralidhari-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

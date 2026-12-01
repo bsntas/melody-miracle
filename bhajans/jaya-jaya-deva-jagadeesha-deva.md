@@ -48,6 +48,22 @@ Oh Lord Sai, You are the ocean of compassion. You are verily the lotus-eyed N
 
 - [▶ 188 - Jaya Jaya Deva Jagadeesha Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=_JftuoWEK18)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752839924240.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jaya-jaya-deva-jagadeesha-deva-6879d4cd91f404f74571ebec)
+- **Prasanthi Mandir** (27 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745725494954.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jaya-deva-jagadeesha-deva)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740578961442.mp3) · [Source](https://www.sssmediacentre.org/listen/20-jaya-jaya-deva-jagadeesha-deva)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_02_SAI_JAYA_2_DEVA_JAGADEESA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f32)
+- **Prasanthi Mandir** (20 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_20_04_SHIVA_JAYA_JAYA_DEVA_JAGADEESA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f31)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_58_SAI_ATP_JAYA_JAYA_DEVA_JAGADEESHA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f30)
+- **Prasanthi Mandir** (15 Jul 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_07_15_04_SHIVA_ASHWATH_JAYA_JAYA_DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f2f)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_17_SAI_GURUPRASAD_JAYA_JAYA_DEVA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f2e)
+- **Prasanthi Mandir** (18 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_18_E_21_ATP_SHIVA_JAYA%20JAYA%20DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f2d)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/188_Jaya%20Jaya%20Deva%20Jagadeesha%20Deva.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694318194172.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225922734.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_KARTHIK_SAI_JAYA%20JAYA%20DEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-deva-jagadeesha-deva-5f6d81e29e4c999cabb08f33)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

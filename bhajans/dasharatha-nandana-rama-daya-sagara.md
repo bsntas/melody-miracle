@@ -44,6 +44,19 @@ Glory to Thee, O Lord Rama, the darling son of King Dasharatha, You are an ocea
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/dasharatha-nandana-rama-daya-sagara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756728723207.mp3) · [Source](https://www.sssmediacentre.org/listen/06-dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sathya-sai-sri-parandhama)
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744808381502.mp3) · [Source](https://www.sssmediacentre.org/listen/10-dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sathya-sai-sri-parandhama)
+- **Prasanthi Mandir** (15 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742042757681.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sathya-sai-sri-parandhama-67d4e07cc944ee1731a9d123)
+- **Prasanthi Mandir** (9 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736424811686.mp3) · [Source](https://www.sssmediacentre.org/listen/07-dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sathya-sai-sri-parandhama-677c94e1f96871afb2fb97ea)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733141441401.mp3) · [Source](https://www.sssmediacentre.org/listen/05-dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sathya-sai-sri-parandhama)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563798983.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696160814905.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780682218.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887987865.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469058141.mp3) · [Source](https://www.sssmediacentre.org/listen/dasharatha-nandana-rama-daya-sagara-rama-raghukula-tilaka-rama-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

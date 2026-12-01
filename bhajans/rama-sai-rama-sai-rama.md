@@ -54,6 +54,19 @@ Chant the name of Lord Rama, who has incarnated in this Kali Age as Lord Sai R
 
 - [▶ 175 - Rama Sai Rama Sai Rama Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=v1pYjqT0h4I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759753636363.mp3) · [Source](https://www.sssmediacentre.org/listen/10-rama-sai-rama-sai-rama-sai-ram)
+- **Prasanthi Mandir** (7 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751894005319.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-sai-rama-sai-rama-sai-ram)
+- **Prasanthi Mandir** (7 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746589691692.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-sai-rama-sai-rama-sai-ram-6819f413c944ee20a2a9d80e)
+- **Prasanthi Mandir** (10 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741610715496.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-sai-rama-sai-rama-sai-ram)
+- **Prasanthi Mandir** (18 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734493719297.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-sai-rama-sai-rama-sai-ram-675eeb471aa2416c20c55ede)
+- **Prasanthi Mandir** (10 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_10_AKHANDA_BHAJAN_28_RAMA_ATP_RAMA_SAI_RAMA_SAI_RAMA_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-sai-rama-sai-rama-sai-ram-5f6d81e29e4c999cabb094f0)
+- **Prasanthi Mandir** (4 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_04_07_RAMA_SAI_RAMA_SAI_RAMA_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-sai-rama-sai-rama-sai-ram-5f6d81e29e4c999cabb094ef)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL10_07_RAMA_SAI_RAMA_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-sai-rama-sai-rama-sai-ram-5f6d81e29e4c999cabb094ee)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/175_Rama%20Sai%20Rama%20Sai%20Rama%20Sai%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-sai-rama-sai-rama-sai-ram)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698952974.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-sai-rama-sai-rama-sai-ram-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

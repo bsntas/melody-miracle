@@ -46,6 +46,18 @@ Chant the names of the charming Gopala who plays on the Flute, the lad of Brinda
 
 - [▶ 106 - Jaya Jaya Mohana Murali Gopala | Radio Sai Bhajans](https://www.youtube.com/watch?v=pDuiTWN3iiQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752292256734.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-jaya-mohana-murali-gopala)
+- **Prasanthi Mandir** (17 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744862384457.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-jaya-mohana-murali-gopala)
+- **Prasanthi Mandir** (1 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_01_03_KRISHNA_JAYA_2_MOHANA_MURALI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-5f6d81e29e4c999cabb08f62)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31M_05_KRISHNA_JAYA_2_MOHANA_MURALI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-5f6d81e29e4c999cabb08f61)
+- **Prasanthi Mandir** (25 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_25_03_KRISHNA_ASHWATH_JAYA_2_MOHANA_MURALI_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-5f6d81e29e4c999cabb08f60)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593913526.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696044613439.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/106_Jaya%20Jaya%20Mohana%20Murali%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226075314.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-mohana-murali-gopala-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

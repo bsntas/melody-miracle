@@ -47,6 +47,19 @@ Chant the names of Panduranga, Vittala, and of the dark complexioned, enchanting
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hey-krishna-hey-krishna.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748955122927.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hey-krishna-hey-krishna-vitthala-jaya-panduranga-panduranga-683a6d0ac944ee37a8a9db19)
+- **Prasanthi Mandir** (27 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745759575657.mp3) · [Source](https://www.sssmediacentre.org/listen/14-hey-krishna-hey-krishna-vitthala-jaya-panduranga-panduranga)
+- **Prasanthi Mandir** (6 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741264875873.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hey-krishna-hey-krishna-vitthala-jaya-panduranga-panduranga)
+- **Prasanthi Mandir** (10 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736511481223.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hey-krishna-hey-krishna-vitthala-jaya-panduranga-panduranga-677deb79f968718136fb980f)
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_46_KRISHNA_ATP_HE_KRISHNA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/he-krishna-he-krishna-5f6d81e29e4c999cabb08dda)
+- **Prasanthi Mandir** (19 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_19_09_KRISHNA_HE_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-krishna-he-krishna-5f6d81e29e4c999cabb08dd9)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696592662001.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-hey-krishna-vitthala-jaya-panduranga-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682871103.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-hey-krishna-vitthala-jaya-panduranga-sung-by-anish-tamang)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694175565051.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-krishna-hey-krishna-vitthala-jaya-panduranga-sung-by-s-ravi-kumar)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20037_09_RAVIRAJ%20NASERY_KRISHNA_HEY%20KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-krishna-he-krishna)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

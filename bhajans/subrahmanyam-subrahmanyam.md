@@ -63,6 +63,17 @@ We take refuge in Lord Subrahmanya and praise Him as Sharavana. Glory to Lord S
 - [▶ 869 - Subrahmanyam Subrahmanyam | In His Divine Voice | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9klCMdtsp7U)
 - [▶ 109 - Subrahmanyam Subrahmanyam | Radio Sai Bhajans](https://www.youtube.com/watch?v=oFon8CsDa6s)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Oct 2025 · morning · Sri Sathya Sai Baba): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759314471496.mp3) · [Source](https://www.sssmediacentre.org/listen/07-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam-in-divine-voice)
+- **Prasanthi Mandir** (24 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758717976896.mp3) · [Source](https://www.sssmediacentre.org/listen/14-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam)
+- **Prasanthi Mandir** (27 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753620047896.mp3) · [Source](https://www.sssmediacentre.org/listen/14-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam-in-divine-voice)
+- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749388278839.mp3) · [Source](https://www.sssmediacentre.org/listen/13-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam-in-divine-voice)
+- **Prasanthi Mandir** (11 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744344406779.mp3) · [Source](https://www.sssmediacentre.org/listen/09-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739277304803.mp3) · [Source](https://www.sssmediacentre.org/listen/11-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam)
+- **Prasanthi Mandir** (28 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738037024172.mp3) · [Source](https://www.sssmediacentre.org/listen/09-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam-67961ddbf9687139d5fb9a74)
+- **Prasanthi Mandir** (13 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734093210275.mp3) · [Source](https://www.sssmediacentre.org/listen/12-subrahmanyam-subrahmanyam-shanmukha-natha-subrahmanyam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

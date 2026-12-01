@@ -47,6 +47,22 @@ Chant the name of Lord Rama of Raghu dynasty whose consort is Mother Sita; He is
 
 - [▶ 120 - Rama Raghuvara Rama Sita | Radio Sai Bhajans](https://www.youtube.com/watch?v=CK9v1ccK5kM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758167556840.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-raghuvara-rama-sita-rama-rama-ram)
+- **Prasanthi Mandir** (23 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745380451039.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-raghuvara-rama-sita-rama-rama-ram)
+- **Prasanthi Mandir** (27 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743047519784.mp3) · [Source](https://www.sssmediacentre.org/listen/05-rama-raghuvara-rama-sita-rama-rama-ram-67e0c252c944ee05b5a9d27f)
+- **Prasanthi Mandir** (25 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740485983131.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-raghuvara-rama-sita-rama-rama-ram-67bda40b9e36845eaaefe11e)
+- **Prasanthi Mandir** (12 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736654045926.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-raghuvara-rama-sita-rama-rama-ram-6781e2c5f968719eb0fb9848)
+- **Prasanthi Mandir** (24 Nov 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732420497572.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-raghuvara-rama-sita-rama-rama-ram-6742a3911aa2419080c55aef)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467821132.mp3) · [Source](https://www.sssmediacentre.org/listen/76-rama-raghuvara-rama-sita-rama-rama-rama-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (16 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_16_09_RAMA_RAGHUVARA_RAMA_SITA_RAMA_2_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama-5f6d81e29e4c999cabb094d7)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749309421.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama-rama-rama-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299737038.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama-rama-rama-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/120_Rama%20Raghuvara%20Rama%20Sita%20Rama%20Rama%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694593669112.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama-rama-rama-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698892969.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-raghuvara-rama-sita-rama-rama-rama-sung-by-prajal-chettri)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

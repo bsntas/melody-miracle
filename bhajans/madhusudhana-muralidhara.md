@@ -46,6 +46,16 @@ Glory to Lord Krishna, the slayer of demon Madhu and the one who holds the flute
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhusudhana-muralidhara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751458775151.mp3) · [Source](https://www.sssmediacentre.org/listen/07-madhusudana-muralidhara)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746622229422.mp3) · [Source](https://www.sssmediacentre.org/listen/08-madhusudana-muralidhara-681acda3c944eeacf0a9d81b)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740745046068.mp3) · [Source](https://www.sssmediacentre.org/listen/07-madhusudana-muralidhara-67c11a599e36847cbfefe198)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198342655.mp3) · [Source](https://www.sssmediacentre.org/listen/06-madhusudana-muralidhara)
+- **Prasanthi Mandir** (4 Mar 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_03_04_08_KRISHNA_MADHUSOODANA_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-muralidhara)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227726948.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-muralidhara-sung-by-s-ravi-kumar)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_09_KRISHNA_MADHUSUDANA_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-muralidhara-5f6d81e29e4c999cabb0910e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

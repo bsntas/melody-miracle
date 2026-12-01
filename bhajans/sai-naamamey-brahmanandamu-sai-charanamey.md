@@ -39,6 +39,10 @@ Premanandamey Sai Sowmya Roopamu (2)
 
 Glory to Lord Sai - The chanting of that name confers on all of us supreme Joy, the Lotus Feet confer divine bliss, the vision of the very form of Sri Sathya Sai is blissful to the eyes that see Him He is determined to provide us joy with his miraculous love His subtle and graceful form bestows on us eternal Love and Joy.
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_06_SAI_NAMAME_BRAHMANANDAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-namame-brahmanandam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

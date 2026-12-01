@@ -54,6 +54,31 @@ Save me Lord Ganesh, the one with a big belly and the son of Mother Gowri. Prote
 
 - [▶ 61 - Jai Ganesha Pahimam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s459Ygz4JCE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758198461984.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (9 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754712079268.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (31 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753965757994.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (24 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750766193856.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-68593b15c944ee5bcba9dd76)
+- **Prasanthi Mandir** (6 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746536769591.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (4 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746329794129.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (14 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744639390421.mp3) · [Source](https://www.sssmediacentre.org/listen/10-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-67d02843c944eeb684a9d0af)
+- **Prasanthi Mandir** (29 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743221026770.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-67c51f5f9e36844aafefe24d)
+- **Prasanthi Mandir** (29 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738154792112.mp3) · [Source](https://www.sssmediacentre.org/listen/25-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam)
+- **Prasanthi Mandir** (24 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737692637088.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-678f7ea2f96871827cfb99f4)
+- **Prasanthi Mandir** (30 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735562542840.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-6762d6421aa2417fffc5606d)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734838481042.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jai-ganesha-pahi-mam-sri-ganesha-raksha-mam-6760e7a61aa24158b9c55f5c)
+- **Prasanthi Mandir** (30 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_30M_01_GANESHA_JAI_GANESHA_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-5f6d81e29e4c999cabb08e97)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593303271.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045042470.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-anirudh-srinivasan-651797f23343df3fca43c40d)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043511124.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696214705396.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/61_Jai%20Ganesha%20Pahimam.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407350051.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785722373.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-sri-ganesha-rakshamam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_02_10_M_GANESHA_JAI%20GANESHA%20PAAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-5f6d81e29e4c999cabb08e95)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_11_01_GANESHA_SRI%20GANESHA%20PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-pahimam-5f6d81e29e4c999cabb08e96)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

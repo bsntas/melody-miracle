@@ -45,6 +45,14 @@ Glory to Lord Sai, the compassionate one who is the incarnation of Lord Vishnu 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shrivatsankitha-sri-kaustubha-dhara.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755575441958.mp3) · [Source](https://www.sssmediacentre.org/listen/04-srivatsankita-sri-kaustubhadhara)
+- **Prasanthi Mandir** (13 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_13M_02_KRISHNA_SAI_SRIVATSANKITA_SRI_KAUSTUBHA_DHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/srivatsankita-sri-kaustubha-dhara-5f6d81e29e4c999cabb097b5)
+- **Prasanthi Mandir** (5 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_05_02_KRISHNA_SAI_SRIVATSANKITA_SRI_KAUSTUBHA_DHARA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/srivatsankita-sri-kaustubha-dhara)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696664309614.mp3) · [Source](https://www.sssmediacentre.org/listen/srivatsankita-sri-kaustubha-dhara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694576058466.mp3) · [Source](https://www.sssmediacentre.org/listen/srivatsankita-sri-kaustubha-dhara-sung-by-siddhartha-raju)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

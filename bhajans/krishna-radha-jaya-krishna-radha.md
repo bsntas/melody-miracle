@@ -42,6 +42,12 @@ Chant the name of Krishna who is dear to Radha, the son of Nanda and the one who
 
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_409_KRISHNA_RADHA_JAI_KRISHNA_RADHA.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751342567852.mp3) · [Source](https://www.sssmediacentre.org/listen/08-krishna-radha-jaya-krishna-radha)
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744172844123.mp3) · [Source](https://www.sssmediacentre.org/listen/09-krishna-radha-jaya-krishna-radha)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_189_KRISHNA_RADHA_JAI_KRISHNA_RADHA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-radha-jaya-krishna-radha)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -40,9 +40,13 @@ Rhuma Jhuma Rhuma Jhuma Payal Baajey
 
 Glory to the beautiful Flutist Lord Krishna, the stealer of hearts, the one who lifted the Govardhana mountain and the beloved son of Nanda. Dance, dear Lord, may the anklets that adorn Your Holy Feet play mellifluous music.
 
-## Audio
+## Media Centre
 
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_382_MURALIDHARA_BADA_CHITACHOR.mp3)
+- **Prasanthi Mandir** (8 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754625323577.mp3) · [Source](https://www.sssmediacentre.org/listen/07-muralidhara-bada-chittachor)
+- **Prasanthi Mandir** (28 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738036443944.mp3) · [Source](https://www.sssmediacentre.org/listen/06-muralidhara-bada-chittachor)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_382_MURALIDHARA_BADA_CHITACHOR.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-bada-chittachora)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1705112922752.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-bada-chittachor)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_192_MURALIDHARA_BADA_CHITACHOR.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-bada-chitta-chor)
 
 ---
 

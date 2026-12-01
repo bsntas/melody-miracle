@@ -44,7 +44,6 @@ Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sathya-dharma-shanthi-prema-swaroopa.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_127_Sathya_Dharma_Shanthi_Prema_Swarupa.mp3)
 - **Karaoke** (Reference Track 2.5 Pancham / E Flat): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Reference_Track.mp3)
 - **Karaoke** (Gents Pitch 2.5 Pancham / E Flat (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Gents_Karaoke_D_Sharp_Pancham.mp3)
 - **Karaoke** (Gents Pitch 2 Pancham / D (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathya_Dharma_Shanthi_Prema_Swaroopa_Gents_Karaoke_D_Pancham.mp3)
@@ -56,6 +55,26 @@ Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth
 ## Video
 
 - [▶ 1871 - Sathya Dharma Shanthi Prema Swaroopa Prasanthi Nilaya Deva | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JljNT5cROO0)
+
+## Media Centre
+
+- **Prasanthi Mandir** (13 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749786984665.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sathya-dharma-shanti-prema-swaroopa-prasanthi-nilaya-deva-684b98d3c944ee73b2a9dc2f)
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747194858171.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sathya-dharma-shanti-prema-swaroopa-prasanthi-nilaya-deva)
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724255713.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sathya-dharma-shanti-prema-swaroopa-prasanthi-nilaya-deva)
+- **Prasanthi Mandir** (5 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741146818612.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sathya-dharma-shanti-prema-swaroopa-prasanthi-nilaya-deva-67a81a6bf96871167dfb9cf2)
+- **Prasanthi Mandir** (30 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735530719140.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sathya-dharma-shanti-prema-swaroopa-prasanthi-nilaya-deva)
+- **Prasanthi Mandir** (17 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_17_05_SARVA_DHARMA_SATHYA_DHARMA_SHANTHI_PREMA_SWARUPA.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb0961a)
+- **Prasanthi Mandir** (3 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_03_06_SARVA_DHARMA_SATHYA_DHARMA_SHANTHI_PREMA_SWARUPA.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09619)
+- **Prasanthi Mandir** (24 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_24M_05_SARVA_DHARMA_JUSTA_SATHYA_DHARMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09618)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL05_13_SARVA_DHARMA_BRC_SATHYA_DHARMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09614)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235243129.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-prashantinilaya-deva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873585247.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-prashantinilaya-deva-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_01_04_SARVA%20DHARMA_SATHYA%20DHARMA%20SHANTHI.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09617)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20037_07_RAVIRAJ%20NASERY_SAI_SATHYA%20DHARMA%20SHANTI.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa)
+- **Album** (Inner View): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_INNER%20VIEW_07_SATHYA%20DHARMA%20SHANTI%20PREMA%20S.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09613)
+- **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL02_11_SATHYA_DHARMA_SHANTHI_PREMA_SWARUPA.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09615)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL03_10_SARVA%20DHARMA_SATHYA_DHARMA_SHANTHI.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb09616)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_127_Sathya%20Dharma%20Shanthi%20Prema%20Swarupa.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-dharma-shanthi-prema-swaroopa-5f6d81e29e4c999cabb0961b)
 
 ---
 

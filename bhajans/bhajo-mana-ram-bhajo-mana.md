@@ -10,6 +10,7 @@
 | **Language** | Sanskrit / Hindi |
 | **Raga** | Kalyani / Yaman |
 | **Beat** | 8 Beat / Keherwa / Adi |
+| **Tempo** | Fast |
 | **Gents Pitch** | 2.5 Pancham / E Flat |
 | **Ladies Pitch** | 6.5 Pancham / B Flat |
 
@@ -36,6 +37,11 @@ Mayi Sita Ram Ram Ram
 ## Meaning
 
 O Mind! Chant the auspiciousness name of Lord Ram and Lord Sai Ram. Worship Lord Ram, the Lord of Mother Sita.
+
+## Media Centre
+
+- **Prasanthi Mandir** (28 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_28_36_RAMA_KRISHNA_BHAJA_MANA_RAM_2_PANDURANGA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-mana-ram-bhajo-mana-ram)
+- Filled in from here: Tempo
 
 ---
 

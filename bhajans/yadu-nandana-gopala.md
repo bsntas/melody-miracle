@@ -42,6 +42,18 @@ Chant the name of Sai Gopala, the son of Yadu dynasty, who moved around in Brind
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/yadu-nandana-gopala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756728446964.mp3) · [Source](https://www.sssmediacentre.org/listen/05-yadu-nandana-gopala)
+- **Prasanthi Mandir** (16 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744776827555.mp3) · [Source](https://www.sssmediacentre.org/listen/07-yadu-nandana-gopala)
+- **Prasanthi Mandir** (7 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_07_14_KRISHNA_YADU_NANDANA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-5f6d81e29e4c999cabb0986f)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694414424629.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246970174.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695879740009.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_02_KRISHNA_YADUNANDANA%20GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-5f6d81e29e4c999cabb0986e)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695960328416.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala-sung-by-sumukh-nandan)
+- **Album** (Sravanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SRAVANAM_06_YADU_NANDANA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/yadu-nandana-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

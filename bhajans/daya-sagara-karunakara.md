@@ -46,6 +46,26 @@ Oh Lord Sai, you are the ocean of compassion and mercy. Oh Lord of the entire cr
 
 - [▶ 265 - Dayasagara Karunakara | Radio Sai Bhajans](https://www.youtube.com/watch?v=eq2hQYn2HyE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757822445451.mp3) · [Source](https://www.sssmediacentre.org/listen/10-daya-sagara-karunakara-jagadeeshwara-sayeeshwara)
+- **Prasanthi Mandir** (25 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753416219152.mp3) · [Source](https://www.sssmediacentre.org/listen/07-daya-sagara-karunakara-jagadeeshwara-sayeeshwara)
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745239738388.mp3) · [Source](https://www.sssmediacentre.org/listen/08-daya-sagara-karunakara-jagadeeshwara-sayeeshwara)
+- **Prasanthi Mandir** (10 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739159212936.mp3) · [Source](https://www.sssmediacentre.org/listen/04-daya-sagara-karunakara)
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_24_SAI_ATP_DAYA_SAGARA_KARUNAKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b2a)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_50_SAI_ATP_DAYA_SAGARA_KARUNAKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b29)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL04_12_SAI_DAYA_SAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b25)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694522071255.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563905411.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/265_DayaSagara%20Karunakara.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696478158083.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406124559.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415207989.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_3E_04_ASHWATH_SAI_DAYA_SAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b28)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888111199.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-sung-by-sumukh-nandan)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_16_KRISHNA_DAYA_SAGARA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b26)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_031_Daya%20Sagara%20Karunakara.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-sagara-karunakara-5f6d81e29e4c999cabb08b2b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

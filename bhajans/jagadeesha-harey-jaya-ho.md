@@ -53,6 +53,28 @@ Victory to Lord Sai, the Lord and Redeemer of the Universe. Lord Sathya Sai is t
 
 - [▶ 127 - Jagadeesha Hare Jaya Ho | Radio Sai Bhajans](https://www.youtube.com/watch?v=nQG4GFztgYc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756469607562.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jagadeesha-hare-jaya-ho)
+- **Prasanthi Mandir** (29 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751169020369.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jagadeesha-hare-jaya-ho)
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747659112337.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jagadeesha-hare-jaya-ho-6829b5bac944ee1305a9d959)
+- **Prasanthi Mandir** (25 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742906736449.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jagadeesha-hare-jaya-ho)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737461454266.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jagadeesha-hare-jaya-ho-678e361bf968715c31fb99b3)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733315645534.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jagadeesha-hare-jaya-ho-6743376a1aa2414245c55ba5)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_05_SARVA_DHARMA_JAGADEESA_HARE_JAYA_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e65)
+- **Prasanthi Mandir** (2 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_02M_05_SARVA_DHARMA_JUSTA_JAGADEESA_HARE_JAYA_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e64)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593127375.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696040799584.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696162667286.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/127_Jagadeesha%20Hare%20Jaya%20Ho.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb09945)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399088488.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-sung-by-prabhakar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_13_M_09_ANANTPUR_SARVA%20DHARMA_JAGADEESHA%20HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e63)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954450523.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-sung-by-sumukh-nandan)
+- **Album** (Universal Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_07_JAGADEESHA%20HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e62)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_233_JAGDEESH_HARE_JAI_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e66)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_63_JAGADEESHA_HAREY_JAYAHO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_061_JAGDEESH_HARE_JAI_HO.mp3) · [Source](https://www.sssmediacentre.org/listen/jagadeesha-hare-jaya-ho-5f6d81e29e4c999cabb08e67)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

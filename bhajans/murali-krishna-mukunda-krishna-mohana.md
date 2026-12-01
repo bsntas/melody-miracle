@@ -43,6 +43,18 @@ This song extols Lord Krishna's beauty and glory by chanting His various names�
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/murali-krishna-mukunda-krishna-mohana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756557283626.mp3) · [Source](https://www.sssmediacentre.org/listen/06-murali-krishna-mukunda-krishna-mohana-krishna-krishna-krishna)
+- **Prasanthi Mandir** (18 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755520219659.mp3) · [Source](https://www.sssmediacentre.org/listen/11-murali-krishna-mukunda-krishna-mohana-krishna-krishna-krishna)
+- **Prasanthi Mandir** (5 May 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746450760796.mp3) · [Source](https://www.sssmediacentre.org/listen/14-murali-krishna-mukunda-krishna-mohana-krishna-krishna-krishna-68189a6fc944ee6880a9d7e0)
+- **Prasanthi Mandir** (23 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734956520829.mp3) · [Source](https://www.sssmediacentre.org/listen/14-murali-krishna-mukunda-krishna-mohana-krishna-krishna-krishna-676151ef1aa24146dfc55f7c)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496447156.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-krishna-mukunda-krishn-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228516228.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-krishna-mukunda-krishna-sung-by-s-ravi-kumar)
+- **Album** (One to One): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_ONE%20TO%20ONE_03_MURALI%20KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-krishna-mukunda-krishna-5f6d81e29e4c999cabb091da)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL01_04_KRISHNA_HARIHARAN_MURALI_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-krishna-mukunda-krishna)
+- **Instrumental** (Veena): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_VEENA_BHAJANS_11_MURALI_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-krishna-5f6d81f39e4c999cabb0f8e6)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

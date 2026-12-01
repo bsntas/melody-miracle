@@ -45,6 +45,10 @@ Sing the glory of Lord Shiva (Shambho) who is worshipped in the form of the cosm
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shambho-nachey-maharaja.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_09_AKHANDA_BHAJAN_08_SHIVA_ATP_SHAMBHO_NACHE_MAHARAJA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-nache-maharaja)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

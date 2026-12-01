@@ -39,6 +39,13 @@ Om Namah Shivaya Shivaya Namah Om
 
 Prostrations to You, O Lord Shiva, the destroyer of sins and evils. Let us chant "Om Namah Shivaya"
 
+## Media Centre
+
+- **Prasanthi Mandir** (5 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757045017727.mp3) · [Source](https://www.sssmediacentre.org/listen/07-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
+- **Prasanthi Mandir** (21 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747799432758.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om-6829bd02c944eedf8ca9d97b)
+- **Prasanthi Mandir** (12 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744463858622.mp3) · [Source](https://www.sssmediacentre.org/listen/22-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
+- **Prasanthi Mandir** (12 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739331926534.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shiva-shiva-shiva-shiva-shivaya-namah-om-om-namah-shivaya-shivaya-namah-om)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

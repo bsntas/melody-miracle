@@ -52,6 +52,14 @@ Many repeated salutations to You Lord Sai, the refuge of the forlorn. You were 
 - [▶ 2482 - Koti Pranam Shata Koti Pranam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_gPeExYWOto)
 - [▶ 1893- Koti Pranam Shata Koti Pranam Unplugged | Ladies Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9Z6KJmUB0oA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745725239752.mp3) · [Source](https://www.sssmediacentre.org/listen/03-koti-pranam-shata-koti-pranam)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696595013060.mp3) · [Source](https://www.sssmediacentre.org/listen/koti-pranam-shata-koti-pranam-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320279060.mp3) · [Source](https://www.sssmediacentre.org/listen/koti-pranam-shata-koti-pranam-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227165500.mp3) · [Source](https://www.sssmediacentre.org/listen/koti-pranam-shata-koti-pranam-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955903812.mp3) · [Source](https://www.sssmediacentre.org/listen/koti-pranam-shata-koti-pranam-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,22 @@ Salutations to You O Lord Rama of Vaikunta, beloved of Vaidehi / Janaki (other
 
 - [▶ 1569 - Vaidehi Priya Vaikuntha Rama | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8AO0P52F-mI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755604921265.mp3) · [Source](https://www.sssmediacentre.org/listen/03-vaidehi-priya-vaikunta-rama)
+- **Prasanthi Mandir** (16 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750075532935.mp3) · [Source](https://www.sssmediacentre.org/listen/04-vaidehi-priya-vaikunta-rama)
+- **Prasanthi Mandir** (14 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747226652349.mp3) · [Source](https://www.sssmediacentre.org/listen/06-vaidehi-priya-vaikunta-rama)
+- **Prasanthi Mandir** (7 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741350809988.mp3) · [Source](https://www.sssmediacentre.org/listen/04-vaidehi-priya-vaikunta-rama-67c441cf9e36848931efe225)
+- **Prasanthi Mandir** (6 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733456778547.mp3) · [Source](https://www.sssmediacentre.org/listen/03-vaidehi-priya-vaikunta-rama-67432fad1aa2411b63c55b7a)
+- **Prasanthi Mandir** (29 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_29_02_RAMA_VAIDEHI_PRIYA_VAIKUNTHA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-5f6d81e29e4c999cabb09810)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696664390849.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246546573.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-sung-by-s-ravi-kumar-64fc26922c91304dd268e6cf)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246574674.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695960158314.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_313_VAIDEHIPRIYA_VAIKUNTHA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-5f6d81e29e4c999cabb09811)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712355433.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_150_VAIDEHIPRIYA_VAIKUNTHA_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/vaidehi-priya-vaikunta-rama-5f6d81e29e4c999cabb09812)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

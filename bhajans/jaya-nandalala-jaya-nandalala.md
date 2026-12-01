@@ -48,6 +48,16 @@ Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danc
 
 - [▶ 1101 - Jaya Nandalala Jaya Nandalala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9gV5c6XlZAM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753359586065.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-nandalala-jaya-nandalala)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739276220430.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-nandalala-jaya-nandalala)
+- **Prasanthi Mandir** (23 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_23_11_KRISHNA_JAYA_NANDALALA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-nandalala-jaya-nandalala)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696297059560.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-nandalala-jaya-nandalala-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694319388805.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-nandalala-jaya-nandalala-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399881634.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-nandalala-jaya-nandalala-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694226491590.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-nandalala-jaya-nandalala-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

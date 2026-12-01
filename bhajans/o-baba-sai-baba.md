@@ -48,6 +48,18 @@ O Lord Sai Baba, please remove the miseries of the meek. You are none other t
 
 - [▶ 93 - O Baba Sai Baba | Radio Sai Bhajans](https://www.youtube.com/watch?v=Pz7FQAMT_PM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745034139920.mp3) · [Source](https://www.sssmediacentre.org/listen/02-o-baba-sai-baba-680304b3c944eebc5ea9d58a)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198121866.mp3) · [Source](https://www.sssmediacentre.org/listen/02-o-baba-sai-baba-67433f2b1aa2414e96c55bd5)
+- **Prasanthi Mandir** (12 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_12_02_SAI_OM_PRASAD_O_BABA_SAI_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-5f6d81e29e4c999cabb092bb)
+- **Prasanthi Mandir** (2 Jan 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2005_01_02_16_O_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL10_12_O_BABA_SAI_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-5f6d81e29e4c999cabb092b9)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/93_O%20Baba%20Sai%20Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-5f6d81e29e4c999cabb09923)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229911639.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956791684.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_037_O%20Baba%20Sai%20Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/o-baba-sai-baba-5f6d81e29e4c999cabb092bc)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

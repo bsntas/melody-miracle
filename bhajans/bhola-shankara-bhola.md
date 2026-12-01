@@ -42,6 +42,22 @@ O Lord Shankara (Shiva), the giver of prosperity, You are easily pleased. You a
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhola-shankara-bhola.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756729232973.mp3) · [Source](https://www.sssmediacentre.org/listen/09-bhola-shankara-bhola)
+- **Prasanthi Mandir** (31 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748663793676.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhola-shankara-bhola)
+- **Prasanthi Mandir** (13 Mar 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741838211106.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhola-shankara-bhola)
+- **Prasanthi Mandir** (4 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738641131135.mp3) · [Source](https://www.sssmediacentre.org/listen/05-bhola-shankara-bhola)
+- **Prasanthi Mandir** (2 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_02_10_SHIVA_ATP_BHOLA_SHANKARA_BOL_P.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-5f6d81e29e4c999cabb08a96)
+- **Prasanthi Mandir** (28 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_28M_02_SHIVA_BHOLA_SHANKARA_BHOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-5f6d81e29e4c999cabb08a95)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL07_06_SHIVA_GAJANAN_BHOLA_SHANKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-5f6d81e29e4c999cabb08a94)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521641485.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694681724674.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887691326.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_191_BHOLA_SHANKAR_BHOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-5f6d81e29e4c999cabb08a97)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_132_BHOLA_SHANKARA_BHOLA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_022_BHOLA_SHANKAR_BHOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhola-shankara-bhola-5f6d81e29e4c999cabb08a98)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

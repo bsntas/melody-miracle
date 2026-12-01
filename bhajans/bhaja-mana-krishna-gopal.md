@@ -44,6 +44,15 @@ O Mind, worship the name of Lord Krishna and Gopala. The son of Yadu dynasty 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhaja-mana-krishna-gopal.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750910320594.mp3) · [Source](https://www.sssmediacentre.org/listen/06-bhaja-mana-krishna-gopal)
+- **Prasanthi Mandir** (31 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743393600212.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhaja-mana-krishna-gopal)
+- **Prasanthi Mandir** (5 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736080113984.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhaja-mana-krishna-gopal)
+- **Prasanthi Mandir** (17 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_17_08_KRISHNA_BHAJA_MANA_KRISHNA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-5f6d81e29e4c999cabb08a21)
+- **Prasanthi Mandir** (25 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_25M_07_KRISHNA_LU_BHAJAMANA_KRISHNA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-5f6d81e29e4c999cabb08a20)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169445167.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

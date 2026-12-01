@@ -48,6 +48,15 @@ Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousnes
 
 - [▶ 243 - Siddhi Vinayaka Mangala Data | Radio Sai Bhajans](https://www.youtube.com/watch?v=r54w93lTPNo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742300996026.mp3) · [Source](https://www.sssmediacentre.org/listen/01-siddhi-vinayaka-mangala-data-67c11e9d9e3684b271efe1a4)
+- **Prasanthi Mandir** (20 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734665772721.mp3) · [Source](https://www.sssmediacentre.org/listen/01-siddhi-vinayaka-mangala-data-675ffff51aa2410317c55f1d)
+- **Prasanthi Mandir** (2 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_02_01_GANESHA_SIDDHI_VINAYAKA_MANGALA_DATA.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data-5f6d81e29e4c999cabb0972b)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649565590.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/243_Siddhi%20Vinayaka%20Mangala%20Data.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236412218.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

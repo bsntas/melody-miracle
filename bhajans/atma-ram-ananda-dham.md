@@ -45,7 +45,13 @@ Worship the beautiful Form of Lord Rama, the resident of Ayodhya who is indwel
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-ram-ananda-dham.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-ram-ananda-dham_1.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_445_ATMARAM_ANAND_DHAM.mp3)
+
+## Media Centre
+
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412155699.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-dham-adbuta-ram-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563330748.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-dham-adbuta-ram-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779507100.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-dham-adbuta-ram-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_445_ATMARAM_ANAND_DHAM.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-ram-ananda-dham)
 
 ---
 

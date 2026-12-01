@@ -38,6 +38,11 @@ Parthi Vasa Palaya Maam Prabho Sathya Sai Ram
 
 O Lord Sathya Sai, You were the Kari Varada (Lord Narayana, the saviour of the elephant from the clutches of crocodile), Mukunda, Madhava, Govinda, Keshava (various names of Lord Krishna), You are none other than the Ten Incarnations of Lord Vishnu such as, Matsya (Fish), Kurma (Tortoise), Varaha (Boar), Narahari (Narasimha). I pray to You O Lord Sathya Sai to protect me.
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752637423261.mp3) · [Source](https://www.sssmediacentre.org/listen/02-mukunda-madhava-karivarada-sri-sathya-sai-ram)
+- **Prasanthi Mandir** (11 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744374779523.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mukunda-madhava-karivarada-sri-sathya-sai-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

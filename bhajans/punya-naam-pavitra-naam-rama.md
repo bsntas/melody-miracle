@@ -48,6 +48,16 @@ Recite the pure and holy name of Lord Sai Rama. Glory to the names of the Lord R
 - **Karaoke** (Ladies Pitch 6 Pancham / A (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Punya_Naam_Pavitra_Naam_Ladies_Karaoke_A_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 5.5 Pancham / G# (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Punya_Naam_Pavitra_Naam_Ladies_Karaoke_G_Sharp_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_10_SAI_PUNYA_NAM_PAVITRA_NAM_RAM_NAM_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d4)
+- **Prasanthi Mandir** (4 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_04M_14_SAI_RAMA_KRISHNA_PUNYA_NAM_PAVITRA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d3)
+- **Prasanthi Mandir** (8 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_08_07_SAI_SITOKE_PUNYA_NAM_PAVITRA_NAM_RAM_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d2)
+- **Prasanthi Mandir** (18 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_18M_09_RAMA_KRISHNA_GAJANAN_PUNYA_NAM_PAVITRA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d1)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/08_Punya%20Nam%20Pavithra%20Nam.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb098ce)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_07_31_KARAOKE_09_PUNYA_NAM_PAVITRA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_008_Punya%20Naam%20Pavithra%20Naam.mp3) · [Source](https://www.sssmediacentre.org/listen/punya-nam-pavitra-nam-5f6d81e29e4c999cabb093d5)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

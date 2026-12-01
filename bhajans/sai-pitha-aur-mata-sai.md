@@ -48,6 +48,24 @@ Chant the Holy name of Sai who is our father and mother and who is the protector
 
 - [▶ 897 - Sai Pita Aur Mata Sai | Thursday Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iykTlOy4dmk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747744227528.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sai-pita-aur-mata-sai-6829bb6cc944ee7b90a9d96b)
+- **Prasanthi Mandir** (15 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734234199895.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-pita-aur-mata-sai)
+- **Prasanthi Mandir** (25 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_25_02_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09597)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_03_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09596)
+- **Prasanthi Mandir** (3 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_03M_04_SAI_PREETI_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09595)
+- **Prasanthi Mandir** (7 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_07_02_SAI_ASHWATH_ALAP_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09594)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL04_03_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09592)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492351128.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699380858.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234479239.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408589126.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-sung-by-siddhartha-raju)
+- **Album** (Sai Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_BHAJANS_11_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09593)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_203_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-5f6d81e29e4c999cabb09598)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_105_SAI_PITHA_AUR_MATHA_SAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_032_SAI_PITA_AUR_MATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-pita-aur-mata-sai)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

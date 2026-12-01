@@ -38,6 +38,16 @@ Sing the glory of Panduranga Vittala, the incarnation of Lord Narayana, the prot
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/panduranga-vittaley-hari-narayana-hari.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751774244858.mp3) · [Source](https://www.sssmediacentre.org/listen/07-panduranga-vitthale-hari-narayana-hari-narayana-govinda)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743596965307.mp3) · [Source](https://www.sssmediacentre.org/listen/02-panduranga-vitthale-hari-narayana-hari-narayana-govinda-67eb4a40c944ee4b48a9d35f)
+- **Prasanthi Mandir** (27 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732710544680.mp3) · [Source](https://www.sssmediacentre.org/listen/02-panduranga-vitthale-hari-narayana-hari-narayana-govinda-6743dddc1aa241a45cc55c7a)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694492157485.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittale-hari-narayana-hari-narayana-govinda-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230723611.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittale-hari-narayana-hari-narayana-govinda-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694572818944.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittale-hari-narayana-hari-narayana-govinda-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957470673.mp3) · [Source](https://www.sssmediacentre.org/listen/panduranga-vittale-hari-narayana-hari-narayana-govinda-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

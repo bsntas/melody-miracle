@@ -49,6 +49,22 @@ O Mind, chant the name of Lord Hari at least once. He is the Mother, Fathe
 
 - [▶ 402 - Man Ek Bar Hari Bol | Radio Sai Bhajans](https://www.youtube.com/watch?v=5mYAbtvHhW4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759580200912.mp3) · [Source](https://www.sssmediacentre.org/listen/07-man-ek-bar-hari-bol)
+- **Prasanthi Mandir** (3 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751515527317.mp3) · [Source](https://www.sssmediacentre.org/listen/09-man-ek-bar-hari-bol)
+- **Prasanthi Mandir** (19 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745066937510.mp3) · [Source](https://www.sssmediacentre.org/listen/08-man-ek-bar-hari-bol-68038f04c944eea70ca9d59c)
+- **Prasanthi Mandir** (31 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738325243871.mp3) · [Source](https://www.sssmediacentre.org/listen/05-man-ek-bar-hari-bol)
+- **Prasanthi Mandir** (14 Nov 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731635555876.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (18 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_18_13_KRISHNA_MAN_EK_BAR_HARI_BOL.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-5f6d81e29e4c999cabb09143)
+- **Prasanthi Mandir** (17 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_17M_08_KRISHNA_SUBASH_MAN_EK_BAR_HARI_BOL.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-5f6d81e29e4c999cabb09142)
+- **Prasanthi Mandir** (22 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_22M_06_KRISHNA_MAN_EK_BAAR_HARI_BOL_P.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-5f6d81e29e4c999cabb09141)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746809679.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/402%20-%20Man%20Ek%20Bar%20Hari%20Bol%20.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696798395.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407862593.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-sung-by-siddhartha-raju)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL02_03_KRISHNA_SANJIVANI_MAN_EK_BAR.mp3) · [Source](https://www.sssmediacentre.org/listen/man-ek-bar-hari-bol-5f6d81e29e4c999cabb09140)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

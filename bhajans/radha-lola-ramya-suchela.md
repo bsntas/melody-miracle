@@ -39,13 +39,21 @@ Vedagama Moola Gopala
 
 O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who adored by Radha, You are embellished with a garland of flowers from the vines of the forest. You are the beautiful player of the flute, the victorious Gopala and You are the origin of the Vedas.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_385_RADHA_LOLA_RAMYA.mp3)
-
 ## Video
 
 - [▶ 92 - Radha Lola Ramya Suchela | Radio Sai Bhajans](https://www.youtube.com/watch?v=VyKgMnjd8VM)
+
+## Media Centre
+
+- **Prasanthi Mandir** (14 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760443990348.mp3) · [Source](https://www.sssmediacentre.org/listen/06-radha-lola-ramya-suchela)
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742442572178.mp3) · [Source](https://www.sssmediacentre.org/listen/05-radha-lola-ramya-suchela)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413576415.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela-rajita-vana-mala-vintage-bhajan-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646775089.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela-rajita-vana-mala-vintage-bhajan-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/92_Radhalola%20Ramyasuchela.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958044154.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela-rajita-vana-mala-vintage-bhajan-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_385_RADHA_LOLA_RAMYA.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela-5f6d81e29e4c999cabb093e5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1705112631320.mp3) · [Source](https://www.sssmediacentre.org/listen/radhalola-ramya-suchela)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_195_RADHA_LOLA_RAMYA.mp3) · [Source](https://www.sssmediacentre.org/listen/radha-lola-ramya-suchela-5f6d81e29e4c999cabb093e6)
 
 ---
 

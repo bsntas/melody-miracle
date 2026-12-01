@@ -50,6 +50,25 @@ Salutations to You O Lord Shankara (Shiva), the bestower of happiness. You are
 
 - [▶ 63 - Deena Natha Shankara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zphxGZmw034)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760789092813.mp3) · [Source](https://www.sssmediacentre.org/listen/04-deena-natha-shankara-karuna-sagara-shankara)
+- **Prasanthi Mandir** (30 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751284771386.mp3) · [Source](https://www.sssmediacentre.org/listen/02-deena-natha-shankara-karuna-sagara-shankara-686267afc944ee1aa4a9de4a)
+- **Prasanthi Mandir** (8 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744115505062.mp3) · [Source](https://www.sssmediacentre.org/listen/03-deena-natha-shankara-karuna-sagara-shankara-67f4fb8ec944eecc38a9d454)
+- **Prasanthi Mandir** (11 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739275613193.mp3) · [Source](https://www.sssmediacentre.org/listen/02-deena-natha-shankara-karuna-sagara-shankara-67a746c6f968713aa0fb9c93)
+- **Prasanthi Mandir** (9 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733715540277.mp3) · [Source](https://www.sssmediacentre.org/listen/02-deena-natha-shankara-karuna-sagara-shankara-674301b71aa241cf6cc55b12)
+- **Prasanthi Mandir** (7 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_07M_07_SHIVA_DEENA_NATHA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b5a)
+- **Prasanthi Mandir** (4 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_04M_03_SHIVA_ASHWATH_DEENA_NATHA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b59)
+- **Prasanthi Mandir** (30 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_30_03_SHIVA_OM_PRASAD_DEENA_NATHA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b58)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16PM_04_SHIVA_GURUPRASAD_DEENA_NATHA_SHANKARA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b57)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_05_SHIVA_PRASAD_DEENA_NATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b56)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/63_Deenanatha%20Shankara.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171965203.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780762276.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20006_05_SHIVA_DHEENA%20NATHA%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-5f6d81e29e4c999cabb08b55)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888223653.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469175886.mp3) · [Source](https://www.sssmediacentre.org/listen/deena-natha-shankara-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -46,6 +46,18 @@ Glory be to Lord Govinda, the protector of cows (Veda, senses), who slayed the
 
 - [▶ 1976 - Govinda Murari Gopala Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eQYGRZCOGyY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758341068479.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-murari-gopala-murari)
+- **Prasanthi Mandir** (15 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747312758763.mp3) · [Source](https://www.sssmediacentre.org/listen/06-govinda-murari-gopala-murari)
+- **Prasanthi Mandir** (10 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741611201911.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-murari-gopala-murari-67ce5d23c944ee4cc1a9d04e)
+- **Prasanthi Mandir** (19 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_19M_07_KRISHNA_GOVINDA_MURARI_GOPALA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari)
+- **Prasanthi Mandir** (12 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_12M_06_KRISHNA_TARASHANKAR_GOVINDA_MURARI_GOPALA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari-5f6d81e29e4c999cabb08cd5)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741765583.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694682400165.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745663950.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari-sung-by-aswath-narayan)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_02_09_VITTHALA_VITTHALA_SRI_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-murari-gopala-murari-5f6d81e29e4c999cabb08cd4)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -51,6 +51,33 @@ O Lord, we worship Your Holy Feet that frees us from the continuous cycle of bir
 - [▶ 409 - Bhava Bhaya Harana | Baba Sings | Radio Sai Bhajans](https://www.youtube.com/watch?v=IkP9vzFnKKo)
 - [▶ 54 - Bhava Bhaya Harana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ewq4wIimHWo)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20001_04_BHAGAWAN_BHAVA%20BHAYA%20HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a76)
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1570268997_DD_27_06_1996_24_Bhava%20Bhaya%20Harana.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_03_BHAGAWAN_BHAVA%20BHAYA%20HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb089f1)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_BHAVA%20BHAYA%20HARANA%20.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a78)
+- **Prasanthi Mandir** (27 Sep 2025 · evening · Sri Sathya Sai Baba): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758892888618.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bhava-bhaya-harana-vandita-charana-in-divine-voice)
+- **Prasanthi Mandir** (23 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758599799766.mp3) · [Source](https://www.sssmediacentre.org/listen/07-bhava-bhaya-harana-vandita-charana)
+- **Prasanthi Mandir** (15 Jun 2025 · evening · Sri Sathya Sai Baba): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749992239341.mp3) · [Source](https://www.sssmediacentre.org/listen/18-bhava-bhaya-harana-vandita-charana-in-divine-voice)
+- **Prasanthi Mandir** (31 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748696349852.mp3) · [Source](https://www.sssmediacentre.org/listen/10-bhava-bhaya-harana-vandita-charana)
+- **Prasanthi Mandir** (24 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745500478513.mp3) · [Source](https://www.sssmediacentre.org/listen/13-bhava-bhaya-harana-vandita-charana-in-divine-voice-680a2294c944ee5b21a9d62f)
+- **Prasanthi Mandir** (2 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738499795567.mp3) · [Source](https://www.sssmediacentre.org/listen/12-bhava-bhaya-harana-vandita-charana)
+- **Prasanthi Mandir** (29 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735467792049.mp3) · [Source](https://www.sssmediacentre.org/listen/08-bhava-bhaya-harana-vandita-charana-in-divine-voice)
+- **Prasanthi Mandir** (1 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733027930839.mp3) · [Source](https://www.sssmediacentre.org/listen/14-bhava-bhaya-harana-vandita-charana)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467313117.mp3) · [Source](https://www.sssmediacentre.org/listen/50-bhava-bhaya-harana-vanditha-charana-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (8 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_08_16_KRISHNA_BHAVA_BHAYA_HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a7b)
+- **Prasanthi Mandir** (7 Mar 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_03_07_10_KRISHNA_BHAVA_BHAYA_HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a7a)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517969495.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-vanditha-charana-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694680104080.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-vanditha-charana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696160054971.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-vanditha-charana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/54_Bhavabhayaharana%20Vandita.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb098fc)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694170265879.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-vanditha-charana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_BHAVA_BHAYA_HARANA_02.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a7c)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%2053_07_BHAVA%20BHAYA%20HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a77)
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL54_07_BHAVA%20BHAYA%20HARANA.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81f39e4c999cabb0f4f6)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_016_Bhava%20Bhaya%20Harana%20Vanditha%20Charana.mp3) · [Source](https://www.sssmediacentre.org/listen/bhava-bhaya-harana-5f6d81e29e4c999cabb08a7d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

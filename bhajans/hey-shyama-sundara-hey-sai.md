@@ -46,6 +46,23 @@ Glory to the Lord Sai who has charming looks and is the Lord of Parthi. He has t
 
 - [▶ 2665 - Hey Shyama Sundara Hey Sai Sundara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rg1AGI1Usmw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739331689910.mp3) · [Source](https://www.sssmediacentre.org/listen/02-hey-shyama-sundara-hey-sai-sundara)
+- **Prasanthi Mandir** (17 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_17_02_KRISHNA_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e45)
+- **Prasanthi Mandir** (18 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_18M_05_KRISHNA_TARASHANKAR_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e44)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_57_KRISHNA_GURU_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e43)
+- **Prasanthi Mandir** (27 Aug 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_08_27_04_SAI_KRISHNA_ASHWATH_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e42)
+- **Prasanthi Mandir** (13 Apr 2005): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2005_04_13_VISHU_11_KRISHNA_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL08_04_KRISHNA_TARASHANKAR_HE_SHYAMA_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e41)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317210742.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-hey-sai-sundara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399059224.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-hey-sai-sundara-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176154431.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-hey-sai-sundara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785361564.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-hey-sai-sundara-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_169_HEY_SHYAM_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e46)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_40_HE_SHAMA_SUNDARA_HE_SAI_SUNDARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_113_HE_SHYAM_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shyama-sundara-5f6d81e29e4c999cabb08e48)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

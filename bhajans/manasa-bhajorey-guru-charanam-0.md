@@ -49,6 +49,16 @@ Oh Mind, sing the glory of Guru and adhere to the feet of Sathya Sai, the one se
 
 - [▶ 1710 - Manasa Bhajare Guru Charanam Sai Charanam Pranamamyaham Unplugged | Ladies Day Special](https://www.youtube.com/watch?v=_GwNlL5YdZU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744892906178.mp3) · [Source](https://www.sssmediacentre.org/listen/02-manasa-bhajare-guru-charanam-sai-charanam-pranamamyaham-6800d97ac944ee7910a9d562)
+- **Prasanthi Mandir** (2 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735789159691.mp3) · [Source](https://www.sssmediacentre.org/listen/02-manasa-bhajare-guru-charanam-sai-charanam-pranamamyaham-6763bff71aa2413ffcc560b7)
+- **Prasanthi Mandir** (19 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_19_03_MANASA_BHAJARE_GURU_CHARANAM_SAI_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-sai-charanam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320607742.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-sai-charanam-pranamamyaham-sung-by-p-srinivas)
+- **Album** (Om Sai Ram): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SA_OM_SAI_RAM_VOL08_02_MANASA_BHAJARE_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-sai-charanam-5f6d81e29e4c999cabb09161)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_39_MANASA_BHAJARE_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-sai-charanam-5f6d81e29e4c999cabb09162)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_02_GURU_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-sai-charanam-5f6d81e29e4c999cabb09163)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

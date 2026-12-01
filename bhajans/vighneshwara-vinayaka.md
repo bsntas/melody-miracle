@@ -50,6 +50,19 @@ Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Univer
 
 - [▶ 1132 - Vighneshwara Vinayaka | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q6dou9cLcJ8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 Apr 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745758875848.mp3) · [Source](https://www.sssmediacentre.org/listen/11-vighneshwara-vinayaka-vishwadhara-namostute)
+- **Prasanthi Mandir** (25 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742874149471.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighneshwara-vinayaka-vishwadhara-namostute-67c51aed9e36843f05efe245)
+- **Prasanthi Mandir** (7 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736250716414.mp3) · [Source](https://www.sssmediacentre.org/listen/01-vighneshwara-vinayaka-vishwadhara-namostute-677b3d98f968719596fb97a1)
+- **Prasanthi Mandir** (28 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_28_01_GANESHA_VIGHNESHWARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-5f6d81e29e4c999cabb0983e)
+- **Prasanthi Mandir** (18 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_18_01_GANESHA_VIGHNESHWARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-5f6d81e29e4c999cabb0983d)
+- **Prasanthi Mandir** (12 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_12M_01_GANESHA_PREETI_VIGHNESHWARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-5f6d81e29e4c999cabb0983c)
+- **Prasanthi Mandir** (16 Sep 2004): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TN_2004_09_16_01_GANESHA_VIGHNESHWARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694246686533.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-sung-by-s-ravi-kumar)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL03_01_GANESHA_VIGHNESHWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-5f6d81e29e4c999cabb0983a)
+- **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_01_GANESHA_VIGHNESHWARA_VINAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/vighneshwara-vinayaka-5f6d81f39e4c999cabb0f570)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

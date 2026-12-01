@@ -49,6 +49,12 @@ Welcome O Lord Krishna, Nanda's Son, the beloved of Radha. In the Age of Treta
 
 - [▶ 1234 - Murali Gaana Lola Nanda Gopa Bala | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oUn0uqB6i6E)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20003_11_BHAGAWAN_MURALI%20GAANA%20LOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-gana-lola-nanda-gopa-bala-5f6d81e29e4c999cabb091d8)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_MURALI%20GANA%20LOLA.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-gana-lola-nanda-gopa-bala)
+- **Prasanthi Mandir** (11 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757594667766.mp3) · [Source](https://www.sssmediacentre.org/listen/14-murali-gana-lola-nanda-gopa-bala-in-divine-voice)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

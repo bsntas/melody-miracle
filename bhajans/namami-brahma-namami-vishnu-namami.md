@@ -45,6 +45,26 @@ I salute Brahma, the God of Creation, prostrate to Lord Vishnu, the God of suste
 
 - [▶ 172 - Namami Brahma Namami Vishnu Namami Maheshwara | Radio Sai Bhajans](https://www.youtube.com/watch?v=i7A_aqSzYeg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755606642370.mp3) · [Source](https://www.sssmediacentre.org/listen/12-namami-brahma-namami-vishnu-namami-maheshwara)
+- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749388243682.mp3) · [Source](https://www.sssmediacentre.org/listen/11-namami-brahma-namami-vishnu-namami-maheshwara)
+- **Prasanthi Mandir** (21 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747832596030.mp3) · [Source](https://www.sssmediacentre.org/listen/13-namami-brahma-namami-vishnu-namami-maheshwara)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740579343492.mp3) · [Source](https://www.sssmediacentre.org/listen/32-namami-brahma-namami-vishnu-namami-maheshwara)
+- **Prasanthi Mandir** (1 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738413303069.mp3) · [Source](https://www.sssmediacentre.org/listen/13-namami-brahma-namami-vishnu-namami-maheshwara-679c71c1f968714eeefb9b46)
+- **Prasanthi Mandir** (17 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734438743809.mp3) · [Source](https://www.sssmediacentre.org/listen/14-namami-brahma-namami-vishnu-namami-maheshwara)
+- **Prasanthi Mandir** (3 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_03_09_SHIVA_SVIN_NAMAMI_BRAHMA_NAMAMI_VISHNU.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-5f6d81e29e4c999cabb0920e)
+- **Prasanthi Mandir** (19 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_19_M_20_ATP_SHIVA_NAMAMI_BRAHMA.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-5f6d81e29e4c999cabb0920d)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646141223.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-namami-maheshwara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747589973.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-namami-maheshwara-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/172_Namami%20Brahma%20Namami%20Vishnu%20Namami%20Maheshwara.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-5f6d81e29e4c999cabb09972)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320927611.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-namami-maheshwara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229062999.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-namami-maheshwara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695866569471.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-namami-maheshwara-sung-by-srishanth-shetty)
+- **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_07_SHIVA_NAMAMI_BRAHMA.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-5f6d81e29e4c999cabb0920c)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_094_Namami%20Bramha%20Namami%20Vishnu.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu-5f6d81e29e4c999cabb0920f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708501146773.mp3) · [Source](https://www.sssmediacentre.org/listen/namami-brahma-namami-vishnu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

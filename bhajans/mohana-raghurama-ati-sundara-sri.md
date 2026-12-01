@@ -45,11 +45,25 @@ Chant the name of the enchanting Lord Rama of Raghu dynasty, the ever beautifu
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/mohana-raghurama-ati-sundara-sri.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_437_MOHAN_RAGHURAMA.mp3)
 
 ## Video
 
 - [▶ 1433 - Mohana Raghurama | Must Listen Soothing Bhajan | Sri Sathya Sai Bhajans #bhajans](https://www.youtube.com/watch?v=Q6hVg3ie8v8)
+
+## Media Centre
+
+- **Prasanthi Mandir** (20 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755691882907.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mohana-raghurama)
+- **Prasanthi Mandir** (5 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749127892483.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mohana-raghurama-684178f9c944eef6fea9db5b)
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745239978956.mp3) · [Source](https://www.sssmediacentre.org/listen/09-mohana-raghurama)
+- **Prasanthi Mandir** (4 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741059987734.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mohana-raghurama)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31M_06_MOHANA_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-5f6d81e29e4c999cabb091bf)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646007775.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299466406.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228449592.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695864334716.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_437_MOHAN_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704552026142.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghurama)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_274_MOHAN_RAGHURAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/mohana-raghu-rama-5f6d81e29e4c999cabb091c1)
 
 ---
 

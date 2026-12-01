@@ -33,6 +33,11 @@ Shivaya Namah Om Namah Shivaya (4)
 
 Worship Shiva and chant His name.
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_43_SHIVA_SHIVAYA_NAMA_SHIVA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-namah-shiva-2-shivaya-namah-om)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_60_SHIVA_ATP_SHIVAYA_NAMAH_SHIVA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-namah-shiva-2-shivaya-namah-om-5f6d81e29e4c999cabb09718)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

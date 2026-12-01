@@ -48,6 +48,10 @@ O Mother Sai, residing in Parthi, You help us cross the worldly existence. O Sa
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhavatharini-partheeshwari.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhavatharini-partheeshwari_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Jan 2014 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2014_01_10_04_DEVI_SAI_ATP_BHAVATAARINI_PARTHEESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/bhavatarini-partheeshwari)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

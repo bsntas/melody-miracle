@@ -44,6 +44,13 @@ O Rama, Lord of the Raghus, who is still and shining as the moon, You are the O
 
 - [▶ 727 - Raghupathe Sri Ramachandra Raghava Dayanidhe | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Afa4wM1w9I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760618559158.mp3) · [Source](https://www.sssmediacentre.org/listen/13-raghupate-sri-rama-chandra-raghava-daya-nidhe)
+- **Prasanthi Mandir** (15 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747281856581.mp3) · [Source](https://www.sssmediacentre.org/listen/09-raghupate-sri-rama-chandra-raghava-daya-nidhe)
+- **Prasanthi Mandir** (22 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734840033434.mp3) · [Source](https://www.sssmediacentre.org/listen/07-raghupate-sri-rama-chandra-raghava-daya-nidhe)
+- **Prasanthi Mandir** (1 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733027532667.mp3) · [Source](https://www.sssmediacentre.org/listen/10-raghupate-sri-rama-chandra-raghava-daya-nidhe)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

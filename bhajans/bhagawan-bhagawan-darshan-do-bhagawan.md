@@ -44,6 +44,11 @@ O Lord Sai, please grant us Your Divine Vision. Bless us to realize that Allah, 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/bhagawan-bhagawan-darshan-do-bhagawan.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744202104891.mp3) · [Source](https://www.sssmediacentre.org/listen/04-bhagawan-bhagawan-darshan-do-bhagawan)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1729654250668.mp3) · [Source](https://www.sssmediacentre.org/listen/bhagawan-bhagawan-darshan-do-bhagawan-sung-by-prabhakar-team)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

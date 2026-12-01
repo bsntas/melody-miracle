@@ -44,6 +44,10 @@ O Lord Rama, the indweller of hearts, Your form gives happiness, bliss and love
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-rama-ananda-naama.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/atma-rama-ananda-naama_1.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_06_26_KARAOKE_03_ATMA_RAMA_ANANDA_NAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/atma-rama-ananda-nama)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

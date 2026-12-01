@@ -49,6 +49,10 @@ So Says Baba, Sathya Sai Baba, Sathya Sai Baba, My Lord
 - [▶ Karaoke | SAMA - 04 | Why Fear When I Am Here | 94th Birthday Special](https://www.youtube.com/watch?v=futM3hYf6xI)
 - [▶ SAMA - 04 | Why Fear When I Am Here? | 94th Birthday Special](https://www.youtube.com/watch?v=IW_6stvk6iU)
 
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_503_WHY_FEAR_WHEN_I_AM_HERE.mp3) · [Source](https://www.sssmediacentre.org/listen/why-fear-when-i-am-here-5fc6368755e853cb33881eba)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

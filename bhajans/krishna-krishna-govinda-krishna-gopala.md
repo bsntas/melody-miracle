@@ -47,6 +47,19 @@ Glory to Lord Krishna, the son of Nanda and the one who is dear to His devotee
 
 - [▶ 329 - Krishna Krishna Govinda Krishna | Radio Sai Bhajans](https://www.youtube.com/watch?v=tn5eBKw4NrU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Aug 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755318687629.mp3) · [Source](https://www.sssmediacentre.org/listen/17-krishna-krishna-govinda-krishna-gopala-bala-krishna)
+- **Prasanthi Mandir** (17 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750162987219.mp3) · [Source](https://www.sssmediacentre.org/listen/08-krishna-krishna-govinda-krishna-gopala-bala-krishna)
+- **Prasanthi Mandir** (27 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737981916079.mp3) · [Source](https://www.sssmediacentre.org/listen/22-krishna-krishna-govinda-krishna-gopala-bala-krishna)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734006653156.mp3) · [Source](https://www.sssmediacentre.org/listen/11-krishna-krishna-govinda-krishna-gopala-bala-krishna)
+- **Prasanthi Mandir** (17 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_17_10_KRISHNA_2_GOVINDA_KRISHNA_GOPALA_BALA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna-5f6d81e29e4c999cabb09081)
+- **Prasanthi Mandir** (4 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_04M_21_KRISHNA_2_GOVINDA_KRISHNA_GOPALA_BALA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna-5f6d81e29e4c999cabb09080)
+- **Prasanthi Mandir** (6 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_06_06_KRISHNA_KRISHNA_GOVINDA_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna-5f6d81e29e4c999cabb0907f)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696299180307.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/329_Krishna%20Krishna%20Govinda%20Krishna.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400246657.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-govinda-krishna-gopala-bala-krishna-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

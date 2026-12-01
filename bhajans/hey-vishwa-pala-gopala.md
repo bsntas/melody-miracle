@@ -47,6 +47,19 @@ Sing the glory of Lord Gopala who sustains the whole Universe and the protecto
 
 - [▶ 687 - Hey Viswapala Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22-8lZqJCS4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753274039062.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hey-vishwapala-gopala)
+- **Prasanthi Mandir** (19 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742389222608.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hey-vishwapala-gopala)
+- **Prasanthi Mandir** (20 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734667409998.mp3) · [Source](https://www.sssmediacentre.org/listen/08-hey-vishwapala-gopala)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20_06_KRISHNA_SAI_KRISHNA_HE_VISHWAPALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-vishwapala-gopala)
+- **Prasanthi Mandir** (19 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_19M_10_KRISHNA_RAVI_HE_VISHWA_PALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala-5f6d81e29e4c999cabb08e4b)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696045430983.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696592993922.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129560918.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176211469.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_083_Hey%20Viswapala%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-vishwa-pala-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -52,6 +52,21 @@ Chant the different names of the Lord, Rama, Krishna, Mukunda, Madhava, Govinda,
 - **Karaoke** (Ladies Pitch 7 Pancham / B (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Hare_Ram_Hare_Ram_Hare_Rama_Krishna_Hare_Ram_Ladies_Karaoke_B_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 6.5 Pancham / B Flat (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Hare_Ram_Hare_Ram_Hare_Rama_Krishna_Hare_Ram_Ladies_Karaoke_A_Sharp_Pancham.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (21 Oct 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1761050970763.mp3) · [Source](https://www.sssmediacentre.org/listen/24-hare-ram-hare-ram-hare-rama-krishna-hare-ram)
+- **Prasanthi Mandir** (3 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751544997774.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hare-ram-hare-ram-hare-rama-krishna-hare-ram)
+- **Prasanthi Mandir** (21 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747799564890.mp3) · [Source](https://www.sssmediacentre.org/listen/05-hare-ram-hare-ram-hare-rama-krishna-hare-ram)
+- **Prasanthi Mandir** (23 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742702414789.mp3) · [Source](https://www.sssmediacentre.org/listen/07-hare-ram-hare-ram-hare-rama-krishna-hare-ram-67de2e81c944eec12ca9d211)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737547820142.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hare-ram-hare-ram-hare-rama-krishna-hare-ram-678f778cf96871a2c1fb99ce)
+- **Prasanthi Mandir** (15 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736913043112.mp3) · [Source](https://www.sssmediacentre.org/listen/05-hare-ram-hare-ram-hare-rama-krishna-hare-ram-6786379cf968715adafb98ac)
+- **Prasanthi Mandir** (21 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_21M_05_KRISHNA_HARE_RAM_2_HARE_RAMAKRISHNA_HARE_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram-5f6d81e29e4c999cabb08d4c)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696572032001.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745902833.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696129436440.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram-sung-by-prajal-chettri)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_452_HARE_KRISHNA_HARE_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram-5f6d81e29e4c999cabb08d4d)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_286_HARE_KRISHNA_HARE_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/hare-ram-hare-ram-hare-rama-krishna-hare-ram)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

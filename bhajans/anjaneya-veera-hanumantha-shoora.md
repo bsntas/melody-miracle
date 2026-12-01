@@ -47,6 +47,28 @@ Victory to the brave and powerful Lord Anjaneya (Hanuman), the offspring of t
 
 - [▶ 224 - Anjaneya Veera Hanumantha Shoora | Radio Sai Bhajans](https://www.youtube.com/watch?v=YmXlvj-vqKM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759325169317.mp3) · [Source](https://www.sssmediacentre.org/listen/24-anjaneya-veera-hanumanta-shoora)
+- **Prasanthi Mandir** (23 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758630862475.mp3) · [Source](https://www.sssmediacentre.org/listen/12-anjaneya-veera-hanumanta-shoora)
+- **Prasanthi Mandir** (26 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756210744332.mp3) · [Source](https://www.sssmediacentre.org/listen/08-anjaneya-veera-hanumanta-shoora)
+- **Prasanthi Mandir** (27 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748352342236.mp3) · [Source](https://www.sssmediacentre.org/listen/17-anjaneya-veera-hanumanta-shoora)
+- **Prasanthi Mandir** (17 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747486625339.mp3) · [Source](https://www.sssmediacentre.org/listen/10-anjaneya-veera-hanumanta-shoora)
+- **Prasanthi Mandir** (15 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744691316810.mp3) · [Source](https://www.sssmediacentre.org/listen/09-anjaneya-veera-hanumanta-shoora-67fdc5f2c944eecaa0a9d52c)
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742270255881.mp3) · [Source](https://www.sssmediacentre.org/listen/07-anjaneya-veera-hanumanta-shoora-67d8e85dc944ee5d71a9d173)
+- **Prasanthi Mandir** (21 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737462171697.mp3) · [Source](https://www.sssmediacentre.org/listen/08-anjaneya-veera-hanumanta-shoora-678e364bf968712cebfb99b6)
+- **Prasanthi Mandir** (21 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734783725732.mp3) · [Source](https://www.sssmediacentre.org/listen/08-anjaneya-veera-hanumanta-shoora-6760e58d1aa24104edc55f46)
+- **Prasanthi Mandir** (12 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_12_21_HANUMAN_ANJANEYA_VEERA_HANUMANTHA_SOORA.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-5f6d81e29e4c999cabb08995)
+- **Prasanthi Mandir** (8 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_08M_07_HANUMAN_ANJANEYA_VEERA_HANUMANTHA_SOORA.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-5f6d81e29e4c999cabb08994)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_57_HANUMAN_JUSTA_ANJANEYA_VEERA_HANUMANTA_SHOORA.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-5f6d81e29e4c999cabb08993)
+- **Prasanthi Mandir** (21 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_21_09_HANUMAN_RAJ_BHUSHAN_ANJANEYA_VEERA.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-5f6d81e29e4c999cabb08992)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520160127.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694679703829.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696159032172.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/224_Anjaneya%20Veera%20Hanumantha%20Shoora.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694494851202.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694168591801.mp3) · [Source](https://www.sssmediacentre.org/listen/anjaneya-veera-hanumantha-shoora-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

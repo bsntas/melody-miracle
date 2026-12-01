@@ -46,6 +46,17 @@ Chant the different names of Lord Krishna - Gopala, Radha Krishna and Govinda. 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/gopala-radhey-krishna-govinda-govinda.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759982639572.mp3) · [Source](https://www.sssmediacentre.org/listen/07-gopala-radhe-krishna-govinda-govinda-gopal)
+- **Prasanthi Mandir** (24 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748091493187.mp3) · [Source](https://www.sssmediacentre.org/listen/11-gopala-radhe-krishna-govinda-govinda-gopal)
+- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745845153119.mp3) · [Source](https://www.sssmediacentre.org/listen/10-gopala-radhe-krishna-govinda-govinda-gopal)
+- **Prasanthi Mandir** (16 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737032403590.mp3) · [Source](https://www.sssmediacentre.org/listen/15-gopala-radhe-krishna-govinda-govinda-gopal-6788a884f96871a1bafb990c)
+- **Prasanthi Mandir** (7 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736252805770.mp3) · [Source](https://www.sssmediacentre.org/listen/09-gopala-radhe-krishna-govinda-govinda-gopal)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695693946928.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-radhe-krishna-govinda-govinda-gopal-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694432077412.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-radhe-krishna-govinda-govinda-gopal-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781864113.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-radhe-krishna-govinda-govinda-gopal-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

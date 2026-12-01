@@ -49,6 +49,13 @@ Glory to Thee O Lord Shiva, dance to the rhythm of the Mrudanga and the "Ghan Gh
 
 - [▶ 2204 - Shiva Shiva Shiva Shivayanaraada | Baba Sings | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xbJG2ZklI1U)
 
+## Media Centre
+
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_SIVA-4%20JENARADA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-yenarada-5f6d81e29e4c999cabb09715)
+- **Prasanthi Mandir** (8 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733659435642.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shiva-shiva-shiva-shiva-yanarada-jeeva-song-by-ranga-reddy-devotees)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_SIVA_SIVA_SIVA_SIVA_01.mp3) · [Source](https://www.sssmediacentre.org/listen/siva-siva-siva-siva)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708438036381.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shiva-shiva-shiridi-purishwara)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

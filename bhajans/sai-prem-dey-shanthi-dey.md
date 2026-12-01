@@ -53,6 +53,12 @@ O Lord Sai, please grant us peace, bliss and love. O Lord, You are an ocean of
 
 - [▶ 137 - Sai Prem De Shanti De Anand De | Radio Sai Bhajans](https://www.youtube.com/watch?v=wo_TU8_ij6E)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467623581.mp3) · [Source](https://www.sssmediacentre.org/listen/67-sai-prem-de-shanti-de-ananda-de-sai-prem-de-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649047588.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-prem-de-shanti-de-ananda-de-sai-prem-de-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234504989.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-prem-de-shanti-de-ananda-de-sai-prem-de-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

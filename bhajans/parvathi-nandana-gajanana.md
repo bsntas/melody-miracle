@@ -54,6 +54,25 @@ O the elephenat-faced Lord Ganesha, the beloved son of Mother Parvathi, O the�
 
 - [▶ 273 - Parvathi Nandana Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=EmIFdReWh8k)
 
+## Media Centre
+
+- **Prasanthi Mandir** (2 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759377389713.mp3) · [Source](https://www.sssmediacentre.org/listen/03-parvathi-nandana-gajanana)
+- **Prasanthi Mandir** (8 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746706924212.mp3) · [Source](https://www.sssmediacentre.org/listen/01-parvati-nandana-gajanana-680f5dbec944ee6d51a9d6bf)
+- **Prasanthi Mandir** (9 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741491650126.mp3) · [Source](https://www.sssmediacentre.org/listen/01-parvati-nandana-gajanana-67b7c88ef96871ebcbfb9e68)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735386765141.mp3) · [Source](https://www.sssmediacentre.org/listen/01-parvati-nandana-gajanana-67629ef01aa241185ac56030)
+- **Prasanthi Mandir** (19 Oct 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737550195806.mp3) · [Source](https://www.sssmediacentre.org/listen/10-parvati-nandana-gajanana)
+- **Prasanthi Mandir** (30 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_30_01_GANESHA_PARVATI_NANDANA_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-5f6d81e29e4c999cabb0935b)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646510118.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/273_Parvathi%20Nandana%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231068519.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694572969153.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871514320.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694417482097.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_02_26_GANESHA_PARVATHI%20NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-5f6d81e29e4c999cabb09359)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_13_01_GANESHA_PARVATHI%20NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-5f6d81e29e4c999cabb0935a)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957560797.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_075_Parvathi%20Nandana%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/parvati-nandana-gajanana-5f6d81e29e4c999cabb0935c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

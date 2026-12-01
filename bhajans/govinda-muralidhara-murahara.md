@@ -43,6 +43,16 @@ Govinda Sai Shyama Harey
 
 Chant the divine names of the Lord Krishna - Govinda, Muralidhara, Murahara, Ghana Shyama and Giridhari. Chant the name of Lord Sai who is verily Lord Krishna.
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759579301251.mp3) · [Source](https://www.sssmediacentre.org/listen/03-govinda-muralidhara-murahara)
+- **Prasanthi Mandir** (17 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750131928902.mp3) · [Source](https://www.sssmediacentre.org/listen/02-govinda-muralidhara-murahara)
+- **Prasanthi Mandir** (12 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741750832376.mp3) · [Source](https://www.sssmediacentre.org/listen/02-govinda-muralidhara-murahara-67cf9b0dc944eebd4aa9d079)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696571408430.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-muralidhara-murahara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694745636380.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-muralidhara-murahara-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694415611417.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-muralidhara-murahara-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695889165719.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-muralidhara-murahara-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

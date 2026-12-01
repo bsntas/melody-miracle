@@ -48,6 +48,22 @@ Let us sing the glories of Lord Rama, the champion of Raghu dynasty, the one who
 
 - [▶ 99 - Raghuveera Ranadheera Rama Rama Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=XB4gk5U15DY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 Sep 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758371587851.mp3) · [Source](https://www.sssmediacentre.org/listen/16-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (6 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754483600279.mp3) · [Source](https://www.sssmediacentre.org/listen/12-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (22 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750596013288.mp3) · [Source](https://www.sssmediacentre.org/listen/17-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (25 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745585527329.mp3) · [Source](https://www.sssmediacentre.org/listen/08-raghuveera-ranadheera-rama-rama-ram-680b7026c944ee4831a9d647)
+- **Prasanthi Mandir** (2 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740887868704.mp3) · [Source](https://www.sssmediacentre.org/listen/11-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739363724006.mp3) · [Source](https://www.sssmediacentre.org/listen/13-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (25 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737807258006.mp3) · [Source](https://www.sssmediacentre.org/listen/10-raghuveera-ranadheera-rama-rama-ram)
+- **Prasanthi Mandir** (4 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735994663936.mp3) · [Source](https://www.sssmediacentre.org/listen/12-raghuveera-ranadheera-rama-rama-ram-676504011aa241203cc560fa)
+- **Prasanthi Mandir** (20 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734696921024.mp3) · [Source](https://www.sssmediacentre.org/listen/08-raghuveera-ranadheera-rama-rama-ram-676001721aa24175cfc55f25)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_08_RAMA_KRISHNA_UDAY_RAGHUVEERA_RANADHEERA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/raghuveera-ranadheera-5f6d81e29e4c999cabb09458)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/99_Raghuveera%20Ranadheera.mp3) · [Source](https://www.sssmediacentre.org/listen/raghuveera-ranadheera)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_116_Raghuveera%20Ranadheera%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/raghuveera-ranadheera-5f6d81e29e4c999cabb09459)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_05_RAGHUVEERA_RANADHEERA_RAM_RAM_RAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/raghuveera-ranadheera-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

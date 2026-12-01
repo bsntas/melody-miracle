@@ -47,6 +47,11 @@ Sing the glory of Lord Krishna, the one with the Flute, who moves about in the 
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/madhuvana-murali-guna-gao.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Jun 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749008479891.mp3) · [Source](https://www.sssmediacentre.org/listen/02-madhuvana-murali-guna-gao)
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744170518623.mp3) · [Source](https://www.sssmediacentre.org/listen/03-madhuvana-murali-guna-gao)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

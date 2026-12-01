@@ -51,6 +51,16 @@ O Lord Sai, You are the most merciful Lord who incarnated as Rama, son of
 
 - [▶ 282 - Paramadayalu Sai Ram | Radio Sai Bhajans](https://www.youtube.com/watch?v=sJb6djtjMVo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744947870979.mp3) · [Source](https://www.sssmediacentre.org/listen/03-parama-dayalu-sai-ram)
+- **Prasanthi Mandir** (1 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_01M_03_SAI_KESHAV_PRASAD_PARAMA_DAYALU_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram-5f6d81e29e4c999cabb09338)
+- **Prasanthi Mandir** (27 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_27_03_SAI_SRAO_PARAMADAYALU_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram-5f6d81e29e4c999cabb09337)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL04_08_SAI_PARAMADAYALU.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram-5f6d81e29e4c999cabb09336)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/282_Paramadayalu%20Sai%20Ram.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705270661.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871402445.mp3) · [Source](https://www.sssmediacentre.org/listen/parama-dayalu-sai-ram-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

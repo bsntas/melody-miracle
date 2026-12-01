@@ -47,6 +47,20 @@ The entire Universe is permeated with the sound of 'Sai Om' the primordial sound
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-om-sai-om-sai.mp3)
 - **Instrumental**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-om-sai-om-sai_1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747658535036.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sai-om-sai-om-sai-om)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_23_SAI_OM_3_TAN_MAN_PRAN_MEIN_SAI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb0958c)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699340374.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408560491.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873234083.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SAI_SAI%20OM%20SAI%20OM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb0958d)
+- **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_05_SAI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb0958a)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_07_SAI_OM_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb0958b)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_010_Sai%20Om%20Sai%20Om%20Sai%20Om.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb0958f)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_160_SAI_OM_SAI_OM_SAI_OM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_131_SAI_OM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-om-sai-om-sai-om-5f6d81e29e4c999cabb09591)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

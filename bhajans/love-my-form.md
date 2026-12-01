@@ -46,6 +46,13 @@ Shirdi Baba, Sathya Baba, Prema Baba Jai Jai
 - [▶ 412 - Love is My Form Unplugged | Radio Sai Bhajans](https://www.youtube.com/watch?v=Bg9soeaun_s)
 - [▶ 291 - Love is My Form | Radio Sai Bhajans](https://www.youtube.com/watch?v=JavhkOZ2DNM)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20003_12_BHAGAWAN_LOVE%20IS%20MY%20FORM.mp3) · [Source](https://www.sssmediacentre.org/listen/love-is-my-form-5f6d81e29e4c999cabb090de)
+- **Swami's Voice** (Discourse): [▶ Listen](https://content.sssmediacentre.org/uploads/audios/1444194607_DD_1998_12_25_36_LOVE_IS_MY_FORM.mp3) · [Source](https://www.sssmediacentre.org/listen/love-is-my-form-truth-is-my-breath)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_LOVE%20IS%20MY%20FORM.mp3) · [Source](https://www.sssmediacentre.org/listen/love-is-my-form-5f6d81e29e4c999cabb090df)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/291_Love%20is%20my%20form_In%20His%20Divine%20Voice_Xmas%2087%20bhajan%20clip%20plus%20others.mp3) · [Source](https://www.sssmediacentre.org/listen/love-is-my-form-5f6d81e29e4c999cabb099e9)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

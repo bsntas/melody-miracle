@@ -46,6 +46,21 @@ Sing the glory of the Sovereign Lord of the Universe, Shiva, the benevolent one.
 
 - [▶ 181 - Jaya Jagadeesha Hare Prabhuvara | Radio Sai Bhajans](https://www.youtube.com/watch?v=iF2q-Z1XqUU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745985844509.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-jagadeesha-hare-prabhuvara-6810b0b6c944ee2c95a9d737)
+- **Prasanthi Mandir** (10 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741611568563.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-jagadeesha-hare-prabhuvara)
+- **Prasanthi Mandir** (21 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737431328658.mp3) · [Source](https://www.sssmediacentre.org/listen/04-jaya-jagadeesha-hare-prabhuvara)
+- **Prasanthi Mandir** (27 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_27M_06_SHIVA_LU_JAYA_JAGADEESHA_HARE.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-5f6d81e29e4c999cabb08f1e)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593606040.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043808480.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/181_Jaya%20Jagadeesha%20Hare%20Prabhuvara.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399616027.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696130045235.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696555895899.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786253655.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954894338.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jagadeesha-hare-prabhuvara-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -50,6 +50,19 @@ The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and 
 - [▶ 2655 - Sheetala Charanam Komala Charanam | Unplugged | Ladies Day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=80QIW09YPM0)
 - [▶ 275 - Sheetala Charanam Komala Charanam | Radio Sai Bhajans](https://www.youtube.com/watch?v=sSQ4HlI1Mww)
 
+## Media Centre
+
+- **Prasanthi Mandir** (12 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760240335878.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sheetala-charanam-komala-charanam-manjula-charanam-mama-guru-charanam)
+- **Prasanthi Mandir** (16 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750075772879.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sheetala-charanam-komala-charanam-manjula-charanam-mama-guru-charanam)
+- **Prasanthi Mandir** (31 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738324826088.mp3) · [Source](https://www.sssmediacentre.org/listen/03-sheetala-charanam-komala-charanam-manjula-charanam-mama-guru-charanam)
+- **Prasanthi Mandir** (20 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_20_21_SAI_SHEETALA_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-5f6d81e29e4c999cabb096bf)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL09_05_GURU_SHEETALA_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-5f6d81e29e4c999cabb096be)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/275_Sheetala%20Charanam%20Komala%20Charanam.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322911418.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-komala-charanam-sung-by-p-srinivas)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_223_SHEETALA_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-5f6d81e29e4c999cabb096c0)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_99_SHEETALA_CHARANAM_KOMALA_CHARANAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_071_SHEETALA_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sheetala-charanam-5f6d81e29e4c999cabb096c1)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

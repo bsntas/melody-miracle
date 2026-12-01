@@ -47,6 +47,15 @@ O Lord Krishna of the Yadu clan, You have an enchanting form, You are the ve
 
 - [▶ 364 - Krishna Krishna Manamohana | Radio Sai Bhajans](https://www.youtube.com/watch?v=FDkkbwfqMkM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Sep 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756958291998.mp3) · [Source](https://www.sssmediacentre.org/listen/12-krishna-krishna-manamohana-chitta-chora-radha-jeevana)
+- **Prasanthi Mandir** (23 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745415329272.mp3) · [Source](https://www.sssmediacentre.org/listen/14-krishna-krishna-manamohana-chitta-chora-radha-jeevana)
+- **Prasanthi Mandir** (4 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_04_12_KRISHNA_2_MANA_MOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-mana-mohana-5f6d81e29e4c999cabb09086)
+- **Prasanthi Mandir** (20 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_20_07_KRISHNA_OM_PRASAD_KRISHNA_2_MANA_MOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-mana-mohana-5f6d81e29e4c999cabb09085)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/364%20-%20Krishna%20Krishna%20Manamohana.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-mana-mohana)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694227294890.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-krishna-mana-mohana-chitta-chora-radha-jeevana-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

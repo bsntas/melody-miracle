@@ -47,17 +47,44 @@ Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embod
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-allah-karo-pukar.mp3)
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-allah-karo-pukar_1.mp3)
-- **Karaoke** (Reference Track 5 Pancham / G): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Reference_Track.mp3)
-- **Karaoke** (Gents Pitch 5 Pancham / G (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_G_Pancham.mp3)
-- **Karaoke** (Gents Pitch 4.5 Pancham / F# (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Sharp_Pancham.mp3)
-- **Karaoke** (Gents Pitch 4 Pancham / F (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Gents_Karaoke_F_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 1.5 Pancham / C# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Sharp_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_C_Pancham.mp3)
-- **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Allah_Allah_Karo_Pukar_Ladies_Karaoke_B_Pancham.mp3)
 
 ## Video
 
 - [▶ 179 - Allah Allah Karo Pukar | Radio Sai Bhajans](https://www.youtube.com/watch?v=LfgVhsydZiQ)
+
+## Media Centre
+
+- **Prasanthi Mandir** (8 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754625200957.mp3) · [Source](https://www.sssmediacentre.org/listen/06-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (23 Jun 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750681644495.mp3) · [Source](https://www.sssmediacentre.org/listen/16-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar-68593a05c944ee1050a9dd72)
+- **Prasanthi Mandir** (20 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750421783713.mp3) · [Source](https://www.sssmediacentre.org/listen/07-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (15 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747313277836.mp3) · [Source](https://www.sssmediacentre.org/listen/09-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (31 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743393131493.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar-67e9f621c944ee6795a9d31b)
+- **Prasanthi Mandir** (20 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742477113753.mp3) · [Source](https://www.sssmediacentre.org/listen/33-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (4 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741060257296.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (14 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736860146946.mp3) · [Source](https://www.sssmediacentre.org/listen/22-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (4 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735994521898.mp3) · [Source](https://www.sssmediacentre.org/listen/11-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (25 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735132967345.mp3) · [Source](https://www.sssmediacentre.org/listen/18-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (14 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734179157812.mp3) · [Source](https://www.sssmediacentre.org/listen/12-allah-allah-karo-pukar-sathya-sai-ki-jai-jai-kar)
+- **Prasanthi Mandir** (19 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_19_11_SARVA_DHARMA_ALLAH_2_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892f)
+- **Prasanthi Mandir** (7 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_07M_06_SARVA_DHARMA_PRABHAKAR_ALLAH_2_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892e)
+- **Prasanthi Mandir** (3 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_03_08_SARVA_DHARMA_SPRA_ALLAH_2_KARO_PUKAR_P.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892d)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519666373.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696557900839.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/179_Allah%20Allah%20Karo%20Pukar.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb09979)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694394982393.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167982646.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695779181474.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-sung-by-srishanth-shetty)
+- **Album** (Universal Bhajans): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_UNIVERSAL%20BHAJANS_01_ALLAH%20ALLAH%20KARO%20PUKA.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb0892b)
+- **Karaoke** (Gents karaoke · F Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607080252964.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham-5fca193d74493f7ee42d2df9)
+- **Karaoke** (Gents karaoke · F# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711488412.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-f-pancham)
+- **Karaoke** (Gents karaoke · G Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610711877032.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-gents-g-pancham)
+- **Karaoke** (Ladies karaoke · B Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712357220.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-b-pancham)
+- **Karaoke** (Ladies karaoke · C Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712663687.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham-60018657b31c2059eb97ed0a)
+- **Karaoke** (Ladies karaoke · C# Pancham): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712769816.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-ladies-c-pancham)
+- **Karaoke** (Reference Track): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1607077776131.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-reference-track)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_286_ALLA_ALLA_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb08930)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_159_ALLAH_ALLAH_KAROPUKAR_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_152_ALLA_ALLA_KARO_PUKAR.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-allah-karo-pukar-5f6d81e29e4c999cabb08931)
 
 ---
 

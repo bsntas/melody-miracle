@@ -48,6 +48,25 @@ The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) wh
 
 - [▶ 2276 - Mata Maheshwari Tribhuvana Janani | Eshwaramba Day Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uyTldtwk0aQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755143374400.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mata-maheshwari-tribhuvana-janani)
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747194178068.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mata-maheshwari-tribhuvana-janani)
+- **Prasanthi Mandir** (21 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742559913475.mp3) · [Source](https://www.sssmediacentre.org/listen/02-mata-maheshwari-tribhuvana-janani-67dbf4c1c944ee8b87a9d1dc)
+- **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738294817677.mp3) · [Source](https://www.sssmediacentre.org/listen/02-mata-maheshwari-tribhuvana-janani-679ae4fcf96871dc9bfb9b13)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733228826705.mp3) · [Source](https://www.sssmediacentre.org/listen/03-mata-maheshwari-tribhuvana-janani-67433d761aa24139cbc55bc5)
+- **Prasanthi Mandir** (10 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_10_02_DEVI_SAI_MATA_MAHESHWARI_TRIBHUVANA_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-5f6d81e29e4c999cabb09196)
+- **Prasanthi Mandir** (22 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_22M_04_DEVI_GURU_MATA_MAHESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-5f6d81e29e4c999cabb09195)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_49_DEVI_JUSTA_MATA_MAHESHWARI_TRIBHUVANA_JANANI.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-5f6d81e29e4c999cabb09194)
+- **Prasanthi Mandir** (108 Moments · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_108_MOMENTS_04_DEVI_MATA_MAHESHWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-5f6d81e29e4c999cabb09191)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL01_04_MATA%20MAHESWARI.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-5f6d81e29e4c999cabb09192)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694404318205.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694400733753.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696981134.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228262081.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio_Sai_Bhajan_Classroom_160_Mata_Maheshwari.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_150_MATHA_MAHESWARI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/mata-maheshwari-tribhuvana-janani-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

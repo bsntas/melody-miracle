@@ -54,6 +54,17 @@ Victory to Thee, O Lord Ganesha. We pray to You to protect us.
 
 - [▶ 543 - Sri Ganesha Sri Ganesha Sri Ganesha Pahimam | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Ncbe_cjs8g)
 
+## Media Centre
+
+- **Prasanthi Mandir** (27 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748318147691.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sri-ganesha-sri-ganesha-sri-ganesha-pahimam)
+- **Prasanthi Mandir** (11 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744374053718.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sri-ganesha-sri-ganesha-sri-ganesha-pahimam-67d02389c944eebed5a9d0a9)
+- **Prasanthi Mandir** (31 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743425746078.mp3) · [Source](https://www.sssmediacentre.org/listen/18-sri-ganesha-sri-ganesha-sri-ganesha-pahimam)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739188266883.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sri-ganesha-sri-ganesha-sri-ganesha-pahimam-67a42448f9687106dffb9c21)
+- **Prasanthi Mandir** (27 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737981665627.mp3) · [Source](https://www.sssmediacentre.org/listen/20-sri-ganesha-sri-ganesha-sri-ganesha-pahimam)
+- **Prasanthi Mandir** (1 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735736222768.mp3) · [Source](https://www.sssmediacentre.org/listen/14-sri-ganesha-sri-ganesha-sri-ganesha-pahimam)
+- **Prasanthi Mandir** (2 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_02_01_GANESHA_SRI_GANESHA_3_PAHIMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-sri-ganesha-sri-ganesha-pahimam)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694244841540.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-ganesha-sri-ganesha-sri-ganesha-pahimam-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

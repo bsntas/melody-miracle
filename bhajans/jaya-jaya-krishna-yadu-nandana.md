@@ -43,6 +43,17 @@ Victory to Lord Krishna of  Yadu lineage, the shining star of Brindavan, the o
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-jaya-krishna-yadu-nandana.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (20 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747713589653.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-jaya-krishna-yadu-nandana)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_13_KRISHNA_JAYA_2_KRISHNA_YADU_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-5f6d81e29e4c999cabb08f5e)
+- **Prasanthi Mandir** (4 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_04_09_SAI_KRISHNA_KUNJA_VIHARI_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana)
+- **Prasanthi Mandir** (9 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_09M_04_JAYA_2_KRISHNA_YADU_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-5f6d81e29e4c999cabb08f5d)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_12_KRISHNA_SPRA_JAYA_JAYA_KRISHNA_YADUNANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-5f6d81e29e4c999cabb08f5c)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696593871930.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043994169.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399710563.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-jaya-krishna-yadu-nandana-sung-by-prabhakar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -43,7 +43,12 @@ Protect me O Lord Rama, the consort of Sita. Protect me O Lord Krishna, the son 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/rama-rama-rama-sita-0.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_402_RAM_RAM_RAM_SITA.mp3)
+
+## Media Centre
+
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413701681.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-sita-ramchandra-pahimam-sung-by-ameya-deshpandey)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_402_RAM_RAM_RAM_SITA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-sita-ramchandra-pahimam-5f6d81e29e4c999cabb094e6)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_181_RAM_RAM_RAM_SITA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-rama-sita-ramchandra-pahimam)
 
 ---
 

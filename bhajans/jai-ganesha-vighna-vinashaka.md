@@ -48,6 +48,10 @@ Victory to Lord Ganesha, the one who removes obstacles, destroyer of sorrows and
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jai-ganesha-vighna-vinashaka.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL16_01_OM_JAI_GANESHA_VIGHNA_VINASHAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/jai-ganesha-vighna-vinashaka)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

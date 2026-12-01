@@ -56,6 +56,22 @@ Chant the name of Lord Sai Rama. O Lord, You are the salvation of the fallen a
 
 - [▶ 597 - Raghupathi Raghava Raja Ram Unplugged | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1rU4C9lpASY)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739015886860.mp3) · [Source](https://www.sssmediacentre.org/listen/02-raghupati-raghava-raja-ram)
+- **Prasanthi Mandir** (10 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_10_02_RAMA_RAGHU_PATI_RAGHAVA_RAJA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09454)
+- **Prasanthi Mandir** (8 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_08_04_RAMA_OM_PRASAD_RAGHUPATI_RAGHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09453)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL06_04_RAMA_KOTE_RAGHUPATI_RAGHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb0944f)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694496925976.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-raja-ram-sung-by-dr-p-sujith-kumar-64fff89e32d966c771a3488f)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694593637212.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-raja-ram-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694232024215.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-raja-ram-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_AKHANDA%20BHAJAN_RAVI_RAMA_RAGHUPATHE%20RAAGHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09455)
+- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_10_RAGHUPATI_RAHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09450)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL02_09_RAMA_SURESH_WADKAR_RAGHUPATI_RAGHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09451)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_184_RAGHUPATHI_RAGHAVA_RAJARAM.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09456)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_125_RAGHUPATHI_RAGHAVA_RAJARAM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_016_RAGHUPATHI_RAGHAVA_RAJARAM.mp3) · [Source](https://www.sssmediacentre.org/listen/raghupathi-raghava-rajaram-5f6d81e29e4c999cabb09457)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

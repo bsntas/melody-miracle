@@ -48,6 +48,15 @@ Victory to Lord Rama, who was born in Raghu dynasty and who held the great Kodan
 
 - [▶ 96 - Kodanda Rama Raghava | Sri Sathya Sai Bhajans | Narasimha Jayanthi](https://www.youtube.com/watch?v=VghBQnxXKzo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754020901103.mp3) · [Source](https://www.sssmediacentre.org/listen/07-kodanda-rama-raghava-jaya-kalyana-krishna-keshava)
+- **Prasanthi Mandir** (11 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746935978040.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kodanda-rama-raghava-jaya-kalyana-krishna-keshava-681eb476c944ee4897a9d875)
+- **Prasanthi Mandir** (4 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741090433141.mp3) · [Source](https://www.sssmediacentre.org/listen/06-kodanda-rama-raghava-jaya-kalyana-krishna-keshava-67c43eef9e368421ceefe20f)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198281510.mp3) · [Source](https://www.sssmediacentre.org/listen/05-kodanda-rama-raghava-jaya-kalyana-krishna-keshava)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696297151554.mp3) · [Source](https://www.sssmediacentre.org/listen/kodanda-rama-raghava-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955842418.mp3) · [Source](https://www.sssmediacentre.org/listen/kodanda-rama-raghava-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

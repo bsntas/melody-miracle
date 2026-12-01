@@ -48,6 +48,17 @@ Victory to Lord Rama who is difficult to attain when sought externally but easi
 
 - [▶ 2434 - Govinda Rama Jai Jai Gopala Rama | Sri Sathya Sai Bhajan](https://www.youtube.com/watch?v=xCaGcReLfTo)
 
+## Media Centre
+
+- **Prasanthi Mandir** (7 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759840081792.mp3) · [Source](https://www.sssmediacentre.org/listen/11-govinda-rama-jai-jai-gopala-rama)
+- **Prasanthi Mandir** (14 Jul 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752496899866.mp3) · [Source](https://www.sssmediacentre.org/listen/14-govinda-rama-jai-jai-gopala-rama)
+- **Prasanthi Mandir** (1 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748782553211.mp3) · [Source](https://www.sssmediacentre.org/listen/10-govinda-rama-jai-jai-gopala-rama-6839271dc944eed871a9dae7)
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744171398691.mp3) · [Source](https://www.sssmediacentre.org/listen/07-govinda-rama-jai-jai-gopala-rama)
+- **Prasanthi Mandir** (8 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739017840617.mp3) · [Source](https://www.sssmediacentre.org/listen/12-govinda-rama-jai-jai-gopala-rama)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735820186298.mp3) · [Source](https://www.sssmediacentre.org/listen/08-govinda-rama-jai-jai-gopala-rama)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694124554.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-rama-jai-jai-gopala-rama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694174070575.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-rama-jai-jai-gopala-rama-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

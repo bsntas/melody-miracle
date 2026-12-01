@@ -43,6 +43,12 @@ Glory to Lord Rama of Raghu dynasty, the consort of Sita. Glory to the one who�
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sri-rama-sri-raghu-rama.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (4 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759581122557.mp3) · [Source](https://www.sssmediacentre.org/listen/12-sri-rama-sri-raghu-rama)
+- **Prasanthi Mandir** (3 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746244945055.mp3) · [Source](https://www.sssmediacentre.org/listen/07-sri-rama-sri-raghu-rama)
+- **Prasanthi Mandir** (28 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_28_03_RAMA_SRI_RAMA_SRI_RAGHU_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-sri-raghu-rama)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

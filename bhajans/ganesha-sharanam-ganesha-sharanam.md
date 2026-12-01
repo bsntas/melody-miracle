@@ -36,6 +36,11 @@ You Are Always Guiding Me ... Om
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/ganesha-sharanam-ganesha-sharanam.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20050_01_GANESHA%20SHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ganesha-sharanam-5f6d81f39e4c999cabb0f4d4)
+- **Instrumental** (Double Bass): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SI_2004_03_28_DBL_BASS_PAUL_02_GANESA_SARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ganesa-saranam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

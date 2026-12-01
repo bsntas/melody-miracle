@@ -45,6 +45,14 @@ Chant the name of Lord Rama in the dawn, the Lord who is worshipped by the sage
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prathah-smaranam-sri-ramam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742269635794.mp3) · [Source](https://www.sssmediacentre.org/listen/03-pratah-smaranam-sri-ramam-67d8e76fc944ee00a6a9d16f)
+- **Prasanthi Mandir** (10 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733802243437.mp3) · [Source](https://www.sssmediacentre.org/listen/03-pratah-smaranam-sri-ramam-6757b9031aa2416574c55d1a)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_03_RAMA_PRATAH_SMARANAM_SRI_RAMAM.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-ramam)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871619350.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-ramam-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695957744667.mp3) · [Source](https://www.sssmediacentre.org/listen/pratah-smaranam-sri-ramam-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

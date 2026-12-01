@@ -45,6 +45,10 @@ Worship the dark-hued Lord Krishna, the enchanting Divine Flute Player, the son 
 - **Karaoke** (Reference Track 5.5 Pancham / G#): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Bhajo%20Ghanashyama%20Bhajo%20Murali%20Gopala%20Bhajo.mp3)
 - **Karaoke** (Ladies Pitch 5.5 Pancham / G# (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Bhajo%20Ghanashyama%20Bhajo%20-%20Karaoke%20-%205.5P%20G%23.mp3)
 
+## Media Centre
+
+- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_USA_2018_06_26_KARAOKE_05_BHAJO_GHANA_SHYAMA_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-ghana-shyama-bhajo)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

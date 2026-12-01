@@ -50,6 +50,17 @@ Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned wit
 - [▶ 231 - Amba Shankari Parameshwari | Baba Sings | In His Divine Voice | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xY8ZWIYhtME)
 - [▶ 101 - Amba Shankari Parameshwari | Radio Sai Bhajans](https://www.youtube.com/watch?v=hdiajNr24dU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (26 Sep 2025 · evening · Sri Sathya Sai Baba): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758808959049.mp3) · [Source](https://www.sssmediacentre.org/listen/10-amba-shankari-parameshwari-shashi-shekhari-amba-in-divine-voice)
+- **Prasanthi Mandir** (23 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758600028819.mp3) · [Source](https://www.sssmediacentre.org/listen/08-amba-shankari-parameshwari-shashi-shekhari-amba)
+- **Prasanthi Mandir** (18 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750219055282.mp3) · [Source](https://www.sssmediacentre.org/listen/06-amba-shankari-parameshwari-shashi-shekhari-amba)
+- **Prasanthi Mandir** (23 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745381088939.mp3) · [Source](https://www.sssmediacentre.org/listen/07-amba-shankari-parameshwari-shashi-shekhari-amba)
+- **Prasanthi Mandir** (12 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741751319476.mp3) · [Source](https://www.sssmediacentre.org/listen/04-amba-shankari-parameshwari-shashi-shekhari-amba)
+- **Prasanthi Mandir** (12 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734004874225.mp3) · [Source](https://www.sssmediacentre.org/listen/03-amba-shankari-parameshwari-shashi-shekhari-amba)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694516938078.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-shankari-parameshwari-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694268741512.mp3) · [Source](https://www.sssmediacentre.org/listen/amba-shankari-parameshwari-sung-by-p-srinivas)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

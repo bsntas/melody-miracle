@@ -60,6 +60,26 @@ O mind, adhere to the feet of the Guru by singing His glory and take refuge unde
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Manasa_Bhajare_Guru_Charanam_Karaoke_Ladies_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Manasa_Bhajare_Guru_Charanam_Karaoke_Ladies_B_Pancham.mp3)
 
+## Media Centre
+
+- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20066_05_BHAGAWAN_MANASA%20BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915a)
+- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_MAANASA%20BHAJARE%20.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915c)
+- **Prasanthi Mandir** (20 Oct 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760876268559.mp3) · [Source](https://www.sssmediacentre.org/listen/08-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam-in-divine-voice)
+- **Prasanthi Mandir** (2 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759412087894.mp3) · [Source](https://www.sssmediacentre.org/listen/19-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam-in-divine-voice)
+- **Prasanthi Mandir** (10 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752067892453.mp3) · [Source](https://www.sssmediacentre.org/listen/14-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam-in-divine-voice)
+- **Prasanthi Mandir** (29 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748490030694.mp3) · [Source](https://www.sssmediacentre.org/listen/02-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam)
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744808044139.mp3) · [Source](https://www.sssmediacentre.org/listen/08-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam-67ff948bc944ee245ea9d54f)
+- **Prasanthi Mandir** (11 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741697832231.mp3) · [Source](https://www.sssmediacentre.org/listen/10-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam-67cf9a6fc944ee219ea9d073)
+- **Prasanthi Mandir** (26 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732624193245.mp3) · [Source](https://www.sssmediacentre.org/listen/07-manasa-bhajare-guru-charanam-dustara-bhava-sagara-taranam)
+- **Prasanthi Mandir** (17 Feb 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708143411105.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-bhava-sagar-sung-by-chinese-devotess-chinese-new-year-program-feb-17-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_45_SAI_MANASA_BHAJARE_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb09160)
+- **Prasanthi Mandir** (8 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_08_15_SAI_MANASA_BHAJARE_GURU_CHARANAM_DUSTARA.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915f)
+- **Prasanthi Mandir** (20 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_20M_10_MANASA_BHAJARE_GURU_CHARANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915e)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/03_Manasa%20Bhajare%20Guru%20charanam.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb098c9)
+- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20055_08_GURU_MANASA%20BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara)
+- **Album** (Chaitanya Jyothi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_CHAITANYA_JYOTI_0303_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915b)
+- **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_05_03_SAI_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915d)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

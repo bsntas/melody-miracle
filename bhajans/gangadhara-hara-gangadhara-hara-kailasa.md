@@ -44,6 +44,26 @@ We praise the Lord Sathya Sai Shiva Shankara-The One who is Auspicious, Captivat
 
 - [▶ 530 - Gangadhara Hara Gangadhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AE0qsxTfqIg)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753361089784.mp3) · [Source](https://www.sssmediacentre.org/listen/12-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara)
+- **Prasanthi Mandir** (2 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743566746377.mp3) · [Source](https://www.sssmediacentre.org/listen/09-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara)
+- **Prasanthi Mandir** (25 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740466812100.mp3) · [Source](https://www.sssmediacentre.org/listen/28-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara)
+- **Prasanthi Mandir** (12 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739363870694.mp3) · [Source](https://www.sssmediacentre.org/listen/14-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara)
+- **Prasanthi Mandir** (20 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737376403173.mp3) · [Source](https://www.sssmediacentre.org/listen/14-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara-678e3116f968712d89fb99a2)
+- **Prasanthi Mandir** (31 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735617341895.mp3) · [Source](https://www.sssmediacentre.org/listen/14-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara-6762d7281aa241cfc6c5606f)
+- **Prasanthi Mandir** (6 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733457796414.mp3) · [Source](https://www.sssmediacentre.org/listen/08-gangadhara-hara-gangadhara-hara-kailasa-natha-prabhu-shankara)
+- **Prasanthi Mandir** (26 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706273265478.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-01-january-26-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (5 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_05_12_SHIVA_GANGADHARA_HARA_2_KAILASA_NATHA.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara)
+- **Prasanthi Mandir** (19 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_19_M_08_ATP_SHIVA_GANGADHARA%20HARA%20GANGADHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-5f6d81e29e4c999cabb08c14)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694397954487.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694775298495.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172957135.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406367249.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695781355954.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_12_E_28_SHIVA_GANGAADHARA%20HARA%20GANGAADHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-5f6d81e29e4c999cabb08c13)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695888487693.mp3) · [Source](https://www.sssmediacentre.org/listen/gangadhara-hara-gangadhara-hara-kailasanatha-prabhu-shankara-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

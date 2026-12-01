@@ -44,7 +44,14 @@ Glory to the Lord of Ganaas, Lord Ganesha, the brother of Guha (Lord Subrahman
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-vallabha-gananayaka.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_429_JAYA_VALLABHA_GANANAYAKA.mp3)
+
+## Media Centre
+
+- **Prasanthi Mandir** (14 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747193710197.mp3) · [Source](https://www.sssmediacentre.org/listen/01-jaya-vallabha-gananayaka-680f6079c944eec2f3a9d6ca)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_429_JAYA_VALLABHA_GANANAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka-5f6d81e29e4c999cabb08ff9)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616743622768.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka-605d8cc75fd1edfe175fe866)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704554356783.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_272_JAYA_VALLABHA_GANANAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka-5f6d81e29e4c999cabb08ffa)
 
 ---
 

@@ -54,6 +54,27 @@ Chant the name of the merciful and omniscient Lord Sai Narayana, who rejoices wh
 
 - [▶ 215 - Sai Narayana Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=1NW5V6gCqE0)
 
+## Media Centre
+
+- **Prasanthi Mandir** (14 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760414634931.mp3) · [Source](https://www.sssmediacentre.org/listen/09-sai-narayana-narayana-sathya-narayana-narayana)
+- **Prasanthi Mandir** (24 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750767722664.mp3) · [Source](https://www.sssmediacentre.org/listen/08-sai-narayana-narayana-sathya-narayana-narayana)
+- **Prasanthi Mandir** (24 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745499989172.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sai-narayana-narayana-sathya-narayana-narayana)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740745983435.mp3) · [Source](https://www.sssmediacentre.org/listen/13-sai-narayana-narayana-sathya-narayana-narayana)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735389067627.mp3) · [Source](https://www.sssmediacentre.org/listen/13-sai-narayana-narayana-sathya-narayana-narayana-67629dbc1aa241926ac56024)
+- **Prasanthi Mandir** (9 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_09_23_KRISHNA_SAI_NARAYANA_2_SATHYA_NARAYANA_2.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09585)
+- **Prasanthi Mandir** (23 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_23_18_KRISHNA_SAI_NARAYANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09584)
+- **Prasanthi Mandir** (21 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_21_13_KRISHNA_RAVI_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09583)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749610115.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/215_Sai%20Narayana%20Narayana%20.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699303803.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234420083.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695873159839.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-srishanth-shetty)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694418175190.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-srinivasulu)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_16_08_NARAYANA_SAI%20NARAYAN%20NAARAAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09582)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958691465.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_392_SAI_NARAYANA_SATYA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09580)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_202_SAI_NARAYANA_SATYA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-narayana-5f6d81e29e4c999cabb09581)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

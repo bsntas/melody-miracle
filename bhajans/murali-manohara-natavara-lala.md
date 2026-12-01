@@ -43,7 +43,11 @@ Victory to the enchanting Flutist, Lord Krishna, the dark-hued son of Nanda and 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/murali-manohara-natavara-lala.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_434_MURALI_MANOHAR_NATAVARALAL.mp3)
+
+## Media Centre
+
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_434_MURALI_MANOHAR_NATAVARALAL.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-manohara-natawaralal)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704552837440.mp3) · [Source](https://www.sssmediacentre.org/listen/murali-manohara-natavara-lala)
 
 ---
 

@@ -38,6 +38,10 @@ Your tender loving, care and giving, (Sai) takes care of troubles for me (2x)
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/divine-mother-sai.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_04_DIVINE_MOTHER_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/divine-mother-sai)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

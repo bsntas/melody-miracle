@@ -46,6 +46,16 @@ Glory to Govinda, Gopala, the one who plays the flute and the one is dark comple
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/govinda-harey-gopala-harey-1.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760845614251.mp3) · [Source](https://www.sssmediacentre.org/listen/03-govinda-hare-gopala-hare-govinda-hare-avatar-hare)
+- **Prasanthi Mandir** (22 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742646398623.mp3) · [Source](https://www.sssmediacentre.org/listen/02-govinda-hare-gopala-hare-govinda-hare-avatar-hare-67de2cddc944ee6ce2a9d1fe)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695694032503.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Aravind Sai): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696555497000.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-s-aravind-sai)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173907660.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694406399646.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696469726353.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-hare-gopala-hare-govinda-hare-avatara-hare-sung-by-abishek-h)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

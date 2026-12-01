@@ -42,13 +42,19 @@ Sai Gopal (Sathya) Sai Gopal
 
 Glory to the son of Nanda, Lord Krishna, whose is dark-complexioned, the one who is the liberator and the Lord of Radha. He is none other than Lord Sathya Sai of Parthi who fosters His devotees.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_453_NANDAGOPAL_NANDAGOPAL.mp3)
-
 ## Video
 
 - [▶ 192 - Nandagopal Nandagopal | Radio Sai Bhajans](https://www.youtube.com/watch?v=vT_sf0YKnws)
+
+## Media Centre
+
+- **Prasanthi Mandir** (6 Sep 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757132889321.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nandagopal-nandagopal)
+- **Prasanthi Mandir** (7 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746620718454.mp3) · [Source](https://www.sssmediacentre.org/listen/02-nandagopal-nandagopal)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/192_Nandagopal%20Nandagopal.mp3) · [Source](https://www.sssmediacentre.org/listen/nandagopal-nandagopal)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697315028.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-gopal-nanda-gopal-nandana-mukunda-shyama-gopala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695870723238.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-gopal-nanda-gopal-nandana-mukunda-shyama-gopala-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_453_NANDAGOPAL_NANDAGOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-gopal-nanda-gopal)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_297_NANDAGOPAL_NANDAGOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/nandagopal-nandagopal-5f6d81e29e4c999cabb09253)
 
 ---
 

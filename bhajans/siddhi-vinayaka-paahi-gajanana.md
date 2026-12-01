@@ -47,6 +47,14 @@ Salutations to the elephant-faced son of Gowri, Lord Ganesha, bestower of auspic
 
 - [▶ 394 - Siddhi Vinayaka Pahi Gajanana | Radio Sai Bhajans](https://www.youtube.com/watch?v=5k__un9xe5c)
 
+## Media Centre
+
+- **Prasanthi Mandir** (28 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740714376012.mp3) · [Source](https://www.sssmediacentre.org/listen/01-siddhi-vinayaka-pahi-gajanana-67a8117df968712109fb9ce4)
+- **Prasanthi Mandir** (29 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732852360693.mp3) · [Source](https://www.sssmediacentre.org/listen/01-siddhi-vinayaka-pahi-gajanana-6743eb9d1aa24141d4c55ca8)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649592429.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-pahi-gajanana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694750340713.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-pahi-gajanana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/394%20-%20Siddhi%20Vinayaka%20Pahi%20Gajanana.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-pahi-gajanana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

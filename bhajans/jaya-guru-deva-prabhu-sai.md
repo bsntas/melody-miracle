@@ -46,6 +46,26 @@ Our Salutations to the Preceptor and Lord of Lords Sathya Sai. Protect me O Shi
 
 - [▶ 344 - Jaya Guru Deva Prabhu Sai Deva | Radio Sai Bhajans](https://www.youtube.com/watch?v=UqhKx6R9h3Q)
 
+## Media Centre
+
+- **Prasanthi Mandir** (24 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748059020674.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-guru-deva-prabhu-sai-deva)
+- **Prasanthi Mandir** (10 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746881169247.mp3) · [Source](https://www.sssmediacentre.org/listen/07-jaya-guru-deva-prabhu-sai-deva-681eb342c944ee1902a9d868)
+- **Prasanthi Mandir** (6 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741233328562.mp3) · [Source](https://www.sssmediacentre.org/listen/05-jaya-guru-deva-prabhu-sai-deva-67a81c91f96871f17efb9d0d)
+- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737548243666.mp3) · [Source](https://www.sssmediacentre.org/listen/08-jaya-guru-deva-prabhu-sai-deva)
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467052105.mp3) · [Source](https://www.sssmediacentre.org/listen/38-jaya-gurudeva-prabhu-sai-deva-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (21 Jul 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_07_21M_04_KARTIK_GURU_JAYA_GURUDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f04)
+- **Prasanthi Mandir** (18 Feb 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_02_18_E_25_ATP_SHIVA_GURU_JAYA_GURUDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f03)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412596274.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-deva-sung-by-ameya-deshpandey-64feaf3432d9667c93a3472e)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696046315687.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-deva-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/344%20-%20Jaya%20Guru%20Deva%20Prabhu%20Sai%20Deva.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225729110.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-deva-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694486528907.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-deva-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_314_SAI_JAYA%20GURUDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f01)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_12_E_23_SHIVA_JAYA%20GURUDEVA%20PRABHU%20SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f02)
+- **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472337580.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-deva-sung-by-abishek-h)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_33_JAYA_GURUDEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f00)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_007_Jaya%20Guru%20Deva%20Prabhu%20Sai%20Deva.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gurudeva-prabhu-sai-5f6d81e29e4c999cabb08f05)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

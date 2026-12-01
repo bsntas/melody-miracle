@@ -44,6 +44,17 @@ Victory to Mother Durga, the daughter of the King of mountains (Himalayas). O Mo
 
 - [▶ 620 - Giriraja Tanaya Jaya Ma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IaIKCsCsQm8)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750248107870.mp3) · [Source](https://www.sssmediacentre.org/listen/03-giriraja-tanaya-jaya-ma-hey-durgati-nashini-ma-685294fcc944ee3fb6a9dcc7)
+- **Prasanthi Mandir** (17 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747453907149.mp3) · [Source](https://www.sssmediacentre.org/listen/04-giriraja-tanaya-jaya-ma-hey-durgati-nashini-ma)
+- **Prasanthi Mandir** (11 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741664431039.mp3) · [Source](https://www.sssmediacentre.org/listen/02-giriraja-tanaya-jaya-ma-hey-durgati-nashini-ma)
+- **Prasanthi Mandir** (4 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733315619106.mp3) · [Source](https://www.sssmediacentre.org/listen/04-giriraja-tanaya-jaya-ma-hey-durgati-nashini-ma-6743377a1aa2412774c55ba6)
+- **Prasanthi Mandir** (1 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_01_02_DEVI_GIRIRAJA_TANAYA_JAYA_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/giriraja-tanaya-jaya-ma)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412461544.mp3) · [Source](https://www.sssmediacentre.org/listen/giriraja-tanaya-jaya-ma-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694398373706.mp3) · [Source](https://www.sssmediacentre.org/listen/giriraja-tanaya-jaya-ma-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694173396826.mp3) · [Source](https://www.sssmediacentre.org/listen/giriraja-tanaya-jaya-ma-sung-by-s-ravi-kumar)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

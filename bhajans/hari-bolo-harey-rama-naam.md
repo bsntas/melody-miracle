@@ -43,6 +43,13 @@ Chant the many names of the Lord Hari, Rama, Krishna and Sathya Sai.
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bolo-harey-rama-naam.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756125192742.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hari-bolo-hare-rama-nam)
+- **Prasanthi Mandir** (4 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749044851633.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hari-bolo-hare-rama-nam)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743598985442.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-bolo-hare-rama-nam)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739189463266.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hari-bolo-hare-rama-nam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

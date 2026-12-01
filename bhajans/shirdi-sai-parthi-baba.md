@@ -38,6 +38,10 @@ Sri Guru Sai Ram Sadguru Sai Ram
 
 Glory to Lord Shirdi Sai who is now in the form of Parthi Baba, the protector of His devotees as well as the weak and the downtrodden, He has incarnated in this Kali age to sustain and protect all beings. We offer our salutations to You, O Lord Sai, You are our divine Preceptor.
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL05_11_SAI_V_KUMAR_SHIRDI_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-parthi-baba)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

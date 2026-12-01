@@ -45,12 +45,33 @@ Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Bu
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-ram-sai-ram-sai.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/SHORT_BHAJAN_TUTOR_139_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3)
 
 ## Video
 
 - [▶ 672 - Sai Ram Sai Ram Sai Ram Jai Sai Ram | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Se1VgRW0QZ0)
 - [▶ 253 - Sairam Sairam Sairam Bhajo | Radio Sai Bhajans](https://www.youtube.com/watch?v=xUjV03YwuqA)
+
+## Media Centre
+
+- **Prasanthi Mandir** (19 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758284177416.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-ram-sai-ram-sai-ram-jai-sai-ram-parthipureeshwara-sai-ram)
+- **Prasanthi Mandir** (15 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749959758763.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo)
+- **Prasanthi Mandir** (16 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744776000805.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo-67ff2b41c944ee9f8aa9d543)
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744170934947.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-ram-sai-ram-sai-ram-jai-sai-ram-parthipureeshwara-sai-ram-67f5d76bc944eec14fa9d465)
+- **Prasanthi Mandir** (5 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743825769151.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo)
+- **Prasanthi Mandir** (15 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742042263154.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo-67d4e057c944ee0059a9d121)
+- **Prasanthi Mandir** (1 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740832458734.mp3) · [Source](https://www.sssmediacentre.org/listen/15-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740744822294.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo-67c11a479e3684690fefe197)
+- **Prasanthi Mandir** (21 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737431506347.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sai-ram-sai-ram-sai-ram-jai-sai-ram-parthipureeshwara-sai-ram-678e352af9687169e4fb99a8)
+- **Prasanthi Mandir** (18 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737172805523.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo)
+- **Prasanthi Mandir** (4 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733284744951.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sai-ram-sai-ram-sai-ram-bhajo-sadguru-sai-rama-nam-bhajo-67433bb61aa2411f6fc55bb3)
+- **Prasanthi Mandir** (24 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_24M_10_SARVA_DHARMA_SAI_RAM_3_JAI_SAI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-jai-sairam)
+- **Prasanthi Mandir** (9 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_09M_06_SARVA_DHARMA_SAI_RAM_3_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-5f6d81e29e4c999cabb095d2)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/253_Sairam%20Sairam%20Sairam%20Bhajo.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-5f6d81e29e4c999cabb099c3)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234588588.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-ram-sai-ram-sai-ram-jai-sai-ram-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_320_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-5f6d81e29e4c999cabb095d3)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707924237688.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo)
+- **Bhajan Tutor** (Manasa Bhajare (Bhajan Tutor - Telugu)): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1637219847733.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_139_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-5f6d81e29e4c999cabb095d4)
 
 ---
 

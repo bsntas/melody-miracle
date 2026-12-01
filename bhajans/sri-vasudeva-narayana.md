@@ -40,6 +40,10 @@ Sri Sai Govinda Madhava Keshava
 
 Worship the Lord Hari who is known by many names as Vasudeva, Narayana, Janardhana, Madhusudhana, Gopalana, Madhava, Keshava. Worship Lord Sai who is the very incarnation of Lord Hari.
 
+## Media Centre
+
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL07_11_KRISHNA_KOTE_SRI_VASUDEVA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-vasudeva-narayana)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

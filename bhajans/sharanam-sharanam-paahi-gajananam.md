@@ -48,6 +48,16 @@ Surrender to Lord Gajanana, who removes and destroys all obstacles in our path t
 
 - [▶ 2153 - Sharanam Sharanam Pahi Gajanana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FKoFhVsUxnI)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743510126639.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sharanam-sharanam-pahi-gajanana-67ce5eaac944eed402a9d057)
+- **Prasanthi Mandir** (27 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737948981627.mp3) · [Source](https://www.sssmediacentre.org/listen/01-sharanam-sharanam-pahi-gajanana-67961b8bf96871df01fb9a61)
+- **Prasanthi Mandir** (23 Dec 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_12_23_01_GANESHA_SHARANAM_2_PAHI_GAJANANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sharanam-sharanam-pahi-gajananam-5f6d81e29e4c999cabb096b9)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402807738.mp3) · [Source](https://www.sssmediacentre.org/listen/sharanam-sharanam-pahi-gajananam-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235845820.mp3) · [Source](https://www.sssmediacentre.org/listen/sharanam-sharanam-pahi-gajananam-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_318_SHARANAM_SHARANAM_PAHI.mp3) · [Source](https://www.sssmediacentre.org/listen/sharanam-sharanam-pahi-gajananam-5f6d81e29e4c999cabb096ba)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_141_SHARANAM_SHARANAM_PAHI.mp3) · [Source](https://www.sssmediacentre.org/listen/sharanam-sharanam-pahi-gajananam)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

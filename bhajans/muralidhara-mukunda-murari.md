@@ -48,6 +48,16 @@ Oh Lord Krishna with the flute in one hand, you have lifted the Govardhana Mount
 
 - [▶ 1743 - Muralidhara Mukunda Murari | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IA-yehus3_I)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744806447590.mp3) · [Source](https://www.sssmediacentre.org/listen/02-muralidhara-mukunda-murari)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_14_KRISHNA_MURALIDHARA_MUKUNDA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari-5f6d81e29e4c999cabb091eb)
+- **Prasanthi Mandir** (15 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_15_06_KRISHNA_SOORYA_MURALIDHARA_MUKUNDA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari-5f6d81e29e4c999cabb091ea)
+- **Prasanthi Mandir** (2 Jan 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_2005_01_02_15_MURALEEDHARA_MUKUNDA.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL07_12_KRISHNA_BRC_MURALIDHARA_MUKUNDA.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari-5f6d81e29e4c999cabb091e8)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228572855.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari-sung-by-s-ravi-kumar)
+- **Album** (Sai Sruthi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SRUTHI_07_KRISHNA_MURALIDHARA_MUKUNDA_MURARI.mp3) · [Source](https://www.sssmediacentre.org/listen/muralidhara-mukunda-murari-5f6d81e29e4c999cabb091e9)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

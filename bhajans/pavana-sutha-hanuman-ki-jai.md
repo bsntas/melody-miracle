@@ -41,11 +41,36 @@ Victory to Hanuman, the son of the wind God, victory to the chosen Lord of Sita,
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/pavana-sutha-hanuman-ki-jai.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_245_PAVANA_SUTA_HANUMAN_KI_JAI.mp3)
 
 ## Video
 
 - [▶ 391 - Pavana Suta Hanuman Ki Jai | Radio Sai Bhajans](https://www.youtube.com/watch?v=IZT60Bn7qiI)
+
+## Media Centre
+
+- **Prasanthi Mandir** (29 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753792837725.mp3) · [Source](https://www.sssmediacentre.org/listen/11-pavana-suta-hanuman-ki-jai)
+- **Prasanthi Mandir** (3 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748923218847.mp3) · [Source](https://www.sssmediacentre.org/listen/08-pavana-suta-hanuman-ki-jai)
+- **Prasanthi Mandir** (10 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746849913779.mp3) · [Source](https://www.sssmediacentre.org/listen/10-pavana-suta-hanuman-ki-jai-681eb2bcc944ee07e0a9d862)
+- **Prasanthi Mandir** (19 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745066751689.mp3) · [Source](https://www.sssmediacentre.org/listen/07-pavana-suta-hanuman-ki-jai-68038eefc944ee07efa9d59b)
+- **Prasanthi Mandir** (29 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743254404628.mp3) · [Source](https://www.sssmediacentre.org/listen/27-pavana-suta-hanuman-ki-jai)
+- **Prasanthi Mandir** (22 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742648062047.mp3) · [Source](https://www.sssmediacentre.org/listen/09-pavana-suta-hanuman-ki-jai)
+- **Prasanthi Mandir** (1 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740801751573.mp3) · [Source](https://www.sssmediacentre.org/listen/07-pavana-suta-hanuman-ki-jai-67c272c69e368442d5efe1af)
+- **Prasanthi Mandir** (4 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738641601015.mp3) · [Source](https://www.sssmediacentre.org/listen/08-pavana-suta-hanuman-ki-jai-67a09d98f96871ecb8fb9be2)
+- **Prasanthi Mandir** (17 Dec 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734407871371.mp3) · [Source](https://www.sssmediacentre.org/listen/07-pavana-suta-hanuman-ki-jai-675eb00b1aa24108d7c55ebe)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198383235.mp3) · [Source](https://www.sssmediacentre.org/listen/07-pavana-suta-hanuman-ki-jai-67433edb1aa2417f85c55bd0)
+- **Prasanthi Mandir** (30 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732970984919.mp3) · [Source](https://www.sssmediacentre.org/listen/12-pavana-suta-hanuman-ki-jai)
+- **Prasanthi Mandir** (3 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_03_18_HANUMAN_PAVANA_SUTA_HANUMAN_KI_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-5f6d81e29e4c999cabb09368)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL11_13_PAVANA_SUT_HANUMAN_SHANTHI.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-5f6d81e29e4c999cabb09367)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/391%20-%20Pavana%20Suta%20Hanuman%20Ki%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-5f6d81e39e4c999cabb09a4d)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694321695867.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694401349346.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698303793.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694231172053.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573119969.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695871546693.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-sung-by-srishanth-shetty)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_245_PAVANA_SUTA_HANUMAN_KI_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-5f6d81e29e4c999cabb09369)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_74_PAVANASUTA_HANUMAN_KI_JAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_049_PAVANA_SUTA_HANUMAN_KI_JAI.mp3) · [Source](https://www.sssmediacentre.org/listen/pavana-suta-hanuman-ki-jai-5f6d81e29e4c999cabb0936a)
 
 ---
 

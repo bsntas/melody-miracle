@@ -55,6 +55,20 @@ Sing the Glory of Mother Sai - the embodiment of truth and bliss, the one who sh
 
 - [▶ 1690 - Sathya Swaroopini Maa | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g41q3WR04IM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756729609765.mp3) · [Source](https://www.sssmediacentre.org/listen/10-sathya-swaroopini-ma-sai-prema-swaroopini-ma-68b57dbb91f404cee971f19f)
+- **Prasanthi Mandir** (2 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748836505109.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sathya-swaroopini-ma-sai-prema-swaroopini-ma)
+- **Prasanthi Mandir** (15 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744724209238.mp3) · [Source](https://www.sssmediacentre.org/listen/06-sathya-swaroopini-ma-sai-prema-swaroopini-ma-67fe5819c944eed081a9d537)
+- **Prasanthi Mandir** (3 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740973722318.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sathya-swaroopini-ma-sai-prema-swaroopini-ma-67c43b7e9e368446b2efe1e8)
+- **Prasanthi Mandir** (27 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732681143567.mp3) · [Source](https://www.sssmediacentre.org/listen/05-sathya-swaroopini-ma-sai-prema-swaroopini-ma)
+- **Prasanthi Mandir** (17 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_17_08_DEVI_SATHYA_SWAROOPINI_MA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-maa)
+- **Prasanthi Mandir** (16 Oct 2005 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2005_10_16AM_11_DEVI_GURUPRASAD_SATHYA_SWAROOPINI_MA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-ma)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695699783158.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-maa-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235400132.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-maa-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575320539.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-maa-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_020_Sathya%20Swaroopini%20Maa.mp3) · [Source](https://www.sssmediacentre.org/listen/sathya-swaroopini-ma-5f6d81e29e4c999cabb09633)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

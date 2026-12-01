@@ -55,6 +55,20 @@ Salutations to Lord Narayana who rests on the multi-headed cobra. O Lord Sai, 
 
 - [▶ 233 - Pannaga Shayana Kali Avatara | Radio Sai Bhajans](https://www.youtube.com/watch?v=j0p4D0eygBs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747484930780.mp3) · [Source](https://www.sssmediacentre.org/listen/02-pannaga-shayana-kali-avatara-68286a2bc944ee25dca9d924)
+- **Prasanthi Mandir** (9 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741491672374.mp3) · [Source](https://www.sssmediacentre.org/listen/02-pannaga-shayana-kali-avatara-67cd0589c944ee3701a9d019)
+- **Prasanthi Mandir** (30 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_30_02_KRISHNA_SAI_PANNAGA_SHAYANA_KALI_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-5f6d81e29e4c999cabb0932f)
+- **Prasanthi Mandir** (9 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_09M_02_SAI_PANNAGA_SHAYANA_KALI_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-5f6d81e29e4c999cabb0932e)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/233_Pannaga%20Shayana%20Kali%20Avatara.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-5f6d81e29e4c999cabb099af)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695698125973.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694230778528.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694408028740.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-sung-by-siddhartha-raju)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_236_PANNAGA_SHAYANA_KALI.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-5f6d81e29e4c999cabb09330)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_66_PANNAGA_SHAYANA_KALI_AVATARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_058_PANNAGA_SHAYANA_KALI.mp3) · [Source](https://www.sssmediacentre.org/listen/pannaga-shayana-kali-avatara-5f6d81e29e4c999cabb09331)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

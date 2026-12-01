@@ -46,11 +46,30 @@ Victory to Lord Rama of Raghu clan, whose consort is Janaki, also known as S
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/jaya-rama-janaki-rama.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_473_JAYA_RAM_JANAKI_RAMA.mp3)
 
 ## Video
 
 - [▶ 1329 - Jaya Rama Janaki Rama | Dasara Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbgP2NKshfg)
+
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760704202244.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-rama-janaki-rama)
+- **Prasanthi Mandir** (23 Aug 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755921794579.mp3) · [Source](https://www.sssmediacentre.org/listen/14-jaya-rama-janaki-rama)
+- **Prasanthi Mandir** (7 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751860633429.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-rama-janaki-rama)
+- **Prasanthi Mandir** (13 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749817558136.mp3) · [Source](https://www.sssmediacentre.org/listen/09-jaya-rama-janaki-rama)
+- **Prasanthi Mandir** (2 May 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746190788666.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-rama-janaki-rama-6814a4d7c944eeb5c5a9d782)
+- **Prasanthi Mandir** (27 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740659328664.mp3) · [Source](https://www.sssmediacentre.org/listen/12-jaya-rama-janaki-rama-67c04c879e36841e70efe183)
+- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739190546450.mp3) · [Source](https://www.sssmediacentre.org/listen/11-jaya-rama-janaki-rama-67a74433f9687120e9fb9c82)
+- **Prasanthi Mandir** (1 Jan 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735736610844.mp3) · [Source](https://www.sssmediacentre.org/listen/17-jaya-rama-janaki-rama)
+- **Prasanthi Mandir** (5 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733371045853.mp3) · [Source](https://www.sssmediacentre.org/listen/06-jaya-rama-janaki-rama-6743351b1aa2412899c55b95)
+- **Prasanthi Mandir** (20 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_20M_07_JAYA_RAMA_JANAKI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-5f6d81e29e4c999cabb08fd3)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696297091920.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495949997.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399973210.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-sung-by-prabhakar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696055688.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955541664.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_473_JAYA_RAM_JANAKI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama-5f6d81e29e4c999cabb08fd4)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616655202070.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-rama-janaki-rama)
 
 ---
 

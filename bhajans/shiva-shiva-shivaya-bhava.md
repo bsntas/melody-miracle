@@ -46,6 +46,10 @@ Gangadhara Hara Gowri Shankara
 
 Glory to Lord Shiva, the one who is auspiciousness personified and the one who destroys the fear of this materialistic world. He is the sustainer of the three worlds, the one who swallowed the 'haalaahala' poison for the sake of His devotees. He is supremely pure and is the very embodiment of Om (Pranava). Glory to the consort of Gowri and the one who holds the Holy river Ganga in His matted locks. Glory to the eternally blissful Lord.
 
+## Media Centre
+
+- **Prasanthi Mandir** (3 Mar 2011 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2011_03_03M_05_SHIVA_2_SHIVAYA_BHAVA_2_BHAVAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/shiva-shiva-shivaya-bhava-bhava-bhavaya)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -45,6 +45,13 @@ Chant the divine names Allah, Maulah, Nanak, Mahavir, Buddha, Shirdi Sai Baba, R
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-naam-bhajo-bhajorey-bhajo.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745930318408.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo)
+- **Prasanthi Mandir** (2 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740888083017.mp3) · [Source](https://www.sssmediacentre.org/listen/12-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo)
+- **Prasanthi Mandir** (31 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738295365169.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo)
+- **Prasanthi Mandir** (21 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734753099923.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-nam-bhajo-bhajore-bhajo-maula-nam-bhajo-bhajore-bhajo-6760e4081aa2418cccc55f3a)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

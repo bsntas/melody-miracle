@@ -57,6 +57,21 @@ Glory to Thee, O auspicious Mother Eshwaramba, You have gifted Lord Sai to th
 
 - [▶ 83 - Dhanya Ho Eshwaramba | Radio Sai Bhajans](https://www.youtube.com/watch?v=AfLDWmyCkyk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746503391427.mp3) · [Source](https://www.sssmediacentre.org/listen/02-dhanya-ho-eshwaramba)
+- **Prasanthi Mandir** (11 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741664908128.mp3) · [Source](https://www.sssmediacentre.org/listen/03-dhanya-ho-eshwaramba)
+- **Prasanthi Mandir** (29 Apr 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_04_29_02_SAI_DHANYA_HO_ESWARAMBA.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb08b7d)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_54_SAI_ATP_DHANYA_HO_ESHWARAMBA.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb08b7c)
+- **Prasanthi Mandir** (108 Moments · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_108_MOMENTS_02_DHANYA_HO_ESHWARAMBA.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb08b7b)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517630489.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/83_Dhanya%20Ho%20Eswaramba.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb09919)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694172175354.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-sung-by-s-ravi-kumar)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_208_DHANYA_HO_ESWARAMMA.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb08b7e)
+- **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616654584721.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_110_DHANYAHO_ESWARAMBA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_084_DHANYA_HO_ESWARAMMA.mp3) · [Source](https://www.sssmediacentre.org/listen/dhanya-ho-eshwaramba-5f6d81e29e4c999cabb08b80)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

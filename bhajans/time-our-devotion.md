@@ -36,6 +36,10 @@ Bless us, bless us, Sai Ganesha (2x)
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/time-our-devotion.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_01_OM_GANESHA_AT_THIS_TIME_OF_OUR_DEVOTION.mp3) · [Source](https://www.sssmediacentre.org/listen/at-this-time-of-our-devotion)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -49,6 +49,24 @@ Victory to Lord Sai who is verily Lord Narayana, the primordial one. O Lord, Yo
 
 - [▶ 232 - Adi Narayana Sai Narayana | Radio Sai Bhajans](https://www.youtube.com/watch?v=GkobUfU_G5g)
 
+## Media Centre
+
+- **Prasanthi Mandir** (6 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759752027940.mp3) · [Source](https://www.sssmediacentre.org/listen/03-adi-narayana-sai-narayana-jaya-hari-narayana-jaya-jaya)
+- **Prasanthi Mandir** (24 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753359394165.mp3) · [Source](https://www.sssmediacentre.org/listen/06-adi-narayana-sai-narayana-jaya-hari-narayana-jaya-jaya)
+- **Prasanthi Mandir** (30 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746017154541.mp3) · [Source](https://www.sssmediacentre.org/listen/07-adi-narayana-sai-narayana-jaya-hari-narayana-jaya-jaya)
+- **Prasanthi Mandir** (6 Jan 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736165312720.mp3) · [Source](https://www.sssmediacentre.org/listen/06-adi-narayana-sai-narayana-jaya-hari-narayana-jaya-jaya-67662c3a1aa2416bedc56145)
+- **Prasanthi Mandir** (7 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_07_08_SAI_KRISHNA_ADI_NARAYANA_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb0891a)
+- **Prasanthi Mandir** (30 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_30M_09_KRISHNA_VINAY_ADI_NARAYANA_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb08919)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12_AKHANDA_BHAJAN_44_KRISHNA_ATP_ADI_NARAYANA_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb08918)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694412077533.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696557733473.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/232_Adi%20Narayana%20Sai%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb099ae)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167798691.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_01_01_309_ADI%20NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb08917)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_324_ADI_NARAYAN_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb0891b)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_185_ADI_NARAYANA_SAI_NARAYANA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_159_ADI_NARAYAN_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/adi-narayana-sai-narayana-5f6d81e29e4c999cabb0891c)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

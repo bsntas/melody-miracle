@@ -51,6 +51,16 @@ I bow to the lotus-eyed Lord Rama of Raghu Dynasty who is beloved to me. He is t
 
 - [▶ 529 - Raghunandana Hey Raghunandana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WvpAxkK5JKs)
 
+## Media Centre
+
+- **Prasanthi Mandir** (25 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753444996160.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghunandana-hey-raghunandana)
+- **Prasanthi Mandir** (31 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748662902298.mp3) · [Source](https://www.sssmediacentre.org/listen/02-raghunandana-hey-raghunandana-6839229ac944ee5614a9dabf)
+- **Prasanthi Mandir** (28 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740744244996.mp3) · [Source](https://www.sssmediacentre.org/listen/03-raghunandana-hey-raghunandana-67c11a0d9e36844328efe194)
+- **Prasanthi Mandir** (29 Jun 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_06_29_07_RAMA_RAGHUNANDANA_HE_RAGHUNANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghu-nandana-he-raghu-nandana)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_78_RAMA_ATP_RAGHUNANDANA_HE_RAGHUNANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/raghu-nandana-he-raghu-nandana-5f6d81e29e4c999cabb0943c)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696646877155.mp3) · [Source](https://www.sssmediacentre.org/listen/raghu-nandana-hey-raghu-nandana-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322034217.mp3) · [Source](https://www.sssmediacentre.org/listen/raghu-nandana-hey-raghu-nandana-sung-by-p-srinivas)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

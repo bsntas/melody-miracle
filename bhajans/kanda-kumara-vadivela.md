@@ -45,6 +45,10 @@ Chant the names Kanda, Kumara and Karthikeya which are the names of Lord Subra
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kanda-kumara-vadivela.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413116487.mp3) · [Source](https://www.sssmediacentre.org/listen/kanda-kumara-vadivela-sung-by-ameya-deshpandey)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

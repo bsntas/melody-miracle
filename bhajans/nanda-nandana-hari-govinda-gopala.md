@@ -48,6 +48,23 @@ The son of Nanda, Oh Vishnu! You are the protector of cows. You are the blue col
 
 - [▶ 2497 - Nanda Nandana Hari Govinda Gopala | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZu8285vAhA)
 
+## Media Centre
+
+- **Prasanthi Mandir** (29 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751199560208.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nanda-nandana-hari-govinda-gopala)
+- **Prasanthi Mandir** (30 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738240852790.mp3) · [Source](https://www.sssmediacentre.org/listen/08-nanda-nandana-hari-govinda-gopala-679ae061f9687105b1fb9aff)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_24_KRISHNA_ATP_NANDA_NANDANA_HARI_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb0924d)
+- **Prasanthi Mandir** (8 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_08_10_KRISHNA_NANDA_NANDANA_HARI_GOVINDA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb0924c)
+- **Prasanthi Mandir** (17 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_17M_08_KRISHNA_NANDA_NANDANA_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb0924b)
+- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_14_KRISHNA_NANDA_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_22_KRISHNA_ATP_NANDA_NANDANA_HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb0924a)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695697345249.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229286729.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-sung-by-s-ravi-kumar-64fbe3272c913099cc68e602)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694229313116.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694487578952.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695870757434.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-sung-by-srishanth-shetty)
+- **Album** (Dream On): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_DREAM%20ON_10_NANDA%20NANDANA%20HARI.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb09248)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Clasroom_042_Nanda%20Nandana%20Hari%20Govinda%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/nanda-nandana-hari-govinda-gopala-5f6d81e29e4c999cabb0924e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

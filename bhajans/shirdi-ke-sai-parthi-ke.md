@@ -48,6 +48,22 @@ O Lord Sai, Shirdi and Parthi are Your abodes. You are our loving Sai Baba. Y
 
 - [▶ 593 - Shirdi Ke Sai Parthi Ke Baba | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j2Q8sgTZMYM)
 
+## Media Centre
+
+- **Prasanthi Mandir** (15 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760499625926.mp3) · [Source](https://www.sssmediacentre.org/listen/02-shirdi-ke-sai-parthi-ke-baba)
+- **Prasanthi Mandir** (26 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745638938278.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shirdi-ke-sai-parthi-ke-baba)
+- **Prasanthi Mandir** (22 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_22_03_ESWARAMBA_SHIRDI_KE_SAI_PARTHI_KE_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-5f6d81e29e4c999cabb096c7)
+- **Prasanthi Mandir** (12 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_12M_AKHANDA_BHAJAN_04_SAI_ATP_SHIRDI_KE_SAI_PARTHI_KE_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL04_05_SAI_SHIRDI_KE_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-5f6d81e29e4c999cabb096c2)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694497174617.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402837722.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-sung-by-prabhakar)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236009527.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694575489466.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-sung-by-siddhartha-raju)
+- **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_50_ESWARAMBA_SHIRDI_KE_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-5f6d81e29e4c999cabb096c3)
+- **Album** (Sravanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SRAVANAM_07_SHIRDI_KE_SAI_PARTHI_KE_BABA.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-5f6d81e29e4c999cabb096c4)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_123_Shirdi%20Ke%20Sai%20Parthi%20Ke%20Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-5f6d81e29e4c999cabb096c8)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_21_SHIRDI_KE_SAI_PARTHI_KE_BABA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-ke-sai-parthi-ke-baba-bhajan-tutor-telugu)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

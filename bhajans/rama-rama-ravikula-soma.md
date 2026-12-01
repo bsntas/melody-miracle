@@ -43,6 +43,24 @@ O lotus-eyed Lord Rama, the Crown Prince of Solar dynasty, the resident of the 
 
 - [▶ 62 - Rama Rama Ravikula Soma | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_oHWPkFdwVQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (18 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752811565914.mp3) · [Source](https://www.sssmediacentre.org/listen/08-rama-rama-ravikula-soma)
+- **Prasanthi Mandir** (25 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742907732650.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-rama-ravikula-soma-67dffa48c944ee8390a9d260)
+- **Prasanthi Mandir** (7 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738931771695.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-rama-ravikula-soma-679da097f968710d12fb9bc5)
+- **Prasanthi Mandir** (3 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735876918185.mp3) · [Source](https://www.sssmediacentre.org/listen/08-rama-rama-ravikula-soma-6764265e1aa241b299c560d1)
+- **Prasanthi Mandir** (14 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734179555603.mp3) · [Source](https://www.sssmediacentre.org/listen/15-rama-rama-ravikula-soma)
+- **Prasanthi Mandir** (8 Dec 2024 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733662014472.mp3) · [Source](https://www.sssmediacentre.org/listen/12-rama-rama-ravikula-soma-674303b11aa2414f5ec55b17)
+- **Prasanthi Mandir** (28 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732797156970.mp3) · [Source](https://www.sssmediacentre.org/listen/10-rama-rama-ravikula-soma)
+- **Prasanthi Mandir** (26 Jan 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1706272554265.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravikula-soma-sung-by-nlp-youth-sri-sathya-sal-national-leadership-program-for-self-transformation-day-01-january-26-2024-sai-kulwant-hall-morning-prasanthi-nilayam)
+- **Prasanthi Mandir** (24 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_24_11_RAMA_RAMA_RAVI_KULA_SOMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravi-kula-soma-5f6d81e29e4c999cabb09895)
+- **Prasanthi Mandir** (15 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_15_08_RAMA_RAMA_RAVI_KULA_SOMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravi-kula-soma-5f6d81e29e4c999cabb094ea)
+- **Prasanthi Mandir** (3 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_03_11_RAMA_SAI_KRISHNA_RAMA_RAMA_RAVI_KULA_SOMA.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravi-kula-soma-5f6d81e29e4c999cabb094e9)
+- **Prasanthi Mandir** (12 Jan 2004 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2004_01_12_08_RAMA_ASHWATH_RAMA_RAMA_RAVI_KULA_SOMA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravi-kula-soma-5f6d81e29e4c999cabb094e8)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/62_Rama%20Rama%20Ravikula%20Soma.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravi-kula-soma)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694322293630.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravikula-soma-sung-by-p-srinivas)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695872532294.mp3) · [Source](https://www.sssmediacentre.org/listen/rama-rama-ravikula-soma-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

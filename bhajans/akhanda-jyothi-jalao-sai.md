@@ -49,11 +49,27 @@ O Lord Sai! Illumine the temple of my mind so that the flame of knowledge may gl
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/akhanda-jyothi-jalao-sai.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_288_AKHANDA_JYOTI_JALAO.mp3)
 
 ## Video
 
 - [▶ 270 - Akhanda Jyothi Jalao | Radio Sai Bhajans](https://www.youtube.com/watch?v=MKJHkvELoOA)
+
+## Media Centre
+
+- **Prasanthi Mandir** (20 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745120544291.mp3) · [Source](https://www.sssmediacentre.org/listen/02-akhanda-jyoti-jalao-sai-man-mandir-mein-akhanda-jyoti-jalao-6804549fc944eea0bda9d5a5)
+- **Prasanthi Mandir** (16 Feb 2024): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1708088650259.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-sai-mana-mandir-mein-sung-by-chinese-devotess-chinese-new-year-program-opening-ceremony-feb-16-2024-sai-kulwant-hall-evening-prasanthi-nilayam)
+- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_06_SAI_AKHANDA_JYOTHI_JALAO.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-5f6d81e29e4c999cabb08922)
+- **Prasanthi Mandir** (31 Dec 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_12_31_09_SAI_AKHANDA_JYOTI_JALAO.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-5f6d81e29e4c999cabb08921)
+- **Prasanthi Mandir** (21 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_21M_11_SAI_GAJANAN_AKHANDA_JYOTHI_JALAO.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-5f6d81e29e4c999cabb08920)
+- **Prasanthi Mandir** (Akhanda Bhajan 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731468835918.mp3) · [Source](https://www.sssmediacentre.org/listen/02-akhanda-jyothi-jalao-sai-mana-mandir-mein-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519639824.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-sai-mana-mandir-mein-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/270_Akhanda%20Jyoti%20Jalao.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694167850910.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-sai-mana-mandir-mein-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695880191252.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-sai-mana-mandir-mein-sung-by-sumukh-nandan)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694672264350.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-sai-mana-mandir-mein-sung-by-viswanath-a-s)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_288_AKHANDA_JYOTI_JALAO.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-5f6d81e29e4c999cabb08923)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_162_AKHANDA_JYOTHI_JALAVO_SAI_MAN_MANDIRME_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-bhajan-tutor-telugu)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_149_AKHANDA_JYOTI_JALAO.mp3) · [Source](https://www.sssmediacentre.org/listen/akhanda-jyothi-jalao-5f6d81e29e4c999cabb08924)
 
 ---
 

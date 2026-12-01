@@ -36,6 +36,10 @@ Lead Us From Darkness, Unto Your Light
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-baba-sadguru-pranaam-pranaam.mp3)
 
+## Media Centre
+
+- **Album** (Lead Kindly Light): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_LEAD_KINDLY_LIGHT_02_SAI_BABA_SADGURU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-sadguru)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

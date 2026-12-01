@@ -42,13 +42,27 @@ Prashanthi Nilaya Hara Shankara
 
 Glory to Lord Sai who is none other than Lord Shiva who wears the crescent moon on His head. He is also the Lord who resides in the Heart. He is Parameshwara, the greatest Lord who grants love to all. He is our Lord Sathya Sai whose abode is Prashanthi Nilayam.
 
-## Audio
-
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_399_CHANDRASHEKHARA_SAISHAWARA.mp3)
-
 ## Video
 
 - [▶ 56 - Chandrashekhara Saishwara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCh_YhAIq3U)
+
+## Media Centre
+
+- **Prasanthi Mandir** (26 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756209889783.mp3) · [Source](https://www.sssmediacentre.org/listen/04-chandra-shekhara-sayeeshwara)
+- **Prasanthi Mandir** (2 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748835790521.mp3) · [Source](https://www.sssmediacentre.org/listen/02-chandra-shekhara-sayeeshwara)
+- **Prasanthi Mandir** (17 Apr 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744861537908.mp3) · [Source](https://www.sssmediacentre.org/listen/03-chandra-shekhara-sayeeshwara-680071d8c944ee1f4ea9d559)
+- **Prasanthi Mandir** (26 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740576278181.mp3) · [Source](https://www.sssmediacentre.org/listen/17-chandra-shekhara-sayeeshwara)
+- **Prasanthi Mandir** (13 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739418447037.mp3) · [Source](https://www.sssmediacentre.org/listen/03-chandra-shekhara-sayeeshwara-67a74b83f96871bebdfb9cbb)
+- **Prasanthi Mandir** (28 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735387486266.mp3) · [Source](https://www.sssmediacentre.org/listen/04-chandra-shekhara-sayeeshwara-67629eae1aa24140adc5602d)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696563741521.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-saishwara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Anirudh Srinivasan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694518110006.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-saishwara-sung-by-anirudh-srinivasan)
+- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694517307680.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-saishwara-sung-by-aswath-narayan)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/56_Chandrasekhara%20Saishwara.mp3) · [Source](https://www.sssmediacentre.org/listen/chandrashekara-saishwara)
+- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694395609742.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-saishwara-sung-by-prabhakar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695887875645.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-saishwara-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_399_CHANDRASHEKHARA_SAISHAWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandrashekara-saishwara-5f6d81e29e4c999cabb08ad5)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707445497975.mp3) · [Source](https://www.sssmediacentre.org/listen/chandra-shekhara-sayeeshwara)
+- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_209__CHANDRASHEKHARA_SAISHAWARA.mp3) · [Source](https://www.sssmediacentre.org/listen/chandrashekara-saishwara-5f6d81e29e4c999cabb08ad6)
 
 ---
 

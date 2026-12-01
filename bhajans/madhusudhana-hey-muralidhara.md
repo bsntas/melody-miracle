@@ -49,6 +49,18 @@ Madhusudhana, Muralidhara, Madhava, Keshava, Mana Mohana are different names of 
 
 - [▶ 742 - Madhusudana Hey Muralidhara | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1kfgqTNq1Q)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760702834799.mp3) · [Source](https://www.sssmediacentre.org/listen/05-madhusudana-hey-muralidhara)
+- **Prasanthi Mandir** (15 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757937955007.mp3) · [Source](https://www.sssmediacentre.org/listen/04-madhusudana-hey-muralidhara)
+- **Prasanthi Mandir** (11 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744343183347.mp3) · [Source](https://www.sssmediacentre.org/listen/03-madhusudana-hey-muralidhara)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14M_AKHANDA_BHAJAN_29_KRISHNA_MADHUSUDANA_HE_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-he-muralidhara)
+- **Prasanthi Mandir** (14 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_14_06_KRISHNA_MADHUSUDANA_HE_MURALIDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-he-muralidhara-5f6d81e29e4c999cabb0910c)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320438507.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-hey-muralidhara-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705100551.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-hey-muralidhara-sung-by-s-ravi-kumar-and-team)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694407793683.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-hey-muralidhara-sung-by-siddhartha-raju)
+- **Album** (Keerthanam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_KEERTHANAM_07_MADHUSOODANA_HEY_MURALEEDHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/madhusudana-he-muralidhara-5f6d81e29e4c999cabb0910b)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

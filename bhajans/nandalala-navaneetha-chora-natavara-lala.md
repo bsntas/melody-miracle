@@ -45,6 +45,12 @@ Glory to Lord Krishna, son of Nanda, the stealer of butter, the beautiful dancer
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/nandalala-navaneetha-chora-natavara-lala.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (16 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752669043121.mp3) · [Source](https://www.sssmediacentre.org/listen/12-nandalala-navaneeta-chora-natavara-lala-gopala)
+- **Prasanthi Mandir** (2 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733142935305.mp3) · [Source](https://www.sssmediacentre.org/listen/11-nandalala-navaneeta-chora-natavara-lala-gopala)
+- **Prasanthi Mandir** (28 May 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_05_28_07_KRISHNA_NANDALALA_NAVANITA_CHORA_NATAVARALALA_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/nandalala-navanita-chora-natavaralala-gopala)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

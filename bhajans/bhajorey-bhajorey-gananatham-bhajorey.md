@@ -47,6 +47,13 @@ Chant the name of Lord Ganesha, the son of Shiva who bestows intellect, destroy
 
 - [▶ 2775 - Bhajore Bhajore Gananatham Bhajore | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EZSYY5BwUls)
 
+## Media Centre
+
+- **Prasanthi Mandir** (9 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1744169966866.mp3) · [Source](https://www.sssmediacentre.org/listen/01-bhajore-bhajore-gananatham-bhajore-67d01aabc944ee96bda9d0a4)
+- **Prasanthi Mandir** (31 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738324372722.mp3) · [Source](https://www.sssmediacentre.org/listen/01-bhajore-bhajore-gananatham-bhajore-679ae648f968717712fb9b1d)
+- **Prasanthi Mandir** (15 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736912199581.mp3) · [Source](https://www.sssmediacentre.org/listen/01-bhajore-bhajore-gananatham-bhajore-6786374ff9687101c3fb98a8)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694520910879.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajare-bhajare-gana-natham-bhajare-sung-by-ameya-deshpandey)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

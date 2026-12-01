@@ -42,11 +42,22 @@ Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship M
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/kalavathi-kali-kapalini.mp3)
-- **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_471_KALAVATI_KALI_KAPALINI.mp3)
 
 ## Video
 
 - [▶ 2603 - Kalavati Kali Kapalini | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ovnv3qDwL_M)
+
+## Media Centre
+
+- **Prasanthi Mandir** (21 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1755748291422.mp3) · [Source](https://www.sssmediacentre.org/listen/05-kalavati-kali-kapalini-devi-saraswati-veda-narayani-68a67c1491f4046ec371f028)
+- **Prasanthi Mandir** (20 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750422138656.mp3) · [Source](https://www.sssmediacentre.org/listen/09-kalavati-kali-kapalini-devi-saraswati-veda-narayani)
+- **Prasanthi Mandir** (15 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747281090853.mp3) · [Source](https://www.sssmediacentre.org/listen/04-kalavati-kali-kapalini-devi-saraswati-veda-narayani)
+- **Prasanthi Mandir** (10 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741578324271.mp3) · [Source](https://www.sssmediacentre.org/listen/03-kalavati-kali-kapalini-devi-saraswati-veda-narayani)
+- **Prasanthi Mandir** (20 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737344804776.mp3) · [Source](https://www.sssmediacentre.org/listen/04-kalavati-kali-kapalini-devi-saraswati-veda-narayani-678db965f96871851bfb998d)
+- **Prasanthi Mandir** (20 Oct 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_10_20_06_DEVI_KALAVATI_KALI_KAPALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/kalavathi-kali-kapalini)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694413085289.mp3) · [Source](https://www.sssmediacentre.org/listen/kalavathi-kali-kapalini-devi-saraswati-veda-narayani-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Srinivasulu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694416655539.mp3) · [Source](https://www.sssmediacentre.org/listen/kalavathi-kali-kapalini-devi-saraswati-veda-narayani-sung-by-srinivasulu)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_471_KALAVATI_KALI_KAPALINI.mp3) · [Source](https://www.sssmediacentre.org/listen/kalavathi-kali-kapalini-5f6d81e29e4c999cabb09011)
 
 ---
 

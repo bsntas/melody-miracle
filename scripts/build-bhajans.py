@@ -7,9 +7,11 @@ import json
 import sys
 
 
-# ## Audio section headings -> track type (see fetch-sairhythms.py)
+# ## Audio section headings -> track type (see fetch-sairhythms.py); the last three
+# come from the ## Media Centre section (fetch-mediacentre.py)
 TRACK_KINDS = {'Audio': 'main', "Swami's Voice": 'golden', 'Instrumental': 'instrumental',
-               'Tutorial': 'tutorial', 'Karaoke': 'karaoke'}
+               'Tutorial': 'tutorial', 'Karaoke': 'karaoke',
+               'Prasanthi Mandir': 'mandir', 'Album': 'album', 'Bhajan Tutor': 'tutorial'}
 
 
 # Song type, from Sai Rhythms' song tags plus title keywords (the site's tagging
@@ -78,13 +80,16 @@ def parse_bhajan(filepath):
     source_url = m.group(1) if m else None
 
     # Audio — "- **Kind** (caption): [▶ Listen](url)" lines, or the older single
-    # "[▶ Listen](url)" line, in the ## Audio section
+    # "[▶ Listen](url)" line, in the ## Audio section; then the Media Centre's
+    # recordings, whose lines end in " · [Source](post url)"
     audio_tracks = []
     m = re.search(r'## Audio\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---|\Z)', content, re.DOTALL)
-    for line in (m.group(1).splitlines() if m else []):
-        t = re.match(r'^- \*\*(.+?)\*\*(?: \((.*)\))?: \[▶ Listen\]\((\S+)\)$', line.strip())
+    mc = re.search(r'## Media Centre\r?\n\r?\n(.*?)(?=\r?\n## |\r?\n---|\Z)', content, re.DOTALL)
+    for line in (m.group(1).splitlines() if m else []) + (mc.group(1).splitlines() if mc else []):
+        t = re.match(r'^- \*\*(.+?)\*\*(?: \((.*)\))?: \[▶ Listen\]\((\S+)\)(?: · \[Source\]\((\S+)\))?$', line.strip())
         if t and t.group(1) in TRACK_KINDS:
-            audio_tracks.append({'type': TRACK_KINDS[t.group(1)], 'label': t.group(2) or '', 'url': t.group(3)})
+            audio_tracks.append({'type': TRACK_KINDS[t.group(1)], 'label': t.group(2) or '', 'url': t.group(3),
+                                 **({'source': t.group(4)} if t.group(4) else {})})
             continue
         t = re.match(r'^\[▶ Listen\]\((\S+)\)$', line.strip())
         if t:

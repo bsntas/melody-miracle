@@ -49,6 +49,27 @@ Glory to Lord Narayana who reclines on the serpent Adi Sesha and the one who fo
 
 - [▶ 20 - Hey Sesha Shayana Narayana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k3HhLcmjmoc)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Aug 2025 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1754052288137.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hey-sesha-shayana-narayana)
+- **Prasanthi Mandir** (9 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752064354895.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hey-sesha-shayana-narayana-686e5f9291f404c2cf71eadf)
+- **Prasanthi Mandir** (5 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751687849175.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hey-sesha-shayana-narayana)
+- **Prasanthi Mandir** (2 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748869183390.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hey-sesha-shayana-narayana-683a6b45c944ee0e86a9db05)
+- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745240769720.mp3) · [Source](https://www.sssmediacentre.org/listen/14-hey-sesha-shayana-narayana-680458bec944ee5ce9a9d5d1)
+- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743598672452.mp3) · [Source](https://www.sssmediacentre.org/listen/10-hey-sesha-shayana-narayana-67eb4acac944ee4d9da9d367)
+- **Prasanthi Mandir** (4 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738641767304.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hey-sesha-shayana-narayana-67a09da9f96871d2f6fb9be3)
+- **Prasanthi Mandir** (3 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733198724123.mp3) · [Source](https://www.sssmediacentre.org/listen/09-hey-sesha-shayana-narayana-67433ebc1aa2418597c55bce)
+- **Prasanthi Mandir** (26 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_26_11_KRISHNA_HE_SESHA_SAYANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-5f6d81e29e4c999cabb08e31)
+- **Prasanthi Mandir** (4 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_04M_07_KRISHNA_HE_SESHA_SAYANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-5f6d81e29e4c999cabb08e30)
+- **Prasanthi Mandir** (30 Mar 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_03_30_12_KRISHNA_ASHWATH_HE_SESHA_SAYANA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-5f6d81e29e4c999cabb08e2f)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696162482463.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-narayana-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/20_Hey%20Sesha%20Shayana%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana)
+- **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694495601735.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-narayan-sung-by-dr-p-sujith-kumar)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695695404269.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-narayana-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176050097.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-narayana-sung-by-s-ravi-kumar)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959640214.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-narayana-sung-by-sumukh-nandan)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_068_Hey%20Sesha%20Shayana%20Narayana.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-sesha-shayana-5f6d81e29e4c999cabb08e32)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

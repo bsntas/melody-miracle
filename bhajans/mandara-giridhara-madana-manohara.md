@@ -48,6 +48,15 @@ Glory to Lord Krishna who lifted the Govardhana mountain, which was earlier kno
 
 - [▶ 1563 - Mandara Giridhara Madana Manohara | Must Listen Melody | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YiXcWKjBwks)
 
+## Media Centre
+
+- **Prasanthi Mandir** (1 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756699047280.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mandara-giridhara-madana-manohara)
+- **Prasanthi Mandir** (4 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746331263307.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mandara-giridhara-madana-manohara)
+- **Prasanthi Mandir** (3 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733229066700.mp3) · [Source](https://www.sssmediacentre.org/listen/07-mandara-giridhara-madana-manohara-67433d331aa241509cc55bc1)
+- **Prasanthi Mandir** (23 Oct 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_10_23_08_KRISHNA_MANDARA_GIRIDHARA_MADANA_MANOHARA.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-giridhara-madana-manohara)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696645923432.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-giridhara-madana-manohara-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695956321379.mp3) · [Source](https://www.sssmediacentre.org/listen/mandara-giridhara-madana-manohara-sung-by-sumukh-nandan)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

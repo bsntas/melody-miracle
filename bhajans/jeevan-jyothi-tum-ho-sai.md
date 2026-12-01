@@ -49,6 +49,16 @@ You are the Lamp of Life O Lord Sai, light in us the lamp of Love. Enlighten o
 
 - [▶ 257 - Jeevan Jyothi Tum Ho Sai | Radio Sai Bhajans](https://www.youtube.com/watch?v=VcjX3n8NOc4)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760845376814.mp3) · [Source](https://www.sssmediacentre.org/listen/02-jeevan-jyoti-tum-ho-sai)
+- **Prasanthi Mandir** (30 May 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1748608355423.mp3) · [Source](https://www.sssmediacentre.org/listen/03-jeevan-jyoti-tum-ho-sai)
+- **Prasanthi Mandir** (7 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_07M_03_SAI_JEEVAN_JYOTI_TUM_HO_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-tum-ho-sai-5f6d81e29e4c999cabb09004)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL05_03_SAI_V_KUMAR_JEEVANA_JYOTI.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-tum-ho-sai-5f6d81e29e4c999cabb09003)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/257_Jeevan%20Jyothi%20Tum%20Ho%20Sai.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-tum-ho-sai)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695696160766.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-tum-ho-sai-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695786765634.mp3) · [Source](https://www.sssmediacentre.org/listen/jeevan-jyothi-tum-ho-sai-sung-by-srishanth-shetty)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

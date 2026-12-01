@@ -48,6 +48,13 @@ O Lord Sai, You incarnate through different ages as Rama, Krishna and as Sai Ba
 - **Karaoke** (Reference Track 3 Pancham / E): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/reference/Yuga%20Yuga%20Ke%20Avatara.mp3)
 - **Karaoke** (Gents Pitch 3 Pancham / E (reference)): [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/recordings/published/karaoke_tracks/karaoke/Yuga%20Yuga%20Ke%20Avatara%203P%20Emin.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (10 Nov 2013 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2013_11_10_AKHANDA_BHAJAN_16_SARVA_DHARMA_ATP_YUG_YUG_KE_AVATARA_SAI_RAMA.mp3) · [Source](https://www.sssmediacentre.org/listen/yuga-yuga-ke-avatara-5f6d81e29e4c999cabb09880)
+- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_V014_E11_SARVA_DHARMA_YUG_YUG_KE_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/yuga-yuga-ke-avatara)
+- **Album** (Sai Ras): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_RAS_VOL02_10_YUGA_YUGA_KE_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/yuga-yuga-ke-avatara-5f6d81e29e4c999cabb0987f)
+- **Album** (Sing Out): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_SING_OUT_04_YUG_YUG_KE_AVATARA.mp3) · [Source](https://www.sssmediacentre.org/listen/yuga-yuga-ke-avatara-5f6d81e29e4c999cabb0987e)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

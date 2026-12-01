@@ -44,6 +44,11 @@ O the most beautiful, dark-complexioned Lord Krishna, it is a treat for the e
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sundara-sundara-nachey-sundara-sai.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_13_AKHANDA_BHAJAN_18_KRISHNA_ATP_SUNDARA_2_NACHE_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-nache-sundara)
+- **Prasanthi Mandir** (17 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_17_AM_07_SAI_ATP_SUNDARA_2_NACHE_SUNDARA.mp3) · [Source](https://www.sssmediacentre.org/listen/sundara-sundara-nache-sundara-5f6d81e29e4c999cabb097c7)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -48,6 +48,13 @@ O mind, chant the names of Allah, Eshwar, Guru Nanak, Buddha, Jesus, Mahavira, 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/allah-eshwar-ek-hi-naam.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/RADIO_SAI_BHAJAN_CLASSROOM_494_ALLAH_ESHWAR_EK_HI_NAAM.mp3)
 
+## Media Centre
+
+- **Prasanthi Mandir** (19 Jun 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750305290436.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam-68537719c944eeeccaa9dcd9)
+- **Prasanthi Mandir** (4 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746331063203.mp3) · [Source](https://www.sssmediacentre.org/listen/06-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam)
+- **Prasanthi Mandir** (11 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1741696342883.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam)
+- **Prasanthi Mandir** (2 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735819679193.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-eshwar-ek-hi-nam-bhajare-manuva-baba-nam-676424d11aa2413abac560c5)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

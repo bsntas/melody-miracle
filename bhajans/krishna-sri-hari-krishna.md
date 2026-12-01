@@ -51,6 +51,14 @@ Chant the Various names of the Lord, Krishna, Hari, Govinda, Gopala, Mukunda, of
 
 - [▶ 23 - Krishna Shri Hari Krishna | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6omCxFoixHU)
 
+## Media Centre
+
+- **Prasanthi Mandir** (8 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759896168369.mp3) · [Source](https://www.sssmediacentre.org/listen/08-krishna-sri-hari-krishna)
+- **Prasanthi Mandir** (4 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743739094786.mp3) · [Source](https://www.sssmediacentre.org/listen/06-krishna-sri-hari-krishna)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL04_11_KRISHNA_SRI_HARI_KRISHNA.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-sri-hari-krishna-5f6d81e29e4c999cabb090b3)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746555886.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-sri-hari-krishna-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/23_Krishna%20Shri%20Hari%20Krishna.mp3) · [Source](https://www.sssmediacentre.org/listen/krishna-sri-hari-krishna-5f6d81e29e4c999cabb098dd)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

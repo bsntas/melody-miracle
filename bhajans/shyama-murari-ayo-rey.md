@@ -48,6 +48,12 @@ Sing in ecstasy of the arrival of Lord Krishna who is none other than Lord Sai. 
 
 - [▶ 2023 - Shyama Murari Ayore | Krishna Janmashtami Special Offering | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2CxYL2TAdxQ)
 
+## Media Centre
+
+- **Prasanthi Mandir** (13 Oct 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1760327267405.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shyama-murari-ayo-re)
+- **Prasanthi Mandir** (15 Mar 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742041706808.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shyama-murari-ayo-re)
+- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704548746562.mp3) · [Source](https://www.sssmediacentre.org/listen/shyama-murari-ayore)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

@@ -61,6 +61,13 @@ O Lord Sai, You are the mother, father, kith, kin and friend of the forlorn. A
 
 - [▶ 2200 - Sai Mata Pita Deena Bandhu Sakha - Unplugged | Ladies day Special | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXzF-SVqKqE)
 
+## Media Centre
+
+- **Prasanthi Mandir** (30 Aug 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756527280018.mp3) · [Source](https://www.sssmediacentre.org/listen/11-sai-mata-pita-deena-bandhu-sakha)
+- **Prasanthi Mandir** (21 Jul 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753102447680.mp3) · [Source](https://www.sssmediacentre.org/listen/21-sai-mata-pita-deena-bandhu-sakha)
+- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745843905788.mp3) · [Source](https://www.sssmediacentre.org/listen/04-sai-mata-pita-deena-bandhu-sakha)
+- **Prasanthi Mandir** (24 Nov 2024 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732419641274.mp3) · [Source](https://www.sssmediacentre.org/listen/02-sai-mata-pita-deena-bandhu-sakha)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

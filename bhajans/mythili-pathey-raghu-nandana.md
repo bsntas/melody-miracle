@@ -47,6 +47,21 @@ Glory to the descendant of the Raghu dynasty, Lord Rama, the Lord of Sita, th
 
 - [▶ 388 - Mythilipathe Raghu Nandana | Radio Sai Bhajans](https://www.youtube.com/watch?v=yurvwoUdWqw)
 
+## Media Centre
+
+- **Prasanthi Mandir** (23 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758599501404.mp3) · [Source](https://www.sssmediacentre.org/listen/04-mythilipathe-raghu-nandana)
+- **Prasanthi Mandir** (26 Jul 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1753502129053.mp3) · [Source](https://www.sssmediacentre.org/listen/09-mythilipathe-raghu-nandana)
+- **Prasanthi Mandir** (19 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1747626929799.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mythilipathe-raghu-nandana)
+- **Prasanthi Mandir** (19 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742356243381.mp3) · [Source](https://www.sssmediacentre.org/listen/05-mythilipathe-raghu-nandana-67da28cdc944ee7f60a9d18b)
+- **Prasanthi Mandir** (23 Jan 2025 · morning): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737604536443.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mythilipathe-raghu-nandana-678f7a95f9687141a0fb99dd)
+- **Prasanthi Mandir** (12 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733975749054.mp3) · [Source](https://www.sssmediacentre.org/listen/06-mythilipathe-raghu-nandana-67586b6b1aa24191a3c55d76)
+- **Prasanthi Mandir** (30 Nov 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732940029922.mp3) · [Source](https://www.sssmediacentre.org/listen/12-mythilipathe-raghu-nandana-bhajan-by-sivam-group)
+- **Prasanthi Mandir** (A Bridge Across Time · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_OLD_STUDENTS_VOL16_09_RAMA_MYTHILI_PATE_RAGHU_NANDANA.mp3) · [Source](https://www.sssmediacentre.org/listen/mythili-pate-raghu-nandana-5f6d81e29e4c999cabb091f1)
+- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694747078984.mp3) · [Source](https://www.sssmediacentre.org/listen/mythili-pate-raghu-nandana-sung-by-anish-tamang)
+- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/388%20-%20Mythilipathe%20Raghu%20Nandana.mp3) · [Source](https://www.sssmediacentre.org/listen/mythili-pate-raghu-nandana)
+- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694320898175.mp3) · [Source](https://www.sssmediacentre.org/listen/mythili-pate-raghu-nandana-sung-by-p-srinivas)
+- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714705173484.mp3) · [Source](https://www.sssmediacentre.org/listen/mythili-pate-raghu-nandana-sung-by-s-ravi-kumar-and-team)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

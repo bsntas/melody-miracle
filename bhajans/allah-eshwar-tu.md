@@ -57,6 +57,25 @@ O Lord Sai, You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavir, Rama, K
 
 - [▶ 721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8QdYCJW9Bk)
 
+## Media Centre
+
+- **Prasanthi Mandir** (17 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758080921312.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (6 Jul 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751806486498.mp3) · [Source](https://www.sssmediacentre.org/listen/13-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (1 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1751341807265.mp3) · [Source](https://www.sssmediacentre.org/listen/03-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (21 Jun 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750478388967.mp3) · [Source](https://www.sssmediacentre.org/listen/10-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (7 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749301775955.mp3) · [Source](https://www.sssmediacentre.org/listen/11-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (10 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746849359196.mp3) · [Source](https://www.sssmediacentre.org/listen/07-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (20 Mar 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1742442383984.mp3) · [Source](https://www.sssmediacentre.org/listen/04-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (10 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1736511933382.mp3) · [Source](https://www.sssmediacentre.org/listen/11-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho-677debaaf96871abdafb9812)
+- **Prasanthi Mandir** (18 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734493863657.mp3) · [Source](https://www.sssmediacentre.org/listen/05-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho-675eeb301aa24171e4c55edd)
+- **Prasanthi Mandir** (19 Oct 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737550277677.mp3) · [Source](https://www.sssmediacentre.org/listen/14-allah-eshwar-tum-ho-yeshu-buddha-prabhu-tum-ho)
+- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694519758368.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-ameya-deshpandey)
+- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696557961633.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-ananth-v-s)
+- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696158854666.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-balaram-khamari)
+- **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751317550.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-prajal-chettri)
+- **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430711660.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-siddhartha-raju)
+- **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909159222.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-eshwar-tum-ho-sung-by-viswanath-a-s)
+
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*
