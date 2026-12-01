@@ -703,6 +703,7 @@ a.rank-name:hover { color: var(--saffron); }
   font: inherit; font-size: 0.8rem; font-weight: 600; white-space: nowrap; cursor: pointer;
   transition: border-color .15s, background-color .15s, color .15s;
 }
+.fmodal-chip-count { font-size: 0.7rem; font-weight: 600; opacity: .65; }
 .listen-chip-count { font-size: 0.7rem; font-weight: 600; color: var(--text-3); }
 .listen-chip[aria-pressed="true"] { border-color: var(--saffron); background: var(--saffron-bg); color: var(--saffron); }
 .listen-chip[aria-pressed="true"] .listen-chip-count { color: inherit; opacity: .75; }

@@ -43,6 +43,17 @@ const MEDIA_KINDS = {
 };
 const AUDIO_KINDS = Object.keys(MEDIA_KINDS).filter(k => MEDIA_KINDS[k].types);
 const BROWSE_MODES = ['all', 'listen', 'watch'];
+// Watch mode's Video filter: a video of the bhajan alone, or its chapter in a compilation
+const VIDEO_SOURCES = {
+  own:     { label: 'Own video',      test: v => v.start == null },
+  chapter: { label: 'In compilation', test: v => v.start != null },
+};
+// How the search box and filter sheet speak in each Browse mode
+const BROWSE_NOUNS = {
+  all:    { title: 'Filter Bhajans',    one: 'Result',    many: 'Results',    search: 'Search by title, deity, raga…' },
+  listen: { title: 'Filter Recordings', one: 'Recording', many: 'Recordings', search: 'Search recordings by title, deity…' },
+  watch:  { title: 'Filter Videos',     one: 'Video',     many: 'Videos',     search: 'Search videos by title, deity…' },
+};
 
 // ─── Pitch lookup ──────────────────────────────────────────────────────────────
 
@@ -2075,6 +2086,21 @@ class App {
       btn.addEventListener('click', () => this._toggleMediaFilter(kind));
       mediaChips?.append(btn);
     });
+
+    // Video (Watch mode): one source at a time
+    const videoEl = document.getElementById('filter-video');
+    const videoChips = document.getElementById('fmodal-video-chips');
+    Object.entries(VIDEO_SOURCES).forEach(([src, { label }]) => {
+      const btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'fmodal-chip-btn';
+      btn.textContent = label; btn.dataset.src = src;
+      btn.addEventListener('click', () => {
+        videoEl.value = videoEl.value === src ? '' : src;
+        this._syncFilterModalUI();
+        this._applyBrowseFilters();
+      });
+      videoChips?.append(btn);
+    });
   }
 
   _renderBrowse() {
@@ -2173,9 +2199,12 @@ class App {
     const tempo    = document.getElementById('filter-tempo').value;
     const level    = document.getElementById('filter-level').value;
     const sung     = document.getElementById('filter-sung')?.value || '';
-    const media    = this._mediaFilter();
     const type     = document.getElementById('filter-type')?.value || '';
     const mode     = this._browseMode || 'all';
+    // Each mode applies only the media filters its sheet offers: Listen its
+    // recording kinds, Watch its video source (every result has a video)
+    const media    = this._mediaFilter().filter(k => mode === 'all' || (mode === 'listen' && AUDIO_KINDS.includes(k)));
+    const video    = mode === 'watch' ? this._videoFilter() : '';
     this._syncBrowseModeUI();
 
     if (sung === 'favourites' && !this.auth?.currentUser) {
@@ -2211,6 +2240,9 @@ class App {
     }
 
     if (mode === 'listen') this._renderListenChips(this._browseFiltered, media);
+    if (mode === 'watch') this._videoCounts = Object.fromEntries(Object.entries(VIDEO_SOURCES).map(([src, { test }]) =>
+      [src, this._browseFiltered.filter(b => (b.videos || []).some(test)).length]));
+    if (video) this._browseFiltered = this._browseFiltered.filter(b => (b.videos || []).some(VIDEO_SOURCES[video].test));
     if (media.length) this._browseFiltered = this._browseFiltered.filter(b => media.some(k => this._hasMedia(b, k)));
 
     this._browsePage = 0;
@@ -2227,10 +2259,12 @@ class App {
 
     // Update done button text with current result count
     const doneBtn = document.getElementById('fmodal-done');
-    if (doneBtn) doneBtn.textContent = count ? `Show ${count} Results` : 'Show Results';
+    const noun = BROWSE_NOUNS[mode];
+    if (doneBtn) doneBtn.textContent = count ? `Show ${count} ${count === 1 ? noun.one : noun.many}` : `Show ${noun.many}`;
+    this._syncFilterSheetMode();
 
     // Update funnel/✕ button state
-    const hasActiveFilter = !!(q || deity || language || tempo || level || sung || media.length || type);
+    const hasActiveFilter = !!(q || deity || language || tempo || level || sung || media.length || type || video);
     const clearBtn = document.getElementById('btn-clear-filters');
     if (clearBtn) {
       clearBtn.classList.toggle('active', hasActiveFilter);
@@ -2239,14 +2273,14 @@ class App {
     }
 
     // Render read-only active filter chips in the strip
-    this._renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type });
+    this._renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type, video });
 
     this._renderBrowsePage();
   }
 
   _clearBrowseFilters() {
     document.getElementById('browse-search').value = '';
-    ['filter-sung', 'filter-deity', 'filter-language', 'filter-tempo', 'filter-level', 'filter-media', 'filter-type'].forEach(id => {
+    ['filter-sung', 'filter-deity', 'filter-language', 'filter-tempo', 'filter-level', 'filter-media', 'filter-video', 'filter-type'].forEach(id => {
       const el = document.getElementById(id);
       if (el) el.value = '';
     });
@@ -2256,7 +2290,7 @@ class App {
     this._applyBrowseFilters();
   }
 
-  _renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type }) {
+  _renderActiveFilterChips({ q, deity, language, tempo, level, sung, media, type, video }) {
     const strip = document.getElementById('browse-filter-chips');
     if (!strip) return;
     strip.innerHTML = '';
@@ -2272,9 +2306,9 @@ class App {
     if (tempo) labels.push(tempo);
     if (level) labels.push(level);
     if (type) labels.push(SONG_TYPES[type] || type);
-    // Listen mode shows its audio kinds as chips of their own, so only Video is listed here
-    media.filter(k => this._browseMode !== 'listen' || !AUDIO_KINDS.includes(k))
-      .forEach(k => labels.push(MEDIA_KINDS[k].label));
+    // Listen mode shows its recording kinds as chips of their own
+    if (this._browseMode !== 'listen') media.forEach(k => labels.push(MEDIA_KINDS[k].label));
+    if (video) labels.push(VIDEO_SOURCES[video].label);
     if (wrap) wrap.classList.toggle('hidden', labels.length === 0);
     if (labels.length === 0) return;
     const clearChip = document.createElement('button');
@@ -2323,6 +2357,37 @@ class App {
     const type = document.getElementById('filter-type')?.value || '';
     document.querySelectorAll('#fmodal-type-chips .fmodal-chip-btn')
       .forEach(b => b.classList.toggle('active', b.dataset.type === type));
+
+    const video = this._videoFilter();
+    document.querySelectorAll('#fmodal-video-chips .fmodal-chip-btn')
+      .forEach(b => b.classList.toggle('active', b.dataset.src === video));
+  }
+
+  // Fit the filter sheet to the Browse mode: All filters by any media, Listen by
+  // recording kind (with how many results have each, as on its chips), Watch by
+  // whether the video is the bhajan's own or a chapter of a compilation
+  _syncFilterSheetMode() {
+    const mode = this._browseMode || 'all';
+    const title = document.getElementById('mfilter-title');
+    if (title) title.textContent = BROWSE_NOUNS[mode].title;
+    document.getElementById('fmodal-section-media')?.classList.toggle('hidden', mode === 'watch');
+    document.getElementById('fmodal-section-video')?.classList.toggle('hidden', mode !== 'watch');
+    const label = document.getElementById('fmodal-media-label');
+    if (label) label.textContent = mode === 'listen' ? 'Recording' : 'Media';
+    const media = this._mediaFilter();
+    const counts = this._listenCounts || {};
+    document.querySelectorAll('#fmodal-media-chips .fmodal-chip-btn').forEach(b => {
+      const k = b.dataset.kind;
+      const listen = mode === 'listen';
+      b.classList.toggle('hidden', listen && (k === 'video' || (!counts[k] && !media.includes(k))));
+      b.textContent = MEDIA_KINDS[k].label;
+      if (listen && k !== 'video') b.insertAdjacentHTML('beforeend', ` <span class="fmodal-chip-count">${counts[k] || 0}</span>`);
+    });
+    const vCounts = this._videoCounts || {};
+    document.querySelectorAll('#fmodal-video-chips .fmodal-chip-btn').forEach(b => {
+      b.textContent = VIDEO_SOURCES[b.dataset.src].label;
+      b.insertAdjacentHTML('beforeend', ` <span class="fmodal-chip-count">${vCounts[b.dataset.src] || 0}</span>`);
+    });
   }
 
   _openFilterModal() {
@@ -2435,6 +2500,8 @@ class App {
     const mode = this._browseMode || 'all';
     document.querySelectorAll('.browse-mode-btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.mode === mode)));
     document.getElementById('browse-listen-bar')?.classList.toggle('hidden', mode !== 'listen');
+    const search = document.getElementById('browse-search');
+    if (search) search.placeholder = BROWSE_NOUNS[mode].search;
     document.querySelectorAll('a[data-view="browse"]').forEach(a => {
       a.setAttribute('href', mode === 'all' ? '#browse' : `#browse/${mode}`);
     });
@@ -2451,6 +2518,11 @@ class App {
     return v.split(',').filter(k => MEDIA_KINDS[k]);
   }
 
+  _videoFilter() {
+    const v = document.getElementById('filter-video')?.value || '';
+    return VIDEO_SOURCES[v] ? v : '';
+  }
+
   _toggleMediaFilter(kind) {
     const el = document.getElementById('filter-media');
     if (!el) return;
@@ -2465,6 +2537,7 @@ class App {
     const el = document.getElementById('browse-listen-chips');
     if (!el) return;
     const counts = Object.fromEntries(AUDIO_KINDS.map(k => [k, results.filter(b => this._hasMedia(b, k)).length]));
+    this._listenCounts = counts;
     el.innerHTML = AUDIO_KINDS.filter(k => counts[k] || media.includes(k)).map(k => `
       <button type="button" class="listen-chip${k === 'golden' ? ' listen-chip-golden' : ''}" data-kind="${k}"
               aria-pressed="${media.includes(k)}">${escHtml(MEDIA_KINDS[k].label)}<span class="listen-chip-count">${counts[k]}</span></button>`).join('');
