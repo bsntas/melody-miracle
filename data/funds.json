@@ -653,6 +653,24 @@
       "recordedBy": "anishalingsey1994@gmail.com",
       "approvedAt": "2026-11-29T15:13:06.420Z",
       "approvedBy": "anishalingsey1994@gmail.com"
+    },
+    {
+      "id": "id_mx6b4e7cd2za",
+      "household": "hh_anisha-basanta",
+      "member": "Basanta",
+      "memberEmail": "basantanickal13@gmail.com",
+      "amount": 200,
+      "date": "2026-12-02",
+      "transactionId": "670215848360",
+      "note": null,
+      "weeks": [
+        "2026-11-28",
+        "2026-12-05"
+      ],
+      "recordedAt": "2026-12-02T15:54:27.561Z",
+      "recordedBy": "basantanickal13@gmail.com",
+      "approvedAt": "2026-12-02T15:55:05.064Z",
+      "approvedBy": "anishalingsey1994@gmail.com"
     }
   ]
 }
