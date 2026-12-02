@@ -671,6 +671,23 @@
       "recordedBy": "basantanickal13@gmail.com",
       "approvedAt": "2026-12-02T15:55:05.064Z",
       "approvedBy": "anishalingsey1994@gmail.com"
+    },
+    {
+      "id": "id_mx6b7t62jelk",
+      "household": "hh_gigme-ashik-isha",
+      "member": "Isha",
+      "memberEmail": null,
+      "amount": 100,
+      "date": "2026-11-28",
+      "transactionId": "633388113642",
+      "note": null,
+      "weeks": [
+        "2026-11-28"
+      ],
+      "recordedAt": "2026-12-02T15:57:44.426Z",
+      "recordedBy": "anishalingsey1994@gmail.com",
+      "approvedAt": "2026-12-02T15:57:44.426Z",
+      "approvedBy": "anishalingsey1994@gmail.com"
     }
   ]
 }
