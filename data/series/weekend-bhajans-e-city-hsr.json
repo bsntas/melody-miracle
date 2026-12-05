@@ -12167,5 +12167,154 @@
     "createdAt": "2026-06-28T06:39:50.116Z",
     "startTime": null,
     "duration": null
+  },
+  {
+    "bhajans": [
+      {
+        "addedAt": 1796477537925,
+        "bhajan_deity": "Ganesha",
+        "bhajan_id": "vighneshwara-maha-devadi-deva",
+        "bhajan_title": "Vighneshwara Maha Devadi Deva",
+        "id": "e_mxagcbr9ux0u",
+        "pitch": "3 Pancham / E",
+        "pitch_indian": "3 Pancham",
+        "pitch_western": "E",
+        "singers": [
+          "Sayujya"
+        ]
+      },
+      {
+        "addedAt": 1796475812826,
+        "bhajan_deity": "Devi",
+        "bhajan_id": "jaya-ma-jaya-ma-daya",
+        "bhajan_title": "Jaya Ma Jaya Ma Daya",
+        "id": "e_mxafbcnu0zmj",
+        "pitch": "6 Pancham / A",
+        "pitch_indian": "6 Pancham",
+        "pitch_western": "A",
+        "singers": [
+          "Isha"
+        ]
+      },
+      {
+        "addedAt": 1796455933400,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "antar-jyothi-jalao-sai",
+        "bhajan_title": "Antar Jyothi Jalao Sai",
+        "id": "e_mxa3h9lkjzqb",
+        "pitch": "2.5 Pancham / D#",
+        "pitch_indian": "2.5 Pancham",
+        "pitch_western": "D#",
+        "singers": [
+          "Basanta"
+        ]
+      },
+      {
+        "addedAt": 1796477588418,
+        "bhajan_deity": "Krishna",
+        "bhajan_id": "aao-aao-nandalala",
+        "bhajan_title": "Aao Aao Nandalala",
+        "id": "e_mxagdepteclj",
+        "pitch": "4 Pancham / F",
+        "pitch_indian": "4 Pancham",
+        "pitch_western": "F",
+        "singers": [
+          "Gigme",
+          "Ashik"
+        ]
+      },
+      {
+        "addedAt": 1796477411100,
+        "bhajan_deity": "Sai",
+        "bhajan_id": "aye-prabhu-sai-natha",
+        "bhajan_title": "Aye Prabhu Sai Natha",
+        "id": "e_mxag9lwbeyix",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Bhawana"
+        ]
+      },
+      {
+        "addedAt": 1796476543757,
+        "bhajan_deity": "Shiva",
+        "bhajan_id": "shiva-shambho-hara-hara-shambho",
+        "bhajan_title": "Shiva Shambho Hara Hara Shambho",
+        "id": "e_mxafr0nhbq4m",
+        "pitch": "3 Pancham / E",
+        "pitch_indian": "3 Pancham",
+        "pitch_western": "E",
+        "singers": [
+          "Aaryana"
+        ]
+      },
+      {
+        "addedAt": 1796476724743,
+        "bhajan_deity": "Rama, Krishna",
+        "bhajan_id": "bhajorey-sada-bhajo-rama-krishna",
+        "bhajan_title": "Bhajorey Sada Bhajo Rama Krishna",
+        "id": "e_mxafuwav7u4y",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Bishal"
+        ]
+      },
+      {
+        "addedAt": 1796474560872,
+        "bhajan_deity": "Rama",
+        "bhajan_id": "rama-naama-tarakam-sada-bhajorey-0",
+        "bhajan_title": "Rama Naama Tarakam Sada Bhajorey",
+        "id": "e_mxaekincd2yb",
+        "pitch": "4.5 Pancham / F#",
+        "pitch_indian": "4.5 Pancham",
+        "pitch_western": "F#",
+        "singers": [
+          "Ashik",
+          "Gigme",
+          "Gyalchen"
+        ]
+      },
+      {
+        "addedAt": 1796475401137,
+        "bhajan_deity": "Anjaneya",
+        "bhajan_id": "pavana-sutha-hanuman-ki-jai",
+        "bhajan_title": "Pavana Sutha Hanuman Ki Jai",
+        "id": "e_mxaf2j01se63",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Gigme",
+          "Ashik"
+        ]
+      }
+    ],
+    "createdAt": "2026-11-29T15:28:16.424Z",
+    "currentBhajan": "e_mxagvjs1pzf8",
+    "date": "2026-12-05",
+    "id": "weekendbhajansecityhsr-2026-12-05",
+    "isBackdated": false,
+    "label": "Weekend Bhajans E-City HSR",
+    "phase": "playing",
+    "roomCode": "weekendbhajansecityhsr-2026-12-05",
+    "series": "Weekend Bhajans E-City HSR",
+    "startedAt": "2026-12-05T13:47:14.785Z",
+    "status": "completed",
+    "singers": [
+      "Sayujya",
+      "Isha",
+      "Basanta",
+      "Gigme",
+      "Ashik",
+      "Bhawana",
+      "Aaryana",
+      "Bishal",
+      "Gyalchen"
+    ],
+    "endedAt": "2026-12-05T14:28:25.611Z",
+    "duration": 2471
   }
 ]
