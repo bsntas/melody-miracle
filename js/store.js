@@ -130,7 +130,11 @@ export class BhajanStore {
       deityWords: [...new Set(words(b.deity))],
       langWords:  [...new Set(words(b.language))],
       otherWords: [...new Set([b.raga, b.beat, b.scale].flatMap(f => words(f)))],
+      // The bhajan's own YouTube videos often spell its title differently
+      // ("Allah Eshwar Tum Ho" for "Allah Eshwar Tu"); search finds it by those too
+      aliases:    (b.videos || []).filter(v => v.start == null).map(v => _videoTitleName(v.title)).filter(Boolean),
     }));
+    for (const e of this._index) e.aliasWords = [...new Set(e.aliases.flatMap(words))];
   }
 
   // Score a single query token against one bhajan index entry across all fields.
@@ -153,6 +157,7 @@ export class BhajanStore {
       }
     };
     check(entry.titleWords, 20);
+    check(entry.aliasWords, 16);
     check(entry.deityWords,  8);
     check(entry.langWords,   6);
     check(entry.otherWords,  3);
@@ -186,6 +191,7 @@ export class BhajanStore {
       // Boost when the full query phrase appears verbatim in the title
       if (idx.titleLower.includes(q)) score += 60;
       if (idx.titleLower.startsWith(q)) score += 30;
+      else if (idx.aliases.some(a => a.startsWith(q))) score += 75;
 
       out.push({ b, score });
     });
@@ -628,6 +634,11 @@ function _localDate(d) {
 }
 
 // Levenshtein distance with early exit when cost exceeds max.
+// "721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans" → "allah eshwar tum ho"
+function _videoTitleName(title) {
+  return (title || '').toLowerCase().replace(/^\s*\d+\s*-\s*/, '').split(/\s*[|｜]\s*/)[0].trim();
+}
+
 function _lev(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
   const row = Array.from({ length: b.length + 1 }, (_, j) => j);

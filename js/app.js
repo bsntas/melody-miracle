@@ -3117,7 +3117,7 @@ class App {
       this.bhajans.uniqueValues('language').map(l => `<option value="${escHtml(l)}">`).join('');
   }
 
-  _submitNewBhajanForm() {
+  async _submitNewBhajanForm() {
     const title = document.getElementById('mnb-title').value.trim();
     if (!title) { this._toast('Title is required', 'error'); return; }
 
@@ -3130,6 +3130,20 @@ class App {
       id = title.toLowerCase().replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-');
       if (this.bhajans.getById(id)) {
         this._toast('A bhajan with a similar title already exists', 'warn');
+        return;
+      }
+      // A YouTube source that's already one bhajan's own video means the
+      // bhajan is in the catalog, often under another spelling of its title
+      const ytId = this._youtubeId(document.getElementById('mnb-source-url').value);
+      const dup  = ytId && this.bhajans.bhajans.find(b => b.videos?.some(v => v.id === ytId && v.start == null));
+      if (dup) {
+        const open = await this._confirm('Already in the catalog',
+          `This video is already linked to “${dup.title}”. It's most likely the same bhajan — open it instead?`,
+          'Open it');
+        if (open) {
+          this._closeModal('modal-new-bhajan');
+          this._openBhajanModal(dup.id);
+        }
         return;
       }
     }
@@ -3206,6 +3220,12 @@ class App {
     } else {
       this._toast(`"${title}" ${action} (session only — no GitHub sync)`, 'success');
     }
+  }
+
+  // Video id of a YouTube link (watch?v=, youtu.be/, shorts/, embed/), or null
+  _youtubeId(url) {
+    const m = (url || '').match(/(?:youtu\.be\/|[?&]v=|\/(?:shorts|embed|live)\/)([\w-]{11})/);
+    return m ? m[1] : null;
   }
 
   // ─── Sung Bhajans ─────────────────────────────────────────────────────────

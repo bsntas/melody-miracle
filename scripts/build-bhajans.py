@@ -177,6 +177,15 @@ def main():
         except Exception as e:
             errors.append(f'{filename}: {e}')
 
+    # Bhajans added or edited in the app live only in data/bhajans.json (the
+    # app commits that file, not markdown); keep the ones with no markdown file
+    kept = []
+    if os.path.exists('data/bhajans.json'):
+        with open('data/bhajans.json', encoding='utf-8') as f:
+            built = {b['id'] for b in bhajans}
+            kept = [b for b in json.load(f) if b.get('id') and b['id'] not in built]
+        bhajans.extend(kept)
+
     # Sort by title (case-insensitive)
     bhajans.sort(key=lambda b: b['title'].lower())
 
@@ -185,7 +194,8 @@ def main():
         json.dump(bhajans, f, ensure_ascii=False, separators=(',', ':'))
 
     size_kb = os.path.getsize(output_path) / 1024
-    print(f'Generated {len(bhajans)} bhajans → {output_path} ({size_kb:.0f} KB)')
+    print(f'Generated {len(bhajans)} bhajans → {output_path} ({size_kb:.0f} KB)'
+          + (f', incl. {len(kept)} added in the app' if kept else ''))
 
     if errors:
         print(f'\n{len(errors)} errors:')
