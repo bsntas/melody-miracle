@@ -300,6 +300,12 @@ const STORAGE_KEY = 'bm-sessions-v2';
 const DRAFT_KEY   = 'bm-draft-session';
 
 export class SessionStore {
+  // The app points this at the catalog (titleOf = id → current title), so
+  // stats show a retitled bhajan's new title rather than the one saved with the entry
+  _title(e) {
+    return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
+  }
+
   constructor() {
     this._sessions = this._load();
     this._seriesFilter = null;
@@ -431,7 +437,7 @@ export class SessionStore {
     for (const s of this._activeSessions) {
       for (const e of (s.bhajans || [])) {
         counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-        titles[e.bhajan_id] = e.bhajan_title;
+        titles[e.bhajan_id] = this._title(e);
       }
     }
     return Object.entries(counts)
@@ -580,7 +586,7 @@ export class SessionStore {
     const bhajansById = {};
     for (const e of bhajans) {
       if (!bhajansById[e.bhajan_id]) {
-        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: e.bhajan_title, count: 0, lastPitch: e.pitch };
+        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0, lastPitch: e.pitch };
       }
       bhajansById[e.bhajan_id].count++;
     }
@@ -670,7 +676,7 @@ export class SessionStore {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
         if (!e.bhajan_id) continue;
-        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: e.bhajan_title, count: 0 };
+        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0 };
         counts[e.bhajan_id].count++;
       }
     }

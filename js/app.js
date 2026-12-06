@@ -1,5 +1,5 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261206.4';
-import { GitHubStore } from './github-store.js?v=20260922.1';
+import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261206.5';
+import { GitHubStore } from './github-store.js?v=20261206.3';
 import { LiveSession, listOpenSessions } from './live.js?v=20260811.3';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
@@ -163,6 +163,13 @@ const ICONS = {
 // ─── App ──────────────────────────────────────────────────────────────────────
 
 class App {
+  // Whichever session store is in use reads bhajan titles from the catalog
+  get sessions() { return this._sessionStore; }
+  set sessions(store) {
+    this._sessionStore = store;
+    if (store) store.titleOf = id => this.bhajans?.getById(id)?.title;
+  }
+
   constructor() {
     this.bhajans   = new BhajanStore();
     this.sessions  = new SessionStore();  // replaced by GitHubStore if PAT set
@@ -375,7 +382,7 @@ class App {
     const bhajansById = {};
     for (const e of allBhajans) {
       if (!bhajansById[e.bhajan_id]) {
-        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: e.bhajan_title, count: 0, lastPitch: e.pitch };
+        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: this._entryTitle(e), count: 0, lastPitch: e.pitch };
       }
       bhajansById[e.bhajan_id].count++;
     }
@@ -3255,6 +3262,12 @@ class App {
 
   // ─── Bhajan Modal ─────────────────────────────────────────────────────────
 
+  // A session entry's bhajan title as the catalog has it now: entries keep a
+  // copy of the title from when they were added, which goes stale on a retitle
+  _entryTitle(e) {
+    return this.bhajans.getById(e.bhajan_id)?.title || e.bhajan_title;
+  }
+
   _openBhajanModal(id, context = null, { playVideo = false } = {}) {
     const b = this.bhajans.getById(id);
     if (!b) return;
@@ -4414,7 +4427,7 @@ class App {
       : '';
 
     return `<div class="now-singing-info">
-      <div class="now-singing-bhajan-title">${escHtml(entry.bhajan_title)}</div>
+      <div class="now-singing-bhajan-title">${escHtml(this._entryTitle(entry))}</div>
       <div class="now-singing-bhajan-meta">
         ${(entry.singers?.join(' · ') || entry.singer) ? `${ICONS.person} ${escHtml(entry.singers?.join(' · ') || entry.singer)}` : ''}
         ${(entry.singers?.length || entry.singer) && pitchDisplay ? ' · ' : ''}
@@ -4471,7 +4484,7 @@ class App {
             <span class="entry-num entry-num-playing">▶</span>
             <div class="entry-main">
               <div class="entry-title-row">
-                <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(e.bhajan_title)}</span>
+                <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                 ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
               </div>
               ${e.notes ? `<div class="entry-meta"><em>${escHtml(e.notes)}</em></div>` : ''}
@@ -4499,7 +4512,7 @@ class App {
           <div class="entry-num">${displayNum}</div>
           <div class="entry-main">
             <div class="entry-title-row">
-              <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(e.bhajan_title)}</span>
+              <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
               ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
             </div>
             ${(e.singers?.length || e.singer) ? `<div class="entry-singer-row">
@@ -5820,7 +5833,7 @@ class App {
                   <div class="entry-num">${i + 1}</div>
                   <div class="entry-main">
                     <div class="entry-title-row">
-                      <span class="entry-title tl-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(e.bhajan_title)}</span>
+                      <span class="entry-title tl-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                       ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
                     </div>
                     ${hasSinger ? `
@@ -5844,7 +5857,7 @@ class App {
                   </div>
                   <div class="entry-actions">
                     <span class="tl-time">${formatTime(e.addedAt)}</span>
-                    ${isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${e.id}" aria-label="Remove ${escHtml(e.bhajan_title)}">${ICONS.xSm}</button>` : ''}
+                    ${isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${e.id}" aria-label="Remove ${escHtml(this._entryTitle(e))}">${ICONS.xSm}</button>` : ''}
                   </div>
                 </div>
               </div>`;
