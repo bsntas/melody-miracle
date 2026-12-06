@@ -41,6 +41,11 @@ const MEDIA_KINDS = {
   instrumental: { label: 'Instrumental',  types: ['instrumental'] },
   video:        { label: 'Video' },
 };
+// audio_tracks types and what the detail view's sources list calls them
+const TRACK_KINDS = {
+  main: 'Recording', golden: "Swami's Voice", mandir: 'Prasanthi Mandir', album: 'Album',
+  instrumental: 'Instrumental', tutorial: 'Bhajan Tutor', karaoke: 'Karaoke',
+};
 const AUDIO_KINDS = Object.keys(MEDIA_KINDS).filter(k => MEDIA_KINDS[k].types);
 const BROWSE_MODES = ['all', 'listen', 'watch'];
 // Watch mode's Video filter: a video of the bhajan alone, or its chapter in a compilation
@@ -3079,8 +3084,7 @@ class App {
     document.getElementById('btn-mnb-submit').textContent = 'Add Bhajan';
     document.getElementById('mnb-hint').textContent =
       'If GitHub sync is enabled, this entry will be saved permanently. Otherwise it is session-only.';
-    document.getElementById('new-bhajan-form').reset();
-    this._mnbPopulateLists();
+    this._mnbFill({});
     this._modalCleanup = this._modalCleanup || {};
     this._modalCleanup['modal-new-bhajan'] = () => { this._editBhajanId = null; };
     this._openModal('modal-new-bhajan');
@@ -3096,37 +3100,157 @@ class App {
     document.getElementById('btn-mnb-submit').textContent = 'Save Changes';
     document.getElementById('mnb-hint').textContent =
       'Changes are applied immediately. With GitHub sync enabled they are committed to the catalog.';
-    this._mnbPopulateLists();
-    document.getElementById('mnb-title').value       = b.title || '';
-    document.getElementById('mnb-deity').value       = b.deity || '';
-    document.getElementById('mnb-language').value    = b.language || '';
-    document.getElementById('mnb-raga').value        = b.raga || '';
-    document.getElementById('mnb-tempo').value       = b.tempo || '';
-    document.getElementById('mnb-level').value       = b.level || '';
-    document.getElementById('mnb-gents-pitch').value = b.gents_pitch_indian || b.gents_pitch || '';
-    document.getElementById('mnb-ladies-pitch').value = b.ladies_pitch_indian || b.ladies_pitch || '';
-    document.getElementById('mnb-scale').value       = b.scale || '';
-    document.getElementById('mnb-source-url').value  = b.source_url || '';
-    document.getElementById('mnb-audio-url').value   = b.audio_url || '';
-    document.getElementById('mnb-beat').value        = b.beat || '';
-    document.getElementById('mnb-lyrics').value      = b.lyrics || '';
-    document.getElementById('mnb-meaning').value     = b.meaning || '';
+    this._mnbFill(b);
     this._modalCleanup = this._modalCleanup || {};
     this._modalCleanup['modal-new-bhajan'] = () => { this._editBhajanId = null; };
     this._openModal('modal-new-bhajan');
     setTimeout(() => document.getElementById('mnb-title').focus(), 100);
   }
 
-  _mnbPopulateLists() {
-    document.getElementById('mnb-deity-list').innerHTML =
-      this.bhajans.uniqueValues('deity').map(d => `<option value="${escHtml(d)}">`).join('');
-    document.getElementById('mnb-lang-list').innerHTML =
-      this.bhajans.uniqueValues('language').map(l => `<option value="${escHtml(l)}">`).join('');
+  // Fixed option lists and the row buttons; built once
+  _mnbInit() {
+    if (this._mnbReady) return;
+    this._mnbReady = true;
+    document.getElementById('mnb-type').innerHTML = Object.entries(SONG_TYPES)
+      .map(([v, label]) => `<option value="${v}">${escHtml(label.replace(/s$/, '').replace(/s &/, ' &'))}</option>`).join('');
+    document.getElementById('mnb-lyrics-script').innerHTML = '<option value="">Script…</option>' +
+      Object.entries(LYRICS_SCRIPTS).map(([k, { label }]) => `<option value="${k}">${k} — ${label}</option>`).join('');
+    document.getElementById('mnb-add-track').addEventListener('click', () => {
+      const row = this._mnbTrackRow({ type: 'main', label: '', url: '' });
+      document.getElementById('mnb-tracks').append(row);
+      row.querySelector('.mnb-url').focus();
+    });
+    document.getElementById('mnb-add-video').addEventListener('click', () => {
+      const row = this._mnbVideoRow({ id: '', title: '' });
+      document.getElementById('mnb-videos').append(row);
+      row.querySelector('.mnb-url').focus();
+    });
+    ['mnb-tracks', 'mnb-videos'].forEach(id => document.getElementById(id).addEventListener('click', e => {
+      e.target.closest('.mnb-remove')?.closest('.mnb-row').remove();
+    }));
+  }
+
+  _mnbFill(b) {
+    this._mnbInit();
+    const uniq = (field, split) => [...new Set(this.bhajans.bhajans.flatMap(x =>
+      (x[field] ? (split ? x[field].split(',') : [x[field]]) : []).map(v => v.trim()).filter(Boolean)))].sort();
+    const list = (id, vals) => document.getElementById(id).innerHTML =
+      vals.map(v => `<option value="${escHtml(v)}">`).join('');
+    list('mnb-deity-list', uniq('deity', true));
+    // "Sanskrit / Hindi" is one language — split on commas only
+    list('mnb-lang-list', uniq('language', true));
+    list('mnb-raga-list', uniq('raga', false).map(r => r.replace(/^~\s*/, '')).filter((r, i, a) => a.indexOf(r) === i));
+    list('mnb-beat-list', uniq('beat', false));
+
+    const set = (id, v) => { document.getElementById(id).value = v || ''; };
+    set('mnb-title', b.title);
+    set('mnb-type', b.type || 'bhajan');
+    set('mnb-deity', b.deity);
+    set('mnb-language', b.language);
+    set('mnb-raga', b.raga);
+    set('mnb-beat', b.beat);
+    this._mnbSelect('mnb-tempo', b.tempo);
+    this._mnbSelect('mnb-level', b.level);
+    this._mnbSelect('mnb-scale', b.scale);
+    this._mnbPitchSelect('mnb-gents-pitch', b.gents_pitch_indian || b.gents_pitch);
+    this._mnbPitchSelect('mnb-ladies-pitch', b.ladies_pitch_indian || b.ladies_pitch);
+    set('mnb-tags', (b.tags || []).join(', '));
+    set('mnb-lyrics', b.lyrics);
+    this._mnbSelect('mnb-lyrics-script', b.lyrics_script);
+    set('mnb-lyrics-native', b.lyrics_native);
+    document.getElementById('mnb-native-section').open = !!b.lyrics_native;
+    set('mnb-meaning', b.meaning);
+    set('mnb-source-url', b.source_url);
+    document.getElementById('mnb-tracks').replaceChildren(...this._bhajanTracks(b).map(t => this._mnbTrackRow(t)));
+    document.getElementById('mnb-videos').replaceChildren(...(b.videos || []).map(v => this._mnbVideoRow(v)));
+  }
+
+  // Set a <select>, adding the value as an option first if the list lacks it
+  // (older entries carry values like "Medium, Slow"), so saving doesn't drop it
+  _mnbSelect(id, value) {
+    const sel = document.getElementById(id);
+    sel.querySelectorAll('option[data-extra]').forEach(o => o.remove());
+    if (value && ![...sel.options].some(o => o.value === value)) {
+      const o = new Option(value, value);
+      o.dataset.extra = '1';
+      sel.add(o);
+    }
+    sel.value = value || '';
+  }
+
+  _mnbPitchSelect(id, value) {
+    const sel = document.getElementById(id);
+    sel.innerHTML = '<option value="">—</option>' + ['Pancham', 'Madhyam'].map(series => `
+      <optgroup label="${series}">${PITCH_OPTIONS.filter(p => p.series === series)
+        .map(p => `<option value="${escHtml(p.indian)}">${escHtml(p.combined)}</option>`).join('')}</optgroup>`).join('');
+    const p = pitchByIndian(value) || pitchByCombined(value);
+    this._mnbSelect(id, p ? p.indian : value);
+  }
+
+  _mnbTrackRow(t) {
+    const row = document.createElement('div');
+    row.className = 'mnb-row mnb-track';
+    if (t.source) { row.dataset.source = t.source; row.dataset.url = t.url; }
+    row.innerHTML = `
+      <select class="form-input mnb-kind" aria-label="Kind">${Object.entries(TRACK_KINDS)
+        .map(([k, label]) => `<option value="${k}">${escHtml(label)}</option>`).join('')}</select>
+      <input type="url" class="form-input mnb-url" placeholder="https://…/bhajan.mp3" aria-label="Audio URL" autocomplete="off">
+      <input type="text" class="form-input mnb-label" placeholder="Label (optional), e.g. 19 Oct 2025 · Students" aria-label="Label" autocomplete="off">
+      <button type="button" class="btn btn-ghost btn-sm mnb-remove" aria-label="Remove recording">✕</button>`;
+    const kind = row.querySelector('.mnb-kind');
+    if (!TRACK_KINDS[t.type]) kind.add(new Option(t.type, t.type));
+    kind.value = t.type;
+    row.querySelector('.mnb-url').value = t.url || '';
+    row.querySelector('.mnb-label').value = t.label || '';
+    return row;
+  }
+
+  _mnbVideoRow(v) {
+    const row = document.createElement('div');
+    row.className = 'mnb-row mnb-video';
+    // Keep what the link doesn't say (title, chapter times) for videos left as they were
+    if (v.id) row.dataset.video = JSON.stringify(v);
+    row.innerHTML = `
+      <input type="url" class="form-input mnb-url" placeholder="https://youtu.be/…" aria-label="YouTube link" autocomplete="off">
+      <button type="button" class="btn btn-ghost btn-sm mnb-remove" aria-label="Remove video">✕</button>
+      ${v.id ? `<p class="form-hint mnb-video-title">${escHtml(this._videoLabel(v))}${v.end != null ? `–${this._clock(v.end)}` : ''}</p>` : ''}`;
+    row.querySelector('.mnb-url').value = v.id ? `https://youtu.be/${v.id}` : '';
+    return row;
+  }
+
+  _mnbTracks() {
+    return [...document.querySelectorAll('#mnb-tracks .mnb-track')].map(row => {
+      const url = row.querySelector('.mnb-url').value.trim();
+      const t = { type: row.querySelector('.mnb-kind').value, label: row.querySelector('.mnb-label').value.trim(), url };
+      // The post link describes the recording it came with, not a URL typed over it
+      if (row.dataset.source && row.dataset.url === url) t.source = row.dataset.source;
+      return t;
+    }).filter(t => t.url);
+  }
+
+  // Videos from the rows; null (with a toast) if a link isn't a YouTube video
+  _mnbVideos() {
+    const out = [];
+    for (const row of document.querySelectorAll('#mnb-videos .mnb-video')) {
+      const raw = row.querySelector('.mnb-url').value.trim();
+      if (!raw) continue;
+      const id = /^[\w-]{11}$/.test(raw) ? raw : this._youtubeId(raw);
+      if (!id) { this._toast(`Not a YouTube video link: ${raw}`, 'error'); return null; }
+      const old = row.dataset.video ? JSON.parse(row.dataset.video) : null;
+      const v = old?.id === id ? old : { id, title: '' };
+      if (!out.some(o => o.id === v.id && o.start === v.start)) out.push(v);
+    }
+    return out;
   }
 
   async _submitNewBhajanForm() {
     const title = document.getElementById('mnb-title').value.trim();
     if (!title) { this._toast('Title is required', 'error'); return; }
+    const videos = this._mnbVideos();
+    if (!videos) return;
+    const tracks = this._mnbTracks();
+    const bad = tracks.find(t => !/^https?:\/\//.test(t.url));
+    if (bad) { this._toast(`Recording links must start with https://: ${bad.url}`, 'error'); return; }
 
     const isEdit = !!this._editBhajanId;
     let id;
@@ -3139,10 +3263,11 @@ class App {
         this._toast('A bhajan with a similar title already exists', 'warn');
         return;
       }
-      // A YouTube source that's already one bhajan's own video means the
+      // A YouTube video that's already one bhajan's own video means the
       // bhajan is in the catalog, often under another spelling of its title
-      const ytId = this._youtubeId(document.getElementById('mnb-source-url').value);
-      const dup  = ytId && this.bhajans.bhajans.find(b => b.videos?.some(v => v.id === ytId && v.start == null));
+      const ytIds = new Set([this._youtubeId(document.getElementById('mnb-source-url').value),
+        ...videos.map(v => v.id)].filter(Boolean));
+      const dup = this.bhajans.bhajans.find(b => b.videos?.some(v => ytIds.has(v.id) && v.start == null));
       if (dup) {
         const open = await this._confirm('Already in the catalog',
           `This video is already linked to “${dup.title}”. It's most likely the same bhajan — open it instead?`,
@@ -3156,44 +3281,47 @@ class App {
     }
 
     const existing = isEdit ? (this.bhajans.getById(id) || {}) : {};
+    const val = id => document.getElementById(id).value.trim();
 
-    const gentsRaw  = document.getElementById('mnb-gents-pitch').value.trim();
-    const ladiesRaw = document.getElementById('mnb-ladies-pitch').value.trim();
+    const gentsRaw  = val('mnb-gents-pitch');
+    const ladiesRaw = val('mnb-ladies-pitch');
     const gp = pitchByIndian(gentsRaw);
     const lp = pitchByIndian(ladiesRaw);
+    const native = val('mnb-lyrics-native');
+    const script = val('mnb-lyrics-script');
+    if (native && !script) { this._toast('Pick the script of the native lyrics', 'error'); return; }
 
     const bhajan = {
       ...existing,
       id,
       title,
-      deity:               document.getElementById('mnb-deity').value.trim(),
-      language:            document.getElementById('mnb-language').value.trim(),
-      raga:                document.getElementById('mnb-raga').value.trim(),
-      tempo:               document.getElementById('mnb-tempo').value,
-      level:               document.getElementById('mnb-level').value,
+      type:                val('mnb-type') || 'bhajan',
+      deity:               val('mnb-deity'),
+      language:            val('mnb-language'),
+      raga:                val('mnb-raga'),
+      tempo:               val('mnb-tempo'),
+      level:               val('mnb-level'),
       gents_pitch:         gp ? gp.combined : gentsRaw,
       gents_pitch_indian:  gp ? gp.indian   : null,
       gents_pitch_western: gp ? gp.western  : null,
       ladies_pitch:         lp ? lp.combined : ladiesRaw,
       ladies_pitch_indian:  lp ? lp.indian   : null,
       ladies_pitch_western: lp ? lp.western  : null,
-      scale:        document.getElementById('mnb-scale').value.trim(),
-      beat:         document.getElementById('mnb-beat').value.trim(),
-      source_url:   document.getElementById('mnb-source-url').value.trim(),
-      audio_url:    document.getElementById('mnb-audio-url').value.trim(),
-      lyrics:       document.getElementById('mnb-lyrics').value.trim(),
-      meaning:      document.getElementById('mnb-meaning').value.trim(),
+      scale:        val('mnb-scale'),
+      beat:         val('mnb-beat'),
+      tags:         [...new Set(val('mnb-tags').split(',').map(t => t.trim()).filter(Boolean))],
+      source_url:   val('mnb-source-url'),
+      lyrics:       val('mnb-lyrics'),
+      meaning:      val('mnb-meaning'),
+      // audio_url is the main (Sai Rhythms) recording, as build-bhajans.py sets it
+      audio_tracks: tracks,
+      audio_url:    tracks.find(t => t.type === 'main')?.url || null,
     };
-
-    // The Audio URL field edits the main recording; keep the track list in step
-    if (bhajan.audio_tracks?.length && bhajan.audio_url !== (existing?.audio_url || '')) {
-      const others = bhajan.audio_tracks.filter(t => t.type !== 'main');
-      const main = (existing?.audio_tracks || []).filter(t => t.type === 'main' && t.url !== existing?.audio_url);
-      bhajan.audio_tracks = [
-        ...(bhajan.audio_url ? [{ type: 'main', label: '', url: bhajan.audio_url }] : []),
-        ...main, ...others,
-      ];
-    }
+    // A video added here has no title of its own; the Watch picker shows it as the bhajan
+    videos.forEach(v => { v.title ||= title; });
+    if (videos.length) bhajan.videos = videos; else delete bhajan.videos;
+    if (native) Object.assign(bhajan, { lyrics_native: native, lyrics_script: script });
+    else { delete bhajan.lyrics_native; delete bhajan.lyrics_script; }
 
     if (isEdit) {
       const idx = this.bhajans.bhajans.findIndex(b => b.id === id);
@@ -3437,10 +3565,6 @@ class App {
       'www.sssmediacentre.org': 'Sri Sathya Sai Media Centre',
       'youtu.be': 'YouTube', 'www.youtube.com': 'YouTube',
     };
-    const KIND = {
-      main: 'Recording', golden: "Swami's Voice", mandir: 'Prasanthi Mandir', album: 'Album',
-      instrumental: 'Instrumental', tutorial: 'Bhajan Tutor', karaoke: 'Karaoke',
-    };
     const site = url => { try { const h = new URL(url).hostname; return SITES[h] || h; } catch { return ''; } };
     const seen = new Set();
     const out = [];
@@ -3450,7 +3574,7 @@ class App {
       out.push({ site: site(url), name, url });
     };
     add(b.source_url, 'Song page');
-    this._bhajanTracks(b).forEach(t => add(t.source, [KIND[t.type] || 'Recording', t.label].filter(Boolean).join(' · ')));
+    this._bhajanTracks(b).forEach(t => add(t.source, [TRACK_KINDS[t.type] || 'Recording', t.label].filter(Boolean).join(' · ')));
     (b.videos || []).filter(v => /^[\w-]{11}$/.test(v.id)).forEach(v =>
       add(`https://www.youtube.com/watch?v=${v.id}${v.start != null ? `&t=${Math.floor(v.start)}s` : ''}`, this._videoLabel(v)));
     return out;
