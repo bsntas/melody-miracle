@@ -290,7 +290,7 @@ class App {
       last = Date.now();
       const changed = await this.bhajans.refreshFromRepo(GitHubStore.getPat());
       if (!changed) return;
-      const view = (location.hash.slice(1) || 'dashboard').split('/')[0];
+      const view = (this._viewHash().slice(1) || 'dashboard').split('/')[0];
       if (view === 'browse') this._renderBrowse();
     };
     refresh();
@@ -416,7 +416,23 @@ class App {
   // ─── Routing ──────────────────────────────────────────────────────────────
 
   _route() {
-    const hash = location.hash.slice(1) || 'dashboard';
+    // #bhajan/<id> is a bhajan's permalink: the detail modal over the view it
+    // was opened from (Browse when the link was opened directly).
+    let pendingBhajan = null;
+    if (location.hash.startsWith('#bhajan/')) {
+      const id = decodeURIComponent(location.hash.slice('#bhajan/'.length));
+      const modalOpen = !document.getElementById('modal-bhajan').classList.contains('hidden');
+      if (!this.bhajans.getById(id)) {
+        history.replaceState(null, '', this._bhajanHashBase || '#browse');
+        this._bhajanHashBase = null;
+        if (this.bhajans.bhajans.length) this._toast('Bhajan not found', 'warn');
+      } else if (!modalOpen || this._bhajanModalId !== id) {
+        pendingBhajan = id;
+      }
+    } else {
+      this._bhajanHashBase = null;
+    }
+    const hash = this._viewHash().slice(1) || 'dashboard';
     const [view, param] = hash.split('/');
 
     const views = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds'];
@@ -461,6 +477,15 @@ class App {
         else this._renderFunds();
         break;
     }
+
+    if (pendingBhajan) this._openBhajanModal(pendingBhajan);
+  }
+
+  // The hash of the view on screen — behind the bhajan modal when the URL is
+  // a bhajan permalink.
+  _viewHash() {
+    if (!location.hash.startsWith('#bhajan/')) return location.hash;
+    return this._bhajanHashBase || '#browse';
   }
 
   // ─── Toast ────────────────────────────────────────────────────────────────
@@ -852,6 +877,7 @@ class App {
       const bhajan = this.bhajans.getById(id);
       if (bhajan) this._openAddBhajanModal(bhajan);
     });
+    document.getElementById('mbhajan-share')?.addEventListener('click', () => this._shareBhajan());
     document.getElementById('mbhajan-fav')?.addEventListener('click', () => {
       const id = document.getElementById('mbhajan-add-to-session')?.dataset.bhajanId;
       if (id) this._toggleBhajanFavourite(id);
@@ -3209,6 +3235,11 @@ class App {
     if (!b) return;
 
     this._bhajanModalContext = context;
+    this._bhajanModalId = id;
+    // Show the permalink in the address bar. replaceState fires no hashchange,
+    // so the view behind the modal isn't re-rendered; closing puts it back.
+    if (this._bhajanHashBase == null) this._bhajanHashBase = this._viewHash() || '#dashboard';
+    window.history.replaceState(null, '', `#bhajan/${encodeURIComponent(id)}`);
     // A playing <audio> keeps playing after innerHTML replaces it, so stop it
     // before rendering the next bhajan (prev/next) or it plays under the new one.
     this._stopBhajanAudio();
@@ -3338,8 +3369,31 @@ class App {
 
   _closeBhajanModal() {
     this._bhajanModalContext = null;
+    this._bhajanModalId = null;
+    if (this._bhajanHashBase != null) {
+      history.replaceState(null, '', this._bhajanHashBase);
+      this._bhajanHashBase = null;
+    }
     this._closeModal('modal-bhajan');
     this._stopBhajanAudio();
+  }
+
+  // Share the open bhajan's permalink: the share sheet where there is one,
+  // otherwise copy it.
+  async _shareBhajan() {
+    const b = this.bhajans.getById(this._bhajanModalId);
+    if (!b) return;
+    const url = `${location.origin}${location.pathname}#bhajan/${encodeURIComponent(b.id)}`;
+    if (navigator.share) {
+      try { await navigator.share({ title: b.title, url }); } catch {}
+      return;
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      this._toast('Link copied', 'success');
+    } catch {
+      this._toast('Could not copy the link', 'error');
+    }
   }
 
   _stopBhajanAudio() {
