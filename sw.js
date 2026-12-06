@@ -1,11 +1,11 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261206.1'; // Bhajan permalinks (#bhajan/<id>) and a Share button
+const CACHE = 'melody-miracle-20261206.1'; // Bhajan permalinks + Share button; all sources in one Sources sheet
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261206.1'; // app.js (bhajan permalink route, share link)
+const V_APP        = '20261206.1'; // app.js (bhajan permalink route, share link, Sources sheet)
 const V_GH         = '20260922.1'; // github-store.js (merge remote payments on conflict to prevent overwrite)
-const V_CSS        = '20261201.5'; // style.css (playlist button, row +, playlist sheet)
+const V_CSS        = '20261206.1'; // style.css (Sources sheet; player source link removed)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)

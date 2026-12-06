@@ -878,6 +878,11 @@ class App {
       if (bhajan) this._openAddBhajanModal(bhajan);
     });
     document.getElementById('mbhajan-share')?.addEventListener('click', () => this._shareBhajan());
+    document.getElementById('mbhajan-sources')?.addEventListener('click', () => this._openBhajanSources());
+    document.getElementById('sources-close')?.addEventListener('click', () => this._closeModal('modal-sources'));
+    document.getElementById('modal-sources')?.addEventListener('click', e => {
+      if (e.target.id === 'modal-sources') this._closeModal('modal-sources');
+    });
     document.getElementById('mbhajan-fav')?.addEventListener('click', () => {
       const id = document.getElementById('mbhajan-add-to-session')?.dataset.bhajanId;
       if (id) this._toggleBhajanFavourite(id);
@@ -3263,13 +3268,7 @@ class App {
     const canAdd = !!(this.liveState && this.liveState.phase === 'setup') && !alreadyInSession;
     document.getElementById('mbhajan-add-to-session').style.display = canAdd ? '' : 'none';
 
-    const srcEl = document.getElementById('mbhajan-source-link');
-    if (b.source_url) {
-      srcEl.href = b.source_url;
-      srcEl.style.display = '';
-    } else {
-      srcEl.style.display = 'none';
-    }
+    document.getElementById('mbhajan-sources').style.display = this._bhajanSources(b).length ? '' : 'none';
 
     // Pitch is what a singer needs first, so it leads; the rest is supporting detail.
     const pitchTile = (who, indian, western, combined) => {
@@ -3368,6 +3367,7 @@ class App {
   }
 
   _closeBhajanModal() {
+    this._closeModal('modal-sources');
     this._bhajanModalContext = null;
     this._bhajanModalId = null;
     if (this._bhajanHashBase != null) {
@@ -3394,6 +3394,53 @@ class App {
     } catch {
       this._toast('Could not copy the link', 'error');
     }
+  }
+
+  // Every page the bhajan's details, recordings and videos come from, grouped
+  // by site: the catalog page, each Media Centre post, each YouTube video.
+  _bhajanSources(b) {
+    const SITES = {
+      'sairhythms.sathyasai.org': 'Sai Rhythms',
+      'www.sssmediacentre.org': 'Sri Sathya Sai Media Centre',
+      'youtu.be': 'YouTube', 'www.youtube.com': 'YouTube',
+    };
+    const KIND = {
+      main: 'Recording', golden: "Swami's Voice", mandir: 'Prasanthi Mandir', album: 'Album',
+      instrumental: 'Instrumental', tutorial: 'Bhajan Tutor', karaoke: 'Karaoke',
+    };
+    const site = url => { try { const h = new URL(url).hostname; return SITES[h] || h; } catch { return ''; } };
+    const seen = new Set();
+    const out = [];
+    const add = (url, name) => {
+      if (!/^https?:\/\//.test(url || '') || seen.has(url)) return;
+      seen.add(url);
+      out.push({ site: site(url), name, url });
+    };
+    add(b.source_url, 'Song page');
+    this._bhajanTracks(b).forEach(t => add(t.source, [KIND[t.type] || 'Recording', t.label].filter(Boolean).join(' · ')));
+    (b.videos || []).filter(v => /^[\w-]{11}$/.test(v.id)).forEach(v =>
+      add(`https://www.youtube.com/watch?v=${v.id}${v.start != null ? `&t=${Math.floor(v.start)}s` : ''}`, this._videoLabel(v)));
+    return out;
+  }
+
+  _openBhajanSources() {
+    const b = this.bhajans.getById(this._bhajanModalId);
+    const sources = b ? this._bhajanSources(b) : [];
+    if (!sources.length) return;
+    if (sources.length === 1) { window.open(sources[0].url, '_blank', 'noopener'); return; }
+    const groups = {};
+    sources.forEach(s => (groups[s.site] ||= []).push(s));
+    document.getElementById('sources-count').textContent = sources.length;
+    document.getElementById('sources-list').innerHTML = Object.entries(groups).map(([site, list]) => `
+      <section class="sources-group">
+        <h4 class="sources-site">${escHtml(site)}</h4>
+        ${list.map(s => `
+          <a class="sources-link" href="${escHtml(s.url)}" target="_blank" rel="noopener">
+            <span>${escHtml(s.name)}</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>`).join('')}
+      </section>`).join('');
+    this._openModal('modal-sources');
   }
 
   _stopBhajanAudio() {
@@ -3549,7 +3596,7 @@ class App {
       return list.map(t => {
         seen[t.type] = (seen[t.type] || 0) + 1;
         const kind = KIND[t.type] || 'Audio';
-        return { url: t.url, source: t.source || '', kind, label: t.label || '',
+        return { url: t.url, kind, label: t.label || '',
                  name: t.label || (perKind[t.type] > 1 ? `${kind} ${seen[t.type]}` : kind) };
       });
     };
@@ -3606,7 +3653,6 @@ class App {
           </span>
         </div>
         <div class="bd-player-error" hidden>Couldn't load this recording.</div>
-        <a class="bd-track-source" target="_blank" rel="noopener" hidden>Sri Sathya Sai Media Centre ↗</a>
         <audio preload="none" src="${escHtml(sets[start][0].url)}"></audio>
       </section>`;
   }
@@ -3633,13 +3679,6 @@ class App {
       const playBtn = el.querySelector('.bd-play');
       const speedBtn = el.querySelector('.bd-speed');
       const slot = el.querySelector('.bd-track-slot');
-      const sourceLink = el.querySelector('.bd-track-source');
-      // Where the current recording comes from, when that's another site
-      const showSource = () => {
-        const src = current().source;
-        sourceLink.hidden = !src;
-        if (src) sourceLink.href = src;
-      };
       const errEl = el.querySelector('.bd-player-error');
       let dragging = false;
       let pendingFrac = null; // seek requested before the duration was known
@@ -3718,11 +3757,9 @@ class App {
         audio.pause();
         audio.src = current().url;
         reset();
-        showSource();
         if (wasPlaying) play();
       };
       renderPicker();
-      showSource();
 
       el.querySelectorAll('.bd-source-btn').forEach(btn => btn.addEventListener('click', () => {
         if (btn.dataset.set === set) return;
