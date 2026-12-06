@@ -22,7 +22,7 @@ function _sameBhajan(a, b) {
 export class BhajanStore {
   constructor() {
     this.bhajans = [];
-    this._index = null; // fuse-style simple index
+    this._index = null; // search index, built on demand (_buildIndex)
   }
 
   // Load the catalog from the deployed site (GitHub Pages). 'no-cache' forces a
@@ -42,7 +42,11 @@ export class BhajanStore {
     this._sourceTime = sourceTime;
     this._applyOverrides();
     this._originalCount = this.bhajans.length;
-    this._buildIndex();
+    // The search index takes a moment to build — do it when the browser is
+    // idle, or on the first search if that comes sooner
+    this._index = null;
+    const idle = globalThis.requestIdleCallback || (fn => setTimeout(fn, 200));
+    idle(() => { if (!this._index) this._buildIndex(); });
   }
 
   // ── Local edit overlay ──────────────────────────────────────────────────────
@@ -121,52 +125,101 @@ export class BhajanStore {
   }
 
   _buildIndex() {
-    const norm  = s => (s || '').toLowerCase();
-    const words = s => norm(s).split(/[\s,/]+/).filter(w => w.length >= 2);
-    this._index = this.bhajans.map(b => ({
-      id:         b.id,
-      titleLower: norm(b.title),
-      titleWords: [...new Set(words(b.title))],
-      deityWords: [...new Set(words(b.deity))],
-      langWords:  [...new Set(words(b.language))],
-      otherWords: [...new Set([b.raga, b.beat, b.scale].flatMap(f => words(f)))],
+    const lines = s => (s || '').split('\n').map(l => l.trim()).filter(Boolean);
+    this._nameVocab = new Set();   // words of titles and the like, matched loosely
+    this._postings  = new Map();   // word → [bhajan index × _FIELDS.length + field index, …]
+    this._index = this.bhajans.map((b, i) => {
       // The bhajan's own YouTube videos often spell its title differently
       // ("Allah Eshwar Tum Ho" for "Allah Eshwar Tu"); search finds it by those too
-      aliases:    (b.videos || []).filter(v => v.start == null).map(v => _videoTitleName(v.title)).filter(Boolean),
-    }));
-    for (const e of this._index) e.aliasWords = [...new Set(e.aliases.flatMap(words))];
+      const aliases = (b.videos || []).filter(v => v.start == null).map(v => _videoTitleName(v.title)).filter(Boolean);
+      const lyr     = lines(b.lyrics).map(l => _tokens(l));
+      const nat     = lines(b.lyrics_native).map(l => _tokens(l));
+      const title   = _tokens(b.title);
+      const alias   = aliases.map(a => _tokens(a));
+      // The opening line is what people remember a bhajan by, in either script
+      const opening = [lyr[0], nat[0]].filter(Boolean);
+      const entry = {
+        id:           b.id,
+        titleLower:   (b.title || '').toLowerCase(),
+        titleWords:   _uniq(title),
+        aliasWords:   _uniq(alias.flat()),
+        openingWords: _uniq(opening.flat()),
+        deityWords:   _words(b.deity),
+        langWords:    _words(b.language),
+        otherWords:   _words([b.raga, b.beat, b.scale, ...(b.tags || [])].join(' ')),
+        lyricWords:   _uniq([...lyr, ...nat].flat()),
+        meaningWords: _words(b.meaning).filter(w => w.w.length >= 3 && !_STOP.has(w.w)),
+        // Sound-alike keys run together, so "saishwara" finds "Sai Ishwara" and
+        // a phrase finds the line it comes from
+        titleKey:     _joinKeys(title),
+        aliasKeys:    alias.map(_joinKeys),
+        // Lines keep their word breaks, so a phrase must start on a word
+        openingKeys:  opening.map(_lineKey),
+        lyricKeys:    [...lyr, ...nat].map(_lineKey),
+      };
+      _FIELDS.forEach(({ key, loose }, f) => {
+        for (const { w } of entry[key]) {
+          if (loose) this._nameVocab.add(w);
+          let p = this._postings.get(w);
+          if (!p) this._postings.set(w, p = []);
+          p.push(i * _FIELDS.length + f);
+        }
+      });
+      return entry;
+    });
   }
 
-  // Score a single query token against one bhajan index entry across all fields.
-  // Returns 0 if no match; higher = more relevant.
-  _tokenScore(tok, entry) {
-    let best = 0;
-    const check = (words, weight) => {
-      for (const w of words) {
-        let s = 0;
-        if (w === tok)                               s = weight * 4; // exact word
-        else if (w.startsWith(tok))                  s = weight * 3; // word starts with token
-        else if (tok.startsWith(w) && w.length >= 2) s = weight * 2; // token starts with word
-        else if (tok.length >= 3 && w.includes(tok)) s = weight;     // token is substring of word
-        else if (tok.length >= 3) {
-          const d = tok.length <= 5 ? 1 : 2;
-          if (Math.abs(w.length - tok.length) <= d && _lev(tok, w, d) <= d)
-            s = Math.ceil(weight * 0.5);                              // fuzzy (typo-tolerant)
-        }
-        if (s > best) best = s;
+  // How a query token matches each distinct catalog word, compared as typed
+  // and by sound-alike key (_phon), so Ishwar / Eshwar / Eeshwara or
+  // Sayeeshwara / Saishwara count as the same word. Returns word → level:
+  // 4 same word, 3 word starts with token, 2 token starts with word,
+  // 1 token inside a longer word, 0.5 near spelling (typo-tolerant).
+  _tokenLevels(tok, tk) {
+    const levels = new Map();
+    const d = tk.length <= 4 ? 1 : 2;
+    for (const { w, k } of _vocab.values()) {
+      let l = 0;
+      if (w === tok || (k === tk && tk))                                  l = 4;
+      else if (w.startsWith(tok) || (tk.length >= 2 && k.startsWith(tk))) l = 3;
+      else if (!this._nameVocab.has(w))                                   continue; // only names match loosely
+      else if (w.length >= 3 && tok.length - w.length <= 3 && (tok.startsWith(w) || tk.startsWith(k))) l = 2;
+      else if (tk.length >= 4 && k.includes(tk))                          l = 1;
+      else if (tk.length >= 3 && Math.abs(k.length - tk.length) <= d && _lev(tk, k, d) <= d) l = 0.5;
+      if (l) levels.set(w, l);
+    }
+    return levels;
+  }
+
+  // Score one query token (its _tokenLevels) against every bhajan through the
+  // word → bhajan postings. Names and other short fields take any level;
+  // lyrics, meaning and the like only whole words or prefixes, since they hold
+  // so many words. Returns per-bhajan best scores, and whether that best hit
+  // was in the title or an alias.
+  _tokenScores(levels, long) {
+    const n     = this._index.length;
+    const score = new Int32Array(n);
+    const name  = new Uint8Array(n);
+    for (const [w, l] of levels) {
+      for (const at of this._postings.get(w) || []) {
+        const i = Math.floor(at / _FIELDS.length);
+        const { weight, isName, loose, needsLong } = _FIELDS[at % _FIELDS.length];
+        if ((!loose && l < 3) || (needsLong && !long)) continue;
+        const sc = Math.ceil(weight * l);
+        if (sc > score[i]) { score[i] = sc; name[i] = isName ? 1 : 0; }
       }
-    };
-    check(entry.titleWords, 20);
-    check(entry.aliasWords, 16);
-    check(entry.deityWords,  8);
-    check(entry.langWords,   6);
-    check(entry.otherWords,  3);
-    return best;
+    }
+    return { score, name };
   }
 
   search(query, filters = {}) {
     const q      = (query || '').toLowerCase().trim();
-    const tokens = q ? q.split(/\s+/).filter(Boolean) : [];
+    if (q && !this._index) this._buildIndex();
+    const qToks  = _tokens(q, false);
+    const tokens = _uniq(qToks);
+    if (q && !tokens.length) tokens.push({ w: q, k: q });   // a single letter
+    const qKey   = _joinKeys(qToks);
+    const qLine  = _lineKey(qToks);
+    const per    = tokens.map(t => this._tokenScores(this._tokenLevels(t.w, t.k), t.w.length >= 3));
 
     const out = [];
     this.bhajans.forEach((b, i) => {
@@ -178,20 +231,34 @@ export class BhajanStore {
       if (!q) { out.push({ b, score: 0 }); return; }
 
       const idx = this._index[i];
-      let score = 0;
-      let hits  = 0;
-      for (const tok of tokens) {
-        const ts = this._tokenScore(tok, idx);
-        if (ts > 0) { score += ts; hits++; }
+      let score = 0, hits = 0, named = 0;
+      for (const t of per) {
+        if (t.score[i] > 0) { score += t.score[i]; hits++; named += t.name[i]; }
       }
-      if (hits === 0) return;
 
-      // Boost when all tokens matched (AND result wins over partial match)
-      if (hits === tokens.length && tokens.length > 1) score += 40;
-      // Boost when the full query phrase appears verbatim in the title
-      if (idx.titleLower.includes(q)) score += 60;
-      if (idx.titleLower.startsWith(q)) score += 30;
-      else if (idx.aliases.some(a => a.startsWith(q))) score += 75;
+      // The whole query as one sound-alike phrase, spaces ignored
+      let phrase = 0;
+      if (qKey.length >= 3) {
+        if (idx.titleKey === qKey)                           phrase = 150; // the whole title
+        else if (idx.titleKey.startsWith(qKey))              phrase = 130;
+        else if (idx.aliasKeys.some(a => a.startsWith(qKey))) phrase = 105; // the video's name for it
+        else if (idx.titleKey.includes(qKey))                phrase = 60;
+        else if (idx.aliasKeys.some(a => a.includes(qKey)))  phrase = 50;
+        // A run of words from a line says more the longer it is
+        else if (idx.openingKeys.some(a => a.includes(qLine))) phrase = 15 + 30 * tokens.length;
+        else if (qKey.length >= 6 && idx.lyricKeys.some(a => a.includes(qLine))) phrase = 25 * tokens.length;
+      }
+      if (hits === 0 && !phrase) return;
+      score += phrase;
+      if (idx.titleLower === q) score += 30;   // exactly as typed
+
+      // Boost when all tokens matched (AND result wins over partial match),
+      // more so when they all matched the name rather than lyrics or meaning
+      if (tokens.length > 1) {
+        if (hits === tokens.length)  score += 40;
+        if (named === tokens.length) score += 30;
+        score -= (tokens.length - hits) * 10;
+      }
 
       out.push({ b, score });
     });
@@ -639,12 +706,77 @@ function _localDate(d) {
   return `${y}-${m}-${day}`;
 }
 
-// Levenshtein distance with early exit when cost exceeds max.
 // "721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans" → "allah eshwar tum ho"
 function _videoTitleName(title) {
   return (title || '').toLowerCase().replace(/^\s*\d+\s*-\s*/, '').split(/\s*[|｜]\s*/)[0].trim();
 }
 
+// ── Search keys ──────────────────────────────────────────────────────────────
+// Bhajan titles are transliterated many ways: Eshwar / Ishwar / Eeshwara,
+// Sayeeshwara / Saishwara, Vittala / Vitthala, Shree / Sri, Yeshu / Eshu.
+// _phon folds a romanised word to a rough sound-alike key so those compare
+// equal: long vowels and doubled letters collapse, aspirates lose their h,
+// sh → s, w → v, z → j, and a trailing a / h (Rama / Ram, Allaha / Allah) drops.
+// Words in an Indian script are left as they are.
+function _phon(word) {
+  let s = word.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  if (!/^[a-z]+$/.test(s)) return word.normalize('NFC');
+  s = s.replace(/ee/g, 'i').replace(/oo/g, 'u')
+       .replace(/x/g, 'ks').replace(/q/g, 'k').replace(/w/g, 'v').replace(/z/g, 'j')
+       .replace(/([kgcjtdpb])h+/g, '$1').replace(/sh/g, 's')
+       .replace(/(.)\1+/g, '$1')
+       .replace(/ay(?=i)/g, 'a').replace(/ey$/, 'e')
+       .replace(/^y(?=e)/, '').replace(/^e/, 'i');
+  if (s.length > 3) s = s.replace(/a$/, '');
+  if (s.length > 3) s = s.replace(/h$/, '');
+  return s;
+}
+
+// Fields a query word is looked for in, and what a hit there is worth. Names
+// and other short fields match loosely (inside a word, near spelling); the
+// rest only as whole words or prefixes. Meaning only for words of 3+ letters.
+const _FIELDS = [
+  { key: 'titleWords',   weight: 20, isName: true,  loose: true  },
+  { key: 'aliasWords',   weight: 16, isName: true,  loose: true  },
+  { key: 'openingWords', weight: 12, isName: false, loose: true  },
+  { key: 'deityWords',   weight:  8, isName: false, loose: true  },
+  { key: 'langWords',    weight:  6, isName: false, loose: false },
+  { key: 'lyricWords',   weight:  5, isName: false, loose: false },
+  { key: 'otherWords',   weight:  3, isName: false, loose: false },
+  { key: 'meaningWords', weight:  2, isName: false, loose: false, needsLong: true },
+];
+
+// Every word the catalog index has seen, with its sound-alike key
+const _vocab = new Map();
+
+// Words of a string, in order, with their sound-alike keys
+function _tokens(str, keep = true) {
+  const out = [];
+  for (const w of (str || '').toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u)) {
+    if (!w || (w.length < 2 && !(w >= '0' && w <= '9'))) continue;
+    let e = _vocab.get(w);
+    if (!e) { e = { w, k: _phon(w) }; if (keep) _vocab.set(w, e); }
+    out.push(e);
+  }
+  return out;
+}
+
+const _uniq = toks => [...new Map(toks.map(t => [t.w, t])).values()];
+
+// Distinct words of a string with their sound-alike keys
+const _words = (str, keep) => _uniq(_tokens(str, keep));
+
+// Words run together as one sound-alike key ("Sai Ishwara" → "saisvar")
+const _joinKeys = toks => toks.map(x => x.k).join('').replace(/(.)\1+/g, '$1');
+
+// A line's keys with word breaks kept (" yesu buda prabu tum ho")
+const _lineKey = toks => toks.map(x => ' ' + x.k).join('');
+
+// Common English words in meanings that would match almost everything
+const _STOP = new Set(('the and you your our are who for with all his her him she they them this that '
+  + 'from into who whose which what when lord oh thy thou thee art has have was were will one ever').split(' '));
+
+// Levenshtein distance with early exit when cost exceeds max.
 function _lev(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
   const row = Array.from({ length: b.length + 1 }, (_, j) => j);
