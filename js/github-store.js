@@ -28,6 +28,12 @@ const PAT_KEY       = 'bm-github-pat';
 const SYNC_META_KEY = 'bm-sync-meta';
 
 export class GitHubStore {
+  // The app points this at the catalog (titleOf = id → current title), so
+  // stats show a retitled bhajan's new title rather than the one saved with the entry
+  _title(e) {
+    return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
+  }
+
   constructor(pat) {
     this._pat          = pat;
     this._sessions     = this._loadCache();
@@ -165,7 +171,7 @@ export class GitHubStore {
     for (const s of this._activeSessions)
       for (const e of (s.bhajans || [])) {
         counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-        titles[e.bhajan_id] = e.bhajan_title;
+        titles[e.bhajan_id] = this._title(e);
       }
     return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,n)
       .map(([id,count])=>({ id, title: titles[id], count }));
@@ -289,7 +295,7 @@ export class GitHubStore {
     const bhajansById = {};
     for (const e of bhajans) {
       if (!bhajansById[e.bhajan_id])
-        bhajansById[e.bhajan_id]={ id:e.bhajan_id, title:e.bhajan_title, count:0, lastPitch:e.pitch };
+        bhajansById[e.bhajan_id]={ id:e.bhajan_id, title: this._title(e), count:0, lastPitch:e.pitch };
       bhajansById[e.bhajan_id].count++;
     }
     return { sessions, bhajans, usualPitch, uniqueBhajans: Object.values(bhajansById).sort((a,b)=>b.count-a.count) };
@@ -374,7 +380,7 @@ export class GitHubStore {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
         if (!e.bhajan_id) continue;
-        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: e.bhajan_title, count: 0 };
+        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0 };
         counts[e.bhajan_id].count++;
       }
     }
