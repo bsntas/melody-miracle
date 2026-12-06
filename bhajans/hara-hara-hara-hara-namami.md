@@ -1,6 +1,8 @@
-# Hara Hara Hara Hara Namami
+# Hara Hara Hara Hara Namami Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hara-hara-hara-hara-namami)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DuY7OBRIMHs)
 
 ## Details
 
@@ -36,7 +38,7 @@ Shiva Shiva Shiva Shiva Sadashiva Bhaja Mana Sai Ram
 शिव शिव शिव शिव सदाशिव भज मन साई राम
 ## Meaning
 
-Sing (chant) the name of Lord Shiva and the name of Sai Ram.
+Bow down and sing the glory of Lord Sai, who is the remover of miseries. He is eternal and the embodiment of supreme auspiciousness.
 
 ## Audio
 

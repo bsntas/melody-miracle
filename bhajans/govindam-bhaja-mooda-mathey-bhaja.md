@@ -1,6 +1,8 @@
-# Govindam Bhaja Mooda Mathey (Bhaja)
+# Govindam Bhaja Moodhamate
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govindam-bhaja-mooda-mathey-bhaja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n607OgN3YLY)
 
 ## Details
 
@@ -23,22 +25,31 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 
 ## Lyrics
 
-Govindam Bhaja Mooda Mathey (Bhaja)
-Samprapte Sannihite Kaale
-Nahi Nahi Rakshati Dukrin Karane [ Govindam Bhaja ... ]
+Govindam Bhaja Moodhamate
+Samprapte Sannihite Kale
+Nahi Nahi Rakshathi Dukrun Karane
 Punarapi Jananam Punarapi Maranam
-Punarapi Janani Jathare Shayanam
+Punarapi Janani jatareshayanam
+Eha Samsaare Bahudustaare
+Krupaya Pare Pahi Murare
 
 ## Lyrics (Devanagari)
 
-गोविंदम् भज मूढ़ मते (भज)
+गोविंदम् भज मूढ़मते
 सम्प्राप्ते सन्निहिते काले
-नहीं नहीं रक्षति डुकृञ् करने [ गोविंदम् भज ... ]
+नहीं नहीं रक्षति डुकरुन करने
 पुनरपि जननं पुनरपि मरणम्
-पुनरपि जननी जठरे शयनम्
+पुनरपि जननी जाटरेशयनम
+यह संसारे बहुदुस्तारे
+कृपया परे पाहि मुरारे
 ## Meaning
 
-O mind pray to Govinda (Krishna), the protector of cows. O mind, when the time comes, the grammar and recitation of grammar will not help. Again and again we have to take births in the mother's womb, and die, so please remember the name of the Lord Govinda.
+Chant the name of Govinda O ignorant one!
+When the end approaches the intricate rules of grammar will not protect.
+
+The cycle of birth and death repeats and one takes shelter in the womb of mother again and again.
+
+This worldly life is very tricky and difficult and thus seek total refuge and earn the Grace of God (Murari) to come out this.
 
 ## Audio
 

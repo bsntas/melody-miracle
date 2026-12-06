@@ -1,6 +1,8 @@
 # Sundara Shyama Murari Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-shyama-murari-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=beD0wBdWW18)
 
 ## Details
 
@@ -26,17 +28,20 @@ Notes:S R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B 
 Sundara Shyama Murari Sai
 Gopala Sri Hari Sri Hari (2)
 Parama Niranjana Madhava Sai
-Sakala Charachara Vyapaka Sai [ Gopala Sri ... ]
+Sakala Charachara Vyapaka Sai
+Gopala Sri Hari Sri Hari (2)
 
 ## Lyrics (Devanagari)
 
 सुंदर श्याम मुरारी साई
 गोपाल श्री हरि श्री हरि (2)
 परम निरंजन माधव साई
-सकल चराचर व्यापक साई [ गोपाल श्री ... ]
+सकल चराचर व्यापक साई
+गोपाल श्री हरि श्री हरि (2)
 ## Meaning
 
-Sing the praises of beautiful Lord Sai, who is none other than Lord Krishna also known as Shyama Murari, Gopala, Sri Hari and Madhava. Lord Sai is eternally pure and encompasses all the animate and inanimate things.
+The Divine and the dark complexion of the Lord who assumed the form of cowherd is supremely beautiful. He is the destroyer of demon Mura.
+He, the Lord of Goddess Lakshmi (Madhava) devoid of defects, pervades in all movable and immovable beings.
 
 ## Audio
 

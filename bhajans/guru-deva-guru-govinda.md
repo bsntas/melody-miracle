@@ -1,6 +1,8 @@
 # Guru Deva Guru Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-deva-guru-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T2IsBh5N7ko)
 
 ## Details
 
@@ -24,21 +26,27 @@ Notes:S G2 P N2 D2 SS N2 D2 P G2 P G2 R2 G2 SIn the Key of C:C E G B A C C B A G
 ## Lyrics
 
 Guru Deva Guru Govinda
-Mandara Giridhara Shirdi Pureeshwara
-Jaya Partheeshwara Sai Shiva [ Guru Deva ... ]
+Mandara Giridhara Shirdi Purishwara
+Jaya Parthishwara Sai Shiva
+Guru Deva Guru Govinda
 Sundara Roopa Sri Sai Deva
 Vaidehi Mohana Narayana (2)
 
 ## Lyrics (Devanagari)
 
 गुरु देव गुरु गोविंद
-मंदार गिरिधर शिरडी पुरीश्वर
-जय पर्तीश्वर साई शिव [ गुरु देव ... ]
+मंदार गिरिधर शिरडी पूरीश्वर
+जय पर्तीश्वर साई शिव
+गुरु देव गुरु गोविंद
 सुंदर रूप श्री साई देव
 वैदेही मोहन नारायण (2)
 ## Meaning
 
-Glory to the Lord Sai of Shirdi and Parthi. Glory to Lord Vishnu, the benevolent teacher whose beautiful form enchanted Vaidehi (Goddess Lakshmi).
+O Divine Master, thou are the essence of Vedas (Govinda)
+You lifted the mighty Mandara mountain. You are very much the Lord of Shirdi!
+O Sai Shiva! You are the lord of Parthi!
+O Lord Sai, your form is supremely enchanting.
+You are the very Lord Narayana who is the  eternal Divine companion of Goddess Lakshmi (Vaidehi / Sita).
 
 ## Audio
 

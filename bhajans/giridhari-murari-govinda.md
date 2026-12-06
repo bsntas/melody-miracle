@@ -1,6 +1,8 @@
 # Giridhari Murari Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhari-murari-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hfcXkIW6gjw)
 
 ## Details
 
@@ -24,19 +26,19 @@ Notes:* showing details for Shankarabharanam / BilawalS R2 G2 M1 P D2 N2 SS N2 D
 ## Lyrics
 
 Giridhari Murari Govinda
-Ghana Shyama Murari Gopala [ Giridhari ... ]
-Radhey Krishna Murari Govinda
+Ghanashyama Murari Gopala
+Radhe Krishna Murari Govinda
 Sathya Sai Murari Gopala
 
 ## Lyrics (Devanagari)
 
 गिरिधारी मुरारी गोविंद
-घन श्याम मुरारी गोपाल [ गिरिधारी ... ]
+घनश्याम मुरारी गोपाल
 राधे कृष्ण मुरारी गोविंद
 सत्य साई मुरारी गोपाल
 ## Meaning
 
-Chant the name of Giridhari Govinda who is the destroyer of the demon 'Mura' chant the name of Radha Krishna and Sathya Sai Gopala.
+O Lord Govinda, the One who held the mountain on His little finger. Who is as dark as the rain cloud, the One who destroyed demon Mura. O Lord of Radha, You are indeed our Lord Sathya Sai.
 
 ## Audio
 

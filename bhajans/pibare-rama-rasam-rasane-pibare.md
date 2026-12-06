@@ -1,6 +1,8 @@
-# Pibare Rama Rasam Rasane Pibare
+# Pibare Rama Rasam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pibare-rama-rasam-rasane-pibare)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PCBrvUK9zpo)
 
 ## Details
 
@@ -23,20 +25,25 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 ## Lyrics
 
-Pibare Rama Rasam Rasane Pibare Rama Rasam
-Janana Marana Bhaya Shoka Viduram
-Sakala Shastra Nigamagama Saram(2)
-Bhajarey Rama Rasam Rasane Pibare Rama Rasam
+Pibare Rama Rasam Rasane
+Pibare Rama Rasam
+Janana Marana Bhaya Shoka Vidooram
+Sakala Shastra Nigamagama Saaram
+
+Pibare Rama Rasam..
 
 ## Lyrics (Devanagari)
 
-पिबरे राम रसम् रसने पिबरे राम रसम्
-जनन मरण भय शोक विदूरम्
-सकल शास्त्र निगमागम सारम्(2)
-भजरे राम रसम् रसने पिबरे राम रसम्
+पिबरे राम रसम् रसने
+पिबरे राम रसम्
+जनन मरण भय शोक विदूरम
+सकल शास्त्र निगमागम सारम
+
+पिबरे राम रसम्..
 ## Meaning
 
-Drinking in the nectar of Lord Rama's name by chanting His name helps us escape from the sorrowful cycle of birth and death. His name is the essence of all religious texts.
+Drink the essence of the divine name of Lord Rama. It destroys the fear and grief born out of birth and demise
+. It is the quintessence of all the vedic repositories.
 
 ## Audio
 

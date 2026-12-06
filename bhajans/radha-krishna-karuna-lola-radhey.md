@@ -1,6 +1,8 @@
-# Radha Krishna Karuna Lola Radhey
+# Radha Krishna Karuna Lola Radhe Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radha-krishna-karuna-lola-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8eUKnZjgydc)
 
 ## Details
 
@@ -23,9 +25,9 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 
 ## Lyrics
 
-Radha Krishna Karuna Lola Radhey Govinda
-Radhey Govinda Murali Govinda
-Radhey Radhey Govinda Murali Govinda
+Radha Krishna Karuna Lola Radhe Govinda
+Radhe Govinda Murali Govinda
+Radhe Radhe Govinda Murali Govinda
 
 ## Lyrics (Devanagari)
 
@@ -34,7 +36,7 @@ Radhey Radhey Govinda Murali Govinda
 राधे राधे गोविंद मुरली गोविंद
 ## Meaning
 
-Chant the name of the merciful Lord, Radha Krishna. He is Radhey Govinda and Murali Govinda, who plays the enchanting flute.
+Chant the name of Krishna the compassionate Lord of Radha, the cowherd boy, the one who plays the enchanting flute.
 
 ## Audio
 

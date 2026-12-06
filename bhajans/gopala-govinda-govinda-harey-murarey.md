@@ -39,7 +39,7 @@ Krishna Mukunda Murari ( Sai )
 कृष्ण मुकुंद मुरारी ( साई )
 ## Meaning
 
-Oh Lord Gopala, You are extolled by various names such as Govinda, Hari and Murari; You are the one who wears the peacock crown and the yellow cloth; You are the one who wanders in Brindavan; You are the one who bears the Conch, Disc, Mace and Lotus in Your hands. You are verily Sai.
+O Lord who responds to the names of Gopala, Govinda, Hari and Murari, the one who adorns the peacock crown and the yellow cloth. You are the one who wanders in Brindavan, the one who bears the conch, disc, mace and Lotus in His hands. You are Lord Krishna
 
 ## Media Centre
 
@@ -47,7 +47,7 @@ Oh Lord Gopala, You are extolled by various names such as Govinda, Hari and Mur
 - **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696161672613.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-govinda-govinda-hare-murare-maayura-mukuta-pitambara-shawri-sung-by-balaram-khamari)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/67_Gopala%20Govinda.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-govinda-govinda-hare-murare)
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1697081276272.mp3) · [Source](https://www.sssmediacentre.org/listen/gopala-govinda-govinda-hare-murare-maayura-mukuta-pitambara-shawri-sung-by-viswanath-a-s)
-- Filled in from here: Tempo
+- Filled in from here: Tempo, Meaning
 
 ## Video
 

@@ -10,6 +10,7 @@
 | **Language** | Sanskrit / Hindi |
 | **Raga** | Pantuvarali / Puriya Dhanashri |
 | **Beat** | 8 Beat / Keherwa / Adi |
+| **Tempo** | Medium |
 | **Gents Pitch** | 2 Pancham / D |
 | **Ladies Pitch** | 6 Pancham / A |
 
@@ -61,6 +62,13 @@ Glory to Lord Shankara who holds the mighty Ganges in His Matted Locks, who is t
 - [▶ 953 - Divinity Vol - 6  | Sai Bhajans for Inner Peace | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OFwYB0TKA1U&t=247s) · 4:07–7:31
 - [▶ 887 - Shivoham | Shiva Consciousness | Special Video | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8U4-bJRAlfI&t=442s) · 7:22–10:44
 - [▶ 857 - Classic Bhajans Vol - 12 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MjP6Sg8KrHc&t=28s) · 0:28–3:50
+
+## Media Centre
+
+- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467101596.mp3) · [Source](https://www.sssmediacentre.org/listen/40-shankara-shankara-samba-sadashiva-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
+- **Prasanthi Mandir** (3 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_03_09_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva)
+- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_12_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva-5f6d81e29e4c999cabb0989b)
+- Filled in from here: Tempo
 
 ---
 

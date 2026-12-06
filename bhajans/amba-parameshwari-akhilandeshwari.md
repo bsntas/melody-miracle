@@ -1,6 +1,8 @@
 # Amba Parameshwari Akhilandeshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/amba-parameshwari-akhilandeshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IOIQGfVe8yI)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:S R2 M1 P N1 SS N1 P M1 R2 SIn the Key of C:C D F G B♭ C C B♭ G F D C
 ## Lyrics
 
 Amba Parameshwari Akhilandeshwari
-Adi Parashakthi Palaya Maam
+Adi Parashakti Palayamam
 Sri Bhuvaneshwari Raja Rajeshwari
-Ananda Roopini Palaya Maam
+Ananda Roopini Palayamam
+Sadananda Roopini Palayamam
 
 ## Lyrics (Devanagari)
 
 अम्बा परमेश्वरी अखिलाण्डेश्वरी
-आदि पराशक्ति पालय माम्
+आदि पराशक्ति पालयमाम
 श्री भुवनेश्वरी राजा राजेश्वरी
-आनंद रूपिणी पालय माम्
+आनंद रूपिणी पालयमाम
+सदानंद रूपिणी पालयमाम
 ## Meaning
 
-O Divine Mother of the Universe (Bhuvaneshwari, Raja Rajeshwari) and the Consort of Lord Shiva, the all-powerful one, You are bliss personified, we pray to You to protect us.
+O Mother, the consort of Lord Parameshwara, Divine Mother of the entire Universe, the all-pervasive and eternal One, the Supreme Goddess of the world, the bliss-personified, we pray to You to protect us.
 
 ## Audio
 

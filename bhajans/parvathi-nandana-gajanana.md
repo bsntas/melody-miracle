@@ -1,6 +1,8 @@
 # Parvathi Nandana Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/parvathi-nandana-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EmIFdReWh8k)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Parvathi Nandana Gajanana
-Pashupathi Nandana Niranjana [ Parvathi Nandana ... ]
-Paahi Prabho Maam Paahi Prasanna
+Pashupathi Nandana Niranjana
+Pahi Prabho Maam Pahi Prasanna
 Girija Nandana Shubhanana
 
 ## Lyrics (Devanagari)
 
 पार्वती नंदन गजानन
-पशुपति नंदन निरंजन [ पार्वती नंदन ... ]
+पशुपति नंदन निरंजन
 पाहि प्रभो माम् पाहि प्रसन्न
 गिरिजा नंदन शुभानन
 ## Meaning
 
-O the elephenat-faced Lord Ganesha, the beloved son of Mother Parvathi, O the pleasant-faced Lord of all beings, kindly shower Your grace and protect us. You are the beloved son of Mother Girija who confers auspiciousness.
+Oh Beloved Son of Mother Parvathi! Oh Lord Gajanana! Oh Lord of all beings! Kindly shower Your grace and protect us, Oh pleasant-faced Lord! Oh Beloved Son of Mother Girija! You are forever conferring auspiciousness.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Shambho Shiva Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-shiva-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YQcjhpCctJM)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Shambho Shiva Shankara
-Gangadhara Hara Gowri Shiva [ Shambho Shiva ... ]
+Gangadhara Hara Gowri Shiva
 Hara Hara Mahadeva Kailasa Vasa
-Partheesha Paramesha Paahi Prabho
+Partheesha Paramesha Pahi Prabho
 
 ## Lyrics (Devanagari)
 
 शम्भो शिव शंकर
-गंगाधर हर गौरी शिव [ शम्भो शिव ... ]
+गंगाधर हर गौरी शिव
 हर हर महादेव कैलास वास
 पर्तीश परमेश पाहि प्रभो
 ## Meaning
 
-Glory to Thee O Lord Sai of Parthi, You are none other than Lord Shiva. You hold the Holy river Ganga on Your matted locks. You are the greatest of Gods and the consort of Mother Gowri (Parvathi). O Supreme Lord whose Holy abode is Mount Kailasa, please protect us.
+Salutations to Lord Shiva - The source of eternal happiness and auspiciousness, resides in mount Kailash with Mother Gowri as His divine consort and holds Ganga on his head. I seek the grace of this supreme Lord who is also the Lord of Puttaparthi!
 
 ## Audio
 

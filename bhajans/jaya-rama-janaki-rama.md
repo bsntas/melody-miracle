@@ -1,6 +1,8 @@
 # Jaya Rama Janaki Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-rama-janaki-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AbgP2NKshfg)
 
 ## Details
 
@@ -41,7 +43,7 @@ Jaya Rama Sai Rama
 जय राम साई राम
 ## Meaning
 
-Victory to Lord Rama of Raghu clan, whose consort is Janaki, also known as Sita. Lord Rama has incarnated in this age as Sai Rama.
+Victory to Lord Rama of Raghu clan, whose consort is Janaki, also known as Sita. Lord Rama has incarnated in this age as Lord Sai Rama.
 
 ## Audio
 

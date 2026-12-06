@@ -1,6 +1,8 @@
 # Atma Rama Ananda Ramana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/atma-rama-ananda-ramana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s3MrwG3Xb4I)
 
 ## Details
 
@@ -29,7 +31,8 @@ Achyutha Keshava Hari Narayana
 Bhava Bhaya Harana Vanditha Charana
 Raghukula Bhooshana Rajeeva Nayana
 Adi Narayana Anantha Shayana
-Satchidananda Sathya ( Sai ) Narayana
+Satchidananda Sathya  Narayana
+Satchidananda Sai  Narayana
 
 ## Lyrics (Devanagari)
 
@@ -38,7 +41,8 @@ Satchidananda Sathya ( Sai ) Narayana
 भव भय हरण वन्दित चरण
 रघुकुल भूषण राजीव नयन
 आदि नारायण अनंत शयन
-सच्चिदानंद सत्य ( साई ) नारायण
+सच्चिदानंद सत्य  नारायण
+सच्चिदानंद साई  नारायण
 ## Meaning
 
 O Lord Rama! You are indweller of hearts and You are the embodiment of bliss. Chant the names of Keshava, Narayana and Sai, the remover of worldly fears. O Lotus eyed jewel of the Raghu dynasty, the embodiment of truth, awareness and bliss, we bow down to Your lotus feet.

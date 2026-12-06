@@ -1,6 +1,8 @@
 # Gowri Nathaya Vishwanathaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gowri-nathaya-vishwanathaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3e1YG7sgdZU)
 
 ## Details
 
@@ -26,24 +28,26 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F (higher octave)* Western n
 
 Gowri Nathaya Vishwanathaya
 Sai Nathaya Namah Shivaya
-Gunatheethaya Gunadharaya [ Sai Nathaya ... ]
-Kaala Kaalaya Kaalatheethaya
-Kaala Roopaya Namah Shivaya
-Prema Roopaya Parthi Vasaya [ Sai Nathaya ... ]
-Om Namah Shivaya Sai Shivaya (4)
+Gunatheethaya Gunadharaya
+Sai Nathaya Namah Shivaya
+Kala Kalaya Kalateetaya
+Kala Roopaya Namah Shivaya
+Prema Roopaya Parthi Vasaya
+Sai Nathaya Namah Shivaya
 
 ## Lyrics (Devanagari)
 
 गौरी नाथाय विश्वनाथाय
 साई नाथाय नमः शिवाय
-गुणातीताय गुणधराय [ साई नाथाय ... ]
-काल कालाय कालातीताय
-काल रूपाय नमः शिवाय
-प्रेम रूपाय पर्ती वासाय [ साई नाथाय ... ]
-ॐ नमः शिवाय साई शिवाय (4)
+गुणातीताय गुणधराय
+साई नाथाय नमः शिवाय
+कला कलय कालातीताय
+कला रूपाय नमः शिवाय
+प्रेम रूपाय पर्ती वासाय
+साई नाथाय नमः शिवाय
 ## Meaning
 
-Obeisance to Lord Shiva, who is the consort of Gowri and the Lord of the universe. You are Sai Natha who embodies all attributes yet attributeless. You are the embodiment of time, beyond time and the Lord of time. You are the resident of Parthi whose form is Love.
+Obeisance to Lord Shiva, who is the consort of Gowri and the Lord of the Universe. You are Sai Natha who is with all attributes and also attribute less. You are the embodiment of time, beyond time and the Lord of time. You are the resident of Parthi whose form is Love
 
 ## Audio
 

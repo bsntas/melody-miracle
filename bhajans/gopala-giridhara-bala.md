@@ -1,6 +1,8 @@
 # Gopala Giridhara Bala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gopala-giridhara-bala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9BG7FxGJi4o)
 
 ## Details
 
@@ -24,21 +26,21 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 ## Lyrics
 
 Gopala Giridhara Bala
-Gopi Lola Gokula Bala [ Gopala ... ]
+Gopi Lola Gokula Bala
 Goparipala Narayana (2)
-Narayana Narayana [ Goparipala ... ]
-Govinda Govinda Narayana (Sai)
+Narayana Narayana
+Govinda Govinda Narayana
 
 ## Lyrics (Devanagari)
 
 गोपाल गिरिधर बाल
-गोपी लोल गोकुल बाल [ गोपाल ... ]
+गोपी लोल गोकुल बाल
 गोपरिपाल नारायण (2)
-नारायण नारायण [ गोपरिपाल ... ]
-गोविंद गोविंद नारायण (साई)
+नारायण नारायण
+गोविंद गोविंद नारायण
 ## Meaning
 
-Chant the name of Gopala, who lifted the Govardhana mountain, who is the boy of Gokula and who gave happiness to the Gopis. Chant the name of Lord Narayana, Govinda - the protector of cows.
+Chant the name of Lord Krishna, the cowherd boy, who lifted the Govardhana mountain. He is the boy of Gokula and gave happiness to the Gopis. Chant the name of Lord Narayana, Govinda - the protector of cows.
 
 ## Audio
 

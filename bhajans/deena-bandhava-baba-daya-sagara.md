@@ -1,6 +1,8 @@
 # Deena Bandhava Baba Daya Sagara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deena-bandhava-baba-daya-sagara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AE8itfAn0ZQ)
 
 ## Details
 
@@ -24,19 +26,24 @@ Notes:S G2 M1 P N2 D2 N2 SS N2 D2 P M2 G2 M1 G2 R2 SIn the Key of C:C E F G B A 
 ## Lyrics
 
 Deena Bandhava Baba Daya Sagara
-Patitha Pavana Sai Karunakara [ Deena Bandhava ... ]
-Sathya Sai Prema Sai Shanthi Dharma Sindhu Sai
-Jeevan Ka Aadhaar Sai Janam Janam Bandhu Sai [ Patitha Pavana ... ]
+Patita Pavana Sai Karunakara
+Sathya Sai Prema Sai Shanti Dharma Sindhu Sai
+Jeevan Adhar Sai Janani Janaka Bandhu Sai
+Patita Pavana Sai Karunakara
 
 ## Lyrics (Devanagari)
 
 दीन बांधव बाबा दया सागर
-पतित पावन साई करुणाकर [ दीन बांधव ... ]
+पतित पावन साई करुणाकर
 सत्य साई प्रेम साई शांति धर्म सिंधु साई
-जीवन का आधार साई जनम जनम बंधु साई [ पतित पावन ... ]
+जीवन आधार साई जननी जनक बंधु साई
+पतित पावन साई करुणाकर
 ## Meaning
 
-O Baba, the ocean of compassion, You are the kinsman to destitute, uplifter of afflicted. You are Sathya Sai whose form is Truth and Righteousness, refuge of all lives, father, mother and perpetual companion from birth to birth.
+O Baba, the ocean of compassion, You are the kinsman to the destitute,
+Uplifter of the afflicted, Sai the most compassionate.
+You are Sathya Sai, our loving Sai, whose form is Truth and Righteousness.
+Refuge of all lives, Mother, Father and Companion is Sai.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Krishna Krishna Mana Mohana
+# Krishna Krishna Manamohana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-mana-mohana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FDkkbwfqMkM)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: N2 / B* Western notes are in the
 
 ## Lyrics
 
-Krishna Krishna Mana Mohana
-Chitha Chora Radha Jeevana
+Krishna Krishna Manamohana
+Chitta Chora Radha Jeevana
 Megha Shyama Madhusudhana
-Radha Kantha Yadu Nandana
+Radha Kanta Yadu Nandana
 
 ## Lyrics (Devanagari)
 
-कृष्ण कृष्ण मन मोहन
+कृष्ण कृष्ण मनमोहन
 चित्त चोर राधा जीवन
 मेघ श्याम मधुसूदन
-राधा कंठ यदु नंदन
+राधा कान्त यदु नंदन
 ## Meaning
 
-O Lord Krishna of the Yadu clan, You have an enchanting form, You are the very life of Radha. You are the dark-complexioned one who slayed the demon Madhu.
+O Krishna! the One with an enchanting form, who is dear to Radha, who is dark in complexion and the slayer of demon Madhu, You belong to the Yadu clan and have stolen our Hearts.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Mandara Mala Dhara Jaya Gowri
+# Mandaramala Dhara Jaya Gowri Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mandara-mala-dhara-jaya-gowri)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kd2u2wv299I)
 
 ## Details
 
@@ -23,17 +25,17 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 
 ## Lyrics
 
-Mandara Mala Dhara Jaya Gowri Shankara
-Hara Hara Paahi Trinetra
-Gangadhara Bimbadhara Chandramouli Shankara [ Mandara Mala Dhara ... ]
+Mandaramala Dhara Jaya Gowri Shankara
+Hara Hara Pahi Trinetra
+Gangadhara Bimbadhara Chandramouli Shankara
 Vamadeva Mahadeva Shiva Shiva Shiva Shankara
 Sathya Dharma Shanthi Prema Sathya Sai Shankara
 
 ## Lyrics (Devanagari)
 
-मंदार माला धर जय गौरी शंकर
+मंदारमाल धर जय गौरी शंकर
 हर हर पाहि त्रिनेत्र
-गंगाधर बिम्बाधर चंद्रमौलि शंकर [ मंदार माला धर ... ]
+गंगाधर बिम्बाधर चंद्रमौलि शंकर
 वामदेव महादेव शिव शिव शिव शंकर
 सत्य धर्म शांति प्रेम सत्य साई शंकर
 ## Meaning

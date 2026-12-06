@@ -1,6 +1,8 @@
-# Namami Brahma Namami Vishnu Namami
+# Namami Brahma Namami Vishnu Namami Maheshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namami-brahma-namami-vishnu-namami)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=i7A_aqSzYeg)
 
 ## Details
 
@@ -25,17 +27,17 @@ Lowest Note: G1 / E♭Highest Note: M1 / F (higher octave)* Western notes are in
 ## Lyrics
 
 Namami Brahma Namami Vishnu Namami Maheshwara
-Smarami Brahma Smarami Vishnu
-Smarami Sayeeshwara (2)
+Smarami Brahma Smarami Vishnu (2)
+Smarami Saishwara (2)
 
 ## Lyrics (Devanagari)
 
 नमामि ब्रह्म नमामि विष्णु नमामि महेश्वर
-स्मरामि ब्रह्म स्मरामि विष्णु
+स्मरामि ब्रह्म स्मरामि विष्णु (2)
 स्मरामि साईश्वर (2)
 ## Meaning
 
-I salute Brahma, the God of Creation, prostrate to Lord Vishnu, the God of sustenance and worship Lord Shiva, the Lord of Destruction. I meditate on Brahma, contemplate on Vishnu and dwell upon Lord Sai.
+I salute Brahma, the God of creation, I prostrate to Vishnu, the God of sustenance and I worship Lord Shiva, the Lord of destruction. I meditate on Brahma, I contemplate on Vishnu and I dwell upon Lord Sai.
 
 ## Audio
 

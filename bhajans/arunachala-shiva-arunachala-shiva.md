@@ -1,6 +1,8 @@
-# Arunachala Shiva, Arunachala Shiva
+# Arunachala Shiva Arunachala Shiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/arunachala-shiva-arunachala-shiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=foEgH9v9FaE)
 
 ## Details
 
@@ -23,22 +25,26 @@ Notes:S G2 M1 P N1 SS N1 P M1 G2 M1 S G1 SIn the Key of C:C E F G B♭ C C B♭ 
 
 ## Lyrics
 
-Arunachala Shiva, Arunachala Shiva, Arunachala Shiva, Aruna Shiva
+Arunachala Shiva Arunachala Shiva Arunachala Shiva Aruna Shiva
 Akshaya Linga Atma Linga
-Tejonmaya Vigraha Linga
-Iha Para Sukha Dayaka, Esha (Sai), Iha Para Sukha Dayaka
-Om Namah Shivaya, Shivaya Namah Om (3)
+Tejomaya Vigraha Linga
+Ihapara Sukha Dayaka Esha Ihapara Sukha Dayaka
+Ihapara Sukha Dayaka Sai Ihapara Sukha Dayaka
+
+Om Namah Shivaya Shivaya Namah Om
 
 ## Lyrics (Devanagari)
 
-अरुणाचल शिव, अरुणाचल शिव, अरुणाचल शिव, अरुण शिव
+अरुणाचल शिव अरुणाचल शिव अरुणाचल शिव अरुण शिव
 अक्षय लिंग आत्मा लिंग
 तेजोमय विग्रह लिंग
-इह पर सुख दायक, ईश (साई), इह पर सुख दायक
-ॐ नमः शिवाय, शिवाय नमः ॐ (3)
+इहपर सुख दायक ईश इहपर सुख दायक
+इहपर सुख दायक साई इहपर सुख दायक
+
+ॐ नमः शिवाय शिवाय नमः ॐ
 ## Meaning
 
-O Lord Shiva, You reside in the Arunachala hill in the form of imperishable Atma Linga, the effulgent symbol, which bestows peace and happiness in this and the higher world. O Lord, salutations to Thee, the embodiment of the Primordial sound "Om".
+O Shiva, You are the resident of Arunachala (Tiruvannamalai) and in the form of imperishable Atma Linga - an effulgent symbol of Lord Shiva. O Sai Shiva, the One who bestows peace and happiness in this and the higher world, salutations to Thee. We bow to Lord Shiva, the very embodiment of pranava - Om.
 
 ## Audio
 

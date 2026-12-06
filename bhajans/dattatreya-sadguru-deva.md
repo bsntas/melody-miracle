@@ -1,6 +1,8 @@
 # Dattatreya Sadguru Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/dattatreya-sadguru-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UnRYvBd9ac4)
 
 ## Details
 
@@ -24,23 +26,23 @@ Notes:Typically for the pitch, Nishad (7th) is used instead of Pancham (5th) or 
 ## Lyrics
 
 Dattatreya Sadguru Deva
-Dehi Dehi Tava Sri Paada Seva
-Tum Hi Brahma Sanathana Deva
+Dehi Dehi Tava Sri Pada Seva
+Tum Hi Brahma Sanatana Deva
 Vishnu Narayana Sri Vasudeva
-Pannaga Bhooshana Shiva Mahadeva
-Dehi Dehi Tava Sri Paada Seva (2)
+Pannaga Bhushana Shiva Mahadeva
+Dehi Dehi Tava Sri Pada Seva (2)
 
 ## Lyrics (Devanagari)
 
 दत्तात्रेय सद्गुरु देव
-देहि देहि तव श्री पाद सेवा
+देहि देहि तव श्री पद सेवा
 तुम ही ब्रह्म सनातन देव
 विष्णु नारायण श्री वासुदेव
 पन्नग भूषण शिव महादेव
-देहि देहि तव श्री पाद सेवा (2)
+देहि देहि तव श्री पद सेवा (2)
 ## Meaning
 
-Oh God and Noble teacher Dattatreya, grant us to serve Your Feet. You are Brahma the eternal God, Vishnu, Narayana who is indweller in all. You are Shiva, Mahadeva adorned with the serpent.
+O Supreme teacher Dattatreya, grant us the opportunity to serve Your Feet. You are Brahma the eternal God, Vishnu, Narayana who is indweller in all. You are the Supreme Lord Shiva adorned with the serpent.
 
 ## Audio
 

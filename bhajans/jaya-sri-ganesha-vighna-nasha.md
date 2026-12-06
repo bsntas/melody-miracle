@@ -1,6 +1,8 @@
-# Jaya Sri Ganesha Vighna Nasha
+# Jaya Sri Ganesha Vighnanasha Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-sri-ganesha-vighna-nasha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pqgGpCGcyT0)
 
 ## Details
 
@@ -25,7 +27,7 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Jaya Sri Ganesha Vighna Nasha Gajanana
-Vidya Buddhi Sarva Siddhi Suranjana [ Jaya Sri ... ]
+Vidya Buddhi Sarva Siddhi Suranjana
 Jaya Heramba Sri Jagadamba Nandana
 Eka Dantha Dayavantha Shubhanana
 Mangala Dayaka Sri Vinayaka Vandana
@@ -33,13 +35,13 @@ Mangala Dayaka Sri Vinayaka Vandana
 ## Lyrics (Devanagari)
 
 जय श्री गणेश विघ्न नाश गजानन
-विद्या बुद्धि सर्व सिद्धि सुरंजन [ जय श्री ... ]
+विद्या बुद्धि सर्व सिद्धि सुरंजन
 जय हेरम्ब श्री जगदम्बा नंदन
 एक दंत दयावंत शुभानन
 मंगल दायक श्री विनायक वंदन
 ## Meaning
 
-Glory to the Lord of Ganaas, Ganesha, the destroyer of obstacles, who has the head of an elephant, who confers scholarship, intelligence and power. Glory to the son of Universal Mother (Parvathi). Glory to the one who is single tusked, compassionate and who bestows auspiciousness. I bow to Thee who is the highest.
+Glory to the Lord of Ganas; the destroyer of obstacles, who has the head of an Elephant, conferring scholarship, intelligence and power. Glory to the son of Jagadamba, who is single tusked and compassionate bestower of auspiciousness. I bow to thee O Vinayaka, the unparalleled leader.
 
 ## Audio
 

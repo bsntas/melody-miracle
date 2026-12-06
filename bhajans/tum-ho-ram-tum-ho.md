@@ -1,6 +1,8 @@
-# Tum Ho Ram Tum Ho
+# Tum Ho Ram Tum Ho Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tum-ho-ram-tum-ho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gELaTOlqP9k)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 ## Lyrics
 
 Tum Ho Ram Tum Ho Shyam
-Bhakthon Ke Pran Bhagawan Sai Ram
-Sita Ram Radhey Shyam
-Ek Prabhu Bhagawan Sai Ram [ Bhakthon Ke ... ]
+Bhakton Ke Pran Bhagawan Sai Ram
+Sita Ram Radhe Shyam
+Ek Prabhu Bhagawan Sai Ram
+Bhakton Ke Pran Bhagawan Sai Ram
 
 ## Lyrics (Devanagari)
 
 तुम हो राम तुम हो श्याम
 भक्तों के प्राण भगवान साई राम
 सीता राम राधे श्याम
-एक प्रभु भगवान साई राम [ भक्तों के ... ]
+एक प्रभु भगवान साई राम
+भक्तों के प्राण भगवान साई राम
 ## Meaning
 
-O Lord Sai, You are the very life of Your devotees, all forms blended in one, though known as Rama, the consort of Sita and Shyama (Krishna, the Lord of Radha).
+Lord Sai is inseparable from devotees as is their own life. He is Lord Rama, Shyam (dark complexioned Krishna) who have their divine companions Sita and Radha. In essence He is the supreme Lord, Sai.
 
 ## Audio
 

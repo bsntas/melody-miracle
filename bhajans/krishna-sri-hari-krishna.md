@@ -1,6 +1,8 @@
-# Krishna Sri Hari Krishna
+# Krishna Shri Hari Krishna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-sri-hari-krishna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6omCxFoixHU)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 
 ## Lyrics
 
-Krishna Sri Hari Krishna
+Krishna Shri Hari Krishna
 Govinda Gopala Krishna Krishna
-Nanda Mukunda Govinda Navaneetha Chora Gopala
+Krishna Shri Hari Krishna
+Nanda Mukunda Govinda Navanita Chora Gopala
 Govinda Gopala Gokula Nandana Gopala
-Krishna Sri Hari Krishna
-Krishna Sri Sai Krishna
+Krishna Shri Hari Krishna
 
 ## Lyrics (Devanagari)
 
 कृष्ण श्री हरि कृष्ण
 गोविंद गोपाल कृष्ण कृष्ण
+कृष्ण श्री हरि कृष्ण
 नंद मुकुंद गोविंद नवनीत चोर गोपाल
 गोविंद गोपाल गोकुल नंदन गोपाल
 कृष्ण श्री हरि कृष्ण
-कृष्ण श्री साई कृष्ण
 ## Meaning
 
-Chant the Various names of the Lord, Krishna, Hari, Govinda, Gopala, Mukunda, of the son of Nanda and the One who steals butter and Sai Krishna.
+Chant the various names of the Lord - Krishna, Hari, Govinda, Gopala, Mukunda, of the son of Nanda, the One who steals butter, and Sai Krishna.
 
 ## Audio
 

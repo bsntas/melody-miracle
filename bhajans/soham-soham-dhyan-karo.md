@@ -1,6 +1,8 @@
 # Soham Soham Dhyan Karo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/soham-soham-dhyan-karo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MsXGCQ3BWBM)
 
 ## Details
 
@@ -26,23 +28,27 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 ## Lyrics
 
 Soham Soham Dhyan Karo
-Sadguru Sai Dhyan Karo [ Soham Soham ... ]
+Sadguru Sai Dhyan Karo
 Soham Brahma Soham Vishnu
-Soham Sai Dhyana Karo
+Soham Sai Dhyan Karo
 Soham Atma Shiva Paramatma
-Brahmananda Se Hrudaya Bharo
+Brahmanand Se Hriday Bharo
 
 ## Lyrics (Devanagari)
 
 सोऽहं सोऽहं ध्यान करो
-सद्गुरु साई ध्यान करो [ सोऽहं सोऽहं ... ]
+सद्गुरु साई ध्यान करो
 सोऽहं ब्रह्म सोऽहं विष्णु
 सोऽहं साई ध्यान करो
 सोऽहं आत्मा शिव परमात्मा
-ब्रह्मानंद से हृदय भरो
+ब्रह्मानंद से ह्रदय भरो
 ## Meaning
 
-Meditate on the divine word 'Soham' which means 'I am That'. Meditate on Sai who is our true and Divine Mentor. Soham is none other than Brahma, Vishnu and Shiva and the Atma (Higher self or Higher Conscience). Fill your hearts with Divine Bliss.
+Meditate on the breathe ‘So-ham’ which is ‘I am that’
+Meditate on Lord Sai who is our True Teacher
+Meditate on ‘So-ham’ which is none other than Brahma, Vishnu and Sai
+‘So-ham’ is Self (Atma) and the Supreme Self (Lord Shiva) as well
+Thus fill the heart with the Divine bliss!
 
 ## Audio
 

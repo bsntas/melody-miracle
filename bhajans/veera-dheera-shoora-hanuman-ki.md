@@ -1,6 +1,8 @@
-# Veera Dheera Shoora Hanuman Ki
+# Veera Dheera Shoora Hanuman Ki Jai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/veera-dheera-shoora-hanuman-ki)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Th5xDc5dahg)
 
 ## Details
 
@@ -24,17 +26,19 @@ Notes:This Raga is also rendered with D1 instead of D2. S R1 G2 P D2 SS D2 P G2 
 ## Lyrics
 
 Veera Dheera Shoora Hanuman Ki Jai
-Pavana Putra Anjaneya Hanuman Ki Jai [ Veera Dheera ... ]
-Sada Rama Naama Japata Hanuman Ki Jai
-Rama Rama Rama Rama Rama Rama Rama Ram [ Sada Rama ... ]
-Sita Shoka Nasha Kaarana Hanuman Ki Jai
+Pavana Putra Anjaneya Hanuman Ki Jai
+Sada Rama Nama Japata Hanuman Ki Jai
+Rama Rama Rama Rama Rama Rama Rama Ram
+Sada Rama Nama Japata Hanuman Ki Jai
+Sita Shoka Naasha Kaarana Hanuman Ki Jai
 
 ## Lyrics (Devanagari)
 
 वीर धीर शूर हनुमान की जय
-पवनपुत्र आंजनेय हनुमान की जय [ वीर धीर ... ]
+पवनपुत्र आंजनेय हनुमान की जय
 सदा राम नाम जपत हनुमान की जय
-राम राम राम राम राम राम राम राम [ सदा राम ... ]
+राम राम राम राम राम राम राम राम
+सदा राम नाम जपत हनुमान की जय
 सीता शोक नाश कारण हनुमान की जय
 ## Meaning
 

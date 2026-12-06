@@ -1,6 +1,8 @@
-# Harey Murarey Sai Ram Harey
+# Hare Murare Sai Ram Hare Murare Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/harey-murarey-sai-ram-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g8nG5TPCXw0)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Harey Murarey Sai Ram Harey Murarey Ram
+Hare Murare Sai Ram Hare Murare Ram
 Parama Sumangala Sai Ram Parama Sumangala Ram
-Eshwar Allah Terey Naam Sab Tum Ho Bhagawan [ Parama Sumangala ... ]
+Ishwar Allah Tere Nam  Sab Tum Ho Bhagawan
+Parama Sumangala Sai Ram Parama Sumangala Ram
 
 ## Lyrics (Devanagari)
 
 हरे मुरारे साई राम हरे मुरारे राम
 परम सुमंगल साई राम परम सुमंगल राम
-ईश्वर अल्लाह तेरे नाम सब तुम हो भगवान [ परम सुमंगल ... ]
+ईश्वर अल्लाह तेरे नाम  सब तुम हो भगवान
+परम सुमंगल साई राम परम सुमंगल राम
 ## Meaning
 
-Glory be to Lord Sai Ram, the one who is supremely auspicious who is glorified by many names - Rama, Allah and Eshwara (Shiva).
+Glory be to Sai Ram the One who is Supremely auspicious, who is also addressed as Ram, Allah and Ishwar.
 
 ## Audio
 

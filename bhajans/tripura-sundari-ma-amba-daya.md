@@ -1,6 +1,8 @@
-# Tripura Sundari Ma Amba Daya
+# Tripura Sundari Maa Amba Daya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tripura-sundari-ma-amba-daya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zrzEeo-NI_0)
 
 ## Details
 
@@ -23,10 +25,10 @@ Notes:This Raga also uses G2 occasionally. S R2 G1 P D2 SS D2 P G1 R2 SIn the Ke
 
 ## Lyrics
 
-Tripura Sundari Ma Amba Daya Sagari Ma
-Sundara Vadani Ma Amba Suguna Manohari Ma
-Jaya Jagat Janani Ma Amba Jagadodharini Ma
-Parthi Nivasini Ma Amba Paapa Vimochani Ma
+Tripura Sundari Maa Amba Daya Sagari Maa
+Sundara Vadani Maa Amba Suguna Manohari Maa
+Jaya Jagat Janani Maa Amba Jagadodharini Maa
+Parthi Nivasini Maa Amba Paapa Vimochani Maa
 
 ## Lyrics (Devanagari)
 
@@ -36,7 +38,7 @@ Parthi Nivasini Ma Amba Paapa Vimochani Ma
 पर्ती निवासिनी माँ अम्बा पाप विमोचनी माँ
 ## Meaning
 
-O Mother of Parthi, You are the most beautiful in all the three worlds, You are the ocean of compassion, full of virtues, You are the Mother who liberates the world and frees us from our sins.
+Oh mother of Parthi, You are the most beautiful in all the three worlds, You are the ocean of compassion, full of virtues, You are the mother who liberates the world and frees us from our sins.
 
 ## Audio
 

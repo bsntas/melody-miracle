@@ -1,6 +1,8 @@
-# Panduranga Vittala Jai Pandari Natha
+# Panduranga Vitthala Jai Pandharinatha Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/panduranga-vittala-jai-pandari-natha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BINfnSuzjP4)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Panduranga Vittala Jai Pandari Natha Vittala
-Panduranga Vittala Jai Pundarikaaksha Vittala [ Panduranga ... ]
-Vittala Jai Vittala Purandara Vittala (2)
-Vittala Jai Vittala Jai Rakumayi Vittala
+Panduranga Vitthala Jai Pandharinatha Vitthala
+Panduranga Vitthala Jai Pundarikaksha Vitthala
+Vitthala Jai Vitthala Purandara Vitthala (2)
+Vitthala Jai Vitthala Jai Rakhumayi Vitthala
 
 ## Lyrics (Devanagari)
 
-पांडुरंग विट्ठल जय पंढरी नाथ विट्ठल
-पांडुरंग विट्ठल जय पुण्डरीकाक्ष विट्ठल [ पांडुरंग ... ]
+पांडुरंग विट्ठल जय पंढरीनाथ विट्ठल
+पांडुरंग विट्ठल जय पुण्डरीकाक्ष विट्ठल
 विट्ठल जय विट्ठल पुरंदर विट्ठल (2)
 विट्ठल जय विट्ठल जय रखुमाई विट्ठल
 ## Meaning
 
-Victory to the Lord of Pandari, Lord Vittala, who waited patiently for His devotee Pundalika. Victory to that Pundarikaksha. Recite the name of Lord Panduranga and Vittala. Victory to Vittala (Vishnu), the Lord of Rakumayi (Rukmini).
+Victory to the Lord of Pandhari, who waited patiently for his devotee Pundalika. Victory to Lord Vitthala who destroys body consciousness. Victory to Vitthala , the Lord of Rakhumayi (Rukmini).
 
 ## Audio
 

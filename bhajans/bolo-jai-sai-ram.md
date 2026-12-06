@@ -1,6 +1,8 @@
-# Bolo Jai Sai Ram
+# Bolo Jai Sai Ram Bolo Jai Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bolo-jai-sai-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HoO-_wnQ9_c)
 
 ## Details
 
@@ -24,24 +26,24 @@ Notes:S G1 M1 P N1 SS N1 P M1 G1 SIn the Key of C:C E♭ F G B♭ C C B♭ G F E
 ## Lyrics
 
 Bolo Jai Sai Ram Bolo Jai Sai Ram
-Bolo Jai Sathya Sai Ram (2)
-Mandir Mey Sai Ram
-Masjid Mey Sai Ram
-Gurudware Mey Sai Ram
-Girjaghar Mey Sai Ram [ Bolo Jai Sathya ... ]
-
-Bolo Jai Sai Ram Bolo Jai Sai Ram (5)
+Bolo Jai Sathya Sai Ram
+Bolo Jai Sathya Sai Ram
+Mandir Mein Sai Ram
+Masjid Mein Sai Ram
+Gurudware Mein Sai Ram
+Girjaghar Mein Sai Ram
+Bolo Jai Sathya Sai Ram
 
 ## Lyrics (Devanagari)
 
 बोलो जय साई राम बोलो जय साई राम
-बोलो जय सत्य साई राम (2)
-मंदिर मे साई राम
-मस्जिद मे साई राम
-गुरुद्वारे मे साई राम
-गिरजाघर मे साई राम [ बोलो जय सत्य ... ]
-
-बोलो जय साई राम बोलो जय साई राम (5)
+बोलो जय सत्य साई राम
+बोलो जय सत्य साई राम
+मंदिर में साई राम
+मस्जिद में साई राम
+गुरुद्वारे में साई राम
+गिरजाघर में साई राम
+बोलो जय सत्य साई राम
 ## Meaning
 
 Chant victory to Lord Sai Rama whose form is Truth and who is the dweller of Temples (for Hindus), Masjids (for Muslims), Gurudwaras (for Sikhs) and Girjaghars (Churches for Christians or Synagogues for Jews).

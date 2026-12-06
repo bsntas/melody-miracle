@@ -1,6 +1,8 @@
-# Hey Shiva Shankara Namami Shankara
+# Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-shiva-shankara-namami-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XaORG4f1c7U)
 
 ## Details
 
@@ -26,14 +28,14 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 ## Lyrics
 
 Hey Shiva Shankara Namami Shankara Shiva Shankara Shambho
-Hey Girija Pathi Bhavani Shankara
-Shiva Shankara Shambho (3)
+Hey Girijapati Bhavani Shankara
+Shiva Shankara Shambho
 
 ## Lyrics (Devanagari)
 
 हे शिव शंकर नमामि शंकर शिव शंकर शम्भो
-हे गिरिजा पति भवानी शंकर
-शिव शंकर शम्भो (3)
+हे गिरिजापति भवानी शंकर
+शिव शंकर शम्भो
 ## Meaning
 
 Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He is the Lord of Mother Girija who is also known as Bhavani.
@@ -98,11 +100,6 @@ Prostrations to Lord Shiva or Shankara, the One who bestows auspiciousness. He i
 - **Prasanthi Mandir** (22 Feb 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_02_22_10_HE_SHIVA_SHANKARA_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e3d)
 - **Prasanthi Mandir** (23 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_23_11_HE_SHIVA_SHANKARA_NAMAMI_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e3c)
 - **Prasanthi Mandir** (17 Feb 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_02_17_SHIVA_RAVI_HE_SHIVA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e3b)
-- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696040620471.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-shankara-shiva-shankar-shambo-sung-by-aswath-narayan)
-- **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696162605853.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-shankara-shiva-shankar-shambo-sung-by-balaram-khamari)
-- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694317126771.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-shankara-shiva-shankar-shambo-sung-by-p-srinivas)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694176103206.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-shankara-shiva-shankar-shambo-sung-by-s-ravi-kumar)
-- **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695785331510.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-shankara-shiva-shankar-shambo-sung-by-srishanth-shetty)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_03_12_E_26_SHIVA_HEY%20SHIVA%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e3a)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_HEY_SHIVA_SHANKARA_02.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e3e)
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20049_08_SHIVA_HEY%20SHIVA%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/hey-shiva-shankara-namami-5f6d81e29e4c999cabb08e37)

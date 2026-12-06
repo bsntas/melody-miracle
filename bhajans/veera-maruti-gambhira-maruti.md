@@ -1,6 +1,8 @@
-# Veera Maruti Gambhira Maruti
+# Veera Maruti Gambheera Maruti
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/veera-maruti-gambhira-maruti)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iI0sOI_3R8M)
 
 ## Details
 
@@ -24,11 +26,11 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Veera Maruti Gambhira Maruti
+Veera Maruti Gambheera Maruti
 Dheera Maruti Ati Dheera Maruti
 Geeta Maruti Sangeeta Maruti
-Dootha Maruti Rama Dootha Maruti
-Bhaktha Maruti Parama Bhaktha Maruti
+Doota Maruti Rama Doota Maruti
+Bhakta Maruti Parama Bhakta Maruti
 
 ## Lyrics (Devanagari)
 
@@ -39,7 +41,7 @@ Bhaktha Maruti Parama Bhaktha Maruti
 भक्त मारुति परम भक्त मारुति
 ## Meaning
 
-Maruti, the son of Wind God, is one of supreme valor, courage and is highly talented in Music. He is the messenger and devotee of the highest order of Lord Rama.
+O Maruti, the son of Wind God, One of supreme valour, courage and highly talented in Music. The messenger and devotee of the highest order of Lord Rama.
 
 ## Audio
 

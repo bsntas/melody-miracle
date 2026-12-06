@@ -1,6 +1,8 @@
-# Govinda Radhey Krishna Govinda Govinda
+# Govinda Sai Krishna Govinda Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-radhey-krishna-govinda-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jFPr7vX6vvc)
 
 ## Details
 
@@ -26,17 +28,17 @@ Notes:S R2 M1 P N1 SS N1 P M1 R2 SIn the Key of C:C D F G B♭ C C B♭ G F D C
 Govinda Sai Krishna Govinda Govinda
 Gopala Sai Krishna Govinda Govinda
 Mohana Bala Krishna Govinda Govinda
-Parthi Nivasa Krishna Govinda Govinda
+Parthinivasa Krishna Govinda Govinda
 
 ## Lyrics (Devanagari)
 
 गोविंद साई कृष्ण गोविंद गोविंद
 गोपाल साई कृष्ण गोविंद गोविंद
 मोहन बाल कृष्ण गोविंद गोविंद
-पर्ती निवास कृष्ण गोविंद गोविंद
+पर्तीनिवास कृष्ण गोविंद गोविंद
 ## Meaning
 
-Chant the names of the Lord Govinda and Gopala, the handsome boy Krishna who is same as Sai, the resident of Parthi.
+The Divine incarnation of Lord Krishna brings the memory of His divine form, joyful childhood and protection to devotees. He is the breath of Vedas (Govinda). He is, in essence verily the Lord Sai of Puttaparthi.
 
 ## Audio
 

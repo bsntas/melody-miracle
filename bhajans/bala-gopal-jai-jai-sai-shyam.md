@@ -1,6 +1,8 @@
 # Bala Gopal Jai Jai Sai Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bala-gopal-jai-jai-sai-shyam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jAEBsHb68TM)
 
 ## Details
 
@@ -24,25 +26,27 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 ## Lyrics
 
 Bala Gopal Jai Jai Sai Shyam
-Prem Bharo Dil Mey Hamarey Sai Ram
-Hamarey Sai Ram Badey Pyaarey Sai Ram [ Prem Bharo... ]
-Hum Bhakthon Ke Tum Ek Sai Ram
-Tumharey Jagat Mey Bada Pyaara Pyaara Naam
-Sangh Raho Har Dum Hamarey Sai Ram
-Sangh Raho Hamarey Sai Ram
+Prem Bharo Dil Mein Humare Sai Ram
+Hamare Sai Ram Bade Pyare Sai Ram
+Prem Bharo Dil Mein Humare Sai Ram
+Hum Bhakton Ke Tum Ek Sai Ram
+Tumhare Jagat Mein Bada Pyara Pyara Nam
+Sang Raho Har Dam Hamare Sai Ram
+Sang Raho Humare Sai Ram (Sada)
 
 ## Lyrics (Devanagari)
 
 बाल गोपाल जय जय साई श्याम
-प्रेम भरो दिल मे हमारे साई राम
-हमारे साई राम बड़े प्यारे साई राम [ प्रेम भरो... ]
+प्रेम भरो दिल में हमारे साई राम
+हमारे साई राम बड़े प्यारे साई राम
+प्रेम भरो दिल में हमारे साई राम
 हम भक्तों के तुम एक साई राम
-तुम्हारे जगत मे बड़ा प्यारा प्यारा नाम
-संघ रहो हर डम हमारे साई राम
-संघ रहो हमारे साई राम
+तुम्हारे जगत में बड़ा प्यार प्यार नाम
+संग रहो हर डम हमारे साई राम
+संग रहो हमारे साई राम (सदा)
 ## Meaning
 
-Victory to Sai Shyama, the Infant Gopala, our Beloved Lord. Saturate our hearts with Divine Love and be with us in every moment of our life. Your dear name and glory engulfs the entire world.
+Victory to the divine cowherd child (Lord Krishna), who has come as lord Sai. Fill your hearts with the divine love of Lord Sairam, who is everything for the devotees. His name is very sweetful thing on the world. Always be divinely connected with Him.
 
 ## Audio
 

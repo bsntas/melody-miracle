@@ -1,6 +1,8 @@
-# Sathya Sai Smaranam Smaranam Parthi
+# Sathya Sai Smaranam Smaranam Parthi Sai Smaranam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-sai-smaranam-smaranam-parthi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WNu46Dsu_OY)
 
 ## Details
 
@@ -27,7 +29,7 @@ Sathya Sai Smaranam Smaranam Parthi Sai Smaranam
 Tribhuvana Palaka Sai Mahesha Sathya Sai Smaranam
 Sri Guru Charanam Bhava Dukha Haranam
 Sathya Sai Smaranam Smaranam
-Sathya Sai Smaranam
+Sathya Sai Smaranam Smaranam
 
 ## Lyrics (Devanagari)
 
@@ -35,7 +37,7 @@ Sathya Sai Smaranam
 त्रिभुवन पालक साई महेश सत्य साई स्मरणम्
 श्री गुरु चरणम् भव दुख हरणम्
 सत्य साई स्मरणम् स्मरणम्
-सत्य साई स्मरणम्
+सत्य साई स्मरणम् स्मरणम्
 ## Meaning
 
 Constantly remember the name of Sathya Sai - the Lord of Parthi, the one who sustains all three worlds, chant the name of Sai Mahesha the one who removes all fears and sorrows of this materialistic world.

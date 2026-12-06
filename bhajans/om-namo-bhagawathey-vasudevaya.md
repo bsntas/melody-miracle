@@ -1,6 +1,8 @@
-# Om Namo Bhagawathey Vasudevaya
+# Om Namo Bhagavathe Vasudevaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-namo-bhagawathey-vasudevaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=z2Dd6zbAfis)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Om Namo Bhagawathey Vasudevaya
-Hari Om Namo Bhagawathey Vasudevaya [ Om Namo ... ]
-Om Namah Shivaya Om Namo Narayanaya (2) [ Hari Om Namo ... ]
+Om Namo Bhagavathe Vasudevaya
+Hari Om Namo Bhagavathe Vasudevaya
+Om Namah Shivaya Om Namo Narayanaya (2)
+Hari Om Namo Bhagavathe Vasudevaya
 
 ## Lyrics (Devanagari)
 
 ॐ नमो भगवते वासुदेवाय
-हरि ॐ नमो भगवते वासुदेवाय [ ॐ नमो ... ]
-ॐ नमः शिवाय ॐ नमो नारायणाय (2) [ हरि ॐ नमो ... ]
+हरि ॐ नमो भगवते वासुदेवाय
+ॐ नमः शिवाय ॐ नमो नारायणाय (2)
+हरि ॐ नमो भगवते वासुदेवाय
 ## Meaning
 
-I bow down to Thee, O Lord Krishna, son of Vasudeva. I bow down to Lord Shiva, to Lord Narayana. Adoration to Lord Vishnu and Lord Shiva, who abide and shine in all beings and is one with the primordial sound Om. Om symbolizes the creator and creation.
+I bow down to Thee, O Lord Krishna! son of Vasudeva. I bow down to Lord Shiva, to Lord Narayana. Adoration to Lord Vishnu and Lord Shiva, who abide and shine in all beings.
 
 ## Audio
 

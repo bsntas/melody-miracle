@@ -1,6 +1,8 @@
-# Nanda Gopal Nanda Gopal
+# Nandagopal Nandagopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-gopal-nanda-gopal)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vT_sf0YKnws)
 
 ## Details
 
@@ -25,22 +27,22 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Nanda Gopal Nanda Gopal
-Nanda Mukunda Shyama Gopal [ Nanda Gopal ... ]
-Radha Madhava Radhey Gopal
+Nandagopal Nandagopal
+Nanda Mukunda Shyama Gopal
+Radha Madhava Radhe Gopal
 Bhakta Uddhara Parthi Gopal
-Sai Gopal (Sathya) Sai Gopal
+Sai Gopal Sathya Sai Gopal
 
 ## Lyrics (Devanagari)
 
-नंद गोपाल नंद गोपाल
-नंद मुकुंद श्याम गोपाल [ नंद गोपाल ... ]
+नंदगोपाल नंदगोपाल
+नंद मुकुंद श्याम गोपाल
 राधा माधव राधे गोपाल
 भक्त उद्धार पर्ती गोपाल
-साई गोपाल (सत्य) साई गोपाल
+साई गोपाल सत्य साई गोपाल
 ## Meaning
 
-Glory to the son of Nanda, Lord Krishna, whose is dark-complexioned, the one who is the liberator and the Lord of Radha. He is none other than Lord Sathya Sai of Parthi who fosters His devotees.
+Experience the divine names of the Lord who took the beautiful form of cowherd. He liberates devotees from worldly attachments (Mukunda). The Lord who has dark complexion is in eternal communion with Radha. He, as Sai Gopal, has made Parthi his divine abode and taken the task of upliftment of devotees.
 
 ## Video
 

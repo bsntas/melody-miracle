@@ -1,6 +1,8 @@
-# Sri Ranga Harey Vittala Sai
+# Sri Ranga Hare Vitthala Sai Ranga Hare Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-ranga-harey-vittala-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bCTovnksqi0)
 
 ## Details
 
@@ -24,9 +26,9 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Sri Ranga Harey Vittala Sai Ranga Harey Vittala
-Hey Daya Nidhey Vittala Hey Krupa Nidhey Vittala
-Hey Sai Prabho Vittala Sathya Sai Prabho Vittala
+Sri Ranga Hare Vitthala Sai Ranga Hare Vitthala
+Hey Daya Nidhe Vitthala Hey Krupa Nidhe Vitthala
+Hey Sai Prabho Vitthala Sathya Sai Prabho Vitthala
 
 ## Lyrics (Devanagari)
 
@@ -35,7 +37,7 @@ Hey Sai Prabho Vittala Sathya Sai Prabho Vittala
 हे साई प्रभो विट्ठल सत्य साई प्रभो विट्ठल
 ## Meaning
 
-Glory to Lord Vittala who is all compassionate and merciful. Salutations to Lord Sathya Sai who is verily Lord Vittala.
+Chant the names of Sri Ranga, Vitthala who is all compassionate and merciful. Salutations O Lord Sai Vitthala, O Sathya Sai Vitthala!
 
 ## Audio
 

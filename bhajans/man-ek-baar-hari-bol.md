@@ -1,6 +1,8 @@
-# Man Ek Baar Hari Bol
+# Man Ek Bar Hari Bol
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/man-ek-baar-hari-bol)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5mYAbtvHhW4)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Man Ek Baar Hari Bol
-Hari Hari Bol Hari Bol [ Man Ek Baar ... ]
-Hari Pitha Hari Mata
-Hari Guru Gnana Daata
-Chidananda Roopa Hari Patitha Pavana Man Ek Baar Hari Bol
+Man Ek Bar Hari Bol
+Hari Hari Bol Hari Bol
+Hari Pita Hari Mata
+Hari Guru Jnana Data
+Chidananda Roopa Hari Patita Pavana Man Ek Baar Hari Bol
 
 ## Lyrics (Devanagari)
 
 मन एक बार हरि बोल
-हरि हरि बोल हरि बोल [ मन एक बार ... ]
+हरि हरि बोल हरि बोल
 हरि पिता हरि माता
 हरि गुरु ज्ञान दाता
 चिदानंद रूप हरि पतित पावन मन एक बार हरि बोल
 ## Meaning
 
-O Mind, chant the name of Lord Hari at least once. He is the Mother, Father, Preceptor and the one who bestows wisdom and who is the very embodiment of Awareness and Bliss and who is the redeemer of the downtrodden.
+O Mind, chant the name of Lord Hari at least once. He is the Mother, Father, Preceptor and the one who bestows wisdom and who is the very embodiment of Awareness and Bliss and who is the redeemer of the downtrodden.
 
 ## Audio
 

@@ -22,8 +22,10 @@ write matches each post's title to a bhajan and records, per bhajan:
     (dated Mandir recordings, live sessions from 2024 on, the students'
     albums), Album (devotees' and other albums), Instrumental, Karaoke and
     Bhajan Tutor;
-  - deity, raga, beat, tempo, pitch and meaning where the bhajan has none
-    (never overwriting Sai Rhythms data), noted in that section.
+  - deity, raga, beat, tempo and pitch where the bhajan has none (never
+    overwriting Sai Rhythms data), and the lyrics (where a post has them) and
+    meaning over Sai Rhythms' text — unless the bhajan takes those from its
+    YouTube video (fetch-youtube-lyrics.py) — noted in that section.
 Re-running replaces every Media Centre section, so the result mirrors the site.
 """
 
@@ -38,7 +40,7 @@ import time
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(__file__))
-from bhajan_match import build_index, match, replace_section  # noqa: E402
+from bhajan_match import build_index, lyrics_similarity, match, replace_section  # noqa: E402
 
 SITE = 'https://www.sssmediacentre.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
@@ -306,7 +308,7 @@ def fill_values(posts):
     """Most common value of each field across a bhajan's posts, in catalog form."""
     from collections import Counter
     votes = {f: Counter() for f, _ in FIELDS}
-    votes['meaning'] = Counter()
+    votes['meaning'], votes['lyrics'] = Counter(), Counter()
     for p in posts:
         m = p.get('meta', {})
         if m.get('deity'):
@@ -323,6 +325,8 @@ def fill_values(posts):
                 votes[f][pitch(m[k])] += 1
         if len(m.get('meaning', '')) > 20:
             votes['meaning'][re.sub(r'\s+', ' ', m['meaning']).strip()] += 1
+        if len(m.get('lyrics', '')) > 20:
+            votes['lyrics'][re.sub(r'\n{3,}', '\n\n', m['lyrics'].replace('\r\n', '\n')).strip()] += 1
     return {f: c.most_common(1)[0][0] for f, c in votes.items() if c}
 
 
@@ -414,8 +418,21 @@ def write(dry=False):
             if not b.get(field) and values.get(field):
                 new = set_row(new, label, values[field])
                 done.append(label); filled[label] += 1
-        if not b.get('meaning') and values.get('meaning'):
-            new = add_meaning(new, values['meaning'])
+        # Lyrics and meaning as Prasanthi Nilayam has them replace Sai Rhythms' text,
+        # unless the bhajan already takes them from its YouTube video (fetch-youtube-lyrics.py)
+        from_youtube = '> **Lyrics:** [Sri Sathya Sai Bhajans]' in new
+        if from_youtube:
+            done = [d for d in done if d not in ('Lyrics', 'Meaning')]
+        lyr = values.get('lyrics')
+        if lyr and not from_youtube and b.get('lyrics') != lyr and lyrics_similarity(lyr, b.get('lyrics')) >= 0.5:
+            new = replace_section(new, 'Lyrics', [lyr])
+            done.append('Lyrics'); filled['Lyrics'] += 1
+        mean = values.get('meaning')
+        if mean and not b.get('meaning'):
+            new = add_meaning(new, mean)
+            done.append('Meaning'); filled['Meaning'] += 1
+        elif mean and not from_youtube and b.get('meaning') != mean:
+            new = replace_section(new, 'Meaning', [mean])
             done.append('Meaning'); filled['Meaning'] += 1
         lines = tracks_lines(tracks)
         if lines and done:

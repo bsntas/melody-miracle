@@ -1,6 +1,8 @@
-# Sathya Sanathana Nithya Niranjana Bhaktha
+# Sathya Sanathana Nithya Niranjana Bhaktha Parayana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-sanathana-nithya-niranjana-bhaktha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M5esvok40u4)
 
 ## Details
 
@@ -25,16 +27,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R1 / C# (higher octave)* West
 ## Lyrics
 
 Sathya Sanathana Nithya Niranjana Bhaktha Parayana Narayana
-Govinda Govinda Narayana (2)
+Govinda Govinda Narayana
+Govinda Govinda Narayana
 Narayana Sai Narayana
-Parthi Purandara Narayana [ Govinda Govinda ... ]
+Parthi Purandara Narayana
+Govinda Govinda Narayana
+Govinda Govinda Narayana
 
 ## Lyrics (Devanagari)
 
 सत्य सनातन नित्य निरंजन भक्त परायण नारायण
-गोविंद गोविंद नारायण (2)
+गोविंद गोविंद नारायण
+गोविंद गोविंद नारायण
 नारायण साई नारायण
-पर्ती पुरंदर नारायण [ गोविंद गोविंद ... ]
+पर्ती पुरंदर नारायण
+गोविंद गोविंद नारायण
+गोविंद गोविंद नारायण
 ## Meaning
 
 Glory to You, O Lord Sai of Parthi, You are verily Lord Narayana. You are the indweller of Your devotees who chant Your name at all times. You are the personification of Truth and Purity.

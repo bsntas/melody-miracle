@@ -1,6 +1,8 @@
 # Srinivasa Venkatesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/srinivasa-venkatesha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TTdUqRFThc0)
 
 ## Details
 
@@ -25,9 +27,12 @@ Lowest Note: M1 / FHighest Note: G1 / E♭ (higher octave)* Western notes are in
 ## Lyrics
 
 Srinivasa Venkatesha
-Shritha Jana Paripala Sayeesha [ Srinivasa ... ]
-Tirumala Giri Vasa Govinda
+Shrita Jana Paripala Saisha
+Tirupati Giri Vasa Govinda
 Garuda Vahana Govinda Govinda
+Govinda Govinda Srinivasa Govinda
+Govinda Govinda Shirdi Vasa Govinda
+Govinda Govinda Parthi Vasa Govinda
 Govinda Govinda Srinivasa Govinda
 Govinda Govinda Shirdi Vasa Govinda
 Govinda Govinda Parthi Vasa Govinda
@@ -35,9 +40,12 @@ Govinda Govinda Parthi Vasa Govinda
 ## Lyrics (Devanagari)
 
 श्रीनिवास वेंकटेश
-श्रित जन परिपाल साईश [ श्रीनिवास ... ]
-तिरुमल गिरि वास गोविंद
+श्रित जन परिपाल साईश
+तिरुपति गिरि वास गोविंद
 गरुड वाहन गोविंद गोविंद
+गोविंद गोविंद श्रीनिवास गोविंद
+गोविंद गोविंद शिरडी वास गोविंद
+गोविंद गोविंद पर्ती वास गोविंद
 गोविंद गोविंद श्रीनिवास गोविंद
 गोविंद गोविंद शिरडी वास गोविंद
 गोविंद गोविंद पर्ती वास गोविंद

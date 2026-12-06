@@ -1,6 +1,8 @@
 # Sundara Sundara Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-sundara-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8RPLKofZqAI)
 
 ## Details
 
@@ -28,21 +30,21 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 Sundara Sundara Vinayaka
 Shubha Mangala Dayaka Vinayaka
 Vighna Koti Hara Vimala Gajanana
-Sakala Vighna Hara Sai Gajanana
+Sakala Vighna Hara Pahi Gajanana
 Eshwari Nandana Parthi Gajanana
-Jai Jai Ganesha Jai Sri Ganesha (4)
+Jai Jai Ganesha Jai Shri Ganesha (4)
 
 ## Lyrics (Devanagari)
 
 सुंदर सुंदर विनायक
 शुभ मंगल दायक विनायक
 विघ्न कोटि हर विमल गजानन
-सकल विघ्न हर साई गजानन
+सकल विघ्न हर पाहि गजानन
 ईश्वरी नंदन पर्ती गजानन
 जय जय गणेश जय श्री गणेश (4)
 ## Meaning
 
-Victory to Lord Ganesha who is very beautiful, who bestows everything good and auspicious. He is the remover of millions of obstacles that come in our way. He is the elephant-faced son of Parvathi and is verily Lord Sai who resides in Parthi.
+O Beautiful Lord Ganesha who bestows everything good and auspicious. Who removes millions of obstacles that may come in our way and protects us. O Son of Goddess Parvathi, who resides in Parthi, victory to You.
 
 ## Audio
 

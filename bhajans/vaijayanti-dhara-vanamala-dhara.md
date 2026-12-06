@@ -1,6 +1,8 @@
-# Vaijayanti Dhara Vanamala Dhara
+# Vaijayanthidhara Vanamaladhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vaijayanti-dhara-vanamala-dhara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o0-M6jSZTuc)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Vaijayanti Dhara Vanamala Dhara
-Shankha Chakra Dhara Peetambara Dhara [ Vaijayanti Dhara ... ]
-Sri Kara Purandara Giridhara Naagara
+Vaijayantidhara Vanamaladhara
+Shankha Chakra Dhara Peetambara Dhara
+Sri Kara Purandara Giridhara Nagara
 Muralidhara Ghana Shyama Manohara
 
 ## Lyrics (Devanagari)
 
-वैजयंती धर वनमाला धर
-शंख चक्र धर पीताम्बर धर [ वैजयंती धर ... ]
-श्री कर पुरंदर गिरिधर नागर
+वैजयन्तीधर वनमालाधर
+शंख चक्र धर पीताम्बर धर
+श्री कर पुरंदर गिरिधर नगर
 मुरलीधर घन श्याम मनोहर
 ## Meaning
 
-Glory to the dark-hued Lord Krishna who wears a garland of flowers and plays the enchanting flute. Wearing the golden robe, He is Lord Vishnu who holds the Discus (time) and the Conch (the sound Om). He is the Indweller who confers auspiciousness.
+Glory to the dark-hued Lord Krishna who wears a garland of flowers and plays the enchanting flute. Wearing the golden robe, He is Lord Vishnu who holds the Discus (time) and the Conch (the sound Om). He is the Indweller who confers auspiciousness.
 
 ## Audio
 

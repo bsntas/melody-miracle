@@ -1,6 +1,8 @@
 # Hey Vishwa Janani Sri Sai Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-vishwa-janani-sri-sai-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3lh5vtJrp58)
 
 ## Details
 
@@ -25,10 +27,11 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Hey Vishwa Janani Sri Sai Janani
-Bhavani Jagadambe Ma (2)
+Bhavani Jagadambe Maa (2)
 Tribhuvana Palini Hey Karunamayi
 Uma Sharadamba (2)
-Raksha Karo Sai Ma
+Raksha Karo Sai Maa
+Mujhe Kripa Karo Sai Maa
 
 ## Lyrics (Devanagari)
 
@@ -37,6 +40,7 @@ Raksha Karo Sai Ma
 त्रिभुवन पालिनी हे करुणामयी
 उमा शारदाम्बा (2)
 रक्षा करो साई माँ
+मुझे कृपा करो साई माँ
 ## Meaning
 
 Protect us O Mother Sai, You are the creator of this Earth, the sustainer of the three worlds and the personification of compassion. O Mother, You are known by the names such as Bhavani, Uma and Sharada.

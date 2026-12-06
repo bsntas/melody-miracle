@@ -38,7 +38,7 @@ Namostuthey Namostuthey
 नमोस्तुते नमोस्तुते
 ## Meaning
 
-Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousness. You bestow knowledge to all, Oh Lord of Ganaas, You destroy the obstacles in our lives. Oh son of Goddess Gowri (Parvathi), You are worshipped by the entire Universe. Salutations to You, Oh Lord Vighneshwara.
+Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousness. You bestow knowledge to all, Oh Lord of Ganaas, You destroy the obstacles in our lives. Oh son of Goddess Gowri (Parvathi), You are worshipped by the entire Universe. Salut
 
 ## Audio
 
@@ -65,6 +65,7 @@ Oh Lord Vinayaka (Lord Ganesha), You fulfill our wishes and bestow auspiciousnes
 - **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649565590.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data-sung-by-ananth-v-s)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/243_Siddhi%20Vinayaka%20Mangala%20Data.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694236412218.mp3) · [Source](https://www.sssmediacentre.org/listen/siddhi-vinayaka-mangala-data-sung-by-s-ravi-kumar)
+- Filled in from here: Meaning
 
 ---
 

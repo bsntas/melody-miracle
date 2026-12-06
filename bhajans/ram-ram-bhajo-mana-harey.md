@@ -1,6 +1,8 @@
-# Ram Ram Bhajo Mana Harey
+# Ram Ram Bhajoman Hare Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ram-ram-bhajo-mana-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=votjQoQqhiQ)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Ram Ram Bhajo Mana Harey Harey
-Sai Ram Bhajo Mana Harey Harey [ Ram Ram ... ]
-Raghupathi Raja Rama Ram
-Patitha Pavana Sita Ram [ Sai Ram ... ]
+Ram Ram Bhajoman Hare Hare
+Sai Ram Bhajoman Hare Hare
+Raghupati Raja Rama Ram
+Patita Pavana Sita Ram
+Sai Ram Bhajoman Hare Hare
 
 ## Lyrics (Devanagari)
 
-राम राम भजो मन हरे हरे
-साई राम भजो मन हरे हरे [ राम राम ... ]
+राम राम भजमन हरे हरे
+साई राम भजमन हरे हरे
 रघुपति राजा राम राम
-पतित पावन सीता राम [ साई राम ... ]
+पतित पावन सीता राम
+साई राम भजमन हरे हरे
 ## Meaning
 
-O mind, worship Lord Rama of the Raghu Dynasty. The Lord of Sita, Lord Rama, destroys sins and evil, uplifts and liberates the penitent. Chant the name of Lord Sai who is verily Lord Rama.
+O mind! worship Lord Rama of the Raghu Dynasty. The Lord of Sita, Lord Rama, destroys sins and evil, uplifts and liberates the penitent.
 
 ## Audio
 

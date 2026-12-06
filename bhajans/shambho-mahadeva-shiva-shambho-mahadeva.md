@@ -35,7 +35,7 @@ Om Namah Shivaya Om Om Namah Shivaya Om
 ॐ नमः शिवाय ॐ ॐ नमः शिवाय ॐ
 ## Meaning
 
-Sing the glory of Lord Shiva who is also called Shambho and Mahadeva. He is the one who destroys the fear of the materialistic world.
+I seek refuge in Lord Shiva who is the supreme God. I offer myself to the one who is the destroyer of ignorance, who manifests as the existence and who is the embodiment of auspiciousness.
 
 ## Audio
 
@@ -69,6 +69,7 @@ Sing the glory of Lord Shiva who is also called Shambho and Mahadeva. He is th
 - **Album** (Mata Mata): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_MATA_MATA_07_SHAMBO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-hara-haraya-5f6d81e29e4c999cabb09663)
 - **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_65_SHIVA_SHAMBHO_MAHADEVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-hara-haraya-5f6d81e29e4c999cabb09665)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_079_Shambo%20Mahadeva%20Shiva%20Shambo%20Mahadeva.mp3) · [Source](https://www.sssmediacentre.org/listen/shambho-mahadeva-shiva-shambho-mahadeva-hara-haraya-5f6d81e29e4c999cabb0966c)
+- Filled in from here: Meaning
 
 ## Video
 

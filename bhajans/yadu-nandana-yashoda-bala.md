@@ -1,6 +1,8 @@
 # Yadu Nandana Yashoda Bala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/yadu-nandana-yashoda-bala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aYEunHwhy1s)
 
 ## Details
 
@@ -24,17 +26,19 @@ Notes:S R2 G2 M1 P D2 SS N1 D2 P M1 G2 M1 R2 G1 R2 SIn the Key of C:C D E F G A 
 
 ## Lyrics
 
-Yadu Nandana Yashoda Bala
-Madhava Keshava [ Yadu Nandana ... ]
+Yadunandana Yashoda Bala
+Madhava Keshava
 Mathura Natha Mama Sai Natha
-Mandara Giridhara Madhusudhana Hey
+Mandara Giridhari Madhusudana Hey
+Mandara Giridhari Madhusudana
 
 ## Lyrics (Devanagari)
 
-यदु नंदन यशोदा बाल
-माधव केशव [ यदु नंदन ... ]
+यदुनंदन यशोदा बाल
+माधव केशव
 मथुरा नाथ मम साई नाथ
-मंदार गिरिधर मधुसूदन हे
+मंदार गिरिधारी मधुसूदन हे
+मंदार गिरिधारी मधुसूदन
 ## Meaning
 
 Glory be to You, Oh Lord Krishna, the son of Yadu dynasty, the son of Yashoda, You are the Lord Madhava and Keshava, the one who held aloft the hillock Mandara, You are the destroyer of the demon Madhu.

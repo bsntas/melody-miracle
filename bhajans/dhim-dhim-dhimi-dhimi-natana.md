@@ -1,6 +1,8 @@
-# Dhim Dhim Dhimi Dhimi Natana
+# Dhim Dhim Dhimi Dhimi Natana Shiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/dhim-dhim-dhimi-dhimi-natana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y6ppe5DDVXI)
 
 ## Details
 
@@ -26,20 +28,28 @@ Lowest Note: G2 / EHighest Note: M1 / F (higher octave)* Western notes are in th
 
 Dhim Dhim Dhimi Dhimi Natana Shiva
 Tandava Keli Vilasa Shiva
+Om Dhim Dhim Dhimi Dhimi Natana Shiva
 Leela Manusha Vesha Shiva
-Lingodhbhavakara Sai Shiva (Atma)
+Lingodbhavakara Sai Shiva
+Atma Lingodbhavakara Sai Shiva
 Sai Shiva Hara Bala Shiva
 
 ## Lyrics (Devanagari)
 
 धिम् धिम् धिमि धिमि नटन शिव
 तांडव केलि विलास शिव
+ॐ धिम् धिम् धिमि धिमि नटन शिव
 लीला मानुष वेष शिव
-लिंगोद्भवकर साई शिव (आत्मा)
+लिंगोद्भवकर साई शिव
+आत्मा लिंगोद्भवकर साई शिव
 साई शिव हर बाल शिव
 ## Meaning
 
-Lord Shiva's rhythmical dance is referred to here as 'Dhim Dhim Dhimi'. He performs the cosmic dance, Tandava and has taken the human form, which is like a sport (leela) for Him. Glory to Sathya Sai, our young Shiva, who brings out the Lingam from within, by His Divine Will.
+O dancing Shiva of thundering steps!
+O Shiva who revels in the cosmic dance!
+You sport a human form!
+You manifest the Atma Linga, O Sai Shiva!
+O Sai Shiva! Hara! O Bala Shiva!
 
 ## Audio
 

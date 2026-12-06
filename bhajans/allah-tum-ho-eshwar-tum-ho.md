@@ -1,6 +1,8 @@
 # Allah Tum Ho Eshwar Tum Ho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/allah-tum-ho-eshwar-tum-ho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=X5-a_TouN5c)
 
 ## Details
 
@@ -27,26 +29,22 @@ Lowest Note: m1 / F (lower octave)Highest Note: P / G* Western notes are in the 
 
 Allah Tum Ho Eshwar Tum Ho
 Tum Hi Ho Ram Rahim
-Merey Ram Merey Ram Ram Rahim
 Yesu Tum Ho Nanak Tum Ho
-Zohrashtra Bhi Ho Mahavir Tum Ho
-Gautama Buddha Karim [ Merey Ram ... ]
-
-Merey Ram Merey Ram Ram Rahim (3)
+Zohrashtra Bhi Ho Mahaveer Tum Ho
+Gautama Buddha Karim
+Mere Ram Mere Ram Ram Rahim (3)
 
 ## Lyrics (Devanagari)
 
 अल्लाह तुम हो ईश्वर तुम हो
 तुम ही हो राम रहीम
-मेरे राम मेरे राम राम रहीम
 येसु तुम हो नानक तुम हो
 ज़ोहराष्ट्र भी हो महावीर तुम हो
-गौतम बुद्ध करीम [ मेरे राम ... ]
-
+गौतम बुद्ध करीम
 मेरे राम मेरे राम राम रहीम (3)
 ## Meaning
 
-Oh Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zohrashtra, Mahavir, Gautama Buddha.
+O Lord! You are Allah, Eshwar, Rama, Rahim, Jesus, Guru Nanak, Zoroastra, Mahaveer, Gautama Buddha. O my Lord Ram, Rahim.
 
 ## Audio
 

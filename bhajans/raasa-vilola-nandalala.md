@@ -39,7 +39,7 @@ Nandalala Sai Nandalala (2)
 नंदलाल साई नंदलाल (2)
 ## Meaning
 
-Chant the name of the son of Nanda, Lord Krishna, who is fond of the Raasa leela (divine folk dance with Gopis). The Lord of Radha, is the one who steals the hearts of devotees.
+Radha's Krishna, darling son of Nanda, stealer of butter, who danced with the gopis.
 
 ## Audio
 
@@ -72,6 +72,7 @@ Chant the name of the son of Nanda, Lord Krishna, who is fond of the Raasa leela
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_362_RAAS_VILOLA_NANDLALA.mp3) · [Source](https://www.sssmediacentre.org/listen/rasa-vilola-nandalala-5f6d81e29e4c999cabb09501)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1611997600101.mp3) · [Source](https://www.sssmediacentre.org/listen/rasa-vilola-nandalala-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_218_RAAS_VILOLA_NANDLALA.mp3) · [Source](https://www.sssmediacentre.org/listen/rasa-vilola-nandalala-5f6d81e29e4c999cabb09502)
+- Filled in from here: Meaning
 
 ---
 

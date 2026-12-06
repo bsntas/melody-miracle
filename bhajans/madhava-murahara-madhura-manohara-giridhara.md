@@ -1,6 +1,8 @@
-# Madhava Murahara Madhura Manohara Giridhara
+# Madhava Murahara Madhura Manohara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhava-murahara-madhura-manohara-giridhara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qFb3lK09VC8)
 
 ## Details
 
@@ -24,24 +26,32 @@ Lowest Note: d2 / A (lower octave)Highest Note: D2 / A* Western notes are in the
 
 ## Lyrics
 
+Hey Giridhara Gopala(3)
+
 Madhava Murahara Madhura Manohara Giridhara Gopala
-Hey Giridhara Gopala Hey Giridhara Gopala Hey Giridhara Gopala
-Nanda Kumara Navaneetha Chora Brindavana Sanchara
-Bhakthoddhara Bala Gopala Giridhara Gopala [ Hey Giridhara Gopala ... ]
-Murali Lola Munijana Pala Radha Hrudaya Vihara
-Navaneetha Chora Nanda Kumara Giridhara Gopala [ Hey Giridhara Gopala ... ]
+
+Nandakumara Navaneetchora
+Vrindavana Sanchara
+Bhaktoddhaara Balagopala( Giridhara Gopala)
 
 ## Lyrics (Devanagari)
 
+हे गिरिधर गोपाल(3)
+
 माधव मुरहर मधुर मनोहर गिरिधर गोपाल
-हे गिरिधर गोपाल हे गिरिधर गोपाल हे गिरिधर गोपाल
-नंद कुमार नवनीत चोर बृन्दावन संचार
-भक्तोद्धार बाल गोपाल गिरिधर गोपाल [ हे गिरिधर गोपाल ... ]
-मुरली लोल मुनिजन पाल राधा हृदय विहार
-नवनीत चोर नंद कुमार गिरिधर गोपाल [ हे गिरिधर गोपाल ... ]
+
+नंदकुमार नवनीतचोर
+वृन्दावन संचार
+भक्तोद्धार बालगोपाल( गिरिधर गोपाल)
 ## Meaning
 
-Sing continuously the glories of Lord Krishna, the one who lifted the Govardhan Hill to protect His tribesmen from the wrath of Lord Indra in the form of downpour of rain. He is the son of Nanda, with a bewitching form, who moves about in Brindavan and who liberates His devotees. He loves playing the Flute and is the protector of sages. He is adorned with garlands of 'Kausthubha' jewel and pearls. He is the protector of cows and is dear to the Gopis. He resides in the heart of Radha. He is the one who stole butter (hearts) from the Gopis.
+The mere utterance of various names of the Lord brings unspeakable joy.
+
+ Lord Krishna, killer of demon Mura, holds the mountain on his little finger and mesmerises everyone with His sweet form of love. Grasping his Divinity is beyond the scope of this worldly knowledge.
+
+The divine child of Nanda maharaja (king), stealer of fresh butter (clarified hearts of devotees), the one who moves around in the holy town of Vrindavan, the one who uplifts the devotees from their illusionary existence is the lord gopala (divine cowherd)
+
+He wears the garland with dazzling kaustubha gem on his incomparable  beautiful form which never ever gets separated from the heart of Radha. Filling His flute with divine melody and protecting and guiding the noble people in their spiritual pursuits the lord has established himself as the embodiment of love.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Jaya Guru Jaya Guru Sai
+# Jaya Guru Jaya Guru Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-guru-jaya-guru-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=azV3r_Vrhow)
 
 ## Details
 
@@ -25,21 +27,23 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Jaya Guru Jaya Guru Sai Ram
-Jagat Guru Sathya Sai Ram [ Jaya Guru ... ]
+Jagadguru Sathya Sai Ram
 Brahma Vishnu Shiva Sai Ram
 Parabrahma Roopa Sai Ram
-Mata Pitha Guru Sai Ram [ Jagat Guru ... ]
+Mata Pita Guru Sai Ram
+Jagadguru Sathya Sai Ram
 
 ## Lyrics (Devanagari)
 
 जय गुरु जय गुरु साई राम
-जगत गुरु सत्य साई राम [ जय गुरु ... ]
+जगद्गुरु सत्य साई राम
 ब्रह्म विष्णु शिव साई राम
 परब्रह्म रूप साई राम
-माता पिता गुरु साई राम [ जगत गुरु ... ]
+माता पिता गुरु साई राम
+जगद्गुरु सत्य साई राम
 ## Meaning
 
-Prostrations to Lord Sathya Sai Rama, the Divine Preceptor of the Universe. He is the Mother, Father, Preceptor as well as Creator (Brahma), Sustainer (Vishnu), Destroyer (Shiva) and is the very embodiment of the Supreme One.
+Prostrations to Sathya Sai Rama, the Universal Guru. He is the Mother, Father, Preceptor as well as Creator, Sustainer and Destroyer. He is the personification of Absolute Godhead.
 
 ## Audio
 

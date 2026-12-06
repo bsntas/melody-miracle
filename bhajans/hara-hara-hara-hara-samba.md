@@ -1,6 +1,8 @@
-# Hara Hara Hara Hara Samba
+# Hara Hara Hara Hara Samba Shiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hara-hara-hara-hara-samba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yRc7pvkb0Ko)
 
 ## Details
 
@@ -27,8 +29,9 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 Hara Hara Hara Hara Samba Shiva
 Vibhuti Sundara Sai Shiva
 Gangadhara Hara Gowri Shiva
-Trishoola Dhari Trinetra Shiva
-Parthi Puri Paramesha Shiva [ Vibhuti Sundara ... ]
+Trishula Dhari Trinetra Shiva
+Parthi Puri Paramesha Shiva
+Vibhuti Sundara Sai Shiva
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +39,11 @@ Parthi Puri Paramesha Shiva [ Vibhuti Sundara ... ]
 विभूति सुंदर साई शिव
 गंगाधर हर गौरी शिव
 त्रिशूल धारी त्रिनेत्र शिव
-पर्ती पुरी परमेश शिव [ विभूति सुंदर ... ]
+पर्ती पुरी परमेश शिव
+विभूति सुंदर साई शिव
 ## Meaning
 
-Chant the name of Shiva the three-eyed destroyer of evil. He bears the Ganges and the trident; chant the name of Sai Shiva of Parthi Who is adorned with holy ash.
+Lord Shiva (embodiment of auspiciousness) in Divine communion with Mother Goddess  is the remover of all sufferings. He holds mother Ganga in his divine matted hairs and has mother Gauri (one with dazzling splendor) as his consort. He holds the trident and has a third eye on his forehead. He is the supreme Lord who has incarnated as Sai of Puttaparthi. He is full of divine charm and glory (vibhuti).
 
 ## Video
 

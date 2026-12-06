@@ -1,6 +1,8 @@
 # Sheetala Charanam Komala Charanam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sheetala-charanam-komala-charanam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sSQ4HlI1Mww)
 
 ## Details
 
@@ -24,22 +26,24 @@ Lowest Note: n2 / B (lower octave)Highest Note: N2 / B* Western notes are in the
 
 ## Lyrics
 
-Sheetala Charanam Komala Charanam, Manjula Charanam Mama Guru Charanam
+Sheetala Charanam Komala Charanam
+Manjula Charanam Mama Guru Charanam
 Mrudula Charanam Anugraha Charanam
 Sadguru Charanam Sada Smarami
-Prema Daata Sai Guru Natha
+Prem Daata Sai Guru Natha
 Pavana Charanam Sada Bhajami
 
 ## Lyrics (Devanagari)
 
-शीतल चरणम् कोमल चरणम्, मंजुल चरणम् मम गुरु चरणम्
+शीतल चरणम् कोमल चरणम्
+मंजुल चरणम् मम गुरु चरणम्
 मृदुल चरणम् अनुग्रह चरणम्
 सद्गुरु चरणम् सदा स्मरामि
 प्रेम दाता साई गुरु नाथ
 पावन चरणम् सदा भजामि
 ## Meaning
 
-The Feet of my Divine Preceptor Sai are cool and soft, are tender to touch and are full of grace. Let us all meditate and offer our prayers to these holy Feet, which always shower love and grace.
+The feet of my preceptor is cooling and soft, they are tender to touch and they are full of grace. Let us all meditate and offer our prayers to these holy feet, which always shower love and grace.
 
 ## Audio
 

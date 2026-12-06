@@ -1,6 +1,8 @@
-# Pavana Sutha Hanuman Ki Jai
+# Pavana Suta Hanuman Ki Jai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pavana-sutha-hanuman-ki-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IZT60Bn7qiI)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 ## Lyrics
 
-Pavana Sutha Hanuman Ki Jai
-Sita Pathi (Siyavar) Ramachandra Ki Jai [ Pavana Sutha ... ]
-Parakrama Anjaneya Ki Jai (2)
-Parthi Puri Sai Nath Ki Jai (2)
+Pavana Suta Hanuman Ki Jai
+Sita Pathi Ramachandra Ki Jai
+Parakrama Anjaneya Ki Jai
+Parthi Puri Sai Nath Ki Jai
 
 ## Lyrics (Devanagari)
 
 पवनसुत हनुमान की जय
-सीता पति (सियावर) रामचंद्र की जय [ पवनसुत ... ]
-पराक्रम आंजनेय की जय (2)
-पर्ती पुरी साई नाथ की जय (2)
+सीता पति रामचंद्र की जय
+पराक्रम आंजनेय की जय
+पर्ती पुरी साई नाथ की जय
 ## Meaning
 
-Victory to Hanuman, the son of the wind God, victory to the chosen Lord of Sita, Lord Ram, victory to the mighty son of Anjana Devi, victory to the Lord of Parthi, Sai Nath.
+Victory to Hanuman, the son of wind God, Victory to the chosen Lord of Sita, Lord Ram, Victory to the mighty son of Anjana Devi, Victory to the Lord of Parthi, Sai Nath.
 
 ## Audio
 

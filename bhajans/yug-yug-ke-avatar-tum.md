@@ -1,6 +1,8 @@
-# Yug Yug Ke Avatar Tum
+# Yug Yug Ke Avatar Tumhi Ho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/yug-yug-ke-avatar-tum)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fzl6ObJfMBM)
 
 ## Details
 
@@ -24,11 +26,12 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 ## Lyrics
 
 Yug Yug Ke Avatar Tum Hi Ho
-Merey Ram Merey Shyam Shirdi Sai Parthi Ram
+Mere Ram Mere Shyam Shirdi Sai Parthi Ram
 Jag Ke Palanhaar Tum Hi Ho
-Allah Eshwara Terey Naam
+Allah Eshwara Tere Nam
 Sab Ko Sanmati Do Bhagawan
-Allah Eshwar Terey Naam Shirdi Sai Parthi Ram [ Jag Ke ... ]
+Allah Eshwar Tere Naam Shirdi Sai Parthi Ram
+Jag Ke Palanhaar Tum Hi Ho
 
 ## Lyrics (Devanagari)
 
@@ -37,10 +40,11 @@ Allah Eshwar Terey Naam Shirdi Sai Parthi Ram [ Jag Ke ... ]
 जग के पालनहार तुम ही हो
 अल्लाह ईश्वर तेरे नाम
 सब को सन्मति दो भगवान
-अल्लाह ईश्वर तेरे नाम शिरडी साई पर्ती राम [ जग के ... ]
+अल्लाह ईश्वर तेरे नाम शिरडी साई पर्ती राम
+जग के पालनहार तुम ही हो
 ## Meaning
 
-O Lord Sai of Shirdi and Parthi, You have incarnated from age to age, You are my Lord Rama and my Lord Krishna. You are the protector of this Universe. You are hailed by many names such as Allah and Eshwar (Shiva). O Lord Sai Rama of Shirdi and Parthi, bless us all with wisdom.
+Oh Lord of Shirdi and Parthi, you have incarnated from age to age, you are my Lord Rama and my Lord Krishna. You are the ruler of this Universe. Allah and Eshwar are your names. Bless us with wisdom O Lord, the  Lord of Shirdi and Parthi!
 
 ## Audio
 

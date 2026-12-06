@@ -1,6 +1,8 @@
 # Rama Rama Sai Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-sai-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_JTTjvdfU9A)
 
 ## Details
 
@@ -26,8 +28,9 @@ Lowest Note: n2 / B (lower octave)Highest Note: D2 / A* Western notes are in the
 ## Lyrics
 
 Rama Rama Sai Rama
-Parthi Pureesha Sai Ram [ Rama Rama ... ]
-Madhura Manohara Sundara Naam
+Parthipurisha Sai Ram
+Rama Rama Sai Rama
+Madhura Manohara Sundara Nam
 Shyamala Komala Nayanabhi Ram
 Ravikula Mandana Rajana Ram
 Parama Pavana Mangala Dham
@@ -35,14 +38,16 @@ Parama Pavana Mangala Dham
 ## Lyrics (Devanagari)
 
 राम राम साई राम
-पर्ती पुरीश साई राम [ राम राम ... ]
+पर्तीपुरीश साई राम
+राम राम साई राम
 मधुर मनोहर सुंदर नाम
 श्यामल कोमल नयनाभिराम
 रविकुल मंडन राजन राम
 परम पावन मंगल धाम
 ## Meaning
 
-Chant the name of Lord Rama and Lord Sai of Puttaparthi. O Lord Rama, nectarine is Thy name. You are exceedingly beautiful and charming with a graceful look. You are the jewel of the Ravi Kula (descendant of the Solar dynasty) and You are the greatest among all kings. Reciting Your name confers auspiciousness.
+Chant the names of Lord Rama and Lord Sai Rama of Puttaparthi.
+The name Rama is verily nectarous, enchanting and beautiful.
 
 ## Audio
 

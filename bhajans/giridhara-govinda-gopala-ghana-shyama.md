@@ -1,6 +1,8 @@
 # Giridhara Govinda Gopala Ghana Shyama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhara-govinda-gopala-ghana-shyama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Nuv9vhnp2Vw)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:S R2 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B C C
 ## Lyrics
 
 Giridhara Govinda Gopala Ghana Shyama Nandalala
-Mana Mohana Madhusudhana Hey Madhava [ Giridhara Govinda ... ]
-Damodara Janardhana Muralidhara Mana Mohana
+Mana Mohana Madhusudana Hey Madhava
+Damodara Janardana Muralidhara Mana Mohana
 Namo Sai Narayanaya Namo Sathya Narayanaya
 Namo Sai Narayanaya
 
 ## Lyrics (Devanagari)
 
 गिरिधर गोविंद गोपाल घन श्याम नंदलाल
-मन मोहन मधुसूदन हे माधव [ गिरिधर गोविंद ... ]
+मन मोहन मधुसूदन हे माधव
 दामोदर जनार्दन मुरलीधर मन मोहन
 नमो साई नारायणाय नमो सत्य नारायणाय
 नमो साई नारायणाय
 ## Meaning
 
-Chant the various names of Lord Krishna, the divine flutist and the beautiful son of Nanda. Lord Krishna with a dark complexion is the slayer of the demon Madhu. Salutations to the Lord Sai who is verily Narayana.
+O Lord, the beloved son of Nanda,  Your divine names are Giridhara,  Govinda,  Gopala and GhanaShyama!
+O Madhava, Madhusudana,  You are so attractive!
+I bow down to Lord Sai Narayana who Himself is Janardana (the one who protects the people),  Damodara (the one who was tied by the rope),  Muralidhara (the one who holds the flute)
 
 ## Audio
 

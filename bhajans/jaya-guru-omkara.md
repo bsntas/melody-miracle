@@ -40,7 +40,7 @@ Parama Guru Sai Pavana Tum Ho
 परम गुरु साई पावन तुम हो
 ## Meaning
 
-Victory to Sadguru Sai, the embodiment of the sacred sound Pranava. You are the verily the Lords Allah, Jesus, Buddha, Zohrashtra and Mahavir. You are the Master and the Supreme Preceptor of all of us.
+Venerable salutations to our Preceptor who is the form of the primordial sound Om, the Creator Brahma, protector Vishnu and destroyer Shiva. Salutations to Sai who is the embodiment of the most Supreme Lord.
 
 ## Audio
 
@@ -62,6 +62,7 @@ Victory to Sadguru Sai, the embodiment of the sacred sound Pranava. You are the 
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954768044.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-sadguru-omkara-sung-by-sumukh-nandan)
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696472304852.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-sadguru-omkara-sung-by-abishek-h)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_085_Jaya%20Guru%20Omkara.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-guru-omkara-5f6d81e29e4c999cabb08eff)
+- Filled in from here: Meaning
 
 ---
 

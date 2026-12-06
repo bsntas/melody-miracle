@@ -1,6 +1,8 @@
-# Namami Sai Pada Pankajam
+# Namami Sai Padapankajam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namami-sai-pada-pankajam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=89TpiETnR14)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: P / GHighest Note: P / G (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Namami Sai Pada Pankajam
-Smarami Sai Naamamrutham
-Bhajami Sai Charanambhujam
+Namami Sai Padapankajam
+Smarami Sai Namamrutham
+Bhajami Sai Charanambujam
 Karomi Sai Sankeertanam
 
 ## Lyrics (Devanagari)
 
-नमामि साई पद पंकजम्
-स्मरामि साई नामामृतम्
-भजामि साई चरणाम्बुजम्
+नमामि साई पदपंकजम
+स्मरामि साई नामामृतम
+भजामि साई चरणाम्बुजम
 करोमि साई संकीर्तनम्
 ## Meaning
 
-Let us worship the Lotus Feet of Lord Sai, meditate upon the nectar of His Name, sing the glory of His Divine Lotus Feet and perform the singing of His glory.
+I bow down to the Lotus feet of Lord Sai. I meditate  upon His nectarous name. I worship His divine Lotus feet. I sing of His infinite glory.
 
 ## Audio
 

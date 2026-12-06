@@ -1,6 +1,8 @@
 # Madhuvan Ke Mohana Murali Bajaiyya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhuvan-ke-mohana-murali-bajaiyya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=drsHVxofOU0)
 
 ## Details
 
@@ -26,20 +28,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R1 / C# (higher octave)* West
 
 Madhuvan Ke Mohana Murali Bajaiyya
 Giridhari Nanda Kumara Kanhaiya
-Ananda Dham Balaram Ji Ke Bhaiyya (2)
+Ananda Dham Balaram Ji Ke Bhaiyya(2)
 Giridhari Nanda Kumara Kanhaiya
 Gopi Manohara Raasa Rachaiya
-Giridhari Nanda Kumara Kanhaiya (2)
+Giridhari Nanda Kumara Kanhaiya(2)
 Giridhari Nanda Kumara Kanhaiya
 
 ## Lyrics (Devanagari)
 
 मधुवन के मोहन मुरली बजैया
 गिरिधारी नंद कुमार कन्हैया
-आनंद धाम बलराम जी के भैया (2)
+आनंद धाम बलराम जी के भैया(2)
 गिरिधारी नंद कुमार कन्हैया
 गोपी मनोहर रास रचैया
-गिरिधारी नंद कुमार कन्हैया (2)
+गिरिधारी नंद कुमार कन्हैया(2)
 गिरिधारी नंद कुमार कन्हैया
 ## Meaning
 

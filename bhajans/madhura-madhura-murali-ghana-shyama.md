@@ -1,6 +1,8 @@
 # Madhura Madhura Murali Ghana Shyama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhura-madhura-murali-ghana-shyama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a5Z7U5a7HV0)
 
 ## Details
 
@@ -26,19 +28,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: D1 / G#* Western notes are in th
 ## Lyrics
 
 Madhura Madhura Murali Ghana Shyama
-Mathuradhipathey Radhey Shyama
+Madhuradhipathe Radhe Shyama
 Surdas Prabhu Hey Giridhari
 Meera Ke Prabhu Hrudaya Vihari
 
 ## Lyrics (Devanagari)
 
 मधुर मधुर मुरली घन श्याम
-मथुराधिपते राधे श्याम
+मधुराधिपते राधे श्याम
 सूरदास प्रभु हे गिरिधारी
 मीरा के प्रभु हृदय विहारी
 ## Meaning
 
-Glory to the dark-complexioned Krishna, Lord of Mathura, the one who resides in everyone's heart and the Lord of Surdas and Meera.
+Very sweet indeed is the Lord who is dark in complexion and plays flute!
+The beloved of Radha is indeed the Lord of sweetness!
+He, the lord of Surdas holds the mountain!
+He, the lord of Meera resides in the heart!
 
 ## Audio
 

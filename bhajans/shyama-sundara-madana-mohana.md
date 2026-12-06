@@ -1,6 +1,8 @@
 # Shyama Sundara Madana Mohana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shyama-sundara-madana-mohana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Naq29wU13Wg)
 
 ## Details
 
@@ -25,7 +27,7 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 ## Lyrics
 
 Shyama Sundara Madana Mohana
-Mora Makuta Dhari
+Mor Makut Dhari
 Madhava Hari Madhava Hari Madhava Giridhari
 
 ## Lyrics (Devanagari)

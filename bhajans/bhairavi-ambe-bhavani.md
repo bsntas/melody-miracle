@@ -1,6 +1,8 @@
 # Bhairavi Ambe Bhavani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhairavi-ambe-bhavani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ThePiow32YE)
 
 ## Details
 
@@ -25,15 +27,15 @@ Lowest Note: n2 / B (lower octave)Highest Note: M1 / F (higher octave)* Western 
 
 ## Lyrics
 
-Bhairavi Ambe Bhavani (Amba)
-Jagadambe Ma Jagat Janani [ Amba Bhairavi ... ]
-Narayani Patitha Pavani
+Bhairavi Ambe Bhavani
+Jagadambe Ma Jagat Janani
+Narayani Patita Pavani
 Parthi Purandari Sai Janani
 
 ## Lyrics (Devanagari)
 
-भैरवी अम्बे भवानी (अम्बा)
-जगदम्बे माँ जगत जननी [ अम्बा भैरवी ... ]
+भैरवी अम्बे भवानी
+जगदम्बे माँ जगत जननी
 नारायणी पतित पावनि
 पर्ती पुरंदरी साई जननी
 ## Meaning

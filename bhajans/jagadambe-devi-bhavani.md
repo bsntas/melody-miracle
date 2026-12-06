@@ -1,6 +1,8 @@
 # Jagadambe Devi Bhavani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagadambe-devi-bhavani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wRA7aqtVEWU)
 
 ## Details
 
@@ -25,21 +27,28 @@ Notes:S R2 G2 P D1 SS D1 P G2 R2 SIn the Key of C:C D E G G# C C G# G E D C
 ## Lyrics
 
 Jagadambe Devi Bhavani
-Jaganmatey Shakthi Durge (2) [ Jagadambe ... ]
+Jagan Mathe Shakthi Durge
 Kumara Gananathamba Kalyani Shyamalamba
-Janani Durge Varadey Mata
-(Amba) Uma Maheshwari Kalavathi [ Jaganmatey ... ]
+Janani Durge Varade Matha
+Uma Maheshwari Kalavathi
+Jagan Mathe Shakthi Durge
 
 ## Lyrics (Devanagari)
 
 जगदम्बे देवी भवानी
-जगन्माते शक्ति दुर्गे (2) [ जगदम्बे ... ]
+जगन माते शक्ति दुर्गे
 कुमार गणनाथाम्ब कल्याणी श्यामलाम्ब
 जननी दुर्गे वरदे माता
-(अम्बा) उमा महेश्वरी कलावती [ जगन्माते ... ]
+उमा महेश्वरी कलावती
+जगन माते शक्ति दुर्गे
 ## Meaning
 
-Bhavani or Durga is the Goddess and Mother of the entire Universe. Chant the various names of Mother Goddess, Janani, Uma Maheshwari, Sharada, Kalyani, Shyamala, Durga and Kalavathi who confer boons to the devotees.
+O Mother of the all beings, the consort of Lord Bhava (Shiva)
+O Mother of the Universe, all-powerful Goddess Durga!
+O Mother of Subramanya and Ganesha, who bestows auspiciousness, the One with black complexion
+O Mother Durga who bestows boons
+O Mother, the consort of Lord Maheshwara, the embodiment of all arts
+O Mother of the Universe, all-powerful Goddess Durga!
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Jaya Jaya Gajanana Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-gajanana-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zW0fRMQu3U4)
 
 ## Details
 
@@ -24,7 +26,7 @@ Notes:In Raga Puriya Dhanashri, the ascending notes are usually rendered as N R 
 ## Lyrics
 
 Jaya Jaya Gajanana Gananatha
-Gowri Nandana Hey Gananatha [ Jaya Jaya ... ]
+Gowri Nandana Hey Gananatha
 Buddhi Pradayaka Hey Gananatha
 Siddhi Vinayaka Hey Gananatha
 Jaya Gananatha Sai Gananatha (4)
@@ -32,13 +34,13 @@ Jaya Gananatha Sai Gananatha (4)
 ## Lyrics (Devanagari)
 
 जय जय गजानन गणनाथ
-गौरी नंदन हे गणनाथ [ जय जय ... ]
+गौरी नंदन हे गणनाथ
 बुद्धि प्रदायक हे गणनाथ
 सिद्धि विनायक हे गणनाथ
 जय गणनाथ साई गणनाथ (4)
 ## Meaning
 
-Sing the praises of the elephant-faced Lord, the Leader of the demigods (Ganas), son of Gowri, who confers intelligence and spiritual powers.
+Sing the praises of the elephant-faced Lord, the Leader of the demigod troops, son of Gowri, who confers Intelligence and spiritual powers.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Shirdi Sai Parthi Sai Hum
+# Shirdi Sai Parthi Sai Hum Ko Deejo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shirdi-sai-parthi-sai-hum)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7DS78ZUNFa8)
 
 ## Details
 
@@ -25,15 +27,19 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Shirdi Sai Parthi Sai Hum Ko Deejo Premamrutha Dhara Premamrutha Dhara
-Tava Seva Ki Avasar Deejo Sathya Sai Mahadev
-Ganamrutha Mey Bhaav Bhi Deejo Prema Sai Bhagawan Prema Sai Bhagawan
+Shirdi Sai Parthi Sai Hum Ko Deejo
+Premamrutha Dhara Premamrutha Dhara
+Tava Seva Ka Avasar Deejo Sathya Sai Mahadev
+Ganamrutha Mey Bhaav Bhi Deejo
+Prema Sai Bhagawan Prema Sai Bhagawan
 
 ## Lyrics (Devanagari)
 
-शिरडी साई पर्ती साई हम को दीजो प्रेमामृत धर प्रेमामृत धर
-तव सेवा की अवसर दीजो सत्य साई महादेव
-गानामृत मे भाव भी दीजो प्रेम साई भगवान प्रेम साई भगवान
+शिरडी साई पर्ती साई हम को दीजो
+प्रेमामृत धर प्रेमामृत धर
+तव सेवा का अवसर दीजो सत्य साई महादेव
+गानामृत मे भाव भी दीजो
+प्रेम साई भगवान प्रेम साई भगवान
 ## Meaning
 
 O Lord Sai of Shirdi and Puttaparthi, please let the perennial stream of Love flow from You to us, O Lord Sathya Sai, please provide us the opportunity to serve You, O Lord Prema Sai, please instill the devotion and Love whenever we sing Your  Glorious Name.

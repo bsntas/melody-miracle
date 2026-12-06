@@ -1,6 +1,8 @@
 # Jaya Jaya Deva Jagadeesha Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-deva-jagadeesha-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_JftuoWEK18)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 ## Lyrics
 
 Jaya Jaya Deva Jagadeesha Deva
-Daya Sagara Sai Deva [ Jaya Jaya Deva ... ]
+Daya Sagara Sai Deva
 Neeraja Nayana Ksheerabdhi Shayana
 Neela Megha Shyama
-Saama Gaana Priya Sarva Dharma Priya Sathya Sai Mahadeva
+Sama Gana Priya Sarva Dharma Priya
+Sathya Sai Mahadeva
 
 ## Lyrics (Devanagari)
 
 जय जय देव जगदीश देव
-दया सागर साई देव [ जय जय देव ... ]
+दया सागर साई देव
 नीरज नयन क्षीराब्धि शयन
 नील मेघ श्याम
-साम गान प्रिय सर्व धर्म प्रिय सत्य साई महादेव
+सम गण प्रिय सर्व धर्म प्रिय
+सत्य साई महादेव
 ## Meaning
 
-Oh Lord Sai, You are the ocean of compassion. You are verily the lotus-eyed Narayana whose abode is that of the ocean of milk, and Krishna whose complexion is deep blue. Oh Sai Mahadeva, You are the lover of the music of Veda and the one who loves all religions equally.
+Victory to the Lord of the Whole World, Sai. You are the ocean of compassion. The One with Lotus shaped eyes, whose abode is the Ocean of Milk and whose complexion is deep blue. O Great Lord Sathya Sai, who loves the music of the Vedas and who loves all religions equally.
 
 ## Audio
 

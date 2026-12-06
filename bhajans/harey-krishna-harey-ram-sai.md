@@ -1,6 +1,8 @@
-# Harey Krishna Harey Ram Sai
+# Hare Krishna Hare Ram Sairam Sairam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/harey-krishna-harey-ram-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3tSAVjqUtkE)
 
 ## Details
 
@@ -24,22 +26,26 @@ Lowest Note: d2 / A (lower octave)Highest Note: M1 / F* Western notes are in the
 
 ## Lyrics
 
-Harey Krishna Harey Ram Sai Ram Sai Ram
-Gopal Govinda (Madhava Mukunda) Bolo Jai Sai Ram
-Hey Parameshwara Parthi Pureeshwara Daya Karo Hey Sai Ram
+Hare Krishna Hare Ram Sai Ram Sai Ram
+Gopal Govinda Bolo Jai Sai Ram
+Madhava Mukunda Bolo Jai Sai Ram
+Hey Parameshwara Parthi Purishwara
+Daya Karo Hey Sai Ram
 Jai Jai Ram Sai Ram Jai Jai Ram
-Jai Jai Ram Sai Ram Jai Jai Ram Bolo [ Jai Jai Ram ... ]
+Jai Jai Ram Sai Ram Jai Jai Ram Bolo
 
 ## Lyrics (Devanagari)
 
 हरे कृष्ण हरे राम साई राम साई राम
-गोपाल गोविंद (माधव मुकुंद) बोलो जय साई राम
-हे परमेश्वर पर्ती पुरीश्वर दया करो हे साई राम
+गोपाल गोविंद बोलो जय साई राम
+माधव मुकुंद बोलो जय साई राम
+हे परमेश्वर पर्ती पूरीश्वर
+दया करो हे साई राम
 जय जय राम साई राम जय जय राम
-जय जय राम साई राम जय जय राम बोलो [ जय जय राम ... ]
+जय जय राम साई राम जय जय राम बोलो
 ## Meaning
 
-Chant the names of the Lord Krishna, Rama, Gopala, Govinda, Madhava and Mukunda (names of Lord Krishna). Bless us O Sai, the Lord of Parthi. You are the Supreme Lord. Victory to Thee, O Sai Rama.
+Chant the names of the Lord Krishna, Rama, Gopala, Govinda, Madhava and Mukunda. Bless us O Sai, the Lord of Parthi, who is the Supreme Lord. Victory to You O Sai Rama.
 
 ## Audio
 

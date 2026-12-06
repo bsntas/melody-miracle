@@ -1,6 +1,8 @@
 # Durga Amba Bhavani Jai Jai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/durga-amba-bhavani-jai-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oclvoGJ8Jas)
 
 ## Details
 
@@ -25,19 +27,23 @@ Notes:S R2 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B C C
 ## Lyrics
 
 Durga Amba Bhavani Jai Jai Durga Amba Bhavani
-Sankata Harini Mangala Karini
-Pranava Swaroopini Mata Jai Jai
+Mangala Karini Sankata Harini
+Pranava Swarupini Mata Jai Jai
+Durga Amba Bhavani Jai Jai
 Durga Amba Bhavani
 
 ## Lyrics (Devanagari)
 
 दुर्गा अम्बा भवानी जय जय दुर्गा अम्बा भवानी
-संकट हरिणी मंगल कारिणी
+मंगल कारिणी संकट हरिणी
 प्रणव स्वरूपिणी माता जय जय
+दुर्गा अम्बा भवानी जय जय
 दुर्गा अम्बा भवानी
 ## Meaning
 
-Victory to goddess Durga, glorified by the names Amba and Bhavani, the annihilator of miseries, bestower of auspiciousness and the embodiment of the primordial sound Om.
+Victory to Mother Durga (Destroyer of evil qualities) who is the source of existence.
+She confers auspiciousness and removes sufferings. She is the embodiment of primordial sound (Om) .
+Victory to that Divine Mother!
 
 ## Audio
 

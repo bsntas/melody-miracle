@@ -1,6 +1,8 @@
 # Jaya Jaya Girija Bala Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-girija-bala-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6uGfEZ0HCVk)
 
 ## Details
 
@@ -26,21 +28,21 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Jaya Jaya Girija Bala Gajanana
-Jaya Shiva Shankara Parvathi Nandana [ Jaya Jaya Girija ... ]
+Hey Shiva Shankara Parvathi Nandana
 Vighna Vinashaka Vimala Gajanana
-Sharavana Sevitha Sumukha Gajanana
-Tava Pada Sharanam Sharanam Gajanana
+Sharavana Sevita Sumukha Gajanana
+Tava Pada Charanam Sharanam Gajanana
 
 ## Lyrics (Devanagari)
 
 जय जय गिरिजा बाल गजानन
-जय शिव शंकर पार्वती नंदन [ जय जय गिरिजा ... ]
+हे शिव शंकर पार्वती नंदन
 विघ्न विनाशक विमल गजानन
 शरवण सेवित सुमुख गजानन
-तव पद शरणम् शरणम् गजानन
+तव पद चरणम् शरणम् गजानन
 ## Meaning
 
-Victory to Lord Ganesha, son of Girija (Mother Parvathi) and Lord Shankara. We surrender at Your feet, O the elephant-faced Lord. You are the supremely pure one who removes obstacles in the spiritual path and are served by brother Lord Sharavana (Subrahmanya).
+Victory to Lord Ganesha, son of Girija (Mother Parvati) and Lord Shankara. We surrender at Your feet, O the Elephant faced Lord. You are the one who removes obstacles in the spiritual path and are served by brother Lord Sharavana (Subramanya).
 
 ## Audio
 

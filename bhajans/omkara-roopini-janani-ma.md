@@ -1,6 +1,8 @@
-# Omkara Roopini Janani Ma
+# Omkara Roopini Janani Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/omkara-roopini-janani-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-lJdmuO7iUk)
 
 ## Details
 
@@ -24,16 +26,18 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F (higher octave)* Weste
 
 ## Lyrics
 
-Omkara Roopini Janani Ma
-Mangala Kaarini Janani Ma [ Omkara Roopini ... ]
-Gaana Vinodini Janani Ma
-Ananda Dayini Janani Ma
-Janani Ma Partheeshwari Ma (2)
+Omkara Roopini Janani Maa
+Mangala Kaarini Janani Maa
+Omkara Roopini Janani Maa
+Gaana Vinodini Janani Maa
+Ananda Daayini Janani Maa
+Janani Maa Partheeshwari Maa (2)
 
 ## Lyrics (Devanagari)
 
 ओंकार रूपिणी जननी माँ
-मंगल कारिणी जननी माँ [ ओंकार रूपिणी ... ]
+मंगल कारिणी जननी माँ
+ओंकार रूपिणी जननी माँ
 गान विनोदिनी जननी माँ
 आनंद दायिनी जननी माँ
 जननी माँ पर्तीश्वरी माँ (2)

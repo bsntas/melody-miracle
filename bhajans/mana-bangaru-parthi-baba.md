@@ -1,6 +1,8 @@
 # Mana Bangaru Parthi Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mana-bangaru-parthi-baba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2AkLMggkLfU)
 
 ## Details
 
@@ -24,19 +26,25 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 ## Lyrics
 
 Mana Bangaru Parthi Baba
-Mana Shringara Vadana Sai [ Mana Bangaru ... ]
+Mana Shringara Vadana Sai
+Mana Bangaru Parthi Baba
 Antaryami Baba
-Sarva Antaryami Sai (Mana)
+Mana Sarvantaryami Sai
 
 ## Lyrics (Telugu)
 
 మన బంగారు పర్తి బాబా
-మన శృంగార వదన సాయి [ మన బంగారు ... ]
+మన శృంగార వదన సాయి
+మన బంగారు పర్తి బాబా
 అంతర్యామి బాబా
-సర్వ అంతర్యామి సాయి (మన)
+మన సర్వాంతర్యామి సాయి
 ## Meaning
 
-Our dearest Baba of Parthi, the indweller of all beings, has a charming face and a golden heart.
+Our Bangaru (most dear), O Baba of Parthi
+Our Sai, the One of enchanting countenance
+Our Bangaru, O Baba of Parthi
+O Baba, who is my Soul
+You are Our Sai, the Indweller in all.
 
 ## Audio
 

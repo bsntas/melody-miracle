@@ -1,6 +1,8 @@
 # Ambika Tanaya Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ambika-tanaya-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8p6BCzU35s0)
 
 ## Details
 
@@ -26,10 +28,10 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 
 Ambika Tanaya Gajanana
 Gajavadana Gananatha Gajanana
-Paahi Ganesha Vinayaka
+Pahi Ganesha Vinayaka
 Tribhuvana Palaka Mangala Dayaka
 Vidya Buddhi Siddhi Pradayaka
-Paahi Ganesha Vinayaka (2)
+Pahi Ganesha Vinayaka (2)
 
 ## Lyrics (Devanagari)
 
@@ -41,7 +43,7 @@ Paahi Ganesha Vinayaka (2)
 पाहि गणेश विनायक (2)
 ## Meaning
 
-O loving son of Mother Parvathi, the elephant-headed Lord Ganesha, kindly protect us. You are the sustainer of the three worlds, the one who confers auspiciousness, knowledge, wisdom and success.
+O loving son of Mother Parvati, the Elephant-headed Lord Ganesha, kindly protect us. You are the sustainer of the three worlds, the one who confers auspiciousness, knowledge, wisdom and success.
 
 ## Audio
 

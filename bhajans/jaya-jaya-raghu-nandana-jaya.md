@@ -1,6 +1,8 @@
-# Jaya Jaya Raghu Nandana Jaya
+# Jaya Jaya Raghunandana Jaya Janaki
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-raghu-nandana-jaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9xFRlEq2w6s)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Jaya Jaya Raghu Nandana Jaya Janaki Jeevana
-Sharanagatha Palana Jaya Jagadodharana [ Jaya Jaya ... ]
-Rajeeva Dala Lochana Jaya Jagadanandana
+Jaya Jaya Raghunandana Jaya Janaki Jeevana
+Sharanagatha Palana Jaya Jagadoddharana
+Jaya Jaya Raghunandana Jaya Janaki Jeevana
+Rajiva Dala Lochana Jaya Jagadanandana
 Rajadhi Raja Ramachandra Sai Jaga Vandana
 
 ## Lyrics (Devanagari)
 
-जय जय रघु नंदन जय जानकी जीवन
-शरणागत पालन जय जगदुद्धारण [ जय जय ... ]
+जय जय रघुनन्दन जय जानकी जीवन
+शरणागत पालन जय जगदुद्धारण
+जय जय रघुनन्दन जय जानकी जीवन
 राजीव दल लोचन जय जगदानन्दन
 राजाधि राजा रामचंद्र साई जग वंदन
 ## Meaning
 
-Extol the lotus-eyed son of Raghu clan, Lord Rama, the very life of Mother Janaki, the sustainer of Universe and protector of those who surrender to Him. He is the king of kings who is the source of delight to the Universe. He is verily Lord Sai who is worshipped by all.
+Extol the son of Raghu, the very life of Mother Janaki, the sustainer of Universe and protector of those who surrender to Him. Victory to the Lotus-eyed One who is the source of delight to the Universe. Salutations to Emperor Ramachandra, who is the King of Kings, worshipped by the Universe.
 
 ## Audio
 

@@ -34,8 +34,8 @@ SCRIPTS = {
     'ta': 'Tamil', 'te': 'Telugu', 'kn': 'Kannada', 'ml': 'Malayalam',
     'bn': 'Bengali', 'pa': 'Gurmukhi', 'gu': 'Gujarati',
 }
-# Language field → Input Tools code. Mixed-language songs are left alone: their
-# English lines would come out as gibberish in the native script.
+# Language field → Input Tools code. Songs mixing two of these are left alone:
+# one language's words would come out garbled in the other's script.
 LANGUAGES = {
     'Sanskrit / Hindi': 'hi', 'Hindi': 'hi', 'Sanskrit': 'hi', 'Sanskrit / Hindi, Awadhi': 'hi',
     'Marathi': 'mr', 'Nepali': 'ne', 'Tamil': 'ta', 'Telugu': 'te', 'Kannada': 'kn',
@@ -46,6 +46,16 @@ UNLABELLED = {
     'asathoma-sath-gamaya': 'hi', 'bhajagovindham-bhajagovindham': 'hi',
     'hari-om-hari-om-hari-1': 'hi', 'jaya-hanuman-sri-hanuman': 'hi', 'sai-gayathri': 'hi',
 }
+
+
+def code_for(language):
+    """Input Tools code for a Language field. A song in one of these languages
+    plus English ("English, Sanskrit / Hindi") counts too: its English lines are
+    kept as they are (is_english below)."""
+    if language in LANGUAGES:
+        return LANGUAGES[language]
+    parts = [p.strip() for p in (language or '').split(',') if p.strip() and p.strip() != 'English']
+    return LANGUAGES.get(parts[0]) if len(parts) == 1 else None
 
 # A word is a run of letters (apostrophes inside, e.g. "Sai'Ram"). Tokens glued
 # to digits — "2x", "x3" — are repeat marks and stay as they are.
@@ -122,7 +132,11 @@ speed low high repeat chorus times line verse slow fast once twice a chant each 
 before end start both group leader second first third tempo then again praise glory
 mother father children called born like towards english version
 translation meaning bestows strength bliss liberation wears golden orange colored robe
-performs astonishing unprecedented deeds good health removes calamities grants faster'''.split())
+performs astonishing unprecedented deeds good health removes calamities grants faster
+across alive always away belong birthday break bring bringing come dearest earth every
+everybody faith feet flow fly gather give grace happiness happy ignited joy lamps leave life
+loves may merge mine need never new november pray precious revealing says see sharing shining
+soul souls spread star take there thread together troubles up way wings words yours you're i'''.split())
 
 
 def is_english(text):
@@ -224,12 +238,12 @@ def main(argv):
             continue
         path = os.path.join(BHAJANS, name)
         content = open(path, encoding='utf-8').read()
-        code = LANGUAGES.get(language_of(content) or '') or UNLABELLED.get(name[:-3])
+        code = code_for(language_of(content)) or UNLABELLED.get(name[:-3])
         lyrics = lyrics_of(content)
         if code and lyrics:
             songs[name[:-3]] = (code, lyrics, path, content)
     for b in catalog:
-        code = LANGUAGES.get(b.get('language') or '') or UNLABELLED.get(b['id'])
+        code = code_for(b.get('language')) or UNLABELLED.get(b['id'])
         if b['id'] not in songs and code and b.get('lyrics') and not os.path.exists(os.path.join(BHAJANS, b['id'] + '.md')):
             songs[b['id']] = (code, b['lyrics'], None, None)
 

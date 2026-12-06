@@ -1,6 +1,8 @@
 # Nandalala Shyama Sundara Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nandalala-shyama-sundara-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=T3GU8Zuj33g)
 
 ## Details
 
@@ -27,9 +29,10 @@ Nandalala Shyama Sundara Nandalala
 Kaustubha Dhari Vanamala Dhara Shyamala Madana Gopala
 Radhey Shyam Radhey Shyam Sai Shyam Sai Shyam
 Radha Madhava Madana Gopala
-Mathura Natha Gopala
+Mathura Nath Gopala
 Parthi Nandana Hrudaya Sanjeevana
-Shyamala Madana Gopala [ Radhey Shyam ... ]
+Shyamala Madana Gopala
+Radhey Shyam Radhey Shyam Sai Shyam Sai Shyam
 
 ## Lyrics (Devanagari)
 
@@ -39,7 +42,8 @@ Shyamala Madana Gopala [ Radhey Shyam ... ]
 राधा माधव मदन गोपाल
 मथुरा नाथ गोपाल
 पर्ती नंदन हृदय संजीवन
-श्यामल मदन गोपाल [ राधे श्याम ... ]
+श्यामल मदन गोपाल
+राधे श्याम राधे श्याम साई श्याम साई श्याम
 ## Meaning
 
 This song praises Lord Sai Krishna as the one who is most charming, the one who wears the jewel Koustubha, one who is the beloved of Radha, the Lord of Mathura and the one who resides in the hearts of His devotees.

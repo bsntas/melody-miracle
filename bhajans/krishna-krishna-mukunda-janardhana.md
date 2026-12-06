@@ -1,6 +1,8 @@
-# Krishna Krishna Mukunda Janardhana
+# Krishna Krishna Mukunda Janardana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-mukunda-janardhana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gwkoB7C8iZU)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Krishna Krishna Mukunda Janardhana
-Krishna Govinda Narayana Hari
-Achyuthananda Govinda Madhava (2)
-Satchidananda Narayana Hari
+Krishna Krishna Mukunda Janardana
+Krishna Govinda Narayana Hare
+Achyutananda Govinda Madhava
+Satchidananda Narayana Hare
 
 ## Lyrics (Devanagari)
 
 कृष्ण कृष्ण मुकुंद जनार्दन
-कृष्ण गोविंद नारायण हरि
-अच्युतानंद गोविंद माधव (2)
-सच्चिदानंद नारायण हरि
+कृष्ण गोविंद नारायण हरे
+अच्युतानंद गोविंद माधव
+सच्चिदानंद नारायण हरे
 ## Meaning
 
-Chant the different names of the imperishable Lord Krishna - Mukunda, Janardhana, Govinda, Narayana and Hari who is verily Truth, Awareness and Bliss.
+Chant the different names of imperishable Lord Krishna, Mukunda, Janardana, Govinda, Narayana, and Hari, who is verily Truth, Awareness and Bliss.
 
 ## Audio
 

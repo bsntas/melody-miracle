@@ -1,6 +1,8 @@
 # Rama Krishna Hari Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-krishna-hari-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1Z5KYe5cMOM)
 
 ## Details
 
@@ -37,7 +39,7 @@ Bhava Bhaya Harana Sai Narayana
 भव भय हरण साई नारायण
 ## Meaning
 
-Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is the protector and the one in whom the downtrodden takes refuge. He is none other than Lord Sai, who protects and liberates us from the bondage of life and death.
+Chant the name of Lord Rama, Krishna, Narayana and Hari. Lord Narayana, who is the protector and the One in whom the downtrodden takes refuge, is none other than Lord Sai Narayana, who protects and liberates us from the bondage of life.
 
 ## Audio
 

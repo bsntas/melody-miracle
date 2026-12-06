@@ -1,6 +1,8 @@
 # Matanga Vadana Ananda Sadana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/matanga-vadana-ananda-sadana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8KwYjoyMhsE)
 
 ## Details
 
@@ -24,21 +26,25 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 ## Lyrics
 
 Matanga Vadana Ananda Sadana
-Mahadeva Shiva Shambho Nandana [ Matanga Vadana ... ]
+Mahadeva Shiva Shambho Nandana
 Maya Vinashaka Mooshika Vahana
-Mata Maheshwari Bhavani Nandana
-Maha Ganapathey Mangala Charana (2)
+Matha Maheshwari Bhavani Nandana
+Maha Ganapatey Mangala Charana
 
 ## Lyrics (Devanagari)
 
 मतंग वदन आनंद सदन
-महादेव शिव शम्भो नंदन [ मतंग वदन ... ]
+महादेव शिव शम्भो नंदन
 माया विनाशक मूषिक वाहन
 माता महेश्वरी भवानी नंदन
-महा गणपते मंगल चरण (2)
+महा गणपते मंगल चरण
 ## Meaning
 
-Salutations to Lord Ganesha, the one with the face of elephant (Matanga), who is the abode of bliss (Ananda), the loving son of Lord Mahadeva (Shiva) the remover of Maya (illusion, ignorance), who rides on the mouse (Mooshika), the beloved son of Goddess Maheshwari (Parvathi), we bow to the Lotus Feet of the Great Lord Ganapathi.
+Oh the elephant-faced Lord Ganesha, the very source of bliss.
+Oh the beloved son of Lord Shiva, the Lord of Lords and the embodiment of auspiciousness.
+Oh Lord, the dispeller of ignorance and who has the mouse as the vehicle.
+Oh the beloved son of Divine Mother who is the consort of Maheswara, and the one who symbolises the virtue of steadfastness and faith.
+Oh Lord Ganapathi, the Lord of Ganas, Thy lotus feet is so auspicious.
 
 ## Audio
 

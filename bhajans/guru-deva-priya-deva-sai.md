@@ -1,6 +1,8 @@
 # Guru Deva Priya Deva Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-deva-priya-deva-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0rEU9eH7ERI)
 
 ## Details
 
@@ -26,23 +28,26 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F (higher octave)* Western n
 ## Lyrics
 
 Guru Deva Priya Deva Sai Deva Dayamaya
-Vibhuti Sundara Shashankha Shekara
-Sai Shankara Daya Karo (2) [ Guru Deva ... ]
+Vibhuti Sundara Shashanka Shekhara
+Sai Shankara Daya Karo (2)
 Gokula Nandana Sai Gopala
-Raghukula Bhooshana Sai Rama
-Hey Madanaantaka Daya Karo (2)
+Raghukula Bhushana Sai Rama
+Hey Madanantaka Daya Karo (2)
 
 ## Lyrics (Devanagari)
 
 गुरु देव प्रिय देव साई देव दयामय
 विभूति सुंदर शशांक शेखर
-साई शंकर दया करो (2) [ गुरु देव ... ]
+साई शंकर दया करो (2)
 गोकुल नंदन साई गोपाल
 रघुकुल भूषण साई राम
-हे मदनांतक दया करो (2)
+हे मदनान्तक दया करो (2)
 ## Meaning
 
-Lord Sai is the merciful and enchanting Guru who is verily Lord Shiva, adorned with Vibhuti and crescent moon on the head. O Sai, You are Shankara, who is merciful, You are Gopala who delights people of Gokula, You are Rama the jewel of Raghu dynasty.
+O Lord Sai, you are my Master, Beloved and the one who is full of compassion.
+O Lord Sai Shankara, the one who is adorned with sacred vibhuti and crescent moon, shower your compassion on me.
+You are the same darling child Krishna (Gopala) who brought joy to Gokul. You are the very ornament of the Raghu dynasty.
+O Lord who destroyed  the earthly desires that resembled (Madana/Manmatha), shower your grace on me.
 
 ## Audio
 

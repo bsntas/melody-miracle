@@ -1,6 +1,8 @@
-# Mythili Pathey Raghu Nandana
+# Mythilipathe Raghu Nandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mythili-pathey-raghu-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yurvwoUdWqw)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Mythili Pathey Raghu Nandana
-Rama Raghava Rajeeva Lochana [ Mythili Pathey ... ]
+Mythilipathe Raghu Nandana
+Rama Raghava Rajeeva Lochana
 Deenavana Hey Karunamaya
 Kamala Nayana Kausalya Tanaya
 
 ## Lyrics (Devanagari)
 
-मैथिली पते रघु नंदन
-राम राघव राजीव लोचन [ मैथिली पते ... ]
+मैथिलीपते रघु नंदन
+राम राघव राजीव लोचन
 दीनावन हे करुणामय
 कमल नयन कौसल्या तनय
 ## Meaning
 
-Glory to the descendant of the Raghu dynasty, Lord Rama, the Lord of Sita, the princess of Mithila. Glory to the lotus-eyed Lord Rama, the protector of the poor, the one filled with compassion and the one who is the son of Queen Kausalya.
+O consort of Sita, the princess of Mithila, the descendant of the Raghu dynasty! O Rama! The Lotus-eyed Lord! The protector of the poor! O Lord filled with Compassion! The Lotus -eyed Lord who is the son of Queen Kausalya!
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Mandir Mey Tum Ram Ho
+# Mandir Mein Tum Ram Ho Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mandir-mey-tum-ram-ho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E2FIMrLtJYY)
 
 ## Details
 
@@ -23,26 +25,24 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 
 ## Lyrics
 
-Mandir Mey Tum Ram Ho Sai
-Masjid Mey Noor Mohammad (Allah Ho Akbar)
-Gurudware Mey Tum Guru Nanak
-Man Mandir Mey Sai Sai
-Bolo Ram Ek Hi Naam
+Mandir Mein Tum Ram Ho Sai
+Masjid Mein Noor Mohammad
+Gurudware Mein Tum Guru Nanak
+Man Mandir Mein Sai Sai
+Bolo Ram Ek Hi Nam
 Sab Mil Bolo Sai Ram
-Bolo Ram Ek Hi Naam [ Sab Mil ... ]
 
 ## Lyrics (Devanagari)
 
-मंदिर मे तुम राम हो साई
-मस्जिद मे नूर मोहम्मद (अल्लाह हो अकबर)
-गुरुद्वारे मे तुम गुरु नानक
-मन मंदिर मे साई साई
+मंदिर में तुम राम हो साई
+मस्जिद में नूर मोहम्मद
+गुरुद्वारे में तुम गुरु नानक
+मन मंदिर में साई साई
 बोलो राम एक ही नाम
 सब मिल बोलो साई राम
-बोलो राम एक ही नाम [ सब मिल ... ]
 ## Meaning
 
-You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You are Guru Nanak in the Gurudwara; In the temple of my mind, You are Sai. Chant the name of Ram, let us chant together 'Sai Ram'.
+You are adored as Ram in the Temple, as the light of Mohammad in the mosque; You are Guru Nanak in the Gurudwara; In the temple of my mind, You are Sai. Chant the name of Ram, let us chant together Sai Ram.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Naam Bhajo Hari Naam Bhajo
+# Nam Bhajo Hari Nam Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/naam-bhajo-hari-naam-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2NkD0jyFhKY)
 
 ## Details
 
@@ -24,22 +26,24 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Naam Bhajo Hari Naam Bhajo
-Narayana Sai Narayana [ Naam Bhajo ... ]
-Nanda Ananda Mukunda Harey (2)
-Brindavana Sai Baba Harey
-Baba Harey Sai Baba Harey (3)
+Nam Bhajo Hari Nam Bhajo
+Narayana Hari Narayana
+Nanda Ananda Mukunda Hare (2)
+Brindavana Sai Baba Hare
+Baba Hare Sai Baba Hare (3)
+Brindavana Sai Baba Hare
 
 ## Lyrics (Devanagari)
 
 नाम भजो हरि नाम भजो
-नारायण साई नारायण [ नाम भजो ... ]
+नारायण हरि नारायण
 नंद आनंद मुकुंद हरे (2)
 बृन्दावन साई बाबा हरे
 बाबा हरे साई बाबा हरे (3)
+बृन्दावन साई बाबा हरे
 ## Meaning
 
-Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son of Nanda in Brindavan. Lord Sai Baba is none other than Lord Hari.
+Chant the name of Lord Hari who incarnated as Lord Krishna, the adorable son of Nanda in Brindavan. Lord Sai Baba is none other than Lord Hari.
 
 ## Audio
 

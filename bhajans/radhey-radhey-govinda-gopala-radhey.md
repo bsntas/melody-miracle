@@ -1,6 +1,8 @@
-# Radhey Radhey Govinda Gopala Radhey
+# Radhe Radhe Govinda Gopala Radhe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-radhey-govinda-gopala-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N00bwe_8NAU)
 
 ## Details
 
@@ -24,14 +26,14 @@ Notes:* showing details for HarikambojiS R2 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R2 SI
 
 ## Lyrics
 
-Radhey Radhey Govinda Gopala Radhey (4)
+Radhe Radhe Govinda Gopala Radhe
 
 ## Lyrics (Devanagari)
 
-राधे राधे गोविंद गोपाल राधे (4)
+राधे राधे गोविंद गोपाल राधे
 ## Meaning
 
-Chant the various names of Lord Krishna - Govinda and Gopala, the one who is the protector of cows and the Lord of Radha.
+The divine confluence  of Radha (incessant flow of steady worship) and Govinda (source of supreme knowledge) shows the inseparable nature God and a devotee. (Gopala - The divine cowherd)
 
 ## Video
 

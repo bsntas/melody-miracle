@@ -1,6 +1,8 @@
 # Gajanana Hey Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajanana-hey-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=34CLnb-xwGk)
 
 ## Details
 
@@ -25,23 +27,29 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 ## Lyrics
 
 Gajanana Hey Gajanana
-Gowri Tanaya Gajanana [ Gajanana Hey ... ]
+Gowri Nandana Gajanana
+Gajanana Hey Gajanana
 Hey Shiva Nandana Jaya Jaga Vandana
 Vidya Buddhi Pradayaka
-Parama Niranjana Mooshika Vahana
-Parthi Pureeshwara Gajanana
+Parama Niranjana  Mooshika Vahana
+Parthipureeshwara Gajanana
 
 ## Lyrics (Devanagari)
 
 गजानन हे गजानन
-गौरी तनय गजानन [ गजानन हे ... ]
+गौरी नंदन गजानन
+गजानन हे गजानन
 हे शिव नंदन जय जग वंदन
 विद्या बुद्धि प्रदायक
-परम निरंजन मूषिक वाहन
-पर्ती पुरीश्वर गजानन
+परम निरंजन  मूषिक वाहन
+पर्तीपुरीश्वर गजानन
 ## Meaning
 
-Glory to Lord Gajanana (Ganesha), beloved son of Mother Gowri (Parvathi). O Son of Shiva, You are revered by the whole world, You are the one who bestows knowledge and intelligence, You are the supreme one who has the mouse as Your vehicle. You are Lord Sai, Lord of Puttaparthi.
+O Lord Ganesha, the Elephant-faced One! The darling son of Mother Gowri!
+O Lord, the beloved son of Lord Shiva and the One whom the whole world adores and worships. Victory to Thee!
+O Lord, the One who confers knowledge and wisdom!
+O Lord, the One who is supremely pure, and the One with the mouse as vehicle!
+O Elephant-faced Lord! You are also the Lord of Puttaparthi!
 
 ## Audio
 

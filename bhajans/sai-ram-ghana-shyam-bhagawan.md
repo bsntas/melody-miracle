@@ -1,6 +1,8 @@
-# Sai Ram Ghana Shyam Bhagawan
+# Sai Ram Ghana Shyam Bhagawan Tumhara Nam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-ram-ghana-shyam-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UNiTLHWvXxA)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 ## Lyrics
 
-Sai Ram Ghana Shyam Bhagawan Tumhara Naam
-Tum Bina Koi Nahin Rakhwaley
-Tum Bina Koi Nahin Apad Saharey
-Tum Bina Prema Koi Nahin Denewaale
-Tum Ho Merey Atma Ram Baba
-Bhagawan ( Sai Ram ) Tumhara Naam
+Sai Ram Ghana Shyam Bhagawan Tumhara Nam
+Tum Bin Koi Nahin Rakhwale
+Tum Bin Koi Nahin Apat Sahare
+Tum Bin Prem Koi Nahin Denewale
+Tum Ho Mere Atma Ram Baba
+Bhagawan ( Sai Ram ) Tumhara Nam
 
 ## Lyrics (Devanagari)
 
 साई राम घन श्याम भगवान तुम्हारा नाम
-तुम बिना कोई नहीं रखवाले
-तुम बिना कोई नहीं आपद् सहारे
-तुम बिना प्रेम कोई नहीं देनेवाले
+तुम बिन कोई नहीं रखवाले
+तुम बिन कोई नहीं आपात सहारे
+तुम बिन प्रेम कोई नहीं देनेवाले
 तुम हो मेरे आत्मा राम बाबा
 भगवान ( साई राम ) तुम्हारा नाम
 ## Meaning
 
-O Lord Sai, You are verily Lord Rama and Krishna. We do not have any one other than You to protect us, to save us from all adversities and to give us unconditional love. O Lord Sai, You are the in-dweller of our hearts.
+O Lord Sai you are none other than Rama and Krishna. We do not have any one other than you to save us from all adversities, to give us unconditional love, O Lord Sai you are our Supreme indweller.
 
 ## Video
 

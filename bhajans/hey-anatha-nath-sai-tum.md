@@ -1,6 +1,8 @@
-# Hey Anatha Nath Sai Tum
+# Hey Anathnath Sai Tum Ho Antaryami
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-anatha-nath-sai-tum)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=d_DvWADb4kI)
 
 ## Details
 
@@ -23,24 +25,32 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 
 ## Lyrics
 
-Hey Anatha Nath Sai Tum Ho Antaryami
-Tum Ho Merey Bhagawan
-Deena Dukha Bhanjana Sahara Do Mujhey
-O Merey Sai Bhagawan
-Hrudaya Mandir Mey Aao Sai Merey
-Deejo Krupa Vardaan [ Tum Ho ... ]
+Hey Anathnath Sai Tum Ho Antaryami
+Tum Ho Mere Bhagawan
+Deena Dukha Bhanjana Sahara Do Mujhe
+O Mere Sai Bhagawan
+Hrudaya Mandir Mein Aao Sai Mere
+Deejo Kripa Vardaan
+Tum Ho Mere Bhagawan
 
 ## Lyrics (Devanagari)
 
-हे अनाथ नाथ साई तुम हो अंतर्यामी
+हे अनाथनाथ साई तुम हो अंतर्यामी
 तुम हो मेरे भगवान
 दीन दुख भंजन सहारा दो मुझे
 ओ मेरे साई भगवान
-हृदय मंदिर मे आओ साई मेरे
-दीजो कृपा वरदान [ तुम हो ... ]
+हृदय मंदिर में आओ साई मेरे
+दीजो कृपा वरदान
+तुम हो मेरे भगवान
 ## Meaning
 
-Oh Sai! You are verily my Lord, for You are the indweller and champion of distraught and helpless. Oh Lord! Take up my cause for You are the one who destroys the sorrows of the forlorn. Enter the temple of my heart and shower Your blessings.
+O Master of the forlorn, Sai, You are the Indweller
+You are verily my Lord Supreme
+O Destroyer of the misery of the poor,
+Offer me Your refuge, O my dear Lord Sai
+Please come into the temple of my heart
+And confer the blessings of Your benevolence
+You are verily my Lord Supreme!
 
 ## Audio
 

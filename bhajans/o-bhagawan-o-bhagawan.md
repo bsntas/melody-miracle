@@ -37,7 +37,7 @@ Mabayuki Chichi no Ai to Hikari ni
 
 ## Meaning
 
-O Lord Sai, You give us Your strict fatherly love in order to guide us through ignorance. This heart has lost its way but You guide it with Your words of love. My mind freezes when You guide us, for, Your love is like a dazzling light.
+O Lord, hear my prayers my dear Sai. Oh Lord Sai Baba, You are the boon bestowing Lord of Parthi and Brindavan. You are the beloved of all devotees, enchanting their minds and hearts. Please help us cross this boat safely across the river of life, O Sai,
 
 ## Media Centre
 
@@ -49,6 +49,7 @@ O Lord Sai, You give us Your strict fatherly love in order to guide us through i
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_SPRA_SAI_O%20BHAGWAAN.mp3) · [Source](https://www.sssmediacentre.org/listen/o-bhagawan-o-bhagawan-5f6d81e29e4c999cabb098c1)
 - **Album** (One to One): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA%20GILLESPIE_ONE%20TO%20ONE_08_OH%20BHAGAVAN.mp3) · [Source](https://www.sssmediacentre.org/listen/o-bhagawan-o-bhagawan-5f6d81e29e4c999cabb092bd)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_078_O%20Bhagawan_O%20Bhagawan.mp3) · [Source](https://www.sssmediacentre.org/listen/o-bhagawan-o-bhagawan-5f6d81e29e4c999cabb092c4)
+- Filled in from here: Meaning
 
 ---
 

@@ -1,6 +1,8 @@
-# Jaya Jagat Janani Ma
+# Jaya Jagat Janani Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jagat-janani-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_1wqmvhXb_s)
 
 ## Details
 
@@ -23,17 +25,17 @@ Notes:S R2 M1 P N2 SS N1 D2 P M1 G2 R2 SIn the Key of C:C D F G B C C B♭ A G F
 
 ## Lyrics
 
-Jaya Jagat Janani Ma
-Jaya Ma Jaya Ma Jaya Ma
+Jaya Jagat Janani Maa
+Jaya Maa Jaya Maa Jaya Maa
 Sai Shiva Shankari Sai Parameshwari
-Ambe Bhavani Ma (Jagad)
+Ambe Bhavani Maa
 
 ## Lyrics (Devanagari)
 
 जय जगत जननी माँ
 जय माँ जय माँ जय माँ
 साई शिव शंकरी साई परमेश्वरी
-अम्बे भवानी माँ (जगद)
+अम्बे भवानी माँ
 ## Meaning
 
 Victory to Mother Sai, the One who confers all that is Auspicious, Supreme, the one who is also known as Amba Bhavani.

@@ -1,6 +1,8 @@
 # Nataraja Hey Tripurari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nataraja-hey-tripurari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PAEr6-s7yds)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Nataraja Hey Tripurari
-Jaya Hey Jaya Hey Shambho [ Nataraja Hey ... ]
+Jaya Hey Jaya Hey Shambho
 Nandi Vahana Nagabharana
-Phaala Lochana Parama Shiva
-Pavana Charana Paahi Mahesha
+Phala Lochana Parama Shiva
+Pavana Charana Pahi Mahesha
 
 ## Lyrics (Devanagari)
 
 नटराज हे त्रिपुरारी
-जय हे जय हे शम्भो [ नटराज हे ... ]
+जय हे जय हे शम्भो
 नंदी वाहन नागाभरण
-फाल लोचन परम शिव
+फल लोचन परम शिव
 पावन चरण पाहि महेश
 ## Meaning
 
-Hail Shiva, the destroyer of demon King Tripura. Victory to Lord Shiva who is revered as the master of all dance forms, Nataraja. The celestial snakes adorn Him as garlands. He rides on Nandi, the great bull. We bow at His Lotus Feet seeking solace as He is the Supreme Form with the third eye who grants succor to the whole creation. We bow to Lord Shankara. Protect us O Lord Mahesha.
+Hail Shiva, the destroyer of demon King Tripura. Victory to Lord Shiva who is revered as master of all dance forms, Nataraja. The celestial snakes adorn him as garlands and who rides Nandi, the great bull. We bow at his lotus feet seeking solace as he is the supreme form with the third eye who grants succor to the whole creation. We bow to Shankara who is also famously known as Mahesha.
 
 ## Audio
 

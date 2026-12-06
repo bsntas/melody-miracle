@@ -1,6 +1,8 @@
 # Krishna Krishna Govinda Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-govinda-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_L0zymFEOWQ)
 
 ## Details
 
@@ -27,17 +29,17 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 Krishna Krishna Govinda Narayana
 Krishna Rama Govinda Narayana
 Sai Rama Govinda Sai Shyama Gopala
-Sai Krishna Govinda Narayana (Harey)
+Sai Krishna Govinda Narayana
 
 ## Lyrics (Devanagari)
 
 कृष्ण कृष्ण गोविंद नारायण
 कृष्ण राम गोविंद नारायण
 साई राम गोविंद साई श्याम गोपाल
-साई कृष्ण गोविंद नारायण (हरे)
+साई कृष्ण गोविंद नारायण
 ## Meaning
 
-Chant the Name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krishna to the delight of everyone.
+Chant the name of Krishna, Govinda, Narayana, Sai Rama, Sai Shyama and Sai Krishna to the delight of everyone.
 
 ## Audio
 

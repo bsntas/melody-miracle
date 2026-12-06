@@ -33,7 +33,7 @@ Ananda Daata Hey Sukha Daata [ Tum Ho ... Sai Bhagawan ]
 आनंद दाता हे सुख दाता [ तुम हो ... साई भगवान ]
 ## Meaning
 
-Lord Sai of Shirdi who resides in Dwarakamayi is my Lord and the Lord of all devotees. He bestows happiness and comfort to all and is their very life-breath.
+O Lord! You are the One who incarnated as Sai Baba of Shirdi and resided in the mosque which You called Dwarakamayi. You are the same One come again as Sathya Sai Baba who resided in Prasanthi Nilayam – the abode of supreme peace. O Lord! We adore You thr
 
 ## Media Centre
 
@@ -49,7 +49,7 @@ Lord Sai of Shirdi who resides in Dwarakamayi is my Lord and the Lord of all dev
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_209_SHIRDI_SAI_DWARAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-dwarakamai-5f6d81e29e4c999cabb096d3)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_111_SHIRIDI_SAI_DWARAKAMAYI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-dwarakamai-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_083_SHIRDI_SAI_DWARAKAMAI.mp3) · [Source](https://www.sssmediacentre.org/listen/shirdi-sai-dwarakamai-5f6d81e29e4c999cabb096d5)
-- Filled in from here: Raga, Beat, Tempo, Gents Pitch, Ladies Pitch
+- Filled in from here: Raga, Beat, Tempo, Gents Pitch, Ladies Pitch, Meaning
 
 ## Video
 

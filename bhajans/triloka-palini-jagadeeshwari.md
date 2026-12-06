@@ -1,6 +1,8 @@
 # Triloka Palini Jagadeeshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/triloka-palini-jagadeeshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5A5lDzZ91ls)
 
 ## Details
 
@@ -24,19 +26,25 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 ## Lyrics
 
 Triloka Palini Jagadeeshwari
-Sadananda Roopini Sayeeshwari [ Triloka Palini ... ]
+Sadananda Roopini Sayeeshwari
+Triloka Palini Jagadeeshwari
 Karunya Lavanya Kadambari
-Partheeshwari Amba Shiva Shankari
+Parthishwari Amba Shiva Shankari
 
 ## Lyrics (Devanagari)
 
 त्रिलोक पालिनी जगदीश्वरी
-सदानंद रूपिणी साईश्वरी [ त्रिलोक पालिनी ... ]
+सदानंद रूपिणी साईश्वरी
+त्रिलोक पालिनी जगदीश्वरी
 कारुण्य लावण्य कादंबरी
 पर्तीश्वरी अम्बा शिव शंकरी
 ## Meaning
 
-Oh Mother Sayeeshwari, the protector of the three worlds, one who is always blissful, compassionate and beautiful, the Mother of Parthi, the consort of Shiva, our salutations to Thee.
+Oh Divine Mother! The ruler of the three worlds!
+Oh Mother Sai, the embodiment of eternal bliss!
+Oh Divine Mother! The ruler of the three worlds!
+Oh Mother, the Most Compassionate and the Captivating One!
+Oh Divine Mother, the resident of Puttaparthi, the consort of Lord Shiva!
 
 ## Audio
 

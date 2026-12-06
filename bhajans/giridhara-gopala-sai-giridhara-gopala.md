@@ -1,6 +1,8 @@
 # Giridhara Gopala Sai Giridhara Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhara-gopala-sai-giridhara-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Eij3pkL1z9U)
 
 ## Details
 
@@ -25,19 +27,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Giridhara Gopala Sai Giridhara Gopala
-Parthi Pureeshwara Sai Gopala [ Giridhara Gopala ... ]
-Meera Ke Prabhu Giridhara Naagara
-Paahi Maam Ghana Shyam O Shyama (2)
+Parthipureeshwara Sai Gopala
+Meera Ke Prabhu Giridhara Nagara
+Pahimam Ghanashyam O Shyama
 
 ## Lyrics (Devanagari)
 
 गिरिधर गोपाल साई गिरिधर गोपाल
-पर्ती पुरीश्वर साई गोपाल [ गिरिधर गोपाल ... ]
-मीरा के प्रभु गिरिधर नागर
-पाहि माम् घन श्याम ओ श्याम (2)
+पर्तीपुरीश्वर साई गोपाल
+मीरा के प्रभु गिरिधर नगर
+पाहिमाम घनश्याम ओ श्याम
 ## Meaning
 
-O Lord Sai Gopala, the lifter of the Govardhana mountain, the Lord of Meera, You are verily Lord Sai, the Lord of Parthi. O Lord, kindly protect me.
+O Lord Sai, You are verily the same Lord of the cowherds who held up the mighty mountain of Govardhana on His tiny finger and the protector of all
+O Sai, You are the Lord of Puttaparthi who protects all
+O Sai, the Lord of Meera, who held aloft majestically the mountain
+Protect me O the blue-complexioned beautiful Lord!
 
 ## Audio
 

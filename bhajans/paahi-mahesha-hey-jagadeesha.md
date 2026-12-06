@@ -1,6 +1,8 @@
-# Paahi Mahesha Hey Jagadeesha
+# Pahi Mahesha Hey Jagadeesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/paahi-mahesha-hey-jagadeesha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEzWO-_oOuU)
 
 ## Details
 
@@ -23,7 +25,7 @@ Notes:This Raga also uses G2 occasionally. S R2 G1 P D2 SS D2 P G1 R2 SIn the Ke
 
 ## Lyrics
 
-Paahi Mahesha Hey Jagadeesha
+Pahi Mahesha Hey Jagadeesha
 Dehi Dehi Tava Pada Seva
 Poorana Brahma Sanathana Swami
 Jaya Hey Jaya Hey Antaryami
@@ -36,7 +38,10 @@ Jaya Hey Jaya Hey Antaryami
 जय हे जय हे अंतर्यामी
 ## Meaning
 
-Hail the Great God, master of the universe, Lord Sai. We pray to that Supreme Lord in human form to protect us. He is holistic and omnipresent Victory to that force who always resides in us.
+Kindly protect O Supreme Lord of the Universe.
+Grant us the service at Thy lotus feet
+O Swami, You are Supreme Lord and Eternal
+Victory to Thee O indweller of us!
 
 ## Audio
 

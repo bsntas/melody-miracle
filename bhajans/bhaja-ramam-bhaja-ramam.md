@@ -1,6 +1,8 @@
 # Bhaja Ramam Bhaja Ramam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhaja-ramam-bhaja-ramam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kPNB1NzO3xQ)
 
 ## Details
 
@@ -25,23 +27,25 @@ Lowest Note: d2 / A (lower octave)Highest Note: G2 / E (higher octave)* Western 
 ## Lyrics
 
 Bhaja Ramam Bhaja Ramam
-Bhajorey Manasa Bhaja Ramam [ Bhaja Ramam ... ]
+Bhajare Manasa Bhaja Ramam
 Kalyana Ramam Bhaja Ramam
 Kodanda Ramam Bhaja Ramam
 Pattabhi Ramam Bhaja Ramam
-Pavana (Taraka) Naamam Bhaja Ramam
+Pavana Namam Bhaja Ramam
+Bhava Taraka Namam Bhaja Ramam
 
 ## Lyrics (Devanagari)
 
 भज रामम् भज रामम्
-भजो रे मानस भज रामम् [ भज रामम् ... ]
+भजरे मानस भज रामम्
 कल्याण रामम् भज रामम्
 कोदंड रामम् भज रामम्
 पट्टाभिरामम् भज रामम्
-पावन (तारक) नामं भज रामम्
+पावन नमम भज रामम्
+भव तारक नमम भज रामम्
 ## Meaning
 
-O Mind, chant the name of Lord Rama, the one who bestows welfare, who wields the Kodanda bow and the one who was the coronated as the emperor. Chant the sacred name of Lord Rama that liberates us from the cycle of birth and death.
+Chant the holy name of Lord Rama, by dedicating the mind completely. The  lord is full of majesty and royalty with his mighty bow in the hand. Utterance of His name can sanctify the devotees ans also ferry them across the world of bondage and suffering
 
 ## Audio
 

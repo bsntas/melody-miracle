@@ -1,6 +1,8 @@
-# Namo Bhagawathey Vasudevaya
+# Namo Bhagawathe Vasudevaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namo-bhagawathey-vasudevaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ux_a6e-4p_U)
 
 ## Details
 
@@ -25,24 +27,22 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 
 ## Lyrics
 
-Namo Bhagawathey Vasudevaya
-Namo Bhagawathey Rama Roopaya
-Namo Bhagawathey Shyama Roopaya [ Namo Bhagawathey ... ]
-Rama Rahim Krishna Karim Yesu Buddha Mahavir
+Namo Bhagawathe Vasudevaya
+Namo Bhagawathe Rama Rupaya
+Namo Bhagawathe Shyama Rupaya
+Ram Rahim Krishna Karim Yesu Buddha Mahavir
 Sarva Dharma Priya Sai Devaya
-Sarva Dharma Priya Sai Roopaya
 
 ## Lyrics (Devanagari)
 
 नमो भगवते वासुदेवाय
 नमो भगवते राम रूपाय
-नमो भगवते श्याम रूपाय [ नमो भगवते ... ]
+नमो भगवते श्याम रूपाय
 राम रहीम कृष्ण करीम येसु बुद्ध महावीर
 सर्व धर्म प्रिय साई देवाय
-सर्व धर्म प्रिय साई रूपाय
 ## Meaning
 
-I bow down to the Lord in the form of Krishna, son of Vasudeva, I worship the Lord in the form of Rama, I prostrate the Lord in the form of Krishna, the star of Yadu dynasty or the blue-colored Lord Rama, the star of Raghu dynasty. He is Rahim and Karim (names of Allah), the merciful and compassionate one, Jesus Christ, Buddha and Mahavir. I bow down to Lord Sai who is fond of all faiths.
+I bow down to Lord who is the son of Vasudeva, I worship the Lord in the form of Rama, I prostrate the Lord in the form of Krishna. he is Rama, Krishna; Rahim and Karim (merciful and compassionate), Jesus Christ, Buddha and Mahaveer. I bow down to Lord Sai who is fond of all faiths.
 
 ## Audio
 

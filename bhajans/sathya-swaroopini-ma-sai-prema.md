@@ -1,6 +1,8 @@
-# Sathya Swaroopini Ma Sai Prema
+# Sathya Swaroopini Maa Sai Premaswaroopini
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-swaroopini-ma-sai-prema)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g41q3WR04IM)
 
 ## Details
 
@@ -25,17 +27,19 @@ Lowest Note: d2 / A (lower octave)Highest Note: D2 / A* Western notes are in the
 
 ## Lyrics
 
-Sathya Swaroopini Ma Sai Prema Swaroopini Ma
-Ananda Dayini Hrudaya Viharini Parthi Nivasini Ma (Param)
-Vighna Vinashini Bhava Bhaya Harini Kaali Kapalini Ma
-Hey Tribhuvana Palini Mangala Karini Moksha Pradayini Ma [ Ananda ... ]
+Sathya Swaroopini Maa Sai Premaswaroopini Maa
+Paramananda Daayini Hrudaya Nivaasini Parthi Nivaasini Maa
+Vighna Vinaashini Bhava Bhaya Haarini Kali Kapalini Maa
+Hey Tribhuvana Paalini Mangala Kaarini Moksha Pradaayini Maa
+Paramananda Daayini Hrudaya Nivaasini Parthi Nivaasini Maa
 
 ## Lyrics (Devanagari)
 
-सत्य स्वरूपिणी माँ साई प्रेम स्वरूपिणी माँ
-आनंद दायिनी हृदय विहारिणी पर्ती निवासिनी माँ (परम)
-विघ्न विनाशिनी भव भय हरिणी काली कपालिनी माँ
-हे त्रिभुवन पालिनी मंगल कारिणी मोक्ष प्रदायिनी माँ [ आनंद ... ]
+सत्य स्वरूपिणी माँ साई प्रेमस्वरूपिणी माँ
+परमानंद दायिनी हृदय निवासिनी पर्ती निवासिनी माँ
+विघ्न विनाशिनी भव भय हारिणी काली कपालिनी माँ
+हे त्रिभुवन पालिनी मंगल कारिणी मोक्ष प्रदायिनी माँ
+परमानंद दायिनी हृदय निवासिनी पर्ती निवासिनी माँ
 ## Meaning
 
 Sing the Glory of Mother Sai - the embodiment of truth and bliss, the one who showers joy, the one who is present in everyone's heart, the one who removes all obstacles, fear and sorrow, the one who protects and sustains all the three worlds and is the embodiment of auspiciousness and the one who leads us to the path of liberation.

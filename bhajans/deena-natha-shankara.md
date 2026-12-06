@@ -1,6 +1,8 @@
 # Deena Natha Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deena-natha-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=zphxGZmw034)
 
 ## Details
 
@@ -25,22 +27,22 @@ Notes:S G2 M1 P N2 SS N1 P M1 G2 SIn the Key of C:C E F G B C C B♭ G F E C
 
 Deena Natha Shankara
 Karuna Sagara Shankara
-Parthi Pureeshwara Shankara
+Parthi Purishwara Shankara
 Bhola Natha Kailasa Vasa
-Parthi Pureeshwara Hey Paramesha
-Sayeeshwara Deva
+Parthi Purishwara Hey Paramesha
+Saishwara Deva
 
 ## Lyrics (Devanagari)
 
 दीन नाथ शंकर
 करुणा सागर शंकर
-पर्ती पुरीश्वर शंकर
+पर्ती पूरीश्वर शंकर
 भोला नाथ कैलास वास
-पर्ती पुरीश्वर हे परमेश
+पर्ती पूरीश्वर हे परमेश
 साईश्वर देव
 ## Meaning
 
-Salutations to You O Lord Shankara (Shiva), the bestower of happiness. You are the Lord of the destitute. You are none other than Lord Sai who resides in Parthi. O Lord, You are an ocean of compassion who is easy-to-please and whose abode is Mount Kailasa. O Lord of Parthi, You are the greatest Lord.
+O Lord Shankara, the bestower of happiness, you are the Lord of the destitute . O Lord Shankara, who resides in Parthi, You are an ocean of compassion. O Easy-to-please Lord, you have the mount Kailasa as your abode. O Lord of Parthi, You are the greatest Lord, O Saishwara.
 
 ## Audio
 

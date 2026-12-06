@@ -1,6 +1,8 @@
-# Guru Devaya Namo Namo
+# Gurudevaya Namo Namo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-devaya-namo-namo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-sCC2J89kLs)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Guru Devaya Namo Namo
-Hey Parameshwara Namo Namo [ Guru Devaya ... ]
+Gurudevaya Namo Namo
+Hey Parameshwara Namo Namo
 Omkaraya Namo Namo
-Parthi Pureeshwara Namo Namo
-Jagadeeshwaraya Namo Namo
-Prashanthi Eshwara Namo Namo
+Parthi Purishwara Namo Namo
+Jagadishwaraya Namo Namo
+Prasanthi Ishwara Namo Namo
 
 ## Lyrics (Devanagari)
 
-गुरु देवाय नमो नमो
-हे परमेश्वर नमो नमो [ गुरु देवाय ... ]
+गुरुदेवाय नमो नमो
+हे परमेश्वर नमो नमो
 ओंकाराय नमो नमो
-पर्ती पुरीश्वर नमो नमो
+पर्ती पूरीश्वर नमो नमो
 जगदीश्वराय नमो नमो
-प्रशांति ईश्वर नमो नमो
+प्रशान्ति ईश्वर नमो नमो
 ## Meaning
 
-Salutations to the Supreme Noble Teacher, Lord Sai, the Supreme Lord, the Lord whose form is Om, the Lord of Prashanthi Nilayam at Puttaparthi and the Lord of the Universe.
+Bow down to the Supreme Noble Teacher, Supreme Lord, whose form is Om. Bow down to the Lord of Parthi, the Lord of the Universe and the Lord of Prasanthi Nilayam.
 
 ## Audio
 

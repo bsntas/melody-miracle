@@ -1,6 +1,8 @@
 # Jai Durga Lakshmi Saraswathi Sai Jaganmata
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-durga-lakshmi-saraswathi-sai-jaganmata)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=N-Vt-8UWMgA)
 
 ## Details
 
@@ -26,15 +28,17 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 ## Lyrics
 
 Jai Durga Lakshmi Saraswathi Sai Jaganmata
-Sai Jaganmata Maam Paahi Jaganmata (2)
+Sai Jaganmatha Mam Pahi Jaganmata
+Sai Jaganmatha Mam Pahi Jaganmata
 
 ## Lyrics (Devanagari)
 
 जय दुर्गा लक्ष्मी सरस्वती साई जगन्माता
-साई जगन्माता माम् पाहि जगन्माता (2)
+साई जगन्माता माम पाहि जगन्माता
+साई जगन्माता माम पाहि जगन्माता
 ## Meaning
 
-Glory to Goddesses Durga, Lakshmi, Saraswathi and Mother Sai, the Divine Mother of the Universe, O Mother Sai, please protect me.
+Glory to Durga, Lakshmi, Saraswathi and Mother Sai. Oh Sai, the Divine Mother of Universe, protect me.
 
 ## Audio
 

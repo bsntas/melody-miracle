@@ -1,6 +1,8 @@
-# Sathya Dharma Shanthi Prema Swaroopa
+# Sathya Dharma Shanthi Prema Swaroopa Prasanthi Nilaya Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-dharma-shanthi-prema-swaroopa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JljNT5cROO0)
 
 ## Details
 
@@ -24,22 +26,26 @@ Lowest Note: d1 / G# (lower octave)Highest Note: R2 / D (higher octave)* Western
 
 ## Lyrics
 
-Sathya Dharma Shanthi Prema Swaroopa Prashanthi Nilaya Deva
+Sathya Dharma Shanti Prema Swaroopa Prasanthi Nilaya Deva
 Rama Ho Krishna Ho Sai Ram Deva
-Shiva Shakthi Swaroopa Baba Hey Deena Palana Baba
-Hey Prashanthi Nilaya Deva Hey Poornavatara Baba
+Shiva Shakti Swaroopa Baba Hey Deena Palana Baba
+Hey Prasanthi Nilaya Deva Hey Poornavatara Baba
 Allah Ho Maulah Ho Sai Ram Deva
 
 ## Lyrics (Devanagari)
 
-सत्य धर्म शांति प्रेम स्वरूप प्रशांति निलय देव
+सत्य धर्म शांति प्रेम स्वरूप प्रशान्ति निलय देव
 राम हो कृष्ण हो साई राम देव
 शिव शक्ति स्वरूप बाबा हे दीन पालन बाबा
-हे प्रशांति निलय देव हे पूर्णावतार बाबा
+हे प्रशान्ति निलय देव हे पूर्णावतार बाबा
 अल्लाह हो मौला हो साई राम देव
 ## Meaning
 
-Salutations to the Lord of Prashanthi, Lord Sai, who is the embodiment of Truth, Peace, Love and Harmony, O Lord Sai, You are none other than Rama, Krishna, Shiva, Shakthi, Allah and Maulah all of whom offer solace to the weak and the downtrodden.
+Salutations to the Lord of Prasanthi, who is the embodiment of Truth, Righteousness, Love and Peace.
+Oh Lord! You are none other than the very same Lord Rama and Lord Krishna, as Lord Sai Ram.
+Salutations to the embodiment of the Shiva-Shakti principle, who offers solace to the downtrodden.
+Salutations to the Lord of Prasanthi Nilayam, and the Poornavatar.
+Oh Lord! You are Allah, Maulah, and Lord Sai Ram.
 
 ## Audio
 

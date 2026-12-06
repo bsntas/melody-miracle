@@ -1,6 +1,8 @@
 # Shiva Shambho Hara Hara Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shambho-hara-hara-shambho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wENj29QSaPM)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 ## Lyrics
 
 Shiva Shambho Hara Hara Shambho
-Bhava Nasha Kailasa Nivasa [ Shiva Shambho ... ]
-Parvathi Pathey Harey Pashupathey
-Gangadhara Hara Gowri Pathey
+Bhava Nasha Kailasa Nivasa
+Shiva Shambho Hara Hara Shambho
+Parvathi Pathey Hare Pasupathey
+Gangadhara Para Gowri Pathey
 
 ## Lyrics (Devanagari)
 
 शिव शम्भो हर हर शम्भो
-भव नाश कैलास निवास [ शिव शम्भो ... ]
+भव नाश कैलास निवास
+शिव शम्भो हर हर शम्भो
 पार्वती पते हरे पशुपते
-गंगाधर हर गौरी पते
+गंगाधर पर गौरी पते
 ## Meaning
 
-O Lord Shiva, You are the destroyer of all fear, the one who resides in the holy mountains of Kailasa, the consort of Mother Parvathi, the one who holds the mighty Ganges in Your matted locks, the consort of Mother Gowri. We pray and offer our humble salutations at Your Feet.
+O Lord Shiva Shambho you are the destroyer of all fear, the One who resides in the Holy mountains of Kailasa. O consort of Mother Parvathi, the One who holds the mighty Ganges in His matted locks, the consort of Mother Gowri. We pray and offer our humble salutations at Your Feet.
 
 ## Audio
 

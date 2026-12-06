@@ -1,6 +1,8 @@
 # Shambho Mahadeva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-mahadeva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kvbiG6VEslU)
 
 ## Details
 
@@ -24,24 +26,28 @@ Lowest Note: D1 / G#Highest Note: G1 / E♭ (higher octave)* Western notes are i
 
 ## Lyrics
 
-Shambho Mahadeva (3) (Shiva)
+Shambho Mahadeva
+Shiva Shambho Mahadeva
 Chandrakaladhara Gangadhara
-Gowri Vara Shankara
+Gowrivara Shankara
 Shiva Shiva Shiva Shambho
 Hara Hara Hara Shambho
-Hara Gowri (Sathya Sai) Natha Shambho
+Hara Gowrinath Shambho
+Hara Sainath Shambho
 
 ## Lyrics (Devanagari)
 
-शम्भो महादेव (3) (शिव)
+शम्भो महादेव
+शिव शम्भो महादेव
 चंद्रकलाधर गंगाधर
-गौरी वर शंकर
+गौरीवर शंकर
 शिव शिव शिव शम्भो
 हर हर हर शम्भो
-हर गौरी (सत्य साई) नाथ शम्भो
+हर गौरीनाथ शम्भो
+हर साईनाथ शम्भो
 ## Meaning
 
-Glory to Lord Shiva who is also known as Mahadeva and Shambho, the one who adorns the crescent Moon on His forehead and the sacred river Ganges in His matted locks, the one who is the consort of Gowri (Parvathi).
+Glory to Lord Shiva ! ( who is also known as the Mahadeva and Shambho), the One who adorns the crescent Moon on His forehead and the sacred river Ganges on His matted locks, the One who is the consort of Gowri.
 
 ## Audio
 

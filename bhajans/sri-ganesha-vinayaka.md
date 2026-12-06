@@ -1,6 +1,8 @@
 # Sri Ganesha Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-ganesha-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9-tuCDaXFvc)
 
 ## Details
 
@@ -27,7 +29,7 @@ Sri Ganesha Vinayaka
 Vighna Vinashaka Vinayaka
 Mangala Dayaka Vinayaka
 Bhava Bhaya Nasha Vinayaka
-Parthi Pureeshwara Vinayaka
+Parthi Purishwara Vinayaka
 
 ## Lyrics (Devanagari)
 
@@ -35,10 +37,10 @@ Parthi Pureeshwara Vinayaka
 विघ्न विनाशक विनायक
 मंगल दायक विनायक
 भव भय नाश विनायक
-पर्ती पुरीश्वर विनायक
+पर्ती पूरीश्वर विनायक
 ## Meaning
 
-Oh Lord Ganesha, remover of the fear of the materialistic world, you remove obstacles and grant auspiciousness, Oh Lord Vinayaka of Parthi.
+O Lord Ganesha! You are the remover of the fear of the materialistic world. You remove obstacles and grant auspiciousness, O Lord Vinayaka of Parthi.
 
 ## Audio
 

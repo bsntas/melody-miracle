@@ -1,6 +1,8 @@
-# Mata Bhavani Jagadambe Ma
+# Mata Bhavani Jagadambe Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mata-bhavani-jagadambe-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CfhPK8KX_5g)
 
 ## Details
 
@@ -24,20 +26,23 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 
 ## Lyrics
 
-Mata Bhavani Jagadambe Ma
-O Ma O Ma O Ma [ Mata Bhavani ... ]
-Shakthi Pradayini Ananda Roopini
-Katyayani Karuna Sadani [ O Ma ... ]
+Mata Bhavani Jagadambe Maa
+O Maa O Maa O Maa
+Mata Bhavani Jagadambe Maa
+Shakti Pradayini Ananda Roopini
+Katyayani Karuna Sadani
 
 ## Lyrics (Devanagari)
 
 माता भवानी जगदम्बे माँ
-ओ माँ ओ माँ ओ माँ [ माता भवानी ... ]
+ओ माँ ओ माँ ओ माँ
+माता भवानी जगदम्बे माँ
 शक्ति प्रदायिनी आनंद रूपिणी
-कात्यायनी करुणा सदनी [ ओ माँ ... ]
+कात्यायनी करुणा सदनी
 ## Meaning
 
-Glory to the Mother of the Universe, Mother Katyayani (Parvathi), the bestower of Power, the embodiment of bliss and the very abode of compassion.
+Glory to the Mother Bhavani (Parvathi), the Mother of the Universe.
+The bestower of power, Mother Katyayani is the embodiment of bliss and the very abode of compassion.
 
 ## Video
 

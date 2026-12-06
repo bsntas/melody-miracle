@@ -1,6 +1,8 @@
-# Lambodhara Jaya Gajanana
+# Lambodara Jaya Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lambodhara-jaya-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0sKjipkZUDE)
 
 ## Details
 
@@ -24,22 +26,26 @@ Lowest Note: d1 / G# (lower octave)Highest Note: M1 / F (higher octave)* Western
 
 ## Lyrics
 
-Lambodhara Jaya Gajanana
-Parvathi Nandana Parama Daya Ghana [ Lambodhara ... ]
+Lambodara Jaya Gajanana
+Parvathi Nandana Parama Daya Ghana
 Bandha Vimochana Bhava Bhaya Bhanjana
-Pranava Swaroopa Hey Shiva Nandana
+Pranava Swarupa Hey Shiva Nandana
 Paahi Prabho Maam Paahi Gajanana
 
 ## Lyrics (Devanagari)
 
 लम्बोदर जय गजानन
-पार्वती नंदन परम दया घन [ लम्बोदर ... ]
+पार्वती नंदन परम दया घन
 बंध विमोचन भव भय भंजन
 प्रणव स्वरूप हे शिव नंदन
 पाहि प्रभो माम् पाहि गजानन
 ## Meaning
 
-Victory to the elephant-headed and the big-bellied Lord Ganesha, the beloved son of Mother Parvathi. O Lord, You are the most compassionate one who removes the bondage and fear of birth and death.  You are the very embodiment of the sacred Om. Please protect us, O Lord Ganesha.
+Victory to Lord Ganesh who has the face of an elephant and huge belly.
+He is supremely compassionate and always brings joy to Divine mother Parvati.
+He liberates devotees from the shackles of bondage and destroys the fear that arises from the illusion of duality.
+Lord  Shiva's beloved son is embodiment of primordial sound.
+I seek the divine refuge of the lord who has elephant face.
 
 ## Audio
 

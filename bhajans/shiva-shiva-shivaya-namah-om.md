@@ -1,6 +1,8 @@
 # Shiva Shiva Shivaya Namah Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shiva-shivaya-namah-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vh6Zf4HLnnk)
 
 ## Details
 
@@ -27,24 +29,26 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 Shiva Shiva Shivaya Namah Om
 Bhava Bhava Bhavaya Namah Om
-Shirdi (Parthi) Pureeshwara Shambho Shankara
+Shirdi Purishwara Shambho Shankara
 Hara Hara Haraya Namah Om
 Parthi Shivaya Namah Om
 Samba Shivaya Namah Om
-Parthi Pureeshwara Shambho Shankara [ Hara Hara ... ]
+Parthi Purishwara Shambho Shankara
+Hara Hara Haraya Namah Om
 
 ## Lyrics (Devanagari)
 
 शिव शिव शिवाय नमः ॐ
 भव भव भवाय नमः ॐ
-शिरडी (पर्ती) पुरीश्वर शम्भो शंकर
+शिरडी पूरीश्वर शम्भो शंकर
 हर हर हराय नमः ॐ
 पर्ती शिवाय नमः ॐ
 साम्ब शिवाय नमः ॐ
-पर्ती पुरीश्वर शम्भो शंकर [ हर हर ... ]
+पर्ती पूरीश्वर शम्भो शंकर
+हर हर हराय नमः ॐ
 ## Meaning
 
-Chant the name of Lord Shiva who dispels the fear of the materialistic world, He is none other than Shirdi Sai and Parthi Sai.
+Chant the name of Lord Shiva who dispels the fear of worldly existence. He is none other than Shirdi Sai and Parthi Sai.
 
 ## Audio
 

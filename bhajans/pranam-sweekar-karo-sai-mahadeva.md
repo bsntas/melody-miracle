@@ -1,6 +1,8 @@
 # Pranam Sweekar Karo Sai Mahadeva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pranam-sweekar-karo-sai-mahadeva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xq2xowYGs8o)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:* showing details for NatabhairaviThis Raga is similar to the Asavari thaa
 ## Lyrics
 
 Pranam Sweekar Karo Sai Mahadeva
-Sai Mahadeva Sai Mahadeva [ Pranam Sweekar ... ]
+Sai Mahadeva Sai Mahadeva
 Allah Eshwar Yesu Sai
-Buddha Zohrashtra Mahavira Sai
-Natana Sutradhari Jagannatha Sai [ Sai Mahadeva ... ]
+Buddha Mahavira Nanak Sai
+Natana Sutradhari Jagannatha Sai
+Sai Mahadeva Sai Mahadeva
 
 ## Lyrics (Devanagari)
 
 प्रणाम स्वीकार करो साई महादेव
-साई महादेव साई महादेव [ प्रणाम स्वीकार ... ]
+साई महादेव साई महादेव
 अल्लाह ईश्वर येसु साई
-बुद्ध ज़ोहराष्ट्र महावीर साई
-नटन सूत्रधारी जगन्नाथ साई [ साई महादेव ... ]
+बुद्ध महावीर नानक साई
+नटन सूत्रधारी जगन्नाथ साई
+साई महादेव साई महादेव
 ## Meaning
 
-Accept our salutations O Sai, the Lord of Gods, You are verily the Supreme One, be it Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavira. You are the supreme Director and Lord of the world.
+Accept our salutations O Sai, the Lord of Gods, You are verily the Supreme One, be it Allah, Eshwar, Jesus, Buddha, Mahavira and Guru Nanak. You are the supreme Director and Lord of the world.
 
 ## Audio
 

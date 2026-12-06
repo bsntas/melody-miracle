@@ -1,6 +1,8 @@
-# Lambodhara Hey Gowri Nandana
+# Lambodara Hey Gowri Nandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lambodhara-hey-gowri-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lZ_oTWPeSsM)
 
 ## Details
 
@@ -28,7 +30,8 @@ Lambodhara Hey Gowri Nandana
 Vighna Vinashaka Shubhanana
 Siddhi Vinayaka Hey Dukha Bhanjana
 Asura Vinashaka Shubhanana
-Gowri Nandana Mooshika Vahana [ Vighna Vinashaka ... ]
+Gowri Nandana Mooshika Vahana
+Vighna Vinashaka Shubhanana
 
 ## Lyrics (Devanagari)
 
@@ -36,7 +39,8 @@ Gowri Nandana Mooshika Vahana [ Vighna Vinashaka ... ]
 विघ्न विनाशक शुभानन
 सिद्धि विनायक हे दुख भंजन
 असुर विनाशक शुभानन
-गौरी नंदन मूषिक वाहन [ विघ्न विनाशक ... ]
+गौरी नंदन मूषिक वाहन
+विघ्न विनाशक शुभानन
 ## Meaning
 
 Glory to Lord Vinayaka (Ganesha), the son of Gowri, the one who removes obstacles, destroys worry, grants spiritual powers, bestows auspiciousness and uproots the demon clan.

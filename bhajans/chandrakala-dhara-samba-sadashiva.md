@@ -1,6 +1,8 @@
-# Chandrakala Dhara Samba Sadashiva
+# Chandrakaladhara Samba Sadashiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chandrakala-dhara-samba-sadashiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-Or_dcerjl4)
 
 ## Details
 
@@ -24,18 +26,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Chandrakala Dhara Samba Sadashiva
-Shambho Mahadeva (Shiva) (3)
-Om Namah Shivaya Shivaya Namah Om (2)
+Chandra Kaladhara Samba Sadashiva
+Shambho Mahadeva
+Shambho Mahadeva
+Shiva Shambho Mahadeva
+Om Namah Shivaya Shivaya Namah Om
 
 ## Lyrics (Devanagari)
 
-चंद्रकला धर साम्ब सदाशिव
-शम्भो महादेव (शिव) (3)
-ॐ नमः शिवाय शिवाय नमः ॐ (2)
+चंद्र कलाधर साम्ब सदाशिव
+शम्भो महादेव
+शम्भो महादेव
+शिव शम्भो महादेव
+ॐ नमः शिवाय शिवाय नमः ॐ
 ## Meaning
 
-Lord Shiva, who is eternal and unchanging, wears the crescent moon on His head as a decoration. The Lord of the Lords is the bestower of good. Let us chant the mantra "Om Namah Shivaya" which means, "I bow to Lord Shiva".
+Lord Shiva, who is eternal and unchanging, adorns the moon on his forehead. The Lord of the Lords is the bestower of good. Let us chant the mantra “Om Namah Shivaya Shivaya Namah Om” means, I bow to Lord Shiva.
 
 ## Audio
 

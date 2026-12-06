@@ -1,6 +1,8 @@
-# Hey Shesha Shayana Narayana
+# Hey Sesha Shayana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-shesha-shayana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=k3HhLcmjmoc)
 
 ## Details
 
@@ -24,11 +26,13 @@ Lowest Note: n2 / B (lower octave)Highest Note: D1 / G#* Western notes are in th
 
 ## Lyrics
 
-Hey Shesha Shayana Narayana
+Hey Sesha Shayana Narayana
 Veda Bharana Narayana
 Bhava Bhaya Harana Narayana
 Pavana Charana Narayana
-Narayana Hari (Sai) Narayana (3)
+
+Narayana Hari Narayana
+Narayana Sai Narayana
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +40,16 @@ Narayana Hari (Sai) Narayana (3)
 वेद भरण नारायण
 भव भय हरण नारायण
 पावन चरण नारायण
-नारायण हरि (साई) नारायण (3)
+
+नारायण हरि नारायण
+नारायण साई नारायण
 ## Meaning
 
-Glory to Lord Narayana who reclines on the serpent Adi Sesha and the one who fosters Vedas. Repeat the Holy name of Narayana whose sacred feet dispels the fear of repetitive births.
+Oh Lord Narayana, the preserver of this Universe who reclines on the seven hooded serpent, Adi Sesha.
+Oh Lord Narayana, for whom the Vedas are the adornment.
+Oh Lord Narayana, the One who dispels the darkness and fear of worldly existence.
+Oh Lord Narayana, we worship Thy Feet which are the holiest and most sacred.
+Oh Narayana, Oh Lord Sai, we call out Thee.
 
 ## Audio
 

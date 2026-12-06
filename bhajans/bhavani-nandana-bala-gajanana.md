@@ -1,6 +1,8 @@
 # Bhavani Nandana Bala Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhavani-nandana-bala-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wIqpO56m6Tw)
 
 ## Details
 
@@ -24,17 +26,17 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 ## Lyrics
 
 Bhavani Nandana Bala Gajanana
-Pranava Swaroopa Paahi
-Hey Parthi Pureeshwara Sai
+Pranava Swarupa Pahi
+Hey Parthi Purishwara Sai
 
 ## Lyrics (Devanagari)
 
 भवानी नंदन बाल गजानन
 प्रणव स्वरूप पाहि
-हे पर्ती पुरीश्वर साई
+हे पर्ती पूरीश्वर साई
 ## Meaning
 
-O young Lord Ganesh, the elephant-headed son of Mother Bhavani (Parvathi), please protect us, O Lord, the embodiment of the primordial sound Om (Pranava). You are verily Lord Sai of Parthi.
+O young Gajanana, the son of Parvathi, embodiment of primordial sound, protect us. You are also the Lord Sai of Parthi.
 
 ## Audio
 

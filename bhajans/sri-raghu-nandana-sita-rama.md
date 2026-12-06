@@ -1,6 +1,8 @@
-# Sri Raghu Nandana Sita Rama
+# Sri Raghunandana Sita Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-raghu-nandana-sita-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=99XjEb7r8kY)
 
 ## Details
 
@@ -24,16 +26,16 @@ Lowest Note: G2 / EHighest Note: P / G (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Sri Raghu Nandana Sita Rama
+Sri Raghunandana Sita Rama
 Rajeeva Lochana Raja Rama
 Raja (Sai) Rama
-Bhava Bhaya Bhanjana Taraka Naama
+Bhava Bhaya Bhanjana Taraka Nama
 Atma Rama Sai Rama
 Kalimala Bhanjana Kodanda Rama
 
 ## Lyrics (Devanagari)
 
-श्री रघु नंदन सीता राम
+श्री रघुनन्दन सीता राम
 राजीव लोचन राजा राम
 राजा (साई) राम
 भव भय भंजन तारक नाम
@@ -41,7 +43,7 @@ Kalimala Bhanjana Kodanda Rama
 कलिमल भंजन कोदंड राम
 ## Meaning
 
-Worship Lord Rama of Raghu Dynasty, the consort of Sita, the one with lotus eyes, the one whose sacred name destroys the fear of the materialistic world and grants liberation, the one who is Atma Rama (inner self or higher conscience), the one who wields the bow named "Kodanda" and the one who destroys the impurities of the age of Kali. He is verily Lord Sai.
+Worship Lord Rama of Raghu Dynasty, the consort of Sita, the one with Lotus eyes, the one whose sacred name destroys the fear of the materialistic world and grants liberation, the one who is Atma Rama (Inner self or Higher Conscience), the one who wields the bow named "Kodanda" and the one who destroys the impurities of the age of Kali. He is verily Lord Sai.
 
 ## Audio
 

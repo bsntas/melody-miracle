@@ -43,7 +43,7 @@ Paramananda Narayana
 परमानंद नारायण
 ## Meaning
 
-O Lord Narayana, show us Your mercy. You are the ocean of compassion, the lotus-eyed one reclining on the celestial serpent Adi Sesha. O Lord, You are the indweller of all the beings. You have incarnated in this Kali Yuga as Lord Sai who resides in Prashanthi Nilayam at Puttaparthi. You destroy our sins and You are the personification of Supreme Bliss.
+I seek refuge in Lord Narayana, the ultimate destination of the humanity. The Lord is like an ocean of compassion. He rests eternally on serpent (transcended earthly desires), His eyes resemble lotus. He is the lord of all the wealth. He eliminates the si
 
 ## Audio
 
@@ -64,6 +64,7 @@ O Lord Narayana, show us Your mercy. You are the ocean of compassion, the lotu
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694171707777.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_NARAYANA_DAYA%20KARO%20SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb098b5)
 - **Album** (Sai Sumiran): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_SUMIRAN_59_DAYA_KARO_SAI_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/daya-karo-sai-narayana-karuna-sagara-narayana-5f6d81e29e4c999cabb08b1b)
+- Filled in from here: Meaning
 
 ## Video
 

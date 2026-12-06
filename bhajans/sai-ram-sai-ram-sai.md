@@ -40,7 +40,7 @@ Yesu Pitha Prabhu Sai Ram Bhajo [ Sai Ram ... ]
 येसु पिता प्रभु साई राम भजो [ साई राम ... ]
 ## Meaning
 
-Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Buddha, Mahavir and Jesus.
+Chant the name of Sai, who is our divine preceptor. He is none other than Allah, Buddha, Mahaveer and Jesus.
 
 ## Audio
 
@@ -87,6 +87,7 @@ Chant the name of Sai Ram, the divine preceptor. He is none other than Allah, Bu
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707924237688.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo)
 - **Bhajan Tutor** (Manasa Bhajare (Bhajan Tutor - Telugu)): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1637219847733.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_139_SAIRAM_SAIRAM_SAIRAM_BHAJO.mp3) · [Source](https://www.sssmediacentre.org/listen/sairam-sairam-sairam-bhajo-5f6d81e29e4c999cabb095d4)
+- Filled in from here: Meaning
 
 ---
 

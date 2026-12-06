@@ -1,6 +1,8 @@
-# Buddha Mahavir Yesu Sai
+# Buddha Mahaveer Yeshu Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/buddha-mahavir-yesu-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CM_Fm58qhjE)
 
 ## Details
 
@@ -24,24 +26,26 @@ Lowest Note: G2 / EHighest Note: P / G (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Buddha Mahavir Yesu Sai
-Vahey Guru Vahey Guru Bol Manuva
-Allah Yesu Sadguru Sai
+Buddha Mahaveer Yeshu Sai
+Wahe Guru Wahe Guru Bol Manuva
+Allah Yesu Sat Guru Sai
 Geeta Veda Quran Ho Sai
-Tan Mey Sai Man Mey Sai
-Rom Rom Mey Sai Sai [ Vahey Guru ... ]
+Tan Me Sai Man Me Sai
+Rom Rom Me Sai Sai
+Wahe Guru Wahe Guru Bol Manuva
 
 ## Lyrics (Devanagari)
 
-बुद्ध महावीर येसु साई
+बुद्ध महावीर येशु साई
 वाहे गुरु वाहे गुरु बोल मनुवा
-अल्लाह येसु सद्गुरु साई
+अल्लाह येसु सत् गुरु साई
 गीता वेद क़ुरान हो साई
-तन मे साई मन मे साई
-रोम रोम मे साई साई [ वाहे गुरु ... ]
+तन में साई मन में साई
+रोम रोम में साई साई
+वाहे गुरु वाहे गुरु बोल मनुवा
 ## Meaning
 
-O mind, chant the name of Vahey Guru, Buddha, Mahavir, Jesus and the Divine Preceptor Sai, who are the essence of scriptures Bagawad Gita, Quran and Bible. O Sai, You are the indweller of the body and mind and every atom of body is filled by You.
+O mind chant the name of the formless and attributeless Lord who resides as the Supreme Preceptor within each of us. You are the Supreme Teacher, You are the same as Allah and Yeshu. You are the essence of all scriptures be it the Bhagavad Gita, the Veda, or the Quran. You are the One permeating in every cell of our being, energizing every bit of our mind. You are the One reverberating in every hair of my body, every inch of my being.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Vinayaka Vinayaka
+# Vinayaka Vinayaka Vighna Vinashaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vinayaka-vinayaka-0)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6tinqMlACvE)
 
 ## Details
 
@@ -28,8 +30,8 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 Vinayaka Vinayaka
 Vighna Vinashaka Vinayaka
 Gowri Nandana Hey Shiva Nandana
-Parvathi Nandana Gajanana
-Mooshika Vahana Gajanana
+Parvati Nandana Gajanana
+Mushika Vahana Gajanana
 Modaka Hasta Gajanana
 
 ## Lyrics (Devanagari)
@@ -42,7 +44,7 @@ Modaka Hasta Gajanana
 मोदक हस्त गजानन
 ## Meaning
 
-Salutations to Lord Vinayaka (Lord Ganesha), the destroyer of obstacles, the elephant-faced son of Parvathi and Shiva, the one who rides on the mouse and the one who has Modaka (a type of sweet) in His hand.
+Salutations to Lord Vinayaka the One without a leader, the destroyer of obstacles, the elephant faced son of Parvathi and Shiva, the one who rides on the Mouse and who has Modaka (a type of sweet) in his hand.
 
 ## Audio
 

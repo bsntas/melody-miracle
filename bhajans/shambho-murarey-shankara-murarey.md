@@ -1,6 +1,8 @@
-# Shambho Murarey Shankara Murarey
+# Shambho Murare Shankara Murare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-murarey-shankara-murarey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JGPEIIcIGoI)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: S / CHighest Note: N1 / B♭* Western notes are in the Key of C
 
 ## Lyrics
 
-Shambho Murarey Shankara Murarey
-Murahara Phani Dhara Shankara Murarey
-Shambho Murarey Shankara Murarey [ Murahara Phani ... ]
+Shambho Murare Shankara Murare
+Murahara Phani Dhara Shankara Murare
+Shambho Murare Shankara Murare
+Murahara Phani Dhara Shankara Murare
 
 ## Lyrics (Devanagari)
 
 शम्भो मुरारे शंकर मुरारे
 मुरहर फणि धर शंकर मुरारे
-शम्भो मुरारे शंकर मुरारे [ मुरहर फणि ... ]
+शम्भो मुरारे शंकर मुरारे
+मुरहर फणि धर शंकर मुरारे
 ## Meaning
 
-Sing the Glory of Lord Shankara (Shiva), the slayer of the three demons of Tripura and the one who adorns the serpent around His neck.
+Sing the Glory of Lord Shiva, who is the slayer of the demon Mura and the One who adorns the serpent around His neck as an ornament.
 
 ## Audio
 

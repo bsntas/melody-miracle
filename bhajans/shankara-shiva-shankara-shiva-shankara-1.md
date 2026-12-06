@@ -36,7 +36,7 @@ Dama Dama Damaru Bajey Shankara Ghana Ghana Ghanta Bajey
 (हर) हर भोले नाथ शम्भो हर साई नाथ शम्भो
 ## Meaning
 
-Salutations to Lord Shankara, also known as Shiva and Shambho who dances to the sound of Damaru (the miniature drum in His hand) and the ringing of bells. Chant the name of Sai Natha who is verily Lord Shiva.
+Salutations to Lord Shankara, also known as Shiva and Shambho. He is the great Lord, who dances to the sound of the Damaru and the ringing of bells. Chant the name of Sai Nath who is Shambho Himself.
 
 ## Audio
 
@@ -66,6 +66,7 @@ Salutations to Lord Shankara, also known as Shiva and Shambho who dances to the 
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695959205603.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-sung-by-sumukh-nandan)
 - **Album** (Bhajana Vahini): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BHAJANA_VAHINI2_SYDNEY_11_SHANKARA_SHIVA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho-5f6d81e29e4c999cabb096ab)
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_BALVIKAS_05_06_03_SANKARA_SIVA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-shambho)
+- Filled in from here: Meaning
 
 ## Video
 

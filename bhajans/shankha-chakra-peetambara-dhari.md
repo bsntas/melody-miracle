@@ -36,7 +36,7 @@ Shankha Chakra Peetambara Dhari Karuna Sagara Sai Murari
 शंख चक्र पीताम्बर धारी करुणा सागर साई मुरारी
 ## Meaning
 
-Glory to Lord Narayana, who bears the Conch and the Discus, who wears yellow silk and who incarnated as the ever merciful Lord Rama, Krishna and Sai.
+Rama!! Krishna !! Sai !! Who holds shnakha and chakra in Your Hands to purify the devotees' hearts and to protect them from evil. Your compassion is as vast as the Ocean!!
 
 ## Audio
 
@@ -47,6 +47,7 @@ Glory to Lord Narayana, who bears the Conch and the Discus, who wears yellow sil
 
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616821769478.mp3) · [Source](https://www.sssmediacentre.org/listen/shankha-chakra-peetambara-dhari)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_254_SHANKHA_CHAKRA_PITAMBAR_DHARI.mp3) · [Source](https://www.sssmediacentre.org/listen/shankha-chakra-peetambara-dhari-5f6d81e29e4c999cabb096b3)
+- Filled in from here: Meaning
 
 ---
 

@@ -1,6 +1,8 @@
-# Shambhu Kumara Gowri Tanaya
+# Shambhukumara Gowri Tanaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambhu-kumara-gowri-tanaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gyXIjgLzbaA)
 
 ## Details
 
@@ -23,20 +25,22 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 
 ## Lyrics
 
-Shambhu Kumara Gowri Tanaya
+Shambhukumara Gowri Tanaya
 Gajanana Sadaya Jaya Jaya
 Varada Ganesha Duritha Vinasha
-Pranavakaara Natha Sadaya [ Gajanana Sadaya ... ]
+Pranava Kara Natha Sadaya
+Gajanana Sadaya Jaya Jaya
 
 ## Lyrics (Devanagari)
 
-शम्भु कुमार गौरी तनय
+शम्भुकुमार गौरी तनय
 गजानन सदय जय जय
 वरद गणेश दुरित विनाश
-प्रणवाकार नाथ सदय [ गजानन सदय ... ]
+प्रणव कर नाथ सदय
+गजानन सदय जय जय
 ## Meaning
 
-Salutations to Lord Ganesha, the son of Lord Shiva (Shambhu) and Mother Parvathi (Gowri), the one who grants boons, destroys obstacles and who is personification of the Primordial sound "Om".
+Salutations to Lord Ganesha, the son of Lord Shiva (Shambhu) and Parvathi (Gowri), who grants boons, destroys obstacles and who is personification of the Primordial sound "Om". Victory to the merciful Lord Ganesha!
 
 ## Audio
 

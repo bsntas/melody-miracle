@@ -1,6 +1,8 @@
 # Mangala Charana Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mangala-charana-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=37sT47HkFfY)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 ## Lyrics
 
 Mangala Charana Gajanana
-Gajavadana Shubhanana [ Mangala Charana ... ]
+Gajavadana Shubhanana
 Vidya Dayaka Buddhi Pradayaka
 Gowri Tanaya Gajanana
 
 ## Lyrics (Devanagari)
 
 मंगल चरण गजानन
-गजवदन शुभानन [ मंगल चरण ... ]
+गजवदन शुभानन
 विद्या दायक बुद्धि प्रदायक
 गौरी तनय गजानन
 ## Meaning
 
-Salutations to the Lotus Feet of the benevolent and goodness bestowing elephant-faced Lord Ganesha. He is the provider of knowledge and intelligence, the son of Gowri (Parvathi).
+Salutations to the Lotus Feet of the benevolent and goodness bestowing Elephant-faced Lord. He is the provider of knowledge and intelligence, the son of Gowri.
 
 ## Audio
 

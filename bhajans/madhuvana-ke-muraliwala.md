@@ -1,6 +1,8 @@
-# Madhuvana Ke Muraliwala
+# Madhuvan Ke Muraliwala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhuvana-ke-muraliwala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eTYWm57Z9jQ)
 
 ## Details
 
@@ -25,22 +27,26 @@ Lowest Note: d1 / G# (lower octave)Highest Note: N1 / B♭* Western notes are in
 
 ## Lyrics
 
-Madhuvana Ke Muraliwala
+Madhuvan Ke Muraliwala
 Nacho Nacho Nacho Nandalala
-Nandalala Nandalala [ Nacho Nacho ... ]
+Nandalala Nandalala
+Nacho Nacho Nacho Nandalala
 Gopi Manohara Gopala Bala
-Parthi Pureeshwara Hey Sai Natha [ Nacho Nacho ... ]
+Parthi Purishwara Hey Sai Natha
+Nacho Nacho Nacho Nandalala
 
 ## Lyrics (Devanagari)
 
 मधुवन के मुरलीवाला
 नाचो नाचो नाचो नंदलाल
-नंदलाल नंदलाल [ नाचो नाचो ... ]
+नंदलाल नंदलाल
+नाचो नाचो नाचो नंदलाल
 गोपी मनोहर गोपाल बाल
-पर्ती पुरीश्वर हे साई नाथ [ नाचो नाचो ... ]
+पर्ती पूरीश्वर हे साई नाथ
+नाचो नाचो नाचो नंदलाल
 ## Meaning
 
-Dance O Krishna, the son of Nanda; dance, the one who holds the flute, moving around the forest of demon Madhu. You are the beloved Gopala of Gopis. You are none other than lord Sai of Parthi.
+Dance O son of Nanda dance, the one who holds the flute, moving around the forest of demon Madhu, the Gopala of Gopis, the dear Sai of Parthi.
 
 ## Audio
 

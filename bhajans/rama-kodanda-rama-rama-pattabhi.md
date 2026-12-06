@@ -1,6 +1,8 @@
-# Rama Kodanda Rama Rama Pattabhi
+# Rama Kodanda Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-kodanda-rama-rama-pattabhi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8rm8bRkkAmM)
 
 ## Details
 
@@ -24,34 +26,70 @@ S G1 R2 G1 M1 P D2 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C E♭ D E♭ F G A B
 
 ## Lyrics
 
-Rama Kodanda Rama Rama Pattabhi Rama Rama Kalyana Rama Raghava
-Rama Sita Pathi Rama Neevey Gathi
-Rama Neeku Mrokkiti Rama Nee Chey Jikkiti [ Rama Kodanda ... ]
-Rama Neekokka Mata Rama Nakokka Moota
-Rama Nee Paatey Paata Rama Nee Baatey Baata [ Rama Kodanda ... ]
-Rama Neekevaru Todu Rama Kreeganta Choodu
-Rama Nenu Neevadu Rama Natho Mathadu [ Rama Kodanda ... ]
-Rama Naamamey Melu Rama (Swami) Chintaney Chaalu
-Nee Naamamey Melu Nee Chintaney Chaalu
-Naamamey Melu Chintaney Chaalu
-Rama Neevu Nannelu Rama Raayadey Chaalu [ Rama Kodanda ... ]
+Rama Kodanda Rama
+Rama Kalyana Rama
+Rama Pattabhi Rama
+Raaghava
+Rama Neekevaru thodu
+Rama Kreeganta choodu
+Rama Nenu neevaadu
+Rama Naatho maataadu
+Rama........
+
+Rama Seethaapathi
+Rama Neeve gathi
+Rama Neeku mokkithi
+Rama Nee chejikkithi
+Rama......
+
+Rama Naamame melu
+Rama Chinthane chaalu
+Nee Naamame melu
+Nee Chinthane chaalu
+
+Rama Nenu neevaadu
+Rama Naatho maataadu
+Rama........
 
 ## Lyrics (Telugu)
 
-రామ కోదండ రామ రామ పట్టాభి రామ రామ కల్యాణ రామ రాఘవ
-రామ సీత పతి రామ నీవే గతి
-రామ నీకు మ్రొక్కితి రామ నీ చెయ్ జిక్కితి [ రామ కోదండ ... ]
-రామ నీకొక్క మాట రామ నాకొక్క మూట
-రామ నీ పాటే పాట రామ నీ బాటే బాట [ రామ కోదండ ... ]
-రామ నీకెవరు తోడు రామ క్రీగంట చూడు
-రామ నేను నీవాడు రామ నాతో మాటాడు [ రామ కోదండ ... ]
-రామ నామమే మేలు రామ (స్వామి) చింతనే చాలు
-నీ నామమే మేలు నీ చింతనే చాలు
-నామమే మేలు చింతనే చాలు
-రామ నీవు నన్నేలు రామ రాయడే చాలు [ రామ కోదండ ... ]
+రామ కోదండ రామ
+రామ కల్యాణ రామ
+రామ పట్టాభి రామ
+రాఘవ
+రామ నీకెవరు తోడు
+రామ క్రీగంట చూడు
+రామ నేను నీవాడు
+రామ నాతో మాటాడు
+రామ........
+
+రామ సీతాపతి
+రామ నీవే గతి
+రామ నీకు మొక్కితి
+రామ నీ చేజిక్కితి
+రామ......
+
+రామ నామమే మేలు
+రామ చింతనే చాలు
+నీ నామమే మేలు
+నీ చింతనే చాలు
+
+రామ నేను నీవాడు
+రామ నాతో మాటాడు
+రామ........
 ## Meaning
 
-Glory to Lord Rama who bears the bow and arrow, the crowned King of Ayodhya, who incarnated for the welfare of entire humanity. There is no refuge other than You, O Lord Rama, consort of Sita. I pleaded with You, O Lord, I got the support of your benevolent hand. Your one word is enough to contemplate and that is equivalent to a sack full (moota). O Lord, there is no song other than the song about You, there is no path other than the way to You. O Rama, who is there for Your company, why don't you look at me? I am Yours O Lord, please converse with me. Chanting the name of Rama is better, contemplating on Rama is enough. Please protect me, O Lord Rama, Your name alone is enough.
+Lord Rama, the wielder of  Kodanda bow, the embodiment of auspiciousness and the emperor, the scion of Raghu dynasty.
+
+Oh Rama! who is there to give me company, please cast a glance at me from the corner of your eye.
+Rama, I am yours please talk to me.
+Rama, you are the consort of Sitha
+Rama, you are my only refuge
+
+Rama, I offer my salutations to you
+Rama, I have offered myself to you.
+
+Contemplation on Rama is enough for one's redemption
 
 ## Audio
 

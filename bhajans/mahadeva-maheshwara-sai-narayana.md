@@ -1,6 +1,8 @@
 # Mahadeva Maheshwara Sai Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mahadeva-maheshwara-sai-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dgcp9QrC9Xk)
 
 ## Details
 
@@ -24,21 +26,22 @@ Notes:* showing details for NatabhairaviThis Raga is similar to the Asavari thaa
 ## Lyrics
 
 Mahadeva Maheshwara Sai Narayana
-Natanagara Dukha Bhanjana Sai Narayana
+Nata Naagara Dukha Bhanjana Sai Narayana
 Karunakara Akhileshwara Sai Narayana
-Allah Ho Tum Mahavir Yesu Sai Narayana
-Hrudayeshwara Partheeshwara Sai Narayana
+Allah Ho Tum Mahaveer Yeshu Sai Narayana
+Hrudayeshwara Parthishwara Sai Narayana
 
 ## Lyrics (Devanagari)
 
 महादेव महेश्वर साई नारायण
-नटनागर दुख भंजन साई नारायण
+नट नागर दुख भंजन साई नारायण
 करुणाकर अखिलेश्वर साई नारायण
-अल्लाह हो तुम महावीर येसु साई नारायण
+अल्लाह हो तुम महावीर येशु साई नारायण
 हृदयेश्वर पर्तीश्वर साई नारायण
 ## Meaning
 
-Glory to Lord Sai, the Lord of all worlds, the epitome of compassion, the destroyer of sin, skillful dancer and the Lord of Lords. He is verily Lord Shiva, Narayana, Allah, Mahavir and Yesu. He is the indweller and the Lord of Parthi.
+Sai Narayana is the Lord of all worlds, Epitome of compassion, destroyer of Sin, playful and the supreme Lord of Lords!
+Sai Narayana is Allah, Mahaveer and Yeshu. He is the indweller and the Lord of Parthi as well.
 
 ## Audio
 

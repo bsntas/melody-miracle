@@ -1,6 +1,8 @@
-# Shyama Murari Ayo Rey
+# Shyama Murari Ayore
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shyama-murari-ayo-rey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2CxYL2TAdxQ)
 
 ## Details
 
@@ -24,17 +26,19 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 ## Lyrics
 
-Shyama Murari Ayo Rey
-Sai Murari Ayo Rey [ Shyama Murari ... ]
-Gaayo Rey Gun Gaayo Rey
-Payo Rey Peetambara Dhari
+Shyama Murari Ayo Re
+Sai Murari Ayo Re
+Shyama Murari Ayore
+Gayo Re Guna Gayo Re
+Payo Re Peetambhara Dhari
 
 ## Lyrics (Devanagari)
 
 श्याम मुरारी आयो रे
-साई मुरारी आयो रे [ श्याम मुरारी ... ]
+साई मुरारी आयो रे
+श्याम मुरारी आयोरे
 गायो रे गुण गायो रे
-पायो रे पीताम्बर धारी
+पायो रे पीतंभर धारी
 ## Meaning
 
 Sing in ecstasy of the arrival of Lord Krishna who is none other than Lord Sai. Lord Krishna is also called Shyama (dark-hued) and Murari (slayer of the demon Mura). Wearing the yellow cloth is a characteristic of Lord Krishna's attire.

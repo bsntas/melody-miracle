@@ -1,6 +1,8 @@
-# Manuva Bolo Radhey Radhey Radhey
+# Manuva Bolo Radhe Radhe Radhe Radhe Shyam Naam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/manuva-bolo-radhey-radhey-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mXplPbZr1cA)
 
 ## Details
 
@@ -25,7 +27,7 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Manuva Bolo Radhey Radhey Radhey Radhey Shyam Naam
-Ram Ram Ram Bolo Ram Sita Ram Naam [ Manuva Bolo ... ]
+Ram Ram Ram Bolo Ram Sita Ram Naam
 Ranga Ranga Ranga Bolo Panduranga Baba Naam
 Parthi Vasa Sai Deva Panduranga Baba Naam
 Tukaram Namdeva Bhaktha Sakha Baba Naam
@@ -34,7 +36,7 @@ Panduranga Panduranga Panduranga Baba Naam
 ## Lyrics (Devanagari)
 
 मनुवा बोलो राधे राधे राधे राधे श्याम नाम
-राम राम राम बोलो राम सीता राम नाम [ मनुवा बोलो ... ]
+राम राम राम बोलो राम सीता राम नाम
 रंग रंग रंग बोलो पांडुरंग बाबा नाम
 पर्ती वास साई देव पांडुरंग बाबा नाम
 तुकाराम नामदेव भक्त सखा बाबा नाम

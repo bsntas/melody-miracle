@@ -1,6 +1,8 @@
 # Nandeeshwara Hey Nataraja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nandeeshwara-hey-nataraja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OxHhfpglH94)
 
 ## Details
 
@@ -25,17 +27,19 @@ Notes:In Raga Puriya Dhanashri, the ascending notes are usually rendered as N R 
 
 Nandeeshwara Hey Nataraja
 Nandatmaja Hari Narayana
-Narayana Hari ( Sai ) Narayana
+Narayana Hari Narayana (2)
 Nagabharana Namah Shivaya
-Naada Swaroopa Namo Namo [ Narayana Hari ( Sai ) ... ]
+Naada Swaroopa Namo Namo
+Narayana Hari Narayana (2)
 
 ## Lyrics (Devanagari)
 
 नंदीश्वर हे नटराज
 नन्दात्मज हरि नारायण
-नारायण हरि ( साई ) नारायण
+नारायण हरि नारायण (2)
 नागाभरण नमः शिवाय
-नाद स्वरूप नमो नमो [ नारायण हरि ( साई ) ... ]
+नाद स्वरूप नमो नमो
+नारायण हरि नारायण (2)
 ## Meaning
 
 Oh Lord of Nandi, the divine bull, You are the Lord of cosmic dance, Shiva. You are also the son of Nanda, Lord Vishnu, the ultimate refuge of all beings. Oh Sai Narayana, You are Shiva, who is adorned with the snake! You are the one who embodies divine music!

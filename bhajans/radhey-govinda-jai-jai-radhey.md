@@ -1,6 +1,8 @@
-# Radhey Govinda Jai Jai Radhey
+# Radhe Govinda Jai Jai Radhe Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-govinda-jai-jai-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QUKnbV3PNHw)
 
 ## Details
 
@@ -24,17 +26,17 @@ Notes:* showing details for Shankarabharanam / BilawalS R2 G2 M1 P D2 N2 SS N2 D
 
 ## Lyrics
 
-Radhey Govinda Jai Jai Radhey Gopala
-Deena Natha Govinda Anatha Natha Gopala [ Radhey Govinda ... ]
-Radha Lola Govinda Raasa Vilola Gopala
-Govinda Jaya Govinda Gopala Sai Gopala
+Radhe Govinda Jai Jai Radhe Gopala
+Deenanatha Govinda Anathanatha Gopala
+Radha Lola Govinda Rasa Vilola Gopala
+Govinda Jai Govinda Gopala Jai Gopala
 
 ## Lyrics (Devanagari)
 
 राधे गोविंद जय जय राधे गोपाल
-दीन नाथ गोविंद अनाथ नाथ गोपाल [ राधे गोविंद ... ]
-राधा लोल गोविंद रास विलोल गोपाल
-गोविंद जय गोविंद गोपाल साई गोपाल
+दीनानाथ गोविंद अनाथनाथ गोपाल
+राधा लोल गोविंद रस विलोल गोपाल
+गोविंद जय गोविंद गोपाल जय गोपाल
 ## Meaning
 
 Victory to Lord Gopala, the Lord of Radha. You are the Lord of the meek and those who have no support. Oh Lord of Radha! You revel in the cosmic dance with the Gopis. Victory to Lord Govinda. Victory to Lord Gopala, the protector and sustainer of all beings and who is one other than Lord Sai.

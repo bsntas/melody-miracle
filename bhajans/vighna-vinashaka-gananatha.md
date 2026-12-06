@@ -1,6 +1,8 @@
 # Vighna Vinashaka Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vighna-vinashaka-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XL_YUUXRcoY)
 
 ## Details
 
@@ -27,7 +29,8 @@ Vighna Vinashaka Gananatha
 Gajanana Hey Gajavadana
 Gananatha Gananatha
 Pranava Swaroopa Gananatha
-Parthi Pureeshwara Gananatha [ Gajanana Hey ... ]
+Parthi Pureeshwara Gananatha
+Gajanana Hey Gajavadana
 
 ## Lyrics (Devanagari)
 
@@ -35,10 +38,11 @@ Parthi Pureeshwara Gananatha [ Gajanana Hey ... ]
 गजानन हे गजवदन
 गणनाथ गणनाथ
 प्रणव स्वरूप गणनाथ
-पर्ती पुरीश्वर गणनाथ [ गजानन हे ... ]
+पर्ती पुरीश्वर गणनाथ
+गजानन हे गजवदन
 ## Meaning
 
-The elephant faced Lord Ganesha is the leader of ganaas (the attendants of Lord Shiva) and the destroyer of all obstacles. He is the embodiment of primordial sound "Om". He is verily Lord Sai who resides in Parthi.
+The elephant faced Lord Ganesha is the leader of Ganas (the attendants of Lord Shiva), destroyer of all obstacles. He is the embodiment of primordial sound "Om" and resides in Parthi.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Vighneshwaram Bhajorey Manasa Vighna Haram
+# Vighneshwaram Bhajore Manasa Vighnaharam Bhajore
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vighneshwaram-bhajorey-manasa-vighna-haram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gYGQYY6IiOg)
 
 ## Details
 
@@ -23,16 +25,16 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 ## Lyrics
 
-Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey (2)
-(Bhajorey) Vighneshwaram Bhajorey Manasa Vighna Haram Bhajorey
+Vighneshwaram Bhajore Manasa Vighnaharam Bhajore
+(Bhajore) Vighneshwaram Bhajore Manasa Vighnaharam Bhajore (2)
 
 ## Lyrics (Devanagari)
 
-विघ्नेश्वरम् भजो रे मानस विघ्न हरम् भजो रे (2)
-(भजो रे) विघ्नेश्वरम् भजो रे मानस विघ्न हरम् भजो रे
+विघ्नेश्वरम् भजोरे मानस विघ्नहरं भजोरे
+(भजोरे) विघ्नेश्वरम् भजोरे मानस विघ्नहरं भजोरे (2)
 ## Meaning
 
-Oh Mind! Sing the praises of Lord Vighneshwara (Lord Ganesha) who removes all obstacles and destroys them.
+O Mind! Sing the praises of Lord Ganesha who removes and destroys all obstacles.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Partheeshwara Sri Sai Prabho
+# Parthishwara Sri Sai Prabho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/partheeshwara-sri-sai-prabho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aQ3oC9xZB28)
 
 ## Details
 
@@ -23,24 +25,26 @@ Notes:n2 S R2 M2 P N2 SS N2 D2 P M2 P M2 M1 R2 SIn the Key of C:b C D F# G B C C
 
 ## Lyrics
 
-Partheeshwara Sri Sai Prabho
-Eshwaramba Nandana Sai Prabho [ Partheeshwara Sri ]
-Eshwar Allah Sri Sai Rama Naam
-Buddha Zohrashtra Sai Krishna Naam
+Parthishwara Sri Sai Prabho
+Eshwaramba Nandana Sai Prabho
+Parthishwara Sri Sai Prabho
+Eshwara Allah Sri Sai Ram Nam
+Buddha Zoroastra Sai Krishna Nam
 Madhava Mohana Sai Narayana
-Prema Avatara Prabhu Sai Rama Naam
+Prema Avatara Prabhu Sai Rama
 
 ## Lyrics (Devanagari)
 
 पर्तीश्वर श्री साई प्रभो
-ईश्वराम्बा नंदन साई प्रभो [ पर्तीश्वर श्री ]
+ईश्वराम्बा नंदन साई प्रभो
+पर्तीश्वर श्री साई प्रभो
 ईश्वर अल्लाह श्री साई राम नाम
-बुद्ध ज़ोहराष्ट्र साई कृष्ण नाम
+बुद्ध ज़ोरोस्ट्र साई कृष्ण नाम
 माधव मोहन साई नारायण
-प्रेम अवतार प्रभु साई राम नाम
+प्रेम अवतार प्रभु साई राम
 ## Meaning
 
-Sing the glory of the Lord of Parthi, Sri Sai The darling son of Mother Eshwaramba He is the unifier of all religious denominations. He is the personification of Eshwar, Allah, Krishna, Zohrashtra, Buddha and Madhava. He is the incarnation of Divine Love.
+Sing the glory of Lord of Parthi, Sri Sai, the darling son of Eshwaramba. He is the personification of Eshwar, Allah, Krishna, Zoroastra, Buddha and Madhava. He is the incarnation of Divine Love.
 
 ## Audio
 

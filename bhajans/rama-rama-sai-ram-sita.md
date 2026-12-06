@@ -1,6 +1,8 @@
-# Rama Rama Sai Ram Sita
+# Rama Rama Sairam Sita Rama Radhe Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-sai-ram-sita)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8tyu7mWmMvg)
 
 ## Details
 
@@ -23,19 +25,17 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 ## Lyrics
 
-Rama Rama Sai Ram Sita Ram Radhey Shyam
-Rama Rama Sai Ram Shyama Shyama Radhey Shyam
-Parthi Pureeshwara Sai Ram (2) [ Rama Rama ... ]
-Dasharatha Nandana Sita Ram Vasudeva Nandana Radhey Shyam
-Eshwaramba Nandana [ Parthi Pureeshwara ... ]
+Rama Rama Sairam Sita Rama Radhe Shyam
+Dasaratha Nandana Sita Ram Vasudeva Nandana Radhe Shyam
+Eshwaramba Nandana
+Parthipureeshwara Sairam
 
 ## Lyrics (Devanagari)
 
-राम राम साई राम सीता राम राधे श्याम
-राम राम साई राम श्याम श्याम राधे श्याम
-पर्ती पुरीश्वर साई राम (2) [ राम राम ... ]
+राम राम साईराम सीता राम राधे श्याम
 दशरथ नंदन सीता राम वासुदेव नंदन राधे श्याम
-ईश्वराम्बा नंदन [ पर्ती पुरीश्वर ... ]
+ईश्वराम्बा नंदन
+पर्तीपुरीश्वर साईराम
 ## Meaning
 
 Glory be to Lord Rama, son of Dasharatha and the consort of Mother Sita. Glory to Lord Krishna, the dark-hued son of Vasudeva and the beloved of Radha. Glory to the very embodiment of Rama and Krishna, Lord Sai of Puttaparthi, son of Mother Eshwaramba.
@@ -60,12 +60,6 @@ Glory be to Lord Rama, son of Dasharatha and the consort of Mother Sita. Glory 
 - [▶ 9 Must Listen Sai Bhajans Vol - 6 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gA5yjkx4cxs&t=585s) · 9:45–15:15
 - [▶ 2339 - Divine Lullabies Vol - 2 | Relaxing Peaceful Bhajans | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZtAtmNcAVec&t=969s) · 16:09–21:45
 - [▶ 2148 - Top 10 Bhajans Of 2024 | New Year Special Offering | Must Listen](https://www.youtube.com/watch?v=eVGgq54uAug&t=1487s) · 24:47–30:23
-
-## Media Centre
-
-- **Prasanthi Mandir** (25 Sep 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758772239446.mp3) · [Source](https://www.sssmediacentre.org/listen/04-rama-rama-sai-ram-sita-ram-radhe-shyam)
-- **Prasanthi Mandir** (19 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1750335145986.mp3) · [Source](https://www.sssmediacentre.org/listen/05-rama-rama-sai-ram-sita-ram-radhe-shyam)
-- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743597778661.mp3) · [Source](https://www.sssmediacentre.org/listen/06-rama-rama-sai-ram-sita-ram-radhe-shyam)
 
 ---
 

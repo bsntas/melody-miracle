@@ -1,6 +1,8 @@
 # Sadguru Brahma Sanathana Hey
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sadguru-brahma-sanathana-hey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KYzqSx1o5g8)
 
 ## Details
 
@@ -26,25 +28,23 @@ Lowest Note: d1 / G# (lower octave)Highest Note: R2 / D (higher octave)* Western
 ## Lyrics
 
 Sadguru Brahma Sanathana Hey
-Parama Dayaghana Pavana Hey
+Parama Daya Ghana Pavana Hey
 Janmaja Dukha Vinashana Hey
 Jagadodharana Karana Hey
-Sai Krishna Janardhana Hey
-Janardhana Hey Janardhana Hey [ Sai Krishna ...  ]
-Bhava Bhaya Jaladhi Taarana Hey
+(Sathya) Sai Krishna Janardhana Hey
+Bhava Bhaya Jaladhi Tarana Hey
 
 ## Lyrics (Devanagari)
 
 सद्गुरु ब्रह्म सनातन हे
-परम दयाघन पावन हे
+परम दया घन पावन हे
 जन्मज दुख विनाशन हे
 जगदुद्धारण करण हे
-साई कृष्ण जनार्दन हे
-जनार्दन हे जनार्दन हे [ साई कृष्ण ...  ]
+(सत्य) साई कृष्ण जनार्दन हे
 भव भय जलधि तारण हे
 ## Meaning
 
-Worship the most merciful Divine Preceptor, Lord Sai, who is the Supreme Soul (Brahman). He is the saviour of the world and is verily Lord Krishna. O Lord, You are the one who helps overcome sorrows and the fear of crossing the ocean of life and death.
+Worship the compassionate, noble Guru, who is eternal. He is the saviour of the world, who alone can help overcome the sorrows. O Sai Krishna, please help us cross the ocean of life and death.
 
 ## Audio
 

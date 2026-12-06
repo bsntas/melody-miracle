@@ -1,6 +1,8 @@
 # Jagat Janani Shiva Sai Shankari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagat-janani-shiva-sai-shankari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=csCZ8EoCq-8)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: G1 / E♭Highest Note: P / G (higher octave)* Western notes are in 
 ## Lyrics
 
 Jagat Janani Shiva Sai Shankari
-Mata Maheshwari Parvathi Ma
-Abhaya Pradayini Gaana Vinodini
-Mata Bhavani Ma (Jaya Ma)
+Mata Maheshwari Parvati Ma
+Abhaya Pradayini Gana Vinodini
+Mata Bhavani Ma
 Jaya Ma Jaya Ma
-Kaali Kapalini Ma (Jaya Ma)
+Kaali Kapalini Ma
 
 ## Lyrics (Devanagari)
 
 जगत जननी शिव साई शंकरी
 माता महेश्वरी पार्वती माँ
-अभय प्रदायिनी गान विनोदिनी
-माता भवानी माँ (जय माँ)
+अभय प्रदायिनी गण विनोदिनी
+माता भवानी माँ
 जय माँ जय माँ
-काली कपालिनी माँ (जय माँ)
+काली कपालिनी माँ
 ## Meaning
 
-Glory be to the Mother of the Universe Shankari, Parvathi, Bhavani, the one who confers freedom from fear, one who is delighted by music and the one wearing a garland of skulls.
+Glory be to the Mother of the Universe Shankari, Parvati, Bhavani, the one who confers freedom from fear, delighted by music and the One wearing a garland of skulls.
 
 ## Audio
 

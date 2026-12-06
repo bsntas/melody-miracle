@@ -1,6 +1,8 @@
 # Sai Mata Pitha Deena Bandhu
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-mata-pitha-deena-bandhu)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SXzF-SVqKqE)
 
 ## Details
 
@@ -25,18 +27,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Sai Mata Pitha Deena Bandhu Sakha
-Terey Charanon Mey Sai Mera Koti Pranam
-Sai Mata Pitha Deena Bandhu Sakha [ Terey Charanon ... ]
-Mujhey Shakthi Do Merey Sai Shiva
-Mujhey Bhakthi Do Merey Sai Shiva
-Mujhey Mukthi Do Merey Sai Shiva
+Sai Mata Pita Deena Bandhu Sakha
+Tere Charanon Mein Sai Mera Koti Pranam
+Sai Mata Pita Deena Bandhu Sakha
+Tere Charanon Mein Sai Mera Koti Pranam
+Mujhe Shakti Do Mere Sai Shiva
+Mujhe Bhakti Do Mere Sai Shiva
+Mujhe Mukti Do Mere Sai Shiva
 
 ## Lyrics (Devanagari)
 
 साई माता पिता दीन बंधु सखा
-तेरे चरणों मे साई मेरा कोटि प्रणाम
-साई माता पिता दीन बंधु सखा [ तेरे चरणों ... ]
+तेरे चरणों में साई मेरा कोटि प्रणाम
+साई माता पिता दीन बंधु सखा
+तेरे चरणों में साई मेरा कोटि प्रणाम
 मुझे शक्ति दो मेरे साई शिव
 मुझे भक्ति दो मेरे साई शिव
 मुझे मुक्ति दो मेरे साई शिव

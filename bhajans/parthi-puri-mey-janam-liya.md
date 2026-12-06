@@ -1,6 +1,8 @@
-# Parthi Puri Mey Janam Liya
+# Parthipuri Mein Janam Liya Jo Sai Baba Nam Hain
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/parthi-puri-mey-janam-liya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wnJ7KpDhcyY)
 
 ## Details
 
@@ -24,17 +26,17 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 
 ## Lyrics
 
-Parthi Puri Mey Janam Liya Jo Sai Baba Naam Hai
-Mayura Mukutadhara Murali Manohara Sai Shyama Naam Hai
-Hey Shiva Shankara Uma Maheshwara Sai Shambho Naam Hai
-Hey Parameshwara Parthi Pureeshwara Tu Hi Mera Pran Hai
+Parthipuri Mein Janam Liya Jo Sai Baba Nam Hain
+Mayura Mukuta Dhara Murali Manohara Sai Shyama Nam Hain
+Hey Shiva Shankara Uma Maheshwara Sai Shambho Nam Hain
+Hey Parameshwara Parthipureeshwara Sai Mera Pran Hain
 
 ## Lyrics (Devanagari)
 
-पर्ती पुरी मे जनम लिया जो साई बाबा नाम है
-मयूर मुकुटधर मुरली मनोहर साई श्याम नाम है
-हे शिव शंकर उमा महेश्वर साई शम्भो नाम है
-हे परमेश्वर पर्ती पुरीश्वर तू ही मेरा प्राण है
+पर्तीपुरी में जनम लिया जो साई बाबा नाम हैं
+मयूर मुकुट धर मुरली मनोहर साई श्याम नाम हैं
+हे शिव शंकर उमा महेश्वर साई शम्भो नाम हैं
+हे परमेश्वर पर्तीपुरीश्वर साई मेरा प्राण हैं
 ## Meaning
 
 O Lord Krishna, You are the one who is adorned with the crown of peacock feathers. You are the enchanter with the flute! You have incarnated in Parthi as Lord Sai Baba. Oh Lord Shambho, Oh Lord Shankara Oh the Lord of Uma, Lord Maheshwara! You have incarnated in Parthi as Sai. Oh Supreme Lord of Parthi, You are my very life.

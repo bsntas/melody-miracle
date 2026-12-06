@@ -1,6 +1,8 @@
 # Hey Gananatha Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-gananatha-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f0Xo3iS2XSw)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:S R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B 
 ## Lyrics
 
 Hey Gananatha Gajanana
-Heramba Gajanana [ Hey Gananatha ... ]
-Gowri Nandana Gajanana Gajanana Hey Gajanana
+Heramba Gajanana
+Gowri Nandana Gajanana
+Gajanana Hey Gajanana
 Siddhi Vinayaka Gajanana
 
 ## Lyrics (Devanagari)
 
 हे गणनाथ गजानन
-हेरम्ब गजानन [ हे गणनाथ ... ]
-गौरी नंदन गजानन गजानन हे गजानन
+हेरम्ब गजानन
+गौरी नंदन गजानन
+गजानन हे गजानन
 सिद्धि विनायक गजानन
 ## Meaning
 
-Glory to Lord Ganesha, Lord of the Ganaas (Shiva's army) and the dear son of Mother Gowri. Lord Ganesha, also known as Heramba, bestows spiritual powers.
+Glory to Lord Ganesha, Lord of the Ganas, dear son of Gowri. Lord Ganesha, the protector of the weak, who bestows spiritual powers.
 
 ## Audio
 

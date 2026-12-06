@@ -1,6 +1,8 @@
 # Pranamami Sri Durge Sai Narayani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pranamami-sri-durge-sai-narayani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ylrw5gge65k)
 
 ## Details
 
@@ -24,19 +26,25 @@ Notes:S R1 G2 P D1 SS N2 D1 P G2 R1 SIn the Key of C:C C# E G G# C C B G# G E C#
 ## Lyrics
 
 Pranamami Sri Durge Sai Narayani
-Jaya Jagadambe Devi Bhavani [ Pranamami Sri ... ]
-Jaya Mahishasura Samhaarini
-Mahamaya Dukha Haarini
+Jaya Jagadambe Devi Bhavani
+Pranamami Sri Durge Sai Narayani
+Jaya Mahishasura Samharini
+Mahamaya Dukha Harini
 
 ## Lyrics (Devanagari)
 
 प्रणमामि श्री दुर्गे साई नारायणी
-जय जगदम्बे देवी भवानी [ प्रणमामि श्री ... ]
+जय जगदम्बे देवी भवानी
+प्रणमामि श्री दुर्गे साई नारायणी
 जय महिषासुर संहारिणी
-महामाया दुख हारिणी
+महामाया दुख हरिणी
 ## Meaning
 
-We offer our obeisance to You, Mother Durga (Sister of Vishnu), Jagad Ambe (the Mother of the Universe) and Devi Bhavani, the destroyer of the cycle of birth and death, the destroyer of the demon Mahishasura (ego) and the remover of miseries and the vast illusion or Maya (ignorance).
+We offer our obeisance to Thee, Mother Durga, Narayani (Sister of Narayana),
+the Mother of the Universe, Goddess Bhavani,
+We offer our obeisance to Thee, Mother Durga, Narayani
+Victory to Thee, the destroyer of demon Mahishasura
+Goddess Mahamaya (the primordial form of Nature), the remover of all miseries.
 
 ## Audio
 

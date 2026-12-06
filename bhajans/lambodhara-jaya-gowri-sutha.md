@@ -1,6 +1,8 @@
-# Lambodhara Jaya Gowri Sutha
+# Lambodara Jaya Gowri Suta
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lambodhara-jaya-gowri-sutha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Uc38QW5VbqM)
 
 ## Details
 
@@ -24,20 +26,23 @@ Lowest Note: S / CHighest Note: R2 / D (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Lambodhara Jaya Gowri Sutha
-Ganadhipa Jaya Gajanana [ Lambodhara ... ]
-Phaalachandra Dhara Gaja Karneshwara
-Partheeshwara Maam (Sayeeshwara Maam) Paahi Prabho
+Lambodara Jaya Gowri Suta
+Ganadhipa Jaya Gajanana
+Bala Chandra Dhara Gaja Karneshwara
+Parthishwara Mam Pahi Prabho
+Saishwara Mam Pahi Prabho
 
 ## Lyrics (Devanagari)
 
 लम्बोदर जय गौरी सुत
-गणाधिप जय गजानन [ लम्बोदर ... ]
-फालचन्द्र धर गज कर्णेश्वर
-पर्तीश्वर माम् (साईश्वर माम्) पाहि प्रभो
+गणाधिप जय गजानन
+बाल चंद्र धर गज कर्णेश्वर
+पर्तीश्वर माम पाहि प्रभो
+साईश्वर माम पाहि प्रभो
 ## Meaning
 
-Victory to Lord Ganesha, the big-bellied one, the Lord of the Ganas (Shiva's army) and the son of Mother Gowri (Parvathi). Victory to the elephant-faced Lord who adorns the crescent moon on His forehead and who has big ears like that of an elephant. Protect me Lord Sai, the Lord of Parthi. You are none other than Lord Ganesha.
+Victory to divine son of Goddess Gauri. Lord Ganesha with a face and ears resembling an elephant  the leader of Ganas.
+I seek refuge in the Lord of Puttaparthi who symbolises the family of Lord Shiva.
 
 ## Audio
 

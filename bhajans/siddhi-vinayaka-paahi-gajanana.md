@@ -1,6 +1,8 @@
-# Siddhi Vinayaka Paahi Gajanana
+# Siddhi Vinayaka Pahi Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/siddhi-vinayaka-paahi-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5k__un9xe5c)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Siddhi Vinayaka Paahi Gajanana
-Gowri Nandana Hey Jagavandana [ Siddhi Vinayaka ... ]
-Pashankusha Dhara Vighna Vinasha
-Buddhi Pradayaka Paapa Vinasha
+Siddhi Vinayaka Pahi Gajanana
+Gowri Nandana Hey Jagavandana
+Pashankushadhara Vighna Vinasha
+Buddhi Pradayaka Papa Vinasha
 
 ## Lyrics (Devanagari)
 
 सिद्धि विनायक पाहि गजानन
-गौरी नंदन हे जगवन्दन [ सिद्धि विनायक ... ]
-पाशांकुश धर विघ्न विनाश
+गौरी नंदन हे जगवन्दन
+पाशांकुशधर विघ्न विनाश
 बुद्धि प्रदायक पाप विनाश
 ## Meaning
 
-Salutations to the elephant-faced son of Gowri, Lord Ganesha, bestower of auspiciousness and knowledge. He is the master of the universe who removes obstacles and destroys sins and who carries the noose and the hook.
+Lord Vinayaka is elephant faced and endowed with magical powers. The beloved son of mother Gauri is worshipped by the whole world. He destroys all the obstacles with his noose and goad. He redeems sins of people by granting them wisdom.
 
 ## Audio
 

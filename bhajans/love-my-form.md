@@ -1,6 +1,8 @@
 # Love Is My Form
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/love-my-form)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bg9soeaun_s)
 
 ## Details
 
@@ -25,12 +27,17 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 
 ## Lyrics
 
-Love Is My Form, Truth Is My Breath, Bliss Is My Food
+Love Is My Form,
+Truth Is My Breath,
+Bliss Is My Food
 My Life Is My Message Expansion Is My Life
-No Reason For Love, No Season For Love, No Birth, No Death
-Prema Sathya Ananda, Dharma Shanthi Ananda
+No Reason For Love,
+No Season For Love,
+No Birth, No Death
+Sathya Dharma Ananda,
+Shanthi Prema Ananda
 Shirdi Sai, Sathya Sai, Prema Sai Jai Jai
-Shirdi Baba, Sathya Baba, Prema Baba Jai Jai
+Shirdi Baba, Parthi Baba, Prema Baba Jai Jai
 
 ## Audio
 

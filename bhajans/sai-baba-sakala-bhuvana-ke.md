@@ -1,6 +1,8 @@
-# Sai Baba Sakala Bhuvana ke
+# Sai Baba Sakala Bhuvan Ke Data
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-baba-sakala-bhuvana-ke)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7A3TOfrTMRU)
 
 ## Details
 
@@ -23,22 +25,26 @@ Notes:S G1 M1 D2 N1 SS N1 D2 M1 P D2 M1 G1 R2 SIn the Key of C:C E♭ F A B♭ C
 
 ## Lyrics
 
-Sai Baba Sakala Bhuvana Ke Daata (3)
-Roopa Manohara Kamala Kantha
+Sai Baba Sakala Bhuvan Ke Data (3)
+Rupa Manohara Kamala Kanta
 Yuga Avatar Sai Baba Daya Karo Parthi Baba
 Shirdi Parthi Hrudaya Nivasi
-Prashanthi Sundara Sai
+Prashanti Sundara Sai
 
 ## Lyrics (Devanagari)
 
 साई बाबा सकल भुवन के दाता (3)
-रूप मनोहर कमल कंठ
+रूप मनोहर कमल कान्त
 युग अवतार साई बाबा दया करो पर्ती बाबा
 शिरडी पर्ती हृदय निवासी
 प्रशांति सुंदर साई
 ## Meaning
 
-Glory to Lord Sai Baba, who is the Protector of the universe. Glory to Lord Sai, whose Form is bewitchingly beautiful and soft like that of a Lotus. Glory to you, Avatar of this Age, shower Your Mercy, who is the Avatar of Shirdi and we pray to you to enshrine Yourself in Our Hearts, Oh Lord Prashanthi Sai.
+Sai Baba, the Protector of the Universe.
+O Master of Kamala (Mother Lakshmi) whose form is bewitchingly beautiful.
+O Avatar of this Age, Baba of Parthi shower Your mercy
+You reside in Shirdi and Parthi, and in all hearts
+O beautiful Lord Sai of Prasanthi.
 
 ## Audio
 

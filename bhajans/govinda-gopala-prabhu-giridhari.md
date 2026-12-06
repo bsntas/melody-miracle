@@ -1,6 +1,8 @@
 # Govinda Gopala Prabhu Giridhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-gopala-prabhu-giridhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZsQJW9lbRT8)
 
 ## Details
 
@@ -25,19 +27,23 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 ## Lyrics
 
 Govinda Gopala Prabhu Giridhari
-Govinda Gopala Hrudaya Vihari [ Govinda Gopala ... ]
+Govinda Gopala Hrudaya Vihari
+Govinda Gopala Prabhu Giridhari
 Nanda Kumara Navaneetha Chora
-Parthi (Hrudaya) Vihara Bada Chitha Chora
+Parthi Vihara Bada Chittha Chora
+Hrudaya Vihara Bada Chitta Chora
 
 ## Lyrics (Devanagari)
 
 गोविंद गोपाल प्रभु गिरिधारी
-गोविंद गोपाल हृदय विहारी [ गोविंद गोपाल ... ]
+गोविंद गोपाल हृदय विहारी
+गोविंद गोपाल प्रभु गिरिधारी
 नंद कुमार नवनीत चोर
-पर्ती (हृदय) विहार बड़ा चित्त चोर
+पर्ती विहार बड़ा चित्त चोर
+हृदय विहार बड़ा चित्त चोर
 ## Meaning
 
-Glory to Lord Krishna, who is the protector of cows, the one who lifted the Govardhana hill and the one who is the indweller of our hearts. The one who is the son of Nanda and the one who stole butter in Gokula, is verily Sai, the Lord of Parthi who steals our hearts.
+Chant the various names of Govinda (the source of unalloyed happiness), Gopala (the one who fosters cowherd and people), Giridhari ( the one who  lifted the mountain). Glory to the one who is the indweller of our hearts, to the one who is the son of Nanda and to the one who stole butter in Gokula. Glory to the very same Lord of Parthi who steals our Hearts.
 
 ## Audio
 

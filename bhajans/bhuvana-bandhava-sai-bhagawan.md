@@ -1,6 +1,8 @@
 # Bhuvana Bandhava Sai Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhuvana-bandhava-sai-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dcnVdZQkVEo)
 
 ## Details
 
@@ -25,23 +27,26 @@ Lowest Note: d2 / A (lower octave)Highest Note: M2 / F# (higher octave)* Western
 ## Lyrics
 
 Bhuvana Bandhava Sai Bhagawan
-Mata Pitha Bandhu Sakha Tum Ho Bhagawan
+Matha Pitha Bandhu Sakha Tum Ho Bhagawan
 Eshwar Bhi Tum Ho Allah Nanak Tum Ho
-Prabhu Yesu Tum Ho Mahavir Tum Ho
-Buddha Deva Tum Ho Merey Pran ( Sai ) Nath Tum Ho
-Sai Ram Sai Ram (2)
+Prabhu Yeshu Tum Ho Mahaveer Tum Ho
+Buddha Deva Tum Ho Mere Pran Nath Tum Ho
+Sai Ram Sai Ram
 
 ## Lyrics (Devanagari)
 
 भुवन बांधव साई भगवान
 माता पिता बंधु सखा तुम हो भगवान
 ईश्वर भी तुम हो अल्लाह नानक तुम हो
-प्रभु येसु तुम हो महावीर तुम हो
-बुद्ध देव तुम हो मेरे प्राण ( साई ) नाथ तुम हो
-साई राम साई राम (2)
+प्रभु येशु तुम हो महावीर तुम हो
+बुद्ध देव तुम हो मेरे प्राण नाथ तुम हो
+साई राम साई राम
 ## Meaning
 
-Chant the name of Lord Sai, the Lord of this Universe. O Sai, You are my mother, father, relative and friend. You are verily Lord Shiva, Guru Nanak, Jesus Christ, Mahavir and Buddha. You are my very life force.
+O Lord Sai, You are the sole refuge of this Universe.
+O Lord Sai, You are my mother, father, relative and friend.
+You are verily Lord Shiva, Allah, Nanak, Jesus Christ, Mahavir, Buddha.
+O Lord Sairam, You are my very life force.
 
 ## Audio
 

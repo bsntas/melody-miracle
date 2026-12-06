@@ -1,6 +1,8 @@
-# Paramananda Govinda Gopal Jai
+# Paramananda Govinda Gopala Jai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/paramananda-govinda-gopal-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1UfKvRSXKtg)
 
 ## Details
 
@@ -26,22 +28,26 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 Paramananda Govinda Gopal Jai
 Sai Nanda Mukunda Gopal Jai
-Sai Krishna Harey Sai Rama Harey
-Sai Keshava Madhava Mohana Harey [ Paramananda Govinda ... ]
+Sai Krishna Hare Sai Rama Hare
+Jaya Keshava Madhava Mohana Hare
+Paramananda Govinda Gopal Jai
 Mukharavinda Gopal Jai
-Satchidananda Govinda Gopal Jai [ Sai Nanda ... ]
+Satchidananda Govinda Gopal Jai
+Sai Nanda Mukunda Gopal Jai
 
 ## Lyrics (Devanagari)
 
 परमानंद गोविंद गोपाल जय
 साई नंद मुकुंद गोपाल जय
 साई कृष्ण हरे साई राम हरे
-साई केशव माधव मोहन हरे [ परमानंद गोविंद ... ]
+जय केशव माधव मोहन हरे
+परमानंद गोविंद गोपाल जय
 मुखारविंद गोपाल जय
-सच्चिदानंद गोविंद गोपाल जय [ साई नंद ... ]
+सच्चिदानंद गोविंद गोपाल जय
+साई नंद मुकुंद गोपाल जय
 ## Meaning
 
-Glory to the supremely blissful Lord Govinda, Gopala, Mukunda, Keshava, Madhava, Krishna and Rama. Glory to the lotus-faced Gopala (protector of all beings) who is the very embodiment of Truth, Awareness and Bliss and who is verily Lord Sai.
+Glory to supremely blissful, Lord Govinda- Gopala, Mukunda, Keshava, Madhava, Krishna and Rama. Glory to Lotus-Faced Gopala (protector of all beings), Who is the very embodiment of Truth, Awareness  and Bliss.
 
 ## Audio
 

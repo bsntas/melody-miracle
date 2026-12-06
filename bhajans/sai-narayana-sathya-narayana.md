@@ -40,7 +40,7 @@ Deena Nath Sai Nath Sai Natha Harey
 दीन नाथ साई नाथ साई नाथ हरे
 ## Meaning
 
-O Lord Sathya Sai Narayana, the three worlds pay obeisance to Thee. You are the upholder of Vedas. O Lord Sai, the destroyer of sins and miseries, You are the Lord and Savior of the dejected and miserable. Chant the name of Lord Sai Narayana, Sathya Narayana who is worshipped by all the Gods across the three worlds. Glory to Lord Sai who is the Lord and the protector of the poor and the downtrodden.
+Sai Narayana!! Sathya Narayana!! One who is worshipped in all the three worlds. One who is compassionate to the oppressed and afflicted.
 
 ## Audio
 
@@ -53,6 +53,7 @@ O Lord Sathya Sai Narayana, the three worlds pay obeisance to Thee. You are th
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_488_SAI_NARAYANA_SATHYA_NARAYANA.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-sathya-narayana-5f6d81e29e4c999cabb09587)
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616821232504.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-sathya-narayana)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1707449190045.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-narayana-satya-narayana)
+- Filled in from here: Meaning
 
 ---
 

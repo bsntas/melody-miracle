@@ -1,6 +1,8 @@
-# Krishna Rama Govinda Gokula Nandana
+# Krishna Rama Govinda Gokula Nandana Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-rama-govinda-gokula-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VQNIxDfHeo0)
 
 ## Details
 
@@ -25,7 +27,7 @@ Notes:S R2 M1 P N2 SS N1 P M1 R2 SIn the Key of C:C D F G B C C B♭ G F D C
 
 Krishna Rama Govinda Gokula Nandana Gopala
 Rama Krishna Govinda Jaya Brindavana Gopala
-Sai Krishna Govinda Parthi Pureeshwara Gopala
+Sai Krishna Govinda Parthi Purishwara Gopala
 Gopala Sai Gopala
 Gopi Manohara Gokula Bala Sai Murari
 
@@ -33,12 +35,12 @@ Gopi Manohara Gokula Bala Sai Murari
 
 कृष्ण राम गोविंद गोकुल नंदन गोपाल
 राम कृष्ण गोविंद जय बृन्दावन गोपाल
-साई कृष्ण गोविंद पर्ती पुरीश्वर गोपाल
+साई कृष्ण गोविंद पर्ती पूरीश्वर गोपाल
 गोपाल साई गोपाल
 गोपी मनोहर गोकुल बाल साई मुरारी
 ## Meaning
 
-Chant the names of Lord Krishna, Rama and Govinda. Chant the name of Gopala, the charming child of Gokula and Brindavan. Gopala, the favourite of the Gopikas, and the one who slayed the demon Mura, is the same as our Sai.
+Chant the names of Lord who incarnated as Rama and Krishna. Chant the name of Gopala, the charming child of Gokula and Brindavan. Gopala, the favourite of the Gopikas, and the one who slayed the demon Mura, is indeed our Sai.
 
 ## Audio
 

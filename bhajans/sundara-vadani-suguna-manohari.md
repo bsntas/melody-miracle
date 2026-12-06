@@ -1,6 +1,8 @@
 # Sundara Vadani Suguna Manohari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-vadani-suguna-manohari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wph2ZBqizE8)
 
 ## Details
 
@@ -25,10 +27,10 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Sundara Vadani Suguna Manohari
-Manda Haasa Mukha Shashi Vadani
+Manda Hasa Mukha Shashi Vadani
 Chandana Kumkuma Alankruta Vadani
 Sai Maheshwari Raja Rajeshwari
-Om Shakthi Om Om Shakthi Om Om Shakthi Om Om Shakthi Om (2)
+Om Shakti Om Om Shakti Om Om Shakti Om Om Shakti Om (2)
 
 ## Lyrics (Devanagari)
 
@@ -39,7 +41,7 @@ Om Shakthi Om Om Shakthi Om Om Shakthi Om Om Shakthi Om (2)
 ॐ शक्ति ॐ ॐ शक्ति ॐ ॐ शक्ति ॐ ॐ शक्ति ॐ (2)
 ## Meaning
 
-Chant the name 'Om Shakthi Om' repeatedly, which extols the Divine Mother as Maheshwari (great Goddess), virtuous Goddess of Emperors, having a blissful smile with the sandal paste and vermillion on Her beautiful face and who is verily Mother Sai.
+Chant 'Om Shakti Om' repeatedly which extols the Mother as Maheshwari, the consort of Lord Shiva, having a blissful smile with the sandal paste and vermillion on Her beautiful face.
 
 ## Audio
 

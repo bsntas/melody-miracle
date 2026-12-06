@@ -1,6 +1,8 @@
-# Anandamaya Bhagawan
+# Anandamaya Bhagawan Hey Premamaya Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/anandamaya-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sJcLDvTkVmI)
 
 ## Details
 
@@ -25,20 +27,22 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 ## Lyrics
 
 Anandamaya Bhagawan Hey Premamaya Bhagawan
-O Bhagawan Sai Bhagawan [ Anandamaya Bhagawan ... ]
-Hey Karuna Nidhey Prabhu Sai Ram
-Krupa Nidhey Deenon Ke Pran
-Lelo Prabhu Mujhey Sharan Lagalo
-Mujhey Daya (Krupa) Karo Bhagawan
+O Bhagawan Sai Bhagawan
+Hey Karuna Nidhe Prabhu Sai Ram
+Krupa Nidhe Deenon Ke Pran
+Lelo Prabhu Mujhe Sharan Lagalo
+Mujhe Daya Karo Bhagawan
+Mujhe Krupa Karo Bhagawan
 
 ## Lyrics (Devanagari)
 
 आनंदमय भगवान हे प्रेममय भगवान
-ओ भगवान साई भगवान [ आनंदमय भगवान ... ]
+ओ भगवान साई भगवान
 हे करुणा निधे प्रभु साई राम
 कृपा निधे दीनों के प्राण
 लेलो प्रभु मुझे शरण लगालो
-मुझे दया (कृपा) करो भगवान
+मुझे दया करो भगवान
+मुझे कृपा करो भगवान
 ## Meaning
 
 O Lord Sai, You are love and bliss personified, repository of compassion and kindness and hope of the downtrodden. Kindly accept us at Your Lotus Feet.

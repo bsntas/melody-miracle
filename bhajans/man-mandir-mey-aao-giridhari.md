@@ -1,6 +1,8 @@
 # Man Mandir Mey Aao Giridhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/man-mandir-mey-aao-giridhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RDgL5AKCt6I)
 
 ## Details
 
@@ -23,17 +25,17 @@ Notes:This Raga also uses G2 occasionally. S R2 G1 P D2 SS D2 P G1 R2 SIn the Ke
 
 ## Lyrics
 
-Man Mandir Mey Aao Giridhari
-Nis Din Barsat Nayan Hamarey [ Man Mandir ... ]
-Surdas Ke Shyama Murari
-Akhiyan Terey Darsha Ke Pyaasi (2)
+Man Mandir Mein Aao Giridhari
+Nis Din Barsat Nayan Hamare
+Surdas Ke Shyam Murari
+Akhiyaan Tere Darsh Ke Pyasi
 
 ## Lyrics (Devanagari)
 
-मन मंदिर मे आओ गिरिधारी
-निस दिन बरसात नयन हमारे [ मन मंदिर ... ]
+मन मंदिर में आओ गिरिधारी
+निस दिन बरसात नयन हमारे
 सूरदास के श्याम मुरारी
-अखियां तेरे दर्श के प्यासी (2)
+अखियां तेरे दर्श के प्यासी
 ## Meaning
 
 O Lord Krishna, the one who lifted the Govardhana hill, please be seated in our minds, our eyes are shedding tears everyday because of separation from You. O Lord of Surdas, our eyes are pining to have Your Darshan.

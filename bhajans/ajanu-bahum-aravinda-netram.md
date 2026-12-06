@@ -1,6 +1,8 @@
-# Ajanu Bahum Aravinda Netram
+# Ajanubahum Aravindanetram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ajanu-bahum-aravinda-netram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cwAunZCowb8)
 
 ## Details
 
@@ -25,22 +27,22 @@ Lowest Note: G2 / EHighest Note: M1 / F (higher octave)* Western notes are in th
 
 ## Lyrics
 
-Ajanu Bahum Aravinda Netram
-Atmabhi Ramam Manasa Smarami
+Ajanubahum Aravindanetram
+Atmabhiramam Manasa Smarami
 Prabhu Sai Ramam Manasa Smarami
-Bhooloka Vaikunta Parthi Nivasam
-Prabhu Sai Ramam Manasa Smarami (2)
+Bhooloka Vaikuntha Parthi Nivasam
+Prabhu Sai Ramam Manasa Smarami
 
 ## Lyrics (Devanagari)
 
-अजानु बाहुं अरविंद नेत्रं
-आत्माभिरामम् मनसा स्मरामि
+आजानुबाहुं अरविंदनेत्रं
+आत्माभिरामम मनसा स्मरामि
 प्रभु साई रामम् मनसा स्मरामि
-भूलोक वैकुंठ पर्ती निवासम्
-प्रभु साई रामम् मनसा स्मरामि (2)
+भूलोक वैकुण्ठ पर्ती निवासम्
+प्रभु साई रामम् मनसा स्मरामि
 ## Meaning
 
-Meditate on the form of Lord Rama, whose abode is the heart of devotees, whose arms extend upto His knees and whose eyes are like the blooming lotus. Meditate on Lord Sai Rama, the Dweller of Parthi, which is verily the Heaven on Earth.
+Meditate on the form of Lord Rama, whose abode is the Heart of devotees, whose arms extend upto His knees and whose eyes are like the blooming lotus. Meditate on Lord Sai Rama, the Dweller of Parthi, which is verily the Heaven on Earth.
 
 ## Audio
 

@@ -40,7 +40,7 @@ Koi Bhi Naam Japorey Manuva Eshwar Prem Hai (Manuva)
 कोई भी नाम जपो रे मनुवा ईश्वर प्रेम है (मनुवा)
 ## Meaning
 
-God is Love; Love is God. Lord Sai is the indweller of the heart and is the sustainer of each heart beat, which repeats that God is Love. Oh Mind! worship any name of the Lord - Rama or Krishna, Rahim, Zohrashtra, Jesus or Nanak, as all names and forms are love and only love.
+God is Love! Love is God!! Every breath beats in the rhythm Sai Sai!! He is verily Ram, Rahim, Krishna, Zorashtra, Jesus and Nanak!! Whichever name you call, He responds to the Love!!
 
 ## Audio
 
@@ -64,6 +64,7 @@ God is Love; Love is God. Lord Sai is the indweller of the heart and is the sus
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616739572583.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_73_PREM_ESWAR_HAI_ESWAR_PREM_HAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_050_PREM_ISHWAR_HAI.mp3) · [Source](https://www.sssmediacentre.org/listen/prem-eshwar-hai-5f6d81e29e4c999cabb0939e)
+- Filled in from here: Meaning
 
 ## Video
 

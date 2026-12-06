@@ -38,7 +38,7 @@ Aganita Guna Gana Ananda Dayaka
 अगणित गुण गण आनंद दायक
 ## Meaning
 
-We pray to Lord Ganesha to protect us - the unprotected. O Lord, with Your shining face You bestow welfare on those who surrender and the downtrodden. O the beloved child of Ambika, You are praised by the celestial beings and there is no one parallel to You in granting bliss.
+All the obstacles and troubles get anhilated when one contemplates on all pervading Lord Vishnu who is cladded in white, with a pleasant and glowing face like the moon and has four arms. Just as the divine effulgence emerging from the lotus like face of t
 
 ## Audio
 
@@ -86,6 +86,7 @@ We pray to Lord Ganesha to protect us - the unprotected. O Lord, with Your shini
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_02_06_26_GANESHA_PAHI%20GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pahi-gajanana-deenavana-5f6d81e29e4c999cabb0930a)
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%2071_11_SAI%20GAJANANA%20DEENAVANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pahi-gajanana-deenavana)
 - **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL1_03_GANESHA_SAI_GAJANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/pahi-gajanana-deenavana-5f6d81e29e4c999cabb09309)
+- Filled in from here: Meaning
 
 ---
 

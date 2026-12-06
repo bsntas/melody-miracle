@@ -1,6 +1,8 @@
-# Atma Jyothi Namo
+# Atma Jyothi Namo Paramatma Jyothi Namo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/atma-jyothi-namo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n7Vx5IVoWc8)
 
 ## Details
 
@@ -36,7 +38,7 @@ Antaryami Namo Sri Sadguru Sai Namo
 अंतर्यामी नमो श्री सद्गुरु साई नमो
 ## Meaning
 
-Bow to the omnipresent light, the light of God within. Bow to the never-ending light, which is the very essence of life. Bow to the indwelling true Guru, Lord Sai.
+My salutations to the Divine effulgence of the indweller of every being, that is extolled as the innermost Self, absolute, indivisible and eternal guide.
 
 ## Audio
 

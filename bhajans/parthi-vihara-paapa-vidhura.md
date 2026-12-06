@@ -1,6 +1,8 @@
-# Parthi Vihara Paapa Vidhura
+# Parthivihara Papavidoora
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/parthi-vihara-paapa-vidhura)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3G6vgCzh2OA)
 
 ## Details
 
@@ -23,28 +25,35 @@ Notes:This Raga is also rendered with D1 instead of D2. S R1 G2 P D2 SS D2 P G2 
 
 ## Lyrics
 
-Parthi Vihara Paapa Vidhura
+Parthivihara Papavidoora
 Pavana Charana Sai Narayana
-Allah Tum Ho Yeshu Tum Ho
-Sab Ka Malik Sai Tum Ho
-Buddha Zohrashtra Nanak Tum Ho
+Allah Tum Ho Yesu Tum Ho
+Sab Ke Malik Sai Tum Ho
+Buddha Zoroastra Nanak Tum Ho
 Tum Ho Baba Antaryami
-Sab Bhakton Ke Palanhaarey
+Sab Bhakton Ke Palan Hare
 Kaliyuga Avatara Sai Narayana
 
 ## Lyrics (Devanagari)
 
-पर्ती विहार पाप विदूर
+पर्तीविहार पापविदूर
 पावन चरण साई नारायण
-अल्लाह तुम हो येशु तुम हो
-सब का मालिक साई तुम हो
-बुद्ध ज़ोहराष्ट्र नानक तुम हो
+अल्लाह तुम हो येसु तुम हो
+सब के मालिक साई तुम हो
+बुद्ध ज़ोरोस्ट्र नानक तुम हो
 तुम हो बाबा अंतर्यामी
-सब भक्तों के पालनहारे
+सब भक्तों के पालन हरे
 कलियुग अवतार साई नारायण
 ## Meaning
 
-O Lord Sai who resides at Parthi, the very surrender to Thy Feet destroys our sins. You are verily Narayana, Allah, Jesus, Buddha, Zoharashtra and Guru Nanak. You are the omnicient Lord who incarnated in this Kali age to protect all devotees.
+O Lord Sai who resides at Parthi!
+The Very Surrender to Thy Feet destroys our sins.
+You are Allah, and Jesus Christ.
+You are the all knowing Omniscient Sai.
+You are Buddha, Zoroastra and Guru Nanak.
+O Baba! You are verily the One who is present in all.
+O protector of all the devotees!
+O Sai Narayana! You are the Avatar of this day and Age, of this Kali Yuga.
 
 ## Video
 

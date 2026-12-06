@@ -1,6 +1,8 @@
 # Kamala Nayana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kamala-nayana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g5I7MLVKQBk)
 
 ## Details
 
@@ -27,7 +29,7 @@ Lowest Note: G2 / EHighest Note: M2 / F# (higher octave)* Western notes are in t
 Kamala Nayana Narayana
 Ksheerabdhi Shayana Narayana
 Megha Varna Hari Narayana
-Vaikunta Vasa Narayana
+Vaikuntha Vasa Narayana
 Prasanthi Vasa Narayana
 
 ## Lyrics (Devanagari)
@@ -35,11 +37,11 @@ Prasanthi Vasa Narayana
 कमल नयन नारायण
 क्षीराब्धि शयन नारायण
 मेघ वर्ण हरि नारायण
-वैकुंठ वास नारायण
+वैकुण्ठ वास नारायण
 प्रशान्ति वास नारायण
 ## Meaning
 
-Glory to Lord Narayana, the lotus-eyed one who reclines on the Ocean of Milk, the one who is dark-hued like the rain cloud, the one who has Vaikunta as His abode. He is verily Lord Sai whose abode is Prashanthi Nilayam at Puttaparthi.
+Chant the name of the beautiful lotus eyed Lord Narayana , the one who reclines on the ocean of milk, the one with a dark blue complexion. Chant the name of Lord Narayana, who has Vaikunta as His abode, the same Lord Sai Narayana whose abode is Prasanthi Nilayam!
 
 ## Video
 

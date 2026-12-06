@@ -1,6 +1,8 @@
 # Shirdi Nivasa Sai Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shirdi-nivasa-sai-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vfMAnL9Nz4Q)
 
 ## Details
 
@@ -26,20 +28,21 @@ Lowest Note: n2 / B (lower octave)Highest Note: D1 / G#* Western notes are in th
 
 Shirdi Nivasa Sai Shankara
 Parthi Nivasa Sai Shankara
-Bhaavatheetha Bhaava Gochara
-Kaalatheetha Kaala Bhairava
+Bhavatheetha Bhava Gochara
+Kalatheetha Kala Bhairava
 Jai Jagadeeshwara Omkareshwara (5)
 
 ## Lyrics (Devanagari)
 
 शिरडी निवास साई शंकर
 पर्ती निवास साई शंकर
-भावातीत भाव गोचर
-कालातीत काल भैरव
+भवातीत भव गोचर
+कालातीत कला भैरव
 जय जगदीश्वर ओंकारेश्वर (5)
 ## Meaning
 
-Glory to Lord Sai Shankara who is the embodiment of Shirdi Baba and Parthi Baba, and who is beyond time and imagination. Victory to Lord Sai, the Lord of the world and who is the very embodiment of Om.
+The residing divinity of Shirdi and Parthi is verily the same Sai Shankara (One who is the embodiment of auspiciousness).
+Though He is beyond emotions and time He shows glimpses of His divinity when one is filled with sublime feelings. Time originates and dissolves in Him. Victory to that Lord of Universe who is the source of the primordial sound (Omkar).
 
 ## Audio
 

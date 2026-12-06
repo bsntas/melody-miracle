@@ -41,7 +41,7 @@ Rama Rama Rama Ram (Sai)
 राम राम राम राम (साई)
 ## Meaning
 
-O mind, chant the name of the Lord Rama and Lord Sai.
+O mind, chant the name of the Lord Rama and Lord Sai.
 
 ## Audio
 
@@ -54,6 +54,7 @@ O mind, chant the name of the Lord Rama and Lord Sai.
 - **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521021699.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-ameya-deshpandey)
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694751936020.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-prajal-chettri)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169678671.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajo-man-bhajo-rama-rama-ram-sung-by-s-ravi-kumar)
+- Filled in from here: Meaning
 
 ---
 

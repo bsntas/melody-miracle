@@ -1,6 +1,8 @@
-# Hey Nanda Nanda Gopala Ananda
+# Hey Nanda Nanda Gopala Ananda Nanda Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-nanda-nanda-gopala-ananda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fK2BPQVUelo)
 
 ## Details
 

@@ -1,6 +1,8 @@
-# Daasharathey Rama Jaya Jaya Rama
+# Dasharathe Rama Jaya Jaya Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/daasharathey-rama-jaya-jaya-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y9bvdpZr5Dw)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:This Raga also uses G2 occasionally. S R2 G1 P D2 SS D2 P G1 R2 SIn the Ke
 
 ## Lyrics
 
-Daasharathey Rama Jaya Jaya Rama
-Raghukula Bhooshana Raja Rama [ Daasharathey ... ]
+Dasharathe Rama Jaya Jaya Rama
+Raghukula Bhushana Raja Rama
 Sita Vallabha Sundara Rama
 Sri Rama Jaya Rama Sathya Sai Rama
 
 ## Lyrics (Devanagari)
 
-दाशरथे राम जय जय राम
-रघुकुल भूषण राजा राम [ दाशरथे ... ]
+दशरथे राम जय जय राम
+रघुकुल भूषण राजा राम
 सीता वल्लभ सुंदर राम
 श्री राम जय राम सत्य साई राम
 ## Meaning
 
-Victory to Lord Rama, the Prince of King Dasharatha. Lord Rama is the Jewel of the Raghu Dynasty. Chant the name of Lord Rama, the beloved of Mother Sita. Chant the name of Lord Rama, who is verily Lord Sathya Sai.
+Victory to Lord Rama, the son Dasharatha. He is the ideal king and the scion of Raghu dynasty. The divine communion  of Lord Rama and mother Sita is beauty beyond comprehension.  Victory to Lord Sai who is the very essence of SitaRam.
 
 ## Audio
 

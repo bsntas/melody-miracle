@@ -1,6 +1,8 @@
 # Kasturi Tilakam Narayanam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kasturi-tilakam-narayanam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yHCDe0XXL4s)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: P / G (higher octave)* Wester
 ## Lyrics
 
 Kasturi Tilakam Narayanam
-Kamala Nayanam Narayanam [ Kasturi ... ]
-Guruvayur Pura Narayanam
+Kamala Nayanam Narayanam
+Guruvayurpura Narayanam
 Kali Yuga Avatara Narayanam
-Govinda Govinda Narayanam (2)
+Govinda Govinda Narayanam
 
 ## Lyrics (Devanagari)
 
 कस्तूरी तिलकम् नारायणं
-कमल नयनम् नारायणं [ कस्तूरी ... ]
-गुरुवायूर पुर नारायणं
+कमल नयनम् नारायणं
+गुरुवायूरपुर नारायणं
 कलियुग अवतार नारायणं
-गोविंद गोविंद नारायणं (2)
+गोविंद गोविंद नारायणं
 ## Meaning
 
-Glory to the lotus-eyed Lord Narayana adorning the scented vermillion who is the presiding deity at Guruvayur. He is also the cowherd boy Krishna who has incarnated in this Kali age as Lord Sai.
+Oh The Lotus Eyed Narayana adoring the scented vermillion, you are the presiding deity at Guruvayur, is also the cowherd boy who has incarnated in this Kali Age. You are the protector of Vedas (Govinda) and the path (Ayana) to the salvation of an individual's (Nara) journey.
 
 ## Audio
 

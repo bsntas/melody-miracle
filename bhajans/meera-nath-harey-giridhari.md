@@ -1,6 +1,8 @@
-# Meera Nath Harey Giridhari
+# Meera Nath Hare Giridhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/meera-nath-harey-giridhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rJrKThXoRSA)
 
 ## Details
 
@@ -25,15 +27,17 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 ## Lyrics
 
-Meera Nath Harey Giridhari
-Radha Pyaarey Krishna Murari [ Meera Nath ... ]
-Brindavana Ke Sai Murari
-Bhakthoddhari Baba Murari
+Meera Nath Hare Giridhari
+Radha Pyare Krishna Murari
+Meera Nath Hare Giridhari
+Brindavan Ke Sai Murari
+Bhaktoddhari Baba Murari
 
 ## Lyrics (Devanagari)
 
 मीरा नाथ हरे गिरिधारी
-राधा प्यारे कृष्ण मुरारी [ मीरा नाथ ... ]
+राधा प्यारे कृष्ण मुरारी
+मीरा नाथ हरे गिरिधारी
 बृन्दावन के साई मुरारी
 भक्तोद्धारि बाबा मुरारी
 ## Meaning

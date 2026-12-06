@@ -1,6 +1,8 @@
-# Shankara Shankara Samba Sadashiva
+# Shankara Shankara Samba Sadashiva Shankara Shankara Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankara-shankara-samba-sadashiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Y-8S9Le5gr4)
 
 ## Details
 
@@ -25,21 +27,23 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Shankara Shankara Samba Sadashiva Shankara Shankara Shambho
-Chandrakaladhara Shankara Ganga Jatadhara Shankara [ Shankara Shankara ... ]
-Kailasa Vasa Shankara Trishoola Dhari Shankara
+Chandrakaladhara Shankara
+Gangajatadhara Shankara
+Kailasavasa Shankara Trishuladhari Shankara
 Shivaya Bhavaya
 Shiva Bhava Hara Chandrashekhara
 
 ## Lyrics (Devanagari)
 
 शंकर शंकर साम्ब सदाशिव शंकर शंकर शम्भो
-चंद्रकलाधर शंकर गंगा जटाधर शंकर [ शंकर शंकर ... ]
-कैलास वास शंकर त्रिशूल धारी शंकर
+चंद्रकलाधर शंकर
+गंगाजटाधर शंकर
+कैलासवास शंकर त्रिशूलधारी शंकर
 शिवाय भवाय
 शिव भव हर चंद्रशेखर
 ## Meaning
 
-Glory to Lord Shiva, the most auspicious one who is adorned with the crescent moon and who bears the Holy Ganges on His head. He is the resident of Mount Kailasa, wields a Trident and destroys the fear of the materialistic world.
+I seek the source of auspiciousness, Lord shiva who along with Mother Goddess is eternal. With crescent moon adoring His head and Mother Ganga in his matted hair the Lord wields the trident and stays in his abode, Kailash. He ends of the miseries of the people bound by the world.
 
 ## Audio
 
@@ -69,9 +73,6 @@ Glory to Lord Shiva, the most auspicious one who is adorned with the crescent mo
 - **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740614694577.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shankara-shankara-samba-sadashiva-shankara-shankara-shambho)
 - **Prasanthi Mandir** (1 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738382076482.mp3) · [Source](https://www.sssmediacentre.org/listen/06-shankara-shankara-samba-sadashiva-shankara-shankara-shambho-679c6f3af968719cb8fb9b32)
 - **Prasanthi Mandir** (6 Dec 2024 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1733457031087.mp3) · [Source](https://www.sssmediacentre.org/listen/04-shankara-shankara-samba-sadashiva-shankara-shankara-shambho-67432f9c1aa241deeec55b79)
-- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467101596.mp3) · [Source](https://www.sssmediacentre.org/listen/40-shankara-shankara-samba-sadashiva-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
-- **Prasanthi Mandir** (3 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_03_09_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva)
-- **Prasanthi Mandir** (14 Nov 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_11_14_AKHANDA_BHAJAN_12_SHIVA_SHANKARA_2_SAMBA_SADA_SHIVA_SHANKARA_2_SHAMBHO.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shankara-samba-sada-shiva-5f6d81e29e4c999cabb0989b)
 
 ---
 

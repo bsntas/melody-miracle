@@ -165,6 +165,14 @@ def fuzzy(segs, by_key):
     return k, by_key[k], seg
 
 
+def lyrics_similarity(new, old):
+    """Share of the new lyrics' words (spelling-tolerant) that the old lyrics
+    also have: low means the source is probably singing another bhajan."""
+    words = lambda t: {squash(w, loose=True) for w in re.findall(r'[A-Za-z]+', t or '') if len(w) > 2}
+    a, b = words(new), words(old)
+    return len(a & b) / len(a) if a else 0.0
+
+
 def replace_section(content, heading, lines):
     """content with its "## <heading>" section replaced by these lines (dropped
     when there are none). An existing section is replaced where it stands; a

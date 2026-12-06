@@ -1,6 +1,8 @@
-# Govinda Murahari Madhava
+# Govinda Murari Madhava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-murahari-madhava)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NfUs0M4IARw)
 
 ## Details
 
@@ -23,22 +25,44 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 ## Lyrics
 
-Govinda Murahari Madhava
-Govinda Gopala Keshava [ Govinda Murahari ... ]
+Govinda Murari Madhava
+Govinda Gopala Keshava
+Govinda Murari Madhava
 Janardhana Sai Parthi Vihari
 Govardhanodhari Madhava
 Madhava Keshava Hari Narayana
 
 ## Lyrics (Devanagari)
 
-गोविंद मुरहरि माधव
-गोविंद गोपाल केशव [ गोविंद मुरहरि ... ]
+गोविंद मुरारी माधव
+गोविंद गोपाल केशव
+गोविंद मुरारी माधव
 जनार्दन साई पर्ती विहारी
 गोवर्धनोद्धारी माधव
 माधव केशव हरि नारायण
 ## Meaning
 
-Glory to Lord Narayana who is known by many names - Govinda, Gopala, Madhava, Keshava, Janardhana and Hari. Glory to the one who slayed demon Mura and who lifted the Govardhana mountain. Glory to Lord Sai who resides at Parthi and who is none other than Lord Narayana.
+This is a Namavali Bhajan on Lord Krishna, which is a string of divine names, each with a profound meaning to be contemplated upon. Here are the brief meanings of the names mentioned in the bhajan.
+
+Govinda -  The all pervading omnipresent Ruler of the sense
+
+Murari - the One who slew demon Mura
+
+Madhava - He who appeared in the Madhu dynasty; He who is as sweet as honey
+
+Gopala - The One who fosters the whole world
+
+Keshava - He who is Brahma, Vishnu and Siva
+
+Janardhana - He who is the original abode and protector of all living beings
+
+Sai Parthi Vihari - Lord Sai, who resides in Puttaparthi
+
+Govardhanodhari - The Lord who lifted the Govardhana hill
+
+Hari - One who takes away; one who removes obstacles to spiritual progress
+
+Narayana - The Refuge of Everyone.
 
 ## Audio
 

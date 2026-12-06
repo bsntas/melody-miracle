@@ -1,6 +1,8 @@
-# Sarva Dharma Swaroopa Sai
+# Sarvadharma Swarupa Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sarva-dharma-swaroopa-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qefkO04zrsU)
 
 ## Details
 
@@ -23,24 +25,26 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 
 ## Lyrics
 
-Sarva Dharma Swaroopa Sai
-Shirdi Ke (Parthi Ke) Avatara
-Merey Baba Merey Sai
-Sai Ram Sai Ram Sai Ram Sai Ram
-Hindu Muslim Isai Aatey Hai Terey Dwarey
-Milte Hai Terey Dwarey [ Sai Ram Sai Ram ... ]
+Sarvadharma Swarupa Sai
+Parthi Ke Avatara
+Mere Baba Mere Sai
+Sai Ram Sai Ram (4)
+Hindu Muslim Isai Aate Hai Tere Dware
+Milte Hai Tere Dware
+Sai Ram Sai Ram (4)
 
 ## Lyrics (Devanagari)
 
-सर्व धर्म स्वरूप साई
-शिरडी के (पर्ती के) अवतार
+सर्वधर्म स्वरूप साई
+पर्ती के अवतार
 मेरे बाबा मेरे साई
-साई राम साई राम साई राम साई राम
+साई राम साई राम (4)
 हिन्दू मुस्लिम ईसाई आते है तेरे द्वारे
-मिलते है तेरे द्वारे [ साई राम साई राम ... ]
+मिलते है तेरे द्वारे
+साई राम साई राम (4)
 ## Meaning
 
-Glory to Lord Sai of Shirdi and Parthi who is the embodiment of all religions and faiths and who draws all to His presence.
+Glory to Sai, the Lord of Parthi who is the embodiment of all religions and faiths. My beloved Sai, in whose doorstep, people of all faiths come and unite, lets all sing His name.
 
 ## Audio
 

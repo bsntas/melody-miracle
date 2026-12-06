@@ -1,6 +1,8 @@
 # Bhaja Mana Sita Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhaja-mana-sita-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vxa3Sr5hXNI)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 ## Lyrics
 
 Bhaja Mana Sita Ram
-Bhaja Mana Sri Raghu Rama Sai Ram [ Bhaja Mana Sita ... ]
-Bhajarey Manasa Bhaja Sai Ram
-Bhajo Bhajo Parthi Baba Naam (Bhajo)
+Bhaja Mana Sri Raghuram Sai Ram
+Bhajare Manasa Bhaja Sai Ram
+Bhajo Bhajo Bhajo Parthi Baba Nam
 
 ## Lyrics (Devanagari)
 
 भज मन सीता राम
-भज मन श्री रघु राम साई राम [ भज मन सीता ... ]
+भज मन श्री रघुराम साई राम
 भजरे मानस भज साई राम
-भजो भजो पर्ती बाबा नाम (भजो)
+भजो भजो भजो पर्ती बाबा नाम
 ## Meaning
 
-O mind, meditate and sing the glory of Mother Sita and Lord Rama of Raghu dynasty. O mind, chant incessantly the name of Lord Sai, the Lord of Parthi who is none other than Lord Rama.
+Worship Lord Rama by always keeping His Divine Name in the mind. The Divine consort of Sita, The scion of Raghu dynasty and the Lord of Puttaparthi!
 
 ## Audio
 

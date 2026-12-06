@@ -1,6 +1,8 @@
-# Rama Harey Sai Krishna Harey
+# Rama Hare Sai Krishna Hare Sarvadharma Priya Sai Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-harey-sai-krishna-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rUSAl2FJNhI)
 
 ## Details
 
@@ -24,12 +26,12 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Rama Harey Sai Krishna Harey Sarva Dharma Priya Sai Harey
-Allah Eshwar Sai Harey
-Guru Nanak Yesu Buddha Harey
-Zohrashtra Mahavira Sai Harey
+Rama Hare Sai Krishna Hare Sarva Dharma Priya Sai Hare
+Allah Eshwar Sai Hare
+Guru Nanak Yesu Buddha Hare
+Zohrashtra Mahavira Sai Hare
 Sarva Dharma Priya Sai Harey (Baba)
-Rama Harey Sai Krishna Harey (4)
+Rama Hare Sai Krishna Hare (4)
 
 ## Lyrics (Devanagari)
 
@@ -41,7 +43,7 @@ Rama Harey Sai Krishna Harey (4)
 राम हरे साई कृष्ण हरे (4)
 ## Meaning
 
-Glory to Rama, glory to Krishna, glory to Lord Sai, who loves all religions equally. Glory to the name of the Lord of all faiths; Who is known by different names as Rama, Krishna, Allah, Eshwar, Guru Nanak, Jesus, Buddha, Zohrashtra, Mahavira. Sai responds to any of these names.
+Glory to Rama, glory to Krishna, glory to Lord Sai, who loves all religions equally. Glory to the name of the Lord of all faiths; Who is known by different names as Rama, Krishna, Allah, Eshwar, Guru Nanak, Jesus, Buddha, Zoroaster and Mahavira. Sai responds to any of these names.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Sita Ram Sita Ram Sita
+# Sitaram Sitaram Sitaram Radhe Shyam Radhe Shyam Radhe Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sita-ram-sita-ram-sita)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9uw5Wh2yuxo)
 
 ## Details
 
@@ -25,17 +27,19 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Sita Ram Sita Ram Sita Ram Radhey Shyam Radhey Shyam Radhey Shyam
+Sitaram Sitaram Sitaram Radhe Radhe Shyam Radhe Shyam Radhe Shyam
 Dasharatha Nandana Janaki Jeevana
-Raghukula Bhooshana Jaya Jaya Ram
-Jaya Jaya Ram (Ram) Jaya Sai Ram
+Raghukula Bhushana Jaya Jaya Rama
+Jaya Jaya Ram Jaya Sai Ram
+Jaya Jaya Ram Ram Jaya Sai Ram
 
 ## Lyrics (Devanagari)
 
-सीता राम सीता राम सीता राम राधे श्याम राधे श्याम राधे श्याम
+सीताराम सीताराम सीताराम राधे राधे श्याम राधे श्याम राधे श्याम
 दशरथ नंदन जानकी जीवन
 रघुकुल भूषण जय जय राम
-जय जय राम (राम) जय साई राम
+जय जय राम जय साई राम
+जय जय राम राम जय साई राम
 ## Meaning
 
 Victory to Lord Rama, who is the crown jewel of Raghu Dynasty, who is the consort of Sita and the son of Dasharatha.

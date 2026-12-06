@@ -1,6 +1,8 @@
 # Adi Narayana Sai Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/adi-narayana-sai-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GkobUfU_G5g)
 
 ## Details
 
@@ -26,9 +28,10 @@ Lowest Note: S / CHighest Note: R2 / D (higher octave)* Western notes are in the
 
 Adi Narayana Sai Narayana
 Jaya Hari Narayana Jaya Jaya
-Pandari Vasa Hari Narayana
+Pandhari Vasa Hari Narayana
 Parthi Nivasa Sai Narayana
-Varada Narayana Veda Narayana [ Jaya Hari ... ]
+Varada Narayana Veda Narayana
+Jaya Hari Narayana Jaya Jaya
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +39,11 @@ Varada Narayana Veda Narayana [ Jaya Hari ... ]
 जय हरि नारायण जय जय
 पंढरी वास हरि नारायण
 पर्ती निवास साई नारायण
-वरद नारायण वेद नारायण [ जय हरि ... ]
+वरद नारायण वेद नारायण
+जय हरि नारायण जय जय
 ## Meaning
 
-Victory to Lord Sai who is verily Lord Narayana, the primordial one. O Lord, You are the resident of Pandari and the Lord of Parthi. Victory to Lord Narayana who confers boons and who is the source of the Vedas.
+Victory to Lord Sai Narayana, the Primordial One. You are the resident of Pandhari and the Lord of Parthi. Victory to Lord Narayana who confers boons, who is the source of the origin of the Vedas
 
 ## Audio
 

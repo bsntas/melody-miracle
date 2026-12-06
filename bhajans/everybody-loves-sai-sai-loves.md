@@ -31,6 +31,13 @@ This Is The Way To God So Says Sai (3) [ Everybody Loves ... ]
 I Am Yours And You Are Mine
 So Says Baba Words Divine (3)
 
+## Lyrics (Devanagari)
+
+Everybody Loves Sai Sai Loves Everybody Sai Ram (6) Sai
+Be Good, See Good, Do Good Says Sai
+This Is The Way To God So Says Sai (3) [ Everybody Loves ... ]
+I Am Yours And You Are Mine
+So Says Baba Words Divine (3)
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

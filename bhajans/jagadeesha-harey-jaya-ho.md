@@ -1,6 +1,8 @@
-# Jagadeesha Harey Jaya Ho
+# Jagadeesha Hare Jaya Ho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagadeesha-harey-jaya-ho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nQG4GFztgYc)
 
 ## Details
 
@@ -24,26 +26,28 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Jagadeesha Harey Jaya Ho
-Jagadodhara Jaya Jaya Ho [ Jagadeesha Harey ... ]
+Jagadeesha Hare Jaya Ho
+Jagadodhara Jaya Jaya Ho
+Jagadeesha Hare Jaya Ho
 Allah Yesu Nanak Sai
-Antaryami Buddha Mahavir
-Zohrashtra Sarva Dharma Priya Deva
-Shanthi Nivasa Sathya Sai Deva (Pra)
+Antaryami Buddha Mahaveera
+Zoroastra Sarva Dharma Priya Deva
+Prasanthi Nivasa Sathya Sai Deva
 Jaya Ho Jaya Ho (2)
 
 ## Lyrics (Devanagari)
 
 जगदीश हरे जय हो
-जगदुद्धार जय जय हो [ जगदीश हरे ... ]
+जगदुद्धार जय जय हो
+जगदीश हरे जय हो
 अल्लाह येसु नानक साई
 अंतर्यामी बुद्ध महावीर
-ज़ोहराष्ट्र सर्व धर्म प्रिय देव
-शांति निवास सत्य साई देव (प्र)
+ज़ोरोस्ट्र सर्व धर्म प्रिय देव
+प्रशान्ति निवास सत्य साई देव
 जय हो जय हो (2)
 ## Meaning
 
-Victory to Lord Sai, the Lord and Redeemer of the Universe. Lord Sathya Sai is the very embodiment of Allah, Jesus Christ, Nanak, Buddha, Mahavira and Zohrashtra. Sai is the indweller and embodies Supreme Peace.
+Victory to Sai the Lord and redeemer of the Universe. Lord Sathya Sai is the embodiment of Allah, Yesu, Nanak, Buddha, Mahaveera and Zoroaster. Sai is the indweller and embodies Supreme Peace.
 
 ## Audio
 

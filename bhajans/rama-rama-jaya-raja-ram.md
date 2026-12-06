@@ -1,6 +1,8 @@
 # Rama Rama Jaya Raja Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-jaya-raja-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tEe4neW3EME)
 
 ## Details
 
@@ -30,7 +32,7 @@ Rama Rama Jaya Raja Ram Rama Rama Jaya Sita Ram (4)
 राम राम जय राजा राम राम राम जय सीता राम (4)
 ## Meaning
 
-Victory to Lord Rama, the consort of Mother Sita.
+Victory to Lord Rama and His consort Mother Sita
 
 ## Audio
 

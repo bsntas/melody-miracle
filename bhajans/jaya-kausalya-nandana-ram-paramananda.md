@@ -1,6 +1,8 @@
 # Jaya Kausalya Nandana Ram Paramananda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-kausalya-nandana-ram-paramananda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nSNJ1T5P-kc)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: g2 / E (lower octave)Highest Note: D2 / A* Western notes are in the
 ## Lyrics
 
 Jaya Kausalya Nandana Ram Paramananda Ananda Ram
-Jaya Shirdeesha Partheesha Ram Jaya Prashanthi Sayeesha Ram [ Jaya Kausalya ... ]
-Mangala Pavana Naam Jaya Sundara Vaidehi Ram
-Sundara Sayeesha Ram ( Jaya )
+Jaya Shirdisha Parthisha Ram Jaya Prasanthi Saisha Ram
+Jaya Kausalya Nandana Ram Paramananda Ananda Ram
+Mangala Pavana Nam Jaya Sundara Vaidehi Ram
+Jaya Sundara Saisha Ram
 
 ## Lyrics (Devanagari)
 
 जय कौसल्या नंदन राम परमानंद आनंद राम
-जय शिरडीश पर्तीश राम जय प्रशांति साईश राम [ जय कौसल्या ... ]
+जय शिरडीश पर्तीश राम जय प्रशान्ति साईश राम
+जय कौसल्या नंदन राम परमानंद आनंद राम
 मंगल पावन नाम जय सुंदर वैदेही राम
-सुंदर साईश राम ( जय )
+जय सुंदर साईश राम
 ## Meaning
 
-Glory to the son of Kausalya, One of Supreme Bliss, who dwells in Shirdi and Prashanthi Nilayam in Parthi. The Name 'Ram' is supremely Auspicious and He is the beloved of Mother Vaidehi (Sita).
+Glory to the Son of Kausalya, One of Supreme Bliss, who dwells in Shirdi and Parthi. The name Ram is potentially Auspicious and He is the beloved of Mother Vaidehi.
 
 ## Audio
 

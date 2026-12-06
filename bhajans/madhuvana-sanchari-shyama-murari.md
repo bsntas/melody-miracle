@@ -1,6 +1,8 @@
 # Madhuvana Sanchari Shyama Murari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhuvana-sanchari-shyama-murari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nmARB5_av6k)
 
 ## Details
 
@@ -25,16 +27,16 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Madhuvana Sanchari Shyama Murari
-Sri Madhusudhana Muralidhari [ Madhuvana Sanchari ... ]
-Madhava Mohana Mayura Mukutadhara
-Mathura Natha Prabhu (Sai) Giridhari
+Hey Madhusudana Muralidhari
+Madhava Mohana Mayura Mukuta Dhara
+Mathura Natha Prabhu Giridhari
 
 ## Lyrics (Devanagari)
 
 मधुवन संचारी श्याम मुरारी
-श्री मधुसूदन मुरलीधारी [ मधुवन संचारी ... ]
-माधव मोहन मयूर मुकुटधर
-मथुरा नाथ प्रभु (साई) गिरिधारी
+हे मधुसूदन मुरलीधारी
+माधव मोहन मयूर मुकुट धर
+मथुरा नाथ प्रभु गिरिधारी
 ## Meaning
 
 Glory to You, Lord Krishna. You are the slayer of demon Mura and the one who moved about in the forest of demon Madhu to slay him. You have worn the feather of the Peacock on Your head and is the Lord of Mathura who lifted the Govardhana mountain.

@@ -1,6 +1,8 @@
-# Shyama Sundara Madana Mohana Radhey
+# Shyama Sundara Madana Mohana Radhe Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shyama-sundara-madana-mohana-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=B8lZGgKirLU)
 
 ## Details
 
@@ -24,19 +26,21 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Shyama Sundara Madana Mohana Radhey Gopal
-Jai Radhey Gopal
-Radhey Gopal Bhajo Radhey Gopal
-Shankha Chakra Gadadhara Radhey Gopal
-Jai Radhey Gopal [ Radhey Gopal ... ]
+Shyama Sundara Madana Mohana Radhe Gopal
+Radhe Gopal
+Radhe Gopal Bhajo Radhe Gopal
+Shanka Chakra Gadadhara Radhe Gopal
+Radhe Gopal
+Radhe Gopal Bhajo Radhe Gopal
 
 ## Lyrics (Devanagari)
 
 श्याम सुंदर मदन मोहन राधे गोपाल
-जय राधे गोपाल
+राधे गोपाल
 राधे गोपाल भजो राधे गोपाल
-शंख चक्र गदाधर राधे गोपाल
-जय राधे गोपाल [ राधे गोपाल ... ]
+शंक चक्र गदाधर राधे गोपाल
+राधे गोपाल
+राधे गोपाल भजो राधे गोपाल
 ## Meaning
 
 Chant the various names of Lord Krishna such as, Shyama Sundara, Madana Mohana, Shankha Chakra Gadadhara, Radhey Gopala, Murali Manohara etc.

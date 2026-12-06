@@ -1,6 +1,8 @@
-# Koi Boley Hari Hari Koi
+# Koi Bole Hari Hari Koi Bole Ram Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/koi-boley-hari-hari-koi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-wdqRpVX02E)
 
 ## Details
 
@@ -23,10 +25,10 @@ Notes:* showing details for Yaman KalyanWhile ascending, the notes S and P are u
 
 ## Lyrics
 
-Koi Boley Hari Hari Koi Boley Ram Ram
-Koi Boley Durga Kaali Koi Boley Sai Ma
-Koi Boley Narayana Allah Bismillah
-Koi Boley Nanak Buddha Mahavira
+Koi Bole Hari Hari Koi Bole Ram Ram
+Koi Bole Durga Kaali Koi Bole Sai Ma
+Koi Bole Narayana Allah Bismillah
+Koi Bole Nanak Buddha Mahavira
 Sadhu Sant Fakira Jaane Sab Hai Tero Naam
 Bol Man Allah Malik Bol Man Sai Ram
 
@@ -40,7 +42,8 @@ Bol Man Allah Malik Bol Man Sai Ram
 बोल मन अल्लाह मालिक बोल मन साई राम
 ## Meaning
 
-Some may call God as Hari while some others may call Ram. Some may say Durga Kaali but some others Sai Ma. If Hindus call Him Narayana, Muslims call Allah Bismillah and yet some others Nanak, Buddha and Mahavir. Saints, Sages and Fakirs (Muslim Saints) know that the One God is known by different names.
+Some may call God as Hari while some others may call Ram. Some may say Durga Kaali but some others Sai Ma. If Hindus call him Narayana, Muslims call Allah Bismillah and yet some others Nanak, Yesu, Buddha and Mahavir. Saints, Sages and Fakirs (Muslim Saints) know that One Same God is known by different names.
+"
 
 ## Audio
 

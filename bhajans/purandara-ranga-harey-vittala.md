@@ -1,6 +1,8 @@
-# Purandara Ranga Harey Vittala
+# Purandara Ranga Hare Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/purandara-ranga-harey-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pzZVdHHPMYs)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Purandara Ranga Harey Vittala
-Pandari Ranga Harey Vittala [ Purandara Ranga ... ]
-Narahari Ranga Harey Vittala
-Murahara Ranga Harey Vittala
+Purandara Ranga Hare Vitthala
+Pandari Ranga Hare Vitthala
+Narahari Ranga Hare Vitthala
+Murahara Ranga Hare Vitthala
 
 ## Lyrics (Devanagari)
 
 पुरंदर रंग हरे विट्ठल
-पंढरी रंग हरे विट्ठल [ पुरंदर रंग ... ]
+पंढरी रंग हरे विट्ठल
 नरहरि रंग हरे विट्ठल
 मुरहर रंग हरे विट्ठल
 ## Meaning
 
-Chant the name of Purandara Ranga, the Indweller. Glory to Lord Vittala, the Lord of Pandharpur, Murahara Ranga, the glorious one who slayed the demon Mura. Chant the name of Lord Hari, who has taken human form.
+Chant the name of Vitthala, the Lord worshipped by Saint Purandara Dasa. Glory to Vitthala, the Lord of Pandarpur. Glory to the One who slayed the demon Mura and the One who has taken human form.
 
 ## Audio
 

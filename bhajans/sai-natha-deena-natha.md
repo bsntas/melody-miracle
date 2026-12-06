@@ -48,6 +48,31 @@ We gather and surrender at Your feet, Sai Baba
 Sarvantaryami Sai Baba
 We gather and surrender at Your feet
 
+## Lyrics (Devanagari)
+
+साई नाथ दीन नाथ ब्रह्म रूप देव
+सर्वान्तर्यामी साई बाबा (2x)
+तेरे चरणों में हमें लेलो साई बाबा
+हमको मुक्ति दो साई बाबा (2x)
+We pray for strength, we pray for faith, we pray for happiness,
+We pray for peace, we pray for liberation, Sai Baba
+We gather and surrender at Your feet, Sai Baba
+We gather and surrender at Your feet
+शक्ति दो भक्ति दो आनंद दो शांति दो जन्म को मुक्ति दो बाबा (2x)
+सत्य धर्म शांति प्रेम अहिंसा प्रिय देव, सर्वान्तर्यामी साई बाबा, सर्वान्तर्यामी साई बाबा
+We pray for strength, we pray for faith, we pray for happiness,
+We pray for peace, we pray for liberation, Sai Baba
+We gather and surrender at Your feet, Sai Baba
+We gather and surrender at Your feet
+साई नाथ दीन नाथ ब्रह्म रूप देव
+(Speed up)
+साई नाथ दीन नाथ ब्रह्म रूप देव
+सर्वान्तर्यामी साई बाबा
+We gather and surrender at Your feet, Sai Baba
+सर्वान्तर्यामी साई बाबा
+We gather and surrender at Your feet, Sai Baba
+सर्वान्तर्यामी साई बाबा
+We gather and surrender at Your feet
 ## Meaning
 
 O Sai who is the Lord of the destitute, the very form of Brahman, the supreme Lord, who is all knowing, please accept us at Thy Holy Feet and grant us liberation. O Lord Sai, You are pleased by truth, right conduct, peace, love and non-violence. Give us strength, devotion, bliss, peace and liberation from birth.

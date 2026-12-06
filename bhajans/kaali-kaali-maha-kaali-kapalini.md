@@ -1,6 +1,8 @@
-# Kaali Kaali Maha Kaali Kapalini
+# Kali Kali Mahakali Kapalini
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kaali-kaali-maha-kaali-kapalini)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F_YVBdywpug)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:In Raga Kedar, N1 is used and G2 is omitted in the descending set of notes
 
 ## Lyrics
 
-Kaali Kaali Maha Kaali Kapalini
+Kali Kali Mahakali Kapalini
 Durga Durga Devi Durga Bhavani
 Mangala Gowri Mata Maheshwari
-Raja Rajeshwari Lakshmi ( Sai ) Narayani
+Raja Rajeshwari Lakshmi Narayani
 
 ## Lyrics (Devanagari)
 
-काली काली महा काली कपालिनी
+काली काली महाकाली कपालिनी
 दुर्गा दुर्गा देवी दुर्गा भवानी
 मंगल गौरी माता महेश्वरी
-राजा राजेश्वरी लक्ष्मी ( साई ) नारायणी
+राजा राजेश्वरी लक्ष्मी नारायणी
 ## Meaning
 
-Salutations to Mother Kaali, the dark complexioned, ferocious, wearing a garland of skulls. She is Durga Bhavani the destroyer of evil. She is the Lord of Emperors also known as Maheshwari, Gowri, Lakshmi and Narayani the bestower of Auspiciousness.
+Salutations to Mother Kali, the dark complexioned, ferocious, wearing a garland of skulls. She is Durga Bhavani the destroyer of evil. She is the Lord of Emperors also known as Maheshwari, Gowri, Lakshmi and Narayani the bestower of Auspiciousness.
 
 ## Audio
 

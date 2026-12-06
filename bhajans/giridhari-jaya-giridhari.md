@@ -1,6 +1,8 @@
 # Giridhari Jaya Giridhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhari-jaya-giridhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CmSX2R7NOME)
 
 ## Details
 
@@ -25,19 +27,23 @@ Lowest Note: n2 / B (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Giridhari Jaya Giridhari
-Sugandha Tulasi Dala Vanamali [ Giridhari ... ]
+Sugandha Tulasidala Vanamali
+Giridhari Jaya Giridhari
 Munijana Sevitha Madhava Murahara
-Murali (Gopa Gopi) Manohara Giridhari
+Murali Manohara Giridhari
+Gopa Gopi Manohara Giridhari
 
 ## Lyrics (Devanagari)
 
 गिरिधारी जय गिरिधारी
-सुगंध तुलसी दल वनमाली [ गिरिधारी ... ]
+सुगंध तुलसीदल वनमाली
+गिरिधारी जय गिरिधारी
 मुनिजन सेवित माधव मुरहर
-मुरली (गोप गोपी) मनोहर गिरिधारी
+मुरली मनोहर गिरिधारी
+गोप गोपी मनोहर गिरिधारी
 ## Meaning
 
-Victory to Lord Giridhari (Krishna, who lifted the Govardhana mountain), the one who wears the garland of fragrant basil leaves and the garland made of jungle flowers. Chant the name of Lord Madhava who is worshipped by the sages and saints and the one who destroyed the demon 'Mura'. Glory to the the beautiful flute player and the beloved of the Gopas and Gopikas.
+Victory to Giridhari, the one who wears the garland of fragrant basil leaves and the garland made of jungle flowers. Chant the name of Lord Madhava, who is worshipped by saints, who is destroyer of the demon 'Mura', He also plays the Divine flute and the beloved of the Gopalas and Gopikas.
 
 ## Audio
 

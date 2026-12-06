@@ -1,6 +1,8 @@
 # Radhey Mukunda Murari Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-mukunda-murari-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f7eedCHLj6M)
 
 ## Details
 
@@ -25,17 +27,19 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 ## Lyrics
 
 Radhey Mukunda Murari Govinda
-Govinda Govinda Ananda (3) [ Radhey Mukunda ... ]
+Govinda Govinda Ananda (3)
+Radhey Mukunda Murari Govinda
 Giridhari Giridhari Ananda (3)
 
 ## Lyrics (Devanagari)
 
 राधे मुकुंद मुरारी गोविंद
-गोविंद गोविंद आनंद (3) [ राधे मुकुंद ... ]
+गोविंद गोविंद आनंद (3)
+राधे मुकुंद मुरारी गोविंद
 गिरिधारी गिरिधारी आनंद (3)
 ## Meaning
 
-Chant the names of the Lord Krishna, the Lord of Radha, Mukunda - bestower of liberation, Murari, who slayed the demon Mura, Govinda, the protector of the innocent and Giridhari, who held aloft the mountain. Sing repeatedly the names of Radhey Mukunda, Govinda, Giridhari, the real source of Bliss.
+Lord Krishna is extolled as the giver of salvation, slayer of demon mura, the source of knowledge, One who holds the mountain, source of everlasting divine bliss and the beloved of Radha
 
 ## Audio
 

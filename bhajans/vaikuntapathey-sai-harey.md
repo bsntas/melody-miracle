@@ -1,6 +1,8 @@
-# Vaikuntapathey Sai Harey
+# Vaikunthapathey Sai Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vaikuntapathey-sai-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0ndTAB8p8XM)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Vaikuntapathey Sai Harey
-Vaijayanti Mala Dhari [ Vaikuntapathey Sai ... ]
+Vaikunthapathey Sai Hare
+Vaijayanti Mala Dhari
 Hari Govinda Hari Gopala (3)
-Vara Godavari (Chithravathi) Teera Vihari
+Vara Godavari Teera Vihari
+Vara Chitravathi Teera Vihari
 
 ## Lyrics (Devanagari)
 
 वैकुंठपते साई हरे
-वैजयंती माला धारी [ वैकुंठपते साई ... ]
+वैजयंती माला धारी
 हरि गोविंद हरि गोपाल (3)
-वर गोदावरी (चित्रावती) तीर विहारी
+वर गोदावरी तीर विहारी
+वर चित्रावती तीर विहारी
 ## Meaning
 
-Glory to Lord Sai who is verily Lord Narayana of Vaikunta, who wears the Vaijayanti garland (a necklace worn by Lord Narayana as a sign of victory). He is Lord Hari and Govinda who resides on the banks of river Godavari and on the banks of the river Chithravathi as Lord Sai.
+O Lord Sai of Vaikutha, who wears the garland of victory, You are Lord Hari and Govinda who strolls on the banks of river Godavari and Chitravathi.
 
 ## Audio
 

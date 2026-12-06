@@ -1,6 +1,8 @@
 # Sundara Shyam Nayanabhi Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-shyam-nayanabhi-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Od2RcUbwe5g)
 
 ## Details
 
@@ -39,7 +41,7 @@ Sai Shyam Nayanabhi Ram
 साई श्याम नयनाभिराम
 ## Meaning
 
-This song extols Lord Krishna as the blue, dark complexioned Shyama, the supreme dancer and actor, the Lord of Radha who is very beautiful and enchanting for the eyes.
+This Bhajan extols Lord Krishna as the blue dark complexioned Shyama, the supreme dancer and actor, the Lord of Radha who is very beautiful and enchanting for the eyes.
 
 ## Audio
 

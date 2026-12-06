@@ -1,6 +1,8 @@
-# Madura Puri Nilayey Meenakshi
+# Madurapuri Nilaye Meenakshi
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madura-puri-nilayey-meenakshi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Kem6VC-XtZg)
 
 ## Details
 
@@ -24,20 +26,20 @@ Notes:S R2 P G1 M1 D2 N1 SS N1 P M1 G1 M1 R2 SIn the Key of C:C D G E♭ F A B�
 
 ## Lyrics
 
-Madura Puri Nilayey Meenakshi
-Kamakoti Nilayey Kamakshi [ Madura Puri ... ]
-Kashi Puradheeshwari Vishweshwari
-Parthi Puradheeshwari Sayeeshwari
+Madurapuri Nilaye Meenakshi
+Kamakoti Nilaye Kamakshi
+Kashi Puradhishwari Vishweshwari
+Parthi Puradhishwari Saishwari
 
 ## Lyrics (Devanagari)
 
-मदुरा पुरी निलये मीनाक्षी
-कामकोटि निलये कामाक्षी [ मदुरा पुरी ... ]
+मदुरापुरी निलये मीनाक्षी
+कामकोटि निलये कामाक्षी
 काशी पुराधीश्वरी विश्वेश्वरि
 पर्ती पुराधीश्वरी साईश्वरी
 ## Meaning
 
-Goddess Meenakshi has Her Abode in Madurai while Kamakshi has Her Abode in Kancheepuram, Vishweshwari has Her Abode in Kashi and Sayeeshwari has Her Abode in Parthi.
+Goddess Meenakshi has Her abode in Madurai, Kamakshi has Her abode in Kanchi Kamakoti, Vishweshwari has Her abode in Kashi and Saishwari has Her abode in Parthi.
 
 ## Video
 

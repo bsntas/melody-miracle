@@ -1,6 +1,8 @@
-# Jaya Ma Jaya Ma Daya
+# Jaya Maa Jaya Maa Daya Karo Sai Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ma-jaya-ma-daya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZgH-NcY2lGY)
 
 ## Details
 
@@ -23,22 +25,22 @@ Notes:n1 S G2 M1 P N1 SS N1 D2 P M1 G2 P M1 G2 M1 R2 SIn the Key of C:b♭ C E F
 
 ## Lyrics
 
-Jaya Ma Jaya Ma Daya Karo Sai Ma
-Krupa Karo Sai Ma (Sab Ko)
-Mukthi Pradayini Prema Pradayini Shanthi Pradayini Ma
-Janani Ma Janani Jagat Janani Sai Ma
-Daya Karo Sai Ma Jaya Ma [ (Sab Ko) Krupa ]
+Jaya Maa Jaya Maa Daya Karo Sai Maa
+Mukti Pradayini Prema Pradayini Shanthi Pradayini Maa
+Janani Maa Janani Jagatjanani Sai Maa
+Daya Karo Sai Maa Jaya Maa
+Krupa Karo Sai Maa
 
 ## Lyrics (Devanagari)
 
 जय माँ जय माँ दया करो साई माँ
-कृपा करो साई माँ (सब को)
 मुक्ति प्रदायिनी प्रेम प्रदायिनी शांति प्रदायिनी माँ
-जननी माँ जननी जगत जननी साई माँ
-दया करो साई माँ जय माँ [ (सब को) कृपा ]
+जननी माँ जननी जगतजननी साई माँ
+दया करो साई माँ जय माँ
+कृपा करो साई माँ
 ## Meaning
 
-Glory to Mother who confers Love and Peace and grants Liberation. Shower your mercy on us Oh Mother of the Universe.
+Glory to Mother Sai who confers Love and Peace and grants Liberation. Shower Your compassion and mercy on us O Mother of the Universe!
 
 ## Audio
 

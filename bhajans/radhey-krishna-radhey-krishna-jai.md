@@ -1,6 +1,8 @@
-# Radhey Krishna Radhey Krishna Jai
+# Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-krishna-radhey-krishna-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wxjFIL1YUTY)
 
 ## Details
 
@@ -23,12 +25,13 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 
 ## Lyrics
 
-Radhey Krishna Radhey Krishna Jai Sri Krishna Radhey Radhey (2)
-Radhey Krishna Radhey Radhey
-Jai Sri Krishna Radhey Radhey
-Shirdi Krishna Parthi Krishna Sai Krishna Radhey Radhey
-Radhey Krishna Radhey Krishna Jai Sri Krishna Radhey Radhey
-Radhey Krishna Radhey Radhey [ Jai Sri ... ]
+Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe (2)
+Radhe Krishna Radhe Radhe
+Jai Sri Krishna Radhe Radhe
+Shirdi Krishna Parthi Krishna Sai Krishna Radhe Radhe
+Radhe Krishna Radhe Krishna Jai Sri Krishna Radhe Radhe
+Radhe Krishna Radhe Radhe
+Jai Sri Krishna Radhe Radhe
 
 ## Lyrics (Devanagari)
 
@@ -37,10 +40,11 @@ Radhey Krishna Radhey Radhey [ Jai Sri ... ]
 जय श्री कृष्ण राधे राधे
 शिरडी कृष्ण पर्ती कृष्ण साई कृष्ण राधे राधे
 राधे कृष्ण राधे कृष्ण जय श्री कृष्ण राधे राधे
-राधे कृष्ण राधे राधे [ जय श्री ... ]
+राधे कृष्ण राधे राधे
+जय श्री कृष्ण राधे राधे
 ## Meaning
 
-Repeat the names of Radhey Krishna, of Shirdi Krishna and Parthi Krishna. Victory be to Sai Krishna.
+Repeat the Names of Radhe Krishna, O Shirdi Krishna and Parthi Krishna! Victory be to Sai Krishna!
 
 ## Audio
 

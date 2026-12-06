@@ -38,7 +38,7 @@ Nata Jana Priya Shiva Shankara Sai [ Shankara Shankara ]
 नट जन प्रिय शिव शंकर साई [ शंकर शंकर ]
 ## Meaning
 
-Salutations to You Oh Sai who is the embodiment of Lord Shiva (with other names like Shankara and Maheshwara), the one who is worshipped as the  personification of Primordial "Om", the one who is dear to the devotees and whose abode is the Holy mountains of Kailasa.
+Salutations to You Oh Sai who is the embodiment of Lord Shiva (with other names like Shankara and Maheshwara), the one who is worshipped as the personification of Primordial ""Om"", the one who is dear to the devotees and whose abode is the Holy mountains
 
 ## Audio
 
@@ -83,6 +83,7 @@ Salutations to You Oh Sai who is the embodiment of Lord Shiva (with other names 
 - **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402689925.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-roopa-maheshwara-sai-sung-by-prabhakar)
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700045191.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-roopa-maheshwara-sai-sung-by-prajal-chettri)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694235780849.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-shiva-shankara-shiva-shankara-roopa-maheshwara-sai-sung-by-s-ravi-kumar)
+- Filled in from here: Meaning
 
 ---
 

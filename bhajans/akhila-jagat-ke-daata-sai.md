@@ -43,7 +43,7 @@ Shirdi Nivasi Bhagawan [ Darshan Do ... ]
 शिरडी निवासी भगवान [ दर्शन दो ... ]
 ## Meaning
 
-O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are the supreme reserve of compassion and kindness. Annihilate our acquired impurities. O Lord of Parthi, You are the refuge of the forlorn.
+O Sai!! Who is the only giver for the entire world, who lives in Shirdi and Parthi, grant us Your Darshan! All- compassionate One who relieves from the evil effects of Kali and the One who lives in Shirdi and Parthi, the One who takes care of the oppressed and downtrodden, grant us Your Darshan!
 
 ## Audio
 
@@ -75,6 +75,7 @@ O Lord Sai, the dweller of Shirdi, grace us with Your divine presence. You are t
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616653645138.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_81_AKHILA_JAGATHKE_DAATHA_SAI_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_041_AKHILA_JAGAT_KE_DATA_SAI.mp3) · [Source](https://www.sssmediacentre.org/listen/akhila-jagat-ke-data-sai-5f6d81e29e4c999cabb08929)
+- Filled in from here: Meaning
 
 ---
 

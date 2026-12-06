@@ -20,6 +20,15 @@ Happy Birthday To You (2)
 Happy Birthday Dear Swami
 Happy Birthday To You
 
+## Lyrics (Devanagari)
+
+शुभ जनम दिन शुभ जनम दिन
+श्री सत्य साई भगवान
+तव मधुर नाम आनंद गान
+श्री सत्य साई भगवान (2)
+Happy Birthday To You (2)
+Happy Birthday Dear Swami
+Happy Birthday To You
 ## Meaning
 
 This is an auspicious day as it is the Birthday of Lord Sri Sathya Sai Baba. O Lord Sai, Thy name is supremely sweet and immerses us in bliss. Happy Birthday to You, dear Sai.

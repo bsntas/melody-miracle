@@ -1,6 +1,8 @@
-# Madhusudhana Hey Muralidhara
+# Madhusudana Hey Muralidhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhusudhana-hey-muralidhara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1kfgqTNq1Q)
 
 ## Details
 
@@ -24,22 +26,24 @@ Lowest Note: n2 / B (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 
 ## Lyrics
 
-Madhusudhana Hey Muralidhara
-Madhava Keshava Devadi Deva [ Madhusudhana Hey ... ]
-Mana Mohana Hey Narayana
-Narayana Sai Narayana [ Mana Mohana Hey ... ]
+Madhusudana Hey Muralidhara
+Madhava Keshava Devadideva
+Manamohana Hey Narayana
+Narayana Sai Narayana
+Manamohana Hey Narayana
 Bhuvana Bharana Vanditha Charana
 
 ## Lyrics (Devanagari)
 
 मधुसूदन हे मुरलीधर
-माधव केशव देवादि देव [ मधुसूदन हे ... ]
-मन मोहन हे नारायण
-नारायण साई नारायण [ मन मोहन हे ... ]
+माधव केशव देवादिदेव
+मनमोहन हे नारायण
+नारायण साई नारायण
+मनमोहन हे नारायण
 भुवन भरण वन्दित चरण
 ## Meaning
 
-Madhusudhana, Muralidhara, Madhava, Keshava, Mana Mohana are different names of the same Lord Krishna, the incarnation of Lord Narayana. Lord Sai is verily Lord Narayana and is the bestower of Auspiciousness, jewel of the Earth and whose Holy Feet are worthy of obeisance.
+Lord Krishna is extolled as the slayer of the demon Madhu, a magical flute player, one with beautiful hair and the Lord of lords. He is ever charming, with all the wealth of the world at His feet. He is the ultimate goal of human life.
 
 ## Audio
 

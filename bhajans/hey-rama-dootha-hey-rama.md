@@ -1,6 +1,8 @@
-# Hey Rama Dootha Hey Rama
+# Hey Rama Doota Hey Rama Bhakta
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-rama-dootha-hey-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=U5bZE-Mqy2g)
 
 ## Details
 
@@ -24,11 +26,12 @@ Lowest Note: M1 / FHighest Note: M1 / F (higher octave)* Western notes are in th
 
 ## Lyrics
 
-Hey Rama Dootha Hey Rama Bhaktha Hey Rama Daasa Namo Namo
-Sita Mata Shoka Vinasha
+Hey Rama Doota Hey Rama Bhakta Hey Rama Dasa Namo Namo
+Sita Matha Shoka Vinasha
 Anatha Natha Namo Namo
 Maruti Raya Mahanubhava
-Ati Balavanta (Veera Anjaneya) Namo Namo
+Ati Balavanta Namo Namo
+Veeranjaneya Namo Namo
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +39,15 @@ Ati Balavanta (Veera Anjaneya) Namo Namo
 सीता माता शोक विनाश
 अनाथ नाथ नमो नमो
 मारुति राय महानुभाव
-अति बलवंत (वीर आंजनेय) नमो नमो
+अति बलवंत नमो नमो
+वीरांजनेय नमो नमो
 ## Meaning
 
-Salutations to Hanuman, the messenger, devotee and the servant of Lord Rama. Salutations to the one who destroyed Mother Sita's agony. Salutations to Maruti, the guide to the orphaned, the Supreme being and the brave one who possesses magnificent strength.
+Salutations to the messenger, ardent devotee and the servitor of Lord Rama,
+Salutations to the One who destroyed Mother Sita’s agony,
+Salutations to the One who is refuge to those who have no refuge,
+Salutations to the son of Wind God, the Supreme One with magnificent strength and prowess,
+Salutations to the valorous son of Mother Anjana.
 
 ## Audio
 

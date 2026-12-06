@@ -1,6 +1,8 @@
-# Rama Sri Ramachandra Jaya Jaya
+# Rama Sri Ramachandra Jaya Jaya Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-sri-ramachandra-jaya-jaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TNM-abT9rrg)
 
 ## Details
 
@@ -25,23 +27,28 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 ## Lyrics
 
 Rama Sri Ramachandra Jaya Jaya Rama
-Karunabhi Rama Kamaneeya Rama [ Rama Sri ... ]
+Karunabhi Rama Kamaneeya Nama
 Kodanda Rama Kalyana Rama
-Sharanagatha Paripalana Sri Charana Rama
+Sharanagata Paripalana Sri Charana Rama
 Rama Sri Rama Sai Rama
 Samara Vijaya Rama Saketa Rama
 
 ## Lyrics (Devanagari)
 
 राम श्री रामचंद्र जय जय राम
-करुणाभिराम कमनीय राम [ राम श्री ... ]
+करुणाभिराम कमनीय नाम
 कोदंड राम कल्याण राम
 शरणागत परिपालन श्री चरण राम
 राम श्री राम साई राम
 समर विजय राम साकेत राम
 ## Meaning
 
-Pray to Lord Rama, who shines like the full moon, the compassionate, the attractive and the auspicious one who wields the bow, Kodanda . He is the one who protects those who surrender at His Lotus Feet. Pray to Lord Rama, the victorious heavenly warrior.
+O Lord Rama, You shine like a full-moon. Victory to Thee!
+O compassionate Lord Rama, Your name is very entrancing!
+O Lord Rama! You wield the Kodanda bow and You are auspiciousness-personified
+O Lord Rama! You protect those who take refuge at Thy lotus feet
+That very Rama reincarnated as Lord Sai Rama
+O Lord Rama! You are ever victorious and invincible
 
 ## Audio
 

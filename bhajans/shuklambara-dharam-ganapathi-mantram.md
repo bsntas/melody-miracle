@@ -1,6 +1,8 @@
-# Shuklambara Dharam Ganapathi Mantram
+# Shuklambaradharam Ganapathi Mantram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shuklambara-dharam-ganapathi-mantram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MYsb4vVyLeg)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Shuklambara Dharam Ganapathi Mantram
-Nithyam Nithyam Bhajo Bhajo
+Shuklambaradharam Ganapathi Mantram
+Nityam Nityam Bhajo Bhajo
 Vighna Vinashaka Vishwam Vyapaka
 Veera Ganapathi Bhajo Bhajo
 
 ## Lyrics (Devanagari)
 
-शुक्लाम्बर धरम् गणपति मंत्रम्
+शुक्लाम्बरधरं गणपति मंत्रम्
 नित्यं नित्यं भजो भजो
 विघ्न विनाशक विश्वम् व्यापक
 वीर गणपति भजो भजो
 ## Meaning
 
-Chant daily the Mantra of Lord Ganapathi (Ganesha), the one who wears a white cloth, the remover of all obstacles, the bestower of knowledge and the one who is very courageous.
+Chant the Mantra of Ganapathi every moment, the one who wears white cloth, the one who is the remover of all obstacles, the bestower of knowledge and one who is very courageous.
 
 ## Audio
 

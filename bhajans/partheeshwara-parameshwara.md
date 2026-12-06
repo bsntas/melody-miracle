@@ -1,6 +1,8 @@
-# Partheeshwara Parameshwara
+# Parthishwara Parameshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/partheeshwara-parameshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8t9EMjOmn_E)
 
 ## Details
 
@@ -23,20 +25,22 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 
 ## Lyrics
 
-Partheeshwara Parameshwara
-Pavana Naama Sayeeshwara
-Jagadeeshwara Hrudayeshwara
-Jagadodhara Jatadhara [ Pavana Naama ... ]
+Parthishwara Parameshwara
+Pavana Nama Saishwara
+Jagadishwara Hrudayeshwara
+Jagadodhara Jatadhara
+Pavana Nama Saishwara
 
 ## Lyrics (Devanagari)
 
 पर्तीश्वर परमेश्वर
 पावन नाम साईश्वर
 जगदीश्वर हृदयेश्वर
-जगदुद्धार जटाधर [ पावन नाम ... ]
+जगदुद्धार जटाधर
+पावन नाम साईश्वर
 ## Meaning
 
-Sing the glorious name of Lord Sai, the incarnation of Parameshwara (Shiva). Sing the beautiful name of He who is the Lord of the Universe and the one who resides in our hearts, the Sustainer of Creation, the long-tressed Lord with the glorious name.
+Sing the glorious name of Lord Sai, the incarnation of Lord Shiva. Sing the beautiful name of He who is the Lord of the Universe and the One who resides in our Hearts. Sustainer of Creation, the long-tressed Lord with the glorious name.
 
 ## Audio
 

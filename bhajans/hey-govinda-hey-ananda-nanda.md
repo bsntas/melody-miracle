@@ -1,6 +1,8 @@
-# Hey Govinda Hey Ananda Nanda
+# Hey Govinda Hey Ananda Nanda Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-govinda-hey-ananda-nanda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5lIespHbjEM)
 
 ## Details
 
@@ -24,14 +26,14 @@ Notes:S R2 P G1 M1 D2 N1 SS N1 P M1 G1 M1 R2 SIn the Key of C:C D G E♭ F A B�
 ## Lyrics
 
 Hey Govinda Hey Ananda Nanda Gopala
-Mohana Muralidhara Shyama Gopala [ Hey Govinda ... ]
-Mandara Giridhari Harey Natavara Lala
+Mohana Muralidhara Shyama Gopala
+Mandara Giridhari Hare Natavara Lala
 Madhava Keshava Madana Gopala
 
 ## Lyrics (Devanagari)
 
 हे गोविंद हे आनंद नंद गोपाल
-मोहन मुरलीधर श्याम गोपाल [ हे गोविंद ... ]
+मोहन मुरलीधर श्याम गोपाल
 मंदार गिरिधारी हरे नटवर लाला
 माधव केशव मदन गोपाल
 ## Meaning

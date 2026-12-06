@@ -1,6 +1,8 @@
 # Jai Jai Bhavani Ma Ambe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-bhavani-ma-ambe)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WQu1bVH7xYA)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: S / CHighest Note: R2 / D (higher octave)* Western notes are in the
 ## Lyrics
 
 Jai Jai Bhavani Ma Ambe Bhavani Ma
-Ambe Bhavani Ma Sai Bhavani Ma [ Jai Jai Bhavani ... ]
+Ambe Bhavani Ma Sai Bhavani Ma
+Jai Jai Bhavani Ma Ambe Bhavani Ma
 Shirdi Nivasi Ma Parthi Nivasi Ma
-Hrudaya Nivasi Ma Ambe (Sai) Bhavani Ma
+Hrudaya Nivasi Ma Sai Bhavani Ma
 
 ## Lyrics (Devanagari)
 
 जय जय भवानी माँ अम्बे भवानी माँ
-अम्बे भवानी माँ साई भवानी माँ [ जय जय भवानी ... ]
+अम्बे भवानी माँ साई भवानी माँ
+जय जय भवानी माँ अम्बे भवानी माँ
 शिरडी निवासी माँ पर्ती निवासी माँ
-हृदय निवासी माँ अम्बे (साई) भवानी माँ
+हृदय निवासी माँ साई भवानी माँ
 ## Meaning
 
-Victory to Divine Mother Parvathi who is hailed as Ambe and Bhavani and who is the indweller of the heart. She is none other than Lord Sai who dwells in Shirdi and Parthi.
+Victory to Mother Bhavani, the indweller of the Heart, who dwells in Shirdi and Parthi.
 
 ## Audio
 

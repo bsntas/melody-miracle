@@ -1,6 +1,8 @@
 # Deena Dayala Hari Parama Dayala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deena-dayala-hari-parama-dayala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SULHouMY77A)
 
 ## Details
 
@@ -41,7 +43,7 @@ Brindavana Ghana Madana Gopala
 बृन्दावन घन मदन गोपाल
 ## Meaning
 
-Chant the many names of the supremely merciful, sweet and beautiful Lord Krishna - Hari, Govinda, Gopala. He is the one who liftted the Govardhana mountain and is the Lord of Meera.
+Lord Hari, the divine consort of Radha, is supremely compassionate, alleviates the sufferings of people, nourishes all the beings, source of all knowledge, full of divine sweetness, attraction and charm. He is the lord of Meera who lifted mountain  and brought joy to the people of Vrindavan
 
 ## Audio
 

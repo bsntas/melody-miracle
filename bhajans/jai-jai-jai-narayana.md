@@ -1,6 +1,8 @@
 # Jai Jai Jai Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-jai-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ia-w4ieFMoU)
 
 ## Details
 
@@ -26,21 +28,25 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Jai Jai Jai Narayana
-Govinda Gopala Narayana [ Jai Jai ... ]
+Govinda Gopala Narayana
 Mukunda Madhava Narayana
 Sri Krishna Govinda Narayana
-Narayana (Sathya) Sai Narayana
+Narayana Sai Narayana
 
 ## Lyrics (Devanagari)
 
 जय जय जय नारायण
-गोविंद गोपाल नारायण [ जय जय ... ]
+गोविंद गोपाल नारायण
 मुकुंद माधव नारायण
 श्री कृष्ण गोविंद नारायण
-नारायण (सत्य) साई नारायण
+नारायण साई नारायण
 ## Meaning
 
-Lord Narayana has incarnated as Krishna and is known by various names such as Govinda, Gopala, Mukunda, Madhava and Sai.
+Victory to the Lord who is Himself the pathway to ultimate destination for humanity.
+
+He is the divine protector and the breath of Vedas.
+
+He is praised in various names and forms: Giver of liberation (Mukunda), destroyer of ignorance (Madhava), supreme attractor (Krishna) and ultimate  truth of existence (Sathya)
 
 ## Video
 

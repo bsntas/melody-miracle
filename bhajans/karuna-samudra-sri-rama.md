@@ -1,6 +1,8 @@
 # Karuna Samudra Sri Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/karuna-samudra-sri-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AesYaRP9MfU)
 
 ## Details
 
@@ -24,16 +26,18 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 ## Lyrics
 
 Karuna Samudra Sri Rama
-Kausalya Tanaya Sri Rama
-Sharanagatha Priya Sai Rama
-Sharanam Sharanam Sai Rama
+Kousalya Tanaya Sri Rama
+Sharanagatapriya Sai Rama
+Sharanam Sharanam Sri Rama
+Sharanam Sharanam Hey Sai Rama
 
 ## Lyrics (Devanagari)
 
 करुणा समुद्र श्री राम
 कौसल्या तनय श्री राम
-शरणागत प्रिय साई राम
-शरणम् शरणम् साई राम
+शरणागतप्रिय साई राम
+शरणम् शरणम् श्री राम
+शरणम् शरणम् हे साई राम
 ## Meaning
 
 Oh Rama the son of Kausalya, you are verily the ocean of compassion. Oh Sai Rama, you love those who have surrendered to you and hence I thus surrender myself.

@@ -1,6 +1,8 @@
 # Rama Rama Ravikula Soma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-ravikula-soma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_oHWPkFdwVQ)
 
 ## Details
 
@@ -26,7 +28,7 @@ Lowest Note: S / CHighest Note: D1 / G#* Western notes are in the Key of C
 
 Rama Rama Ravikula Soma
 Kodanda Rama Pattabhi Rama
-Sai Rama Saketha Rama
+Sai Rama Saketa Rama
 Jaya Jaya Rama Janaki Rama
 
 ## Lyrics (Devanagari)
@@ -37,7 +39,9 @@ Jaya Jaya Rama Janaki Rama
 जय जय राम जानकी राम
 ## Meaning
 
-O lotus-eyed Lord Rama, the Crown Prince of Solar dynasty, the resident of the heart of devotees and holder of the 'Kodanda' bow, You are merciful and beautiful to look at. Victory to Lord Rama consort of Mother Sita. You are none other than Lord Sai.
+Oh King Rama you are the crest jewel of the Solar dynasty (Ravi Clan) and holder of "Kodanda" bow.
+Lord Sai is verily Lord Rama who resides in Saketh (Vaikuntha, Heaven)
+Victory to Lord Rama, consort of Mother Sita.
 
 ## Video
 

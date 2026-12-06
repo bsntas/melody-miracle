@@ -1,6 +1,8 @@
-# Radhey Govinda Gopala Jaya Govinda
+# Radhey Govinda Gopala Jaya Govinda Radhey Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-govinda-gopala-jaya-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=H6Or8JReXf4)
 
 ## Details
 
@@ -26,19 +28,19 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 ## Lyrics
 
 Radhey Govinda Gopala Jaya Govinda Radhey Gopala
-Govinda Govinda Gopala (2) [ Radhey Govinda ... ]
+Govinda Govinda Gopala (2)
 Krishna Madhusudhana Madhusudhana Krishna
-Govinda Govinda Gopala (Sai)
+(Sai) Govinda Govinda Gopala
 
 ## Lyrics (Devanagari)
 
 राधे गोविंद गोपाल जय गोविंद राधे गोपाल
-गोविंद गोविंद गोपाल (2) [ राधे गोविंद ... ]
+गोविंद गोविंद गोपाल (2)
 कृष्ण मधुसूदन मधुसूदन कृष्ण
-गोविंद गोविंद गोपाल (साई)
+(साई) गोविंद गोविंद गोपाल
 ## Meaning
 
-Chant the names of Lord Gopala (Krishna), the one who tends to cows, Lord of Radha (devotee). Repeat the names incessantly of Lord Krishna, who slayed the demon Madhu.
+Chant the names of Lord Gopala, Krishna, the one who tends to cows, Lord of Radha. Repeat the names incessantly of Krishna, who slayed the demon Madhu.
 
 ## Audio
 

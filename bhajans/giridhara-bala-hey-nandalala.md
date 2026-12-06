@@ -1,6 +1,8 @@
 # Giridhara Bala Hey Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhara-bala-hey-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=F3SV2acnpho)
 
 ## Details
 
@@ -25,21 +27,30 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Giridhara Bala Hey Nandalala
-Devaki Nandana Shyama Gopala [ Giridhara ... ]
+Devaki Nandana Shyama Gopala
+Giridhara Bala Hey Nandalala
 Keshava Madhava Shyama Gopala
 Shyama Gopala Shyama Gopala
+Bansidhara Hey Shyama Gopala
 Bansidhara Hey Sai Gopala
 
 ## Lyrics (Devanagari)
 
 गिरिधर बाल हे नंदलाल
-देवकी नंदन श्याम गोपाल [ गिरिधर ... ]
+देवकी नंदन श्याम गोपाल
+गिरिधर बाल हे नंदलाल
 केशव माधव श्याम गोपाल
 श्याम गोपाल श्याम गोपाल
+बंसीधर हे श्याम गोपाल
 बंसीधर हे साई गोपाल
 ## Meaning
 
-Lord Krishna is extolled with different names as the one who lifted the Govardhana mountain, the son of Devaki, the Lord of Radha, the one who danced with the Gopikas, the one with the flute and He is none other than our Lord Sai.
+Oh Lord! The lovely little cowherd-boy who upheld the Govardhana mountain to save Thy flock! Oh Lord! The son of King Nanda!
+Oh Lord! The blue-hued cowherd-boy! The son of mother Devaki!
+Oh Lord! The lovely little cowherd-boy who upheld the Govardhana mountain to save Thy flock! Oh Lord! The son of King Nanda!
+Oh Lord! The slayer of demons Madhu and Kesi! The blue-hued One with beautiful locks!
+Oh the charming blue-hued One!
+Oh charming Lord! The cowherd-boy with the lovely flute on Thy lips has now come back as Sai Gopala.
 
 ## Audio
 

@@ -38,7 +38,7 @@ Gopi Manohara Radhey Gopala
 गोपी मनोहर राधे गोपाल
 ## Meaning
 
-Chant the name of Lord Gopala (Krishna), who played in Brindavan, who lifted the Govardhana mountain and who captivated the hearts of Radha and the Gopis.
+Chant the name of Lord Gopala (Krishna), who played in Brindavan, who lifted the Govardhana mountain and who captivated the hearts of Radha and the Gopis.
 
 ## Audio
 
@@ -58,6 +58,7 @@ Chant the name of Lord Gopala (Krishna), who played in Brindavan, who lifted th
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169149898.mp3) · [Source](https://www.sssmediacentre.org/listen/bada-chitha-chora-brindavana-sanchara-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694430986974.mp3) · [Source](https://www.sssmediacentre.org/listen/bada-chitha-chora-brindavana-sanchara-sung-by-siddhartha-raju)
 - **Prasanthi Mandir** (Sreeshant · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695780030480.mp3) · [Source](https://www.sssmediacentre.org/listen/bada-chitha-chora-brindavana-sanchara-sung-by-srishanth-shetty)
+- Filled in from here: Meaning
 
 ---
 

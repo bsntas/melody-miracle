@@ -1,6 +1,8 @@
 # Gangadhara Hara Gangadhara Hara Kailasa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gangadhara-hara-gangadhara-hara-kailasa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AE0qsxTfqIg)
 
 ## Details
 
@@ -34,7 +36,7 @@ Sathya Sai Shiva Shankara
 सत्य साई शिव शंकर
 ## Meaning
 
-We praise the Lord Sathya Sai Shiva Shankara-The One who is Auspicious, Captivating - The One who bears the Ganges on his head, One who is the Lord of the mountain 'Kailasa' and the One who liberates us from the bondage of the world and prevents us from taking birth again and again.
+We praise the Lord Sathya Sai, the One who is Auspicious, Captivating - The One who bears the Ganges on his head, One who is the Lord of the mountain 'Kailasa' and the One who liberates us from the bondage of the world and prevents us from taking birth again and again.
 
 ## Audio
 

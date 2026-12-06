@@ -1,6 +1,8 @@
 # Nanda Nandana Hari Govinda Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-nandana-hari-govinda-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZu8285vAhA)
 
 ## Details
 
@@ -24,18 +26,20 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 ## Lyrics
 
 Nanda Nandana Hari Govinda Gopala
-Ghana Shyama Mana Mohana (2)
+Ghana Shyama Mana Mohana
 Gopi Lola Gopala
 Gokula Bala Gopala
-Hey Nandalala Gopala [ Ghana Shyama ]
+Hey Nandalala Gopala
+Ghana Shyama Mana Mohana
 
 ## Lyrics (Devanagari)
 
 नंद नंदन हरि गोविंद गोपाल
-घन श्याम मन मोहन (2)
+घन श्याम मन मोहन
 गोपी लोल गोपाल
 गोकुल बाल गोपाल
-हे नंदलाल गोपाल [ घन श्याम ]
+हे नंदलाल गोपाल
+घन श्याम मन मोहन
 ## Meaning
 
 The son of Nanda, Oh Vishnu! You are the protector of cows. You are the blue colored Lord resembling the clouds and the One who enchants the mind. You are the favorite of the devout cowherd girls. The cowherd boy who is the beloved child of the cowherd abode Gokula and the loving child of Nanda.

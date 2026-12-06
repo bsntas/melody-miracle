@@ -34,7 +34,7 @@ Jagadodhara Brahmapara (3)
 जगदुद्धार ब्रह्मपर (3)
 ## Meaning
 
-Glory to Shankara who is beyond senses, Lord of Chidambaram (Holy place in India), personified as Omkara, the Supreme Brahman, the Lord of Parthi who removes sin and uplifts the world.
+Glory to Shankara the Lord of Chidambaram, who is beyond senses and is personified as Omkaram, the Supreme Brahman. You are the Lord of Parthi, who removes all sin and uplift the World.
 
 ## Audio
 
@@ -62,6 +62,7 @@ Glory to Shankara who is beyond senses, Lord of Chidambaram (Holy place in India
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAVI_SHIVA_JAYA%20SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695955600977.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-sung-by-sumukh-nandan)
 - **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_11_SHIVA_JAYA_SHANKARA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-shankara-bhava-gochara-5f6d81e29e4c999cabb08fea)
+- Filled in from here: Meaning
 
 ## Video
 

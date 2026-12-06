@@ -1,6 +1,8 @@
-# Pranava Swaroopa Hari Om Sai
+# Pranava Swarupa Hari Om (Sai)
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pranava-swaroopa-hari-om-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o9dMjtPb8po)
 
 ## Details
 
@@ -23,24 +25,26 @@ Notes:In Raga Puriya Dhanashri, the ascending notes are usually rendered as N R 
 
 ## Lyrics
 
-Pranava Swaroopa Hari Om Sai
+Pranava Swarupa Hari Om (Sai)
 Narayana Hari Om
-Sayeeshwaraya Hari Om (Sathya)
+Sathya Saishwaraya Hari Om
 Yadavaya Madhavaya Govindaya Namah Om
-Paramatma Roopaya Hari Om
-Hari Om Hari Om [ Sayeeshwaraya ... ]
+Paramatma Rupaya Hari Om
+Hari Om Hari Om (2)
+Sathya Saishwaraya Hari Om
 
 ## Lyrics (Devanagari)
 
-प्रणव स्वरूप हरि ॐ साई
+प्रणव स्वरूप हरि ॐ (साई)
 नारायण हरि ॐ
-साईश्वराय हरि ॐ (सत्य)
+सत्य साईश्वराय हरि ॐ
 यादवाय माधवाय गोविन्दाय नमः ॐ
 परमात्मा रूपाय हरि ॐ
-हरि ॐ हरि ॐ [ साईश्वराय ... ]
+हरि ॐ हरि ॐ (2)
+सत्य साईश्वराय हरि ॐ
 ## Meaning
 
-O Lord Sathya Sai, You are the very embodiment of the Primordial sound 'Om'. You are Lord Narayana, the indweller of all beings. You are Lord Krishna of the Yadava clan. You are the protector of all beings, Govinda. You are the embodiment of the Supreme soul. We pay our obeisance to You, O Lord Sai.
+O Lord Sathya Sai, you are the very embodiment of the Primordial sound ‘Om’. You are Narayana, the indweller of all beings. You are Krishna of the Yadava clan, one with Vishnu, the Lord of fortunes (Madhava), you are the protector of all beings, Govinda. The embodiment of the Supreme Soul, we pay our obeisance to you.
 
 ## Audio
 

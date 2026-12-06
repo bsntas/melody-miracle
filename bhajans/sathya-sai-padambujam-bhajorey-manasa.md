@@ -1,6 +1,8 @@
-# Sathya Sai Padambujam Bhajorey Manasa
+# Sathya Sai Padambujam Bhajore Manasa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-sai-padambujam-bhajorey-manasa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A2HnBGtXgnU)
 
 ## Details
 
@@ -24,26 +26,26 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F (higher octave)* Weste
 
 ## Lyrics
 
-Sathya Sai Padambujam Bhajorey Manasa Nirantharam
+Sathya Sai Padambujam Bhajore Manasa Nirantaram
 Parama Pavitram Pavana Charanam
 Kalimala Dahanam Sri Guru Charanam
-Bhava Bhaya Nashana Duritha Nivarana
-Parthi Pureeshwara Pankaja Charanam
-Bhajorey Manasa Nirantharam
-Bhajorey Manasa Nirantharam (2)
+Bhava Bhaya Nashana Durita Nivarana
+Parthi Purishwara Pankaja Charanam
+Bhajore Manasa Nirantaram
+Bhajore Manasa Nirantaram (2)
 
 ## Lyrics (Devanagari)
 
-सत्य साई पदांबुजं भजो रे मानस निरन्तरं
+सत्य साई पदांबुजं भजोरे मानस निरन्तरं
 परम पवित्रम् पावन चरणम्
 कलिमल दहनं श्री गुरु चरणम्
 भव भय नाशन दुरित निवारण
-पर्ती पुरीश्वर पंकज चरणम्
-भजो रे मानस निरन्तरं
-भजो रे मानस निरन्तरं (2)
+पर्ती पूरीश्वर पंकज चरणम्
+भजोरे मानस निरन्तरं
+भजोरे मानस निरन्तरं (2)
 ## Meaning
 
-Meditate incessantly upon the most holy and auspicious Lotus Feet of Lord Sathya Sai, the Feet of the Divine Preceptor, which will eradicate the sins of this Kali age, the Feet, which will destroy all the fears of this materialistic world and remove the obstacles.
+Meditate incessantly upon the most Holy and auspicious Lotus Feet of Lord Sathya Sai, the feet of the Divine preceptor which will eradicate the sins of this Kali age. The feet which will destroy all the fears of this materialistic World and remove the obstacles.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Dehi Sharanam Simha Vahini
+# Dehi Sharanam Simhavahini
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/dehi-sharanam-simha-vahini)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dXzkAHdk97I)
 
 ## Details
 
@@ -23,24 +25,36 @@ Notes:* showing details for SuryaS G2 M1 D1 N1 SS N1 D1 M1 G2 SIn the Key of C:C
 
 ## Lyrics
 
-Dehi Sharanam Simha Vahini
+Sai Premaswaroopini Durgati Naashini
+Mangala Karini Jagatparipalini Janani
+Dehi Sharanam Simhavahini
+Dehi Sharanam Sai Narayani
+
+Dehi Sharanam Simhavahini
 Dehi Sharanam Asura Vinashini
-Dehi Sharanam Bhava Bhaya Haarini
+Dehi Sharanam Bhava Bhaya Harini
 Dehi Sharanam Hari Narayani
 Dehi Sharanam Brahma Sanathani
 Dehi Sharanam Sai Narayani
 
 ## Lyrics (Devanagari)
 
-देहि शरणम् सिंह वाहिनी
+साई प्रेमस्वरूपिणी दुर्गति नाशिनी
+मंगल कारिणी जगत्परिपालिनी जननी
+देहि शरणम् सिंहवाहिनी
+देहि शरणम् साई नारायणी
+
+देहि शरणम् सिंहवाहिनी
 देहि शरणम् असुर विनाशिनी
-देहि शरणम् भव भय हारिणी
+देहि शरणम् भव भय हरिणी
 देहि शरणम् हरि नारायणी
 देहि शरणम् ब्रह्म सनातनी
 देहि शरणम् साई नारायणी
 ## Meaning
 
-Grant me protection, oh Goddess Durga, who rides the lion. Oh Sai Narayani, the destroyer of demons and of fear of the cycle of birth and death, the consort of Lord Narayana, the eternal infinite one, grant me protection.
+Mother Divine is the embodiment of Love. She removes misfortunes and grants auspiciousness. She nourishes entire universe. I seek refuge in that Divine Mother.
+
+Grant me protection O Goddess Durga, whose vehicle is the Lion. O destroyer of demons, O destroyer of the fear of the cycle of birth and demise, O consort of Narayana, O the eternal infinite One, O Sai, grant me protection.
 
 ## Audio
 

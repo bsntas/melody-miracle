@@ -1,6 +1,8 @@
-# Jai Hari Bol Jai Sita
+# Jai Hari Bol Jai Sita Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-hari-bol-jai-sita)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6E_GPOtHi_k)
 
 ## Details
 
@@ -23,20 +25,22 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 
 ## Lyrics
 
-Jai Hari Bol Jai Sita Ram Gopi Gopala Bhajo Radhey Shyam
-Harey Ram Ram Ram Ghana Shyam Shyam Shyam
-Sri Raghu Nandana Sri Rama Daasharathey Jaya Raghu Rama
-Nanda Kishora Navaneetha Chora Brindavana Govinda Lala [ Harey Ram Ram ... ]
+Jai Hari Bol Jai Sita Ram Gopi Gopala Bhajo Radhe Shyam
+Hare Ram Ram Ram Ghana Shyam Shyam Shyam
+Sri Raghu Nandana Sri Rama Dasharathe Jaya Raghu Rama
+Nanda Kishora Navanita Chora Brindavana Govinda Lala
+Hare Ram Ram Ram Ghana Shyam Shyam Shyam
 
 ## Lyrics (Devanagari)
 
 जय हरि बोल जय सीता राम गोपी गोपाल भजो राधे श्याम
 हरे राम राम राम घन श्याम श्याम श्याम
-श्री रघु नंदन श्री राम दाशरथे जय रघु राम
-नंद किशोर नवनीत चोर बृन्दावन गोविंद लाला [ हरे राम राम ... ]
+श्री रघु नंदन श्री राम दशरथे जय रघु राम
+नंद किशोर नवनीत चोर बृन्दावन गोविंद लाला
+हरे राम राम राम घन श्याम श्याम श्याम
 ## Meaning
 
-Victory to Lord Hari, Lord Rama, chant the name of Lord Gopala. Lord Rama belongs to the Raghu dynasty and is the dear son of King Dasharatha. Lord Krishna is the dear son of Nanda. He is the one who stole butter from houses of Gopis and moved about amongst the thick bushes of Brindavan.
+Chant the divine names of lord Krishna(very life of Gopikas) and lord Rama, the divine consort of mother Sita. Lord Rama brought glory to his father Dasharatha and sanctified the Raghu dynasty. Lord Krishna stole butter (the very lives of gopis) and sanctified the entire Vrindavan.
 
 ## Audio
 

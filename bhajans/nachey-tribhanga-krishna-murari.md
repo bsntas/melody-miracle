@@ -1,6 +1,8 @@
-# Nachey Tribhanga Krishna Murari
+# Nache Tribhanga Krishna Murari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nachey-tribhanga-krishna-murari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sXYLyt7ga6s)
 
 ## Details
 
@@ -24,20 +26,23 @@ Notes:S R2 G1 M1 D2 N1 SS N1 D2 M1 G1 R2 SIn the Key of C:C D E♭ F A B♭ C C 
 
 ## Lyrics
 
-Nachey Tribhanga Krishna Murari
-Baajey Mrudanga Manjula Bheri [ Nachey ... ]
+Nache Tribhang Krishna Murari
+Baje Mridanga Manjula Bheri
 Karunanta Ranga Yuga Avatari
-Sri Sai Ranga Bhava Bhaya Haari
+Sri Sai Ranga Bhava-Bhaya-Hari
 
 ## Lyrics (Devanagari)
 
 नाचे त्रिभंग कृष्ण मुरारी
-बाजे मृदंग मंजुल भेरी [ नाचे ... ]
+बजे मृदंग मंजुल भेरी
 करुणांत रंग युग अवतारी
-श्री साई रंग भव भय हारी
+श्री साई रंग भव-भय-हरि
 ## Meaning
 
-Glory to Lord Krishna who dances in the pose of tribhanga (three bends). Let the percussion instrument Mrudanga and the temple drums beat. O Lord of Compassion, the Avatar of this age, O Sai, salutations to Thee, who removes the fear of this worldly existence.
+Glory to You Oh Lord Krishna who dances in the pose of tribhanga (gracious threefold-bend form) and the One who assassinated the demon Mura
+Let the percussion instruments Mridanga and the temple drums beat enchantingly
+Oh Lord, You are a colossus of Compassion, the Avatar of this age
+Oh Sai, salutations to Thee, who removes the fear of this worldly existence.
 
 ## Video
 

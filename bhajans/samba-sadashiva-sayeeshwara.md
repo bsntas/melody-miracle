@@ -1,6 +1,8 @@
-# Samba Sadashiva Sayeeshwara
+# Samba Sadashiva Saishwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/samba-sadashiva-sayeeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yhyPw8PiPPg)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:The common Carnatic convention for G1 is R3 and for N1 is D3. The given co
 
 ## Lyrics
 
-Samba Sadashiva Sayeeshwara
-Gangadhara Hara Gowri Shiva [ Samba ... ]
+Samba Sadashiva Saishwara
+Gangadhara Hara Gowri Shiva
 Narthana Sundara Natana Manohara
 Natya Priyakara Nataneshwara (2)
 
 ## Lyrics (Devanagari)
 
 साम्ब सदाशिव साईश्वर
-गंगाधर हर गौरी शिव [ साम्ब ... ]
+गंगाधर हर गौरी शिव
 नर्तन सुंदर नटन मनोहर
 नाट्य प्रियकर नटनेश्वर (2)
 ## Meaning
 
-Oh Lord Sayeeshwara you are none other than Lord Shiva also called by other names like Gangadhara, Gowri Shiva and Nataneshwara who performs the beautiful Cosmic dance.
+The Lord Shiva along with the Divine Mother is eternal. He holds the heavenly Ganga on head and has Goddess Gowri by His side. He is a dancer par excellence and the master of the divine drama.He is Lord Sai in essence.
 
 ## Audio
 

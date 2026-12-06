@@ -1,6 +1,8 @@
 # Kalyana Rama Ananda Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kalyana-rama-ananda-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VutteeD7cis)
 
 ## Details
 
@@ -24,14 +26,16 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 ## Lyrics
 
 Kalyana Rama Ananda Rama
-Rama Sri Rama Jaya Rama [ Kalyana Rama ... ]
+Rama Sri Rama Jaya Rama
+[Kalyana Rama…]
 Avatara Sai Avatara Rama
 Poorna Avatara Sathya Sai Rama
 
 ## Lyrics (Devanagari)
 
 कल्याण राम आनंद राम
-राम श्री राम जय राम [ कल्याण राम ... ]
+राम श्री राम जय राम
+[कल्याण राम…]
 अवतार साई अवतार राम
 पूर्ण अवतार सत्य साई राम
 ## Meaning

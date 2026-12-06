@@ -1,6 +1,8 @@
 # Allah Allah Karo Pukar
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/allah-allah-karo-pukar)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LfgVhsydZiQ)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 ## Lyrics
 
 Allah Allah Karo Pukar
-Sathya Sai Ki Jai Jai Kaar
-Yesu Pitha Ki Jai Jai Kaar
-Mahavir Ki Jai Jai Kaar
-Zohrashtra Ki Jai Jai Kaar
-Sarva Dharma Ki Jai Jai Kaar
+Sathya Sai Ki Jai Jai Kar
+Yesu Pita Ki Jai Jai Kar
+Mahaveer Ki Jai Jai Kar
+Zoroastra Ki Jai Jai Kar
+Sarva Dharma Ki Jai Jai Kar
 
 ## Lyrics (Devanagari)
 
 अल्लाह अल्लाह करो पुकार
-सत्य साई की जय जय कार
-येसु पिता की जय जय कार
-महावीर की जय जय कार
-ज़ोहराष्ट्र की जय जय कार
-सर्व धर्म की जय जय कार
+सत्य साई की जय जय कर
+येसु पिता की जय जय कर
+महावीर की जय जय कर
+ज़ोरोस्ट्र की जय जय कर
+सर्व धर्म की जय जय कर
 ## Meaning
 
-Victory to Lord Allah, Yesu, Mahavir, Zohrashtra and Sathya Sai who is the embodiment of all religions.
+Victory to Allah, Yesu, Mahaveer, Zoroaster and Sathya Sai who is the embodiment of all religions.
 
 ## Audio
 

@@ -37,7 +37,7 @@ Nandalala Vraja Bala Hey Sai Narayana Krishna Krishna
 नंदलाल व्रज बाल हे साई नारायण कृष्ण कृष्ण
 ## Meaning
 
-Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to the son of Nanda and the darling child of Vraja.
+Glory to Krishna; Glory to child Krishna, the Lord of Radha; Glory to the beloved Lord who wears the garland of the Gopis; Glory to the one who dwells in the Heart of Meera; Glory to the Lord of Love who enchants our Hearts; Glory to the Lord who plays fl
 
 ## Audio
 
@@ -52,6 +52,7 @@ Victory to Lord Govinda, Gopala, Krishna, Madhava, Keshava, Narayana. Victory to
 - **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694741685685.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-ameya-deshpandey)
 - **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696300643604.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda-sung-by-balaram-khamari)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/170_Govinda%20Krishna%20Jai%20Gopala%20Krishna%20Jai.mp3) · [Source](https://www.sssmediacentre.org/listen/govinda-krishna-jai-gopala-krishna-jai-govinda-govinda-govinda)
+- Filled in from here: Meaning
 
 ## Video
 

@@ -1,6 +1,8 @@
-# Chandrashekaraya Namah Om
+# Chandrashekharaya Namah Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chandrashekaraya-namah-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7hlskb3fFUs)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 
 ## Lyrics
 
-Chandrashekaraya Namah Om
-Gangadharaya Namah Om [ Chandrashekaraya ... ]
+Chandrashekharaya Namah Om
+Gangadharaya Namah Om
+Chandrashekharaya Namah Om
 Om Namah Shivaya Namah Om
 Hara Hara Haraya Namah Om
 Shiva Shiva Shivaya Namah Om
-Sayeeshwaraya Namah Om (Sathya)
+Saishwaraya Namah Om
 
 ## Lyrics (Devanagari)
 
-चंद्रशेखराय नमः ॐ
-गङ्गाधराय नमः ॐ [ चंद्रशेखराय ... ]
+चन्द्रशेखराय नमः ॐ
+गङ्गाधराय नमः ॐ
+चन्द्रशेखराय नमः ॐ
 ॐ नमः शिवाय नमः ॐ
 हर हर हराय नमः ॐ
 शिव शिव शिवाय नमः ॐ
-साईश्वराय नमः ॐ (सत्य)
+साईश्वराय नमः ॐ
 ## Meaning
 
 Obeisance to Lord Shiva, who is decorated with the crescent-moon on His head, who makes the Holy Ganges flow through His matted hair. I bow to Lord Shiva, who destroys the illusion and all that is transient. Chant the mantra " Hara Hara Haraya Namah Om, Shiva Shiva Shivaya Namah Om, Sayeeshwarya Namah Om."

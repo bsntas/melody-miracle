@@ -1,6 +1,8 @@
-# Mandir Mey Aao Madhava
+# Mandir Mein Aao Madhava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mandir-mey-aao-madhava)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZLesz7MVEQQ)
 
 ## Details
 
@@ -24,26 +26,26 @@ Lowest Note: g1 / E♭ (lower octave)Highest Note: D1 / G#* Western notes are in
 
 ## Lyrics
 
-Mandir Mey Aao Madhava
-Madhava Keshava [ Mandir Mey ... ]
-Adi Narayana Anantha Sai
+Mandir Mein Aao Madhava
+Madhava Keshava
+Mandir Mein Aao Madhava
+Adi Narayana Anantha Shayi
 Aao Aao Hrudaya Nivasi
-Radha Lola Rakumayi Vittala
-Ranga Panduranga Vittala
-
-Vittala Vittala Panduranga Vittala
-Vittala Vittala Parthi Ranga Vittala
+Radha Lola Rakhumayi Vitthala
+Ranga Pandu Ranga Vitthala
+Vitthala Vitthala Pandu Ranga Vitthala
+Vitthala Vitthala Parthi Ranga Vitthala
 
 ## Lyrics (Devanagari)
 
-मंदिर मे आओ माधव
-माधव केशव [ मंदिर मे ... ]
-आदि नारायण अनंत साई
+मंदिर में आओ माधव
+माधव केशव
+मंदिर में आओ माधव
+आदि नारायण अनंत शयी
 आओ आओ हृदय निवासी
 राधा लोल रखुमाई विट्ठल
-रंग पांडुरंग विट्ठल
-
-विट्ठल विट्ठल पांडुरंग विट्ठल
+रंग पाण्डु रंग विट्ठल
+विट्ठल विट्ठल पाण्डु रंग विट्ठल
 विट्ठल विट्ठल पर्ती रंग विट्ठल
 ## Meaning
 

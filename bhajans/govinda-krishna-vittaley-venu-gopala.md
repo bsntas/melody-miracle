@@ -1,6 +1,8 @@
-# Govinda Krishna Vittaley Venu Gopala
+# Govinda Krishna Vitthale Venu Gopala Krishna Vitthale
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-krishna-vittaley-venu-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c7x6gmAd0Ik)
 
 ## Details
 
@@ -23,15 +25,13 @@ Notes:* showing details for ShivaranjaniThis Raga also uses G2 occasionally. S R
 
 ## Lyrics
 
-Govinda Krishna Vittaley Venu Gopala Krishna Vittaley
-Ranga Ranga Vittaley Sri Panduranga Vittaley
-Govinda Krishna Vittaley Venu Gopala Krishna Vittaley [ Ranga Ranga ... ]
+Govinda Krishna Vitthale Venu Gopala Krishna Vitthale
+Ranga Ranga Vitthale Sri Panduranga Vitthale
 
 ## Lyrics (Devanagari)
 
 गोविंद कृष्ण विट्ठले वेणु गोपाल कृष्ण विट्ठले
 रंग रंग विट्ठले श्री पांडुरंग विट्ठले
-गोविंद कृष्ण विट्ठले वेणु गोपाल कृष्ण विट्ठले [ रंग रंग ... ]
 ## Meaning
 
 Sing the Glory of Govinda, Krishna, Vittala. Sing the Glory of Venugopala, the one who plays the flute. O Krishna, You are Panduranga who is the Lord of Pandari.

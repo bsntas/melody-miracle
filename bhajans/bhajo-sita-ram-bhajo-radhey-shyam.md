@@ -1,6 +1,8 @@
-# Bhajo Sita Ram Bhajo Radhey Shyam
+# Bhajo Sita Ram Bhajo Radhe Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajo-sita-ram-bhajo-radhey-shyam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vn1d7vw3k4A)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Bhajo Sita Ram Bhajo Radhey Shyam
-Govinda Gopala Sai Harey Ram [ Bhajo Sita Ram ... ]
+Bhajo Sita Ram Bhajo Radhe Shyam
+Govinda Gopala Sai Hare Ram
 Keshava Madhava Radha Vallabha
-Varada Narayana Nayanabhi Ram [ Govinda Gopala ... ]
+Varada Narayana Nayanabhiram
+Govinda Gopala Sai Hare Ram
 
 ## Lyrics (Devanagari)
 
 भजो सीता राम भजो राधे श्याम
-गोविंद गोपाल साई हरे राम [ भजो सीता राम ... ]
+गोविंद गोपाल साई हरे राम
 केशव माधव राधा वल्लभ
-वरद नारायण नयनाभिराम [ गोविंद गोपाल ... ]
+वरद नारायण नयनाभिराम
+गोविंद गोपाल साई हरे राम
 ## Meaning
 
-Worship the Lord of Sita, Lord Rama. Worship the Lord of Radha, Lord Shyama. Chant the names of the Lord Govinda, Gopala, Sai, Keshava, Madhava and Narayana who confers boons.
+Worship the Lord of Mother Sita, Lord Rama. Worship the Lord of Mother Radha, Lord Shyama. Chant the names of the Lord Govinda, Gopala, Sai, Keshava, Madhava and Narayana who confers boons.
 
 ## Audio
 

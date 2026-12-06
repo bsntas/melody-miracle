@@ -1,6 +1,8 @@
-# Shankara Shankara Shankara Shankara Shambho
+# Shankara Shankara Shankara Shankara Shambho Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankara-shankara-shankara-shankara-shambho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ACr_OPKIphQ)
 
 ## Details
 
@@ -25,21 +27,25 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Shankara Shankara Shankara Shankara Shambho Shankara
-Shiva Shambho Hara Shambho Shiva Shiva Hara Shambho
+Shiva Shambho Hara Shambho Shiva Shiva Shiva Shambho
 Shiva Shambho Hara Shambho
 Shambho Shankara Sayeesha
-Trishoola Dhari Trinetra Dhari [ Shiva Shambho ... ]
+Trishoolashari Trinetradhari
+Shiva Shambho Hara Shambho
+Shambho Shankara Sayeesha
 
 ## Lyrics (Devanagari)
 
 शंकर शंकर शंकर शंकर शम्भो शंकर
-शिव शम्भो हर शम्भो शिव शिव हर शम्भो
+शिव शम्भो हर शम्भो शिव शिव शिव शम्भो
 शिव शम्भो हर शम्भो
 शम्भो शंकर साईश
-त्रिशूल धारी त्रिनेत्र धारी [ शिव शम्भो ... ]
+त्रिशूलशरी त्रिनेत्रधारी
+शिव शम्भो हर शम्भो
+शम्भो शंकर साईश
 ## Meaning
 
-Salutations to Lord Sai who is none other than Lord Shiva (Shankara), the one who is armed with the Trident and with the third eye on His forehead.
+Salutations to Lord Sai who is none other than Lord Shiva (with other names like Shambho, Shankara), the one who is armed with the Trident and with the third eye on His forehead.
 
 ## Audio
 

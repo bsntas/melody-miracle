@@ -1,6 +1,8 @@
-# Sarvatra Govinda Naama Sankeertana Govinda
+# Sarvatra Govinda Nama Sankeertana Govinda
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sarvatra-govinda-naama-sankeertana-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sJ7Ts29V5T0)
 
 ## Details
 
@@ -25,24 +27,28 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D2 / A* Western notes are in 
 
 ## Lyrics
 
-Sarvatra Govinda Naama Sankeertana Govinda Hari Govinda
+Sarvatra Govinda Nama Sankeertana Govinda Hari Govinda
 Govinda Hari Govinda Hari Govinda Hari Govinda
 Purana Purusha Govinda Hari Punya Shloka Govinda
-Bhaktha Vatsala Govinda Hari Bhaagavatha Priya Govinda
+Bhaktavatsala Govinda Hari Bhagavatha Priya Govinda
 Krishna Rama Govinda Hari Rama Krishna Govinda
-Sai Rama Govinda Hari Sai Krishna Govinda
+Rama Rama Govinda Hari Sai Rama Govinda
 
 ## Lyrics (Devanagari)
 
 सर्वत्र गोविंद नाम संकीर्तन गोविंद हरि गोविंद
 गोविंद हरि गोविंद हरि गोविंद हरि गोविंद
 पुराण पुरुष गोविंद हरि पुण्य श्लोक गोविंद
-भक्त वत्सल गोविंद हरि भागवत प्रिय गोविंद
+भक्तवत्सल गोविंद हरि भगवतः प्रिय गोविंद
 कृष्ण राम गोविंद हरि राम कृष्ण गोविंद
-साई राम गोविंद हरि साई कृष्ण गोविंद
+राम राम गोविंद हरि साई राम गोविंद
 ## Meaning
 
-Chant the name of Lord Govinda, the Supreme Lord who is extolled in the Vedas, the one who is dear to His devotees and to whom He is affectionate. Chant the names of Lord Rama and Krishna who are the same as Lord Sai.
+Sing the glory of the Lord Govinda always and everywhere
+Glorify the divine names - Hari, Govinda
+Earn merits by chanting the name of the Eternal being – Lord Govinda
+Praise the Lord Govinda, the One who loves the devotees and who is loved by the devotees
+Chant the divine names – Krishna, Rama, Govinda, Hari, Sai!
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Hey Vishwa Pala Gopala
+# Hey Viswapala Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-vishwa-pala-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=22-8lZqJCS4)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Hey Vishwa Pala Gopala
+Hey Viswapala Gopala
 Hey Deena Pala Gopala
 Meera Ke Prabhu Giridhara Bala
 Giridhara Bala Sai Gopala
 
 ## Lyrics (Devanagari)
 
-हे विश्व पाल गोपाल
+हे विश्वपाल गोपाल
 हे दीन पाल गोपाल
 मीरा के प्रभु गिरिधर बाल
 गिरिधर बाल साई गोपाल
 ## Meaning
 
-Sing the glory of Lord Gopala who sustains the whole Universe and the protector of the downtrodden. He held aloft the Govardhana Mountain and is the Lord of Meera. He is verily Lord Sai.
+Salutations to Lord Gopala who sustains the whole Universe and protector of the meek. O Sai Gopala! You are verily the adorable cow-herd lad and the Lord of Meera who held aloft the mountain high.
 
 ## Audio
 

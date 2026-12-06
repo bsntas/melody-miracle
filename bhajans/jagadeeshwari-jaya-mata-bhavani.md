@@ -1,6 +1,8 @@
-# Jagadeeshwari Jaya Mata Bhavani
+# Jagadishwari Jaya Mata Bhavani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagadeeshwari-jaya-mata-bhavani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=23pbsS79f2o)
 
 ## Details
 
@@ -24,20 +26,23 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Jagadeeshwari Jaya Mata Bhavani
-Karunya Lavanya Akhilandeshwari [ Jagadeeshwari Jaya ... ]
+Jagadishwari Jaya Mata Bhavani
+Karunya Lavanya Akhilandeshwari
 Hey Shiva Shankari Triloka Palini
-Sharanagatha Paripalini Mata
+Sharanagata Paripalini Mata
 
 ## Lyrics (Devanagari)
 
 जगदीश्वरी जय माता भवानी
-कारुण्य लावण्य अखिलाण्डेश्वरी [ जगदीश्वरी जय ... ]
+कारुण्य लावण्य अखिलाण्डेश्वरी
 हे शिव शंकरी त्रिलोक पालिनी
 शरणागत परिपालिनी माता
 ## Meaning
 
-Mother Bhavani is the Goddess of the entire universe. She sustains the three worlds, compassionate and beautiful. She is the consort of Lord Shiva and takes complete care of all who surrender to Her.
+Victory to the Mother Goddess who rules the Universe!
+She is full of beauty and compassion. She is the Lordess of the entire cosmos!
+Being the consort of Lord Shiva, She takes care of all the three worlds!
+She lovingly looks after the well-being of those who surrender.
 
 ## Audio
 

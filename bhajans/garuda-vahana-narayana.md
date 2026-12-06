@@ -1,6 +1,8 @@
 # Garuda Vahana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/garuda-vahana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UzhHLon4ZHM)
 
 ## Details
 
@@ -25,19 +27,25 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 ## Lyrics
 
 Garuda Vahana Narayana
-Hey Shesha Shayana Narayana [ Garuda Vahana ... ]
+
+Hey Shesha Shayana Narayana
+
 Sri Lakshmi Ramana Narayana
+
 Hari Om Hari Om Narayana
 
 ## Lyrics (Devanagari)
 
 गरुड वाहन नारायण
-हे शेष शयन नारायण [ गरुड वाहन ... ]
+
+हे शेष शयन नारायण
+
 श्री लक्ष्मी रमण नारायण
+
 हरि ॐ हरि ॐ नारायण
 ## Meaning
 
-Glory to Lord Narayana, who is the beloved of His consort, Goddess Lakshmi, whose vehicle is Garuda, who sleeps on the serpent (also known as "Adi Sesha"- who incarnated as Lakshmana - Lord Rama's brother) and who is also known as Hari.
+Chant the name of Lord Narayana, who has the celestial bird Garuda as His vehicle and is reclining on the serpent Shesha, who is the beloved Lord of Goddess Lakshmi (Goddess of Prosperity and Wealth) and who is Hari, the very embodiment of the primordial sound, Om.
 
 ## Audio
 

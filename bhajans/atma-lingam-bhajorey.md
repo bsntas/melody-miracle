@@ -1,6 +1,8 @@
-# Atma Lingam Bhajorey
+# Atma Lingam Bhajore
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/atma-lingam-bhajorey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xPLAQms5mxg)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:* showing details for Shankarabharanam / BilawalS R2 G2 M1 P D2 N2 SS N2 D
 
 ## Lyrics
 
-Atma Lingam Bhajorey Ati Adbhuta Lingam Bhajorey
+Atma Lingam Bhajore Ati Adbhuta Lingam Bhajore
 Naga Lingam Navamani Lingam
 Nabhi Kamala Udbhava Lingam
-Eshwara Lingam Bhajorey Sayeeshwara (Partheeshwara) Lingam Bhajorey
+Eshwara Lingam Bhajore Sayeeshwara Lingam Bhajore
 
 ## Lyrics (Devanagari)
 
-आत्मा लिंगम् भजो रे अति अद्भुत लिंगम् भजो रे
+आत्मा लिंगम् भजोरे अति अद्भुत लिंगम् भजोरे
 नाग लिंगम् नवमणि लिंगम्
 नाभि कमल उद्भव लिंगम्
-ईश्वर लिंगम् भजो रे साईश्वर (पर्तीश्वर) लिंगम् भजो रे
+ईश्वर लिंगम् भजोरे साईश्वर लिंगम् भजोरे
 ## Meaning
 
-Sing in praise of the Atma Lingam, the auspicious and astonishing divine form of Lord Shiva, the Naga Lingam studded with nine precious stones that has emerged out of the navel of Shiva. Sing in praise of the Eshwara Lingam and Sayeeshwara Lingam.
+Sing in praise of the Atma Lingam, the auspicious and astonishing divine form of Lord Shiva, the Naga Lingam studded with nine precious stones, the lingam that has emerged out of the lotus from the navel. Sing in praise of the Eshwara Lingam and Sayeeshwara Lingam.
 
 ## Audio
 

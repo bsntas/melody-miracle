@@ -1,6 +1,8 @@
-# Jayatu Jayatu Rama
+# Jayatu Jayatu Rama Janani Janaki Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jayatu-jayatu-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YpzNzNuJOrk)
 
 ## Details
 
@@ -24,20 +26,18 @@ Notes:S R1 G2 P D1 SS D1 P G2 R1 SIn the Key of C:C C# E G G# C C G# G E C# C
 
 ## Lyrics
 
-Jayatu Jayatu Rama
-Janani Janaki Rama
+Jayatu Jayatu Rama Janani Janaki Rama
 Janana Marana Bhaya Klesha Vinashaka
-Raghupathi Sita Rama Rama Ramethi Rama
+Raghupati Sita Rama Rama Rameti Rama
 
 ## Lyrics (Devanagari)
 
-जयतु जयतु राम
-जननी जानकी राम
+जयतु जयतु राम जननी जानकी राम
 जनन मरण भय क्लेश विनाशक
 रघुपति सीता राम राम रामेति राम
 ## Meaning
 
-Victory to Lord Rama, consort of Mother Janaki, the one who destroys the fear of birth and death, the Emperor of the Raghu dynasty.
+Victory to Lord Rama, consort of Mother Janaki, the One who destroys fear of birth, the Emperor of Raghu dynasty
 
 ## Audio
 

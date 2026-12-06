@@ -1,6 +1,8 @@
 # Nataraja Namami Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nataraja-namami-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5VP52imPc7o)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Nataraja Namami Shankara
-Shiva Raja Shiva Shiva Shankara [ Nataraja Namami ... ]
-Shirdi Pureeshwara Shiva Shankara
-Parthi Pureeshwara Parameshwara
-Hrudayeshwara Sayeeshwara
+Shivaraja Shiva Shiva Shankara
+Shirdipureeshwara Shiva Shankara
+Parthipureeshwara Parameshwara
+Hrudayeshwara Saishwara
 
 ## Lyrics (Devanagari)
 
 नटराज नमामि शंकर
-शिव राजा शिव शिव शंकर [ नटराज नमामि ... ]
-शिरडी पुरीश्वर शिव शंकर
-पर्ती पुरीश्वर परमेश्वर
+शिवराज शिव शिव शंकर
+शिरडीपुरीश्वर शिव शंकर
+पर्तीपुरीश्वर परमेश्वर
 हृदयेश्वर साईश्वर
 ## Meaning
 
-We offer our humble salutations to Lord Shankara (Shiva) who is the source of all dance forms. We pray to Shirdi Sai and Sathya Sai, incarnations of Shiva. We pray to Sai who resides in the hearts of the devoted.
+Salutations to the Lord Shankara, the master of cosmic dance, the embodiment of auspiciousness. He is not only the lord of Shirdi and Parthi but also the  indweller of every heart.
 
 ## Audio
 

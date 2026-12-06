@@ -1,6 +1,8 @@
 # Guru Mahima Gao
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-mahima-gao)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pUxEms84Pxo)
 
 ## Details
 
@@ -23,20 +25,22 @@ Notes:This Raga is said to have been created by the legendary Miyan Tansen. S M1
 
 ## Lyrics
 
-Guru Mahima Gao (3)
-Sadguru Sai Anantha Guru
+Guru Mahima Gao
+Sadguru Sai Ananta Guru
 Brahmananda Ananda Guru
-Sarva Dharma Sathya Sai Guru
-Sai Guru Sathya Sai Guru [ Sarva Dharma ... ]
+Sarva Dharma Priya Sai Guru
+Sai Guru Sathya Sai Guru
+Sarva Dharma Priya Sai Guru
 Guru Ke Vani Gao
 
 ## Lyrics (Devanagari)
 
-गुरु महिमा गाओ (3)
+गुरु महिमा गाओ
 सद्गुरु साई अनंत गुरु
 ब्रह्मानंद आनंद गुरु
-सर्व धर्म सत्य साई गुरु
-साई गुरु सत्य साई गुरु [ सर्व धर्म ... ]
+सर्व धर्म प्रिय साई गुरु
+साई गुरु सत्य साई गुरु
+सर्व धर्म प्रिय साई गुरु
 गुरु के वाणी गाओ
 ## Meaning
 

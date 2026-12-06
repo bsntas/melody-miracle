@@ -1,6 +1,8 @@
-# Devaki Tanaya Daya Nidhey
+# Devaki Tanaya Dayanidhe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/devaki-tanaya-daya-nidhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEg7luBiEyQ)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 
 ## Lyrics
 
-Devaki Tanaya Daya Nidhey
-Daya Nidhey Krupa Nidhey [ Devaki Tanaya ... ]
-Darshan Deejo Deva (Sai) Deva
+Devaki Tanaya Dayanidhe
+Dayanidhe Krupanidhe
+Darshan Deejo Deva Deva
+Darshan Deejo Sai Deva
 Deena Natha Sai Natha
 
 ## Lyrics (Devanagari)
 
-देवकी तनय दया निधे
-दया निधे कृपा निधे [ देवकी तनय ... ]
-दर्शन दीजो देव (साई) देव
+देवकी तनय दयानिधे
+दयानिधे कृपानिधे
+दर्शन दीजो देव देव
+दर्शन दीजो साई देव
 दीन नाथ साई नाथ
 ## Meaning
 
-Worship the merciful and compassionate Son of Mother Devaki, Lord Krishna. O Lord, You are the treasure house of compassion and mercy. O Lord of Lords, Sai, the up-lifter of the forlorn, please grant us Your Darshan, the view of Your Divine Form.
+Worship the merciful and compassionate Son of Mother Devaki, Lord Krishna. He is the treasure house of compassion and mercy. O Lord of Lords, Sai Deva, the uplifter of the forlon, please grant us Your Divine Darshan.
 
 ## Audio
 

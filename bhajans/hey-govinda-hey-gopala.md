@@ -42,13 +42,13 @@ Radhey Shyam Muralidhari
 राधे श्याम मुरलीधारी
 ## Meaning
 
-Sing the attributes of Lord Krishna (Gopala, Govinda), the one with dark complexion, having an enchanting form, who adorns the Conch, the Disc and the Mace. Praises be to the one who is dear to Meera and Radha and who holds the Flute in His hands.
+Sing the attributes of Lord Krishna (Gopala, Govinda), the one with dark complexion, having an enchanting form, who adorns the Conch, the Disc and the Mace. Praise be to the one who is dear to Meera and Radha and who holds the Flute in His hands.
 
 ## Media Centre
 
 - **Prasanthi Mandir** (13 Apr 2003 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1686547924884.mp3) · [Source](https://www.sssmediacentre.org/listen/he-govinda-he-gopala)
 - **Instrumental** (Mandolin): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_MANDOLIN_VOL03_14_KRISHNA_HE_GOVINDA_HE_GOPALA.mp3) · [Source](https://www.sssmediacentre.org/listen/he-govinda-he-gopala-5f6d81f39e4c999cabb0f57d)
-- Filled in from here: Tempo
+- Filled in from here: Tempo, Meaning
 
 ---
 

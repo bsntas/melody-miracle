@@ -1,6 +1,8 @@
-# Hari Anandamaya Jaya Narayana ( Sai )
+# Hari Anandamaya Jaya Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-anandamaya-jaya-narayana-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RNGUvjLIO2I)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Hari Anandamaya Jaya Narayana ( Sai )
+Hari Anandamaya Jaya Narayana
 Vasudeva Nandana Radha Jeevana
 Paramananda Madhava
-Narayana Hari ( Sai ) Narayana (3)
+Narayana Hari Narayana (3)
+Narayana Sai Narayana
 
 ## Lyrics (Devanagari)
 
-हरि आनंदमय जय नारायण ( साई )
+हरि आनंदमय जय नारायण
 वासुदेव नंदन राधा जीवन
 परमानंद माधव
-नारायण हरि ( साई ) नारायण (3)
+नारायण हरि नारायण (3)
+नारायण साई नारायण
 ## Meaning
 
-Praise be to Lord Narayana who is Supreme Bliss personified, who incarnated as Lord Krishna, the son of Vasudeva and who is the very life of Radha.
+Praises be to Lord Narayana who is Supreme Bliss personified, who incarnated as the son of Vasudeva and the very life of Radha.
 
 ## Audio
 

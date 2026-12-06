@@ -1,6 +1,8 @@
-# Jaya Ho Jaya Ho Mooshika
+# Jaya Ho Jaya Ho Mooshika Vahana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ho-jaya-ho-mooshika)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-2cm6G9yr5k)
 
 ## Details
 
@@ -26,17 +28,19 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 Jaya Ho Jaya Ho Mooshika Vahana
 Hey Shiva Nandana Prathama Vandana
 Parvathi Tanaya Siddhi Vinayaka
-Sharanam Sharanam Vighna Haranam [ Hey Shiva Nandana ]
+Sharanam Sharanam Vighna Haranam
+Hey Shiva Nandana Prathama Vandana
 
 ## Lyrics (Devanagari)
 
 जय हो जय हो मूषिक वाहन
 हे शिव नंदन प्रथम वंदन
 पार्वती तनय सिद्धि विनायक
-शरणम् शरणम् विघ्न हरणम् [ हे शिव नंदन ]
+शरणम् शरणम् विघ्न हरणम्
+हे शिव नंदन प्रथम वंदन
 ## Meaning
 
-Victory to the son of Shiva and Parvathi who moves on a mouse and the one who is offered the first prayers. Let us surrender to the one who removes obstacles and grants us spiritual powers.
+Victory to the son of Shiva and Parvathi who moves on a mouse and the one to whom the first prayers are offered. Let us surrender to the one who removes obstacles and grants us spiritual powers.
 
 ## Audio
 

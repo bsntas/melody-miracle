@@ -1,6 +1,8 @@
-# Daya Karo Sadguru Sai Daya
+# Daya Karo Sadguru Sai Daya Karo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/daya-karo-sadguru-sai-daya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4MbS6IFnc9U)
 
 ## Details
 
@@ -26,21 +28,25 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 
 Daya Karo Sadguru Sai Daya Karo
 Shirdi Nivasa Sai Daya Karo
-Parthi Nivasa Sai Daya Karo [ Daya Karo ... ]
-Meera Ke Prabhu Giridhara Naagara
+Parthi Nivasa Sai Daya Karo
+Daya Karo Sadguru Sai Daya Karo
+Meera Ke Tum Giridhara Naagara
 Tum Ho Brahma Eshwara
 Radha Kantha Parvathi Ramana
-Deena Bandhava Sai Daya Karo [ Parthi Nivasa ... ]
+Deena Bandhava Sai Daya Karo
+Parthi Nivasa Sai Daya Karo
 
 ## Lyrics (Devanagari)
 
 दया करो सद्गुरु साई दया करो
 शिरडी निवास साई दया करो
-पर्ती निवास साई दया करो [ दया करो ... ]
-मीरा के प्रभु गिरिधर नागर
+पर्ती निवास साई दया करो
+दया करो सद्गुरु साई दया करो
+मीरा के तुम गिरिधर नागर
 तुम हो ब्रह्म ईश्वर
 राधा कंठ पार्वती रमण
-दीन बांधव साई दया करो [ पर्ती निवास ... ]
+दीन बांधव साई दया करो
+पर्ती निवास साई दया करो
 ## Meaning
 
 O Lord Sai, our divine Preceptor who dispells the darkness of ignorance, the resident of Shirdi and Parthi, please shower Your mercy. O Lord Krishna, the one who held aloft the mountain to save the devotees, You are the Lord of Meera. You are Brahma (creator) and Eshwara (destroyer - Lord Shiva). O Radha's beloved and the enchanter of Goddess Parvathi, You are the Saviour of the helpless and the destitute. O Lord Sai, the dweller of Parthi, shower Your compassion on us.

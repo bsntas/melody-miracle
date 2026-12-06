@@ -1,6 +1,8 @@
-# Vahey Guru Vahey Guru Vahey
+# Vaheguru Vaheguru Vaheguruji Bolo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vahey-guru-vahey-guru-vahey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=waRVglKMPak)
 
 ## Details
 
@@ -24,29 +26,29 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D2 / A* Western notes are in 
 
 ## Lyrics
 
-Vahey Guru Vahey Guru Vahey Guru Ji Bolo
+Vaheguru Vaheguru Vaheguruji Bolo
 Sathya Naam Sathya Naam Sathya Naam Ji Bolo
-Nithya Nithya Japiyey Terey Naam Ji Bolo [ Sathya Naam ... ]
-Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ji Bolo
-Nithya Nithya Japiyey Rama Naam Ji Bolo
-Krishna Krishna Krishna Krishna Krishna Krishna Ji Bolo
-Nithya Nithya Japiyey Krishna Naam Ji Bolo
-Govinda Jai Jai Gopala Jai Jai
-Radha Ramana Hari Govinda Jai Jai
+Nithya Nithyam Japiyey Tere Naam Ji Bolo
+Sathya Naam Sathya Naam Sathya Naam Ji Bolo
+Ram Ram Ram Ram Ram Ram Ji Bolo
+Rama Rama Rama Rama Rama Rama Ji Bolo
+Sathya Naam Sathya Naam Sathya Naam Ji Bolo
+Hari Hari Hari Hari Hari Hari Ji Bolo
+Nithya Nithyam Japiyey Hari Naam Ji Bolo
 Govinda Jai Jai Gopala Jai Jai
 Radha Ramana Hari Govinda Jai Jai
 
 ## Lyrics (Devanagari)
 
-वाहे गुरु वाहे गुरु वाहे गुरु जी बोलो
+वाहेगुरु वाहेगुरु वाहेगुरुजी बोलो
 सत्य नाम सत्य नाम सत्य नाम जी बोलो
-नित्य नित्य जपिये तेरे नाम जी बोलो [ सत्य नाम ... ]
-Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ram(a) Ji Bolo
-नित्य नित्य जपिये राम नाम जी बोलो
-कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण कृष्ण जी बोलो
-नित्य नित्य जपिये कृष्ण नाम जी बोलो
-गोविंद जय जय गोपाल जय जय
-राधा रमण हरि गोविंद जय जय
+नित्य नित्यं जपिये तेरे नाम जी बोलो
+सत्य नाम सत्य नाम सत्य नाम जी बोलो
+राम राम राम राम राम राम जी बोलो
+राम राम राम राम राम राम जी बोलो
+सत्य नाम सत्य नाम सत्य नाम जी बोलो
+हरि हरि हरि हरि हरि हरि जी बोलो
+नित्य नित्यं जपिये हरि नाम जी बोलो
 गोविंद जय जय गोपाल जय जय
 राधा रमण हरि गोविंद जय जय
 ## Meaning

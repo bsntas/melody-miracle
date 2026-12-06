@@ -1,6 +1,8 @@
-# Sita Ram Bolo Bolo Sita
+# Sita Ram Bolo Bolo Sita Ram Radhe Shyam Bolo Bolo Radhe Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sita-ram-bolo-bolo-sita)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2YTX6Phu6c4)
 
 ## Details
 
@@ -24,13 +26,13 @@ Lowest Note: n2 / B (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 
 ## Lyrics
 
-Sita Ram Bolo Bolo Sita Ram Radhey Shyam Bolo Bolo Radhey Shyam
-Sai Ram Bolo Bolo Sai Ram (4)
+Sita Ram Bolo Bolo Sita Ram Radhe Shyam Bolo Bolo Radhe Shyam
+Sairam Bolo Bolo Sairam
 
 ## Lyrics (Devanagari)
 
 सीता राम बोलो बोलो सीता राम राधे श्याम बोलो बोलो राधे श्याम
-साई राम बोलो बोलो साई राम (4)
+साईराम बोलो बोलो साईराम
 ## Meaning
 
 Sing the names of Lord Rama, the consort of Mother Sita. Chant the names of Lord Krishna and Lord Sai.

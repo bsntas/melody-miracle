@@ -1,6 +1,8 @@
-# Raja Rajeshwari Jaganmohini (Amba)
+# Raja Rajeshwari Jaganmohini
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raja-rajeshwari-jaganmohini-amba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Vs4kbEEmnL0)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:S G2 M1 P N2 D2 N2 SS N2 D2 P M2 G2 M1 G2 R2 SIn the Key of C:C E F G B A 
 
 ## Lyrics
 
-Raja Rajeshwari Jaganmohini (Amba)
-Jagadambe Mangala Kaarini [ (Amba) Raja Rajeshwari ... ]
+Raja Rajeshwari Jaganmohini
+Jagadambe Mangala Karini
 Jagadodharini Vighna Vinashini
-Sthira Sukha Dayini Sai Janani
+Chira Sukha Dayini Sai Janani
 
 ## Lyrics (Devanagari)
 
-राजा राजेश्वरी जगन्मोहिनी (अम्बा)
-जगदम्बे मंगल कारिणी [ (अम्बा) राजा राजेश्वरी ... ]
+राजा राजेश्वरी जगन्मोहिनी
+जगदम्बे मंगल कारिणी
 जगदुद्धारिणी विघ्न विनाशिनी
-स्थिर सुख दायिनी साई जननी
+चिर सुख दायिनी साई जननी
 ## Meaning
 
-Effulgent and beautiful Goddess Amba enchants the world and bestows auspiciousness. She destroys obstacles and saves the world. Mother Sai grants ever-lasting happiness.
+Effulgent and beautiful Goddess Amba enchants the world and bestows auspiciousness. She destroys obstacles and saves the world. Mother Sai grants everlasting happiness
 
 ## Audio
 

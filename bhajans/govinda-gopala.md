@@ -1,6 +1,8 @@
 # Govinda Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K4T9CaRkW7I)
 
 ## Details
 
@@ -27,10 +29,11 @@ Lowest Note: n2 / B (lower octave)Highest Note: P / G* Western notes are in the 
 Govinda Gopala
 Jaya Madhava Gopala
 Mukunda Murali Gopala
-Madhusudhana Gopala
+Madhusudana Gopala
 Yashoda Nanda Gopala
 Yadu Nandana Gopala
-Jaya Muralidhara Gopala [ Madhusudhana Gopala ... ]
+Jaya Muralidhara Gopala
+Madhusudana Gopala
 
 ## Lyrics (Devanagari)
 
@@ -40,7 +43,8 @@ Jaya Muralidhara Gopala [ Madhusudhana Gopala ... ]
 मधुसूदन गोपाल
 यशोदा नंद गोपाल
 यदु नंदन गोपाल
-जय मुरलीधर गोपाल [ मधुसूदन गोपाल ... ]
+जय मुरलीधर गोपाल
+मधुसूदन गोपाल
 ## Meaning
 
 Chant the name of Lord Krishna, also known as Govinda and Gopala, the one who fosters cowherds and people. Victory to the enchanting flute player who bestows liberation to devotees, the destroyer of demon Madhu and beloved of Yashoda, Nanda and the Yadu clan.

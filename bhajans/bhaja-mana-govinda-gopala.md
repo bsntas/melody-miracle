@@ -38,7 +38,7 @@ Govinda Gopala Gopala
 गोविंद गोपाल गोपाल
 ## Meaning
 
-O Mind, worship and chant the name of Govinda and Gopala (names of Lord Krishna).
+O Mind, worship and chant the name of Govinda and Gopala (names of Lord Krishna).
 
 ## Audio
 
@@ -56,6 +56,7 @@ O Mind, worship and chant the name of Govinda and Gopala (names of Lord Krish
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169328302.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-govinda-gopala-sung-by-s-ravi-kumar)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694431046461.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-govinda-gopala-sung-by-siddhartha-raju)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_102_Bhajamana%20Govinda%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-govinda-gopala-5f6d81e29e4c999cabb08a0a)
+- Filled in from here: Meaning
 
 ---
 

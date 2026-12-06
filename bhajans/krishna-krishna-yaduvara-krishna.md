@@ -1,6 +1,8 @@
 # Krishna Krishna Yaduvara Krishna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-yaduvara-krishna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YjOm8G6P3gc)
 
 ## Details
 
@@ -25,16 +27,18 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 ## Lyrics
 
 Krishna Krishna Yaduvara Krishna
-Murahara Keshava Yadava Madhava [ Krishna Krishna ... ]
+Murahara Keshava Yadava Madhava
 Murali Manohara Krishna Murari
-Krishna Murari Shyama Murari [ Murahara Keshava ... ]
+Krishna Murari Shyama Murari
+Murahara Keshava Yadava Madhava
 
 ## Lyrics (Devanagari)
 
 कृष्ण कृष्ण यदुवर कृष्ण
-मुरहर केशव यादव माधव [ कृष्ण कृष्ण ... ]
+मुरहर केशव यादव माधव
 मुरली मनोहर कृष्ण मुरारी
-कृष्ण मुरारी श्याम मुरारी [ मुरहर केशव ... ]
+कृष्ण मुरारी श्याम मुरारी
+मुरहर केशव यादव माधव
 ## Meaning
 
 Glory to Lord Krishna, born of Yadava clan, the dark complexioned one, the slayer of demons Madhu and Mura. He has an enchanting form with the flute.

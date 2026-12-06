@@ -1,6 +1,8 @@
 # Brahmanda Nayaka Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/brahmanda-nayaka-baba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0PkxFL_Nlho)
 
 ## Details
 
@@ -23,22 +25,22 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 
 ## Lyrics
 
-Brahmanda Nayaka Baba Parthi Pureeshwara Baba
-Chand Aur Suraj Tum Ne Banayey
-Nadiya Sagar Tum Ne Banayey (2) [ Brahmanda ... ]
+Brahmanda Nayaka Baba Parthi Purishwara Baba
+Chand Aur Suraj Tum Ne Banaye
+Nadiya Sagar Tum Ne Banaye (2)
 Ayodhya Nagari Tum Ne Banayi Dwaraka Nagari Tum Ne Basayi
 Shirdi Parthi Tum Ne Banayi
 
 ## Lyrics (Devanagari)
 
-ब्रह्मांड नायक बाबा पर्ती पुरीश्वर बाबा
+ब्रह्मांड नायक बाबा पर्ती पूरीश्वर बाबा
 चाँद और सूरज तुम ने बनाये
-नदिया सागर तुम ने बनाये (2) [ ब्रह्मांड ... ]
+नदिया सागर तुम ने बनाये (2)
 अयोध्या नगरी तुम ने बनायीं द्वारका नगरी तुम ने बसाई
 शिरडी पर्ती तुम ने बनायीं
 ## Meaning
 
-Oh Baba, Creator of the entire Universe! You reside in Parthi (Prashanthi Nilayam). You created the sun and the moon, You made the rivers and oceans, You made the city of Ayodhya and established the city of Dwaraka. You created the holy cities of Shirdi and Parthi.
+O Baba, Creator of the entire Universe! You reside in Parthi (Prashanthi Nilayam). You created the sun and the moon, You made the rivers and oceans, You made the city of Ayodhya and established the city of Dwaraka. You created the holy cities of Shirdi and Parthi.
 
 ## Audio
 

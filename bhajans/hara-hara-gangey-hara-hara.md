@@ -1,6 +1,8 @@
-# Hara Hara Gangey Hara Hara
+# Hara Hara Gange Hara Hara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hara-hara-gangey-hara-hara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=trrCOc6U7Bg)
 
 ## Details
 
@@ -23,18 +25,18 @@ Notes:* showing details for NatabhairaviThis Raga is similar to the Asavari thaa
 
 ## Lyrics
 
-Hara Hara Gangey Hara Hara Gangey
-Hey Nataraja Hey Shiva Raja Hara Hara Hara Hara Gangey [ Hara Hara ... ]
-Parthi Pureeshwara Jaya Gangadhara
-Hara (4) Gangey [ Hara Hara ... ]
+Hara Hara Gange Hara Hara Gange
+Hey Nataraja Hey Shiva Raja Hara Hara Hara Hara Gange
+Parthi Purishwara Jaya Gangadhara
+Hara (4) Gange
 Shankara Shiva Shankara Shiva Shankara Shankara Sai (2)
 
 ## Lyrics (Devanagari)
 
 हर हर गंगे हर हर गंगे
-हे नटराज हे शिव राजा हर हर हर हर गंगे [ हर हर ... ]
-पर्ती पुरीश्वर जय गंगाधर
-हर (4) गंगे [ हर हर ... ]
+हे नटराज हे शिव राजा हर हर हर हर गंगे
+पर्ती पूरीश्वर जय गंगाधर
+हर (4) गंगे
 शंकर शिव शंकर शिव शंकर शंकर साई (2)
 ## Meaning
 

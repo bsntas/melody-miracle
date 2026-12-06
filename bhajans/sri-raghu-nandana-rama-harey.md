@@ -1,6 +1,8 @@
-# Sri Raghu Nandana Rama Harey
+# Sri Raghu Nandana Rama Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-raghu-nandana-rama-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tzVN01gXvjs)
 
 ## Details
 
@@ -25,20 +27,23 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D1 / G#* Western notes are in
 
 ## Lyrics
 
-Sri Raghu Nandana Rama Harey
-Hey Yadu Nandana Krishna Harey
-Vaidehi Priya Rama Harey
-Radha Ramana Shyama Harey
+Sri Raghunandana Rama Hare
+Hey Yadunandana Krishna Hare
+Vaidehipriya Rama Hare
+Radha Ramana Shyama Hare
 
 ## Lyrics (Devanagari)
 
-श्री रघु नंदन राम हरे
-हे यदु नंदन कृष्ण हरे
-वैदेही प्रिय राम हरे
+श्री रघुनन्दन राम हरे
+हे यदुनंदन कृष्ण हरे
+वैदेहीप्रिय राम हरे
 राधा रमण श्याम हरे
 ## Meaning
 
-Glory to Lord Rama of Raghu dynasty and the beloved of Mother Sita. Glory to Lord Krishna of Yadu dynasty and the beloved of Radha.
+O Lord Rama of the Raghu dynasty,  protect us!
+O Lord Krishna of the Yadu dynasty,  protect us!
+O Lord Rama, the beloved of Vaidehi ( Mother Sita), protect us!
+O Shyama! ( Lord of Radha), protect us!
 
 ## Video
 

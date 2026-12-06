@@ -1,6 +1,8 @@
-# Hey Shyama Sundara Hey Sai
+# Hey Shyama Sundara Hey Sai Sundara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-shyama-sundara-hey-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Rg1AGI1Usmw)
 
 ## Details
 
@@ -24,14 +26,14 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 ## Lyrics
 
 Hey Shyama Sundara Hey Sai Sundara
-Parthi Pureeshwara Hey Sai Sundara [ Hey Shyam ... ]
+Parthipureeshwara Hey Sai Sundara
 Neela Megha Sundara Neeraja Lochana
 Brahmanda Nayaka Hey Sai Sundara
 
 ## Lyrics (Devanagari)
 
 हे श्याम सुंदर हे साई सुंदर
-पर्ती पुरीश्वर हे साई सुंदर [ हे श्याम ... ]
+पर्तीपुरीश्वर हे साई सुंदर
 नील मेघ सुंदर नीरज लोचन
 ब्रह्मांड नायक हे साई सुंदर
 ## Meaning

@@ -38,6 +38,21 @@ Tera Sath Kabhi bhi Chod Na Jaaye
 Door Dilse Kabhi Tum Ho Na Jaaye
 Sada Rahenge Hum Terey Hi Sai
 
+## Lyrics (Devanagari)
+
+Ma Sai, my precious Sai
+माँ साई, ओ सत्य साई [ माँ साई, my ... ]
+May this thread of love never break
+Let me always be with You, Sathya Sai
+You will never ever leave my heart
+We will always belong to You, dearest Sai
+
+माँ साई, मन बंगारू बाबा
+माँ साई, ओ सत्य साई [ माँ साई, मन ... ]
+यह प्रेम की डोरी टूट न जाए
+तेरा सत् कभी भी छोड़ न जाए
+दूर दिलसे कभी तुम हो न जाए
+सदा रहेंगे हम तेरे ही साई
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

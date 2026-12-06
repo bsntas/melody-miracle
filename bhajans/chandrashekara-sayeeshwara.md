@@ -1,6 +1,8 @@
-# Chandrashekara Sayeeshwara
+# Chandrashekhara Saishwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chandrashekara-sayeeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kCh_YhAIq3U)
 
 ## Details
 
@@ -25,22 +27,25 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 
 ## Lyrics
 
-Chandrashekara Sayeeshwara
-Chandrakala Dhara Hrudayeshwara [ Chandrashekara ... ]
+Chandashekara Saishwara
+Chandrakaladhara Hrudayeshwara
 Prema Pradayaka Parameshwara
-Parameshwara Sayeeshwara Sathya Sayeeshwara [ Prema Pradayaka ... ]
-Prashanthi Nilaya Hara Shankara
+Parameshwara Saishwara Sathya Saishwara
+Prasanthi Nilaya Hara Shankara
 
 ## Lyrics (Devanagari)
 
-चंद्रशेखर साईश्वर
-चंद्रकला धर हृदयेश्वर [ चंद्रशेखर ... ]
+चन्द्रशेखर साईश्वर
+चंद्रकलाधर हृदयेश्वर
 प्रेम प्रदायक परमेश्वर
-परमेश्वर साईश्वर सत्य साईश्वर [ प्रेम प्रदायक ... ]
-प्रशांति निलय हर शंकर
+परमेश्वर साईश्वर सत्य साईश्वर
+प्रशान्ति निलय हर शंकर
 ## Meaning
 
-Glory to Lord Sai who is none other than Lord Shiva who wears the crescent moon on His head. He is also the Lord who resides in the Heart. He is Parameshwara, the greatest Lord who grants love to all. He is our Lord Sathya Sai whose abode is Prashanthi Nilayam.
+Oh Lord Sai! You are Lord Shiva who hold the crescent moon on your head.
+You are the Lord of our Hearts and is Bejewelled with the moon.
+You are the one who showers pure love and the supreme Lord!
+Hail to the Lord who bestows auspiciousness (Shankara) and is the Abode of Supreme Peace (Prasanthi).
 
 ## Video
 

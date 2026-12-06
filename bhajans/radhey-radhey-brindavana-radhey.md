@@ -1,6 +1,8 @@
-# Radhey Radhey Brindavana Radhey
+# Radhe Radhe Brindavana Radhe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-radhey-brindavana-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3M0ieVx_jy0)
 
 ## Details
 
@@ -25,11 +27,11 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 ## Lyrics
 
-Radhey Radhey Brindavana Radhey
-Govinda Gopala Nachey Radhey
-Radhey Radhey Madhura Murali Baajey
-Nanda Kishore Ki Payal Baajey
-Rhuma Jhuma Rhuma Jhuma Payal Baajey
+Radhe Radhe Brindavana Radhe
+Govinda Gopala Nache Radhe
+Radhe Radhey Madhura Murali Baaje
+Nanda Kishora Ki Paayal Baaje
+Ruma Jhuma Ruma Jhuma Paayal Baaje
 
 ## Lyrics (Devanagari)
 
@@ -37,7 +39,7 @@ Rhuma Jhuma Rhuma Jhuma Payal Baajey
 गोविंद गोपाल नाचे राधे
 राधे राधे मधुर मुरली बाजे
 नंद किशोर की पायल बाजे
-रुम झूमा रुम झूमा पायल बाजे
+रूम झूमा रूम झूमा पायल बाजे
 ## Meaning
 
 O Radha of Brindavana, dance in the name of Gopala and Govinda - the names of Lord Krishna, the son of Nanda, the one who plays the Flute sweetly. May the anklets of His and all those who dance in His name ring melodiously.

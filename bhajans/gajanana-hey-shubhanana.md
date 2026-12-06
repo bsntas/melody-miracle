@@ -1,6 +1,8 @@
-# Gajanana Hey Shubhanana
+# Gajanana Hey Shubhanana Gowri Manohara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajanana-hey-shubhanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e1SLOQQtIuw)
 
 ## Details
 
@@ -26,7 +28,7 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 Gajanana Hey Shubhanana
 Gowri Manohara Priya Nandana
-Pashupathi Tanaya Gajanana
+Pashupati Tanaya Gajanana
 Parama Niranjana Shubhanana (Hey)
 
 ## Lyrics (Devanagari)
@@ -37,7 +39,7 @@ Parama Niranjana Shubhanana (Hey)
 परम निरंजन शुभानन (हे)
 ## Meaning
 
-O elephant-faced Lord Ganesha, You are the loving son of Mother Gowri and the beloved son of Lord Shiva, who is the Lord of all creatures. You are the Supreme Lord, pure and free of all blemishes and the bestower of auspiciousness.
+O auspicious Elephant-faced Lord! You are the loving son of Mother Gowri. Thou art the beloved son of Lord Shiva, who is the Lord of all creatures. You are supreme, pure and free of all blemishes.
 
 ## Audio
 
@@ -57,18 +59,6 @@ O elephant-faced Lord Ganesha, You are the loving son of Mother Gowri and the
 - [▶ 1297 - Sri Vinayaka Namasmarana | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oPbIfU8r4zY&t=1326s) · 22:06–24:20
 - [▶ 942 - Ganesha Pooja Special Bhajans Vol - 3 | Ganesha Devotional Songs](https://www.youtube.com/watch?v=-3BTVMedkDI&t=1673s) · 27:53–30:07
 - [▶ 10 Popular Ganesha Bhajans | Soothing Bhajans | Special Video](https://www.youtube.com/watch?v=-Dm7qBXom60&t=1963s) · 32:43–36:50
-
-## Media Centre
-
-- **Prasanthi Mandir** (7 May 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1746588983101.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajanana-hey-shubhanana-gauri-manohara-priya-nandana-680f5bfec944ee0571a9d6bc)
-- **Prasanthi Mandir** (28 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738035364103.mp3) · [Source](https://www.sssmediacentre.org/listen/01-gajanana-hey-shubhanana-gauri-manohara-priya-nandana-67961cfaf968717a42fb9a6c)
-- **Prasanthi Mandir** (6 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_06M_01_GANESHA_AMEY_GAJANANA_HE_SHUBHANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-5f6d81e29e4c999cabb08bcb)
-- **Prasanthi Mandir** (15 Dec 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_12_15M_01_GANESHA_LU_GAJANANA_HE_SHUBHANANA.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-5f6d81e29e4c999cabb08bca)
-- **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694579981024.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-sung-by-ameya-deshpandey)
-- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694581188082.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-sung-by-aswath-narayan)
-- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/166_Gajanana%20Hey%20Shubhanana%20Gowri%20manohara.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara)
-- **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694314693167.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-sung-by-p-srinivas)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1716866844970.mp3) · [Source](https://www.sssmediacentre.org/listen/gajanana-hey-shubhanana-gouri-manohara-sung-by-s-ravi-kumar-and-team)
 
 ---
 

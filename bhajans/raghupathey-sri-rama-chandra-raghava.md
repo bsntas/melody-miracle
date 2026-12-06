@@ -1,6 +1,8 @@
-# Raghupathey Sri Rama Chandra Raghava
+# Raghupathe Sri Ramachandra Raghava Dayanidhe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghupathey-sri-rama-chandra-raghava)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Afa4wM1w9I)
 
 ## Details
 
@@ -23,18 +25,20 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 
 ## Lyrics
 
-Raghupathey Sri Rama Chandra Raghava Daya Nidhey (2)
-Pashupathey Sri Parvatheesha Shankara Sadashiva (2)
-Madhava Sri Radhikesha Govinda Harey Krishna (2)
+Raghupathe Sri Rama Chandra Raghava Daya Nidhe
+Pasupathe Sri Parvatheesha Shankara Sadashiva
+Madhava Sri Radhikesha Govinda Hare Krishna
 
 ## Lyrics (Devanagari)
 
-रघुपते श्री राम चंद्र राघव दया निधे (2)
-पशुपते श्री पार्वतीश शंकर सदाशिव (2)
-माधव श्री राधिकेश गोविंद हरे कृष्ण (2)
+रघुपते श्री राम चंद्र राघव दया निधे
+पशुपते श्री पार्वतीश शंकर सदाशिव
+माधव श्री राधिकेश गोविंद हरे कृष्ण
 ## Meaning
 
-O Rama, Lord of the Raghus, who is still and shining as the moon, You are the Ocean of Mercy. O Lord Shiva, the beloved of Mother Parvathi, You are ever unchanging and the Source of Goodness. Oh Krishna, the Splendorous Lord of Radha, You are the protector of our souls and the remover of sorrows. Oh Lord Sai, You are Lord Rama, Lord Shiva and Lord Krishna.
+Rama, the Lord of the Raghus, who is still and shining as the moon, You are an ocean of mercy!
+O Lord of all creatures, beloved of the Mother Parvathi, You are the unchanging Shiva, the source of Goodness.
+O Krishna, the splendorous Lord of Radha! You are the protector of our souls and remover of sorrows!
 
 ## Audio
 

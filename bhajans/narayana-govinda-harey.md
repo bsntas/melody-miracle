@@ -1,6 +1,8 @@
-# Narayana Govinda Harey
+# Narayana Govinda Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/narayana-govinda-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QubiUi5LX8M)
 
 ## Details
 
@@ -24,20 +26,24 @@ Lowest Note: S / CHighest Note: D1 / G#* Western notes are in the Key of C
 
 ## Lyrics
 
-Narayana Govinda Harey
-Narayana Gopala Harey [ Narayana Govinda ... ]
-Shanthakara Bhujanga Shayana
+Narayana Govinda Hare
+Narayana Gopala Hare
+Narayana Govinda Hare
+Shantakara Bhujanga Shayana
 Narayana Veda Parayana
+Narayana Sai Narayana
 
 ## Lyrics (Devanagari)
 
 नारायण गोविंद हरे
-नारायण गोपाल हरे [ नारायण गोविंद ... ]
+नारायण गोपाल हरे
+नारायण गोविंद हरे
 शान्ताकार भुजंग शयन
 नारायण वेद परायण
+नारायण साई नारायण
 ## Meaning
 
-O Lord Narayana, the refuge of all beings, You are the protector of cows (meek). O Krishna, the cowherd Lord, You are the one who is the embodiment of peace, You are the one who reclines on the serpent Adi Sesha.
+Oh Lord Narayana, the refuge of all beings! You are the protector of cows (meek)! Oh Krishna, the cowherd Lord! You are the One whose visage is peace, who reclines on the serpent Adi Sesha, extolled by Vedas, and reincarnated as Sai Narayana.
 
 ## Audio
 

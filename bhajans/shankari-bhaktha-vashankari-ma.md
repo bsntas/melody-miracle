@@ -1,6 +1,8 @@
-# Shankari Bhaktha Vashankari Ma
+# Shankari Bhaktha Vashamkari Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankari-bhaktha-vashankari-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YQI6FeT9yho)
 
 ## Details
 
@@ -25,39 +27,32 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R1 / C# (higher octave)* West
 
 ## Lyrics
 
-Shankari Bhaktha Vashankari Ma
-Sankata Haarini Sai Ma
+Shankari Bhaktha Vashamkari Ma
+Sankata Harini Sai Ma
 Pranava Swaroopini Prema Dayini
-Parthi Pureeshwari Palaya Maam
-Mangala Kaarini Manjula Bhaashini
-Gnana Dayini Sai Ma
-Sai Ma (Sathya) Sai Ma
+Parthi Pureeshwari Palaya Mam
+Mangala Karini Manjula Bhashini
+Jnana Dayini Sai Ma
+Sai Ma Sai Ma
+Sai Ma Sathya Sai Ma
 
 ## Lyrics (Devanagari)
 
 शंकरी भक्त वशंकरि माँ
-संकट हारिणी साई माँ
+संकट हरिणी साई माँ
 प्रणव स्वरूपिणी प्रेम दायिनी
-पर्ती पुरीश्वरी पालय माम्
+पर्ती पुरीश्वरी पालय माम
 मंगल कारिणी मंजुल भाषिणी
 ज्ञान दायिनी साई माँ
-साई माँ (सत्य) साई माँ
+साई माँ साई माँ
+साई माँ सत्य साई माँ
 ## Meaning
 
-Salutations to Mother Shankari (Parvathi), who is the remover of obstacles, who is verily Mother Sai, the embodiment of the Primordial Sound Om. Protect us O Lord of Parthi, the bestower of love, wisdom and auspiciousness.
+Salutations to Mother Shankari, who grants auspiciousness to devotees, Mother Sai, the dispeller of sorrows, who is the embodiment of the primordial sound "Om” and bestower of love. Protect us, O Mother Sai, moving amidst us the Lord of Puttaparthi who is the bestower of love and wisdom. She is the one  whose words are nectarine and bestower of auspiciousness.
 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/shankari-bhaktha-vashankari-ma.mp3)
-
-## Media Centre
-
-- **Prasanthi Mandir** (12 Jul 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1752291836279.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shankari-bhakta-vashankari-ma)
-- **Prasanthi Mandir** (1 Apr 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743479019084.mp3) · [Source](https://www.sssmediacentre.org/listen/02-shankari-bhakta-vashankari-ma-67eb4690c944eefde2a9d33d)
-- **Prasanthi Mandir** (28 Jan 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738035634141.mp3) · [Source](https://www.sssmediacentre.org/listen/02-shankari-bhakta-vashankari-ma-67961d13f96871402cfb9a6d)
-- **Prasanthi Mandir** (28 Nov 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1732796842952.mp3) · [Source](https://www.sssmediacentre.org/listen/03-shankari-bhakta-vashankari-ma-6743e9bb1aa2418298c55c97)
-- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649311982.mp3) · [Source](https://www.sssmediacentre.org/listen/shankari-bhaktha-vashankari-ma-sung-by-ananth-v-s)
-- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_482_SHANKARI_BHAKTAVA_SHANKARI_MA.mp3) · [Source](https://www.sssmediacentre.org/listen/shankari-bhaktha-vashankari-ma)
 
 ## Video
 

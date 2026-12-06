@@ -1,6 +1,8 @@
-# Durga Bhavani Ma Jaya Jaya
+# Durga Bhavani Ma Jaya Jaya Sai Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/durga-bhavani-ma-jaya-jaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QPwrwHJcxdA)
 
 ## Details
 
@@ -25,16 +27,16 @@ Lowest Note: d2 / A (lower octave)Highest Note: N1 / B♭* Western notes are in 
 ## Lyrics
 
 Durga Bhavani Ma Jaya Jaya Sai Ma
-Kaali Kapalini Ma Jaya Jaya Sai Ma [ Durga Bhavani ... ]
+Kali Kapalini Ma Jaya Jaya Sai Ma
 Parama Shivani Ma Jaya Jaya Sai Ma
-Jagadodharini Ma Jaya Jaya Sai Ma
+Jagadoddharini Ma Jaya Jaya Sai Ma
 
 ## Lyrics (Devanagari)
 
 दुर्गा भवानी माँ जय जय साई माँ
-काली कपालिनी माँ जय जय साई माँ [ दुर्गा भवानी ... ]
+काली कपालिनी माँ जय जय साई माँ
 परम शिवानी माँ जय जय साई माँ
-जगदुद्धारिणी माँ जय जय साई माँ
+जगदोद्धारिणी माँ जय जय साई माँ
 ## Meaning
 
 Victory to Mother Sai who is verily Mother Durga (Parvathi). Victory to the Divine Mother hailed as Bhavani, Kaali. Victory to Mother Sai, who is the embodiment of Supreme Power and who has come to save and deliver mankind.

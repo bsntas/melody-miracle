@@ -43,7 +43,7 @@ Sri Sai Krishna Narayana (2) [ Munijana Sevitha ... ]
 श्री साई कृष्ण नारायण (2) [ मुनिजन सेवित ... ]
 ## Meaning
 
-Sing the various names of the Lord Krishna, Gopala, Keshava, Govinda, Janardhana, Sridhara, Madhava, Damodara, Achyutha, Anantha, Narayana, and Madhusudhana. He is the nourisher and captivator of the Universe, the one who is handsome and served by saints, who has incarnated as Lord Sai.
+O Sai Krishna!! Narayana!! Who is the caretaker of the entire Universe and He who has taken the form of Sai, the embodiment of beauty. Krishna, who is the slayer of the demons to protect the sages. He who has His other names as Keshava, Govinda, Janardhana, Sridhara, Madhava and Damodara.
 
 ## Audio
 
@@ -56,6 +56,7 @@ Sing the various names of the Lord Krishna, Gopala, Keshava, Govinda, Janardhan
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAO_KRISHNA_JAGATHPAALANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jagan-mohana-5f6d81e29e4c999cabb08e82)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_496_JAGAT_PALANA_JAGANMOHANA.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jaganmohana)
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616736172697.mp3) · [Source](https://www.sssmediacentre.org/listen/jagat-palana-jagan-mohana)
+- Filled in from here: Meaning
 
 ---
 

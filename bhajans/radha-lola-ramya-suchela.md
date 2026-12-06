@@ -1,6 +1,8 @@
 # Radha Lola Ramya Suchela
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radha-lola-ramya-suchela)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VyKgMnjd8VM)
 
 ## Details
 
@@ -25,19 +27,19 @@ Notes:The ascending notes for Raga Senjurutti also includes: G2 and N1. Below ar
 ## Lyrics
 
 Radha Lola Ramya Suchela
-Rajitha Vanamala Gopala
+Rajita Vana Mala Gopala
 Venu Vilola Vijaya Gopala
 Vedagama Moola Gopala
 
 ## Lyrics (Devanagari)
 
 राधा लोल रम्य सुचेल
-राजित वनमाला गोपाल
+रजित वन माला गोपाल
 वेणु विलोल विजय गोपाल
 वेदागम मूल गोपाल
 ## Meaning
 
-O Lord Gopala (Krishna), the delightful, elegant and the beautiful one who adored by Radha, You are embellished with a garland of flowers from the vines of the forest. You are the beautiful player of the flute, the victorious Gopala and You are the origin of the Vedas.
+O! Delightful, elegant, beautiful darling of Radha, Gopala; You are the one who is embellished with a garland of flowers from the vines of the forest. You are the beautiful player of the flute, victorious Gopala, You are the origin of the Vedas.
 
 ## Video
 

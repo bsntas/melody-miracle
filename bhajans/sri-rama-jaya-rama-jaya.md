@@ -38,7 +38,7 @@ Sri Rama Jaya Rama Sita (Sai) Rama
 श्री राम जय राम सीता (साई) राम
 ## Meaning
 
-Victory to Lord Rama, the most beautiful one whose name is auspicious, the one who is the indweller, Atma Rama (Higher conscience or Higher Self). Victory to Lord Sai who is none other than Lord Rama.
+Victory to Lord Rama, whose name is most beautiful, auspicious, the one who is the Innermost Self (Atma Rama), the Lord of Goddess Sita, and verily Lord Sai!
 
 ## Audio
 
@@ -74,6 +74,7 @@ Victory to Lord Rama, the most beautiful one whose name is auspicious, the one 
 - **Prasanthi Mandir** (12 Apr 2007 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2007_04_12_08_RAMA_RAJ_BHUSHAN_SRI_RAMA_JAYA_RAMA_JAYA_2_RAMA_P.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-jaya-rama-jaya-jaya-rama-5f6d81e29e4c999cabb0977f)
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/296_Shri%20Rama%20Jaya%20Rama%20Jaya%20Jaya%20Rama%20Mix.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-jaya-rama-jaya-jaya-rama)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1610712645463.mp3) · [Source](https://www.sssmediacentre.org/listen/sri-rama-jaya-rama-jaya-jaya-rama-bhajan-tutor-telugu)
+- Filled in from here: Meaning
 
 ---
 

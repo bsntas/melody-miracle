@@ -1,6 +1,8 @@
 # Sai Narayana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-narayana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1NW5V6gCqE0)
 
 ## Details
 
@@ -25,15 +27,15 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 ## Lyrics
 
 Sai Narayana Narayana
-Sathya Narayana Narayana [ Sai Narayana ... ]
-Gaana Lola Prabhu Narayana
+Sathya Narayana Narayana
+Gana Lola Prabhu Narayana
 Deena Pala Jaya Narayana
 
 ## Lyrics (Devanagari)
 
 साई नारायण नारायण
-सत्य नारायण नारायण [ साई नारायण ... ]
-गान लोल प्रभु नारायण
+सत्य नारायण नारायण
+गण लोल प्रभु नारायण
 दीन पाल जय नारायण
 ## Meaning
 

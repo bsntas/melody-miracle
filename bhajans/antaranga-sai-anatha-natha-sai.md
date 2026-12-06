@@ -1,6 +1,8 @@
 # Antaranga Sai Anatha Natha Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/antaranga-sai-anatha-natha-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tyy_AYCGOnQ)
 
 ## Details
 
@@ -25,16 +27,16 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 ## Lyrics
 
 Antaranga Sai Anatha Natha Sai
-Deena Bandhu Sai Karuna Sindhu Sai [ Antaranga Sai ... ]
-Rama Krishna Shiva Shakthi Prema Roopa Sai
-Yuga Avatara Baba Sri Sathya Sai
+ Deena Bandhu Sai Karuna Sindhu Sai
+ Rama Krishna Shiva Shakti Prema Roopa Sai
+ Yuga Avatar Baba Sri Sathya Sai
 
 ## Lyrics (Devanagari)
 
 अन्तरंग साई अनाथ नाथ साई
-दीन बंधु साई करुणा सिंधु साई [ अन्तरंग साई ... ]
-राम कृष्ण शिव शक्ति प्रेम रूप साई
-युग अवतार बाबा श्री सत्य साई
+ दीन बंधु साई करुणा सिंधु साई
+ राम कृष्ण शिव शक्ति प्रेम रूप साई
+ युग अवतार बाबा श्री सत्य साई
 ## Meaning
 
 O Lord Sai, You are love and bliss personified, repository of compassion and kindness and hope of the downtrodden. You are verily Rama, Krishna and the incarnation of Supreme Love in the modern era.

@@ -1,6 +1,8 @@
-# O Bhagawan O Bhagawan Araj
+# O Bhagawan O Bhagawan Araj Suno Mere Sai Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/o-bhagawan-o-bhagawan-araj)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XdgTBmNS7-8)
 
 ## Details
 
@@ -25,24 +27,24 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 ## Lyrics
 
-O Bhagawan O Bhagawan Araj Suno Merey Sai Bhagawan
-Parthipuri Ke Tum Ho Daata
-Brindavan Ke Tum Ho Daata
+O Bhagawan O Bhagawan Araj Suno Mere Sai Bhagawan
+Parthi Puri Ke Tum Ho Data
+Brindavan Ke Tum Ho Data
 Sab Bhakthon Ke Man Ko Bhata
-Paar Utharo Naiya Mori
+Par Utaro Naiyya More
 Sai Ghana Shyama Sai Ghana Shyama
 
 ## Lyrics (Devanagari)
 
 ओ भगवान ओ भगवान अरज सुनो मेरे साई भगवान
-पर्तीपुरी के तुम हो दाता
+पर्ती पुरी के तुम हो दाता
 बृन्दावन के तुम हो दाता
 सब भक्तों के मन को भाता
-पार उतारो नैया मोरी
+पर उतरो नैया मोरे
 साई घन श्याम साई घन श्याम
 ## Meaning
 
-O Lord Sai, hear my prayers, You are the boon bestowing Lord of Parthi and Brindavan. You are the beloved of all devotees, enchanting their minds and hearts. Please help us cross this boat safely across the river of life, O Sai. You are none other than Lord Krishna, the one with deep blue complexion.
+O Lord, hear my prayers my dear Sai. Oh Lord Sai Baba, You are the boon bestowing Lord of Parthi and Brindavan. You are the beloved of all devotees, enchanting their minds and hearts. Please help us cross this boat safely across the river of life, O Sai, the one having deep blue complexion.
 
 ## Audio
 

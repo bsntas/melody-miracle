@@ -1,6 +1,8 @@
 # Jaya Sai Shankara Jaya Abhayankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-sai-shankara-jaya-abhayankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BzKIbO21nbY)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 ## Lyrics
 
 Jaya Sai Shankara Jaya Abhayankara
-Samba Sadashiva Shiva Hara Hey Shiva Hara Hey Shiva Hara Hey [ Jaya Sai ... ]
+Samba Sada Shiva Shiva Hara Hey Shiva Hara Hey Shiva Hara Hey
 Jaya Gangadhara Jaya Bimbadhara
-Vyagrambara Dhara Shiva Hara Hey Shiva Hara Hey Shiva Hara Hey
+Vyaghrambara Dhara Shiva Hara Hey Shiva Hara Hey Shiva Hara Hey
 
 ## Lyrics (Devanagari)
 
 जय साई शंकर जय अभयंकर
-साम्ब सदाशिव शिव हर हे शिव हर हे शिव हर हे [ जय साई ... ]
+साम्ब सदा शिव शिव हर हे शिव हर हे शिव हर हे
 जय गंगाधर जय बिम्बाधर
 व्याघ्राम्बर धर शिव हर हे शिव हर हे शिव हर हे
 ## Meaning
 
-Glory to Lord Sai who is verily Lord Shankara (Shiva) who bestows freedom from fear, the one whose other half is 'Amba' (Parvathi). He is also known as Hara, He holds the river Ganga and crescent moon on His head and sits on tiger skin.
+Victory to Lord Sai Shankara, the conferer of auspiciousness and divine protection. I seek refuge refuge in Him, who holds the Divine Mother Ganga in His matted hair, whose lips resemble bimba fruit, who wears tiger skin as his clothes  and is always in the divine communion of Mother Goddess.
 
 ## Audio
 

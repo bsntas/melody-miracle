@@ -1,6 +1,8 @@
-# Maha Ganapathey Namostuthey
+# Mahaganapathe Namostute Matangavadana Namostute
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/maha-ganapathey-namostuthey-0)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q3hp2k7QHcM)
 
 ## Details
 
@@ -24,8 +26,9 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Maha Ganapathey Namostuthey
-Matanga Vadana Namostuthey [ Maha Ganapathey ... ]
+Mahaganapathe Namostute
+Matangavadana Namostute
+Mahaganapathe Namostute
 Adi Poojita Gananatha
 Ananda Dayaka Gananatha
 Prathama Vandana Pranavakara
@@ -33,8 +36,9 @@ Vighneshwara Vinayaka
 
 ## Lyrics (Devanagari)
 
-महा गणपते नमोस्तुते
-मतंग वदन नमोस्तुते [ महा गणपते ... ]
+महागणपते नमोस्तुते
+मतंगवदन नमोस्तुते
+महागणपते नमोस्तुते
 आदि पूजित गणनाथ
 आनंद दायक गणनाथ
 प्रथम वंदन प्रणवाकार

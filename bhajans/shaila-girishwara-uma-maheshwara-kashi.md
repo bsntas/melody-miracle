@@ -1,6 +1,8 @@
-# Shaila Girishwara Uma Maheshwara Kashi
+# Shaila Gireeshwara Uma Maheshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shaila-girishwara-uma-maheshwara-kashi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWALxnRwB6w)
 
 ## Details
 
@@ -24,18 +26,22 @@ Lowest Note: P / GHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Shaila Girishwara Uma Maheshwara Kashi Vishweshwara Sadashiva
-Sadashiva Sadashiva
-Sadashiva Shambho Sadashiva
+Shaila Gireeshwara Uma Maheshwara
+Kashi Vishweshwara Sada Shiva
+Sada Shiva Sada Shiva
+Sada Shiva Shambho Sada Shiva
 
 ## Lyrics (Devanagari)
 
-शैल गिरीश्वर उमा महेश्वर काशी विश्वेश्वर सदाशिव
-सदाशिव सदाशिव
-सदाशिव शम्भो सदाशिव
+शैल गिरीश्वर उमा महेश्वर
+काशी विश्वेश्वर सदा शिव
+सदा शिव सदा शिव
+सदा शिव शम्भो सदा शिव
 ## Meaning
 
-Salutations to Lord Shiva who is the Lord of Kashi (also known as Banares) and the consort of Goddess Uma (Parvathi).
+Lord Shiva is extolled in various ways.
+Lord of Mountains, consort of Goddess Uma (Parvati), Lord of Kashi (Varanasi).
+I seek refuge in that Divine Eternal Lord.
 
 ## Audio
 

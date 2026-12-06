@@ -1,6 +1,8 @@
 # Hey Ram Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-ram-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ia9Mt1VUsZg)
 
 ## Details
 
@@ -26,25 +28,29 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 ## Lyrics
 
 Hey Ram Bhagawan
-Hey Karuna Sindhu Ram
+Hey Karuna Sindho Ram
 Hey Deena Bandhu Sai Ram
 Bhaktha Premi O Karuna Karo
-Daya (Mujhey Krupa) Karo Bhagawan
+Daya Karo Bhagawan
+Mujhe Krupa Karo Bhagawan
 Hey Janaki Jeevana Ram
-Hey Parthi Pureeshwara Ram [ Hey Deena Bandhu ... ]
+Hey Parthipureeshwara Ram
+Hey Deena Bandhu Sai Ram
 
 ## Lyrics (Devanagari)
 
 हे राम भगवान
-हे करुणा सिंधु राम
+हे करुणा सिन्धो राम
 हे दीन बंधु साई राम
 भक्त प्रेमी ओ करुणा करो
-दया (मुझे कृपा) करो भगवान
+दया करो भगवान
+मुझे कृपा करो भगवान
 हे जानकी जीवन राम
-हे पर्ती पुरीश्वर राम [ हे दीन बंधु ... ]
+हे पर्तीपुरीश्वर राम
+हे दीन बंधु साई राम
 ## Meaning
 
-Let Your benedictions be on us devotees, O Lord Rama. You are the ocean of compassion and refuge of the forlorn. Please shower Your grace on us, O merciful one. You are the very life of Mother Janaki. You are none other than Lord Sai, the Lord of Parthi.
+Let your benediction be on us devotees Oh Lord Ram. You are the Ocean of Compassion and refuge of the Forlorn. You are the very Life of Mother Janaki and the Lord of Parthi.
 
 ## Audio
 

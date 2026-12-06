@@ -1,6 +1,8 @@
 # Samba Vinodini Shiva Sai Shankari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/samba-vinodini-shiva-sai-shankari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bGR8UAr8EpU)
 
 ## Details
 
@@ -26,7 +28,7 @@ Lowest Note: S / CHighest Note: R2 / D (higher octave)* Western notes are in the
 
 Samba Vinodini Shiva Sai Shankari
 Mangala Gowri Mata Maheshwari
-Akhilandeshwari Raja Rajeshwari
+Akhilandeswari Raja Rajeshwari
 Daya Sagari Parama Krupakari
 
 ## Lyrics (Devanagari)
@@ -37,7 +39,7 @@ Daya Sagari Parama Krupakari
 दया सागरी परम कृपाकरी
 ## Meaning
 
-Salutations to Mother Parvathi, the Goddess of the whole Universe and the consort of Lord Shiva. She is the supremely compassionate Mother who bestows auspiciousness.
+The Divine Mother is eternally one with Lord Shiva symbolizing purity and auspiciousness. She rules over the earthly existence with supreme compassion and confers grace on devotees
 
 ## Audio
 

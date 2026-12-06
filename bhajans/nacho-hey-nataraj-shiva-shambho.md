@@ -1,6 +1,8 @@
 # Nacho Hey Nataraj Shiva Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nacho-hey-nataraj-shiva-shambho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vDczi7peg68)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 ## Lyrics
 
 Nacho Hey Nataraj Shiva Shambho
-Hara Bholey Nath Shiva Shambho
+Hara Bholenath Shiva Shambho
 Shiva Shambho Shiva Shambho
-Dama Dama Dama Dama Damaru Bajey
-Hara Bholey Nath (Sai Nath) Shiva Shambho
+Dama Dama Dama Dama Damaru Baje
+Hara Bholenath Shiva Shambho
+Hara SaiNath Shiva Shambho
 
 ## Lyrics (Devanagari)
 
 नाचो हे नटराज शिव शम्भो
-हर भोले नाथ शिव शम्भो
+हर भोलेनाथ शिव शम्भो
 शिव शम्भो शिव शम्भो
 डम डम डम डम डमरू बजे
-हर भोले नाथ (साई नाथ) शिव शम्भो
+हर भोलेनाथ शिव शम्भो
+हर साईनाथ शिव शम्भो
 ## Meaning
 
-Sing the glory of Lord Shiva who performs the Celestial dance while His drum "Damaru" beats.
+Sing the glory of Lord Shiva who performs the Celestial dance while the miniature drum "Damaru" beats. Chant the divine names of Shiva and Sainatha, who redeems from all troubles (Hara) and the one who is easily pleased.
 
 ## Audio
 

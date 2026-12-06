@@ -1,6 +1,8 @@
 # Daya Karo Shiva Gangadhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/daya-karo-shiva-gangadhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=m6aDfTErnz0)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 ## Lyrics
 
 Daya Karo Shiva Gangadhari
-Krupa Karo Shiva Hey Tripurari [ Daya Karo ... ]
-Naama Madhura Shubha Mangala Kaari
-Alakha Niranjana Trishoola Dhari
-Daya Karo Daya Karo Daya Karo Bhola Bhandari
+Krupa Karo Shiva Hey Tripurari
+Nam Madhura Shubha Mangala Kari
+Alakha Niranjana Trishula Dhari
+Daya Karo Krupa Karo Raksha Karo Bhola Bhandari
 
 ## Lyrics (Devanagari)
 
 दया करो शिव गंगाधरी
-कृपा करो शिव हे त्रिपुरारी [ दया करो ... ]
-नाम मधुर शुभ मंगल कारी
+कृपा करो शिव हे त्रिपुरारी
+नाम मधुर शुभ मंगलकारी
 अलख निरंजन त्रिशूल धारी
-दया करो दया करो दया करो भोला भंडारी
+दया करो कृपा करो रक्षा करो भोला भंडारी
 ## Meaning
 
-O Lord Shiva, the one who holds the Holy Ganges in Your locks of hair, shower Your compassion on us. O Lord who destroyed the city of Tripura, shower Your mercy on us. Your sweet name bestows all auspiciousness. O the imperceptible and faultless one, the holder of the trident, O the easy-to-please Lord, shower Your mercy on us.
+I seek the everlasting compassion of Lord Shiva, who keeps goddess Ganga on His head. He wields the trident and is the destroyer of Tripura demons. Though He cannot be perceived by senses, utterance of his sweet Name brings auspiciousness and cleanses every impurity. I seek grace and the Divine protection of this Lord who can be pleased very easily.
 
 ## Audio
 

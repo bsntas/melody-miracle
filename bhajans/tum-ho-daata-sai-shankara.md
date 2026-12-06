@@ -1,6 +1,8 @@
-# Tum ho Daata Sai Shankara
+# Tum Ho Data Sai Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tum-ho-daata-sai-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uAWy2oEmRlg)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Tum Ho Daata Sai Shankara
-Hum Ko Deejo Ananda Baba [ Tum Ho Daata ... ]
+Tum Ho Data Sai Shankara
+Hum Ko Deejo Anand Baba
+Tum Ho Data Sai Shankara
 Aao Shankara Anatha Natha
-Deejo Darshana Deena Natha
+Deejo Darshan Deena Natha
 
 ## Lyrics (Devanagari)
 
 तुम हो दाता साई शंकर
-हम को दीजो आनंद बाबा [ तुम हो दाता ... ]
+हम को दीजो आनंद बाबा
+तुम हो दाता साई शंकर
 आओ शंकर अनाथ नाथ
 दीजो दर्शन दीन नाथ
 ## Meaning
 
-O Lord Sai who is verily Lord Shiva, You are the one who bestows everything. We pray that You give us the eternal bliss. Please come and give Your Darshan. You are the Lord and savior of the helpless and the downtrodden.
+O Lord Sai Shankara! You are the One who bestows everything. We pray that you give us the eternal bliss. Please come and grant us your vision O Lord Shankara, to the helpless and the downtrodden.
 
 ## Audio
 

@@ -43,7 +43,7 @@ Sathya Sayeeshwari Mata
 सत्य साईश्वरी माता
 ## Meaning
 
-I bow down to Mother Sharada (Saraswathi), the one who bestows education, knowledge, the one who holds the string instrument 'Veena' and the book in Her hands. She removes the fear of existence and enchants the mind. She is none other than Mother Sathya Sai.
+O Goddess Saraswati (eternal flow of music and wisdom), the one who confers boons and fulfils the wishes of devotees, I bow down to you. I pray to you to grant me success through right understanding in my pursuit of wisdom. I bow down to Mother Sharada, T
 
 ## Audio
 
@@ -63,6 +63,7 @@ I bow down to Mother Sharada (Saraswathi), the one who bestows education, knowl
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_303_NAMO_SHARDA.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-sharada-namo-sharada-namo-sharada-mata-5f6d81e29e4c999cabb09223)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_176_NAMO_SHARADA_NAMO_SHARADA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-sharada-namo-sharada-namo-sharada-mata-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_119_NAMO_SHARDA.mp3) · [Source](https://www.sssmediacentre.org/listen/namo-sharada-namo-sharada-namo-sharada-mata-5f6d81e29e4c999cabb09224)
+- Filled in from here: Meaning
 
 ## Video
 

@@ -1,6 +1,8 @@
-# Jai Jai Vaishnavi Devi
+# Jai Jai Vaishnavi Devi Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-vaishnavi-devi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c8DKiyj95zg)
 
 ## Details
 
@@ -26,20 +28,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 Jai Jai Vaishnavi Devi Ma Jai Jai Vaishnavi Devi Ma
 Jai Ma Jai Ma Jai Ma Sai Ma
-Jai Jai Ma Jai Jai Ma Jai Jai Ma Sai Ma [ Jai Jai Vaishnavi ... ]
-Sheravali Ma Jyotavali Ma
-Pahadavali Ma, Jai Jaga Janani Sai Ma [Jai Ma ... ]
+Sheravali Ma Jyota Vali Ma
+Pahadavali Ma Jai Jaga Janani Sai Ma
+Jai Ma Jai Ma Jai Ma Sai Ma
 
 ## Lyrics (Devanagari)
 
 जय जय वैष्णवी देवी माँ जय जय वैष्णवी देवी माँ
 जय माँ जय माँ जय माँ साई माँ
-जय जय माँ जय जय माँ जय जय माँ साई माँ [ जय जय वैष्णवी ... ]
-शेरावाली माँ जोतावाली माँ
-पहाड़ावाली माँ, जय जग जननी साई माँ [जय माँ ... ]
+शेरावाली माँ ज्योत वाली माँ
+पहाड़ावाली माँ जय जग जननी साई माँ
+जय माँ जय माँ जय माँ साई माँ
 ## Meaning
 
-Victory to Mother Sai, Mother of the Universe. She is none other than Mother Vaishnavi the effulgent one who rides the lion and dwells in the mountains.
+Victory to Goddess Vaishnavi (all pervasive) who is the reflection of Sai. She resides in the mountain and rides upon a Lion (mastery over all powers),  spreading enlightenment in the form of light. Victory to the Mother Divine.
 
 ## Audio
 

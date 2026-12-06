@@ -1,6 +1,8 @@
 # Gowri Ganesha Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gowri-ganesha-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WGaRw8v6QXQ)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Gowri Ganesha Vinayaka (3)
-Shuklambara Dhara Natha Gajanana
-Sri Ganaraya Vinayaka
+Gowri Ganesha Vinayaka
+Shuklambaradhara Natha Gajanana
+Sri Ganantha Vinayaka
 Gajavadana Jaya Ganapathi Vandana
-Mangala Murthy Gajanana (2)
+Mangala Murthi Gajanana
 
 ## Lyrics (Devanagari)
 
-गौरी गणेश विनायक (3)
-शुक्लाम्बर धर नाथ गजानन
-श्री गणराय विनायक
+गौरी गणेश विनायक
+शुक्लाम्बरधर नाथ गजानन
+श्री गणंत विनायक
 गजवदन जय गणपति वंदन
-मंगल मूर्ति गजानन (2)
+मंगल मूर्ति गजानन
 ## Meaning
 
-Victory to the son of Gowri, Lord Ganesha, who is adorned with white garment and who bestows auspiciousness. Victory to Thee, O Lord of the demigods, we offers our obeisance to You.
+Victory to Lord Ganesha, Vinayaka (The unparalleled leader), the son of Gowri who is adorned with white garment. Victory to Lord Ganapathi, the Elephant faced Lord. We offer our obeisance to you, O Lord Gajanana, the bestower of auspiciousness.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Jaya Jaya Ram Jagadabhi Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-ram-jagadabhi-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ripxeMTE-qo)
 
 ## Details
 
@@ -26,24 +28,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 
 Jaya Jaya Ram Jagadabhi Ram
 Deena Bandhu Sai Ram (Hey)
-Jai Jai Ram Jaya Ram Sai Ram
+Jai Jai Ram Jai Jai Ram Sai Ram
 Danava Bhanjana Dayamaya
 Dayamaya Krupamaya
 Alakha Niranjana Asura Nikhandana
-Deena Bandhu Sai Ram (Hey) [ Jai Jai Ram ... ]
 
 ## Lyrics (Devanagari)
 
 जय जय राम जगदभिराम
 दीन बंधु साई राम (हे)
-जय जय राम जय राम साई राम
+जय जय राम जय जय राम साई राम
 दानव भंजन दयामय
 दयामय कृपामय
 अलख निरंजन असुर निखंडन
-दीन बंधु साई राम (हे) [ जय जय राम ... ]
 ## Meaning
 
-Sing the glory of Lord Rama, the friend of the afflicted and the Lord of the World. Victory to Lord Rama who rooted out demonic forces from the face of the Earth, who is blemishless and extremely compassionate.
+Sing in praise of Ram, the friend of the afflicted and the Lord of the World. Victory to Lord Ram who rooted out demonic forces from the face of the Earth who is blemish less and extremely compassionate.
 
 ## Audio
 

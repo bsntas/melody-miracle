@@ -1,6 +1,8 @@
 # Vayu Kumara Vanara Veera
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vayu-kumara-vanara-veera)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e9doeKCYHII)
 
 ## Details
 
@@ -26,16 +28,16 @@ Notes:S G2 M1 P D2 N2 SS N1 D2 P M1 G2 R2 G2 SIn the Key of C:C E F G A B C C B�
 Vayu Kumara Vanara Veera
 Ati Balavanta Hanumantha
 Kesari Nandana Anjani Putra
-Jaya Ho Jaya Ho Pavana Kumara (2)
-Jaya Ho Jaya Ho Pavana Kumara (2)
+Jaya Ho Jaya Ho Pavana Kumara
+Jaya Ho Jaya Ho Pavana Kumara
 
 ## Lyrics (Devanagari)
 
 वायु कुमार वानर वीर
 अति बलवंत हनुमंत
 केसरी नंदन अंजनी पुत्र
-जय हो जय हो पवनकुमार (2)
-जय हो जय हो पवनकुमार (2)
+जय हो जय हो पवनकुमार
+जय हो जय हो पवनकुमार
 ## Meaning
 
 O Lord Hanuman, the son of Kesari and Anjana, You are the most powerful. Victory to You, O blessed son of the Wind God (born to Kesari and Anjana out of boon from the Lord of Wind).

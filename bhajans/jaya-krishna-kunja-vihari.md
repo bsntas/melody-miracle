@@ -1,6 +1,8 @@
-# Jaya Krishna Kunja Vihari
+# Jaya Krishna Kunjavihari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-krishna-kunja-vihari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gZEeLRMLg8M)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 ## Lyrics
 
-Jaya Krishna Kunja Vihari
+Jaya Krishna Kunjavihari
 Jaya Radha Hrudaya Vihari
 Jaya Yamuna Teera Vihari
 Jaya Gopi Ke Hrudaya Vihari
-Jaya Madhava Raasa Vihari
+Jaya Madhava Rasa Vihari
 Jaya Sai Parthi Vihari
 
 ## Lyrics (Devanagari)
 
-जय कृष्ण कुंज विहारी
+जय कृष्ण कुंजविहारी
 जय राधा हृदय विहारी
 जय यमुना तीर विहारी
 जय गोपी के हृदय विहारी
-जय माधव रास विहारी
+जय माधव रस विहारी
 जय साई पर्ती विहारी
 ## Meaning
 
-Victory to Lord Krishna, the one who moves about through thick shrubs, on the banks of Yamuna river, the one who dwells in the hearts of Radha and the Gopis and with whom He performed the celestial dance. Victory to Lord Sai who dwells in Parthi.
+Victory to the One who moves about through the thick shrubs, on the banks of River Yamuna, the One who dwells in Radha's and Gopis' hearts and performed the celestial dance with them. Victory to Lord Sai who dwells in Parthi.
 
 ## Audio
 

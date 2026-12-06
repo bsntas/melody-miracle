@@ -1,6 +1,8 @@
-# Radha Ke Natavara Lal Kanhaiya
+# Radha Ke Natavaralal Kanhaiya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radha-ke-natavara-lal-kanhaiya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iIu6D2f10Ug)
 
 ## Details
 
@@ -25,20 +27,20 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 ## Lyrics
 
-Radha Ke Natavara Lal Kanhaiya
-Gokula Bala Goparipala [ Radha Ke ... ]
-Nanda Kumara Raasa Vilola
+Radha Ke Natavaralal Kanhaiya
+Gokula Bala Goparipala
+Nanda Kumara Rasa Vilola
 Meera Ke Prabhu Nanda Lal Kanhaiya
 
 ## Lyrics (Devanagari)
 
-राधा के नटवर लाल कन्हैया
-गोकुल बाल गोपरिपाल [ राधा के ... ]
-नंद कुमार रास विलोल
+राधा के नटवरलाल कन्हैया
+गोकुल बाल गोपरिपाल
+नंद कुमार रस विलोल
 मीरा के प्रभु नंद लाल कन्हैया
 ## Meaning
 
-Lord Krishna (Kanhaiya), the Lord of Radha and Meera (devotees), the child of Gokula (city), is the sustainer of all beings. The darling son of Nanda, Lord Krishna, is fond of the Raasa (divine dance depicting the ecstasy of the union of the individual souls with the Supreme One).
+Lord Krishna, the Lord of Radha and Meera, The child of Gokula, is the sustainer of all beings. The darling son of Nanda, Lord Krishna, is fond of the Rasa leela (divine dance depicting the ecstacy of the union of the individual souls with the Supreme One).
 
 ## Audio
 

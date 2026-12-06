@@ -1,6 +1,8 @@
 # Mandara Giridhara Madana Manohara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mandara-giridhara-madana-manohara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YiXcWKjBwks)
 
 ## Details
 
@@ -25,17 +27,17 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 
 Mandara Giridhara Madana Manohara
 Meera Ke Prabhu Giridhara Naagara
-Giridhari Giridhari Govardhanadhara Giridhari (2)
-Madhava Madhusudhana
-Murali Gaana Vilola
+Giridhari Giridhari Govardhanadhara Giridhari
+Madhava Madhusudana
+Murali Gana Vilola
 
 ## Lyrics (Devanagari)
 
 मंदार गिरिधर मदन मनोहर
 मीरा के प्रभु गिरिधर नागर
-गिरिधारी गिरिधारी गोवर्धनधर गिरिधारी (2)
+गिरिधारी गिरिधारी गोवर्धनधर गिरिधारी
 माधव मधुसूदन
-मुरली गान विलोल
+मुरली गण विलोल
 ## Meaning
 
 Glory to Lord Krishna who lifted the Govardhana mountain, which was earlier known as Mandara mountains, to save the people from the wrath of Indra. Glory to the Lord of Meera and to the slayer of demon Madhu. Glory to the one who loves playing the flute.

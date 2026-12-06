@@ -1,6 +1,8 @@
-# Bhagawan Bhagawan Patitha Pavana Ram
+# Bhagawan Bhagawan Patita Pavana Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhagawan-bhagawan-patitha-pavana-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=beFvYZnrsjg)
 
 ## Details
 
@@ -23,9 +25,9 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 ## Lyrics
 
-Bhagawan Bhagawan Patitha Pavana Ram
+Bhagawan Bhagawan Patita Pavana Ram
 Daya Karo Daya Karo Daya Karo Bhagawan
-Patitha Pavana Ram ( Sai )
+Patita Pavana Ram
 Deena Dayalu Parama Krupalu
 Raksha Karo Bhagawan
 Sai Krupa Karo Bhagawan
@@ -34,13 +36,13 @@ Sai Krupa Karo Bhagawan
 
 भगवान भगवान पतित पावन राम
 दया करो दया करो दया करो भगवान
-पतित पावन राम ( साई )
+पतित पावन राम
 दीन दयालु परम कृपालु
 रक्षा करो भगवान
 साई कृपा करो भगवान
 ## Meaning
 
-O Lord Sai, chanting Your name purifies the downtrodden. O the ever merciful and compassionate Lord, please shower Your grace and protect us.
+Oh Lord! Chanting Your name purifies the downtrodden. Oh Ever Merciful and Compassionate Lord! Kindly shower Your grace and protect us.
 
 ## Audio
 

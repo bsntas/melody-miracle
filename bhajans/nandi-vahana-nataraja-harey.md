@@ -1,6 +1,8 @@
-# Nandi Vahana Nataraja Harey
+# Nandi Vahana Nataraja Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nandi-vahana-nataraja-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PmKMsUa0Z0w)
 
 ## Details
 
@@ -24,28 +26,24 @@ Lowest Note: d1 / G# (lower octave)Highest Note: R1 / C# (higher octave)* Wester
 
 ## Lyrics
 
-Nandi Vahana Nataraja Harey
-Indushekara Shiva Raja Harey [ Nandi Vahana ... ]
-Bandha Vimochana Jaya Baba Harey
-Parthi Pureeshwara Shiva Sai Harey
-Sai Harey Sri Sai Harey
-Baba Harey Sai Baba Harey
-Sai Harey Sri Sai Harey
-Baba Harey Sai Baba Harey
+Nandi Vahana Nataraja Hare
+Indushekhara Shiva Raja Hare
+Bandha Vimochana Jaya Baba Hare
+Parthipurishwara Shiva Sai Hare
+Sai Hare Shri Sai Hare
+Baba Hare Sai Baba Hare
 
 ## Lyrics (Devanagari)
 
 नंदी वाहन नटराज हरे
-इंदुशेखर शिव राजा हरे [ नंदी वाहन ... ]
+इंदुशेखर शिव राजा हरे
 बंध विमोचन जय बाबा हरे
-पर्ती पुरीश्वर शिव साई हरे
-साई हरे श्री साई हरे
-बाबा हरे साई बाबा हरे
+पर्तीपुरीश्वर शिव साई हरे
 साई हरे श्री साई हरे
 बाबा हरे साई बाबा हरे
 ## Meaning
 
-O Lord Shiva who rides the divine bull Nandi, You are the Lord of cosmic dance. You are the one who is adorned with the crescent moon on the head. O Lord Sai Baba, the Lord of Puttaparthi, You are the very incarnation of Lord Shiva. You free us of all bondage. Glory be to Thee.
+We pray to the Lord of Divine dance (Nataraja) who is seated on Nandi, who has adorned moon on his head, who is auspiciousness Himself, who shatters the shackles of bondage, who is the Supreme Father of all beings. We pray to the Lord of Puttaparthi who in essence is that Supreme lord Shiva himself.
 
 ## Audio
 

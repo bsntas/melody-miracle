@@ -1,6 +1,8 @@
 # O Baba Sai Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/o-baba-sai-baba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Pz7FQAMT_PM)
 
 ## Details
 
@@ -26,19 +28,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F (higher octave)* Weste
 ## Lyrics
 
 O Baba Sai Baba
-Deenon Ke Dukha Harthey Baba [ O Baba ... ]
+Deenon Ke Dukh Harthey Baba
+O Baba Sai Baba
 Ram Hi Baba Krishna Hi Baba
-Nara Dehi Narayan Baba (2)
+Nara Dehi Narayana Baba (2)
 
 ## Lyrics (Devanagari)
 
 ओ बाबा साई बाबा
-दीनों के दुख हरते बाबा [ ओ बाबा ... ]
+दीनों के दुख हरते बाबा
+ओ बाबा साई बाबा
 राम ही बाबा कृष्ण ही बाबा
 नर देहि नारायण बाबा (2)
 ## Meaning
 
-O Lord Sai Baba, please remove the miseries of the meek. You are none other than Lord Rama, Krishna and Narayana who has incarnated as Lord Sai Baba.
+O Lord Sai Baba! kindly remove the misery of the meek. You are none other than Lord Rama, Krishna and Narayana incarnated as Lord Sai Baba
 
 ## Audio
 

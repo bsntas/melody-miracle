@@ -1,6 +1,8 @@
-# Bhajorey Manasa Sai Ram
+# Bhajare Manasa Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajorey-manasa-sai-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-riOkjr2sAU)
 
 ## Details
 
@@ -23,19 +25,21 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 
 ## Lyrics
 
-Bhajorey Manasa Sai Ram
-Parthipuri Ke Sai Bhagawan [ Bhajorey Manasa ... ]
-Eshwar Allah Terey Naam
-Yesu Buddha Bhi Terey Naam
-Shirdi (Parthi) Puri Ke Sai Bhagawan
+Bhajare Manasa Sai Ram
+Parthipuri Ke Sai Bhagawan
+Eshwar Allah Tere Nam
+Yeshu Buddha Bhi Tere Nam
+Shirdipuri Ke Sai Bhagawan
+Parthipuri Ke Sai Bhagawan
 
 ## Lyrics (Devanagari)
 
-भजो रे मानस साई राम
-पर्तीपुरी के साई भगवान [ भजो रे मानस ... ]
+भजरे मानस साई राम
+पर्तीपुरी के साई भगवान
 ईश्वर अल्लाह तेरे नाम
-येसु बुद्ध भी तेरे नाम
-शिरडी (पर्ती) पुरी के साई भगवान
+येशु बुद्ध भी तेरे नाम
+शिरडीपुरी के साई भगवान
+पर्तीपुरी के साई भगवान
 ## Meaning
 
 O mind, worship and chant the name of Sai, the Lord of Parthi and Shirdi. Eshwar, Allah, Yesu, Buddha are all His names.

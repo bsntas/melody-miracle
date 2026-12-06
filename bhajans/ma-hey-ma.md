@@ -1,6 +1,8 @@
-# Ma Hey Ma
+# Maa Hey Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ma-hey-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vDcCdNG0ul8)
 
 ## Details
 
@@ -23,22 +25,27 @@ Notes:S R2 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D F G G# B♭ C C B
 
 ## Lyrics
 
-Ma Hey Ma (2)
-Sai Mata Jagat Janani [ Ma Hey Ma ... ]
+Maa Hey Maa (2)
+Sai Mata Jagat Janani
 Veena Vadini Saraswathi Mata
 Jagat Palini Lakshmi Mata
-Ambe Bhavani Gowri Mata [ Sai Mata ... ]
+Amba Bhavani Gowri Mata
+Sai Mata Jagat Janani
 
 ## Lyrics (Devanagari)
 
 माँ हे माँ (2)
-साई माता जगत जननी [ माँ हे माँ ... ]
+साई माता जगत जननी
 वीणा वादिनी सरस्वती माता
 जगत पालिनी लक्ष्मी माता
-अम्बे भवानी गौरी माता [ साई माता ... ]
+अम्बा भवानी गौरी माता
+साई माता जगत जननी
 ## Meaning
 
-Sing the glory of Mother Sai, Mother of the Universe. She is the embodiment of Mother Saraswathi who plays on the Veena (a stringed instrument), Mother Lakshmi who sustains the world and Mother Parvathi, the Universal Mother.
+O Mother Divine, Sai Maa, you are the mother of the universe.
+O Mother, you are Saraswati who plays veena. (One who brings harmony into life)
+O Mother, you are Lakshmi who fosters the universe.(One who brings stability to life).
+O Mother, you are Gauri, unparalleled brilliance, who infuses life into the universe (Bhavani).
 
 ## Video
 

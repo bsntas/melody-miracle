@@ -1,6 +1,8 @@
-# Bhasma Bhooshitanga Sai Chandrashekara
+# Bhasma Bhushitanga Sai Chandrashekhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhasma-bhooshitanga-sai-chandrashekara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=571m1YaMmwE)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F (higher octave)* Western n
 
 ## Lyrics
 
-Bhasma Bhooshitanga Sai Chandrashekara
-Phaala Netra Shooladhari Sai Shankara [ Bhasma Bhooshitanga ... ]
+Bhasma Bhushitanga Sai Chandrashekhara
+Phaala Netra Shooladhari Sai Shankara
 Saama Gaana Priyakara Sai Shankara
-Hara Hara Hara Shiva Shambho Natana Shekara
+Hara Hara Hara Shiva Shambho Natanashekhara
 Parthi Vasa Sai Deva Sai Shankara
 Sai Shankara Sathya Sai Shankara
 
 ## Lyrics (Devanagari)
 
 भस्म भूषितांग साई चंद्रशेखर
-फाल नेत्र शूलधारी साई शंकर [ भस्म भूषितांग ... ]
+फाल नेत्र शूलधारी साई शंकर
 साम गान प्रियकर साई शंकर
-हर हर हर शिव शम्भो नटन शेखर
+हर हर हर शिव शम्भो नटनशेखर
 पर्ती वास साई देव साई शंकर
 साई शंकर सत्य साई शंकर
 ## Meaning
 
-Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the moon on His head, who has a third eye on His forehead and who holds the Trident. O liker of music of the Sama Veda, O King among the dancers, we bow down to You, Sai Shankara, the resident of Parthi.
+Glory to Lord Shiva who is besmeared with sacred ash, who is adorned with the moon on His head, who has a third eye on His forehead, and who holds the Trident. O lover of music of the Saama Veda, O King among the dancers, we bow down to You, Sai Shankara, the resident of Parthi.
 
 ## Audio
 

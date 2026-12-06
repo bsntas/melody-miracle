@@ -1,6 +1,8 @@
 # Rama Raghuvara Rama Sita Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-raghuvara-rama-sita-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CK9v1ccK5kM)
 
 ## Details
 
@@ -25,19 +27,23 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: P / G (higher octave)* Wester
 ## Lyrics
 
 Rama Raghuvara Rama Sita Rama Rama Ram
-Sri Rama Rama Ram Sai Rama Rama Ram [ Rama Raghuvara ... ]
-Hey Patitha Pavana Ram Hey Shyamala Komala Ram
-Hey Vaidehi Priya Ram Sai Ram Rama Jaya Ram [ Sri Rama ... ]
+Sri Rama Rama Ram Sai Rama Rama Ram
+Rama Raghuvara Rama Sita Rama Rama Ram
+Hey Patita Pavana Ram Hey Shyamala Komala Ram
+Hey Vaidehi Priya Ram Sai Rama Rama Jaya Ram
+Sri Rama Rama Ram Sai Rama Rama Ram
 
 ## Lyrics (Devanagari)
 
 राम रघुवर राम सीता राम राम राम
-श्री राम राम राम साई राम राम राम [ राम रघुवर ... ]
+श्री राम राम राम साई राम राम राम
+राम रघुवर राम सीता राम राम राम
 हे पतित पावन राम हे श्यामल कोमल राम
-हे वैदेही प्रिय राम साई राम राम जय राम [ श्री राम ... ]
+हे वैदेही प्रिय राम साई राम राम जय राम
+श्री राम राम राम साई राम राम राम
 ## Meaning
 
-Chant the name of Lord Rama of Raghu dynasty whose consort is Mother Sita; He is the handsome and tender Lord who liberates the penitent. He is the beloved of Vaidehi (Sita), victory to Lord Ram.
+Chant the name of Rama whose consort is mother Sita; He who liberates the penitent, the handsome and tender Lord. Victory to Lord Sai Rama, who is the beloved of Vaidehi (Sita).
 
 ## Audio
 

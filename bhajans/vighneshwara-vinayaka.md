@@ -1,6 +1,8 @@
 # Vighneshwara Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vighneshwara-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=q6dou9cLcJ8)
 
 ## Details
 
@@ -24,23 +26,29 @@ Notes:* showing details for KeeravaniS R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn 
 ## Lyrics
 
 Vighneshwara Vinayaka
-Vishwadhara Namostuthey
-Namostuthey Namostuthey [ Vishwadhara ... ]
-Suramuni Vanditha Vinayaka
+Vishwadhara Namostutey
+Namostuthey Namostutey
+Vishwadhara Namostutey
+Suramuni Vandita Vinayaka
 Bhava Bhaya Nasha Vinayaka
-Sharanam Sharanam Vinayaka (2)
+Sharanam Sharanam Vinayaka
 
 ## Lyrics (Devanagari)
 
 विघ्नेश्वर विनायक
 विश्वाधार नमोस्तुते
-नमोस्तुते नमोस्तुते [ विश्वाधार ... ]
+नमोस्तुते नमोस्तुते
+विश्वाधार नमोस्तुते
 सुरमुनि वन्दित विनायक
 भव भय नाश विनायक
-शरणम् शरणम् विनायक (2)
+शरणम् शरणम् विनायक
 ## Meaning
 
-Salutations and surrender to Lord Vighneshwara (Ganesha) who sustains the Universe, who is worshipped by pious sages and the one who destroys the fear of this world.
+O Vinayaka, The Lord who removes obstacles
+Salutations to Thee, Sustainer of the Universe,
+O Vinayaka, Who is worshipped by pious sages,
+O Vinayaka, the one who destroys the fear of worldliness.
+O Vinayaka, I surrender to Thee.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Narayana Hari Narayana Hari Narayana
+# Narayana Hari Narayana Hari Narayana Veda Parayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/narayana-hari-narayana-hari-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RKlDrG7p9GE)
 
 ## Details
 
@@ -25,12 +27,12 @@ Lowest Note: P / GHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Narayana Hari Narayana Hari Narayana Veda Parayana
-Shambho Mahadeva Shambho Mahadeva Shambho Mahadeva Sadashiva
+Shambho Mahadeva Shambho Mahadeva Shambho Mahadeva Sada Shiva
 
 ## Lyrics (Devanagari)
 
 नारायण हरि नारायण हरि नारायण वेद परायण
-शम्भो महादेव शम्भो महादेव शम्भो महादेव सदाशिव
+शम्भो महादेव शम्भो महादेव शम्भो महादेव सदा शिव
 ## Meaning
 
 Glory to Lord Narayana, the author of Vedas. Glory to Lord Shiva who is ever blissful and who bestows welfare.

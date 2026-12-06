@@ -1,6 +1,8 @@
-# Radha Pyaarey Jaya Gopal
+# Radha Pyare Jaya Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radha-pyaarey-jaya-gopal)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WrXxlOcpgpA)
 
 ## Details
 
@@ -25,11 +27,10 @@ Lowest Note: d1 / G# (lower octave)Highest Note: N1 / B♭* Western notes are in
 
 ## Lyrics
 
-Radha Pyaarey Jaya Gopal
+Radha Pyare Jaya Gopal
 Radha Madhava Jaya Gopal
 Brindavan Ke Jaya Gopal
 Murali Manohara Jaya Gopal
-Jaya Gopal Jaya Gopal (4)
 
 ## Lyrics (Devanagari)
 
@@ -37,10 +38,9 @@ Jaya Gopal Jaya Gopal (4)
 राधा माधव जय गोपाल
 बृन्दावन के जय गोपाल
 मुरली मनोहर जय गोपाल
-जय गोपाल जय गोपाल (4)
 ## Meaning
 
-Victory to Lord Krishna, the universal Protector and the beloved of Radha. Victory to Lord Gopal of Brindavan, the one who enchants with the Divine Flute.
+Victory to the Beloved Lord of Radha, the Universal Protector. Victory to the Lord of Brindavan. Victory to the Most Beautiful One with the flute on His lips.
 
 ## Video
 

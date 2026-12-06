@@ -1,6 +1,8 @@
-# Man Mandir Mey Aao Sai
+# Man Mandir Mein Aao Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/man-mandir-mey-aao-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wDjNMp4fCQg)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 
 ## Lyrics
 
-Man Mandir Mey Aao Sai
-Sai Bhagawan Darsha Dikhao [ Man Mandir ... ]
+Man Mandir Mein Aao Sai
+Sai Bhagawan Darsh Dikhao
 Sada Nirantara Bhajo Sai Ram
-Giridhara Naagara Natavara Shyam [ Sai Bhagawan ... ]
+Giridhara Nagara Natavara Shyam
+Sai Bhagawan Darsh Dikhao
 
 ## Lyrics (Devanagari)
 
-मन मंदिर मे आओ साई
-साई भगवान दर्श दिखाओ [ मन मंदिर ... ]
+मन मंदिर में आओ साई
+साई भगवान दर्श दिखाओ
 सदा निरंतर भजो साई राम
-गिरिधर नागर नटवर श्याम [ साई भगवान ... ]
+गिरिधर नगर नटवर श्याम
+साई भगवान दर्श दिखाओ
 ## Meaning
 
-Come and grant me Your Vision in the altar of my mind, O Sai Bhagawan. Chant the name of Sai continuously. He is the Supreme Actor, who was the Lord of Meera.
+Invoke the presence of Lord Sai into the temple of mind and yearn for His Divine form. Incessantly worship and sing the glory of the Lord, as the one who holds mountain and the one who is the supreme Divine dancer.
 
 ## Audio
 

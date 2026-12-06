@@ -1,6 +1,8 @@
-# Pyaarey Nanda Lal Darshan Deejo
+# Pyare Nandalal Darshan Deejo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pyaarey-nanda-lal-darshan-deejo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FPeCQo-bFSc)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: N1 / B♭* Western notes are in 
 
 ## Lyrics
 
-Pyaarey Nanda Lal Darshan Deejo
-Yashoda Ke Bal Darshan Deejo [ Pyaarey Nandalal ... ]
-Natavara Lal Darshan Deejo
-Giridhara Bal Darshan Deejo
+Pyare Nandalal Darshan Deejo
+Yashoda Ke Baal Darshan Deejo
+Natavara Laal Darshan Deejo
+Giridhar Baal Darshan Deejo
 
 ## Lyrics (Devanagari)
 
-प्यारे नंद लाल दर्शन दीजो
-यशोदा के बल दर्शन दीजो [ प्यारे नंदलाल ... ]
+प्यारे नंदलाल दर्शन दीजो
+यशोदा के बाल दर्शन दीजो
 नटवर लाल दर्शन दीजो
-गिरिधर बल दर्शन दीजो
+गिरिधर बाल दर्शन दीजो
 ## Meaning
 
-O loving Lord Krishna, kindly present Thyself. O the beloved Prince of Nanda and Mother Yashoda, give me Your Darshan, You are the divinely mischievous child and the one who lifted the Govardhan mountain. O Lord, please grant me Your Darshan!
+O Lord Krishna! Kindly present Thyself! O Beloved Prince of Nanda and Mother Yashoda, give me your Darshan! You are the mischievous child and the one who lifted the Govardhan mountain, please give me your Darshan!
 
 ## Audio
 
