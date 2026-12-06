@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261206.1">
+  <link rel="stylesheet" href="css/style.css?v=20261206.6">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -782,30 +782,41 @@
         <p class="form-hint" id="mnb-hint" style="margin-bottom:.75rem">If GitHub sync is enabled, this entry will be saved permanently to the catalog. Otherwise it is session-only.</p>
         <form id="new-bhajan-form">
           <div class="form-group">
-            <label class="form-label">Title <span style="color:var(--error,#dc2626)">*</span></label>
+            <label class="form-label" for="mnb-title">Title <span style="color:var(--error,#dc2626)">*</span></label>
             <input type="text" id="mnb-title" class="form-input" placeholder="e.g. Jai Ganesh" autocomplete="off">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Deity</label>
-            <input type="text" id="mnb-deity" class="form-input" placeholder="e.g. Ganesha, Shiva" autocomplete="off" list="mnb-deity-list">
-            <datalist id="mnb-deity-list"></datalist>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Language</label>
-            <input type="text" id="mnb-language" class="form-input" placeholder="e.g. Hindi" autocomplete="off" list="mnb-lang-list">
-            <datalist id="mnb-lang-list"></datalist>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Raga</label>
-            <input type="text" id="mnb-raga" class="form-input" placeholder="e.g. Bhairavi" autocomplete="off">
-          </div>
-          <div class="form-group">
-            <label class="form-label">Beat</label>
-            <input type="text" id="mnb-beat" class="form-input" placeholder="e.g. 8 Beat / Keherwa / Adi" autocomplete="off">
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
             <div class="form-group">
-              <label class="form-label">Tempo</label>
+              <label class="form-label" for="mnb-type">Type</label>
+              <select id="mnb-type" class="form-input"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="mnb-language">Language</label>
+              <input type="text" id="mnb-language" class="form-input" placeholder="e.g. Sanskrit / Hindi" autocomplete="off" list="mnb-lang-list">
+              <datalist id="mnb-lang-list"></datalist>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="mnb-deity">Deity</label>
+            <input type="text" id="mnb-deity" class="form-input" placeholder="e.g. Ganesha, Shiva" autocomplete="off" list="mnb-deity-list">
+            <datalist id="mnb-deity-list"></datalist>
+            <p class="form-hint">Separate several deities with commas.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
+            <div class="form-group">
+              <label class="form-label" for="mnb-raga">Raga</label>
+              <input type="text" id="mnb-raga" class="form-input" placeholder="e.g. Bhairavi" autocomplete="off" list="mnb-raga-list">
+              <datalist id="mnb-raga-list"></datalist>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="mnb-beat">Beat</label>
+              <input type="text" id="mnb-beat" class="form-input" placeholder="e.g. 8 Beat / Keherwa / Adi" autocomplete="off" list="mnb-beat-list">
+              <datalist id="mnb-beat-list"></datalist>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
+            <div class="form-group">
+              <label class="form-label" for="mnb-tempo">Tempo</label>
               <select id="mnb-tempo" class="form-input">
                 <option value="">—</option>
                 <option>Slow</option>
@@ -816,7 +827,7 @@
               </select>
             </div>
             <div class="form-group">
-              <label class="form-label">Level</label>
+              <label class="form-label" for="mnb-level">Level</label>
               <select id="mnb-level" class="form-input">
                 <option value="">—</option>
                 <option>Simple</option>
@@ -827,35 +838,63 @@
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
             <div class="form-group">
-              <label class="form-label">Gents Pitch</label>
-              <input type="text" id="mnb-gents-pitch" class="form-input" placeholder="e.g. 5 Pancham" autocomplete="off">
+              <label class="form-label" for="mnb-gents-pitch">Gents Pitch</label>
+              <select id="mnb-gents-pitch" class="form-input"></select>
             </div>
             <div class="form-group">
-              <label class="form-label">Ladies Pitch</label>
-              <input type="text" id="mnb-ladies-pitch" class="form-input" placeholder="e.g. 2 Pancham" autocomplete="off">
+              <label class="form-label" for="mnb-ladies-pitch">Ladies Pitch</label>
+              <select id="mnb-ladies-pitch" class="form-input"></select>
             </div>
-          </div>
-          <div class="form-group">
-            <label class="form-label">Scale</label>
-            <input type="text" id="mnb-scale" class="form-input" placeholder="e.g. Minor, Major" autocomplete="off">
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
             <div class="form-group">
-              <label class="form-label">Source URL</label>
-              <input type="url" id="mnb-source-url" class="form-input" placeholder="e.g. https://youtube.com/…" autocomplete="off">
+              <label class="form-label" for="mnb-scale">Scale</label>
+              <select id="mnb-scale" class="form-input">
+                <option value="">—</option>
+                <option>Major</option>
+                <option>Minor</option>
+                <option>Mixed</option>
+              </select>
             </div>
             <div class="form-group">
-              <label class="form-label">Audio URL</label>
-              <input type="url" id="mnb-audio-url" class="form-input" placeholder="e.g. https://…/bhajan.mp3" autocomplete="off">
+              <label class="form-label" for="mnb-tags">Tags</label>
+              <input type="text" id="mnb-tags" class="form-input" placeholder="e.g. Vintage, Multi-lingual" autocomplete="off">
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label">Lyrics</label>
+            <label class="form-label" for="mnb-lyrics">Lyrics</label>
             <textarea id="mnb-lyrics" class="form-input" rows="4" placeholder="Paste or type lyrics here…" style="resize:vertical;min-height:80px"></textarea>
           </div>
+          <details class="mnb-section" id="mnb-native-section">
+            <summary class="form-label">Lyrics in native script</summary>
+            <div class="form-group">
+              <select id="mnb-lyrics-script" class="form-input" aria-label="Script"></select>
+            </div>
+            <div class="form-group">
+              <textarea id="mnb-lyrics-native" class="form-input" rows="4" placeholder="e.g. Devanagari lyrics, same lines as above…" style="resize:vertical;min-height:80px" aria-label="Lyrics in native script"></textarea>
+            </div>
+          </details>
           <div class="form-group">
-            <label class="form-label">Meaning</label>
+            <label class="form-label" for="mnb-meaning">Meaning</label>
             <textarea id="mnb-meaning" class="form-input" rows="3" placeholder="Translation or meaning of the lyrics…" style="resize:vertical;min-height:60px"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="mnb-source-url">Song page</label>
+            <input type="url" id="mnb-source-url" class="form-input" placeholder="e.g. https://sairhythms.sathyasai.org/song/…" autocomplete="off">
+          </div>
+          <div class="form-group">
+            <div class="mnb-list-head">
+              <span class="form-label">Recordings</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="mnb-add-track">+ Add</button>
+            </div>
+            <div id="mnb-tracks" class="mnb-list"></div>
+          </div>
+          <div class="form-group">
+            <div class="mnb-list-head">
+              <span class="form-label">YouTube videos</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="mnb-add-video">+ Add</button>
+            </div>
+            <div id="mnb-videos" class="mnb-list"></div>
           </div>
         </form>
       </div>
@@ -1219,7 +1258,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261206.5"></script>
+  <script type="module" src="js/app.js?v=20261206.6"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;
