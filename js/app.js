@@ -3601,6 +3601,7 @@ class App {
   }
 
   _stopBhajanAudio() {
+    this._bdLinkAbort?.abort();
     document.querySelectorAll('#modal-bhajan audio').forEach(a => {
       a.pause();
       a.removeAttribute('src');
@@ -3823,13 +3824,27 @@ class App {
     };
     // Slower first — learners mostly want to slow down; then back up past normal
     const SPEEDS = [1, 0.9, 0.75, 1.25];
+    // While the mini-player has one of this bhajan's recordings loaded, the
+    // player here drives the mini-player's <audio> (same position, play state
+    // and seek) instead of starting its own; its listeners go on close.
+    const mini = this._mini;
+    const miniUrl = mini?.queue.length && mini.bhajan?.id === bhajan.id ? mini.pick.track.url : null;
+    this._bdLinkAbort?.abort();
+    const linkAbort = this._bdLinkAbort = new AbortController();
 
     players.forEach(el => {
       const sets = JSON.parse(el.dataset.sets);
       const trackIdx = { regular: 0, mandir: 0, golden: 0 }; // remembered per source
       let set = el.dataset.set;
       const current = () => sets[set][trackIdx[set]];
-      const audio = el.querySelector('audio');
+      const local = el.querySelector('audio');
+      let audio = local;
+      const linked = () => audio !== local;
+      // Handlers follow whichever <audio> the player is on
+      const on = (type, fn) => {
+        local.addEventListener(type, e => { if (!linked()) fn(e); });
+        mini?.audio.addEventListener(type, e => { if (linked()) fn(e); }, { signal: linkAbort.signal });
+      };
       const seek = el.querySelector('.bd-seek');
       const cur = el.querySelector('.bd-time-cur');
       const dur = el.querySelector('.bd-time-dur');
@@ -3864,12 +3879,15 @@ class App {
         if (!isFinite(audio.duration)) return;
         audio.currentTime = Math.min(audio.duration, Math.max(0, audio.currentTime + +btn.dataset.skip));
       }));
-      speedBtn.addEventListener('click', () => {
-        speedIdx = (speedIdx + 1) % SPEEDS.length;
-        audio.playbackRate = SPEEDS[speedIdx];
+      const showSpeed = () => {
         speedBtn.textContent = `${SPEEDS[speedIdx]}×`;
         speedBtn.setAttribute('aria-label', `Playback speed ${SPEEDS[speedIdx]}×`);
         speedBtn.classList.toggle('is-active', SPEEDS[speedIdx] !== 1);
+      };
+      speedBtn.addEventListener('click', () => {
+        speedIdx = (speedIdx + 1) % SPEEDS.length;
+        audio.playbackRate = SPEEDS[speedIdx];
+        showSpeed();
       });
 
       seek.addEventListener('input', () => { dragging = true; paint(+seek.value); });
@@ -3877,7 +3895,7 @@ class App {
         dragging = false;
         if (isFinite(audio.duration)) {
           audio.currentTime = +seek.value;
-        } else {
+        } else if (!linked()) {
           pendingFrac = +seek.value / (+seek.max || 100);
           audio.preload = 'metadata';
           audio.load();
@@ -3909,9 +3927,18 @@ class App {
           load();
         });
       };
+      // Back to this player's own <audio> (the mini-player stays where it is)
+      const unlink = () => {
+        audio = local;
+        el.classList.remove('is-playing', 'is-loading');
+        playBtn.setAttribute('aria-label', 'Play');
+        speedIdx = 0;
+        showSpeed();
+      };
       const load = () => {
         const wasPlaying = !audio.paused;
         audio.pause();
+        if (linked()) unlink();
         audio.src = current().url;
         reset();
         if (wasPlaying) play();
@@ -3927,39 +3954,72 @@ class App {
         load();
       }));
 
-      audio.addEventListener('loadedmetadata', () => {
+      on('loadedmetadata', () => {
         seek.max = Math.floor(audio.duration) || 100;
         dur.textContent = fmt(audio.duration);
         audio.playbackRate = SPEEDS[speedIdx];
         if (pendingFrac != null) { audio.currentTime = pendingFrac * audio.duration; pendingFrac = null; }
         paint(audio.currentTime);
       });
-      audio.addEventListener('timeupdate', () => {
+      on('timeupdate', () => {
         if (dragging) return;
         seek.value = audio.currentTime;
         paint(audio.currentTime);
       });
-      audio.addEventListener('play', () => {
+      on('play', () => {
         el.classList.add('is-playing');
         playBtn.setAttribute('aria-label', 'Pause');
-        if ('mediaSession' in navigator && window.MediaMetadata) {
+        if (!linked() && 'mediaSession' in navigator && window.MediaMetadata) {
           navigator.mediaSession.metadata = new MediaMetadata({ title: bhajan.title, artist: set === 'golden' ? `Swami's Voice — ${current().name}`
             : set === 'mandir' ? `Prasanthi Mandir — ${current().name}` : current().name });
         }
       });
-      audio.addEventListener('pause', () => {
+      on('pause', () => {
         el.classList.remove('is-playing', 'is-loading');
         playBtn.setAttribute('aria-label', 'Play');
       });
-      audio.addEventListener('ended', () => { seek.value = 0; paint(0); });
-      audio.addEventListener('waiting', () => el.classList.add('is-loading'));
-      audio.addEventListener('playing', () => el.classList.remove('is-loading'));
-      audio.addEventListener('canplay', () => el.classList.remove('is-loading'));
-      audio.addEventListener('error', () => {
+      on('ended', () => { seek.value = 0; paint(0); });
+      on('waiting', () => el.classList.add('is-loading'));
+      on('playing', () => el.classList.remove('is-loading'));
+      on('canplay', () => el.classList.remove('is-loading'));
+      local.addEventListener('error', () => {
         if (!audio.getAttribute('src')) return; // _stopBhajanAudio() clears src on close
         el.classList.remove('is-playing', 'is-loading');
         errEl.hidden = false;
       });
+
+      // Pick up the mini-player's track, if it's one of these
+      const found = miniUrl && Object.entries(sets).flatMap(([k, list]) => list.map((t, i) => ({ k, i, url: t.url })))
+        .find(t => t.url === miniUrl);
+      if (!found) return;
+      if (found.k !== set) {
+        set = el.dataset.set = found.k;
+        el.classList.toggle('bd-player-golden', set === 'golden');
+        el.querySelectorAll('.bd-source-btn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === set)));
+      }
+      trackIdx[set] = found.i;
+      renderPicker();
+      audio = mini.audio;
+      if (isFinite(audio.duration)) {
+        seek.max = Math.floor(audio.duration) || 100;
+        dur.textContent = fmt(audio.duration);
+      }
+      seek.value = audio.currentTime;
+      paint(audio.currentTime);
+      speedIdx = Math.max(0, SPEEDS.indexOf(audio.playbackRate));
+      showSpeed();
+      el.classList.toggle('is-playing', !audio.paused);
+      el.classList.toggle('is-loading', !audio.paused && mini.el.classList.contains('is-loading'));
+      playBtn.setAttribute('aria-label', audio.paused ? 'Play' : 'Pause');
+      // The mini-player moving on (next track, closed) leaves this player behind
+      const leave = () => {
+        if (!linked() || mini.audio.getAttribute('src') === current().url) return;
+        unlink();
+        local.src = current().url;
+        reset();
+      };
+      mini.audio.addEventListener('loadstart', leave, { signal: linkAbort.signal });
+      mini.audio.addEventListener('emptied', leave, { signal: linkAbort.signal });
     });
   }
 
