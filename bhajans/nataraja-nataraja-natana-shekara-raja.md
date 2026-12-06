@@ -1,6 +1,8 @@
-# Nataraja Nataraja Natana Shekara Raja
+# Nataraja Nataraja Natanashekhara Raja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nataraja-nataraja-natana-shekara-raja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=R7TlZ5GOGw0)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 
 ## Lyrics
 
-Nataraja Nataraja Natana Shekara Raja
-Shiva Raja Shiva Raja Natana Shekara Raja
+Nataraja Nataraja Natanashekara Raja
+Shiva Raja Shiva Raja Natanashekara Raja
 Shiva Shiva Namo Hara Hara Namo
-Shankara Shiva Nataraja [ Nataraja Nataraja ... ]
-Namah Parvathi Pathayey Hara (Om)
+Shankara Shiva Nataraja
+Namah Parvathi Pathaye Hara
 Hara Hara Hara Hara Mahadeva
 
 ## Lyrics (Devanagari)
 
-नटराज नटराज नटन शेखर राजा
-शिव राजा शिव राजा नटन शेखर राजा
+नटराज नटराज नटनशेखर राजा
+शिव राजा शिव राजा नटनशेखर राजा
 शिव शिव नमो हर हर नमो
-शंकर शिव नटराज [ नटराज नटराज ... ]
-नमः पार्वती पतये हर (ॐ)
+शंकर शिव नटराज
+नमः पार्वती पतये हर
 हर हर हर हर महादेव
 ## Meaning
 

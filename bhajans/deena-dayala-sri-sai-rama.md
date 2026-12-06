@@ -1,6 +1,8 @@
 # Deena Dayala Sri Sai Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deena-dayala-sri-sai-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kOcqyejPymQ)
 
 ## Details
 
@@ -26,17 +28,19 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 ## Lyrics
 
 Deena Dayala Sri Sai Rama
-Jagadodhara Prashanthi Rama
+Jagadoddhara Prashanti Rama
 Anatha Rakshaka Ananda Rama
-Ananda Rama Sadananda Rama [ Anatha Rakshaka ... ]
-Atmabhi Rama Prabhu Sai Rama
+Ananda Rama Sadananda Rama
+Anatha Rakshaka Ananda Rama
+Atmabhirama Prabhu Sai Rama
 
 ## Lyrics (Devanagari)
 
 दीन दयाल श्री साई राम
 जगदुद्धार प्रशांति राम
 अनाथ रक्षक आनंद राम
-आनंद राम सदानंद राम [ अनाथ रक्षक ... ]
+आनंद राम सदानंद राम
+अनाथ रक्षक आनंद राम
 आत्माभिराम प्रभु साई राम
 ## Meaning
 

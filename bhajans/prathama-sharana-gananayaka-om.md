@@ -1,6 +1,8 @@
-# Prathama Sharana Gananayaka Om
+# Prathama Sharana Gananayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prathama-sharana-gananayaka-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=m8ydY_Vwpk8)
 
 ## Details
 
@@ -24,20 +26,21 @@ Notes:This Raga is said to have been created by the legendary Miyan Tansen. S M1
 
 ## Lyrics
 
-Prathama Sharana Gananayaka Om
-Vighna Vinashaka Siddhi Vinayaka [ Prathama Sharana ... ]
+Prathama Sharana Gananayaka
+Vighna Vinashaka Siddhi Vinayaka
 Vidya Dayaka Buddhi Pradayaka
-Mooshika Vahana Sai Gajanana
+Mooshika Vahana Pahi Gajanana
 
 ## Lyrics (Devanagari)
 
-प्रथम शरण गणनायक ॐ
-विघ्न विनाशक सिद्धि विनायक [ प्रथम शरण ... ]
+प्रथम शरण गणनायक
+विघ्न विनाशक सिद्धि विनायक
 विद्या दायक बुद्धि प्रदायक
-मूषिक वाहन साई गजानन
+मूषिक वाहन पाहि गजानन
 ## Meaning
 
-Let us pay our foremost obeisance and surrender to the Lord of the divine forces, Lord Vinayaka. He destroys obstacles and assures success. He who rides a mouse as a vehicle, grants knowledge and pure intellect, Lord Sai is His embodiment.
+First pay obeisance to the Lord of demigods, Lord Vinayaka who destroys obstacles and assures success in our endeavours.The One who grants knowledge (spiritual) and intelligence.
+O Lord Gajanana who has mouse (wayward mind kept under His control) as his vehicle, please protect us!
 
 ## Audio
 

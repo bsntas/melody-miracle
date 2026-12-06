@@ -1,6 +1,8 @@
-# Hari Hari Om Shiva Shankara
+# Hari Hari Om Shiva Shankara Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-hari-om-shiva-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=M6TfLM1VfEE)
 
 ## Details
 
@@ -26,7 +28,7 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 Hari Hari Om Shiva Shankara Om
 Narayana Hari Om (2)
-Keshava Hey Shiva Madhava Hey
+Keshava Hey Jaya Madhava Hey
 Narayana Hari Om (2)
 Paramatma Antaryami
 Narayana Hari Om (3)
@@ -35,13 +37,13 @@ Narayana Hari Om (3)
 
 हरि हरि ॐ शिव शंकर ॐ
 नारायण हरि ॐ (2)
-केशव हे शिव माधव हे
+केशव हे जय माधव हे
 नारायण हरि ॐ (2)
 परमात्मा अंतर्यामी
 नारायण हरि ॐ (3)
 ## Meaning
 
-Meditate on the primordial sound Om and chant the divine names of the Lord - Hari, Shiva, Shankara, Narayana, Keshava and Madhava. Lord Narayana is the indweller, the Supreme Consciousness.
+Meditate on the primordial sound Om and chant the divine names Hari, Shiva, Shankara, Keshava, Madhava, who is the indweller, which is the Supreme Consciousness.
 
 ## Audio
 

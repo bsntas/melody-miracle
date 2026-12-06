@@ -1,6 +1,8 @@
-# Govinda Gopal Jaya Narayana
+# Govinda Gopal Jaya Narayana Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-gopal-jaya-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Z4xhHqUynWQ)
 
 ## Details
 
@@ -25,7 +27,7 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 ## Lyrics
 
 Govinda Gopal Jaya Narayana Gopal
-Madhava Gopal Madhusudhana Gopal
+Madhava Gopal Madhusudana Gopal
 Keshava Gopal Mukunda Gopal
 
 ## Lyrics (Devanagari)
@@ -35,7 +37,13 @@ Keshava Gopal Mukunda Gopal
 केशव गोपाल मुकुंद गोपाल
 ## Meaning
 
-Victory to You, Oh Narayana, Gopal and Govinda, You are the slayer of demon Madhu and the one who gives liberation to the deserved.
+Victory to the Lord who is called by many names.
+Gopal - protector of devotees
+Keshava - Slayer of demon Keshi
+Madhusudhana - Slayer of demon Madhu
+Mukunda - One who confers liberation
+Govinda - Breath of Vedas
+Narayana - Ultimate path of human life
 
 ## Audio
 

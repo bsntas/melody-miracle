@@ -1,6 +1,8 @@
 # Pannaga Shayana Kali Avatara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pannaga-shayana-kali-avatara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j0p4D0eygBs)
 
 ## Details
 
@@ -28,10 +30,10 @@ Pannaga Shayana Kali Avatara
 Narayana Hari Om
 Parama Niranjana Neeraja Nayana
 Sayeeshwaraya Hari Om
-Buddhi Pradayaka Paapa Vinashaka
+Buddhi Pradayaka Papa Vinashaka
 Sathya Sanathana Tum Ho
-Deena Natha Hey Prabhu Parameshwara
-Karuna Sagara Tum Ho
+Deena Nath Hey Prabhu Parameshwara
+Karuna Sagar Tum Ho
 
 ## Lyrics (Devanagari)
 
@@ -45,7 +47,7 @@ Karuna Sagara Tum Ho
 करुणा सागर तुम हो
 ## Meaning
 
-Salutations to Lord Narayana who rests on the multi-headed cobra. O Lord Sai, You are the incarnation of the Kali Age. You are the supremely pure, lotus-eyed one. You are the granter of liberating wisdom, the destroyer of sins. You are the eternal reality and the savior of the dejected and destitute. You are the ocean of mercy.
+Lord Narayana is the ultimate destination of humanity. He rests on serpent (transcended desires), he is the incarnation of this Kali age. He is blemishless and has lotus like eyes. He is verily Lord Sai himself. He confers liberation by redeeming all the sins. He is the truth eternal. He is the supreme absolute who motivates the dejected through his ocean like compassion.
 
 ## Audio
 

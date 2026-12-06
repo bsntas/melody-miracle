@@ -1,6 +1,8 @@
-# Lambodhara Gananatha Gajanana
+# Lambodara Gananatha Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lambodhara-gananatha-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=S834O7wirCs)
 
 ## Details
 
@@ -23,12 +25,12 @@ Notes:S R2 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B♭ 
 
 ## Lyrics
 
-Lambodhara Gananatha Gajanana
+Lambodara Gananatha Gajanana
 Parvathi Nandana Shubhanana
-Pashupathi Tanaya Siddhi Vinayaka
-Pranavakaara Shambho Nandana
-Parthi Pureesha Paahi Gajanana
-Hey Shiva Nandana Shubhanana
+Pashupati Tanaya Siddhi Vinayaka
+Pranavakara Shambho Nandana
+Parthipurisha Pahi Gajanana
+Parvathi Nandana Shubhanana
 
 ## Lyrics (Devanagari)
 
@@ -36,11 +38,11 @@ Hey Shiva Nandana Shubhanana
 पार्वती नंदन शुभानन
 पशुपति तनय सिद्धि विनायक
 प्रणवाकार शम्भो नंदन
-पर्ती पुरीश पाहि गजानन
-हे शिव नंदन शुभानन
+पर्तीपुरीश पाहि गजानन
+पार्वती नंदन शुभानन
 ## Meaning
 
-Protect me Lord Ganesha, the Lord of Ganaas, who has an elephant head and is the big bellied son of Mother Parvathi and Lord Shiva. You are the one who embodies the sacred Om and who is verily Sai, the Lord of Parthi.
+Lord Ganesha is the leader of ganas, he has the face of an elephant, he has huge belly (accepts all the offerings of devotees and purifies them in return). Seeing the face of parvati's son brings forth auspiciousness. He is endowed with magical powers and he is the darling son of lord Shiva. He represents the primordial sound (pranava). He is the presiding deity of puttaparthi. I seek His divine grace.
 
 ## Audio
 

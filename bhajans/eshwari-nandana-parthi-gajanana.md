@@ -1,6 +1,8 @@
 # Eshwari Nandana Parthi Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/eshwari-nandana-parthi-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cOCKGOSiw50)
 
 ## Details
 
@@ -25,16 +27,16 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Eshwari Nandana Parthi Gajanana
-Pranava Swaroopa Paahi Prabho
-Omkareshwara Uma Maheshwara
-Parthi Pureeshwara Palaya Maam
+Pranava Swaroopa Pahi Prabho
+Omkareshwara Pashupati Nandana
+Parthipureeshwara Palayamam
 
 ## Lyrics (Devanagari)
 
 ईश्वरी नंदन पर्ती गजानन
 प्रणव स्वरूप पाहि प्रभो
-ओंकारेश्वर उमा महेश्वर
-पर्ती पुरीश्वर पालय माम्
+ओंकारेश्वर पशुपति नंदन
+पर्तीपुरीश्वर पालयमाम
 ## Meaning
 
 O Lord Sai, son of Mother Eshwaramba, You are verily Lord Ganesha, the elephant-faced one, the son of Mother Eshwari (Parvathi). O Lord, the embodiment of primordial sound 'Om', please protect us. You are adored as Lord Maheshwara (Shiva), the consort of Mother Uma. O Lord of Parthi, please protect and sustain us.

@@ -1,6 +1,8 @@
 # Datta Guru Datta Guru Dattatreya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/datta-guru-datta-guru-dattatreya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=J3AOJsqZZNA)
 
 ## Details
 
@@ -26,21 +28,23 @@ Lowest Note: d2 / A (lower octave)Highest Note: N1 / B♭* Western notes are in 
 ## Lyrics
 
 Datta Guru Datta Guru Dattatreya Guru
-Sai Natha Deena Natha Brahma Roopa Guru [ Datta Guru ... ]
-Alakh Niranjan Bhava Bhaya Bhanjana Dattatreya Guru
+Sai Natha Deena Natha Brahma Rupa Guru
+Datta Guru Datta Guru Dattatreya Guru
+Alakh Niranjana Bhava Bhaya Bhanjana Dattatreya Guru
 Dattatreya Guru
-Sai Nath Guru
+Sai Natha Guru
 
 ## Lyrics (Devanagari)
 
 दत्त गुरु दत्त गुरु दत्तात्रेय गुरु
-साई नाथ दीन नाथ ब्रह्म रूप गुरु [ दत्त गुरु ... ]
+साई नाथ दीन नाथ ब्रह्म रूप गुरु
+दत्त गुरु दत्त गुरु दत्तात्रेय गुरु
 अलख निरंजन भव भय भंजन दत्तात्रेय गुरु
 दत्तात्रेय गुरु
 साई नाथ गुरु
 ## Meaning
 
-Chant the Holy names of the Noble Teacher Dattatreya and Lord Sai. Reciting the ever pure and spotless names of the Noble Teacher Lord Dattatreya and Lord Sainath, destroys the fear of the bondage of birth and death.
+Chant the holy names of the Noble Teacher Dattatreya and Lord Sai Nath. Reciting ever pure and spotless names of the Noble Teacher Lord Dattatreya and Lord Sai Nath, destroys the fear of the bondage of birth and death.
 
 ## Video
 

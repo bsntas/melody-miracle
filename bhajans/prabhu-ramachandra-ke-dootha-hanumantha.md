@@ -1,6 +1,8 @@
-# Prabhu Ramachandra Ke Dootha Hanumantha
+# Prabhu Ramachandra Ke Doota Hanumanta
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prabhu-ramachandra-ke-dootha-hanumantha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-8xmejFVBfs)
 
 ## Details
 
@@ -23,9 +25,9 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 
 ## Lyrics
 
-Prabhu Ramachandra Ke Dootha Hanumantha Anjaneya
-Hanumantha Hanumantha Hanumantha Anjaneya
-Hey Pavan Putra Hanumantha Balabheema Anjaneya
+Prabhu Ramachandra Ke Doota Hanumanta Anjaneya
+Hanumanta Hanumanta Hanumanta Anjaneya
+Hey Pavan Putra Hanumanta Balabheema Anjaneya
 Balabheema Balabheema Balabheema Anjaneya
 
 ## Lyrics (Devanagari)
@@ -36,7 +38,8 @@ Balabheema Balabheema Balabheema Anjaneya
 बलभीम बलभीम बलभीम आंजनेय
 ## Meaning
 
-Lord Hanumantha Oh! Anjaneya, Son of Anjana Devi and Pavana (Wind God); The messenger of Lord Ramachandra and one of Mighty Strength.
+Chant the name of Hanuman who is also known as Anjaneya (son of Anjana Devi), the devout servent of Lord Rama.
+He is the son of wind God and mightiest of the mighty.
 
 ## Audio
 

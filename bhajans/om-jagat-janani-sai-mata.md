@@ -1,6 +1,8 @@
 # Om Jagat Janani Sai Mata
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-jagat-janani-sai-mata)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VYTXiSGSQTc)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:In Raag Miyan ki Todi, the note P is generally skipped in the ascending no
 ## Lyrics
 
 Om Jagat Janani Sai Mata
-Omkara Roopini Sai Mata [ Om Jaga ... ]
+Omkara Rupini Sai Mata
+Om Jagat Janani Sai Mata
 Abhaya Pradayini Sai Mata
-Sai Mata Sathya Sai Mata [ Abhaya Pradayini ]
-Anatha Rakshaki Sai Mata (2)
+Sai Mata Sathya Sai Mata
+Anatha Rakshaki Sai Mata
 
 ## Lyrics (Devanagari)
 
 ॐ जगत जननी साई माता
-ओंकार रूपिणी साई माता [ ॐ जग ... ]
+ओंकार रूपिणी साई माता
+ॐ जगत जननी साई माता
 अभय प्रदायिनी साई माता
-साई माता सत्य साई माता [ अभय प्रदायिनी ]
-अनाथ रक्षकी साई माता (2)
+साई माता सत्य साई माता
+अनाथ रक्षकी साई माता
 ## Meaning
 
-Oh Mother of the Universe, Sai. Your form is the Pranava, Mother Sai. You are the destroyer of fear and the protector of the forlorn. Mother of the Universe Sai, we offer our prayers to you who grants universal protection to the underprivileged, destitute and deprived.
+O Mother of the Universe, Sai. Your form is Pranava, Mother Sai. You are the destroyer of fear and the protector of the forlon. Mother of the Universe, Sai, we offer our prayers to You who grants universal protection to the underprivileged, destitute and deprived.
 
 ## Audio
 

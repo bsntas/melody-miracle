@@ -1,6 +1,8 @@
-# Nataraja Nataraja Narthana Sundara Nataraja
+# Nataraja Nataraja Nartana Sundara Nataraja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nataraja-nataraja-narthana-sundara-nataraja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4wPbRA1aDWY)
 
 ## Details
 
@@ -23,7 +25,7 @@ Notes:* showing details for ShivaranjaniThis Raga also uses G2 occasionally. S R
 
 ## Lyrics
 
-Nataraja Nataraja Narthana Sundara Nataraja
+Nataraja Nataraja Nartana Sundara Nataraja
 Shiva Raja Shiva Raja Shiva Tandava Priya Shiva Raja
 Chidambaresha Nataraja
 Parthi Pureesha Nataraja
@@ -36,7 +38,10 @@ Parthi Pureesha Nataraja
 पर्ती पुरीश नटराज
 ## Meaning
 
-Salutations of the Lord of dance form, Nataraja (Lord Shiva), who enacts the enchanting cosmic dance known as Tandava. He thrills the whole universe. Lord Shiva who appears in His cosmic dance form as Nataraja at Chidambaram in Southern India, has incarnated as our Lord of Parthi.
+Salutations to the Lord of dance, Nataraja (Lord Shiva), who is enchanting as the Divine Dancer.
+He is the Shiva, the Emperor Supreme, who is fond of the cosmic dance, the Tandava.
+Nataraja, the Lord of Chidambaram (the holy temple in Southern India)
+Nataraja, the Lord of Parthi.
 
 ## Audio
 

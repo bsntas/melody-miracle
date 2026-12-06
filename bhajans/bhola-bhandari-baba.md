@@ -1,6 +1,8 @@
 # Bhola Bhandari Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhola-bhandari-baba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Dg5r_pBup3A)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 ## Lyrics
 
 Bhola Bhandari Baba Shiva Shiva Shiva Sai Baba
-Anatha Rakshaka Deena Dayala Patitha Pavana Sai Baba [ Bhola Bhandari ... ]
+Anatha Rakshaka Deena Dayala Patita Pavana Sai Baba
+Bhola Bhandari Baba Shiva Shiva Shiva Sai Baba
 Yogeshwara Sai Murari Yogeshwara Hey Tripurari
-Nithyananda Brahmananda Premananda Sai Baba
+Nityananda Brahmananda Premananda Sai Baba
 
 ## Lyrics (Devanagari)
 
 भोला भंडारी बाबा शिव शिव शिव साई बाबा
-अनाथ रक्षक दीन दयाल पतित पावन साई बाबा [ भोला भंडारी ... ]
+अनाथ रक्षक दीन दयाल पतित पावन साई बाबा
+भोला भंडारी बाबा शिव शिव शिव साई बाबा
 योगेश्वर साई मुरारी योगेश्वर हे त्रिपुरारी
 नित्यानंद ब्रह्मानंद प्रेमानंद साई बाबा
 ## Meaning
 
-O Lord Sai Baba, You are the Lord who can be pleased easily, You are the treasure of mercy and prosperity, You are the supporter of the orphans, protector and the refuge to the destitute and You uplift them and make them sacred. O Lord of the Yogis, O Sai Murari, Tripurari, the destroyer of three worlds, You are the embodiment of eternal, supreme bliss and love.
+O Lord Sai Baba, You are the most innocent and a treasure of mercy and prosperity. You are the protector of orphans and refuge of the destitute. O Lord of the Yogis, O destroyer of the three worlds, You are eternally blissful and full of Love.
 
 ## Audio
 

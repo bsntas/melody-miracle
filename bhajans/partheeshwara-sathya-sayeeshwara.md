@@ -1,6 +1,8 @@
-# Partheeshwara Sathya Sayeeshwara
+# Parthishwara Sathya Saishwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/partheeshwara-sathya-sayeeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IxvgT0FiU9M)
 
 ## Details
 
@@ -23,24 +25,26 @@ Notes:S R2 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B♭ 
 
 ## Lyrics
 
-Partheeshwara Sathya Sayeeshwara
+Parthishwara Sathya Saishwara
 Daya Karo Hari Narayana
-Sri Sai Narayana ( Sai )
-Bhava Sagaroddhara Bhuvanavana
-Sharanagatha Thrana Narayana [ Daya Karo ... ]
-Sri Sai Narayana ( Sai )
+Sri Sai Narayana (Sai)
+Bhava Sagarodhara Bhuvanavana
+Sharanagata Thrana Narayana
+Daya Karo Hari Narayana
+Sri Sai Narayana (Sai)
 
 ## Lyrics (Devanagari)
 
 पर्तीश्वर सत्य साईश्वर
 दया करो हरि नारायण
-श्री साई नारायण ( साई )
-भव सागरोद्धार भुवनवन
-शरणागत त्राण नारायण [ दया करो ... ]
-श्री साई नारायण ( साई )
+श्री साई नारायण (साई)
+भव सगरोधर भुवनवन
+शरणागत त्राण नारायण
+दया करो हरि नारायण
+श्री साई नारायण (साई)
 ## Meaning
 
-Oh Lord Sathya Sai, Lord of Puttaparthi, Oh Lord Sai Narayana, have compassion. You are the One who can help us cross the ocean of wordly existence. Hey Sai Narayana, we surrender to Thee. Please have compassion, Sai Narayana.
+O Lord Sathya Sai, Lord of Puttaparthi, O Lord Sai Narayana, have compassion on us. You are the One who can help us cross the ocean of samsara. Hey Sai Narayana, we surrender to Thee. Please have compassion on us, Sai Narayana.
 
 ## Audio
 

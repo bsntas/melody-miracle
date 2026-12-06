@@ -1,6 +1,8 @@
-# Jaya Sai Rama Jaya Raghu
+# Jaya Sai Rama Jaya Raghu Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-sai-rama-jaya-raghu)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dMwUpNzgmD8)
 
 ## Details
 
@@ -23,22 +25,24 @@ Notes:* showing details for Dwijavanti / JaijaivantiS R2 G2 M1 P D2 SS N1 D2 P M
 
 ## Lyrics
 
+Jaya Sai Rama Jaya Raghu  Rama
 Jaya Sai Rama Jaya Raghu Rama
-Hey Jaya Sai Rama Jaya Raghu Rama [ Jaya Sai ... ]
-Dukhiyon Ke Daata Sai Rama
-Premavatara Sai Rama
-Shantha Swaroopa Sai Rama [ Hey Jaya ... ]
+Dukhiyon Ke Data Sai Rama
+Prema Avatara Sai Rama
+Shanta Swarupa Sai Rama
+Jaya Sai Rama Jaya Raghu Rama
 
 ## Lyrics (Devanagari)
 
+जय साई राम जय रघु  राम
 जय साई राम जय रघु राम
-हे जय साई राम जय रघु राम [ जय साई ... ]
 दुखियों के दाता साई राम
-प्रेमावतार साई राम
-शांत स्वरूप साई राम [ हे जय ... ]
+प्रेम अवतार साई राम
+शांत स्वरूप साई राम
+जय साई राम जय रघु राम
 ## Meaning
 
-Sing the glory of Lord Sai and the scion of Raghu Clan, Lord Rama. Sai Rama is a champion of the downtrodden, the incarnation of Supreme Love and is the embodiment of Peace.
+Sing the glory of Sai Rama the Scion of Raghu Clan. Sai Rama is a champion of the downtrodden, spreads Supreme Love and is the embodiment of Peace.
 
 ## Audio
 

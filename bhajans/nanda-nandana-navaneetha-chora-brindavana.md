@@ -1,6 +1,8 @@
-# Nanda Nandana Navaneetha Chora Brindavana
+# Nanda Nandana Navanita Chora Brindavana Murari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-nandana-navaneetha-chora-brindavana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eVGTB5DRr4U)
 
 ## Details
 
@@ -24,20 +26,26 @@ S M1 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R2 SIn the Key of C:C F E F G A B♭ C C B�
 
 ## Lyrics
 
-Nanda Nandana Navaneetha Chora Brindavana Murari
+Nanda Nandana Navanita Chora Brindavana Murari
 Shyam Sundara Madana Mohana Brindavana Murari
-Karuna Sagara Kamala Nayana Brindavana Murari  [ Shyama Sundara ... ]
+Karuna Sagara Kamala Nayana Brindavana Murari
+Shyam Sundara Madan Mohana Brindavana Murari
 
 ## Lyrics (Devanagari)
 
 नंद नंदन नवनीत चोर बृन्दावन मुरारी
 श्याम सुंदर मदन मोहन बृन्दावन मुरारी
-करुणा सागर कमल नयन बृन्दावन मुरारी  [ श्याम सुंदर ... ]
+करुणा सागर कमल नयन बृन्दावन मुरारी
+श्याम सुंदर मदन मोहन बृन्दावन मुरारी
 ## Meaning
 
-Glory to the son of Nanda, Lord Krishna, the one who stole butter and who played in Brindavan. O Lord, You are the dark complexioned one with a beautiful and enchanting form and the one who resides in Brindavan. Glory to the the lotus-eyed one who is an ocean of compassion.
+The Son of Nanda and the Stealer of butter, the Resident of Brindavan, the Vanquisher of the demon Mura
 
-(Alt Lyrics: Lord Sai who resides in Puttaparthi is none other than Lord Vishnu, the one with a lotus in the navel and Lord Krishna, the one who adorns Brindavan).
+The dark-hued Lord Krishna, the Resident of Brindavan, the Vanquisher of the demon Mura
+
+The Ocean of compassion, the lotus-eyed One, the Resident of Brindavan, the Vanquisher of the demon Mura
+
+The dark-hued Lord Krishna, the Resident of Brindavan, the Vanquisher of the demon Mura
 
 ## Audio
 

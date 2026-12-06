@@ -1,6 +1,8 @@
-# Amba Manda Haasa Vadani
+# Amba Mandahasa Vadani Manohari Sai Jagat Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/amba-manda-haasa-vadani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3LBKWyIBRSs)
 
 ## Details
 
@@ -23,22 +25,27 @@ Notes:S G1 M1 D2 N1 SS N1 D2 M1 P D2 M1 G1 R2 SIn the Key of C:C E♭ F A B♭ C
 
 ## Lyrics
 
-Amba Manda Haasa Vadani Manohari Sai Jagat Janani
-Mata Mata Mata Jagat Janani [ Amba Manda ... ]
+Amba Mandahasa Vadani Manohari Sai Jagat Janani
+Mata Mata Mata Jagat Janani
+Amba Mandahasa Vadani Manohari Sai Jagat Janani
 Jagat Janani Shubha Karini
 Sai Jaganmata
 Sathya Sai Jaganmata
 
 ## Lyrics (Devanagari)
 
-अम्बा मंद हास वदनी मनोहारी साई जगत जननी
-माता माता माता जगत जननी [ अम्बा मंद ... ]
+अम्बा मन्दहास वदनी मनोहारी साई जगत जननी
+माता माता माता जगत जननी
+अम्बा मन्दहास वदनी मनोहारी साई जगत जननी
 जगत जननी शुभ कारिणी
 साई जगन्माता
 सत्य साई जगन्माता
 ## Meaning
 
-Worship the auspicious Mother of the Universe, Mother Sai who has an enchanting face with a charming smile.
+O Mother whose face is adorned with a beautiful smile, enchanting Sai, Mother of the whole world
+Mother of the world, who spreads auspiciousness
+Sai, the Mother of the world
+O Sathya Sai, Mother of the whole world
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Sri Ganesha Sri Ganesha Sri
+# Sri Ganesha Sri Ganesha Sri Ganesha Pahimam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-ganesha-sri-ganesha-sri)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Ncbe_cjs8g)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Sri Ganesha Sri Ganesha Sri Ganesha Paahi Maam
-Jai Ganesha Jai Ganesha Jai Ganesha Raksha Maam
-Sri Ganesha Paahi Maam Jai Ganesha Raksha Maam
-Jai Ganesha Jai Ganesha Jai Ganesha Raksha Maam
+Sri Ganesha Sri Ganesha Sri Ganesha Pahimam
+Jai Ganesha Jai Ganesha Jai Ganesha Rakshamam
+Sri Ganesha Pahi Maam Jai Ganesha Rakshamam
+Jai Ganesha Jai Ganesha Jai Ganesha Rakshamam
 
 ## Lyrics (Devanagari)
 
-श्री गणेश श्री गणेश श्री गणेश पाहि माम्
-जय गणेश जय गणेश जय गणेश रक्षा माम्
-श्री गणेश पाहि माम् जय गणेश रक्षा माम्
-जय गणेश जय गणेश जय गणेश रक्षा माम्
+श्री गणेश श्री गणेश श्री गणेश पाहिमाम
+जय गणेश जय गणेश जय गणेश रक्षमाम
+श्री गणेश पाहि माम् जय गणेश रक्षमाम
+जय गणेश जय गणेश जय गणेश रक्षमाम
 ## Meaning
 
-Victory to Thee, O Lord Ganesha. We pray to You to protect us.
+Victory to Thee, O Lord Ganesha. We pray to You to protect us.
 
 ## Audio
 

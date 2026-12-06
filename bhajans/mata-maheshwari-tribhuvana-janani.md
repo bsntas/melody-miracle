@@ -1,6 +1,8 @@
 # Mata Maheshwari Tribhuvana Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mata-maheshwari-tribhuvana-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uyTldtwk0aQ)
 
 ## Details
 
@@ -27,7 +29,8 @@ Mata Maheshwari Tribhuvana Janani
 Premamayi Sathya Sai Janani
 Shiva Mana Mohini Paapa Vinashini
 Veda Kalamayi Kalyana Dayini
-Jagadodharini Parthi Narayani [ Premamayi ]
+Jagadodharini Parthi Narayani
+Premamayi Sathya Sai Janani
 
 ## Lyrics (Devanagari)
 
@@ -35,7 +38,8 @@ Jagadodharini Parthi Narayani [ Premamayi ]
 प्रेममयी सत्य साई जननी
 शिव मन मोहिनी पाप विनाशिनी
 वेद कलामयी कल्याण दायिनी
-जगदुद्धारिणी पर्ती नारायणी [ प्रेममयी ]
+जगदुद्धारिणी पर्ती नारायणी
+प्रेममयी सत्य साई जननी
 ## Meaning
 
 The mother of three worlds, Maheshwari (who is Parvathi the Consort of Shiva) who is none other than Lord Sathya Sai is the personification of Love, is the enchanter of Lord Shiva. She is the destroyer of sins, the embodiment of Vedas and the one who bestows auspiciousness. The goddess Narayani of Parthi is the uplifter of the Universe.

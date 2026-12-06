@@ -1,6 +1,8 @@
-# Bhaja Mana Panduranga Vittala
+# Bhaja Mana Panduranga Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhaja-mana-panduranga-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VSxo9AGMsJ8)
 
 ## Details
 
@@ -23,20 +25,21 @@ Notes:S G1 M1 P N1 SS N1 P M1 G1 SIn the Key of C:C E♭ F G B♭ C C B♭ G F E
 
 ## Lyrics
 
-Bhaja Mana Panduranga Vittala Jai Vittala
-Purandara Vittala Vittala Jai Vittala [ Bhaja Mana Panduranga ... ]
-Bhaja Mana Panduranga Vittala Jai Vittala
-Purandara Vittala Vittala Jai Vittala
+Bhaja Mana Panduranga Vitthala Jai Vitthala
+Purandara Vitthala Vitthala Jai Vitthala
+Bhaja Mana Panduranga Vitthala Jai Vitthala (2)
+Purandara Vitthala Vitthala Jai Vitthala
 
 ## Lyrics (Devanagari)
 
 भज मन पांडुरंग विट्ठल जय विट्ठल
-पुरंदर विट्ठल विट्ठल जय विट्ठल [ भज मन पांडुरंग ... ]
-भज मन पांडुरंग विट्ठल जय विट्ठल
+पुरंदर विट्ठल विट्ठल जय विट्ठल
+भज मन पांडुरंग विट्ठल जय विट्ठल (2)
 पुरंदर विट्ठल विट्ठल जय विट्ठल
 ## Meaning
 
-Oh Mind! Worship Lord Panduranga Vittala, Lord Purandara Vittala. Victory to Vittala.
+O Mind, chant the victorious name of Lord Vitthala!
+Hail to the Lord Vitthala of Purandara!
 
 ## Audio
 

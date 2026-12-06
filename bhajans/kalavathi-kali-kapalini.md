@@ -1,6 +1,8 @@
-# Kalavathi Kali Kapalini
+# Kalavati Kali Kapalini
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kalavathi-kali-kapalini)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ovnv3qDwL_M)
 
 ## Details
 
@@ -24,17 +26,19 @@ Notes:This Raga is said to have been created by the legendary Miyan Tansen. S M1
 
 ## Lyrics
 
-Kalavathi Kali Kapalini
-Devi Saraswathi Veda Narayani [ Kalavathi Kali ... ]
+Kalavati Kali Kapalini
+Devi Saraswati Veda Narayani
+Kalavati Kali Kapalini
 Mangala Gowri Mata Maheshwari
-Jagadodharini Durga Bhavani
+Jagadoddharini Durga Bhavani
 
 ## Lyrics (Devanagari)
 
 कलावती काली कपालिनी
-देवी सरस्वती वेद नारायणी [ कलावती काली ... ]
+देवी सरस्वती वेद नारायणी
+कलावती काली कपालिनी
 मंगल गौरी माता महेश्वरी
-जगदुद्धारिणी दुर्गा भवानी
+जगदोद्धारिणी दुर्गा भवानी
 ## Meaning
 
 Worship Mother Kali, who destroys evil and wears a garland of skulls; Worship Mother Saraswathi, Goddess of knowledge and wisdom, from whom the Vedas emanated; Worship the Supreme Mother Gowri, who confers auspiciousness and is the savior of the Universe.

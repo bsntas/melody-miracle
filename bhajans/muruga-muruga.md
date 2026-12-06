@@ -31,6 +31,14 @@ Muruga Muruga Muruga Muruga
 When I Need You, Muruga, You Are There, Muruga, To Take All My Troubles Away
 You're My Swami, Muruga, Give Me Life Muruga, Va Va Vadi Velava
 
+## Lyrics (Tamil)
+
+முருக முருக, முருக முருக
+Muruga Muruga Shakthi Vela Muruga, You Are My Shining Star
+Kartikeya Muruga Vadi Vela Muruga, Come To Me Lord Muruga
+முருக முருக முருக முருக
+When I Need You, Muruga, You Are There, Muruga, To Take All My Troubles Away
+You're My Swami, Muruga, Give Me Life Muruga, Va Va Vadi Velava
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/muruga-muruga.mp3)

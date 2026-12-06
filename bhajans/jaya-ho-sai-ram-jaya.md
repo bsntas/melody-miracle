@@ -1,6 +1,8 @@
-# Jaya Ho Sai Ram Jaya
+# Jaya Ho Sairam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ho-sai-ram-jaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KZ_1W-acax4)
 
 ## Details
 
@@ -24,21 +26,21 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 ## Lyrics
 
 Jaya Ho Sai Ram Jaya Ho Sai Ram
-Karuna Sindhu Ram Sai Parthi Pureeshwara Ram [ Jaya Ho Sai Ram ... ]
-Treta Yug Mey Ram Sai Dwapara Yug Mey Shyam
-Ram Tum Hi Rehman Sai Sab Ka Hey Bhagawan
-Kali Yug Ke Avatar Sai Parthi Pureeshwara Ram
+Karuna Sindho Ram Sai Parthipuri Bhagawan
+Treta Yug Mein Ram Dwapara Yug Mein Shyam
+Ram Tumhi Rehman Sai Sab Ka Hain Bhagawan
+Kaliyug Ke Avatar Sai Parthipurishwara Ram
 
 ## Lyrics (Devanagari)
 
 जय हो साई राम जय हो साई राम
-करुणा सिंधु राम साई पर्ती पुरीश्वर राम [ जय हो साई राम ... ]
-त्रेता युग मे राम साई द्वापर युग मे श्याम
-राम तुम ही रहमान साई सब का हे भगवान
-कलियुग के अवतार साई पर्ती पुरीश्वर राम
+करुणा सिन्धो राम साई पर्तीपुरी भगवान
+त्रेता युग में राम द्वापर युग में श्याम
+राम तुम्ही रहमान साई सब का हैं भगवान
+कलियुग के अवतार साई पर्तीपुरीश्वर राम
 ## Meaning
 
-Glory to Sai Ram who is an ocean of compassion and Lord of Parthi. He had incarnated as Lord Ram in the Treta age and Shyam in the Dwapara age, has come down as Sai in this Kali age. Oh Lord! You are worshipped by people of all faiths.
+Glory to SaiRam who is an ocean  of compassion and Lord of Parthi. He had incarnated as Lord Ram in the Treta age and Shyam in the Dwapara age. You are both Ram and Rehman( the merciful one), O Sai! You are worshipped by people of all Faiths. You have come down as Sai in this Kali age, O Lord of Parthi!
 
 ## Audio
 

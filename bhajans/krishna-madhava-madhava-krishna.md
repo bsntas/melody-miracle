@@ -1,6 +1,8 @@
 # Krishna Madhava Madhava Krishna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-madhava-madhava-krishna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0XEvRJbS9wM)
 
 ## Details
 
@@ -24,10 +26,10 @@ Notes:S R2 G2 P D1 SS D1 P G2 R2 SIn the Key of C:C D E G G# C C G# G E D C
 ## Lyrics
 
 Krishna Madhava Madhava Krishna
-Krishna Madhava Sai Harey
+Krishna Madhava Sai Hare
 Brindavana Sanchari Shyama Gopala
-Jaya Madhusudhana Jaya Nandalala
-Jhulana Jhule Merey Sai Nandalala
+Jaya Madhusudana Jaya Nandalala
+Jhulana Jhule Mere Sai Nandalala (2)
 
 ## Lyrics (Devanagari)
 
@@ -35,10 +37,11 @@ Jhulana Jhule Merey Sai Nandalala
 कृष्ण माधव साई हरे
 बृन्दावन संचारी श्याम गोपाल
 जय मधुसूदन जय नंदलाल
-झूलन झूले मेरे साई नंदलाल
+झूलन झूले मेरे साई नंदलाल (2)
 ## Meaning
 
-Oh Krishna, the dark complexioned son of Nanda, the one who moved about in Brindavan, the one who slayed the demon Madhu, please swing in our hearts. You are verily our Lord Sai.
+Lord Krishna is the destroyer of ignorance (Madhava). He is verily the Lord Sai himself.
+He moves around the holy town of Vrindavan with His divine form having dark complexion. He is slayer of the demon Madhu. He is also the darling son of Nanda Maharaj. Express your love for him in your heart by swinging him like a baby in the cradle.
 
 ## Audio
 

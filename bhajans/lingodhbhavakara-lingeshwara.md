@@ -1,6 +1,8 @@
-# Lingodhbhavakara Lingeshwara
+# Lingodbhavakara Lingeshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lingodhbhavakara-lingeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=a99_P8EvKx0)
 
 ## Details
 
@@ -25,18 +27,18 @@ Lowest Note: d1 / G# (lower octave)Highest Note: M2 / F#* Western notes are in t
 
 ## Lyrics
 
-Lingodhbhavakara Lingeshwara
-Partheeshwara Maam Paahi Prabho
-Paahi Prabho Maam Dehi Vibho
+Lingodbhavakara Lingeshwara
+Parthishwara Mam Paahi Prabho
+Paahi Prabho Mam Dehi Vibho
 
 ## Lyrics (Devanagari)
 
 लिंगोद्भवकर लिंगेश्वर
-पर्तीश्वर माम् पाहि प्रभो
-पाहि प्रभो माम् देहि विभो
+पर्तीश्वर माम पाहि प्रभो
+पाहि प्रभो माम देहि विभो
 ## Meaning
 
-Protect us O Sai, the Lord of Parthi, You are Lingeshwara and the one who creates Lingam out of His own Self.
+I seek Thy Divine protection, O lord of Puttaparthi. You are the source of all the emerging and merging processes (Linga). I seek you who is the supreme Lord.
 
 ## Audio
 

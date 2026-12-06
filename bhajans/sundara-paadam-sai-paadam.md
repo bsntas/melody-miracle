@@ -1,6 +1,8 @@
-# Sundara Paadam Sai Paadam
+# Sundara Padam Sai Padam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-paadam-sai-paadam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y5QILtBjbgo)
 
 ## Details
 
@@ -24,24 +26,25 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Sundara Paadam Sai Paadam
-Pankaja Charanam Paapa Vimochanam [ Sundara Paadam ... ]
-Nataraja Natanam Sai Paadam
-Sri Krishna Narthanam Sai Paadam
-Bhava Dukha Haranam Sai Paadam
-Jagadodharanam Sai Paadam
+Sundara Padam Sai Padam
+Pankaja Charanam Papavimochanam
+Nataraja Natanam Sai Padam
+Sri Krishna Narthanam Sai Padam
+Bhava Dukha Haranam Sai Padam
+Jagadodharanam Sai Padam
 
 ## Lyrics (Tamil)
 
 சுந்தர பாதம் சாய் பாதம்
-பங்கஜ சரணம் பாப விமோசனம் [ சுந்தர பாதம் ... ]
+பங்கஜ சரணம் பாபவிமோச்சனம்
 நடராஜ நடனம் சாய் பாதம்
 ஸ்ரீ கிருஷ்ண நர்த்தனம் சாய் பாதம்
 பவ துக்க ஹரணம் சாய் பாதம்
 ஜகதோத்தாரணம் சாய் பாதம்
 ## Meaning
 
-The feet of Sai are beautiful. The feet, which are soft like Lotus petals relieves us from our sins. The feet of Sai are the dancing feet of Lord Shiva and that of Lord Krishna. The feet of Sai provide solace from the trials and tribulations in our lives and they are the feet that uplift the world from miseries and calamities.
+Lord Sai's feet are beautiful, adorable and resemble lotus flower. The divine feet washes away the sins. The holy feet of the lord are the same that performs the cosmic dance of lord Nataraja(Master of dance art - Lord Shiva) and Divine dance of Lord Krishna.
+The holy feet wipes away the miseries of earthly lives and uplifts the people of the world to their Reality.
 
 ## Audio
 

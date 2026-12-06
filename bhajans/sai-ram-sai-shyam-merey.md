@@ -1,6 +1,8 @@
-# Sai Ram Sai Shyam Merey
+# Sai Ram Sai Shyam Mere Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-ram-sai-shyam-merey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nFcHHAdVAeE)
 
 ## Details
 
@@ -23,22 +25,24 @@ Notes:S R2 G1 M1 P D1 N1 SS D1 N1 P M1 P G1 M1 R2 SIn the Key of C:C D E♭ F G 
 
 ## Lyrics
 
-Sai Ram Sai Shyam Merey Sai Ram
-Merey Sai Merey Baba Merey Prana Natha Ram [ Sai Ram ... ]
-Terey Dwar Pey Mein Avoon Mujhey Shanthi Do Bhagawan
-Mujhey Shanthi Do Bhagawan
-Merey Jeevana Mey Saath Raho Sai Natha Hey
+Sai Ram Sai Shyam Mere Sai Ram
+Mere Sai Mere Baba Mere Praan Nath Ram
+Tere Dwaar pe mein Aaoun Mujhe shaanti Do Bhagawan
+Mujhe Shanti Do Bhagawan
+Mere Jeevan Mein Saath Raho Sainath Hey
 
 ## Lyrics (Devanagari)
 
 साई राम साई श्याम मेरे साई राम
-मेरे साई मेरे बाबा मेरे प्राण नाथ राम [ साई राम ... ]
-तेरे द्वार पे में आऊँ मुझे शांति दो भगवान
+मेरे साई मेरे बाबा मेरे प्राण नाथ राम
+तेरे द्वार पे में आऊँ मुझे शान्ति दो भगवान
 मुझे शांति दो भगवान
-मेरे जीवन मे साथ रहो साई नाथ हे
+मेरे जीवन में साथ रहो साईनाथ हे
 ## Meaning
 
-Oh Lord Sai Rama, Sai Shyama, my dear Baba, I am standing at Your door step, bestow me with peace Oh Lord, be with me all through my life, Oh Lord Sai.
+O Lord Sai Ram, O Lord Sai Shyam! O My Dear Lord Sai Baba!
+You are my very breath.I have come to you.
+Please grant me Peace.Please be with me throughout my life.
 
 ## Audio
 

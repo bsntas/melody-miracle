@@ -1,6 +1,8 @@
-# Pandari Nivasa Hey Panduranga
+# Pandhari Nivasa Hey Panduranga
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pandari-nivasa-hey-panduranga)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KUHWSSkjMsU)
 
 ## Details
 
@@ -24,19 +26,19 @@ Notes:S R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B 
 ## Lyrics
 
 Pandari Nivasa Hey Panduranga
-Hey Parthi Vasa Sri Sai Deva [ Pandari Nivasa ... ]
-Deena Rakshaka Anatha Rakshaka ( Sai )
-Bhaktha Vatsala Hey Sayeeshwara (2)
+Hey Parthi Vasa Sri Sai Deva
+Deena Rakshaka Anatha Rakshaka
+Bhakta Vatsala Hey Saishwara
 
 ## Lyrics (Devanagari)
 
 पंढरी निवास हे पांडुरंग
-हे पर्ती वास श्री साई देव [ पंढरी निवास ... ]
-दीन रक्षक अनाथ रक्षक ( साई )
-भक्त वत्सल हे साईश्वर (2)
+हे पर्ती वास श्री साई देव
+दीन रक्षक अनाथ रक्षक
+भक्त वत्सल हे साईश्वर
 ## Meaning
 
-Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Parthi, Lord Sai, who is the protector of the weak, the orphaned and the under privileged. He is the Lord who always takes care of His devotees.
+Sing the glory of the Lord of Pandharpur, Panduranga. He is the resident of Parthi, Lord Sai, who is the protector of the weak, the orphaned and the under privileged. He is the Lord who always takes care of His devotees.
 
 ## Audio
 

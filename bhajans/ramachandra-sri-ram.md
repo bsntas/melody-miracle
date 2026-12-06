@@ -1,6 +1,8 @@
 # Ramachandra Sri Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ramachandra-sri-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XYt_cv6IYEs)
 
 ## Details
 
@@ -24,20 +26,22 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 ## Lyrics
 
 Ramachandra Sri Ram
-Sai Rama Jaya Rama [ Ramachandra ... ]
+Sai Rama Jaya Rama
+Ramachandra Sri Ram
 Dasharatha Nandana Dayabhi Rama
-Dasha Mukha Mardhana Rama Rama
-Tapasa Ranjana Taraka Naama
-Ahalyodharaka Rama Rama
+Dashamukha Mardana Rama Rama
+Tapasaranjana Taraka Nama
+Ahalyoddharaka Rama
 
 ## Lyrics (Devanagari)
 
 रामचंद्र श्री राम
-साई राम जय राम [ रामचंद्र ... ]
+साई राम जय राम
+रामचंद्र श्री राम
 दशरथ नंदन दयाभिराम
-दश मुख मर्दन राम राम
-तपसा रंजन तारक नाम
-अहल्योद्धारक राम राम
+दशमुख मर्दन राम राम
+तपसारंजन तारक नाम
+अहल्योद्धारक राम
 ## Meaning
 
 Victory to the merciful Lord Ramachandra, the darling son of Dasharatha. Glory to Thee, the slayer of the ten-headed demon - Ravana. We bow to You, O Lord with the liberating name that enthralls the saintly and the one who liberated Ahalya, the chaste devotee.

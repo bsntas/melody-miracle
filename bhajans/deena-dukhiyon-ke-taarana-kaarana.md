@@ -1,6 +1,8 @@
-# Deena Dukhiyon Ke Taarana Kaarana
+# Deena Dukhiyon Ke Taran Karan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deena-dukhiyon-ke-taarana-kaarana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4v_OJHDIvWo)
 
 ## Details
 
@@ -24,24 +26,26 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Deena Dukhiyon Ke Taarana Kaarana
-Tum Ho Eesa Masiha O Sai Baba [ Deena Dukhiyon ... ]
-Dharma Uddharana Bhaktha Parayana
+Deena Dukhiyon Ke Taran Karan
+Tum Ho Eesa Maseeha O Sai Baba
+Deena Dukhiyon Ke Taran Karan
+Dharma Udhharana Bhakta Parayana
 Adi Narayana Sai
-Alakh Niranjan Bhava Bhaya Bhanjana
-Parthi Narayana Sai (2)
+Alakha Niranjana Bhava Bhaya Bhanjana
+Parthi Narayana Sai
 
 ## Lyrics (Devanagari)
 
-दीन दुखियों के तारण कारण
-तुम हो ईसा मसीह ओ साई बाबा [ दीन दुखियों ... ]
+दीन दुखियों के तरन कारण
+तुम हो ईसा मसीह ओ साई बाबा
+दीन दुखियों के तरन कारण
 धर्म उद्धारण भक्त परायण
 आदि नारायण साई
 अलख निरंजन भव भय भंजन
-पर्ती नारायण साई (2)
+पर्ती नारायण साई
 ## Meaning
 
-O Lord Sai Baba, You are the destroyer of the miseries and pain of the destitute, You are the Supreme Lord descended for the revival or upliftment of righteousness and for guiding the devotees. O Lord Sai, You are the imperceptible and faultless and are the destroyer of the fear of the cycle of birth and death. O Sai, resident of Parthi, You are verily Lord Narayana.
+O Lord Sai Baba, You are the destroyer of the miseries and pain of the destitute. O Lord Sai Baba, You are the supreme Lord. You have descended for the revival or upliftment of righteousness and guiding the devotees. O Lord Sai, You are the imperceptible and faultless and are the destroyer of the cycle of birth and demise. O Sai, resident of Parthi, You are verily the Lord Narayana!
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Jai Ganesha Paahi Maam Sri
+# Jai Ganesha Pahimam Sri Ganesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-ganesha-paahi-maam-sri)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=s459Ygz4JCE)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Jai Ganesha Paahi Maam Sri Ganesha Raksha Maam
-Jai Ganesh Jai Ganesh Jai Ganesha Raksha Maam
-Lambodhara Gowri Sutha Jai Ganesha Paahi Maam
-Mangala Kara Sankata Hara Jai Ganesha Raksha Maam [ Jai Ganesh Jai Ganesh ...]
+Jai Ganesha Pahimam Sri Ganesha Rakshamam
+Jai Ganesh Jai Ganesh Jai Ganesha Rakshamam
+Lambodhara Gowri Sutha Jai Ganesha Pahimam
+Mangala Kara Sankata Hara Jai Ganesha Rakshamam
+Jai Ganesh Jai Ganesh Jai Ganesha Rakshamam
 
 ## Lyrics (Devanagari)
 
-जय गणेश पाहि माम् श्री गणेश रक्षा माम्
-जय गणेश जय गणेश जय गणेश रक्षा माम्
-लम्बोदर गौरी सुत जय गणेश पाहि माम्
-मंगल कर संकट हर जय गणेश रक्षा माम् [ जय गणेश जय गणेश ...]
+जय गणेश पाहिमाम श्री गणेश रक्षमाम
+जय गणेश जय गणेश जय गणेश रक्षमाम
+लम्बोदर गौरी सुत जय गणेश पाहिमाम
+मंगल कर संकट हर जय गणेश रक्षमाम
+जय गणेश जय गणेश जय गणेश रक्षमाम
 ## Meaning
 
-Save me Lord Ganesh, the one with a big belly and the son of Mother Gowri. Protect me O Lord Ganesh, for You destroy the plighted condition of Your devotees and confer prosperity and auspiciousness.
+Save me Lord Ganesh, the one with a big belly and the son of mother Gowri. Protect me O Lord Ganesh, for you destroy the plighted condition of your devotees and confer prosperity and auspiciousness.
 
 ## Audio
 

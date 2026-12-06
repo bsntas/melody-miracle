@@ -1,6 +1,8 @@
 # Aao Aao Sai Pyaarey
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/aao-aao-sai-pyaarey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5cLpjbpMlY0)
 
 ## Details
 
@@ -24,16 +26,18 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Aao Aao Sai Pyaarey
-Keertan Karoon Main Sai Tumharey [ Aao Aao ... ]
-Tum Ho Merey Nayanon Ke Taarey
-Darshan Do Jeevan Ke Saharey
+Aao Aao Sai Pyare
+Kirtan Karoon Main Sai Tumhare
+[Aao Aao…]
+Tum Ho Mere Nayanon Ke Tare
+Darshan Do Jeevan Ke Sahare
 
 ## Lyrics (Devanagari)
 
 आओ आओ साई प्यारे
-कीर्तन करूँ मैं साई तुम्हारे [ आओ आओ ... ]
-तुम हो मेरे नयनों के तारे
+कीर्तन करूँ मैं साई तुम्हारे
+[आओ आओ…]
+तुम हो मेरे नयनों के टारे
 दर्शन दो जीवन के सहारे
 ## Meaning
 

@@ -1,6 +1,8 @@
 # Sarva Dharma Priya Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sarva-dharma-priya-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hxfifAKoBHo)
 
 ## Details
 
@@ -28,21 +30,27 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 Sarva Dharma Priya Deva
 Sathya Sai Deva
 Allah Yesu Buddha Aur Nanak
-Zohrashtra Mahavira Tum Ho
-Rama Bhi Tum Ho Krishna Bhi Tum Ho
-Vishwa Roopa Tum Ho (2)
+Zoroastra Mahavira Tum Ho
+Ram Bhi Tum Ho Krishna Bhi Tum Ho
+Vishwaroopa Tum Ho
+Sai Vishwaroopa Tum Ho
 
 ## Lyrics (Devanagari)
 
 सर्व धर्म प्रिय देव
 सत्य साई देव
 अल्लाह येसु बुद्ध और नानक
-ज़ोहराष्ट्र महावीर तुम हो
+ज़ोरोस्ट्र महावीर तुम हो
 राम भी तुम हो कृष्ण भी तुम हो
-विश्व रूप तुम हो (2)
+विश्वरूप तुम हो
+साई विश्वरूप तुम हो
 ## Meaning
 
-Glory to Lord Sathya Sai who fosters all faiths and religions. He is verily the embodiment of Allah, Christ, Buddha, Nanak, Zohrashtra, Mahavira, Ram and Krishna.
+O Lord to whom all religions are dear!
+O Sathya Sai!
+You are Allah, Jesus, Buddha and Nanak!
+You are indeed Rama and Krishna!
+You are infact this whole Universe!
 
 ## Audio
 

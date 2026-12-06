@@ -1,6 +1,8 @@
 # Kodanda Rama Raghava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kodanda-rama-raghava)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VghBQnxXKzo)
 
 ## Details
 
@@ -27,18 +29,23 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 Kodanda Rama Raghava Jaya Kalyana Krishna Keshava
 Govinda Madhava Gopala Keshava
-Narasimha Achyutha Narayana
-Dasharatha Nandana Sita Manohara Danava Samhara Daya Nidhey
+Narasimha Achyuta Narayana
+Dasharatha Nandana Sita Manohora
+Danava Samhara Dayanidhe
 
 ## Lyrics (Devanagari)
 
 कोदंड राम राघव जय कल्याण कृष्ण केशव
 गोविंद माधव गोपाल केशव
 नरसिंह अच्युत नारायण
-दशरथ नंदन सीता मनोहर दानव संहार दया निधे
+दशरथ नंदन सीता मनोहर
+दानव संहार दयानिधे
 ## Meaning
 
-Victory to Lord Rama, who was born in Raghu dynasty and who held the great Kodanda bow. He is the darling son of Dasharatha and the beloved of Mother Sita. Glory to Lord Krishna whose beauty is unparalleled. He is also known by different names Govinda, Madhava, Gopala, Keshava, Narasimha, Achuyta and Narayana.
+Victory to Lord Rama, who was born in Raghu dynasty and who held the great kodanda bow. He is the darling son of Dasharatha and beloved of Sita.
+
+Glory to Lord Krishna whose beauty is unparalleled.
+He is also known by different names Govinda,  Madhava,  Gopala,  Keshava,  Narasimha,  Achuyta and Narayana.
 
 ## Audio
 

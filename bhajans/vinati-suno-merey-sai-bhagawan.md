@@ -1,6 +1,8 @@
-# Vinati Suno Merey Sai Bhagawan
+# Vinati Suno Mere Sai Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vinati-suno-merey-sai-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fX9w3EZuFN8)
 
 ## Details
 
@@ -23,8 +25,8 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 ## Lyrics
 
-Vinati Suno Merey Sai Bhagawan
-Daya Karo Merey Sai Bhagawan
+Vinati Suno Mere Sai Bhagawan
+Daya Karo Mere Sai Bhagawan
 Bhaktha Janon Ke Tum Ho Pran
 Deena Dayala Karuna Nidhan
 Tribhuvana Pala Sadhu Paritra

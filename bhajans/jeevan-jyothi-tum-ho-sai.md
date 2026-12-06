@@ -1,6 +1,8 @@
 # Jeevan Jyothi Tum Ho Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jeevan-jyothi-tum-ho-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VcjX3n8NOc4)
 
 ## Details
 
@@ -26,18 +28,20 @@ Lowest Note: g1 / E♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 Jeevan Jyothi Tum Ho Sai
 Prem Ki Jyothi Jalao Sai Prem Ki Jyothi Jalao
-Jeevan Ke In Andhiyaron Mey Sai Deep Jalao
-Sai Deep Jalao Sathya Sai Deep Jalao [ Prem Ki Jyothi ... ]
+Jeevan Ke In Andhiyaron Me Sai Deep Jalao
+Sai Deep Jalao Sathya Sai Deep Jalao
+Prem Ki Jyothi Jalao Sai Prem Ki Jyothi Jalao
 
 ## Lyrics (Devanagari)
 
 जीवन ज्योति तुम हो साई
 प्रेम की ज्योति जलाओ साई प्रेम की ज्योति जलाओ
-जीवन के इन अंधियारों मे साई दीप जलाओ
-साई दीप जलाओ सत्य साई दीप जलाओ [ प्रेम की ज्योति ... ]
+जीवन के इन अंधियारों में साई दीप जलाओ
+साई दीप जलाओ सत्य साई दीप जलाओ
+प्रेम की ज्योति जलाओ साई प्रेम की ज्योति जलाओ
 ## Meaning
 
-You are the Lamp of Life O Lord Sai, light in us the lamp of Love. Enlighten our life so we may cross the dark crevices of this turbulent world.
+O Sai, You are the lamp of Life that burns within us. Please light the lamp of Love in us to cross the dark crevices of this turbulent world.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Jaya Jaya Govinda Jaya Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-govinda-jaya-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QMvl-uI6ULY)
 
 ## Details
 
@@ -25,23 +27,25 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Jaya Jaya Govinda Jaya Nandalala
-Radha Lola Raasa Vilola
-Tribhuvana Paripala Deena Dayala [ Jaya Jaya Govinda ... ]
+Radha Lola Rasa Vilola
+Tribhuvana Paripala Deena Dayala
 Surdas Prabhu Karuna Sagara
-Meera Ke Prabhu Giridhara Naagara
+Meera Ke Prabhu Giridhara Nagara
 Bhaktha Sakha Bhagawan Gopala
+Deena Sakha Bhagwaan Gopala
 
 ## Lyrics (Devanagari)
 
 जय जय गोविंद जय नंदलाल
-राधा लोल रास विलोल
-त्रिभुवन परिपाल दीन दयाल [ जय जय गोविंद ... ]
+राधा लोल रस विलोल
+त्रिभुवन परिपाल दीन दयाल
 सूरदास प्रभु करुणा सागर
-मीरा के प्रभु गिरिधर नागर
+मीरा के प्रभु गिरिधर नगर
 भक्त सखा भगवान गोपाल
+दीन सखा भगवान गोपाल
 ## Meaning
 
-Victory to Lord Govinda (Krishna), the son of Nanda, and who is dear to Radha. Victory to the one who did the celestial dance with the Gopis (Raasa Leela), who nurtures the three worlds and who is compassionate towards the helpless. Lord Gopala is a friend to His devotees and is the Lord of devotees Surdas and Meera.
+Prostrations to Govinda, the son of Nanda, dear to Radha, who did the celestial dance with the Gopis, nurtures the three worlds and compassionate towards the helpless. Gopala is a friend to His devotees and Lord of devotees Surdas and Meera.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Simha Vahini Sai Narayani
+# Simhavahini Sai Narayani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/simha-vahini-sai-narayani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e3eyG2D3fMc)
 
 ## Details
 
@@ -17,22 +19,22 @@
 
 ## Lyrics
 
-Simha Vahini Sai Narayani
-Mata Maheshwari Durga Bhavani [ Simha Vahini ... ]
+Simhavahini Sai Narayani
+Mata Maheshwari Durga Bhavani
 Akhilandeshwari Jaya Jagat Janani
-Abhaya Pradayini Ananda Roopini
+Abhaya Pradayini Ananda Rupini
 Mangala Karini Moksha Pradayini
 
 ## Lyrics (Devanagari)
 
-सिंह वाहिनी साई नारायणी
-माता महेश्वरी दुर्गा भवानी [ सिंह वाहिनी ... ]
+सिंहवाहिनी साई नारायणी
+माता महेश्वरी दुर्गा भवानी
 अखिलाण्डेश्वरी जय जगत जननी
 अभय प्रदायिनी आनंद रूपिणी
 मंगल कारिणी मोक्ष प्रदायिनी
 ## Meaning
 
-Chant the name of Sai Narayani who rides on the Lion and who is known by many names as Maheshwari, Durga Bhavani, Akhilandeshwari, Jagat Janani, Abhaya Pradayini, Ananda Roopini, Mangala Karini and Moksha Pradayini.
+The Divine mother, supreme Goddess Durga (destroyer of misfortunes), who is seated on a lion shows the ultimate path to humanity. She is the very existence. She rules over the entire cosmos. She is the universal mother. In her blissful form she confers fearlessness to the devotees. She grants liberation and is the reason for all the auspiciousness. Mother Sai is verily the Universal mother.
 
 ## Audio
 

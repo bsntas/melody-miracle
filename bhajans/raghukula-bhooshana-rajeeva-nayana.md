@@ -1,6 +1,8 @@
-# Raghukula Bhooshana Rajeeva Nayana
+# Raghukula Bhushana Rajiva Nayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghukula-bhooshana-rajeeva-nayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=y6jrsvHgfeg)
 
 ## Details
 
@@ -24,11 +26,11 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 
 ## Lyrics
 
-Raghukula Bhooshana Rajeeva Nayana
+Raghukula Bhushana Rajiva Nayana
 Eshwaramba Nandana Sathya Sai Rama
 Janaki Vallabha Lavanya Rama
 Nirupama Sundara Sugunabhi Rama
-Prashanthi Nilaya Pavana Naama
+Prashanthi Nilaya Pavana Dhama
 Jaya Jaya Rama Prabhu Sai Rama
 
 ## Lyrics (Devanagari)
@@ -37,11 +39,11 @@ Jaya Jaya Rama Prabhu Sai Rama
 ईश्वराम्बा नंदन सत्य साई राम
 जानकी वल्लभ लावण्य राम
 निरुपम सुंदर सुगुणाभिराम
-प्रशांति निलय पावन नाम
+प्रशांति निलय पावन धाम
 जय जय राम प्रभु साई राम
 ## Meaning
 
-Glory to the jewel of the Raghu dynasty, the lotus-eyed Lord Rama. He is none other than the darling son of Mother Eshwaramba, Lord Sathya Sai. The beloved of Janaki (Sita), the exquisitely handsome Lord Rama, is beautifully-complexioned and the most virtuous. Victory to Lord Rama, who is verily our Lord Sai Rama, of the Holy abode, Prashanthi Nilayam.
+Glory to the jewel of the Raghu Dynasty, the Lotus-eyed Lord Rama. He is the darling son of Mother Eshwaramba, Lord Sathya Sai Rama. The beloved of Janaki (Sita), exquisitely handsome Lord Rama, who is beautifully-complexioned and the most virtuous. Victory to that Rama, who is our Lord Sai Rama, of the sacred Prashanthi Nilayam.
 
 ## Audio
 

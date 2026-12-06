@@ -1,6 +1,8 @@
 # Shiva Shiva Shambho Tandava Priyakara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shiva-shambho-tandava-priyakara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hdhdU5PMUKI)
 
 ## Details
 
@@ -25,21 +27,25 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 ## Lyrics
 
 Shiva Shiva Shambho Tandava Priyakara
-Bhava Bhava Bhairava Bhavani Shankara [ Shiva Shiva ... ]
-Hara Hara Bham Bham Bhola Maheshwara
+Bhava Bhava Bhairava Bhavani Shankara
+Hara Hara Bum Bum Bhola Maheshvara
 Dama Dama Damaru Natana Manohara
-Sathyam Shivam Sai Sundara
+Satyam Shivam Sai Sundara
 
 ## Lyrics (Devanagari)
 
 शिव शिव शम्भो तांडव प्रियकर
-भव भव भैरव भवानी शंकर [ शिव शिव ... ]
-हर हर बम बम भोला महेश्वर
+भव भव भैरव भवानी शंकर
+हर हर बूम बूम भोला महेश्वर
 डम डम डमरू नटन मनोहर
-सत्यम् शिवम् साई सुंदर
+सत्यम शिवम् साई सुंदर
 ## Meaning
 
-This song extols the attributes associated with Lord Sai who is none other than Lord Shiva. He is described as the one who loves Cosmic dance (Tandava Priyakara), simple in nature (Bhola) and personification of Truth (Sathyam), Goodness (Shivam) and Beauty (Sundaram).
+O Lord Shiva who loves the cosmic dance!
+O Lord of Bhavani (Parvathi) who destroys worldliness.
+The one who is easily pleased, and who drives our fears away.
+The one who is ever in ecstatic dance while playing His drum.
+He is Sai, the embodiment of Truth, Beauty and Auspiciousness
 
 ## Audio
 

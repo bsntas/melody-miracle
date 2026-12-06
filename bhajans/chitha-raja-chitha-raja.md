@@ -1,6 +1,8 @@
-# Chitha Raja Chitha Raja
+# Chitta Raja Chitta Raja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chitha-raja-chitha-raja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=obF8BXv0ndA)
 
 ## Details
 
@@ -23,22 +25,28 @@ Notes:* showing details for KapiThis Raga also uses G2 occasionally in the desce
 
 ## Lyrics
 
-Chitha Raja Chitha Raja
+Chitta Raja Chitta Raja
 Brindavana Ghana Mangala Charana
-Savari Surath Prema Bharana [ Chitha Raja ... ]
+Savali Surata Prema Bharana
+Chitta Raja Chitta Raja
 Roopa Manohara Murali Madhuvana
-Parthi Pureeshwara Chitha Raja Chitha Raja
+Parthi Pureeshwara Chitta Raja Chitta Raja
 
 ## Lyrics (Devanagari)
 
 चित्त राजा चित्त राजा
 बृन्दावन घन मंगल चरण
-सवारी सूरत प्रेम भरण [ चित्त राजा ... ]
+सावली सुरत प्रेम भरण
+चित्त राजा चित्त राजा
 रूप मनोहर मुरली मधुवन
 पर्ती पुरीश्वर चित्त राजा चित्त राजा
 ## Meaning
 
-O Sai, Lord of Parthi, You are the king of my mind (Chitha - the spiritual Heart). Your auspicious feet (when You incarnated as Lord Krishna) rambled the thick forests of Brindavan and made them auspicious. Your beautiful complexion captivates us and fills us with Love. O Lord of Parthi and King of my mind, You have a charming beautiful loving Lotus face. O holder of the Flute, You are the bestower of auspiciousness.
+O Ruler of the Heart! O Ruler of the Heart!
+The Dark One of Brindavan, whose feet are auspicious
+The One of dusky complexion who fills us with Love
+You are the One of enchanting form, who plays the flute in Madhuvan
+Oh Lord of Parthi, You are the Ruler of the Heart!
 
 ## Audio
 

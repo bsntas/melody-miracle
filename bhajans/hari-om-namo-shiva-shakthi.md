@@ -1,6 +1,8 @@
-# Hari Om Namo Shiva Shakthi
+# Hari Om Namo Shiva Shakti Namo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-om-namo-shiva-shakthi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SlDikEhSp68)
 
 ## Details
 
@@ -23,11 +25,11 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 ## Lyrics
 
-Hari Om Namo Shiva Shakthi Namo
+Hari Om Namo Shiva Shakti Namo
 Sadguru Sri Sathya Sai Namo
 Hari Om Namo Sita Rama Namo
 Jaya Sadguru Sri Sathya Sai Namo
-Hari Om Namo Radhey Shyam Namo
+Hari Om Namo Radhe Shyam Namo
 Jaya Sadguru Sri Sathya Sai Namo
 
 ## Lyrics (Devanagari)
@@ -40,7 +42,7 @@ Jaya Sadguru Sri Sathya Sai Namo
 जय सद्गुरु श्री सत्य साई नमो
 ## Meaning
 
-Let us offer our salutations to our sacred preceptor Sathya Sai who is none other than the incarnation of Shiva and Energy Principle Shakthi, Sita Rama as well as Radhey Shyam.
+Let us offer our salutations to our sacred preceptor Sathya Sai who is none other than the incarnation of Shiva and Energy principle Shakti, Lord Ram with His consort mother Sita and Lord Krishna with Radha.
 
 ## Audio
 

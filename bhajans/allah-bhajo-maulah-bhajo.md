@@ -1,6 +1,8 @@
-# Allah Bhajo Maulah Bhajo
+# Allah Bhajo Maula Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/allah-bhajo-maulah-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Fx22mXdtD88)
 
 ## Details
 
@@ -24,10 +26,10 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 
 ## Lyrics
 
-Allah Bhajo Maulah Bhajo Hey Allah Sai Bhagawan
+Allah Bhajo Maula Bhajo Hey Allah Sai Bhagawan
 Ram Bhajo Hey Krishna Bhajo Hey Rama Krishna Bhagawan
 Nanak Bhajo Gautam Bhajo Hey Buddha Sai Bhagawan
-Yesu Bhajo Zohrashtra Bhajo Hey Mahavir Bhagawan
+Yeshu Bhajo Zoroastra Bhajo Hey Mahaveer Bhagawan
 Sai Bhajo Shirdi Sai Bhajo Hey Shirdi Sai Bhagawan
 Sathya Bhajo Sathya Sai Bhajo Hey Sathya Sai Bhagawan
 
@@ -36,12 +38,12 @@ Sathya Bhajo Sathya Sai Bhajo Hey Sathya Sai Bhagawan
 अल्लाह भजो मौला भजो हे अल्लाह साई भगवान
 राम भजो हे कृष्ण भजो हे राम कृष्ण भगवान
 नानक भजो गौतम भजो हे बुद्ध साई भगवान
-येसु भजो ज़ोहराष्ट्र भजो हे महावीर भगवान
+येशु भजो ज़ोरोस्ट्र भजो हे महावीर भगवान
 साई भजो शिरडी साई भजो हे शिरडी साई भगवान
 सत्य भजो सत्य साई भजो हे सत्य साई भगवान
 ## Meaning
 
-Chant the divine names of the Lord - Allah, Rama, Krishna, Guru Nanak, Buddha, Zohrashtra, Mahavir, Shirdi Sai and Sathya Sai.
+Chant the divine names of God - Allah, Maula, Rama, Krishna, Nanak, Buddha, Zoroaster, Mahaveera, Shirdi Sai and Sathya Sai.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Murali Gaana Lola Nanda Gopa
+# Murali Gaana Lola Nanda Gopa Bala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/murali-gaana-lola-nanda-gopa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oUn0uqB6i6E)
 
 ## Details
 
@@ -23,22 +25,29 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 
 ## Lyrics
 
-Murali Gaana Lola Nanda Gopa Bala Raavo Raavo Radha Lola Radha Lola
+Murali Gaana Lola Nanda Gopa Bala
+Ravo Ravo Radha Lola Radha Lola
 Treta Yugamuna Sita Ramudai
 Dwapara Yugamuna Radha Loludai
-Geetanu Drapina Taraka Naamudai
-Yuga Yuga Manduna Kaguroopa Dariyai
+Geetanu Trapina Taraka Namudai
+Yuga Yuga Manduna Tagurupadhariyai
 
 ## Lyrics (Telugu)
 
-మురళి గాన లోల నంద గోప బాల రావో రావో రాధ లోల రాధ లోల
+మురళి గాన లోల నంద గోప బాల
+రావో రావో రాధ లోల రాధ లోల
 త్రేతా యుగమున సీత రాముడై
 ద్వాపర యుగమున రాధ లోలుడై
-గీతను ద్రాపిన తారక నాముడై
-యుగ యుగ మందున కాగురూప ధరియై
+గీతను తెరపైన తారక నాముడై
+యుగ యుగ మందున తగురూపధారియై
 ## Meaning
 
-Welcome O Lord Krishna, Nanda's Son, the beloved of Radha. In the Age of Treta, You incarnated as Rama. In the Age of Dwapara, You enchanted Radha and taught the Sacred Hymn of Bhagavad Geetha. You are the liberator of humanity and in every Age You are the most beautiful one to look at.
+O enchanting Player of the flute, the cow-herd Boy, Son of Nanda
+Come, come, the joy of Radha
+In the Treta Yuga, You incarnated as Sita Rama
+In the Dwapara Yuga, You were the Beloved of Radha
+And the Saviour who taught the Gita.
+Age after age You assumed the most beautiful perfect divine form to look at.
 
 ## Audio
 

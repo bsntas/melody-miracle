@@ -1,6 +1,8 @@
 # Raksha Raksha Jagadeeshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raksha-raksha-jagadeeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HYsmQp-3xqo)
 
 ## Details
 
@@ -24,14 +26,14 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 ## Lyrics
 
 Raksha Raksha Jagadeeshwara
-Parthi Puri Parameshwara
-Paahi Paahi Parameshwara
+Parthipuri Parameshwara
+Pahi Pahi Parameshwara
 Dehi Dehi Tava Pada Seva
 
 ## Lyrics (Devanagari)
 
 रक्षा रक्षा जगदीश्वर
-पर्ती पुरी परमेश्वर
+पर्तीपुरी परमेश्वर
 पाहि पाहि परमेश्वर
 देहि देहि तव पद सेवा
 ## Meaning

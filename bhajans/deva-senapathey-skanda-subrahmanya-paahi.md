@@ -1,6 +1,8 @@
-# Deva Senapathey Skanda Subrahmanya Paahi
+# Deva Senapate Skanda Subrahmanya Pahimam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/deva-senapathey-skanda-subrahmanya-paahi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mWBtiHTW5ew)
 
 ## Details
 
@@ -24,20 +26,23 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 
 ## Lyrics
 
-Deva Senapathey Skanda Subrahmanya Paahi Maam
-Paahi Parameshwara Skanda Subrahmanya Paahi Maam
+Deva Senapate Skanda Subrahmanya Pahimam
+Pahi Parameshwaratmaja Skanda Subrahmanya Pahimam
 Subrahmanya Shanmukha Natha
-Sai Natha Karuna Sindho [ Paahi Parameshwara ... ]
+Sai Natha Karuna Sindho
+Pahi Parameshwaratmaja Skanda Subrahmanya Pahimam
 
 ## Lyrics (Devanagari)
 
-देव सेनापते स्कन्द सुब्रह्मण्य पाहि माम्
-पाहि परमेश्वर स्कन्द सुब्रह्मण्य पाहि माम्
+देव सेनापति स्कन्द सुब्रह्मण्य पाहिमाम
+पाहि परमेश्वरात्मज स्कन्द सुब्रह्मण्य पाहिमाम
 सुब्रह्मण्य षण्मुख नाथ
-साई नाथ करुणा सिन्धो [ पाहि परमेश्वर ... ]
+साई नाथ करुणा सिन्धो
+पाहि परमेश्वरात्मज स्कन्द सुब्रह्मण्य पाहिमाम
 ## Meaning
 
-O Lord Subrahmanya (son of Shiva), the chief of the battalion of Gods (Devas), protect us. O Skanda, the Supreme God, protect us. Protect us, O Lord with six faces, You have incarnated as Lord Sai, the embodiment of kindness.
+O Subrahmanya!, the divine son of Lord Shiva and the commander-in-chief of the battalion of Gods  protect us always.
+O Subrahmanya! The Lord with 6 faces (Shanmukha Natha)! The very same Lord Sai Natha, the ocean of Compassion!!
 
 ## Audio
 

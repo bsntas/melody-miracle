@@ -1,6 +1,8 @@
 # Jaya Ho Nataraj
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ho-nataraj)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Mfpdq_EBXj8)
 
 ## Details
 
@@ -26,20 +28,20 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 Jaya Ho Nataraj (2)
 Gangadhara Shambho Hey Nataraj
-Phaala Lochana Paahi Murari
-Haalaahala Dhara Hey Tripurari
+Phala Lochana Pahi Murari
+Halahala Dhara Hey Tripurari
 Jaya Ho Nataraj
 
 ## Lyrics (Devanagari)
 
 जय हो नटराज (2)
 गंगाधर शम्भो हे नटराज
-फाल लोचन पाहि मुरारी
-हालाहल धर हे त्रिपुरारी
+फल लोचन पाहि मुरारी
+हलाहल धर हे त्रिपुरारी
 जय हो नटराज
 ## Meaning
 
-Victory to the Lord of dance, Lord Shiva, who holds Mother Ganges in His matted locks, the one who has the third eye of wisdom. Protect me, O Lord, the one who destroyed the three cities created by the demons and the one who holds the poison in His throat.
+Victory to the Lord of dance, who holds Mother Ganges in his matted locks, the one who has the third eye of wisdom. Protect me O Lord who destroyed the three cities created by the demons and holds the poison in His throat.
 
 ## Audio
 

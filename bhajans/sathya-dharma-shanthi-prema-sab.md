@@ -1,6 +1,8 @@
-# Sathya Dharma Shanthi Prema Sab
+# Sathya Dharma Shanti Prema Sab Ko Deejo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-dharma-shanthi-prema-sab)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AC60jUQw3So)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Sathya Dharma Shanthi Prema Sab Ko Deejo
-Sathya Dharma Shanthi Prema Swaroopa Aap Hai
-Sathya Dharma Shanthi Prema Jeevan Ka Marm Hai
+Sathya Dharma Shanti Prema Sab Ko Deejo
+Sathya Dharma Shanti Prema Swarup Aap Hai
+Sathya Dharma Shanti Prema Jeevan Ka Marm Hai
 Guru Dev Guru Dev (2)
 
 ## Lyrics (Devanagari)
 
 सत्य धर्म शांति प्रेम सब को दीजो
-सत्य धर्म शांति प्रेम स्वरूप आप है
+सत्य धर्म शांति प्रेम स्वरुप आप है
 सत्य धर्म शांति प्रेम जीवन का मर्म है
 गुरु देव गुरु देव (2)
 ## Meaning
 
-O Lord Sai, our Divine Preceptor, You are the personification of Truth, Righteousness, Peace and Love, which are the foundations of this human life.
+O Lord Sai, our Divine Preceptor. You are the personification of Truth, Peace, Love and Harmony, which are the foundations of this human life.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Govinda Gopala Hey Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-gopala-hey-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vZm8hM7P1Pw)
 
 ## Details
 
@@ -27,18 +29,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 Govinda Gopala Hey Nandalala
 Radhey Gopala Gopi Gopala
-Meera Ke Natha Prabhu Murali Gopala
-Govardhanodhara Gopala Bala [ Radhey Gopala ... ]
+Meera Ke Nath Prabhu Murali Gopala
+Govardhanodhara Gopala Bala
+Radhey Gopala Gopi Gopala
 
 ## Lyrics (Devanagari)
 
 गोविंद गोपाल हे नंदलाल
 राधे गोपाल गोपी गोपाल
 मीरा के नाथ प्रभु मुरली गोपाल
-गोवर्धनोद्धार गोपाल बाल [ राधे गोपाल ... ]
+गोवर्धनोद्धार गोपाल बाल
+राधे गोपाल गोपी गोपाल
 ## Meaning
 
-Glory to Lord Krishna also known as Govinda, Gopala, and the one who is the son of Nanda. Glory to the Lord of Radha, Meera and the Gopis. Glory to the one who plays the flute and the one who lifted the Govardhana mountain.
+Glory to Lord Krishna who is also called Govinda, Gopala and Nandalala. You are the Lord of Radha, Meera and the Gopis of Brindavan. Glory to the one who plays the flute and who lifted the Govardhana Mountain.
 
 ## Audio
 

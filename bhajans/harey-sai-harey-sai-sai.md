@@ -1,6 +1,8 @@
-# Harey Sai Harey Sai Sai
+# Hare Sai Hare Sai Sai Sai Hare Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/harey-sai-harey-sai-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=D2met0aajrc)
 
 ## Details
 
@@ -24,24 +26,26 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Harey Sai Harey Sai Sai Sai Harey Harey
-Harey Baba Harey Baba Bala Baba Harey Harey [ Harey Sai ... ]
-Achyutham Keshavam Rama Narayanam
-Krishna Damodaram Vasudevam Bhajey
+Hare Sai Hare Sai Sai Sai Hare Hare
+Hare Baba Hare Baba Sai Baba Hare Hare
+Hare Sai Hare Sai Sai Sai Hare Hare
+Achutam Keshavam Rama Narayanam
+Krishna Damodaram Vasudevam Bhaje
 Sridharam Madhavam Gopika Vallabham
-Sadguru Nayakam Sai Ramam Bhajey
+Sadguru Nayakam Sai Natham Bhaje
 
 ## Lyrics (Devanagari)
 
 हरे साई हरे साई साई साई हरे हरे
-हरे बाबा हरे बाबा बाल बाबा हरे हरे [ हरे साई ... ]
-अच्युतम् केशवम् राम नारायणं
+हरे बाबा हरे बाबा साई बाबा हरे हरे
+हरे साई हरे साई साई साई हरे हरे
+अच्युतम केशवम् राम नारायणं
 कृष्ण दामोदरं वासुदेवं भजे
 श्रीधरम् माधवं गोपिका वल्लभं
-सद्गुरु नायकम् साई रामम् भजे
+सद्गुरु नायकम् साई नाथम् भजे
 ## Meaning
 
-Chant various names of the Lord Krishna - Achyutha, Keshava, Rama, Narayana, Damodara, Vasudeva, Sridhara and Madhava. Glory to the Lord of the Gopis who has incarnated as our sacred preceptor, Lord Sathya Sai.
+Chant the holy names  Sai Baba, Achyuta (one without a fall), Keshav (slayer of keshi), Rama (source of divine effulgence) Narayan (ultimate path of humanity), Krishna(divinely attractive), Damodar (one who is bound by rope), Vasudeva ( lord of wealth), Sridhar ( lord of auspiciousness), Madhava (destroyer of ignorance), Gopi vallabaha ( lord of cowherds), Sadhguru ( divine master who uplifts devotees), Sainatha (Lord Sai).
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Hey Sai Jagannatha Hey Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-sai-jagannatha-hey-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=By52vi8z_M0)
 
 ## Details
 
@@ -38,7 +40,7 @@ Hey Shirdi Jagannatha Hey Parthi Jagannatha Hey Sai Jagannatha
 हे शिरडी जगन्नाथ हे पर्ती जगन्नाथ हे साई जगन्नाथ
 ## Meaning
 
-Repeat the sacred name of Sai, the Lord of the Universe, the refuge of the forlorn, the ocean of compassion and the one who dwells at Shirdi and Parthi.
+Repeat the sacred name of Sai the Lord of the Universe, the refuge of the forlorn, the Ocean of compassion and the One who dwells at Shirdi and Parthi.
 
 ## Audio
 

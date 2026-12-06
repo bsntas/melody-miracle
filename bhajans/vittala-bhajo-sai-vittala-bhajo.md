@@ -1,6 +1,8 @@
-# Vittala Bhajo Sai Vittala Bhajo
+# Vitthala Bhajo Sai Vitthala Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vittala-bhajo-sai-vittala-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VP0qOUXaLTs)
 
 ## Details
 
@@ -24,9 +26,9 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 ## Lyrics
 
-Vittala Bhajo Sai Vittala Bhajo (2)
-Pandari Natha Panduranga Vittala Bhajo
-Parthi Vasa Sai Deva Vittala Bhajo
+Vitthala Bhajo Sai Vitthala Bhajo (2)
+Pandhari Natha Panduranga Vitthala Bhajo
+Parthi Vasa Sai Deva Vitthala Bhajo
 
 ## Lyrics (Devanagari)
 
@@ -35,7 +37,7 @@ Parthi Vasa Sai Deva Vittala Bhajo
 पर्ती वास साई देव विट्ठल भजो
 ## Meaning
 
-Sing the glory of the Lord Vittala, also known as Panduranga, the Lord of Pandharpur and who is none other than Lord Sai residing in Parthi.
+Sing the glory of the Lord Vitthala, also known as Panduranga, the Lord of Pandharpur and who is none other than Lord Sai residing in Parthi.
 
 ## Audio
 

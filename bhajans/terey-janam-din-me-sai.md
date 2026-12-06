@@ -34,6 +34,15 @@ Dhanya Ho Eshwaramba Merey Sai Ko Tumne Janma
 Teyis November Ko Baba Sai Bhajan Aur Gaan Karenge
 Happy Birthday To You Sai Rama Happy Birthday To You Sai Baba
 
+## Lyrics (Devanagari)
+
+तेरे जनम दिन में साई तुझे कोटि प्रणाम करेंगे
+तुझे कोटि प्रणाम करेंगे तुझे कोटि प्रणाम करेंगे [ तेरे जनम ... ]
+तेरी जन्म भूमि में साई आए बिछड़े बहन और भाई
+तेरी पूजा करने बाबा तेरी प्रशांति में आएंगे [ तेरे जनम ... ]
+धन्य हो ईश्वराम्बा मेरे साई को तुमने जन्म
+तेईस november को बाबा साई भजन और गान करेंगे
+Happy Birthday To You Sai Rama Happy Birthday To You Sai Baba
 ## Meaning
 
 O Lord Sai, we bow to You a million times on Your Birthday. We, brothers and sisters, will congregate in Prashanthi, Your birth place, to worship You. Blessed Mother Eshwaramba gave birth to my Sai on November 23rd, so that I may sing His praises.

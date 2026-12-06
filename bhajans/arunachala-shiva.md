@@ -42,7 +42,7 @@ Hara Hara Shankara Sai Shiva Shiva Shankara Sai
 हर हर शंकर साई शिव शिव शंकर साई
 ## Meaning
 
-Glory to Lord Shiva who resides in the Arunachala Hill, along with His consort, Mother Parvathi. The crescent moon adorns His locks of hair where He holds the Holy river Ganga. He is none other than our beloved Lord Sai, residing in Puttaparthi.
+O Shiva, You are the resident of Arunachala (Tiruvannamalai) and in the form of imperishable Atma Linga - an effulgent symbol of Lord Shiva. O Sai Shiva, the One who bestows peace and happiness in this and the higher world, salutations to Thee. We bow to
 
 ## Media Centre
 
@@ -60,6 +60,7 @@ Glory to Lord Shiva who resides in the Arunachala Hill, along with His consort, 
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_266_ARUNACHAL_SHIV.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-5f6d81e29e4c999cabb089c4)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_87_ARUNACHALA_ARUNACHALA_SHIVA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_103_ARUNACHAL_SHIV.mp3) · [Source](https://www.sssmediacentre.org/listen/arunachala-shiva-5f6d81e29e4c999cabb089c5)
+- Filled in from here: Meaning
 
 ## Video
 

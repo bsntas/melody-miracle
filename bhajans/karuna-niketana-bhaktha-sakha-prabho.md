@@ -1,6 +1,8 @@
-# Karuna Niketana Bhaktha Sakha Prabho
+# Karuna Niketana Bhaktha Sakha Prabhu
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/karuna-niketana-bhaktha-sakha-prabho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=uADtASmorDo)
 
 ## Details
 
@@ -24,24 +26,26 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 ## Lyrics
 
-Karuna Niketana Bhaktha Sakha Prabho
-Sharan Mey Lo Bhagawan
+Karuna Niketana Bhaktha Sakha Prabhu
+Sharan Mein Lo Bhagawan
 Dukha Bhanjana Sri Ram
 Tribhuvana Sanchari Jyothi Swaroopa
 Nithya Niranjana Ram
-Adi Ananth Hey Prema Swaroopa [ Dukha Bhanjana ... ]
+Adi Ananth Hey Prema Swarupa
+Dukha Bhanjana Sri Ram
 
 ## Lyrics (Devanagari)
 
-करुणा निकेतन भक्त सखा प्रभो
-शरण मे लो भगवान
+करुणा निकेतन भक्त सखा प्रभु
+शरण में लो भगवान
 दुख भंजन श्री राम
 त्रिभुवन संचारी ज्योति स्वरूप
 नित्य निरंजन राम
-आदि अनंत हे प्रेम स्वरूप [ दुख भंजन ... ]
+आदि अनंत हे प्रेम स्वरूप
+दुख भंजन श्री राम
 ## Meaning
 
-O Lord Rama, the ever Compassionate one, the real friend of the devotee and destroyer of sorrow, I seek refuge in You. You move around the three worlds, ever pure, You are both the beginning and the end. You are the very embodiment of Love.
+Oh Rama the ever Compassionate one, the real friend of the devotee and destroyer of sorrow, I seek refuge in you. You move around the three worlds, ever pure, you are both the beginning and the end. You are also the embodiment of love.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Sarva Mangala Sai Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sarva-mangala-sai-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hGAK4JQSKJE)
 
 ## Details
 
@@ -25,7 +27,8 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 ## Lyrics
 
 Sarva Mangala Sai Janani
-Parthi Nivasini Parama Shivani [ Sarva Mangala ... ]
+Parthi Nivasini Parama Shivani
+Sarva Mangala Sai Janani
 Mata Maheshwari Durga Bhavani
 Adi Parashakthi Sai Narayani
 Jagadodharini Bhava Bhaya Harini
@@ -33,13 +36,14 @@ Jagadodharini Bhava Bhaya Harini
 ## Lyrics (Devanagari)
 
 सर्व मंगल साई जननी
-पर्ती निवासिनी परम शिवानी [ सर्व मंगल ... ]
+पर्ती निवासिनी परम शिवानी
+सर्व मंगल साई जननी
 माता महेश्वरी दुर्गा भवानी
 आदि पराशक्ति साई नारायणी
 जगदुद्धारिणी भव भय हरिणी
 ## Meaning
 
-Glory to Mother Sai, the most auspicious one residing in Parthi, who is verily Mother Parvathi, the consort of Lord Shiva. She is worshipped by names like Shivani, Durga, Maheshwari, and Parashakthi. She bestows liberation and destroys the fear of birth and death.
+This bhajan praises Mother Sai residing in Parthi, who is none other than Goddess Durga (with other names like Shivani, Maheshwari, Parashakthi, all depicting the Consort of Shiva) as the most auspicious One and the One who destroys the fears of this materialistic world.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Rama Sumira Man Rama Sumira
+# Ram Sumira Man Ram Sumira Man
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-sumira-man-rama-sumira)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n1AoCqjDd9I)
 
 ## Details
 
@@ -24,12 +26,12 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Rama Sumira Man Rama Sumira Man
-Rama Sumira Man Ram
+Ram Sumira Man Ram Sumira Man
+Ram Sumira Man Ram
 Janaki Vallabha Dasharatha Nandana
 Ramachandra Sri Ram
 Bhaja Mana Sita Ram Ram Bhaja Mana Sita Ram
-Bhaja Mana Radhey Shyam Shyam Bhaja Mana Radhey Shyam
+Bhaja Mana Radhe Shyam Shyam Bhaja Mana Radhe Shyam
 Bhaja Mana Sai Ram Ram Bhaja Mana Sai Ram
 
 ## Lyrics (Devanagari)
@@ -43,7 +45,7 @@ Bhaja Mana Sai Ram Ram Bhaja Mana Sai Ram
 भज मन साई राम राम भज मन साई राम
 ## Meaning
 
-O mind, chant the name of Lord Rama, the beloved of Sita and the son of King Dasharatha. Worship, O mind, Lord Rama, Lord Krishna and Lord Sai.
+O mind, chant the name of Lord Rama, the beloved of Sita and the son of King Dasharatha. Worship, Oh mind, Lord Rama, Lord Krishna and Lord Sai.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Sai Naam Bolo Sathya Sai
+# Sai Nam Bolo Sathya Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-naam-bolo-sathya-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ef842UB28Lc)
 
 ## Details
 
@@ -24,20 +26,23 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Sai Naam Bolo Sathya Sai Naam Bolo
-Sai Madhava Sai Keshava Sri Hari Naam Bolo [ Sai Naam ... ]
-Allah Eshwar Eesa Masiha
-Buddha Mahavira Naam [ Sai Madhava ... ]
+Sai Nam Bolo Sathya Sai Nam Bolo
+Sai Madhava Sai Keshava Sri Hari Nam Bolo
+Allah Eshwar Eesa Maseenha
+Buddha Mahaveer Nam
+Sai Madhava Sai Keshava Sri Hari Nam Bolo
 
 ## Lyrics (Devanagari)
 
 साई नाम बोलो सत्य साई नाम बोलो
-साई माधव साई केशव श्री हरि नाम बोलो [ साई नाम ... ]
+साई माधव साई केशव श्री हरि नाम बोलो
 अल्लाह ईश्वर ईसा मसीह
-बुद्ध महावीर नाम [ साई माधव ... ]
+बुद्ध महावीर नाम
+साई माधव साई केशव श्री हरि नाम बोलो
 ## Meaning
 
-Chant the name of our dear Lord Sathya Sai. Chant the divine names Madhava, Keshava and Hari (names of Lord Vishnu). Chant the name of Allah, Eshwar, Yesu, Buddha and Mahavir.
+Chant the divine names of Lord Sathya Sai, Madhava, Keshava and Sri Hari!
+Chant the holy names of Allah, Eshwar, Eesa(Jesus), Maseenha, Buddha and Mahaveer!
 
 ## Audio
 

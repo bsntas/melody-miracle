@@ -1,6 +1,8 @@
 # Om Shivaya Om Shivaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-shivaya-om-shivaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AndQpOkR07s)
 
 ## Details
 
@@ -25,15 +27,15 @@ Lowest Note: p / G (lower octave)Highest Note: G2 / E* Western notes are in the 
 ## Lyrics
 
 Om Shivaya Om Shivaya
-Shambho Shankara Om Shivaya (3)
+Shambho Shankara Om Shivaya
 
 ## Lyrics (Devanagari)
 
 ॐ शिवाय ॐ शिवाय
-शम्भो शंकर ॐ शिवाय (3)
+शम्भो शंकर ॐ शिवाय
 ## Meaning
 
-Bow down to Lord Shiva who gives happiness and prosperity and who is the bestower of good. We offer humble prayers to Lord Shankara who grants auspiciousness and Lord Shiva who grants sustenance to be submerged in universal consciousness.
+We bow down to Thee, who gives happiness and prosperity, bestower of good. We offer humble prayers to Lord Shankara who grants auspiciousness and Lord Shiva who grants sustenance to be submerged in universal consciousness.
 
 ## Audio
 

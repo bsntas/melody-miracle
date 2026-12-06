@@ -1,6 +1,8 @@
 # Jai Ganaraya Sri Ganaraya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-ganaraya-sri-ganaraya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=NxkjIQqNqo4)
 
 ## Details
 
@@ -25,10 +27,10 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 
 Jai Ganaraya Sri Ganaraya
 Jai Ganaraya Sri Ganaraya Mangala Murthy Moriya
-Siddhi Vinayaka Mangala Daata
+Siddhi Vinayaka Mangala Data
 Ashta Vinayaka Mangala Dayaka Mangala Murthy Moriya
-Sindhura Vadana Pankaja Charana
-Sindhura Vadana Pankaja Charana Ganapathi Bappa Moriya
+Sindura Vadana Pankaja Charana
+Sindura Vadana Pankaja Charana Ganapathi Bappa Moriya
 
 ## Lyrics (Devanagari)
 
@@ -40,7 +42,7 @@ Sindhura Vadana Pankaja Charana Ganapathi Bappa Moriya
 सिंदूर वदन पंकज चरण गणपति बाप्पा मोरया
 ## Meaning
 
-Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and is also the personification of auspiciousness. Salutations at Thy lotus feet, O elephant-faced Lord.
+Victory to Lord Ganesha, the leader of Shiva's army (Ganas), who confers and is also the personification of auspiciousness. Salutations at Thy lotus feet, O elephant-faced Lord.
 
 ## Audio
 

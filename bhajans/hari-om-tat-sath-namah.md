@@ -1,6 +1,8 @@
-# Hari Om Tat Sath Namah
+# Hari Om Tat Sat Namah Shivaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-om-tat-sath-namah)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=st7dT36HtSI)
 
 ## Details
 
@@ -24,30 +26,26 @@ Lowest Note: p / G (lower octave)Highest Note: R1 / C# (higher octave)* Western 
 
 ## Lyrics
 
-Hari Om Tat Sath Namah Shivaya
-Sai Om Tat Sath Namah Shivaya [ Hari Om ... ]
+Hari Om Tat Sat Namah Shivaya
+Sai Om Tat Sat Namah Shivaya
 Shiva Shiva Shivaya Namah Shivaya
-Sai Om Tat Sath Namah Shivaya
-Hari Om Tat Sath Namah Shivaya
-Sai Om Tat Sath Namah Shivaya
-Shiva Shiva Shivaya Namah Shivaya
-Hari Om Tat Sath Namah Shivaya
-Sai Om Tat Sath Namah Shivaya
+Sai Om Tat Sat Namah Shivaya
 
 ## Lyrics (Devanagari)
 
 हरि ॐ तत् सत् नमः शिवाय
-साई ॐ तत् सत् नमः शिवाय [ हरि ॐ ... ]
-शिव शिव शिवाय नमः शिवाय
-साई ॐ तत् सत् नमः शिवाय
-हरि ॐ तत् सत् नमः शिवाय
 साई ॐ तत् सत् नमः शिवाय
 शिव शिव शिवाय नमः शिवाय
-हरि ॐ तत् सत् नमः शिवाय
 साई ॐ तत् सत् नमः शिवाय
 ## Meaning
 
-Understand O Mind, the Mantra 'Namah Shivaya' is the embodiment of that Supreme Effulgent Consciousness. Lord Shiva Himself is the embodiment of that Supreme Effulgent Consciousness.
+Oh Lord Shiva! The universal absolute principle of this Universe! You are the primordial One! Salutations to You, Lord Shiva, the embodiment of auspiciousness.
+
+O Lord Sai! You are the same Lord Shiva, the embodiment of the universal consciousness that pervades this cosmos! You are the only reality, the absolute Truth, the primordial One!
+
+Salutations to You, again and again, Oh Lord Shiva, the most auspicious One!
+
+Oh Lord Sai Shiva, our obeisance to You! You are the only true reality of this Universe. You are the One who is the beginning and who has always been there and pervades this entire cosmos. You are auspiciousness incarnate.
 
 ## Audio
 

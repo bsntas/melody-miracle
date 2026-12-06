@@ -1,6 +1,8 @@
-# Jai Santoshi Ma Jai Jai
+# Jai Santoshi Maa Jai Jai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-santoshi-ma-jai-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qiV0ihp0WZ8)
 
 ## Details
 
@@ -23,18 +25,18 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 
 ## Lyrics
 
-Jai Santoshi Ma Jai Jai Sai Ma (3)
-Mangala Karini Ma Sai Sankata Harini Ma
-Triloka Palini Ma Sai Trishoola Dharini Ma
+Jai Santoshi Maa Jai Jai Sai Maa (3)
+Mangala Karini Maa Sai, Sankata Harini Maa
+Thriloka Palini Maa Sai, Trishuladharini Maa
 
 ## Lyrics (Devanagari)
 
 जय संतोषी माँ जय जय साई माँ (3)
-मंगल कारिणी माँ साई संकट हरिणी माँ
-त्रिलोक पालिनी माँ साई त्रिशूल धारिणी माँ
+मंगल कारिणी माँ साई, संकट हरिणी माँ
+त्रिलोक पालिनी माँ साई, त्रिशूलधारिणी माँ
 ## Meaning
 
-Glory be to Mother Santoshi, who removes misfortune of Her devotees and promotes their welfare. She holds the mighty Trident in Her hand and sustains the three worlds.
+Victory to Thee, O Mother. Victory to Thee, Mother, the bestower of auspiciousness. Thou art the protector of the three worlds (earth, heaven and nether world). Victory to the One who wields the trident.
 
 ## Audio
 

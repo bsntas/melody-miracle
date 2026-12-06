@@ -1,6 +1,8 @@
-# Prema Swaroopini Janani Ma
+# Premaswaroopini Janani Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prema-swaroopini-janani-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EJCpgTxeHYA)
 
 ## Details
 
@@ -24,19 +26,27 @@ Lowest Note: d2 / A (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Prema Swaroopini Janani Ma
-Charana Namostuthey Sai Ma [ Prema Swaroopini ... ]
-Jagadambe Krupakari Sai Ma
-Karunamayi Janani Sai Ma
-Tribhuvana Palini Sai Ma [ Charana Namostuthey ... ]
+Premaswaroopini Janani Maa
+Charan Namostute Sai Maa
+Jagadambe Krupakari Sai Maa
+Karunamayi Janani Sai Maa
+Tribhuvana Paalini Sai Maa
+Charan Namostute Sai Maa
+
+Vocals : Ms Malavika
+Flute : Sri Pramod Umapathi
 
 ## Lyrics (Devanagari)
 
-प्रेम स्वरूपिणी जननी माँ
-चरण नमोस्तुते साई माँ [ प्रेम स्वरूपिणी ... ]
+प्रेमस्वरूपिणी जननी माँ
+चरण नमोस्तुते साई माँ
 जगदम्बे कृपाकरी साई माँ
 करुणामयी जननी साई माँ
-त्रिभुवन पालिनी साई माँ [ चरण नमोस्तुते ... ]
+त्रिभुवन पालिनी साई माँ
+चरण नमोस्तुते साई माँ
+
+vocals : ms मालविका
+flute : श्री प्रमोद उमापति
 ## Meaning
 
 You are embodiment of Divine Love, O Sai, Mother of the Universe. Humble salutations at Your Holy Feet. Please have compassion for me, O Divine Mother of the three worlds.

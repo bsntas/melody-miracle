@@ -1,6 +1,8 @@
-# Kaalatheethaya Siddhi Roopaya Yogeshwaraya Namo
+# Kalatitaya Siddhi Rupaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kaalatheethaya-siddhi-roopaya-yogeshwaraya-namo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=53JSdhTdF70)
 
 ## Details
 
@@ -25,20 +27,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Kaalatheethaya Siddhi Roopaya Yogeshwaraya Namo
-Jagat Vitaya Vishwa Roopaya
-(Sathya) Sayeeshwaraya Namo
+Kalatitaya Siddhi Rupaya
+Yogishwaraya Namo
+Jagat Hithaya Vishwa Rupaya
+Sayeeshwaraya Namo
 Om Namah Shivaya Shivaya Namah Om (5)
 
 ## Lyrics (Devanagari)
 
-कालातीताय सिद्धि रूपाय योगेश्वराय नमो
-जगत विटाय विश्व रूपाय
-(सत्य) साईश्वराय नमो
+कालातीताय सिद्धि रूपाय
+योगीश्वराय नमो
+जगत हिताय विश्व रूपाय
+साईश्वराय नमो
 ॐ नमः शिवाय शिवाय नमः ॐ (5)
 ## Meaning
 
-We bow to the Lord of Yogis, Lord Sai who is beyond time and who is the embodiment of supreme power. We bow to Lord Sai, the provider of the world, the one who has the Universe as His form, who is verily Lord Shiva and the embodiment of Om.
+We bow to the Lord of Yogis, to the one who is beyond time and considerate. We bow to Lord Sai who has the Universe as His form, to Lord Sri Sathya Sai who is Lord Shiva, the embodiment of OM.
 
 ## Audio
 

@@ -38,7 +38,7 @@ Bhaja Govindam Bhaja Govindam Bhaja Govindam Bhajorey (2)
 भज गोविंदम् भज गोविंदम् भज गोविंदम् भजो रे (2)
 ## Meaning
 
-O Mind, worship the name of Lord Krishna and Gopala. The son of Yadu dynasty bestows liberation to devotees. Chant the name Govinda.
+O Mind, worship the name of Lord Krishna and Gopala. The son of Yadu dynasty bestows liberation to devotees. Chant the name Govinda.
 
 ## Audio
 
@@ -52,6 +52,7 @@ O Mind, worship the name of Lord Krishna and Gopala. The son of Yadu dynasty 
 - **Prasanthi Mandir** (17 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_17_08_KRISHNA_BHAJA_MANA_KRISHNA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-5f6d81e29e4c999cabb08a21)
 - **Prasanthi Mandir** (25 Mar 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_03_25M_07_KRISHNA_LU_BHAJAMANA_KRISHNA_GOPAL.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-5f6d81e29e4c999cabb08a20)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694169445167.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-krishna-gopal-sung-by-s-ravi-kumar)
+- Filled in from here: Meaning
 
 ---
 

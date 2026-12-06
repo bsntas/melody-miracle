@@ -1,6 +1,8 @@
 # Om Namah Shivaya Namo Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-namah-shivaya-namo-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Gpq8ZMVwhH8)
 
 ## Details
 
@@ -30,7 +32,7 @@ Om Namah Shivaya Namo Narayana (4)
 ॐ नमः शिवाय नमो नारायण (4)
 ## Meaning
 
-Chant the sacred mantra, Om Nama Shivaya; Chant the sacred name Narayana and bow in reverence and humility.
+Chant the sacred mantra Om Namah Shivaya and and bow in reverence to the sacred name Narayana.
 
 ## Audio
 

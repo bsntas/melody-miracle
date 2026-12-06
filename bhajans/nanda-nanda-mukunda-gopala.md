@@ -1,6 +1,8 @@
-# Nanda Nanda Mukunda Gopala
+# Nandananda Mukunda Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-nanda-mukunda-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7QogZrQaLlk)
 
 ## Details
 
@@ -23,22 +25,26 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 ## Lyrics
 
-Nanda Nanda Mukunda Gopala
-Murali Mohana Shyama Gopala
-Shyama Gopal Ghana Shyama Gopala [ Murali Mohana ... ]
+Nandananda Mukunda Gopala
+Murali Mohana Shyam Gopala
+Shyam Gopal Ghana Shyam Gopala
+Murali Mohana Shyam Gopala
 Jai Jai Jai Jai Jai Nandalala
-Jaya Nandalala Shyama Gopala [ Murali Mohana ... ]
+Jai Nandalala Radhey Gopala
+Murali Mohana Shyam Gopala
 
 ## Lyrics (Devanagari)
 
-नंद नंद मुकुंद गोपाल
+नन्दनन्द मुकुंद गोपाल
 मुरली मोहन श्याम गोपाल
-श्याम गोपाल घन श्याम गोपाल [ मुरली मोहन ... ]
+श्याम गोपाल घन श्याम गोपाल
+मुरली मोहन श्याम गोपाल
 जय जय जय जय जय नंदलाल
-जय नंदलाल श्याम गोपाल [ मुरली मोहन ... ]
+जय नंदलाल राधे गोपाल
+मुरली मोहन श्याम गोपाल
 ## Meaning
 
-Glory to Lord Krishna, the son of Nanda. Glory to the cowherd boy Krishna who grants us liberation. O Lord, You are the one who enchants us by playing the flute. O blue-colored Lord resembling the dark color of the clouds, victory be to Thee, the child of Nanda.
+O son of Nanda! You are the cowherd boy Krishna who grants us liberation. You are the one who enchants us by playing the flute. O blue coloured Lord resembling the dark colour of the clouds, Victory be to you, the child of Nanda. Victory be to you O Lord of Radha, the cowherd girl.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Ghana Ghana Neela Vadana Ati
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ghana-ghana-neela-vadana-ati)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6K4swJ1_tG8)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Ghana Ghana Neela Vadana Ati Sundara
-Megha Shyamala Madhava Murahara [ Ghana Ghana ... ]
+Megha Shyamala Madhava Murahara
 Mandasmitha Mukha Radha Manohara
-Govinda Gopala Natavara Giridhara [ Megha Shyamala ... ]
+Govinda Gopala Natawara Giridhara
+Megha Shyamala Madhava Murahara
 
 ## Lyrics (Devanagari)
 
 घन घन नील वदन अति सुंदर
-मेघ श्यामल माधव मुरहर [ घन घन ... ]
+मेघ श्यामल माधव मुरहर
 मन्दस्मित मुख राधा मनोहर
-गोविंद गोपाल नटवर गिरिधर [ मेघ श्यामल ... ]
+गोविंद गोपाल नटवर गिरिधर
+मेघ श्यामल माधव मुरहर
 ## Meaning
 
-Lord Krishna is described as the one having a dark blue complexion like that of a rain cloud, one who is very sweet in nature and one who killed the demon Mura. He has a gentle smile on His face and is adored by Radha. He is the Supreme Cowherd looking after His cows (mankind), He is the Supreme Dancer and Actor, the one who lifted the mountain Govardhana for protecting the people of Gokula from the wrath of Indra.
+Krishna is described as the beautiful one having a face of thick blue colour.He is also described as the one who has the colour of black clouds, who is very sweet in nature and the one who assassinated the demon Mura.He has a charming gentle smile on His face and he is dear to Radha.He is the Supreme cowherd looking after his cows (mankind), He is the Supreme Dancer and Actor, the one who lifted the mountain of Govardhana.
 
 ## Audio
 

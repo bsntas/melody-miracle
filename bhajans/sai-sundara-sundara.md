@@ -1,6 +1,8 @@
 # Sai Sundara Sundara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-sundara-sundara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dx6UMATOtY8)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: G2 / EHighest Note: G2 / E (higher octave)* Western notes are in th
 ## Lyrics
 
 Sai Sundara Sundara
-Vyagrambaradhara Harey Hari Hara [ Sai Sundara ... ]
+Vyaghrambaradhara Hare Hari Hara
 Anantha Guna Mandira Sundara
 Natana Sundara Bhuvana Sundara
 
 ## Lyrics (Devanagari)
 
 साई सुंदर सुंदर
-व्याघ्राम्बरधर हरे हरि हर [ साई सुंदर ... ]
+व्याघ्राम्बरधर हरे हरि हर
 अनंत गुण मंदिर सुंदर
 नटन सुंदर भुवन सुंदर
 ## Meaning
 
-This song praises Lord Sai as the most beautiful in the world, the one who is none other than Lord Shiva adorning tiger skin, who is highest in virtues and who is the most charming Cosmic dancer.
+The principle of Sai is supremely beautiful and perfect. In the form lord shiva He wears tiger's skin, He demonstrates infinite divine qualities, He is the master of cosmic dance and none in the world who can equal His divine charm.
 
 ## Audio
 

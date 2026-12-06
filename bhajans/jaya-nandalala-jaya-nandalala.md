@@ -1,6 +1,8 @@
 # Jaya Nandalala Jaya Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-nandalala-jaya-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9gV5c6XlZAM)
 
 ## Details
 
@@ -24,21 +26,23 @@ Notes:S R2 G2 P N2 SS N2 P G2 R2 SIn the Key of C:C D E G B C C B G E D C
 ## Lyrics
 
 Jaya Nandalala Jaya Nandalala
-Gopi Lola Gokula Bala [ Jaya Nandalala ... ]
-Vishwa Vanditha Vijaya Gopala
-Veda Vedantha Venu Gopala
-Radha Vallabha Raasa Vilola
+Gopi Lola Gokula Bala
+Jaya Nandalala Jaya Nandalala
+Vishwa Vandita Vijaya Gopala
+Veda Vedanta Venu Gopala
+Radha Vallabha Rasavilola
 
 ## Lyrics (Devanagari)
 
 जय नंदलाल जय नंदलाल
-गोपी लोल गोकुल बाल [ जय नंदलाल ... ]
+गोपी लोल गोकुल बाल
+जय नंदलाल जय नंदलाल
 विश्व वन्दित विजय गोपाल
 वेद वेदांत वेणु गोपाल
-राधा वल्लभ रास विलोल
+राधा वल्लभ रसविलोल
 ## Meaning
 
-Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danced the celestial dance with the Gopis. Lord Gopala who holds the flute in His hand, is worshipped by the entire Universe and He is the origin of Vedas and Upanishads.
+Victory to Lord Krishna, the son of Nanda and the consort of Radha, who danced the celestial dance with the Gopis. Lord Gopala who holds the flute in His hand, is worshipped by the entire Universe and He is the origin of Vedas and Upanishads.
 
 ## Audio
 

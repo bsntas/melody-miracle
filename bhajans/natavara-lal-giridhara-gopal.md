@@ -1,6 +1,8 @@
-# Natavara Lal Giridhara Gopal
+# Natawara Lal Giridhara Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/natavara-lal-giridhara-gopal)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aDkzXbPbKLw)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 ## Lyrics
 
-Natavara Lal Giridhara Gopal
-Meera Prabhu Ghana Shyama Gopal [ Natavara Lal ... ]
-Veda Saara Jeevan Ka Aadhaar
-Murali (Gopi) Manohara Hrudaya Vihar
+Natawara Lal Giridhara Gopal
+Meera Prabhu Ghana Shyama Gopal
+Natawara Lal Giridhara Gopal
+Veda Saar Jeevan Adhaar
+Gopi Manohara Hrudaya Vihar
 
 ## Lyrics (Devanagari)
 
 नटवर लाल गिरिधर गोपाल
-मीरा प्रभु घन श्याम गोपाल [ नटवर लाल ... ]
-वेद सार जीवन का आधार
-मुरली (गोपी) मनोहर हृदय विहार
+मीरा प्रभु घन श्याम गोपाल
+नटवर लाल गिरिधर गोपाल
+वेद सार जीवन आधार
+गोपी मनोहर हृदय विहार
 ## Meaning
 
-Sing the glory of the mischievous child Lord Krishna, the protector of Gokula, the one who lifted the Govardhana mountain, the one who stole the pure hearts of Gopis. He is the Lord of Meera, whose heart was filled with pure love for the dark-hued Gopala. He is the the essence of all Vedas and the life force for us. We bow to Lord Gopala who enchants us with the flute and who always resides in the pure hearts of the cowherd, Gopis.
+Mischievous Krishna, the protector of Gokul, who lifted the Gowardhan mountain and stole the pure Hearts of Gopis. He is the Lord of Meera, whose Heart was filled with pure Love for the dark hued Gopala. He, whose name is the essence of all Vedas. He is also the life force for us. We bow to Gopal who always resides in the pure Hearts of the cowheard Gopis.
 
 ## Audio
 

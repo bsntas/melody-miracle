@@ -1,6 +1,8 @@
 # Om Hari Om Sai Shankara Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-hari-om-sai-shankara-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lHENsEJ9-84)
 
 ## Details
 
@@ -25,19 +27,19 @@ Notes:S R1 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R1 SIn the Key of C:C C# E F G A B♭ 
 ## Lyrics
 
 Om Hari Om Sai Shankara Om
-Om Hari Om Shirdi Pureeshwara Om
-Parthi Vihari Shivom Trinetra Dhari Shivom
-Patitha Pavana Paahi Mahesha Shiva Shiva Hara Hara Om
+Om Hari Om Shirdipureeshwara Om
+Parthi Vihari Shivom Trinetradhari Shivom
+Patita Pavana Pahi Mahesha Shiva Shiva Hara Hara Om
 
 ## Lyrics (Devanagari)
 
 ॐ हरि ॐ साई शंकर ॐ
-ॐ हरि ॐ शिरडी पुरीश्वर ॐ
-पर्ती विहारी शिवोम् त्रिनेत्र धारी शिवोम्
+ॐ हरि ॐ शिरडीपुरीश्वर ॐ
+पर्ती विहारी शिवोम् त्रिनेत्रधारी शिवोम्
 पतित पावन पाहि महेश शिव शिव हर हर ॐ
 ## Meaning
 
-Glory to Lord Sai of Shirdi and Parthi, the very embodiment of Om. O Sai, You are verily Lord Hari and the three-eyed Lord Shiva. O uplifter of the downtrodden, grant us Your protection.
+O Hari, O Sai Shankara, the Lord of Shirdi and Parthi, the three-eyed Lord Shiva, You are the One who forgives and uplifts the fallen, protect us Oh Supreme Lord!
 
 ## Audio
 

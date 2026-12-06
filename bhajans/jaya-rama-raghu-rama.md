@@ -1,6 +1,8 @@
 # Jaya Rama Raghu Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-rama-raghu-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KV0v5Y4gCFU)
 
 ## Details
 
@@ -24,19 +26,19 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 ## Lyrics
 
 Jaya Rama Raghu Rama
-Ranadheera Sukumara [ Jaya Rama ... ]
+Ranadheera Sukumara
 Raghupathi Raghava Raja Rama
 Rajeeva Lochana Rama Rama
 
 ## Lyrics (Devanagari)
 
 जय राम रघु राम
-रणधीर सुकुमार [ जय राम ... ]
+रणधीर सुकुमार
 रघुपति राघव राजा राम
 राजीव लोचन राम राम
 ## Meaning
 
-Victory to the lotus-eyed Lord Rama, the mighty and valorous yet so tender natured, the reputed one who is the crown jewel of the Raghu clan.
+Victory to Lord Rama, scion of the Raghu dynasty. He is the ideal king, ever youthful, and courageous in the battlefield. He brings joy to people with his soft and kind looks, which resemble lotus flower. (Lotus eyed)
 
 ## Audio
 

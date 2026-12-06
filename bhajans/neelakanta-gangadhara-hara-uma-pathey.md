@@ -1,6 +1,8 @@
-# Neelakanta Gangadhara Hara Uma Pathey
+# Neelakantha Gangadhara Hara Uma Pate
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/neelakanta-gangadhara-hara-uma-pathey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TA-vNlaf9m8)
 
 ## Details
 
@@ -25,22 +27,30 @@ Lowest Note: n2 / B (lower octave)Highest Note: M1 / F (higher octave)* Western 
 
 ## Lyrics
 
-Neelakanta Gangadhara Hara Uma Pathey
-Pralayankara Abhayankara Kailasa Pathey [ Neelakanta ... ]
+Neelakantha Gangadhara Hara Uma Pate
+Pralayankara Abhayankara Kailasa Pate
+Neelakantha Gangadhara Hara Uma Pate
 Dama Dama Dama Dama Dama Dama Damaru Baajey
 Nataraja Manohara Tandava Nachey
-Partheeshwara Parameshwara Jagadheesha Pathey
+Partheeshwara Parameshwara Jagadheesha Hare
 
 ## Lyrics (Devanagari)
 
 नीलकंठ गंगाधर हर उमा पते
-प्रलयंकर अभयंकर कैलास पते [ नीलकंठ ... ]
+प्रलयंकर अभयंकर कैलास पते
+नीलकंठ गंगाधर हर उमा पते
 डम डम डम डम डम डम डमरू बाजे
 नटराज मनोहर तांडव नाचे
-पर्तीश्वर परमेश्वर जगदीश पते
+पर्तीश्वर परमेश्वर जगदीश हरे
 ## Meaning
 
-Hail Lord Shankara, the bestower of auspiciousness, the Lord of Uma and whose abode is Kailasa. The blue-throated Lord Shiva is the protector of one and all, who swallowed the poison that rose during the churning of the ocean. Praise the Lord who took all suffering on Himself for the welfare of all beings. He helped Bhagirath to bring river Ganges from heaven and in the process became Gangadhara. He grants bliss by playing the Damaru (drums) and performing the cosmic dance, Tandava. We bow to Lord Shiva, the Lord of the universe, who incarnated at Shirdi and at Parthi as our Sathya Sai. Prayers to Him to bless us all at all times.
+The blue-throated One who is the supporter of Ganga, the Destroyer, He is the Lord of Uma,
+The One that causes destruction, and also the one who blesses with fearlessness, he is the Lord of Kailasa.
+The blue-throated One who is the supporter of Ganga, the Destroyer, He is the Lord of Uma
+
+The sounds 'Dama Dama' resonate as He plays the Damaru,
+The Enchanter, the Master of dance, performs the Tandava,
+Salutations to Him, the Lord of Parthi, the Lord Supreme and the Lord of the world!
 
 ## Video
 

@@ -1,6 +1,8 @@
 # Gowri Ganesh Uma Ganesh
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gowri-ganesh-uma-ganesh)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aMVYpVMTthM)
 
 ## Details
 
@@ -38,7 +40,7 @@ Shiva Nandana Ganapathi Ganesh
 शिव नंदन गणपति गणेश
 ## Meaning
 
-Chant the name of Lord Ganesh, the beloved son of Mother Gowri. I surrender to Thee, O Lord of all Demigods, beloved child of Lord Shiva and Goddess Parvathi.
+Chant the name of Lord Ganesha, beloved son of Mother Gowri, I surrender to Thee, Lord of all Demigods, beloved child of Lord Shiva and Goddess Parvathi.
 
 ## Audio
 

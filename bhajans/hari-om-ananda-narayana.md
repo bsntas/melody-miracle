@@ -1,6 +1,8 @@
 # Hari Om Ananda Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-om-ananda-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iVzns_yDPbs)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Hari Om Ananda Narayana
-Narayana Hari (Sai) Narayana [ Hari Om ... ]
+Narayana Hari ( Sai ) Narayana
 Triloka Palana Narayana
 Parthi Nivasa Narayana
 
 ## Lyrics (Devanagari)
 
 हरि ॐ आनंद नारायण
-नारायण हरि (साई) नारायण [ हरि ॐ ... ]
+नारायण हरि ( साई ) नारायण
 त्रिलोक पालन नारायण
 पर्ती निवास नारायण
 ## Meaning
 
-Glory to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and the source of the Primordial sound 'Om'. He is none other than Lord Sai who dwells in Parthi.
+Glory be to Lord Narayana, sustainer of the three worlds, embodiment of Bliss and the originator of the Primordial sound Om who dwells in Parthi.
 
 ## Audio
 

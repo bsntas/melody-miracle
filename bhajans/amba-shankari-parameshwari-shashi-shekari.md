@@ -1,6 +1,8 @@
-# Amba Shankari Parameshwari Shashi Shekari
+# Amba Shankari Parameshwari Shashi Shekhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/amba-shankari-parameshwari-shashi-shekari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xY8ZWIYhtME)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: g2 / E (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Amba Shankari Parameshwari Shashi Shekari Amba
-Sarveshwari Jagadeeshwari Maheshwari Amba
-Sundari Guna Manjari Shiva Shankari Amba
+Amba Shankari Parameshwari Shashi Shekhari Amba
+Sarveshwari Jagadishwari Maheshwari Amba
+Amba Sundari Guna Manjari Shiva Shankari Amba
 Kadambari Shwetambari Hari Sodari Amba
 
 ## Lyrics (Devanagari)
 
 अम्बा शंकरी परमेश्वरी शशि शेखरी अम्बा
 सर्वेश्वरी जगदीश्वरी महेश्वरी अम्बा
-सुंदरी गुण मंजरी शिव शंकरी अम्बा
+अम्बा सुंदरी गुण मंजरी शिव शंकरी अम्बा
 कादंबरी श्वेताम्बरी हरि सोदरी अम्बा
 ## Meaning
 
-Glory to Mother Shankari (Parvathi), the consort of Shiva who is adorned with the beautiful Crescent Moon. O Mother, You are the Goddess who is the Protector of the Universe, the most beautiful one with abundant good qualities. You are the sibling of Lord Hari. We offer our salutations to You.
+Glory to Mother who is the consort of Shiva. You are the Goddess who is the protector of the Universe and You are the Goddess who is the most beautiful with abundant good qualities. You are the sibling of Lord Hari. We offer our salutations to You O Mother.
 
 ## Audio
 

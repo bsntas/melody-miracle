@@ -1,6 +1,8 @@
 # Jaya Jaya Mohana Murali Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-mohana-murali-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pDuiTWN3iiQ)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:* showing details for ShivaranjaniThis Raga also uses G2 occasionally. S R
 ## Lyrics
 
 Jaya Jaya Mohana Murali Gopala
-Jaya Giridhara Brindavana Bala [ Jaya Jaya Mohana ... ]
+Jaya Giridhara Brindavana Pala
+Jaya Jaya Mohana Murali Gopala
 Jaya Hey Madhava Ghana Ghana Neela (2)
-Jaya Meera Prabhu Radhey Gopala
+Jaya Meera Prabhu Radhe Gopala
 
 ## Lyrics (Devanagari)
 
 जय जय मोहन मुरली गोपाल
-जय गिरिधर बृन्दावन बाल [ जय जय मोहन ... ]
+जय गिरिधर बृन्दावन पाल
+जय जय मोहन मुरली गोपाल
 जय हे माधव घन घन नील (2)
 जय मीरा प्रभु राधे गोपाल
 ## Meaning
 
-Chant the names of the charming Gopala who plays on the Flute, the lad of Brindavan who surprised everyone by lifting the Mountain on His little finger. Sing in Praise of Madhava of the complexion of deep blue clouds and dear Lord of Meera.
+Chant the names of the charming Gopala who plays on the flute, the  protector of Brindavan who surprised everyone by lifting Govardhana mountain on His little finger. Sing in praise of Madhava who has the complexion of deep blue clouds and who is the dear Lord of Meera and Radha.
 
 ## Audio
 

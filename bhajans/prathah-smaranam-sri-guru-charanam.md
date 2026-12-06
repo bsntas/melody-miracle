@@ -1,6 +1,8 @@
-# Prathah Smaranam Sri Guru Charanam
+# Pratah Smaranam Sri Guru Charanam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prathah-smaranam-sri-guru-charanam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=lkOIJYm3SgA)
 
 ## Details
 
@@ -23,20 +25,22 @@ Notes:S R1 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B♭
 
 ## Lyrics
 
-Prathah Smaranam Sri Guru Charanam
-Sayeesha Charanam Sri Guru Charanam [ Prathah Smaranam ... ]
+Pratah Smaranam Sri Guru Charanam
+Saisha Charanam Sri Guru Charanam
+Pratah Smaranam Sri Guru Charanam
 Brahmananda Pradayaka Charanam
-Sharanam Sharanam Sayeesha Charanam
+Sharanam Sharanam Saisha Charanam
 
 ## Lyrics (Devanagari)
 
 प्रातः स्मरणम् श्री गुरु चरणम्
-साईश चरणम् श्री गुरु चरणम् [ प्रातः स्मरणम् ... ]
+साईश चरणम् श्री गुरु चरणम्
+प्रातः स्मरणम् श्री गुरु चरणम्
 ब्रह्मानंद प्रदायक चरणम्
 शरणम् शरणम् साईश चरणम्
 ## Meaning
 
-Meditate on the Lotus Feet of the Guru (Lord Sai) in the early hours of dawn. Meditate on the holy feet of the Sadguru Sayeesha, the dispeller of ignorance. Surrender to the Lotus Feet of Lord Sai, who confers infinite happiness and heavenly bliss. We take refuge at your Lotus Feet, Oh Sainatha.
+Meditate on the Lotus Feet of the Guru in the early hours of dawn. Meditate on the Holy Feet of Sadguru Sai, the dispeller of ignorance. Surrender to the Lotus Feet of Sai who confers Supreme Bliss. We take refuge at Your Lotus Feet, O Lord Sai
 
 ## Audio
 

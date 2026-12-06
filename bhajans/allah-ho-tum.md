@@ -36,7 +36,7 @@ Satchidananda Sai Tera Brindavana Shubh Dham
 सच्चिदानंद साई तेरा बृन्दावन शुभ धाम
 ## Meaning
 
-O Sai who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahavira, Nanak, Ram. O Sai Shankara of Parthi, You are our very life, our protector and the embodiment of existence, knowledge and bliss.
+O Sai, who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahavira, Nanak, Ram. O Sai Shankara of Parthi, You are our very life, our protector and the embodiment of existence, knowledge and bliss.
 
 ## Audio
 
@@ -63,6 +63,7 @@ O Sai who dwells in the sacred abode of Brindavan, You are Allah, Eshwar, Mahav
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_213_ALLAH_HO_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08954)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_113_ALLH_TUM_ESWARAHI_TUM_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_079_ALLAH_TUM_ISHWARA_BHI_TUM.mp3) · [Source](https://www.sssmediacentre.org/listen/allah-ho-tum-eshwar-bhi-tum-5f6d81e29e4c999cabb08955)
+- Filled in from here: Meaning
 
 ## Video
 

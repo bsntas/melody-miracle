@@ -1,6 +1,8 @@
-# Hara Bhola Natha Uma Pathey
+# Hara Bholanatha Umapathe Shambho Shankara Pashupathe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hara-bhola-natha-uma-pathey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PWxVpSbUswY)
 
 ## Details
 
@@ -24,18 +26,18 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Hara Bhola Natha Uma Pathey, Shambho Shankara Pashupathey
-Kailasa Vasa Chidambaresha, Neelakanta Sadashiva
-Bham Bham Hara Hara Bhola Maheshwara, Parvathi Ramana Sadhashiva
+Hara Bholanatha Umapathe Shambho Shankara Pashupathe
+Kailasavasa Chidambaresha Neelakanta Sada Shiva
+Bham Bham Hara Hara Bhola Maheshwara Parvathi Ramana Sada Shiva
 
 ## Lyrics (Devanagari)
 
-हर भोला नाथ उमा पते, शम्भो शंकर पशुपते
-कैलास वास चिदम्बरेश, नीलकंठ सदाशिव
-बम बम हर हर भोला महेश्वर, पार्वती रमण सदाशिव
+हर भोलानाथ उमापते शम्भो शंकर पशुपते
+कैलासवास चिदम्बरेश नीलकंठ सदा शिव
+बम बम हर हर भोला महेश्वर पार्वती रमण सदा शिव
 ## Meaning
 
-Let us chant the divine names of Shiva or Shambho who is the consort of Uma, the blue-throated Lord who resides in mount Kailasa and Chidambaram, whose drum resounds Bham Bham, who is the consort of Parvathi.
+The Lord of Godess Uma (Parvati) is very compassionate and instantly fulfils the wishes of His devotees.  I seek the grace of the ever auspicious, blue throated, eternal, ever conscious Lord who resides in Kailash and rules all the beings. I seek His grace to destroy all the inauspicious qualities
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Aruna Ramana Sri Guru Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/aruna-ramana-sri-guru-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qSe1PZOSeB8)
 
 ## Details
 
@@ -24,23 +26,27 @@ Notes:S R2 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R2 SIn the Key of C:C D E F G G# B♭ 
 ## Lyrics
 
 Aruna Ramana Sri Guru Deva
-Shesha Ramana Sadguru Deva [ Aruna Ramana ... ]
+Shesha Ramana Sadguru Deva
+Aruna Ramana Sri Guru Deva
 Bhava Bhaya Harana Sri Sai Deva
-Sri Sai Deva Sri Sai Deva [ Bhava Bhaya ... ]
-Guru Hai Sath Chith Ananda Deva
-Ananda Deva Sri Sai Deva
+Sri Sai Deva Sri Sai Deva
+Bhava Bhaya Harana Sri Sai Deva
+Guru Hain Sat Chit Anand Deva
+Anand Deva Sri Sai Deva
 
 ## Lyrics (Devanagari)
 
 अरुण रमण श्री गुरु देव
-शेष रमण सद्गुरु देव [ अरुण रमण ... ]
+शेष रमण सद्गुरु देव
+अरुण रमण श्री गुरु देव
 भव भय हरण श्री साई देव
-श्री साई देव श्री साई देव [ भव भय ... ]
-गुरु है सत् चित् आनंद देव
+श्री साई देव श्री साई देव
+भव भय हरण श्री साई देव
+गुरु हैं सत् चित आनंद देव
 आनंद देव श्री साई देव
 ## Meaning
 
-O Lord Sai, the divine Preceptor, You are the one who protects us from fear and worldly miseries. You are the embodiment of existence, awareness and bliss. You are verily Lord Arunachaleshwara (Shiva) who enlightened Saint Ramana and His Preceptor Saint Seshadri Swamigal.
+O Lord Sai, we worship you as our Guru, who gives delight to the eyes at the dawn. You are the blissful eternal Guru reclining on Shesha (seven headed serpent) who protects us from fear and worldly miseries. You are the Lord Sai who is the embodiment of Existence, Awareness and Bliss
 
 ## Audio
 

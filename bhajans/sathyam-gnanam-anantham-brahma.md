@@ -1,6 +1,8 @@
-# Sathyam Gnanam Anantham Brahma
+# Sathyam Jnanam Anantham Brahma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathyam-gnanam-anantham-brahma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=I0nZTpaQxYA)
 
 ## Details
 
@@ -25,16 +27,16 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Sathyam Gnanam Anantham Brahma (3)
+Sathyam Jnanam Anantham Brahma
 Sathyam Brahma
-Gnanam Brahma
+Jnanam Brahma
 Anantham Brahma
 
 ## Lyrics (Devanagari)
 
-सत्यम् ज्ञानम् अनंतम् ब्रह्म (3)
+सत्यम् ज्ञानम अनंतम् ब्रह्म
 सत्यम् ब्रह्म
-ज्ञानम् ब्रह्म
+ज्ञानम ब्रह्म
 अनंतम् ब्रह्म
 ## Meaning
 
@@ -52,10 +54,6 @@ Glory to You, O Lord Sai, who is verily the Supreme Being, the embodiment of Et
 - **Karaoke** (Ladies Pitch 1.5 Pancham / C# (reference)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathyam_Jnanam_Anantam_Brahma_Ladies_Karaoke_C_Sharp_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 1 Pancham / C (half note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathyam_Jnanam_Anantam_Brahma_Ladies_Karaoke_C_Pancham.mp3)
 - **Karaoke** (Ladies Pitch 7 Pancham / B (one note lower)): [▶ Listen](https://media.radiosai.org/www/mp3download/Sathyam_Jnanam_Anantam_Brahma_Ladies_Karaoke_B_Pancham.mp3)
-
-## Media Centre
-
-- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_V061_09_SATYAM%20GNANAM.mp3) · [Source](https://www.sssmediacentre.org/listen/satyam-gnanam)
 
 ## Video
 

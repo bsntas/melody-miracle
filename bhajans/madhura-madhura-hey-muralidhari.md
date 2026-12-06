@@ -1,6 +1,8 @@
 # Madhura Madhura Hey Muralidhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/madhura-madhura-hey-muralidhari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ymdR6Z0syZQ)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: G1 / E♭Highest Note: M1 / F (higher octave)* Western notes are in
 ## Lyrics
 
 Madhura Madhura Hey Muralidhari
-Murahara Shourie Hey Giridhari
-Parthi Vihari Hrudaya Vihari
+Murahara Showri Hey Giridhari
+Hrudaya Vihari Parthivihari
 Hari Hari Sri Hari Sai Murari
 
 ## Lyrics (Devanagari)
 
 मधुर मधुर हे मुरलीधारी
-मुरहर शौरि हे गिरिधारी
-पर्ती विहारी हृदय विहारी
+मुरहर शौरी हे गिरिधारी
+हृदय विहारी पर्तीविहारी
 हरि हरि श्री हरि साई मुरारी
 ## Meaning
 
-Salutations to Lord Hari who incarnated as Lord Krishna, the sweet one with the flute who destroyed the demon Mura,, the one who gives bliss, the resident of every heart and who is verily Lord Sai, the resident of Parthi.
+The form of lord krishna holding the flute is full of divine sweetness. The lord conferred divine protection by annihilating  the demon mura and lifting the mountain (govardhan). The same Divinity chose puttaparthi as the abode and dwells in the heart of devotees.
 
 ## Audio
 

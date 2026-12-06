@@ -1,6 +1,8 @@
 # Prathama Vandana Gowri Nandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prathama-vandana-gowri-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ZFcfAdg621w)
 
 ## Details
 
@@ -24,21 +26,21 @@ Notes:In Raag Miyan ki Todi, the note P is generally skipped in the ascending no
 ## Lyrics
 
 Prathama Vandana Gowri Nandana
-Hey Shiva Nandana Paahi Gajanana [ Prathama Vandana ... ]
-Eka Dantha Gunavanta Vinayaka
+Hey Shiva Nandana Pahi Gajanana
+Eka Danta Gunavanta Vinayaka
 Vighna Harana Shubha Mangala Charana
-Pranava Swaroopa Paahi ( Sai ) Gajanana
+Pranava Swaroopa Pahi Gajanana
 
 ## Lyrics (Devanagari)
 
 प्रथम वंदन गौरी नंदन
-हे शिव नंदन पाहि गजानन [ प्रथम वंदन ... ]
+हे शिव नंदन पाहि गजानन
 एक दंत गुणवंत विनायक
 विघ्न हरण शुभ मंगल चरण
-प्रणव स्वरूप पाहि ( साई ) गजानन
+प्रणव स्वरूप पाहि गजानन
 ## Meaning
 
-Foremost obeisance to Lord Ganesh, the beloved Prince of Lord Shiva and Mother Gowri. Oh Lord Sai Gajanana, the single-tusked One of noble character, You are the remover of obstacles, the bestower of auspiciousness. We bow to You, the embodiment of Pranava (Omkar).
+Foremost obeisance to Lord Ganesha, the beloved Prince of Lord Shiva and Mother Gowri. The One with out a leader, the single-tusked One of noble character, You are the remover of obstacles, the bestower of auspiciousness. We bow to You, the embodiment of Pranava (Omkar).
 
 ## Audio
 

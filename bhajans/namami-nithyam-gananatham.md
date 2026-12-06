@@ -1,6 +1,8 @@
 # Namami Nithyam Gananatham
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namami-nithyam-gananatham)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yOn9hRS3GeM)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Namami Nithyam Gananatham Smarami Nithyam Gajavadanam
+Namami Nithyam Gananatham
+Smarami Nithyam Gajavadanam
 Namami Nithyam Gananatham
 Smarami Nithyam Gajavadanam
 
 ## Lyrics (Devanagari)
 
-नमामि नित्यं गणनाथम् स्मरामि नित्यं गजवदनम्
+नमामि नित्यं गणनाथम्
+स्मरामि नित्यं गजवदनम्
 नमामि नित्यं गणनाथम्
 स्मरामि नित्यं गजवदनम्
 ## Meaning
 
-I worship Lord Ganesha every moment. He is the Lord of the Ganaas or the attendants of Lord Shiva. I meditate daily upon Lord Ganapathi, who has the face of an elephant.
+To the Lord of the Divine Forces, Always I bow in reverence. I am always singing Your glory, God Ganesha.
 
 ## Video
 

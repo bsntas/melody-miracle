@@ -1,6 +1,8 @@
-# Sanathana Sarathey Sayeesha
+# Sanathana Sarathe Sayeesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sanathana-sarathey-sayeesha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=f8KPbDX2K9k)
 
 ## Details
 
@@ -23,13 +25,15 @@ Notes:S R1 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B♭
 
 ## Lyrics
 
-Sanathana Sarathey Sayeesha
-Sarvottama Guna Nidhey Paramesha
+Sanathana Sarathe Sayeesha
+Sarvottama Guna Nidhe Paramesha
 Ram Sai Ram Sai Ram Ram
-Suramuni Vanditha Sadhu Jana Poshita
+Suramuni Vandita Sadhu Jana Poshita
 Sarva Janashraya Sayeesha
 Sadguru Deva Satchidananda
-Sashtanga Sharanam Mama Guru (Sai) Deva [ Ram Sai Ram ... ]
+Sashtanga Sharanam Mama Guru Deva
+Sashtanga Sharanam Mama Sai Deva
+Ram Sai Ram Sai Ram Ram
 
 ## Lyrics (Devanagari)
 
@@ -39,7 +43,9 @@ Sashtanga Sharanam Mama Guru (Sai) Deva [ Ram Sai Ram ... ]
 सुरमुनि वन्दित साधु जन पोषित
 सर्व जनाश्रय साईश
 सद्गुरु देव सच्चिदानंद
-साष्टांग शरणम् मम गुरु (साई) देव [ राम साई राम ... ]
+साष्टांग शरणम् मम गुरु देव
+साष्टांग शरणम् मम साई देव
+राम साई राम साई राम राम
 ## Meaning
 
 Salutations at Your divine lotus feet Oh Lord Sai, You are the upholder of the "Eternal Laws" (Sanathana Dharma), the one who is the embodiment of all virtues, the one who is worshipped by sages and noble ones and the one whom the entire humanity worships.

@@ -1,6 +1,8 @@
-# Rajeeva Lochana Jaya Jaya Rama
+# Rajiva Lochana Jaya Jaya Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rajeeva-lochana-jaya-jaya-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WTIc9LR-Zak)
 
 ## Details
 
@@ -24,8 +26,8 @@ Lowest Note: R2 / DHighest Note: P / G (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Rajeeva Lochana Jaya Jaya Rama
-Raghukula Bhooshana Jaya Raghu Rama
+Rajiva Lochana Jaya Jaya Rama
+Raghukula Bhushana Jaya Raghu Rama
 Dasharatha Nandana Lavanya Rama
 Abhaya Pradayaka Ananda Rama
 Janaki Vallabha Sugunabhi Rama
@@ -41,7 +43,10 @@ Jagadodhara Sathya Sai Rama
 जगदुद्धार सत्य साई राम
 ## Meaning
 
-Victory to Lord Rama, the lotus-eyed one, the crown jewel of Raghu dynasty, the beloved son of Dasharatha and the consort of Sita. Victory to the virtuous one who protects His devotees and the one who is ever blissful. He is none other than Lord Sai who is the liberator of the entire Universe.
+Victory to Lord Rama whose eyes resemble lotus and who is the ornament of the Raghu dynasty.
+The Lord who is the beloved son of Dasharatha, is the embodiment of supreme beauty. He confers Divine protection and is Bliss himself.
+He is the Divine companion of Janaka's daughter (Mother Sita) and is filled with Divine qualities.
+He has incarnated as Lord Sai Rama to foster the mankind.
 
 ## Video
 

@@ -1,6 +1,8 @@
 # Tum Ho Shyam Ram Rahim
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tum-ho-shyam-ram-rahim)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6IYLfUS3WpY)
 
 ## Details
 
@@ -24,22 +26,26 @@ Lowest Note: m2 / F# (lower octave)Highest Note: D1 / G#* Western notes are in t
 
 ## Lyrics
 
-Tum Ho Shyam Ram Rahim (Baba)
-Ram Rahim Shyama Rahim [ Tum Ho ... ]
-Allah Yesu Buddha Mahavira
-Nanak Sai Zohrashtra Bhi Ho
-Sarva Dharma Priya Sai Narayana (Shankara)
+Tum Ho Shyam Ram Rahim
+Ram Rahim Shyam Rahim
+Baba Tum Ho Shyam Ram Rahim
+Allah Yeshu Buddha Mahaveer
+Nanak Sai Zorashtra Bhi Ho
+Sarvadharma Priya Sai Narayana
+Sarvadharma Priya Sai Shankara
 
 ## Lyrics (Devanagari)
 
-तुम हो श्याम राम रहीम (बाबा)
-राम रहीम श्याम रहीम [ तुम हो ... ]
-अल्लाह येसु बुद्ध महावीर
-नानक साई ज़ोहराष्ट्र भी हो
-सर्व धर्म प्रिय साई नारायण (शंकर)
+तुम हो श्याम राम रहीम
+राम रहीम श्याम रहीम
+बाबा तुम हो श्याम राम रहीम
+अल्लाह येशु बुद्ध महावीर
+नानक साई ज़ोराष्ट्र भी हो
+सर्वधर्म प्रिय साई नारायण
+सर्वधर्म प्रिय साई शंकर
 ## Meaning
 
-You are the Lord of every religion, O Sai. Devotees adore You as Ram, Rahim, Allah, Yesu, Buddha, Mahavira, Nanak, Zohrashtra, Narayana and Shankara.
+Sai! You are Shyam (Krishna), Ram, Rahim, the Almighty (Allah), Jesus, Buddha, Mahaveer, Nanak and Zorashtra. You are Lord Narayana and Shankara who is the source of Divine Love on which all the religions rest.
 
 ## Audio
 

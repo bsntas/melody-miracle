@@ -1,6 +1,8 @@
-# Amba Bhavani Shiva Shambhu Kumara
+# Amba Bhavani Shiva Shambu Kumara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/amba-bhavani-shiva-shambhu-kumara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EEL1gwv8WRQ)
 
 ## Details
 
@@ -23,8 +25,8 @@ Notes:S R2 M1 P D1 N1 SS N1 D1 P M1 G1 R2 SIn the Key of C:C D F G G# B♭ C C B
 
 ## Lyrics
 
-Amba Bhavani Shiva Shambhu Kumara
-Sri Gananatha Shanthakara
+Amba Bhavani Shiva Shambu Kumara
+Sri Gananatha Shantakara
 Purana Purusha Sathya Sai Natha
 Pranava Swaroopa Partheesha
 

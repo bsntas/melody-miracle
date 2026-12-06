@@ -10,6 +10,7 @@
 | **Language** | Sanskrit / Hindi |
 | **Raga** | Shankarabharanam / Bilawal |
 | **Beat** | 8 Beat / Keherwa / Adi |
+| **Tempo** | Fast |
 | **Gents Pitch** | 6 Pancham / A |
 | **Ladies Pitch** | 3 Pancham / E |
 
@@ -36,7 +37,15 @@ Bhaktha Vatsala Ram Bhaktha Vatsala Ram [ Dasharatha Nandana ... ]
 भक्त वत्सल राम भक्त वत्सल राम [ दशरथ नंदन ... ]
 ## Meaning
 
-Victory to Lord Rama, son of Dasharatha, the resident of Ayodhya, the consort of Janaki (Sita), the redeemer of Ahalya and the beloved of all devotees.
+Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the consort of Sita and whose name purifies the deprived.
+
+## Media Centre
+
+- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_09_RAMA_AYODHYA_VASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram)
+- **Prasanthi Mandir** (14 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_14_07_RAMA_KAUSTUBH_AYODHYA_VASI_RAM3.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5f6d81e29e4c999cabb089e1)
+- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_04_RAMA_AYODHYAVASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5f6d81e29e4c999cabb089e0)
+- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_500_AYODHYAVASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5fc6368755e853cb33881eb7)
+- Filled in from here: Tempo, Meaning
 
 ---
 

@@ -1,6 +1,8 @@
-# Jaya Jagadeesha Harey Jaya Govinda
+# Jaya Jagadeesha Hare Jaya Govinda Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jagadeesha-harey-jaya-govinda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ndX0Gw5cmbs)
 
 ## Details
 
@@ -25,9 +27,9 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Jaya Jagadeesha Harey Jaya Govinda Harey
-Nithyananda Brahmananda Jaya Gopala Harey
-Arunachala Shiva Om Trishoola Dhari Shivom
+Jaya Jagadeesha Hare Jaya Govinda Hare
+Nityananda Brahmananda Jaya Gopala Hare
+Arunachala Shiva Om Trishoola Dhari Shiva Om
 Hari Narayana Om Sai Narayana Om
 Jaya Devi Bharati Vidya Dayini Annapoorna Mata Om
 
@@ -35,12 +37,12 @@ Jaya Devi Bharati Vidya Dayini Annapoorna Mata Om
 
 जय जगदीश हरे जय गोविंद हरे
 नित्यानंद ब्रह्मानंद जय गोपाल हरे
-अरुणाचल शिव ॐ त्रिशूल धारी शिवोम्
+अरुणाचल शिव ॐ त्रिशूल धारी शिव ॐ
 हरि नारायण ॐ साई नारायण ॐ
 जय देवी भारती विद्या दायिनी अन्नपूर्ण माता ॐ
 ## Meaning
 
-Glory to the Lord of the Universe, Govinda, Gopala who is the personification of Eternal Bliss. He is Lord Shiva who holds the Trident and has made the Mountains of Arunachala as His Abode. Lord Sai is the embodiment of Narayana, Mother Bharati who gives Knowledge and Mother Annapurna who provides food for everyone.
+Glory to the Lord of the Universe, who is the personification of Eternal Bliss. He is Lord Shiva who holds the Trident and has made the Mountains of Arunachala as His Abode. Lord Sai is the embodiment of Narayana, Mother Bharati who gives Knowledge and Mother Annapurna who provides food for everyone.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Hari Bolo Harey Rama Naam
+# Hari Bolo Hare Ram Nam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-bolo-harey-rama-naam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_V-sayS0WHU)
 
 ## Details
 
@@ -24,10 +26,10 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 ## Lyrics
 
-Hari Bolo Harey Rama Naam
-Hari Bolo Harey Krishna Naam
+Hari Bolo Hare Ram Nam
+Hari Bolo Hare Krishna Nam
 Hari Bolo Sathya Sai Ram
-Hari Bolo Harey Rama Naam
+Hari Bolo Hare Ram Nam
 
 ## Lyrics (Devanagari)
 
@@ -37,18 +39,12 @@ Hari Bolo Harey Rama Naam
 हरि बोलो हरे राम नाम
 ## Meaning
 
-Chant the many names of the Lord Hari, Rama, Krishna and Sathya Sai.
+Chant the many names of the lord:
+Hari, Rama, Krishna and Sathya Sai
 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bolo-harey-rama-naam.mp3)
-
-## Media Centre
-
-- **Prasanthi Mandir** (25 Aug 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756125192742.mp3) · [Source](https://www.sssmediacentre.org/listen/11-hari-bolo-hare-rama-nam)
-- **Prasanthi Mandir** (4 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749044851633.mp3) · [Source](https://www.sssmediacentre.org/listen/13-hari-bolo-hare-rama-nam)
-- **Prasanthi Mandir** (2 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1743598985442.mp3) · [Source](https://www.sssmediacentre.org/listen/12-hari-bolo-hare-rama-nam)
-- **Prasanthi Mandir** (10 Feb 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739189463266.mp3) · [Source](https://www.sssmediacentre.org/listen/06-hari-bolo-hare-rama-nam)
 
 ## Video
 

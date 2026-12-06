@@ -1,6 +1,8 @@
-# Nanda Kishora Narayana
+# Nandakishora Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-kishora-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sEpgaJx8xSQ)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 ## Lyrics
 
-Nanda Kishora Narayana
-Navaneetha Chora Narayana [ Nanda Kishora ... ]
-Narahari Roopa Narayana
-Naada Swaroopa Narayana
+Nandakishora Narayana
+Navaneetha Chora Narayana
+Narahari Rupa Narayana
+Nada Swarupa Narayana
 
 ## Lyrics (Devanagari)
 
-नंद किशोर नारायण
-नवनीत चोर नारायण [ नंद किशोर ... ]
+नंदकिशोर नारायण
+नवनीत चोर नारायण
 नरहरि रूप नारायण
 नाद स्वरूप नारायण
 ## Meaning
 
-You are the son of Nanda and are Lord Vishnu, who is the refuge for all beings, You are Krishna who stole butter, (symbolically, devotee's heart). You are the lion God Narasimha and you are the form of divine music.
+O Lord Narayana! who came as the son of Nanda, You are the refuge of all beings. You came as krishna who stole butter and as Lord Narasimha, you are the embodiment of the primordial sound.
 
 ## Audio
 

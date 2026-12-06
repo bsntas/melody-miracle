@@ -1,6 +1,8 @@
-# Narayana Narayana Jaya Govinda Harey
+# Narayana Narayana Jaya Govinda Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/narayana-narayana-jaya-govinda-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=oEVS4BB4hms)
 
 ## Details
 
@@ -24,10 +26,10 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Narayana Narayana Jaya Govinda Harey
-Narayana Narayana Jaya Gopala Harey
-Narayana Narayana Jaya Govinda Harey
-Narayana Narayana Jaya Gopala Harey
+Narayana Narayana Jaya Govinda Hare
+Narayana Narayana Jaya Gopala Hare
+Narayana Narayana Jaya Govinda Hare
+Narayana Narayana Jaya Gopala Hare
 
 ## Lyrics (Devanagari)
 
@@ -37,7 +39,7 @@ Narayana Narayana Jaya Gopala Harey
 नारायण नारायण जय गोपाल हरे
 ## Meaning
 
-Victory to Lord Narayana and Lord Krishna also known as Govinda and Gopala.
+O Narayana! O Govinda! O, the cowherd, Lord Krishna! Victory be to you!
 
 ## Audio
 

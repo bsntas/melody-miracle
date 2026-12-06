@@ -1,6 +1,8 @@
-# Bhajo Bhajo Ram Sathya Sai
+# Bhajo Bhajo Ram Sathya Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajo-bhajo-ram-sathya-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UiX56GdWKRE)
 
 ## Details
 
@@ -24,21 +26,24 @@ Notes:* showing details for NatabhairaviThis Raga is similar to the Asavari thaa
 ## Lyrics
 
 Bhajo Bhajo Ram Sathya Sai Ram
-Bhajo Bhajo Shyam Sai Ghana Shyam [ Bhajo Bhajo ... ]
+Bhajo Bhajo Shyam Sai Ghana Shyam
 Kali Yug Ke Avatar
 Jagadodhara Sai Bhagawan
-Patitha Pavana Sita Ram ( Sai Ram )
+Patitha Pavana Sita Ram
+Patitha Pavana Sai Ram
 
 ## Lyrics (Devanagari)
 
 भजो भजो राम सत्य साई राम
-भजो भजो श्याम साई घन श्याम [ भजो भजो ... ]
+भजो भजो श्याम साई घन श्याम
 कलियुग के अवतार
 जगदुद्धार साई भगवान
-पतित पावन सीता राम ( साई राम )
+पतित पावन सीता राम
+पतित पावन साई राम
 ## Meaning
 
-Worship Lord Sai Bhagawan, who has incarnated in the Kali Age to uplift humanity and lead the fallen to deliverance.
+Worship Lord Rama,  Krishna and Sri Sathya Sai.
+The Lord Sai is the incarnation of this Kali age, who has come to redeem the sins and uplift the humanity.
 
 ## Audio
 

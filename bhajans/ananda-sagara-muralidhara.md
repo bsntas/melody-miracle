@@ -1,6 +1,8 @@
 # Ananda Sagara Muralidhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ananda-sagara-muralidhara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=E3hnQ18gOhQ)
 
 ## Details
 
@@ -26,16 +28,20 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 ## Lyrics
 
 Ananda Sagara Muralidhara
-Meera Prabhu Radhey Shyam Venu Gopala [ Ananda Sagara ... ]
+Meera Prabhu Radhe Shyam Venu Gopala
+Ananda Sagara Muralidhara
 Nanda Yashoda Ananda Kishora
-Jai Jai Gokula Bala Jai Venu (Sai) Gopala
+Jai Jai Gokula Bala Jai Venu Gopala
+Jai Jai Gokula Bala Jai Sai Gopala
 
 ## Lyrics (Devanagari)
 
 आनंद सागर मुरलीधर
-मीरा प्रभु राधे श्याम वेणु गोपाल [ आनंद सागर ... ]
+मीरा प्रभु राधे श्याम वेणु गोपाल
+आनंद सागर मुरलीधर
 नंद यशोदा आनंद किशोर
-जय जय गोकुल बाल जय वेणु (साई) गोपाल
+जय जय गोकुल बाल जय वेणु गोपाल
+जय जय गोकुल बाल जय साई गोपाल
 ## Meaning
 
 O Lord Krishna, You are the ocean of bliss and the one who plays captivating music on the flute. You are the Lord of Meera and Radha. Glory to Thee, the blissful son of Nanda and Yashoda. Victory to the Divine child of Gokula who has incarnated as Lord Sai.

@@ -1,6 +1,8 @@
-# Eshwar Allah Terey Naam Sai
+# Eshwar Allah Tere Nam Sai Tere Nam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/eshwar-allah-terey-naam-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=548o25QadaA)
 
 ## Details
 
@@ -24,11 +26,12 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Eshwar Allah Terey Naam Sai Terey Naam
+Eshwar Allah Tere Nam Sai Tere Nam
 Sarva Dharma Priya Sai Ram Sathya Sai Ram
-Allah Sai Maulah Sai
-Yesu Buddha Sai Hey Mahavir Sai
-Govinda Sai Gopala Sai Nanak Sai [ Sarva Dharma ... ]
+Allah Sai Maula Sai
+Yesu Buddha Sai Hey Mahaveer Sai
+Govinda Sai Gopala Sai Nanak Sai
+Sarva Dharma Priya Sai Ram Sathya Sai Ram
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +39,11 @@ Govinda Sai Gopala Sai Nanak Sai [ Sarva Dharma ... ]
 सर्व धर्म प्रिय साई राम सत्य साई राम
 अल्लाह साई मौला साई
 येसु बुद्ध साई हे महावीर साई
-गोविंद साई गोपाल साई नानक साई [ सर्व धर्म ... ]
+गोविंद साई गोपाल साई नानक साई
+सर्व धर्म प्रिय साई राम सत्य साई राम
 ## Meaning
 
-O Lord Sai, Eshwara is your name, so is the name Allah (the names Eshwar and Allah, both reach You, O Lord Sai). O Sathya Sai Rama, You are fond of all the faiths, You are Allah and You are Maulah. O Sai, You are Jesus Christ, Buddha, Mahavir. You are Govinda, Gopala, Guru Nanak. You are fond of all the faiths (all the Faiths lead to You).
+O Lord Sai, Eshwara is Your name, so is Allah. O Sathya Sai Rama, You are fond of all the faiths. You are Allah and You are Maula. O Sai, You are Jesus Christ, Buddha and Mahaveer. O Sai You are Govinda, Gopala and Guru Nanak.
 
 ## Audio
 

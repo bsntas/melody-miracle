@@ -1,6 +1,8 @@
-# Parama Dayalu Sai Ram (Hey)
+# Paramadayalu Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/parama-dayalu-sai-ram-hey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sJb6djtjMVo)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 ## Lyrics
 
 Parama Dayalu Sai Ram (Hey)
-Bhagawan Bhagawan [ (Hey) Parama Dayalu ... ]
-Treta Yug Mey Dasharatha Nandana
-Dwapara Yug Mey Murali Mohana
-Kali Yuga Mey Sai Narayana
-Ek Prabhu Anek Naam
+Bhagawan Bhagawan
+Treta Yug Me Dasharatha Nandana
+Dwapara Yug Me Murali Mohana
+Kali Yuga Me Sai Narayana
+Ek Prabhu Anek Nam
 
 ## Lyrics (Devanagari)
 
 परम दयालु साई राम (हे)
-भगवान भगवान [ (हे) परम दयालु ... ]
-त्रेता युग मे दशरथ नंदन
-द्वापर युग मे मुरली मोहन
-कलियुग मे साई नारायण
+भगवान भगवान
+त्रेता युग में दशरथ नंदन
+द्वापर युग में मुरली मोहन
+कलियुग में साई नारायण
 एक प्रभु अनेक नाम
 ## Meaning
 
-O Lord Sai, You are the most merciful Lord who incarnated as Rama, son of King Dasharatha in the Treta Age. In the age of Dwapara, You incarnated as the charming and enchanting Flutist, Krishna and in this present age of Kali, as Lord Sai Narayana. You are the One Lord assuming many names and forms.
+O Lord Sai! Thou art extremely merciful. Thou incarnated as Rama, son of King Dasharatha in the age of Treta. In the age of Dwapara, as charming and enchanting Flutist, Krishna and in this present age of Kali, as Lord Sai Narayana. You are the One Lord assuming many names and forms.
 
 ## Audio
 

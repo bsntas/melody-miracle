@@ -1,6 +1,8 @@
 # Jago Jago Jago Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jago-jago-jago-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fylNz5M_6RY)
 
 ## Details
 
@@ -26,27 +28,27 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Jago Jago Jago Shankara
-Jago Jago Jago Sayeeshwara [ Jago Jago ... ]
-Haalaahala Dhara Hey Paramesha
+Jago Jago Saishwara
+Halahaladhara Hey Paramesha
 Hey Tripurari Jaya Partheesha
 Gangadhara Shankara
-Gowri Vara Shankara
-Bala Gangadhara Shankara
-Sayeeshwara Shankara (Sathya)
+Gowrivara Shankara
+Hara Gangadhara Shankara
+Sathya Saishwara Shankara
 
 ## Lyrics (Devanagari)
 
 जागो जागो जागो शंकर
-जागो जागो जागो साईश्वर [ जागो जागो ... ]
-हालाहल धर हे परमेश
+जागो जागो साईश्वर
+हलाहलधर हे परमेश
 हे त्रिपुरारी जय पर्तीश
 गंगाधर शंकर
-गौरी वर शंकर
-बाल गंगाधर शंकर
-साईश्वर शंकर (सत्य)
+गौरीवर शंकर
+हर गंगाधर शंकर
+सत्य साईश्वर शंकर
 ## Meaning
 
-Awake us to the inner reality, O bestower of auspiciousness, the supreme Lord who has held the vicious poison in His throat. Lord Shankara (Shiva), the one who holds the sacred Ganges in His matted locks, the consort of Mother Gowri, is the same as Lord Sai who dwells in Parthi.
+Awake us to the inner reality O bestower of Auspiciousness, the supreme Lord who has held the vicious poison in His throat. Shankara is the One who holds the sacred Ganges in His matted locks, consort of Mother Gowri, and is the same Saishwara who dwells in Parthi.
 
 ## Audio
 

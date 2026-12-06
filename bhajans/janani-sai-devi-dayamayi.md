@@ -1,6 +1,8 @@
 # Janani Sai Devi Dayamayi
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/janani-sai-devi-dayamayi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K8PVLkOhue8)
 
 ## Details
 
@@ -25,7 +27,7 @@ Notes:S G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C E F A B C C B A G F E
 
 Janani Sai Devi Dayamayi
 Janani Ma Krupalini Ma
-Tum Ho Prema Swaroopini Ma
+Tum Ho Prema Swarupini Ma
 Daya Karo Sathya Sai Ma
 Janani Prema Dayini Ma
 
@@ -38,7 +40,7 @@ Janani Prema Dayini Ma
 जननी प्रेम दायिनी माँ
 ## Meaning
 
-Oh Mother Sathya Sai You are the One of compassion and personification of Love. Shower your Grace on us.
+Divine mother Sai is full of supreme compassion, confers grace and is verily the embodiment of Love. I seek Thy divine grace, Love and compassion.
 
 ## Audio
 

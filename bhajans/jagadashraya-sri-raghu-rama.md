@@ -1,6 +1,8 @@
-# Jagadashraya Sri Raghu Rama
+# Jagadashraya Shri Raghurama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagadashraya-sri-raghu-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=g_Rn9yHcxu0)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F (higher octave)* Weste
 
 ## Lyrics
 
-Jagadashraya Sri Raghu Rama
-Jagadodhara Sita Rama [ Jagadashraya Sri ... ]
-Parama Pavana Taraka Naama
+Jagadashraya Shri Raghurama
+Jagadodhara Sita Rama
+Parama Pavana Taraka Nama
 Sri Rama Shata Koti Pranama
-Sai Rama Koti Pranama
+Sai Rama Shata Koti Pranama
 Sharanam Sharanam Atma Rama
 
 ## Lyrics (Devanagari)
 
-जगदाश्रय श्री रघु राम
-जगदुद्धार सीता राम [ जगदाश्रय श्री ... ]
+जगदाश्रय श्री रघुराम
+जगदुद्धार सीता राम
 परम पावन तारक नाम
 श्री राम शत कोटि प्रणाम
-साई राम कोटि प्रणाम
+साई राम शत कोटि प्रणाम
 शरणम् शरणम् आत्मा राम
 ## Meaning
 
-Glory to Lord Rama of Raghu dynasty, the sustainer of the entire Universe, whose consort is Mother Sita and who has come to uplift the entire world. Reciting the Lord's name helps cross the vicious cycle of birth and death. We surrender ourselves at Your Lotus feet with countless prostrations, O Lord Sai Rama, the indweller of our Heart.
+Lord Rama of Raghu dynasty, sustainer of the entire Universe. Lord Rama whose consort is Mother Sita has come to uplift the entire World. Reciting Lord's name helps to cross the vicious cycle of birth and demise. We surrender ourselves at Your Lotus Feet with countless prostrations. O Sai Rama who is the indweller of our Heart.
 
 ## Audio
 

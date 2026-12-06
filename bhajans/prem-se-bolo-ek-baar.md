@@ -1,6 +1,8 @@
-# Prem Se Bolo Ek Baar
+# Prem Se Bolo Ek Bar Sairam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prem-se-bolo-ek-baar)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SesTc2iokXk)
 
 ## Details
 
@@ -23,26 +25,28 @@ Notes:n1 S G2 M1 P N1 SS N1 D2 P M1 G2 P M1 G2 M1 R2 SIn the Key of C:b♭ C E F
 
 ## Lyrics
 
-Prem Se Bolo Ek Baar Sai Ram
-Bolo Ram Sai Ram [ Prem Se ... ]
+Prem Se Bolo Ek Bar Sai Ram
+Bolo Ram Sai Ram
 Madhura Manohara Ram
-Hey Mohan Moorat Ram
-Hey Karuna Sindhu Ram
+Mohana Moorat Ram
+Hey Karuna Sindho Ram
 Hey Raghupathi Raghava Ram
-Hey Patitha Pavana Ram [ Bolo Ram ... ]
+Hey Patita Pavana Ram
+Bolo Ram Sai Ram
 
 ## Lyrics (Devanagari)
 
 प्रेम से बोलो एक बार साई राम
-बोलो राम साई राम [ प्रेम से ... ]
+बोलो राम साई राम
 मधुर मनोहर राम
-हे मोहन मूरत राम
-हे करुणा सिंधु राम
+मोहन मूरत राम
+हे करुणा सिन्धो राम
 हे रघुपति राघव राम
-हे पतित पावन राम [ बोलो राम ... ]
+हे पतित पावन राम
+बोलो राम साई राम
 ## Meaning
 
-Chant the Holy name of Lord Sai Ram with love. Chant the name of Lord Rama, of the Raghu dynasty who is charming and pleasing, the ocean of mercy and the saviour of the miserable and fallen.
+Chant the Holy name of Lord Sai Ram with Love. Chant the name of Lord Rama, of the Raghu dynasty who is charming and pleasing, the ocean of mercy and the saviour of the miserable and fallen.
 
 ## Audio
 

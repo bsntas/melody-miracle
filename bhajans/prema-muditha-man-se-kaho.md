@@ -1,6 +1,8 @@
-# Prema Muditha Man Se Kaho
+# Prema Mudita Manase Kaho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prema-muditha-man-se-kaho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-fGj51ddxjw)
 
 ## Details
 
@@ -25,52 +27,41 @@ Lowest Note: d1 / G# (lower octave)Highest Note: N1 / B♭* Western notes are in
 
 ## Lyrics
 
-Prema Muditha Man Se Kaho (Rama Rama Ram) x3 Sri Rama Rama Ram
-Paapa Katey Dukha Mitey Lekey Rama Naam
-Bhava Samudra Sukhada Naava Ek Rama Naam
-Parama Shanthi Sukha Nidhana Divya Rama Naam
-Niraadhaara Ko Aadhara Ek Rama Naam
-Parama Gopya Parama Divya Mantra Rama Naam
-Sant Hrudaya Sada Basath Ek Rama Naam
-Mata Pitha Bandhu Sakha Sab Hi Rama Naam
-Bhaktha Janara Jeevana Dhana Ek Rama Naam
-(Rama Rama Ram) x3 Sri Rama Rama Ram
+Prema Mudita Manase Kaho Rama Rama Ram
+Rama Rama Ram Rama Rama Ram Sri Rama Rama Ram
+Papa Kate Dukha Mite Lete Rama Nam
+Bhava Samudra Sukhada Nava Ek Rama Nam
+Parama Shanti Sukha Nidhana Divya Rama Nam
+Niradhara Ko Adhara Ek Rama Nam
+Mata Pita Bandhu Sakha Sab Hi Rama Nam
+Bhakta Janara Jivana Dhana Ek Rama Nam
+Rama Rama Ram Rama Rama Ram Rama Rama Ram
+Sri Rama Rama Ram
 
 ## Lyrics (Devanagari)
 
-प्रेम मुदित मन से कहो (राम राम राम) x3 श्री राम राम राम
-पाप कटे दुख मिटे लेके राम नाम
-भव समुद्र सुखद नाव एक राम नाम
+प्रेम मुदित मनसे कहो राम राम राम
+राम राम राम राम राम राम श्री राम राम राम
+पाप कटे दुख मिटे लेते राम नाम
+भव समुद्र सुखद नव एक राम नाम
 परम शांति सुख निधान दिव्य राम नाम
 निराधार को आधार एक राम नाम
-परम गोप्य परम दिव्य मंत्र राम नाम
-संत हृदय सदा बसत एक राम नाम
 माता पिता बंधु सखा सब ही राम नाम
 भक्त जनार जीवन धन एक राम नाम
-(राम राम राम) x3 श्री राम राम राम
+राम राम राम राम राम राम राम राम राम
+श्री राम राम राम
 ## Meaning
 
-With the heart and mind full of love and devotion, recite the name of Lord Rama. Reciting the name of Lord Rama cuts down sins and miseries. It is the safe boat that helps to cross the ocean of life and death. So potent is Lord Rama's name that it brings eternal peace and bliss. It is the only support of those who have no support (destitute). So loving and so divine is Lord Rama's name that sages and saints always have only Lord Rama's name in their hearts. O Lord Rama, You are my Mother, Father, Relative, Friend, everything else. The only life-long treasure of the devotee is Your name. Chant the mantra 'Rama Rama Rama'.
+With a heart filled with love, say Rama's name - Sri Rama’s name
+Taking Rama's name destroys sins and removes sorrows; Rama's name is the comfortable boat with which the ocean of life can be crossed
+Rama's divine name bestows the highest peace; His name is the support to those who have no support.
+Rama’s name is mother, father, relation, friend and everything; it’s life's treasure for all devotees.
+Chant the divine name – Rama Rama Ram!
 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prema-muditha-man-se-kaho.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/prema-muditha-man-se-kaho_1.mp3)
-
-## Media Centre
-
-- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20001_01_BHAGAWAN_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bb)
-- **Swami's Voice** (Baba Sings): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_S_CD%20009_18_BHAGAWAN_PREMA%20MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c0)
-- **Swami's Voice** (I am I): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_I%20AM%20I_BHAGAWAN_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093be)
-- **Prasanthi Mandir** (8 Dec 2010 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2010_12_08_14_RAMA_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c1)
-- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/49_Prema%20Mudita%20Manase%20kaho_Baba.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb098f7)
-- **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_BHAGAWAN_PREMA_MUDITA_02.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c2)
-- **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20049_03_RAMA_PREMA%20MUDITHA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho)
-- **Album** (Chaitanya Jyothi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_CHAITANYA_JYOTI_0909_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bd)
-- **Album** (Pranavstuti): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_PRANAVSTUTI_10_RAMA_G_PREMA_MUDITA.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093bf)
-- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_225_PREMA_MUDITA_MANA_SE_KAHO.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c3)
-- **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_100_PREMA_MUDITHA_MANASE_KAHO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-bhajan-tutor-telugu)
-- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_069_PREMA_MUDITA_MANA_SE_KAHO.mp3) · [Source](https://www.sssmediacentre.org/listen/prema-mudita-man-se-kaho-5f6d81e29e4c999cabb093c4)
 
 ## Video
 

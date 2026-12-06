@@ -1,6 +1,8 @@
 # Tripurari Shiva Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tripurari-shiva-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7WpbKU0czZw)
 
 ## Details
 
@@ -25,19 +27,19 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 ## Lyrics
 
 Tripurari Shiva Shankara
-Naga Bhooshana Naga Bharana [ Tripurari Shiva ... ]
+Nandivahana Nagabharana
 Omkareshwara Namah Shivaya
 Mahakaleshwara Namah Shivaya
 
 ## Lyrics (Devanagari)
 
 त्रिपुरारी शिव शंकर
-नाग भूषण नाग भरण [ त्रिपुरारी शिव ... ]
+नन्दिवाहन नागाभरण
 ओंकारेश्वर नमः शिवाय
 महाकालेश्वर नमः शिवाय
 ## Meaning
 
-Oh Lord Shiva (also called Shankara), the slayer of the demons of Tripura, the one who wears the serpent as ornament, the personification of the primordial sound "Om", the Lord Mahakaleshwar (Shiva's another name), I offer my salutations to Thee.
+O Lord Shiva (also called Shankara), the slayer of Demon Tripura, the one who has the bull Nandi as vehicle and wears the serpent as ornament, the personification of the primordial sound, "OM", the Lord Mahakaleshwar (Shiva's another name/the lord worshipped in Ujjain jyotirlinga temple) I offer my salutations to you.
 
 ## Audio
 

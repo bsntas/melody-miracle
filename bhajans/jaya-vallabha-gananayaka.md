@@ -39,7 +39,7 @@ Jaya Partheeshwara Namostuthey
 जय पर्तीश्वर नमोस्तुते
 ## Meaning
 
-Glory to the Lord of Ganaas, Lord Ganesha, the brother of Guha (Lord Subrahmanya). Glory to the son of Eshwari (Parvathi) who bestows auspiciousness. Salutations to the one who confers boons, who is none other than Sai, the Lord of Parthi.
+Victory to Ganesha !! The Lord who is dear to all and who is the leader of the leaders! He is the brother of Guha(Muruga) and one who bestows auspiciousness! Victory to the Lord who makes the Lordess happy. Pranams to the Lord who confers boons. Victory and Pranams to Parthesswara !!
 
 ## Audio
 
@@ -52,6 +52,7 @@ Glory to the Lord of Ganaas, Lord Ganesha, the brother of Guha (Lord Subrahman
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616743622768.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka-605d8cc75fd1edfe175fe866)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704554356783.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_272_JAYA_VALLABHA_GANANAYAKA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-vallabha-gananayaka-5f6d81e29e4c999cabb08ffa)
+- Filled in from here: Meaning
 
 ---
 

@@ -1,6 +1,8 @@
-# Narayana Bhaja Narayan
+# Narayan Bhaja Narayan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/narayana-bhaja-narayan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Ylz7aQ2ngVM)
 
 ## Details
 
@@ -24,59 +26,64 @@ n2 S G2 M1 P N2 SS N1 D2 P M1 G1 R2 S n2 S G1 R2 SIn the Key of C:b C E F G B C 
 
 ## Lyrics
 
-Narayana Bhaja Narayan Narayana Bhaja Narayan Narayan
-Tan Man Ranjana Bhava Bhaya Bhanjana Asura Nikhandana Narayan [ Narayana Bhaja ... ]
+Narayan Bhaja Narayan (2) Narayan
+Tan Man Ranjana Bhavabhaya bhanjana Asura nikhandana Narayan
 
-Jab Jab Peeda Padey Bhaktha Par Baar Baar Avatar Kiya
-Paap Mitakar Dheer Dikhakar Manav Ko Uddhar Kiya
-Kunja Vihari Krishna Murari Hey Giridhari Narayan [ Narayana Bhaja ... ]
+Jab Jab Peeda Pade Bhakt Par Bar Bar Avatar Kiya
+Pap Mitakar Dheer Dikhakar
+Manav Ko Uddhar Kiya
+Kunjavihari Krishna Murari Hey Giridhari Narayan
 
-Mathsya Kurma Varaha Narahari Vaman Ka Avatar Kiya
-Parashuram Aur Rama Krishna Ban Dushton Ko Samhar Kiya
-Hey Avatari Leela Dhari Kunja Vihari Narayan [ Narayana Bhaja ... ]
+Matsya Kurma Varaha Narahari
+Vaman Ka Avatar Kiya
+Parashuram Aur Rama Krishna Ban
+Dushton Ko Samhar Kiya
+Hey Avataari Leeladhari
+Kunjavihari Narayan
 
-Bhajan Se Man Ko Sajan Banakar Bhakthi Marg Dikhladiya
-Sai Bhajan Se Bhava Sagar Mey Taaran Bhi Sikhladiya
-Patithodhari Parthi Vihari Hey Giridhari Narayan
-Patithodhari Parthi Vihari Sai Murari Narayan [ Narayana Bhaja ... ]
+Bhajan Se Manko Sajan Banakar Bhakti Marg Dikhladiya
+Sai Bhajan Se Bhav Sagar Me Taaran Bhi Sikhladiya
+Patitodhari Parthivihari Hey Giridhari Narayan
+Patitodhari Parthivihari Sai Murari Narayan
 
 ## Lyrics (Devanagari)
 
-नारायण भज नारायण नारायण भज नारायण नारायण
-तन मन रंजन भव भय भंजन असुर निखंडन नारायण [ नारायण भज ... ]
+नारायण भज नारायण (2) नारायण
+तन मन रंजन भवभय भंजन असुर निखंडन नारायण
 
 जब जब पीड़ा पड़े भक्त पर बार बार अवतार किया
-पाप मिटाकर धीर दिखाकर मानव को उद्धार किया
-कुंज विहारी कृष्ण मुरारी हे गिरिधारी नारायण [ नारायण भज ... ]
+पाप मिटाकर धीर दिखाकर
+मानव को उद्धार किया
+कुंजविहारी कृष्ण मुरारी हे गिरिधारी नारायण
 
-मत्स्य कूर्म वराह नरहरि वामन का अवतार किया
-परशुराम और राम कृष्ण बन दुष्टों को संहार किया
-हे अवतारी लीला धारी कुंज विहारी नारायण [ नारायण भज ... ]
+मत्स्य कूर्म वराह नरहरि
+वामन का अवतार किया
+परशुराम और राम कृष्ण बन
+दुष्टों को संहार किया
+हे अवतारी लीलाधारी
+कुंजविहारी नारायण
 
-भजन से मन को साजन बनाकर भक्ति मार्ग दिखला दिया
-साई भजन से भव सागर मे तारण भी सिखला दिया
-पतितोद्धारि पर्ती विहारी हे गिरिधारी नारायण
-पतितोद्धारि पर्ती विहारी साई मुरारी नारायण [ नारायण भज ... ]
+भजन से मनको साजन बनाकर भक्ति मार्ग दिखला दिया
+साई भजन से भाव सागर में तारण भी सिखला दिया
+पतितोद्धारि पर्तीविहारी हे गिरिधारी नारायण
+पतितोद्धारि पर्तीविहारी साई मुरारी नारायण
 ## Meaning
 
-Sing the name of Lord Narayana, the one who adorns the body and mind, the one who destroys the fear of bondage and the annihilator of demons.
+Sing the name of Narayan!
+The one who is the ornament of the body and mind, the dispeller of the fear of bondage, the destroyer of demons.
+Sing the name of Narayan!
 
- 
+Whenever a devotee is in trouble, the Lord incarnated to destroy evil, provide strength and liberate man.
+O Krishna who lives in the heart of His devotees and the one who bears the burden of all their troubles...
+Sing the name of Narayan!
 
-O Lord, whenever a devotee was in trouble, You incarnated to destroy the evil, provide strength and liberate man. You incarnated as Lord Krishna, the one who is the indweller of the hearts of devotees, the one with the Flute and the one who lifted the Govardhana hill.
+The one who took the form of Matsya, Kurma, Varaha, Narahari, Vamana, Parashuram, Rama and Krishna to destroy the wicked.
+O mystical incarnation who resides in the heart of His devotees...
+Sing the name of Narayan!
 
- 
-
-You incarnated as Matsya (Fish), Kurma (Tortoise), Varaha (Boar), Narahari, Vamana, Parashurama, Rama and Krishna to destroy the wicked. You are the one who is takes different forms and performs divine miracles for the sake of Your devotees.
-
- 
-
-O Lord, You show the devotees the path of devotion through bhajan singing which cleanses the mind. You teach Sai bhajans which helps the devotee to swim across the ocean of bondage. O Lord Sai, the uplifter of the downtrodden and the resident of Parthi, You are verily Lord Narayana.
-
-## Media Centre
-
-- **Prasanthi Mandir** (Akhanda Bhajan 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731468377516.mp3) · [Source](https://www.sssmediacentre.org/listen/91-narayana-bhaja-narayana-in-swamy-voice-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
-- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL54_02_NARAYANA%20BHAJA%20NARAYAN.mp3) · [Source](https://www.sssmediacentre.org/listen/narayana-bhaja-narayan-5f6d81f39e4c999cabb0f4f1)
+The one who uses bhajans to cleanse the mind and direct it into the path of devotion, and with the help of Sai bhajans teaches the devotee to swim across the ocean of bondage.
+The uplifter of the downtrodden, O resident of Parthi, Lord Sai...
+Sing the name of Narayan!
 
 ## Video
 

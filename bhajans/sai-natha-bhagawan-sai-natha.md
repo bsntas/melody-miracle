@@ -1,6 +1,8 @@
-# Sai Natha Bhagawan Sai Natha
+# Sai Nath Bhagawan Sai Nath
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-natha-bhagawan-sai-natha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c5_g5HqIsM8)
 
 ## Details
 
@@ -25,37 +27,30 @@ Lowest Note: S / CHighest Note: P / G (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Sai Natha Bhagawan Sai Natha Bhagawan
-Sathyam Shivam Sundaram Sai Natha Bhagawan [ Sai Natha ... ]
+Sai Nath Bhagawan Sai Nath Bhagawan
+Satyam Shivam Sundaram Sai Nath Bhagawan
+Sai Nath Bhagawan Sai Nath Bhagawan
 Buddham Sharanam Gachchami
 Dhammam Sharanam Gachchami
 Sangham Sharanam Gachchami
-Sayeesha Sharanam Gachchami (Sathya)
+Saisha Sharanam Gachchami (Satya)
 
 ## Lyrics (Devanagari)
 
 साई नाथ भगवान साई नाथ भगवान
-सत्यम् शिवम् सुंदरम् साई नाथ भगवान [ साई नाथ ... ]
+सत्यम शिवम् सुंदरम् साई नाथ भगवान
+साई नाथ भगवान साई नाथ भगवान
 बुद्धम् शरणम् गच्छामि
 धम्मं शरणम् गच्छामि
 संघम् शरणम् गच्छामि
 साईश शरणम् गच्छामि (सत्य)
 ## Meaning
 
-O Lord Sai, You are the Truth, Auspiciousness and Beauty. I take refuge in Buddha (the enlightened one); I take refuge in Dhamma (the ultimate Truth); I take refuge in Sangham (the holy community). To Lord God Sai, I surrender all.
+O Lord Sai, You are Truth, Auspiciousness and Beauty. O Lord Sai I take refuge in Buddha (the enlightened one). I take refuge in Dhamma (the ultimate Truth). I take refuge in Sangham (the holy community). O Lord Sai, I take refuge in You!
 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/sai-natha-bhagawan-sai-natha.mp3)
-
-## Media Centre
-
-- **Prasanthi Mandir** (9 Jan 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_01_09_09_SARVA_DHARMA_SAI_NATHA_BHAGAWAN.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-5f6d81e29e4c999cabb09588)
-- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694749687809.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-anish-tamang)
-- **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/95_Sai%20Nath%20Bhagawan.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan)
-- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694402287734.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-prabhakar)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234447385.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-s-ravi-kumar)
-- **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695958719913.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-natha-bhagawan-sai-natha-bhagawan-sung-by-sumukh-nandan)
 
 ## Video
 

@@ -1,6 +1,8 @@
-# Bhava Sagar Se Paar Utharo
+# Bhava Sagar Se Par Utharo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhava-sagar-se-paar-utharo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b6NvTOko1KY)
 
 ## Details
 
@@ -23,22 +25,24 @@ Notes:In Raga Kedar, N1 is used and G2 is omitted in the descending set of notes
 
 ## Lyrics
 
-Bhava Sagar Se Paar Utharo
-Sai Nath Bhagawan [ Bhava Sagar ... ]
+Bhava Sagar Se Par Utharo
+Sai Nath Bhagawan
 Allah Yesu Buddha Mahavira
-Sab Naamon Ki Ek Hai Mahima
-Sarva Dharma Ke Palanhaarey [ Sai Nath Bhagawan ]
+Sab Namon Ki Ek Hai Mahima
+Sarva Dharma Ke Palan Hare
+Sai Nath Bhagawan
 
 ## Lyrics (Devanagari)
 
-भव सागर से पार उतारो
-साई नाथ भगवान [ भव सागर ... ]
+भव सागर से पर उतारो
+साई नाथ भगवान
 अल्लाह येसु बुद्ध महावीर
 सब नामों की एक है महिमा
-सर्व धर्म के पालनहारे [ साई नाथ भगवान ]
+सर्व धर्म के पालन हरे
+साई नाथ भगवान
 ## Meaning
 
-Oh Sainath Bhagawan! Help me to cross the ocean of continuous passage of life and death. You are Allah, Yesu, Buddha, Mahavira - all these names have the same magnitude of power. You are the sustainer of all the different faiths.
+O Lord Sai! Help me to cross the ocean of continuous passage of life and demise. You are Allah, Yesu, Buddha, Mahavira - all these names have the same magnitude of power. You are the sustainer of all the different faiths.
 
 ## Audio
 

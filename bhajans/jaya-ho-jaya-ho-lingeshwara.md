@@ -1,6 +1,8 @@
 # Jaya Ho Jaya Ho Lingeshwara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ho-jaya-ho-lingeshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2X4UIeIsX3k)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 ## Lyrics
 
 Jaya Ho Jaya Ho Lingeshwara
-Jaya Ho Jaya Ho Partheeshwara
+Jaya Ho Jaya Ho Saishwara
 Jaya Ho Jaya Ho Mruthyunjaya
-Jaya Ho Jaya Ho Sayeeshwara
+Jaya Ho Jaya Ho Parthishwara
+Jaya Ho Jaya Ho Saishwara
 
 ## Lyrics (Devanagari)
 
 जय हो जय हो लिंगेश्वर
-जय हो जय हो पर्तीश्वर
+जय हो जय हो साईश्वर
 जय हो जय हो मृत्युंजय
+जय हो जय हो पर्तीश्वर
 जय हो जय हो साईश्वर
 ## Meaning
 
-Victory be to Sayeeshwara, who is in the Form of a Linga (denotes without beginning or end), the One who has conquered Death and the One who resides in Parthi
+Victory be to Lord Sai, who is in the Form of a Linga (denotes without beginning or end), the One who has conquered demise  and the One who resides in Parthi
 
 ## Audio
 

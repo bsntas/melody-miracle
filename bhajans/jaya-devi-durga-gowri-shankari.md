@@ -1,6 +1,8 @@
-# Jaya Devi Durga Gowri Shankari
+# Jaya Devi Durga Gowri Shankari Parvati
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-devi-durga-gowri-shankari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4C20oqf1rAU)
 
 ## Details
 
@@ -25,22 +27,30 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Jaya Devi Durga Gowri Shankari Parvathi
-Bhuvana Mohini Lalita Lakshmi Kalavathi [ Jaya Devi ... ]
-Kamala Kamini Hari Narayani Bhagawathi
-Veda Mata Vidya Dayini Bharati
-Hamsa Vahini Veena Paani Saraswathi
+Jaya Devi Durga Gowri Shankari Parvati
+
+Bhuvana Mohini Lalitha Lakshmi Kalavathi
+
+Kamala Kamini Hari Narayani Bhagavathi
+
+Veda Mata Vidya dayini Bharathi
+
+Hamsavahini  Veena Pani Saraswathi
 
 ## Lyrics (Devanagari)
 
 जय देवी दुर्गा गौरी शंकरी पार्वती
-भुवन मोहिनी ललिता लक्ष्मी कलावती [ जय देवी ... ]
+
+भुवन मोहिनी ललिता लक्ष्मी कलावती
+
 कमल कामिनी हरि नारायणी भगवती
+
 वेद माता विद्या दायिनी भारती
-हंस वाहिनी वीणा पानी सरस्वती
+
+हंसवाहिनी  वीणा पानी सरस्वती
 ## Meaning
 
-Voctory to Mother Durga who is also known as Gowri, Shankari, Parvathi and Bhagawathi. She is also Lakshmi, the Goddess of wealth, known as Kamala and Narayani. She is also Mother Saraswathi, the Goddess of Knowledge and the Mother of Vedas. She holds the Veena, has the Swan as her vehicle, and is also known as Bharati.
+Mother Gowri is also known as Shankari, Parvati and Bhagavathi. She is Lakshmi, the Goddess of wealth, also known as kamala and narayani. She is also Mother Saraswathi, the Goddess of knowledge and Mother of Vedas too. She holds the Veena and has the swan as her vehicle, is also known as Bharathi.
 
 ## Audio
 

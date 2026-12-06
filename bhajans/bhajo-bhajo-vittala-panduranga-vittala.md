@@ -1,6 +1,8 @@
-# Bhajo Bhajo Vittala Panduranga Vittala
+# Bhajo Bhajo Vitthala Panduranga Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajo-bhajo-vittala-panduranga-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yRv9WYeVfww)
 
 ## Details
 
@@ -23,22 +25,22 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 
 ## Lyrics
 
-Bhajo Bhajo Vittala Panduranga Vittala
-Pandari Natha Panduranga Bhajo Mana Vittala [ Bhajo Bhajo ... ]
-Partheeshwara Sai Natha Vittala
-Parameshwara Sathya Sai Vittala
-Rakumayi Vittala Ranga Sai Vittala
+Bhajo Bhajo Vitthala Panduranga Vitthala
+Pandari Natha Panduranga Bhajo Mana Vitthala
+Parthishwara Sai Natha Vitthala
+Parameshwara Sathya Sai Vitthala
+Rakumayi Vitthala Ranga Sai Vitthala
 
 ## Lyrics (Devanagari)
 
 भजो भजो विट्ठल पांडुरंग विट्ठल
-पंढरी नाथ पांडुरंग भजो मन विट्ठल [ भजो भजो ... ]
+पंढरी नाथ पांडुरंग भजो मन विट्ठल
 पर्तीश्वर साई नाथ विट्ठल
 परमेश्वर सत्य साई विट्ठल
 रखुमाई विट्ठल रंग साई विट्ठल
 ## Meaning
 
-Worship Lord Vittala of Pandharpur, Sai Vittala of Parthi who is the supreme Lord of the Universe and Lord of Rakumayi.
+Worship Lord Vitthala of Pandharpur, Sai Vittala of Parthi who is the supreme Lord of the Universe and Lord of Rakumayi.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Jaya Guru Deva Prabhu Sai
+# Jaya Guru Deva Prabhu Sai Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-guru-deva-prabhu-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UqhKx6R9h3Q)
 
 ## Details
 
@@ -23,20 +25,26 @@ Notes:S R1 G2 M1 P D1 N1 SS N1 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B♭
 
 ## Lyrics
 
-Jaya Guru Deva Prabhu Sai Deva
-Devadi Deva Pranamamyaham
-Shiva Shiva Shambho Kailasa Pathey
-Parthi Pureeshwara Palaya Maam [ Devadi Deva ... ]
+Jaya Gurudeva Prabhu Sai Deva
+Devadhi Deva Pranamamyaham
+Shiva Shiva Shambho Kailasapate
+Parthi Purishwara palayamam
+Devadhi Deva Pranamamyaham
 
 ## Lyrics (Devanagari)
 
-जय गुरु देव प्रभु साई देव
-देवादि देव प्रणमाम्यहम्
-शिव शिव शम्भो कैलास पते
-पर्ती पुरीश्वर पालय माम् [ देवादि देव ... ]
+जय गुरुदेव प्रभु साई देव
+देवाधि देव प्रणमाम्यहम्
+शिव शिव शम्भो कैलासपते
+पर्ती पूरीश्वर पालयमाम
+देवाधि देव प्रणमाम्यहम्
 ## Meaning
 
-Our Salutations to the Preceptor and Lord of Lords Sathya Sai. Protect me O Shiva, the originator of Auspiciousness, Lord of Mount Kailasa who is verily Lord Sai, Lord of Parthi.
+Victory to our Guru, Lord Sai
+Our obeisance to you, the Divine Supreme
+O Shiva, the lord of Kailash
+O Lord of Parthi! Grant us thy protection
+Our obeisance to you, the Divine Supreme.
 
 ## Audio
 

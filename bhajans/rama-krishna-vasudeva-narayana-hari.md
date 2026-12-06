@@ -1,6 +1,8 @@
-# Rama Krishna Vasudeva Narayana Hari
+# Rama Krishna Vasudeva Narayana Hari Hari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-krishna-vasudeva-narayana-hari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Cx_17Dxl_ys)
 
 ## Details
 
@@ -24,18 +26,22 @@ Lowest Note: n2 / B (lower octave)Highest Note: D2 / A* Western notes are in the
 
 ## Lyrics
 
-Rama Krishna Vasudeva Narayana Hari Hari
-Vishwa Roopa Vasudeva Narayana Hari Hari
-Narayana Hari Hari Om Narayana Hari Hari [ Vishwa Roopa ... ]
+Ramakrishna Vasudeva Narayana Hari Hari
+Viswaroopa Vasudeva Narayana Hari Hari
+Narayana Hari Hari Om Narayana Hari Hari
+Viswaroopa Vasudeva Narayana Hari Hari
+Viswaroopa Saideva Narayana Hari Hari
 
 ## Lyrics (Devanagari)
 
-राम कृष्ण वासुदेव नारायण हरि हरि
-विश्व रूप वासुदेव नारायण हरि हरि
-नारायण हरि हरि ॐ नारायण हरि हरि [ विश्व रूप ... ]
+रामकृष्ण वासुदेव नारायण हरि हरि
+विश्वरूप वासुदेव नारायण हरि हरि
+नारायण हरि हरि ॐ नारायण हरि हरि
+विश्वरूप वासुदेव नारायण हरि हरि
+विश्वरूप साईदेव नारायण हरि हरि
 ## Meaning
 
-Chant the names of Lord Rama, Krishna, Vasudeva, Hari, Narayana, the all-pervading cosmic form of the Lord of Lords, Lord Hari, who is verily Lord Sai.
+Chant the names of Lord Rama, Krishna, Vasudeva, Narayana, Hari and the all-pervading cosmic form of the Lord of Lords, Sai Deva.
 
 ## Audio
 

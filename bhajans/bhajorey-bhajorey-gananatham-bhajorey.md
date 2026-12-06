@@ -1,6 +1,8 @@
-# Bhajorey Bhajorey Gananatham Bhajorey
+# Bhajore Bhajore Gananatham Bhajore
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajorey-bhajorey-gananatham-bhajorey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=EZSYY5BwUls)
 
 ## Details
 
@@ -24,21 +26,19 @@ Lowest Note: S / CHighest Note: R1 / C# (higher octave)* Western notes are in th
 
 ## Lyrics
 
-Bhajorey Bhajorey Gananatham Bhajorey
-Bhajorey Gananatham Bhajorey
-Buddhi Pradayaka Paapa Vinashaka
-Vighnesham Bhajorey
+Bhajore Bhajore Gananatham Bhajore
+Buddhi Pradayaka Papa Vinashaka
+Vighnesham Bhajore
 Abhaya Pradayaka Ananda Dayaka
-Shiva Nandanam Bhajorey Gananatham Bhajorey
+Shiva Nandanam Bhajore Gananatham Bhajore
 
 ## Lyrics (Devanagari)
 
-भजो रे भजो रे गणनाथम् भजो रे
-भजो रे गणनाथम् भजो रे
+भजोरे भजोरे गणनाथम् भजोरे
 बुद्धि प्रदायक पाप विनाशक
-विघ्नेशं भजो रे
+विघ्नेशं भजोरे
 अभय प्रदायक आनंद दायक
-शिव नन्दनम् भजो रे गणनाथम् भजो रे
+शिव नन्दनम् भजोरे गणनाथम् भजोरे
 ## Meaning
 
 Chant the name of Lord Ganesha, the son of Shiva who bestows intellect, destroys sins and removes obstacles, protects from fear and grants joy.

@@ -1,6 +1,8 @@
-# Jai Jai Janani Sai Janani
+# Jai Jai Janani Sai Janani Ambe Bhavani Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-janani-sai-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kQnHeExGf6k)
 
 ## Details
 
@@ -27,9 +29,10 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 Jai Jai Janani Sai Janani Ambe Bhavani Ma
 Jaya Ma Jaya Ma
 Sai Bhavani Ma (Sathya)
-Simha Vahini Trishoola Dharini Ambe Bhavani Ma
+Simha Vahini Trishula Dharini Ambe Bhavani Ma
 Jai Jai Janani Sai Janani Parthi Nivasini Ma
-Jaya Ma Jaya Ma [ Sai Bhavani ... ]
+Jaya Ma Jaya Ma
+Sai Bhavani Ma (Sathya)
 
 ## Lyrics (Devanagari)
 
@@ -38,10 +41,11 @@ Jaya Ma Jaya Ma [ Sai Bhavani ... ]
 साई भवानी माँ (सत्य)
 सिंह वाहिनी त्रिशूल धारिणी अम्बे भवानी माँ
 जय जय जननी साई जननी पर्ती निवासिनी माँ
-जय माँ जय माँ [ साई भवानी ... ]
+जय माँ जय माँ
+साई भवानी माँ (सत्य)
 ## Meaning
 
-Victory to Mother Bhavani who has the lion as Her vehicle, who holds the Trident in Her hands, who is the same as Mother Sathya Sai who dwells in Parthi.
+Hail Mother Amba Bhavani who has the lion as Her vehicle, who holds the Trident in Her hands, who is the same as Sathya Sai Bhavani who dwells in Parthi.
 
 ## Audio
 

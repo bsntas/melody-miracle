@@ -1,6 +1,8 @@
-# Sakshath Parabrahma Sai Guru Vandana
+# Sakshat Parabrahma Sai Guru Vandana Sathya Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sakshath-parabrahma-sai-guru-vandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fWM7a-h6UN4)
 
 ## Details
 
@@ -23,11 +25,11 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 
 ## Lyrics
 
-Sakshath Parabrahma Sai Guru Vandana Sathya Sai
+Sakshat Parabrahma Sai Guru Vandana Sathya Sai
 Guru Pada Ranjana Guru Paramesha
 Guru Brahma Guru Vishnu Mahesha
 Sadguru Sai Parthi Pureesha
-Charana Namostuthey Sai Mahesha
+Charana Namostute Sai Mahesha
 
 ## Lyrics (Devanagari)
 
@@ -38,7 +40,9 @@ Charana Namostuthey Sai Mahesha
 चरण नमोस्तुते साई महेश
 ## Meaning
 
-Our salutations at Your divine Lotus feet, Oh Lord Sai. You are our divine preceptor, the Supreme God, and the unified form of the Trinity (Brahma, Vishnu and Shiva).
+We offer our salutations to the Supreme, Absolute Lord Sathya Sai.
+He is the supreme divine teacher. He is verily the essence of the Trinity (Brahma, Vishnu & Shiva).
+Our salutations at the lotus feet of Sadhguru who is the Lord of Puttaparthi.
 
 ## Audio
 

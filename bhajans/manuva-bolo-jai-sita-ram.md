@@ -1,6 +1,8 @@
-# Manuva Bolo Jai Sita Ram
+# Manva Bolo Jai Sita Ram Bolo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/manuva-bolo-jai-sita-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e80uV9wPr2Y)
 
 ## Details
 
@@ -23,32 +25,20 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 
 ## Lyrics
 
-Manuva Bolo Jai Sita Ram Bolo Jai Radhey Shyam
-Jai Sita Ram Bolo Jai Radhey Shyam (3)
+Manva Bolo Jai Sita Ram Bolo Jai Radhe Shyam
+Jai Sita Ram Bolo Jai Radhe Shyam (3)
 
 ## Lyrics (Devanagari)
 
-मनुवा बोलो जय सीता राम बोलो जय राधे श्याम
+मनव बोलो जय सीता राम बोलो जय राधे श्याम
 जय सीता राम बोलो जय राधे श्याम (3)
 ## Meaning
 
-Let us chant and meditate on Lord Rama whose consort is Mother Sita, and Lord Shyam (Krishna), the savior of Mother Radha. Victory to Lord Rama and Lord Krishna.
+Let us chant and meditate on Lord Ram whose consort is Mother Sita, and Lord Shyam, the saviour of Mother Radha. May victory be to Lord Ram, who also incarnated as Lord Shyam.
 
 ## Audio
 
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/manuva-bolo-jai-sita-ram.mp3)
-
-## Media Centre
-
-- **Prasanthi Mandir** (3 Oct 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1759493877054.mp3) · [Source](https://www.sssmediacentre.org/listen/08-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
-- **Prasanthi Mandir** (8 Jun 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1749386349517.mp3) · [Source](https://www.sssmediacentre.org/listen/05-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
-- **Prasanthi Mandir** (28 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745844535157.mp3) · [Source](https://www.sssmediacentre.org/listen/07-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
-- **Prasanthi Mandir** (22 Jan 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737548718650.mp3) · [Source](https://www.sssmediacentre.org/listen/10-manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam)
-- **Prasanthi Mandir** (27 Mar 2009 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2009_03_27M_10_KRISHNA_MANUVA_BOLO_JAI_SITA_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram)
-- **Prasanthi Mandir** (27 Feb 2008 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2008_02_27_10_KRISHNA_MANUVA_BOLO_JAI_SITA_RAM_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-5f6d81e29e4c999cabb0918d)
-- **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694746901041.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam-sung-by-anish-tamang)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694228177494.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo-jai-radhe-shyam-sung-by-s-ravi-kumar)
-- **Album** (Sai Keertan Mala): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KEERTAN_MALA_ERADI_VOL2_07_MANUVA_BOLO.mp3) · [Source](https://www.sssmediacentre.org/listen/manuva-bolo-jai-sita-ram-bolo)
 
 ## Video
 

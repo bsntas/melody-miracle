@@ -1,6 +1,8 @@
 # Vighneshwara Gananatha Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vighneshwara-gananatha-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Yef4-nIY4dg)
 
 ## Details
 
@@ -25,20 +27,20 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 Vighneshwara Gananatha Gajanana
 Parvathi Nandana Shubhanana
-Mangala Murthy Sri Ganaraya
-Jaya Ganaraya Sri Ganaraya (2)
+Mangala Murthy Sri Gananatha
+Jaya Gananatha Sri Gananatha (2)
 Ashta (Siddhi) Vinayaka Shubhanana
 
 ## Lyrics (Devanagari)
 
 विघ्नेश्वर गणनाथ गजानन
 पार्वती नंदन शुभानन
-मंगल मूर्ति श्री गणराय
-जय गणराय श्री गणराय (2)
+मंगल मूर्ति श्री गणनाथ
+जय गणनाथ श्री गणनाथ (2)
 अष्ट (सिद्धि) विनायक शुभानन
 ## Meaning
 
-Victory to Lord Vighneshwara (Lord Ganesha) the son of Parvathi,, having a pleasant and auspicious face, who bestows eight types of blessings. He is also known as Siddhi Vinayaka, the one who fulfills our prayers.
+Victory to the Elephant faced Lord of the Ganas, who removes all obstacles. O son of Parvathi, having a pleasant and auspicious face. Victory to the One who bestows eight types of blessings and who fulfils all our prayers.
 
 ## Audio
 

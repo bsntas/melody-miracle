@@ -1,6 +1,8 @@
 # Mangala Dayaka Hey Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mangala-dayaka-hey-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kLTCd3qpnWg)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 ## Lyrics
 
 Mangala Dayaka Hey Gananatha
-Pranava Swaroopa Vighna Vinasha
-Hey Shiva Nandana Paahi Dayala
-Parthi Pureeshwara Jagat Paripala [ Pranava Swaroopa ... ]
+Pranava Swarupa Vighna Vinasha
+Hey Shiva Nandana Pahi Dayala
+Parthi Purishwara Jagat Paripala
+Pranava Swarupa Vighna Vinasha
 
 ## Lyrics (Devanagari)
 
 मंगल दायक हे गणनाथ
 प्रणव स्वरूप विघ्न विनाश
 हे शिव नंदन पाहि दयाल
-पर्ती पुरीश्वर जगत परिपाल [ प्रणव स्वरूप ... ]
+पर्ती पूरीश्वर जगत परिपाल
+प्रणव स्वरूप विघ्न विनाश
 ## Meaning
 
-Glory to Lord Ganesha, the bestower of auspiciousness, Lord of the Ganaas, the very embodiment of Pranava (Omkar) and destroyer of obstacles. O the merciful, loving son of Lord Shiva, You are none other than the Lord of Parthi, Sai, the protector of the Universe.
+O Lord Ganesha, the bestower of good, Lord of the Ganas, the very embodiment of the primordial sound and the destroyer of obstacles. The merciful, loving son of Lord Shiva, He is also the Lord of Parthi, the ruler of the Universe.
 
 ## Audio
 

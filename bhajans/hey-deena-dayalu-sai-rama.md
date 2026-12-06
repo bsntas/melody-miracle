@@ -1,6 +1,8 @@
-# Hey Deena Dayalu Sai Rama
+# Hey Deena Dayalu Sai Rama Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-deena-dayalu-sai-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0D8T0Lg7bpE)
 
 ## Details
 
@@ -26,20 +28,22 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 Hey Deena Dayalu Sai Rama Ram
 Parama Krupalu Sai Rama Ram
-Sai Rama Rama Rama Ram (2)
-Hey Patitha Pavana Sai Rama Ram
-Bhaktha Vatsala Sai Rama Ram [ Sai Rama ... ]
+Sai Rama Rama Rama Ram
+Hey Patita Pavana Sai Rama Ram
+Bhakthavatsala Sai Rama Ram
+Sai Rama Rama Rama Ram
 
 ## Lyrics (Devanagari)
 
 हे दीन दयालु साई राम राम
 परम कृपालु साई राम राम
-साई राम राम राम राम (2)
+साई राम राम राम राम
 हे पतित पावन साई राम राम
-भक्त वत्सल साई राम राम [ साई राम ... ]
+भक्तवत्सल साई राम राम
+साई राम राम राम राम
 ## Meaning
 
-Repeat the name of Sai Rama, the redeemer of the forlorn, the ever compassionate, the uplifter of the oppressed and the one who is ever endearing to His devotees.
+Lord Sairama is ever compassionate and gracious. He redeems those who have gone astray and is ever loving. Hail the lord Sairama.
 
 ## Audio
 

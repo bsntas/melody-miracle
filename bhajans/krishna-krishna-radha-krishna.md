@@ -1,6 +1,8 @@
 # Krishna Krishna Radha Krishna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-radha-krishna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=HtSRD6Z09uo)
 
 ## Details
 
@@ -26,7 +28,7 @@ Notes:This Raga also uses D1 as in the phrase: M1 P D1 P G1 R2. n2 S G2 M1 P N2 
 
 Krishna Krishna Radha Krishna
 Govinda Gopala Venu Krishna
-Mana Mohana Krishna Madhusudhana Krishna
+Mana Mohana Krishna Madhusudana Krishna
 Murari Krishna Mukunda Krishna
 
 ## Lyrics (Devanagari)
@@ -37,7 +39,7 @@ Murari Krishna Mukunda Krishna
 मुरारी कृष्ण मुकुंद कृष्ण
 ## Meaning
 
-Chant the name of Lord Krishna, the one with flute with His consort Radha, the Charmer who slayed the demons Madhu and Mura.
+Chant the name of Lord Krishna, the one with flute with His consort Radha, the Charmer who slayed the demons Madhu and Mura.
 
 ## Video
 

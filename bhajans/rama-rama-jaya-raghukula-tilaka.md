@@ -1,6 +1,8 @@
 # Rama Rama Jaya Raghukula Tilaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-jaya-raghukula-tilaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nXigV6C_-gs)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Rama Rama Jaya Raghukula Tilaka
-Rajeeva Lochana Ram
+Rajiva Lochana Ram
 Eshwaramba Sutha Jaya Jaga Vandana
-Ratnakara Kula Deepa (3)
+Rathnakara Kula Deepa
 
 ## Lyrics (Devanagari)
 
 राम राम जय रघुकुल तिलक
 राजीव लोचन राम
 ईश्वराम्बा सुत जय जग वंदन
-रत्नाकर कुल दीप (3)
+रत्नाकर कुल दीप
 ## Meaning
 
-Worship the lotus-eyed Lord Rama, who is the auspicious symbol of the Raghu dynasty. He is verily Lord Sathya Sai, the son of Mother Eshwaramba and is the glory of the Ratnakara dynasty.
+Worship the Lotus - Eyed Lord Rama, who is the auspicious symbol of the Raghu dynasty.  Victory to the son of Mother Eshwaramba who is worshipped by the entire world and is the glory of the Rathnakara dynasty.
 
 ## Audio
 

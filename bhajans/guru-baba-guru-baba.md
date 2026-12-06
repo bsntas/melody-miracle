@@ -1,6 +1,8 @@
 # Guru Baba Guru Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-baba-guru-baba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RruKFttNg0U)
 
 ## Details
 
@@ -26,21 +28,30 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 ## Lyrics
 
 Guru Baba Guru Baba
-Charana Namostuthey Guru Baba
+Charana Namostute Guru Baba
 Vidya Dayaka Guru Baba
-(Pra)Shantha Swaroopa Guru Baba
+Shantha Swaroopa Guru Baba
+Prashantha Swaroopa Guru Baba
 Guruvara Guruvara Guru Baba
+Jai Guruvara Guruvara Guru Baba
 
 ## Lyrics (Devanagari)
 
 गुरु बाबा गुरु बाबा
 चरण नमोस्तुते गुरु बाबा
 विद्या दायक गुरु बाबा
-(प्र)शांत स्वरूप गुरु बाबा
+शांत स्वरूप गुरु बाबा
+प्रशान्तः स्वरूप गुरु बाबा
 गुरुवर गुरुवर गुरु बाबा
+जय गुरुवर गुरुवर गुरु बाबा
 ## Meaning
 
-Worship and pay obeisance at the lotus feet of the most supreme, noble teacher, Lord Sai Baba. He is the embodiment of truth, love and peace. He grants spiritual knowledge.
+O Baba, Our Guru!
+We bow down at Your Lotus Feet
+You are the bestower of True Knowledge
+You are the very Embodiment of Peace
+O Baba, the Greatest among Gurus
+Victory to Thee!
 
 ## Audio
 

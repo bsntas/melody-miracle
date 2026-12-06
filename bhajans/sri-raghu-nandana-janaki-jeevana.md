@@ -1,6 +1,8 @@
 # Sri Raghu Nandana Janaki Jeevana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-raghu-nandana-janaki-jeevana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GGANaBD_mYM)
 
 ## Details
 
@@ -24,19 +26,24 @@ Notes:In Raag Miyan ki Todi, the note P is generally skipped in the ascending no
 ## Lyrics
 
 Sri Raghu Nandana Janaki Jeevana
-Rama Rama Rama Sai (Ram)
-Alakh Niranjana Asura Nikhandana
-Rajeeva Lochana Bhava Bhaya Bhanjana [ Rama Rama ... ]
+Rama Rama Rama Sai
+Alakha Niranjana Asura Nikhandana
+Rajeeva Lochana Bhava Bhaya Bhanjana
+Rama Rama Rama Sai
 
 ## Lyrics (Devanagari)
 
 श्री रघु नंदन जानकी जीवन
-राम राम राम साई (राम)
+राम राम राम साई
 अलख निरंजन असुर निखंडन
-राजीव लोचन भव भय भंजन [ राम राम ... ]
+राजीव लोचन भव भय भंजन
+राम राम राम साई
 ## Meaning
 
-Worship Lord Rama, who is the consort of Janaki (Sita), who is always pure, the slayer of demons, the one with eyes like Lotus and who destroys the fear of the materialistic world.
+O Rama, Descendant of Raghu, the life breath of Janaki!
+The Inconceivable Pure One, the Destroyer of demons
+The One with eyes like the lotus, who destroys all worldly fears.
+O Rama, O Sai.
 
 ## Audio
 

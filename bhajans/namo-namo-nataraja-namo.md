@@ -1,6 +1,8 @@
-# Namo Namo Nataraja Namo
+# Namo Namo Nataraja Namo Hara Jata Jootadhara Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namo-namo-nataraja-namo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hS3g8U3XTdk)
 
 ## Details
 
@@ -24,27 +26,25 @@ Lowest Note: S / CHighest Note: P / G (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Namo Namo Nataraja Namo Hara Jata Jootadhara Shambho
+Namo Namo Nataraja Namo
+Hara Jata Jootadhara Shambho
 Namo Namo Nataraja
 Pavana Gangadhari
-Danava Mada Samhari
+Danava Madasamhari
 Parthipuri Vihari
 Parama Dayaghana Shouri
 Namo Namo Nataraja
 
-Namo Namo Nataraja (2)
-
 ## Lyrics (Devanagari)
 
-नमो नमो नटराज नमो हर जटा जूटधर शम्भो
+नमो नमो नटराज नमो
+हर जटा जूटधर शम्भो
 नमो नमो नटराज
 पावन गंगाधरी
-दानव मद संहारी
+दानव मदसंहारी
 पर्तीपुरी विहारी
 परम दयाघन शौरि
 नमो नमो नटराज
-
-नमो नमो नटराज (2)
 ## Meaning
 
 I bow down to Lord Shiva who is the Lord of the cosmic dance. He is the doer of good, Shambho, who has matted locks on His head, the pure one who bears the holy river Ganga on His hair. He is one who has killed the pride of the demons. He is one who resides in Puttaparthi as Sai. He is full of infinite compassion.

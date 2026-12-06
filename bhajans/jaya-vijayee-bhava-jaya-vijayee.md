@@ -1,6 +1,8 @@
-# Jaya Vijayee Bhava Jaya Vijayee
+# Jaya Vijayi Bhava Jaya Vijayi Bhava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-vijayee-bhava-jaya-vijayee)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3VhPk6oKE90)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: R2 / DHighest Note: M1 / F (higher octave)* Western notes are in th
 
 ## Lyrics
 
-Jaya Vijayee Bhava Jaya Vijayee Bhava
+Jaya Vijayi Bhava Jaya Vijayi Bhava
 Bhava Bhaya Nasha Hanumantha
-Pavana Kumara Paavana Veera
-Ati Balavantha Hanumantha
-Anjani Putra Veeranjaneya
-Niranjana Vijayee Bhava (Bolo) (2)
+Pavana Kumara Pavana Veera
+Atibalavantha Hanumantha
+Anjaniputra Veeranjaneya
+Niranjana Vijayi Bhava (Bolo)
 
 ## Lyrics (Devanagari)
 
 जय विजयी भव जय विजयी भव
 भव भय नाश हनुमंत
 पवनकुमार पावन वीर
-अति बलवंत हनुमंत
-अंजनी पुत्र वीरांजनेय
-निरंजन विजयी भव (बोलो) (2)
+अतिबलवंत हनुमंत
+अंजनिपुत्र वीरांजनेय
+निरंजन विजयी भव (बोलो)
 ## Meaning
 
-Victory to the Lord Hanuman, the one who removes the fear of repetitive Births. The son of Pavana and Anjana is blemishless and is of extraordinary strength.
+Victory to the One who removes the wordly fear of repetitive births.The son of Pavana and Anjana Devi is blemish-less and one of extraordinary strength.
 
 ## Audio
 

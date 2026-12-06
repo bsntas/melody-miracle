@@ -1,6 +1,8 @@
 # Govinda Bolo Gopala Bolo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-bolo-gopala-bolo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SqdJ8-J7JnY)
 
 ## Details
 
@@ -26,27 +28,27 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R1 / C# (higher octave)* West
 ## Lyrics
 
 Govinda Bolo Gopala Bolo
-Ram Ram Bolo Hari Naam Bolo
-Allah Sai Yesu Nanak
-Zohrashtra Mahavira Buddha Naam Bolo [ Govinda Bolo ... ]
-Yeh Naam Saarey Hai Jeevan Saharey
-Paramananda Ke Yeh Kholtey Hai Dwarey
-Jo Naam Chaho Woh Naam Bolo
-Prem Se Bolo Bhaav Se Bolo
+Ram Nam Bolo Hari Nam Bolo
+Allah Sai Eshu Nanak
+Zoroastra Mahavir Buddha Nam Bolo
+Ye Nam Sarey Hain Jeevan Saharey
+Paramanand Ke Ye Kholte Hain Dvarey
+Jo Nam Chaho Vo Nam Bolo
+Prem Se Bolo Bhav Se Bolo
 
 ## Lyrics (Devanagari)
 
 गोविंद बोलो गोपाल बोलो
-राम राम बोलो हरि नाम बोलो
-अल्लाह साई येसु नानक
-ज़ोहराष्ट्र महावीर बुद्ध नाम बोलो [ गोविंद बोलो ... ]
-यह नाम सारे है जीवन सहारे
-परमानंद के यह खोलते है द्वारे
+राम नाम बोलो हरि नाम बोलो
+अल्लाह साई एषु नानक
+ज़ोरोस्ट्र महावीर बुद्ध नाम बोलो
+ये नाम सारे हैं जीवन सहारे
+परमानन्द के ये खोलते हैं द्वारे
 जो नाम चाहो वो नाम बोलो
 प्रेम से बोलो भाव से बोलो
 ## Meaning
 
-Sing the glorious names of Govinda, Gopala, Rama, Hari, Allah, Sai, Yesu, Nanak, Zohrashtra, Mahavira and Buddha. When these names are chanted with love and devotion, they sustain the devotee through the journey of life.
+Chant the names of Lord Govinda, Gopala, Ram, Hari. Sing the names of Allah, Sai, Isha (Jesus) and Guru Nanak! Chant the names of Zoroastra, Mahavira and the Buddha. These names of the Lord are truly life's support. They open the doors to experience the divine. Sing the name of the Lord that appeals to you the most. Sing it with love; sing it with devotion.
 
 ## Audio
 

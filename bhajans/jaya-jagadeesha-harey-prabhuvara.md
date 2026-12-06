@@ -1,6 +1,8 @@
-# Jaya Jagadeesha Harey Prabhuvara
+# Jaya Jagadeesha Hare Prabhuvara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jagadeesha-harey-prabhuvara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iF2q-Z1XqUU)
 
 ## Details
 
@@ -23,20 +25,26 @@ Notes:S G1 M1 D1 N1 SS N1 D1 M1 G1 SIn the Key of C:C E♭ F G# B♭ C C B♭ G#
 
 ## Lyrics
 
-Jaya Jagadeesha Harey Prabhuvara
-Hara Hara Shambho Jagadeka Vibho [ Jai Jagadeesha ... ]
-Chandrashekara Kailasadhipathey
-Bhaava Gochara Bhavani Shankara
+Jaya Jagadeesha Hare Prabhuvara
+Hara Hara Shambho Jagadeka Vibho
+Chandrashekhara Kailasadhipathe
+Bhavagochara Bhavani Shankara
 
 ## Lyrics (Devanagari)
 
 जय जगदीश हरे प्रभुवर
-हर हर शम्भो जगदेक विभो [ जय जगदीश ... ]
+हर हर शम्भो जगदेक विभो
 चंद्रशेखर कैलासाधिपते
-भाव गोचर भवानी शंकर
+भवगोचर भवानी शंकर
 ## Meaning
 
-Sing the glory of the Sovereign Lord of the Universe, Shiva, the benevolent one. Lord Shankara bears the crescent moon on His head, is the Lord of Mount Kailasa, imperceptible to the senses and the consort of Mother Bhavani (Parvathi).
+Victory to the Supreme Lord of the Universe.
+
+We seek the refuge of the all pervading Lord of the Universe.
+
+Lord Shiva, with crescent moon on his head rules over Kailash.
+
+ The consort of Goddess Bhavani reveals Himself when our feelings are sublime.
 
 ## Audio
 

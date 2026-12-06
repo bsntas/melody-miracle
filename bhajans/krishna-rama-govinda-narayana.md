@@ -1,6 +1,8 @@
 # Krishna Rama Govinda Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-rama-govinda-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7QD00vAvdn8)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: d2 / A (lower octave)Highest Note: G1 / E♭ (higher octave)* Weste
 ## Lyrics
 
 Krishna Rama Govinda Narayana
-Madhava Keshava Hari Narayana [ Krishna Rama ... ]
+Madhava Keshava Hari Narayana
 Sri Venu Gopala Krishna
-Madhava Madhusudhana Narayana
+Madhava Madhusudana Narayana
 
 ## Lyrics (Devanagari)
 
 कृष्ण राम गोविंद नारायण
-माधव केशव हरि नारायण [ कृष्ण राम ... ]
+माधव केशव हरि नारायण
 श्री वेणु गोपाल कृष्ण
 माधव मधुसूदन नारायण
 ## Meaning
 
-Glory to Lord Narayana, the one who resides in the heart of Nara (man) who is also Rama and Krishna, the one bearing the flute in His Hands and the  slayer of demon Madhu.
+The lord is divinely attractive and full of joy. He is the embodiment of Vedas and destroyer of ignorance. He as Krishna destroyed the wickedness of Keshi (Keshava) and Madhu. He mesmerized his comrades with soulful music from His flute. He is the ultimate destination of humanity.
 
 ## Audio
 

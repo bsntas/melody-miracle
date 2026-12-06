@@ -1,6 +1,8 @@
-# Pashupathi Tanaya Bala Gajanana
+# Pashupati Tanaya Bala Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/pashupathi-tanaya-bala-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3YyDptN7bgA)
 
 ## Details
 
@@ -24,24 +26,28 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 
 ## Lyrics
 
-Pashupathi Tanaya Bala Gajanana
+Pashupati Tanaya Bala Gajanana
 Tum Ho Vighna Vinasha Ganesha
+Tum Ho Vighna Vinasha
 Hey Shiva Nandana Bala Gajanana
-Vidya Buddhi Pradatha
+Vidya Buddhi Pradata
 Mangala Kara Hey Mangala Kara Hey
 Sundara Sai Ganesha Ganesha
+Sundara Sai Ganesha
 
 ## Lyrics (Devanagari)
 
 पशुपति तनय बाल गजानन
 तुम हो विघ्न विनाश गणेश
+तुम हो विघ्न विनाश
 हे शिव नंदन बाल गजानन
 विद्या बुद्धि प्रदाता
 मंगल कर हे मंगल कर हे
 सुंदर साई गणेश गणेश
+सुंदर साई गणेश
 ## Meaning
 
-Chant the name of the darling son of Lord Shiva (Pashupathi), the elephant-faced Lord Ganesha, the destroyer of obstacles. O Son of Lord Shiva, You are the bestower of wisdom (spiritual and intellectual). Chant the name of the charming Lord Sai Ganesha, who grants auspiciousness.
+O elephant-faced Lord Ganesha, the Beloved Son of Lord Shiva – the Master of all Beings. You are the One who removes all our obstacles. You are the elephant-faced darling child of Lord Shiva. You are the Bestower of Supreme Wisdom and Spiritual Discrimination. Do always be kind to us and shower on us auspiciousness. O Lord Sai! You are the Beautiful One!
 
 ## Audio
 

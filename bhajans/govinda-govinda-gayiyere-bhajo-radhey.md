@@ -1,6 +1,8 @@
-# Govinda Govinda Gayiyere Bhajo Radhey
+# Govinda Govinda Gaayiye Re Bhajo Radhe Gopala Krishna Gaayiye
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-govinda-gayiyere-bhajo-radhey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=bZUsdgWFBeo)
 
 ## Details
 
@@ -24,18 +26,20 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 
 ## Lyrics
 
-Govinda Govinda Gayiyere Bhajo Radhey Gopala Krishna Gayiye
-Murali Manohara Gayiyere Bhajo Nanda Ke Lal Prabhu Gayiye
-Giridhari Giridhari Gayiyere Maayi Meera Ke Nath Prabhu Gayiye (2)
+Govinda Govinda Gaayiye Re Bhajo Radhe Gopala Krishna Gaayiye
+Murali Manohara Gaayiye Re Bhajo Nanda Ke Lal Prabhu Gaayiye
+Giridhari Giridhari Gaayiye Re Mayi Meera Ke Nath Prabhu Gaayiye
+Giridhari Giridhari Gaayiye Mayi Meera Ke Nath Prabhu Gaayiye
 
 ## Lyrics (Devanagari)
 
-गोविंद गोविंद गाइये रे भजो राधे गोपाल कृष्ण गाइये
-मुरली मनोहर गाइये रे भजो नंद के लाल प्रभु गाइये
-गिरिधारी गिरिधारी गाइये रे माई मीरा के नाथ प्रभु गाइये (2)
+गोविंद गोविंद गाईये रे भजो राधे गोपाल कृष्ण गाईये
+मुरली मनोहर गाईये रे भजो नंद के लाल प्रभु गाईये
+गिरिधारी गिरिधारी गाईये रे मयी मीरा के नाथ प्रभु गाईये
+गिरिधारी गिरिधारी गाईये मयी मीरा के नाथ प्रभु गाईये
 ## Meaning
 
-Sing the name of Lord Krishna - Govinda, Gopala and worship the Lord of Radha. Sing the name of the handsome flute player and worship the Lord, the son of Nanda. Sing the name of the Lord of Mother Meera.
+Sing the name of Lord Krishna - Govinda, Gopala and worship the Lord of Radha. Sing the name of the enchanting flute player and worship the Lord, the Son of Nanda. Sing the name of the Lord of Mother Meera.
 
 ## Audio
 

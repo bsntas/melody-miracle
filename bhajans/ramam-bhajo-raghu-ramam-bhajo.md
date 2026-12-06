@@ -1,6 +1,8 @@
 # Ramam Bhajo Raghu Ramam Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ramam-bhajo-raghu-ramam-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-bmBv86odWA)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 ## Lyrics
 
 Ramam Bhajo Raghu Ramam Bhajo
-Raghukula Tilakam Ramam Bhajo [ Ramam Bhajo ... ]
+Raghukula Thilakam Ramam Bhajo
 Dasharatha Nandana Ramam Bhajo
-Dashamukha Mardhana Ramam Bhajo
+Dasha Mukha Mardana Ramam Bhajo
 
 ## Lyrics (Devanagari)
 
 रामम् भजो रघु रामम् भजो
-रघुकुल तिलकम् रामम् भजो [ रामम् भजो ... ]
+रघुकुल तिलकम रामम् भजो
 दशरथ नंदन रामम् भजो
-दशमुख मर्दन रामम् भजो
+दश मुख मर्दन रामम् भजो
 ## Meaning
 
-Sing the name of Rama, who is the star of the Raghu clan, who is beloved son of Dasharatha and who slayed the ten-headed demon, Ravana.
+Sing the name of Lord Rama, the crest-jewel of Raghu clan.
+Praise the Lord Rama the beloved son of Dasharatha.
+Adore the Lord Rama who slayed the ten-headed demon, Ravana.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Jai Jai Vittala Panduranga Vittala
+# Jai Jai Vitthala Panduranga Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-vittala-panduranga-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t4gPfPL_0I8)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: N2 / B* Western notes are in the
 
 ## Lyrics
 
-Jai Jai Vittala Panduranga Vittala
-Pundarika Varada Panduranga Vittala
-Jai Jai Vittala Panduranga Vittala [ Pundarika ... ]
+Jai Jai Vitthala Panduranga Vitthala
+Pundalika Varada Panduranga Vitthala
+Jai Jai Vitthala Panduranga Vitthala
+Pundalika Varada Panduranga Vitthala
 
 ## Lyrics (Devanagari)
 
 जय जय विट्ठल पांडुरंग विट्ठल
-पुण्डरीक वरद पांडुरंग विट्ठल
-जय जय विट्ठल पांडुरंग विट्ठल [ पुण्डरीक ... ]
+पुंडलिक वरद पांडुरंग विट्ठल
+जय जय विट्ठल पांडुरंग विट्ठल
+पुंडलिक वरद पांडुरंग विट्ठल
 ## Meaning
 
-Sing the praises of Lord Vittala, standing on a brick. Victory to Lord Panduranga Vittala who blessed His devotee Pundarika.
+Sing in praise of Lord Vitthala, standing on a brick. Glory be to Panduranga Vitthala, who blessed His devotee Pundalika.
 
 ## Audio
 

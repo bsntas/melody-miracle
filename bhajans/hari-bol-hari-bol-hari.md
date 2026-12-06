@@ -1,6 +1,8 @@
-# Hari Bol Hari Bol Hari
+# Hari Bol Hari Bol Hari Hari Bol
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-bol-hari-bol-hari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3PFS-rbAW7Y)
 
 ## Details
 
@@ -27,17 +29,17 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 Hari Bol Hari Bol Hari Hari Bol
 Mukunda Madhava Govinda Bol
 Hari Bol Hari Bol Hari Hari Bol
-Keshava Madhava Govinda Bol
+Keshava Madhava Govinda Bol (2)
 
 ## Lyrics (Devanagari)
 
 हरि बोल हरि बोल हरि हरि बोल
 मुकुंद माधव गोविंद बोल
 हरि बोल हरि बोल हरि हरि बोल
-केशव माधव गोविंद बोल
+केशव माधव गोविंद बोल (2)
 ## Meaning
 
-Contemplate on the name and meditate on the Lotus Feet of Lord Hari. Worship the divine Flutist, Lord Madhava (Krishna). Sing the glory of Lord Keshava.
+Chant the name of Lord Hari. The sweet cow heard boy who liberates us from the ocean of misery. Sing the glory of the beautiful one with long uncut hair.
 
 ## Audio
 

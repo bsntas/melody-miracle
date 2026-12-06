@@ -1,6 +1,8 @@
 # Gajamukha Gajamukha Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajamukha-gajamukha-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Jp1C2Mos8Qk)
 
 ## Details
 
@@ -25,19 +27,23 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Gajamukha Gajamukha Gananatha
-Suramuni Vanditha Guna Sheela [ Gajamukha ... ]
 Suramuni Vanditha Guna Sheela
-Gajamukha Gajamukha Gananatha [ Suramuni ... ]
+Gajamukha Gajamukha Gananatha (2)
+Suramuni Vandita Guna Sheela
+Gajamukha Gajamukha Gananatha
+Suramuni Vandita Guna Sheela
 
 ## Lyrics (Devanagari)
 
 गजमुख गजमुख गणनाथ
-सुरमुनि वन्दित गुण शील [ गजमुख ... ]
 सुरमुनि वन्दित गुण शील
-गजमुख गजमुख गणनाथ [ सुरमुनि ... ]
+गजमुख गजमुख गणनाथ (2)
+सुरमुनि वन्दित गुण शील
+गजमुख गजमुख गणनाथ
+सुरमुनि वन्दित गुण शील
 ## Meaning
 
-We chant the glory of Gajamukha, the elephant faced Lord Ganesha, who is the leader of Ganaas (demigods), who is worshipped by the sages and noble people and who is the embodiment of virtues.
+We chant the glory of  Lord Ganesha the elephant faced God, who is the leader of Ganas (demigods) and who is worshiped by Lords and Saints. You are the embodiment of virtues.
 
 ## Audio
 

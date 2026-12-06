@@ -1,6 +1,8 @@
-# Om Namah Shivaya Om Namah
+# Om Namah Shivaya Om Namah Shivaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/om-namah-shivaya-om-namah)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=o78v0LAp6bA)
 
 ## Details
 
@@ -27,19 +29,21 @@ Lowest Note: p / G (lower octave)Highest Note: R1 / C# (higher octave)* Western 
 Om Namah Shivaya Om Namah Shivaya
 Om Namah Shivaya Namah Om Namah Om
 Gangadhara Hara Gowri Vara
-Kailasa Nathaya Namah Om
-Gangotri Vasa Sri Sai Natha [ Om Namah Shivaya Namah Om ... ]
+Kailasa Natha Namah Om
+Gangotri Vasa Sri Sai Natha
+Om Namah Shivaya Namah Om Namah Om
 
 ## Lyrics (Devanagari)
 
 ॐ नमः शिवाय ॐ नमः शिवाय
 ॐ नमः शिवाय नमः ॐ नमः ॐ
 गंगाधर हर गौरी वर
-कैलास नाथाय नमः ॐ
-गंगोत्री वास श्री साई नाथ [ ॐ नमः शिवाय नमः ॐ ... ]
+कैलास नाथ नमः ॐ
+गंगोत्री वास श्री साई नाथ
+ॐ नमः शिवाय नमः ॐ नमः ॐ
 ## Meaning
 
-Chant the mantra 'Om Namah Shivaya' and bow to Lord Shiva who is the embodiment of auspiciousness, health and prosperity, the beloved of Gowri, and the one who holds the Ganga in His tresses. We bow down to Him, who is the Lord of Kailasa, who resides in Gangotri (origin of Ganga in Himalayas). He is verily our Lord Sainath.
+Chant the mantra: 'Om Namah Shivaya', (I bow to Lord Shiva). He is the beloved of Gowri, with mother Ganga in his tresses. We bow down to Him, who is the Lord of Kailasa, who resides in Gangotri (origin of Ganga in Himalayas); He is verily our Lord Sai Nath.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Gajanana Hey Shubhanana
+# Gajanana Hey Shubhanana Parama Niranjana Gajavadana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajanana-hey-shubhanana-0)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KQuwGdw83tQ)
 
 ## Details
 
@@ -25,20 +27,22 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 Gajanana Hey Shubhanana
 Parama Niranjana Gajavadana
-Vakratunda Dhara Vighna Vinasha
+Vakratundadhara Vighna Vinasha
 Pranava Swaroopa Parthi Pureesha
-Siddhi Vinayaka Paahi Gajanana [ Parama Niranjana ... ]
+Siddhi Vinayaka Pahi Gajanana
+Parama Niranjana Gajavadana
 
 ## Lyrics (Devanagari)
 
 गजानन हे शुभानन
 परम निरंजन गजवदन
-वक्रतुण्ड धर विघ्न विनाश
+वक्रतुंडधार विघ्न विनाश
 प्रणव स्वरूप पर्ती पुरीश
-सिद्धि विनायक पाहि गजानन [ परम निरंजन ... ]
+सिद्धि विनायक पाहि गजानन
+परम निरंजन गजवदन
 ## Meaning
 
-Oh elephant-faced Lord Gajanana, You confer auspiciousness, You are supremely pure, Oh the one with a curved trunk, the destroyer of all the obstacles, grant us victory. Oh Lord, Your form is that of the primordial Om (Pranava) and You are none other than the Lord of Parthi. Oh the all powerful one, protect us Your devotees.
+O Lord! With an elephant face and a curved trunk, symbolizing auspiciousness, spotlessly pure and destroyer of obstacles I seek divine protection from you, the Lord of Puttaparthi who is the embodiment of eternal  sound (pranava).
 
 ## Audio
 

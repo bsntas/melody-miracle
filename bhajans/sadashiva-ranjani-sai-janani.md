@@ -1,6 +1,8 @@
-# Sadashiva Ranjani Sai Janani
+# Sada Shivaranjani Sai Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sadashiva-ranjani-sai-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JPWHnnPcnPo)
 
 ## Details
 
@@ -24,20 +26,22 @@ Notes:This Raga also uses G2 occasionally. S R2 G1 P D2 SS D2 P G1 R2 SIn the Ke
 
 ## Lyrics
 
-Sadashiva Ranjani Sai Janani
-Sambhavi Shankari Durga Bhavani [ Sadashiva Ranjani ... ]
+Sada Shivaranjani Sai Janani
+Shambavi Shankari Durga Bhavani
 Akhilandeshwari Raja Rajeshwari
 Mata Maheshwari Narayani
 
 ## Lyrics (Devanagari)
 
-सदाशिव रंजनी साई जननी
-शाम्भवी शंकरी दुर्गा भवानी [ सदाशिव रंजनी ... ]
+सदा शिवरंजनी साई जननी
+शाम्भवी शंकरी दुर्गा भवानी
 अखिलाण्डेश्वरी राजा राजेश्वरी
 माता महेश्वरी नारायणी
 ## Meaning
 
-Sing the glory of Mother Durga, the eternal joy of Lord Shiva, the giver of life, the Mother of all worlds, the queen of queens. She is Mother Parvathi, the sister of Lord Vishnu. She is none other than Mother Sai.
+O Divine Mother Sai, the ever auspicious and blissful.
+You are the Divine consort of Lord Shiva, the remover of negative forces (Durga), the giver of existence (Bhavani).
+You are the supreme Empress who rules the entire cosmos, the Divine mother of all who guides the humans in their ultimate journey (Narayani).
 
 ## Video
 

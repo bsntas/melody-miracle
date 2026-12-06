@@ -1,6 +1,8 @@
 # Ganapathi Om Jaya Ganapathi Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ganapathi-om-jaya-ganapathi-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-NDnhJ1WwOI)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: S / CHighest Note: G2 / E (higher octave)* Western notes are in the
 ## Lyrics
 
 Ganapathi Om Jaya Ganapathi Om
-Gajamukha Varada Ganapathi Om [ Ganapathi Om ... ]
+Gajamukha Varada Ganapathi Om
 Mooshika Vahana Gajanana
 Modaka Hasta Gajanana
 Parama Niranjana Gajanana
-Paada Namasthey Gajanana
+Pada Namaste Gajanana
 
 ## Lyrics (Devanagari)
 
 गणपति ॐ जय गणपति ॐ
-गजमुख वरद गणपति ॐ [ गणपति ॐ ... ]
+गजमुख वरद गणपति ॐ
 मूषिक वाहन गजानन
 मोदक हस्त गजानन
 परम निरंजन गजानन
-पाद नमस्ते गजानन
+पद नमस्ते गजानन
 ## Meaning
 
-Glory to Thee, O Ganesha, the elephant faced one, the bestower of boons, the one who has the mouse as His vehicle, the one who has Modaka (a sweet preparation) in His hand, the one who is supremely pure. O Lord, I offer obeisance at Your Lotus feet.
+Glory to Thee, O Ganesha, the Elephant faced one, the bestower of boons, the one who has the mouse as His vehicle, the One who has Modaka in His hand, the One who is supremely pure, I offer my obeisance at Your Lotus Feet.
 
 ## Audio
 

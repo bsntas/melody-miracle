@@ -1,6 +1,8 @@
 # Mata Mata Sai Mata
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mata-mata-sai-mata)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=c5p8VGzs-xg)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: G1 / E♭Highest Note: P / G (higher octave)* Western notes are in 
 ## Lyrics
 
 Mata Mata Sai Mata
-Jagatha Mata Sai Vishwa Mata [ Mata Mata ... ]
-Durga Bhavani Kaali Kapalini
+Jagat Mata Sai Vishwa Mata
+Durga Bhavani Kali Kapalini
 Shanthi Dayini Sai Mata
 
 ## Lyrics (Devanagari)
 
 माता माता साई माता
-जगत माता साई विश्व माता [ माता माता ... ]
+जगत माता साई विश्व माता
 दुर्गा भवानी काली कपालिनी
 शांति दायिनी साई माता
 ## Meaning
 
-Mother Sai is the mother of the Universe. She is known by names like Durga, Bhavani, and Kali. She is the bestower of peace.
+Mother Sai is the mother of the Universe. She is known by names like Durga, Bhavani, and Kali. She is the bestower of peace.
 
 ## Audio
 

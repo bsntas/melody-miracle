@@ -1,6 +1,8 @@
-# Rama Krishna Tum Ho
+# Rama Krishna Tum Ho Jaya Ram Jaya Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-krishna-tum-ho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Frh0wgyI9Qs)
 
 ## Details
 
@@ -27,8 +29,8 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 
 Rama Krishna Tum Ho Jaya Ram Jaya Ram
 Sai Krishna Tum Ho Sai Ram Sai Ram
-Yesu Pitha Tum Ho Hey Ram Hey Ram
-Allah Eshwar Ho Allah Ho Akbar
+Yesu Pita Tum Ho Hey Ram Hey Ram
+Allah Ishwar Ho Allah Ho Akbar
 Shirdi Sai Tum Ho Sai Ram Sai Ram
 
 ## Lyrics (Devanagari)
@@ -40,7 +42,7 @@ Shirdi Sai Tum Ho Sai Ram Sai Ram
 शिरडी साई तुम हो साई राम साई राम
 ## Meaning
 
-O Lord Sai You are everybody - Rama, Krishna, Jesus, Allah, Eshwar (Shiva) and Shirdi Sai.
+O Lord Sai you are the embodiment of all names and every form like Rama, Krishna, Yesu, Allah, Ishwar and Shirdi Sai
 
 ## Audio
 

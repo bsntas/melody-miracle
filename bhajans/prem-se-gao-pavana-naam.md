@@ -1,6 +1,8 @@
-# Prem Se Gao Pavana Naam
+# Prem Se Gao Pavana Nam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prem-se-gao-pavana-naam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TfsJx-OO8Lk)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:S R2 P G1 M1 D2 N1 SS N1 P M1 G1 M1 R2 SIn the Key of C:C D G E♭ F A B�
 
 ## Lyrics
 
-Prem Se Gao Pavana Naam
-Rama Rama Raghu Nandana Rama [ Prem Se ... ]
+Prem Se Gao Pavana Nam
+Rama Rama Raghu Nandana Rama
 Jaya Jaya Rama Jaya Raghu Rama
-Jaya Sai Rama Jaya Sathya Naama
+Jaya Sai Rama Jaya Sathya Nama
 
 ## Lyrics (Devanagari)
 
 प्रेम से गाओ पावन नाम
-राम राम रघु नंदन राम [ प्रेम से ... ]
+राम राम रघु नंदन राम
 जय जय राम जय रघु राम
 जय साई राम जय सत्य नाम
 ## Meaning
 
-With love and devotion, sing the purifying and uplifting name of Lord Rama of the Raghu Dynasty. Victory to Lord Rama. Victory to Lord Sathya Sai Baba.
+With Love sing the purifying and uplifting name of Lord Rama of the Raghu dynasty. Victory to Lord of Janaki, Victory to Lord Sathya Sai.
 
 ## Audio
 

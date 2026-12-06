@@ -1,6 +1,8 @@
-# Ram Kaho Krishna Kaho Eshwara
+# Ram Kaho Krishna Kaho Eshwar Allah Sai Kaho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ram-kaho-krishna-kaho-eshwara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dWz0CaD0Rjs)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: d2 / A (lower octave)Highest Note: R2 / D (higher octave)* Western 
 
 ## Lyrics
 
-Ram Kaho Krishna Kaho Eshwara Allah Sai Kaho
-Buddha Kaho Guru Nanak Kaho Zohrashtra Mahavir Yesu Kaho [ Ram Kaho ... ]
+Ram Kaho Krishna Kaho Eshwar Allah Sai Kaho
+Buddha Kaho Guru Nanak Kaho Zohrastra Mahavir Yesu Kaho
 Yug Avatara Tum Ho Vishwa Shakthi Tum Ho
 Sarva Dharma Priya Sai Mahesha
-Parabrahma Tum Ho (Sai)
+Parabrahma Tum Ho
 
 ## Lyrics (Devanagari)
 
 राम कहो कृष्ण कहो ईश्वर अल्लाह साई कहो
-बुद्ध कहो गुरु नानक कहो ज़ोहराष्ट्र महावीर येसु कहो [ राम कहो ... ]
+बुद्ध कहो गुरु नानक कहो ज़ोहरास्त्र महावीर येसु कहो
 युग अवतार तुम हो विश्व शक्ति तुम हो
 सर्व धर्म प्रिय साई महेश
-परब्रह्म तुम हो (साई)
+परब्रह्म तुम हो
 ## Meaning
 
-Chant the name of all the Gods - Rama, Krishna, Eshwara (Shiva) or Allah. Chant the name of Buddha, Guru Nanak or Zohrashtra. Chant either Mahavir or Jesus. O Sai, You are the incarnation of this age. You are the power behind the Universe, the one who loves all religion equally. You are the embodiment of the Supreme One.
+Chant the name of Ram, Krishna, Eshwar or Allah. Chant the name of Buddha, Guru Nanak or Zoroaster. Chant either Mahavir or Jesus. O Sai, You are the incarnation of this age. You are the power behind the Universe. You are Sai Mahesha, who loves all religion equally. You are the embodiment of the Supreme One.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Partheeshwari Jagat Janani
+# Parthishwari Jagatjanani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/partheeshwari-jagat-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LBRoChKCWkg)
 
 ## Details
 
@@ -23,24 +25,26 @@ Notes:S G1 M1 D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C E♭ F G# B C C B G# 
 
 ## Lyrics
 
-Partheeshwari Jagat Janani
-Jaya Jaya Jaya Hey Sai Janani [ Partheeshwari Jagat ... ]
+Parthishwari Jagatjanani
+Jaya Jaya Jaya Hey Sai Janani
 Veda Kalamayi Devi Bhavani
-Naada Vidyamayi Narayani
+Nada Vidya Mayi Narayani
 Karuna Sadani Karunamayi Ma
-Sharanam Sharanam Sai Ma [ Jaya Jaya ]
+Sharanam Sharanam Sai Ma
+Jaya Jaya Jaya Hey Sai Janani
 
 ## Lyrics (Devanagari)
 
-पर्तीश्वरी जगत जननी
-जय जय जय हे साई जननी [ पर्तीश्वरी जगत ... ]
+पर्तीश्वरी जगतजननी
+जय जय जय हे साई जननी
 वेद कलामयी देवी भवानी
-नाद विद्यामयी नारायणी
+नाद विद्या मयी नारायणी
 करुणा सदनी करुणामयी माँ
-शरणम् शरणम् साई माँ [ जय जय ]
+शरणम् शरणम् साई माँ
+जय जय जय हे साई जननी
 ## Meaning
 
-Divine Mother of Parthi, Sai Ma, the One who sustains the Universe, victory to you! You are the knowledge of the Vedas, You are the Goddess of Music and the Arts, You are full of Grace, verily the embodiment of Grace. We surrender at Your feet, Mother Sai.
+Divine Mother of Parthi, O Sai, the One who sustains the Universe, victory to You. You are the knowledge of the Vedas, You are the Goddess of Music and Arts. You are full of Grace, verily the embodiment of Grace. We surrender at Your feet, Mother Sai.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Rama Charan Sukha Dayi Bhajorey
+# Rama Charan Sukhdayi Bhajore
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-charan-sukha-dayi-bhajorey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=2Ol5xyLsvNw)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 
 ## Lyrics
 
-Rama Charan Sukha Dayi Bhajorey (3)
-Ram Naam Ke Do Akshara Mey
-Sab Sukh Shanthi Samayirey
-Sai Nath Ke Charnon Mey Aakar
-Jeevan Saphal Banaorey
+Rama Charan Sukhdayi Bhajore
+Rama Nam Ke Do Akshar Mein
+Sab Sukh Shanti Samayire
+Sai Nath Ke Charan Mein Aakar
+Jeevan Saphal Banaore
 
 ## Lyrics (Devanagari)
 
-राम चरण सुख दायी भजो रे (3)
-राम नाम के दो अक्षर मे
-सब सुख शांति समायी रे
-साई नाथ के चरणों मे आकर
-जीवन सफल बनाओ रे
+राम चरण सुखदायी भजोरे
+राम नाम के दो अक्षर में
+सब सुख शांति समयरे
+साई नाथ के चरण में आकर
+जीवन सफल बनोरे
 ## Meaning
 
-Worshipping the Lotus Feet of Lord Ram endows one with happiness. Reciting only the two letters Ra and Ma, confers everlasting peace and happiness. Finish the mission of human birth by surrendering to the Lotus Feet of Lord Sai (by merging in Lord Sai) who is none other than Lord Rama.
+Chant at the sacred feet of Rama - that gives happiness. Those two syllables in the word Ra-Ma encompasses all the joy, peace and happiness. Make your life worthwhile by surrendering at the Lotus Feet of Sai Nath
 
 ## Audio
 

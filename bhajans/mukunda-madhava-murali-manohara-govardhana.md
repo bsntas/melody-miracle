@@ -1,6 +1,8 @@
-# Mukunda Madhava Murali Manohara Govardhana
+# Mukunda Madhava Murali Manohara Govardhana Giridhari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mukunda-madhava-murali-manohara-govardhana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aj4QL0YHB0k)
 
 ## Details
 
@@ -24,16 +26,18 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 ## Lyrics
 
 Mukunda Madhava Murali Manohara Govardhana Giridhari
-Gopi Poojita Manasa Chora Peetambara Dhari [ Mukunda Madhava ... ]
+Gopi Poojita Manasa Chora Peetambara Dhari
+Hari Mukunda Madhava Murali Manohara Govardhana Giridhari
 Geeta Bodhaka Sai Sundara
-Vanditha Hrudaya Vihari (2)
+Vanditha Hrudaya Vihari
 
 ## Lyrics (Devanagari)
 
 मुकुंद माधव मुरली मनोहर गोवर्धन गिरिधारी
-गोपी पूजित मानस चोर पीताम्बर धारी [ मुकुंद माधव ... ]
+गोपी पूजित मानस चोर पीताम्बर धारी
+हरि मुकुंद माधव मुरली मनोहर गोवर्धन गिरिधारी
 गीता बोधक साई सुंदर
-वन्दित हृदय विहारी (2)
+वन्दित हृदय विहारी
 ## Meaning
 
 Salutations to you Oh beautiful Lord Sai Krishna. you were worshipped by Gopikas, you stole their hearts wearing the yellow colored dress, you were called by many other names such as Mukunda, Madhava, Murali Manohara, Govardhan Giridhari (All names of Krishna), you were the preceptor for the Sacred Bhagawath Geeta and you reside in the hearts of the devotees who worship you.

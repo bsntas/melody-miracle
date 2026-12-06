@@ -1,6 +1,8 @@
 # Gowri Nandana Bala Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gowri-nandana-bala-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=LSJF19iELkw)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 ## Lyrics
 
 Gowri Nandana Bala Gajanana
-Gajavadana Gananatha Gajanana [ Gowri Nandana ... ]
-Maha Ganapathey Paahi Gajanana
-Gajanana Sai Gajanana
+Gajavadana Gananatha Gajanana
+Maha Ganapathe Pahi Gajanana
+Gajanana Pahi Gajanana
 
 ## Lyrics (Devanagari)
 
 गौरी नंदन बाल गजानन
-गजवदन गणनाथ गजानन [ गौरी नंदन ... ]
+गजवदन गणनाथ गजानन
 महा गणपते पाहि गजानन
-गजानन साई गजानन
+गजानन पाहि गजानन
 ## Meaning
 
-Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who has the face of an elephant and who is the Master of Shiva's army. Protect us O Lord, You are none other than Lord Sai.
+Victory to the son of Mother Gowri (Parvathi), the little Lord Ganesha, who has the face of an elephant and who is the Master of Shiva's army. Protect us O Lord, You are none other than Lord Sai.
 
 ## Audio
 

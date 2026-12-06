@@ -35,7 +35,7 @@ Bhajorey Anatha Natha Sai Rama Govinda [ Bhajo Hari ... ]
 भजो रे अनाथ नाथ साई राम गोविंद [ भजो हरि ... ]
 ## Meaning
 
-Always chant the name of Lord Rama, Krishna Govinda and Sai Ram. The Lord's name support and shelter the meek and is the friend of the weak.
+Always chant the name of Lord Rama, Krishna Govinda and Sai Ram. The Lord's name support and shelter the meek and is the friend of the weak.
 
 ## Audio
 
@@ -52,6 +52,7 @@ Always chant the name of Lord Rama, Krishna Govinda and Sai Ram. The Lord's name
 - **Prasanthi Mandir** (13 Apr 2003 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1686548094210.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-sada-bhajo-rama-krishna-govinda)
 - **Prasanthi Mandir** (Ameya Deshpandey): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694521271882.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-sada-bhajo-rama-krishna-govinda-sung-by-ameya-deshpandey)
 - **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1714703984404.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajore-sada-bhajo-rama-krishna-govinda-sung-by-s-ravi-kumar-and-team)
+- Filled in from here: Meaning
 
 ---
 

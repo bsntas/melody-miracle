@@ -1,6 +1,8 @@
-# Jaya Kailasa Pathey Shiva Shankara
+# Jaya Kailasapathey Shiva Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-kailasa-pathey-shiva-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9qxlqVq0Lzk)
 
 ## Details
 
@@ -24,30 +26,30 @@ Lowest Note: p / G (lower octave)Highest Note: G1 / E♭ (higher octave)* Wester
 
 ## Lyrics
 
-Jaya Kailasa Pathey Shiva Shankara
+Jaya Kailasapathey Shiva Shankara
 Samba Sadashiva Shambho
-Partheeshwara Sai Shiva Shambho
+Parthishwara Sai Shiva Shambho
 Shaileshwara Karunamaya Shankara
-Lingodhbhavakara Shiva Shambho
-Trishoola Jatadhara Gangadhari
-Haalaahala Dhara Shambho
-Samba Sadashiva Shambho [ Partheeshwara Sai ... ]
-Partheeshwara Sai Shiva Shambho (2)
+Lingodbhavakara Shiva Shambho
+Trishula Jatadhara Gangadhari
+Halahaladhara Shambho
+Samba Sadashiva Shambho
+Parthishwara Sai Shiva Shambho
 
 ## Lyrics (Devanagari)
 
-जय कैलास पते शिव शंकर
+जय कैलासपते शिव शंकर
 साम्ब सदाशिव शम्भो
 पर्तीश्वर साई शिव शम्भो
 शैलेश्वर करुणामय शंकर
 लिंगोद्भवकर शिव शम्भो
 त्रिशूल जटाधर गंगाधरी
-हालाहल धर शम्भो
-साम्ब सदाशिव शम्भो [ पर्तीश्वर साई ... ]
-पर्तीश्वर साई शिव शम्भो (2)
+हलाहलधर शम्भो
+साम्ब सदाशिव शम्भो
+पर्तीश्वर साई शिव शम्भो
 ## Meaning
 
-Glory to the Lord of Kailasa Mountains, Lord Shiva, who is Shiva and Shakthi (Parvathi). Glory to Lord Sai, the Lord of Parthi who is the very embodiment of Lord Shiva. Salutations to the Lord of Shaila mountains, who is full of compassion, who has the Trident and who holds Mother Ganges in His matted locks. Salutations to Lord Sai who creates the Lingam (symbol of infinite proportions).
+Victory be to Lord Shiva, the most auspicious One who resides in Mount Kailash, who is Shiva and Shakthi. Salutation to the Lord Sai of Parthi who is Lord Shiva, the compassionate Lord of Shaila, who manifests Linga, who carries the Trident, holds Sacred River Ganga on His matted locks and Halahala (poison) in the throat.
 
 ## Audio
 

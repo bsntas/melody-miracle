@@ -1,6 +1,8 @@
 # Sri Lakshmi Ramana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-lakshmi-ramana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=L9TLjZ8MSfE)
 
 ## Details
 
@@ -25,21 +27,23 @@ Lowest Note: d1 / G# (lower octave)Highest Note: G1 / E♭ (higher octave)* West
 ## Lyrics
 
 Sri Lakshmi Ramana Narayana
-Narayana Veda Parayana [ Sri Lakshmi ... ]
-Bhava Bhaya Harana Vanditha Charana
+Narayana Veda Parayana
+Sri Lakshmi Ramana Narayana
+Bhava Bhaya Harana Vandita Charana
 Alakh Niranjana Narayana
-Vaidehi Mohana Narayana (2)
+Vaidehi Mohana Narayana
 
 ## Lyrics (Devanagari)
 
 श्री लक्ष्मी रमण नारायण
-नारायण वेद परायण [ श्री लक्ष्मी ... ]
+नारायण वेद परायण
+श्री लक्ष्मी रमण नारायण
 भव भय हरण वन्दित चरण
 अलख निरंजन नारायण
-वैदेही मोहन नारायण (2)
+वैदेही मोहन नारायण
 ## Meaning
 
-Salutation to Lord Narayana who is the beloved of Goddess Lakshmi. Salutations to the one who has knowledge of all the Vedas, the one who removes the fear of the materialistic world, whose feet are worshipped by all, who is always pure and who has enchanted Vaidehi (Sita) as Lord Rama.
+Chant the Name of Lord Narayana, the Lord of Lakshmi, the Lord extolled by Vedas, the Destroyer of all worldly fears, whose Feet are eternally worshipped by all, who is always pure, and who has enchanted Vaidehi (Mother Sita).
 
 ## Audio
 

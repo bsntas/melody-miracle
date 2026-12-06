@@ -1,6 +1,8 @@
-# Bolo Jai Jai Kaar Bolo
+# Bolo Jai Jai Kar Bolo Jai Jai Kar
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bolo-jai-jai-kaar-bolo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=JNhtFSq9ABA)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: m1 / F (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Bolo Jai Jai Kaar Bolo Jai Jai Kaar
-Bolo Jai Jai Kaar Sai Baba Ki
+Bolo Jai Jai Kar Bolo Jai Jai Kar
+Bolo Jai Jai Kar Sai Baba Ki
 Patitha Pavana Hey Ghana Shyama
 Sai Gopala Hey Ghana Shyama
 Prema Bhagawan Sai Bhagawan
-Sai Ram Sai Ram (2)
+Sai Ram Sai Ram
 
 ## Lyrics (Devanagari)
 
-बोलो जय जय कार बोलो जय जय कार
-बोलो जय जय कार साई बाबा की
+बोलो जय जय कर बोलो जय जय कर
+बोलो जय जय कर साई बाबा की
 पतित पावन हे घन श्याम
 साई गोपाल हे घन श्याम
 प्रेम भगवान साई भगवान
-साई राम साई राम (2)
+साई राम साई राम
 ## Meaning
 
-Chant victory to Lord Sai Baba who is also Lord Ghana Shyama (Krishna), the saviour of afflicted and the Lord whose very form is Love.
+Chant victory to Sai Baba who is also Ghana Shyama, the saviour of afflicted. Chant Sai Gopala, Prem Bhagawan (Lord whose form is love) and Sai Bhagawan.
 
 ## Audio
 

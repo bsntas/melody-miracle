@@ -1,6 +1,8 @@
-# Giri Raja Tanaya Jaya Ma
+# Giriraja Tanaya Jaya Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giri-raja-tanaya-jaya-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IaIKCsCsQm8)
 
 ## Details
 
@@ -23,22 +25,24 @@ Notes:S G2 M1 P N2 SS N1 P M1 G2 SIn the Key of C:C E F G B C C B♭ G F E C
 
 ## Lyrics
 
-Giri Raja Tanaya Jaya Ma
-Hey Durgati Nashini Ma [ Giri Raja ... ]
-Maha Jyothirmayi Shiva Shakthimayi
-Asura Vimardini Ma
-Jaya Devi Durge Jaya Ma [ Hey Durgati ... ]
+Giriraja Tanaya Jaya Ma
+Hey Durgati Nashini Ma
+Maha Jyothirmayi Shiva Shakthi Mayi
+Asura Vimardhini Ma
+Jaya Devi Durge Jaya Ma
+Hey Durgati Nashini Ma
 
 ## Lyrics (Devanagari)
 
-गिरि राजा तनय जय माँ
-हे दुर्गति नाशिनी माँ [ गिरि राजा ... ]
-महा ज्योतिर्मयी शिव शक्तिमयी
+गिरिराज तनय जय माँ
+हे दुर्गति नाशिनी माँ
+महा ज्योतिर्मयी शिव शक्ति मयी
 असुर विमर्दिनि माँ
-जय देवी दुर्गे जय माँ [ हे दुर्गति ... ]
+जय देवी दुर्गे जय माँ
+हे दुर्गति नाशिनी माँ
 ## Meaning
 
-Victory to Mother Durga, the daughter of the King of mountains (Himalayas). O Mother, You are the destroyer of misfortune. You are the most effulgent one and the embodiment of Shiva and Shakthi. You are the destroyer of demons (all evils). Victory to Thee.
+Victory to the daughter of the King of Mountains O Mother, the destroyer of our wicked path.The most effulgent and the embodiment of Shiva and Shakthi, The mother who is the destroyer of demons (all evils). Victory to the Divine Mother Durga!
 
 ## Video
 

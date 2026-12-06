@@ -1,6 +1,8 @@
-# Jagadeeshwari Daya Karo Ma
+# Jagadeeshwari Daya Karo Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jagadeeshwari-daya-karo-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RLPK8FpTrNI)
 
 ## Details
 
@@ -24,20 +26,25 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 ## Lyrics
 
-Jagadeeshwari Daya Karo Ma
-Shiva Shankari Krupa Karo Ma
-Sayeeshwari Raksha Karo Ma
-Partheeshwari Bhalaa Karo Ma [ Shiva Shankari ... ]
+Jagadeeshwari Daya Karo Maa
+Shiva Shankari Krupa Karo Maa
+Sayeeshwari Raksha Karo Maa
+Partheeshwari Bhala Karo Maa
+Shiva Shankari Krupa Karo Maa
 
 ## Lyrics (Devanagari)
 
 जगदीश्वरी दया करो माँ
 शिव शंकरी कृपा करो माँ
 साईश्वरी रक्षा करो माँ
-पर्तीश्वरी भला करो माँ [ शिव शंकरी ... ]
+पर्तीश्वरी भला करो माँ
+शिव शंकरी कृपा करो माँ
 ## Meaning
 
-Mercy on us, O Mother Goddess of the Universe, may Your benedictions be upon us, O Shankari, consort of Lord Shiva, shower Your blessings and protect us O Sayeeshwari, the Goddess of Parthi.
+O Mother Goddess of the Universe, we pray for Your mercy
+O Shankari, the most auspicious one, we pray for Your grace
+O Mother Sai, we pray for Your divine protection
+O Mother Sai the Goddess of Puttaparthi, we pray for Your benediction
 
 ## Audio
 

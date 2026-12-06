@@ -36,7 +36,7 @@ Parthi Pureesha Gopala Sai Ranga Sri Ranga
 पर्ती पुरीश गोपाल साई रंग श्री रंग
 ## Meaning
 
-Pray to Lord Krishna (Ranga) , the beautiful cowherd boy with dark blue complexion like a cloud, who enchants our minds and who is the beloved of Radha. Pray to the Lord of Pandharpur, Panduranga (Vittala) who resides in Puttaparthi as Sai.
+Pray to Lord Krishna (Ranga) who is the beloved of Radha, the beautiful cowherd boy who is dark like the rain cloud, who enchants our minds. Pray to the Lord of Pandharpur, Panduranga (Vittala) who resides in Puttaparthi as Sai.
 
 ## Audio
 
@@ -49,6 +49,7 @@ Pray to Lord Krishna (Ranga) , the beautiful cowherd boy with dark blue complexi
 - **Prasanthi Mandir** (Bhajan A Day · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/57_Radhey%20Shyam%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana)
 - **Prasanthi Mandir** (Siddhartha Raju): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694573605728.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-sri-ranga-sung-by-siddhartha-raju)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_129_Bhajamana%20Radhey%20Shyam%20Gopala.mp3) · [Source](https://www.sssmediacentre.org/listen/radhe-shyama-gopala-radhika-jeevana-5f6d81e29e4c999cabb09415)
+- Filled in from here: Meaning
 
 ---
 

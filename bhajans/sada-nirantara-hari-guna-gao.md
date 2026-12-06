@@ -1,6 +1,8 @@
-# Sada Nirantara Hari Guna Gao
+# Sada Nirantara Hari Gun Gao
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sada-nirantara-hari-guna-gao)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlMwAwFZDts)
 
 ## Details
 
@@ -24,22 +26,26 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 
 ## Lyrics
 
-Sada Nirantara Hari Guna Gao
-Prema Bhakthi Se Bhajan Sunao [ Sada Nirantara ... ]
-Sai Nath Ke Charanon Mey Aao
-Man Mandir Mey Deep Jalao
-Jeevan Naiya Paar Lagao
+Sada Nirantara Hari Gun Gao
+Prema Bhakthi Se Bhajan
+Sunao
+Sada Nirantara Hari Gun Gao
+Sai Nath Ke Charanon Main Aao
+Man Mandir Mein Deep Jalao
+Jeevan Naiyya Paar Lagao
 
 ## Lyrics (Devanagari)
 
 सदा निरंतर हरि गुण गाओ
-प्रेम भक्ति से भजन सुनाओ [ सदा निरंतर ... ]
-साई नाथ के चरणों मे आओ
-मन मंदिर मे दीप जलाओ
+प्रेम भक्ति से भजन
+सुनाओ
+सदा निरंतर हरि गुण गाओ
+साई नाथ के चरणों मैं आओ
+मन मंदिर में दीप जलाओ
 जीवन नैया पार लगाओ
 ## Meaning
 
-Always sing the glory of our Lord; Let them resound with love and devotion; Come to the lotus feet of our Lord Sai; In your heart's temple, light the lamp of love; He will take you across the ocean of life.
+Always sing the glory of our Lord; Let the bhajan resound with love and devotion; Come to the lotus feet of our Lord Sai; In your heart's temple, light the lamp of love; He will take you across the ocean of life.
 
 ## Audio
 

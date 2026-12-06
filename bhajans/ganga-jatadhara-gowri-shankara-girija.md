@@ -1,6 +1,8 @@
-# Ganga Jatadhara Gowri Shankara Girija
+# Gangajatadhara Gowri Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ganga-jatadhara-gowri-shankara-girija)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eg9hm2FKDBk)
 
 ## Details
 
@@ -24,21 +26,21 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 ## Lyrics
 
-Ganga Jatadhara Gowri Shankara Girija Mano Ramana
-Jaya Mruthyunjaya Mahadeva Maheshwara Mangala Shubha Charana
-Nandi Vahana Naga Bhooshana
+Gangajatadhara Gowri Shankara Girija Manoramana
+Jaya Mrutyumjaya Mahadeva Maheshwara Mangala Shubhacharana
+Nandi Vahana Naga Bhushana
 Nirupama Guna Sadana
-Natana Manohara Neelakanta Sai
-Neeraja Dala Nayana
+Natana Manohara Neelakantha Hari
+Neerajadalanayana
 
 ## Lyrics (Devanagari)
 
-गंगा जटाधर गौरी शंकर गिरिजा मनो रमण
-जय मृत्युंजय महादेव महेश्वर मंगल शुभ चरण
+गंगाजटाधर गौरी शंकर गिरिजा मनोरमण
+जय मृत्युंजय महादेव महेश्वर मंगल शुभचरण
 नंदी वाहन नाग भूषण
 निरुपम गुण सदन
-नटन मनोहर नीलकंठ साई
-नीरज दल नयन
+नटन मनोहर नीलकंठ हरि
+नीरजदलनयन
 ## Meaning
 
 Glory to Lord Shankara, who bears the Holy Ganges in His hair and whose consort is Goddess Girija, born of the mountains. Glory to the One, who is the Lord of Lords and who has conquered death and whose Feet confer auspiciousness. Glory to the One who rides the bull, Nandi. Glory to the One who has a cobra around His neck. Glory to the One who is the embodiment of unparalleled virtues. Hail the enchanting dancer, the blue-throated Shiva who is none other than Sai and whose eyes are like the petals of the lotus.

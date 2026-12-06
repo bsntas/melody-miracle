@@ -1,6 +1,8 @@
 # Raghava Raghu Nandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghava-raghu-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ngZ9wlWvNnU)
 
 ## Details
 
@@ -24,16 +26,16 @@ Notes:n1 S G2 M1 P N1 SS N1 D2 P M1 G2 P M1 G2 M1 R2 SIn the Key of C:b♭ C E F
 ## Lyrics
 
 Raghava Raghu Nandana
-Madhava Madhusudhana [ Raghava Raghu ... ]
+Madhava Madhusudana
 Rajeeva Dala Lochana Shyama Bansi Mohana
-Donon Hi Naam Hai Anand Dham (2)
+Donon Hi Nam Hai Ananda Dham
 
 ## Lyrics (Devanagari)
 
 राघव रघु नंदन
-माधव मधुसूदन [ राघव रघु ... ]
+माधव मधुसूदन
 राजीव दल लोचन श्याम बंसी मोहन
-दोनों ही नाम है आनंद धाम (2)
+दोनों ही नाम है आनंद धाम
 ## Meaning
 
 Sing the glory of Raghava, the scion of Raghu dynasty, Lord Rama. He is also the sweet Lord Krishna who slayed demonic force Madhu. He is the lotus-eyed and dark-hued one, who enchants us with His flute. Both the names, Ram and Shyam grant liberation and bliss.

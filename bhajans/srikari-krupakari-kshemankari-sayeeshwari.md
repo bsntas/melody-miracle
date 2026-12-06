@@ -1,6 +1,8 @@
-# Srikari Krupakari Kshemankari Sayeeshwari
+# Srikari Kripakari Kshemankari Saishwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/srikari-krupakari-kshemankari-sayeeshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=K_Ke8F-2AvI)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: d2 / A (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Srikari Krupakari Kshemankari Sayeeshwari
-Shankari Abhayankari Shubhankari Sayeeshwari [ Srikari Krupakari ... ]
-Tandavakeli Priyakari Bhairavi Pralayankari
+Srikari Kripakari Kshemankari Saishwari
+Shankari Abhayankari Shubankari Saishwari
+Tandava Keli Priya Kari Bhairavi Pralayankari
 Sarveshwari Sundari Dayakari Maheshwari
 
 ## Lyrics (Devanagari)
 
-श्रीकरी कृपाकरी क्षेमंकरी साईश्वरी
-शंकरी अभयंकरी शुभंकरी साईश्वरी [ श्रीकरी कृपाकरी ... ]
-तांडवकेलि प्रियकारी भैरवी प्रलयंकरी
+श्रीकरी कृपाकरि क्षेमंकरी साईश्वरी
+शंकरी अभयंकरी शुभंकरी साईश्वरी
+तांडव केलि प्रिय करि भैरवी प्रलयंकरी
 सर्वेश्वरी सुंदरी दयाकरी महेश्वरी
 ## Meaning
 
-Glory be to the beautiful, compassionate and all pervading goddess Parvathi, the consort of Shankara (Shiva), the one who bestows auspiciousness, who looks after the welfare of devotees, who bestows fearlessness and who is fond of the 'Tandava' dance.
+O Mother Sayeeshwari, You are the bestower of prosperity, the One who exudes compassion. You are the One who confers welfare, the bestower of bliss, the One who confers fearlessness, the bestower of auspiciousness. You are the One who is fond of Cosmic dance, the One who is frightful and cause of the final dissolution or deluge. O Supreme Goddess of all, beautiful One, the consort of Lord Maheswara, please have mercy on us.
 
 ## Audio
 

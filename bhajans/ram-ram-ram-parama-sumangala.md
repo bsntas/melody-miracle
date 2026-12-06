@@ -1,6 +1,8 @@
-# Ram Ram Ram Parama Sumangala
+# Ram Ram Ram Paramasumangala Ram Ram Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ram-ram-ram-parama-sumangala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=A_4IpZ_rCpQ)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Ram Ram Ram Parama Sumangala Ram Ram Ram
+Ram Ram Ram Paramasumangala Ram Ram Ram
 Janani Janaki Jeevana Ram
 Jai Jai Ram Sai Ram Jayatu Jayatu Rama
-Parama Sumangala Ram Ram Ram
+Paramasumangala Ram Ram Ram
 
 ## Lyrics (Devanagari)
 
-राम राम राम परम सुमंगल राम राम राम
+राम राम राम परमसुमंगल राम राम राम
 जननी जानकी जीवन राम
 जय जय राम साई राम जयतु जयतु राम
-परम सुमंगल राम राम राम
+परमसुमंगल राम राम राम
 ## Meaning
 
-The name of Ram is highly auspicious. Lord Rama is the life of the universal Mother Janaki (Sita). Victory to Lord Ram and Lord Sai, whose names are highly auspicious.
+The name of Ram, the One who is the very life of mother Janaki is highly auspicious. Victory to Ram and Sai Ram.
 
 ## Audio
 

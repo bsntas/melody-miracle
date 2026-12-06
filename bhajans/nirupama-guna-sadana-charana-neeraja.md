@@ -1,6 +1,8 @@
 # Nirupama Guna Sadana Charana Neeraja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nirupama-guna-sadana-charana-neeraja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=__rKKc7umaE)
 
 ## Details
 
@@ -27,15 +29,15 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 
 Nirupama Guna Sadana Charana Neeraja Dala Nayana
 Kashayambara Vesha Dharana Kali Yuga Avatara
-Nithya Ranjana Nirmala Charitha Nirupama Yogendra
-Maha Teja Nataraja Viraja Asha Paasha Nasha Esha
+Nitya Ranjana Nirmala Charita Nirupama Yogendra
+Maha Deva Nataraja Viraja Asha Pasha Nasha Esha
 
 ## Lyrics (Devanagari)
 
 निरुपम गुण सदन चरण नीरज दल नयन
 कषायाम्बर वेष धारण कलियुग अवतार
 नित्य रंजन निर्मल चरित निरुपम योगेंद्र
-महा तेज नटराज विरज आशा पाश नाश ईश
+महा देव नटराज विरज आशा पाश नाश ईश
 ## Meaning
 
 Glory to Lord Sathya Sai who has no parallel and who is the source of pure and auspicious traits. We take refuge at the lotus feet of the lotus-eyed Lord Sai. He represents sacrifice signified by the orange robe, which He adorns during this Kali age. He is the ever-charming one with blemishless character and is the incomparable Lord of the Yogis. He is verily Eshwara (Shiva), the majestic Lord of dance, who grants us freedom from every kind of worldly attachment and desire.

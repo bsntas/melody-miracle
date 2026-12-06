@@ -1,6 +1,8 @@
 # Shambho Shankara Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-shankara-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=TPMjYHVSXqw)
 
 ## Details
 
@@ -25,15 +27,23 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Shambho Shankara Deva
-Bholey (Sai) Baba Mahadeva
-Paahi Prabho Sharanam Deva (2) [ Bholey Baba ... ]
-Hara Hara Gangey Mahadeva (3)
+Bhole Baba Mahadeva
+Sai Baba Mahadeva
+Shambho Shankara Deva
+Pahi Prabho Sharanam Deva
+Bhole Baba Mahadeva
+Sai Baba Mahadeva
+Hara Hara Gange Mahadeva (3)
 
 ## Lyrics (Devanagari)
 
 शम्भो शंकर देव
-भोले (साई) बाबा महादेव
-पाहि प्रभो शरणम् देव (2) [ भोले बाबा ... ]
+भोले बाबा महादेव
+साई बाबा महादेव
+शम्भो शंकर देव
+पाहि प्रभो शरणम् देव
+भोले बाबा महादेव
+साई बाबा महादेव
 हर हर गंगे महादेव (3)
 ## Meaning
 

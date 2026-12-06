@@ -1,6 +1,8 @@
 # Jai Jai Hanuman Jaya Hanuman
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-hanuman-jaya-hanuman)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qE3qVuG3Ghc)
 
 ## Details
 
@@ -28,9 +30,10 @@ Maruti Raya Jaya Hanuman
 Mahanubhava Jaya Hanuman
 Vayu Kumara Jaya Hanuman
 Vanara Veera Jaya Hanuman
-Anjana Putra Jaya Hanuman
+Anjani Putra Jaya Hanuman
 Ati Balavanta Jaya Hanuman
-Sri Rama Dootha (Bhaktha) Jaya Hanuman
+Sri Rama Doota Jaya Hanuman
+Sri Rama Bhakta Jaya Hanuman
 
 ## Lyrics (Devanagari)
 
@@ -39,12 +42,13 @@ Sri Rama Dootha (Bhaktha) Jaya Hanuman
 महानुभाव जय हनुमान
 वायु कुमार जय हनुमान
 वानर वीर जय हनुमान
-अंजन पुत्र जय हनुमान
+अंजनी पुत्र जय हनुमान
 अति बलवंत जय हनुमान
-श्री राम दूत (भक्त) जय हनुमान
+श्री राम दूत जय हनुमान
+श्री राम भक्त जय हनुमान
 ## Meaning
 
-Victory to Hanuman, the son of Maruti and Anjana devi. He is the one who has the authority and wisdom, one of extraordinary strength, a warrior, messenger an ardent devotee of Lord Rama.
+Victory to Hanuman the son of Maruti and Anjana Devi, the One who has the authority and wisdom. Hanuman is one of extraordinary strength, monkey warrior, messenger and devotee of Sri Rama.
 
 ## Audio
 

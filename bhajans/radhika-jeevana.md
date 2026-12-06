@@ -1,6 +1,8 @@
 # Radhika Jeevana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhika-jeevana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=e9CZrcZ-2vQ)
 
 ## Details
 
@@ -25,25 +27,26 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G1 / E♭ (higher octave)* We
 ## Lyrics
 
 Radhika Jeevana
-Krishna Janardhana
-Radhey Govinda Radhey Gopala
-Devaki Nandana [ Radhika ... ]
+Krishna Janardana
+Radhe Govinda Radhe Gopala
+Devaki Nandana
 Nanda Nandana Hey Gopika Ranjana
 Murali Mohana
-Sri Madhusudhana (Krishna Krishna)
+Sri Madhusudana (Krishna Krishna)
 
 ## Lyrics (Devanagari)
 
 राधिका जीवन
 कृष्ण जनार्दन
 राधे गोविंद राधे गोपाल
-देवकी नंदन [ राधिका ... ]
+देवकी नंदन
 नंद नंदन हे गोपिका रंजन
 मुरली मोहन
 श्री मधुसूदन (कृष्ण कृष्ण)
 ## Meaning
 
-Sing the praises of Lord Krishna, the very soul of His devotee Radha. Lord Krishna is the one adored by all, the darling son of Devaki and fostered by Nanda. He is the enchanter of the Gopikas. He has a beautiful form playing the flute. He is the slayer of the demon Madhu.
+Sing the praises of Lord Krishna, the very soul of His devotee (Radha)
+Krishna, the one adored by everyone , the darling son of Nanda, the enchanter of the Gopikas with His divine flute. He is the slayer of the demon,Madhu.
 
 ## Audio
 

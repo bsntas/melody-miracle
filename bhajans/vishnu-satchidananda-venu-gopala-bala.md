@@ -1,6 +1,8 @@
 # Vishnu Satchidananda Venu Gopala Bala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vishnu-satchidananda-venu-gopala-bala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=itelvRTl8PA)
 
 ## Details
 
@@ -33,7 +35,7 @@ Krishna Rama Govinda Hari Hari (3)
 कृष्ण राम गोविंद हरि हरि (3)
 ## Meaning
 
-Chant the various names of the Lord Vishnu, namely Rama, Govinda, Hari and the sweet child Krishna holding the flute in His hand, who are all the embodiments of Being (Sath), Awareness (Chith) and Bliss (Ananda).
+Sing the various names of Lord Vishnu, namely Rama, Govinda, Hari and the child Krishna holding the flute in His hand, who are all the embodiments of Being, Awareness and Bliss.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Hari Sri Ganapathi Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-sri-ganapathi-om)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cN0CFGYX2ag)
 
 ## Details
 
@@ -26,17 +28,17 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 ## Lyrics
 
 Hari Sri Ganapathi Om
-Harey Ganapathi Om
-Vishwadhara Vighna Vinashaka
+Hare Ganapathi Om
+Vishwadhara Vighnavinashaka
 Veera Ganapathi Om
-Harey Ganapathi Om
+Hare Ganapathi Om
 Veera Ganapathi Om Om Om
 
 ## Lyrics (Devanagari)
 
 हरि श्री गणपति ॐ
 हरे गणपति ॐ
-विश्वाधार विघ्न विनाशक
+विश्वाधार विघ्नविनाशक
 वीर गणपति ॐ
 हरे गणपति ॐ
 वीर गणपति ॐ ॐ ॐ

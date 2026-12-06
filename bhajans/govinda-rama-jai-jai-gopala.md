@@ -1,6 +1,8 @@
-# Govinda Rama Jai Jai Gopala
+# Govinda Rama Jai Jai Gopala Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-rama-jai-jai-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xCaGcReLfTo)
 
 ## Details
 
@@ -25,16 +27,18 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Govinda Rama Jai Jai Gopala Rama
-Madhava Rama Jai Jai Keshava Rama [ Govinda Rama ... ]
+Madhava Rama Jai Jai Keshava Rama
+Govinda Rama Jai Jai Gopala Rama
 Durlabha Rama Jai Jai Sulabha Rama
-Ek Tu Rama Jai Jai Anek Tu Rama
+Ek Tum Rama Jai Jai Anek Tum Rama
 
 ## Lyrics (Devanagari)
 
 गोविंद राम जय जय गोपाल राम
-माधव राम जय जय केशव राम [ गोविंद राम ... ]
+माधव राम जय जय केशव राम
+गोविंद राम जय जय गोपाल राम
 दुर्लभ राम जय जय सुलभ राम
-एक तू राम जय जय अनेक तू राम
+एक तुम राम जय जय अनेक तुम राम
 ## Meaning
 
 Victory to Lord Rama who is difficult to attain when sought externally but easily attained when sought within. He is the same Lord who incarnated as Krishna (Gopala, Madhava and Keshava). Victory to Lord Rama, You are the one Lord who has manifested in many forms.

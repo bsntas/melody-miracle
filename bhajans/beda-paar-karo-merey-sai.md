@@ -1,6 +1,8 @@
-# Beda Paar Karo Merey Sai
+# Beda Par Karo Mere Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/beda-paar-karo-merey-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=t-LSINbw8yo)
 
 ## Details
 
@@ -24,8 +26,9 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R1 / C# (higher octave)* West
 
 ## Lyrics
 
-Beda Paar Karo Merey Sai
-Uddhar Karo Merey Baba [ Beda Paar ... ]
+Beda Par Karo Mere Sai
+Uddhar Karo Mere Baba
+Beda Par Karo Mere Sai
 Allah Eshwar Sai Baba
 Shirdi Baba Parthi Baba
 Reham Nazar Karo Sai Baba
@@ -33,15 +36,16 @@ Daya Karo Sai Krupa Karo
 
 ## Lyrics (Devanagari)
 
-बेड़ा पार करो मेरे साई
-उद्धार करो मेरे बाबा [ बेड़ा पार ... ]
+बेड़ा पर करो मेरे साई
+उद्धार करो मेरे बाबा
+बेड़ा पर करो मेरे साई
 अल्लाह ईश्वर साई बाबा
 शिरडी बाबा पर्ती बाबा
 रहम नज़र करो साई बाबा
 दया करो साई कृपा करो
 ## Meaning
 
-O Lord Sai, uplift and help us cross the ocean of life and death. You are Allah, Eshwar and Shirdi Baba. Shower Your mercy, Compassion and Grace on us.
+O Lord Sai! Uplift and help me to cross the ocean of life and demise. You are Allah, Eshwar and Shirdi Baba. Shower Your Mercy, Compassion and Grace on us.
 
 ## Audio
 

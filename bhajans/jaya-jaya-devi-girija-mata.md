@@ -1,6 +1,8 @@
 # Jaya Jaya Devi Girija Mata
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-devi-girija-mata)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=45ozSHL1hjI)
 
 ## Details
 

@@ -1,6 +1,8 @@
-# Raghupathey Raghava Raja Rama
+# Raghupathe Raghava Raja Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghupathey-raghava-raja-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mOAUFmV26N4)
 
 ## Details
 
@@ -25,26 +27,26 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Raghupathey Raghava Raja Rama
-O Raja (Sai) Rama [ Raghupathey ... ]
-Dasharatha Nandana Raja Rama Kausalyatmaja Sundara Rama
-Rama Rama Jaya Raja Rama Raghava Mohana Megha Shyama
+Raghupathe Raghava Raja Rama
+O Raja Rama O Sai Rama
+Dasharatha Nandana Raja Rama
+Kousalyatmaja Sundara Rama
+Rama Rama Jaya Raja Rama Shyamala Komala Megha Shyama
 Jai Jai Ram Jai Jai Ram
-Jai Jai Ram Jai Jai Ram Jai Jai Rama Rama Raja Ram
-Patitha Pavana Sita Pathey Rama
+Patitha Pavana Sitapathe Rama
 
 ## Lyrics (Devanagari)
 
 रघुपते राघव राजा राम
-ओ राजा (साई) राम [ रघुपते ... ]
-दशरथ नंदन राजा राम कौसल्यात्मज सुंदर राम
-राम राम जय राजा राम राघव मोहन मेघ श्याम
+ओ राजा राम ओ साई राम
+दशरथ नंदन राजा राम
+कौसल्यात्मज सुंदर राम
+राम राम जय राजा राम श्यामल कोमल मेघ श्याम
 जय जय राम जय जय राम
-जय जय राम जय जय राम जय जय राम राम राजा राम
-पतित पावन सीता पते राम
+पतित पावन सीतापते राम
 ## Meaning
 
-Pray and chant the name of Lord Rama, the handsome Prince of King Dasharatha and Mother Kausalya. Victory to Lord Rama, the Saviour of the downtrodden and the Lord of Sita. Victory be to You, O Raghava, the Lord of Raghu dynasty, the one with a captivating form and of dark complexion.
+Pray and Chant the name of Lord Rama, the handsome Prince of King Dasharatha and Mother Kausalya. Victory be to You O Lord Rama, who is same as the dark complexioned and soft natured Megha Shyama ( cloud complexioned lord). Victory to Lord Rama, the saviour of the downtrodden and the Lord of Sita.
 
 ## Audio
 

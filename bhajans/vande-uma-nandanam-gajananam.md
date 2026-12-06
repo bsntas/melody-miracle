@@ -1,6 +1,8 @@
 # Vande Uma Nandanam Gajananam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vande-uma-nandanam-gajananam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MGxkfJMI_Ew)
 
 ## Details
 
@@ -24,14 +26,16 @@ Notes:S R2 P G1 M1 D2 N1 SS N1 P M1 G1 M1 R2 SIn the Key of C:C D G E♭ F A B�
 ## Lyrics
 
 Vande Uma Nandanam Gajananam
-Suramuni Sevitha Sumukha Gajananam [ Vande Uma ... ]
+Suramuni Sevita Sumukha Gajananam
+Vande Uma Nandanam Gajananam
 Vidya Dayaka Buddhi Pradayaka
-Siddhi Vinayaka Paahi Gajananam
+Siddhi Vinayaka Pahi Gajananam
 
 ## Lyrics (Devanagari)
 
 वन्दे उमा नन्दनम् गजाननं
-सुरमुनि सेवित सुमुख गजाननं [ वन्दे उमा ... ]
+सुरमुनि सेवित सुमुख गजाननं
+वन्दे उमा नन्दनम् गजाननं
 विद्या दायक बुद्धि प्रदायक
 सिद्धि विनायक पाहि गजाननं
 ## Meaning

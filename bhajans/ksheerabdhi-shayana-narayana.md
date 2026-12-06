@@ -1,6 +1,8 @@
 # Ksheerabdhi Shayana Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ksheerabdhi-shayana-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WwQsXhB970s)
 
 ## Details
 

@@ -1,6 +1,8 @@
 # Jaya Guru Omkara Jaya Jaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-guru-omkara-jaya-jaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=OS8onGcX3Cs)
 
 ## Details
 
@@ -28,17 +30,15 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 Jaya Guru Omkara Jaya Jaya Sadguru Omkara Om
 Brahma Vishnu Sadashiva
 Hara Hara Hara Hara Mahadeva
-Shiva Shiva Shiva Shiva Sadashiva
 
 ## Lyrics (Devanagari)
 
 जय गुरु ओंकार जय जय सद्गुरु ओंकार ॐ
 ब्रह्म विष्णु सदाशिव
 हर हर हर हर महादेव
-शिव शिव शिव शिव सदाशिव
 ## Meaning
 
-Venerable salutations to our Preceptor Lord Sai, who is the form of the primordial sound Om, the creator Brahma, protector Vishnu and destroyer Shiva. Salutations to Sai who is the embodiment of Mahadeva and Sadashiva (names of Lord Shiva).
+Venerable salutations to our Preceptor who is the form of the primordial sound Om, the Creator Brahma, protector Vishnu and destroyer Shiva. Salutations to Sai who is the embodiment of the most Supreme Lord.
 
 ## Audio
 

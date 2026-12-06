@@ -1,6 +1,8 @@
 # Jaya Ma Jaya Ma Jagadeeshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ma-jaya-ma-jagadeeshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=dTVLs9KRd44)
 
 ## Details
 
@@ -25,9 +27,9 @@ Lowest Note: d1 / G# (lower octave)Highest Note: M1 / F (higher octave)* Western
 ## Lyrics
 
 Jaya Ma Jaya Ma Jagadeeshwari Sai Ma
-Jagadeeshwari Maheshwari Sayeeshwari Sai Ma
+Jagadeeshwari Maheshwari Saishwari Sai Ma
 Jaya Ma Jaya Ma, Jagadeeshwari Sai Ma
-Jagadeeshwari Maheshwari Sayeeshwari Sai Ma (2)
+Jagadeeshwari Maheshwari Saishwari Sai Ma (2)
 
 ## Lyrics (Devanagari)
 
@@ -37,7 +39,7 @@ Jagadeeshwari Maheshwari Sayeeshwari Sai Ma (2)
 जगदीश्वरी महेश्वरी साईश्वरी साई माँ (2)
 ## Meaning
 
-Victory to Mother Sai who is the Goddess of the Universe. She is the Supreme One and is known as Mother Sayeeshwari.
+Victory to Mother Sai who is the Supreme Goddess of the Universe.
 
 ## Audio
 

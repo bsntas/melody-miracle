@@ -1,6 +1,8 @@
 # Devi Bhavani Jagat Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/devi-bhavani-jagat-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=xhUH5xB9N68)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Devi Bhavani Jagat Janani
-Manda Haasini Ananda Dayini [ Devi Bhavani ... ]
-Mangala Kaarini Karunya Roopini
+Manda Hasini Ananda Dayini
+Mangala Karini Karunya Rupini
 Narayani Devi Narayani
 Mahishasura Mardhini Ambe Bhavani
 
 ## Lyrics (Devanagari)
 
 देवी भवानी जगत जननी
-मंद हासिनी आनंद दायिनी [ देवी भवानी ... ]
+मंद हासिनी आनंद दायिनी
 मंगल कारिणी कारुण्य रूपिणी
 नारायणी देवी नारायणी
 महिषासुर मर्दिनी अम्बे भवानी
 ## Meaning
 
-Glory to Goddess Bhavani, the Mother of Universe and the destroyer of cycle of birth and death. She has a bewitching smile and she confers bliss. She confers auspiciousness and is the embodiment of mercy. Worship Goddess Narayani. She is the annihilator of the demon Mahisha. She is worshipped as Goddess Amba.
+Glory to Goddess Bhavani, the Mother of Universe and the destroyer of cycle of birth and demise. She has a beautiful smile and she confers bliss. She confers auspiciousness and is the embodiment of mercy. Worship Goddess Narayani. She is the annihilator of the demon Mahisha and is worshipped as Goddess Amba.
 
 ## Audio
 

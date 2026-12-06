@@ -1,6 +1,8 @@
 # Mangala Shubhakari Mata Maheshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mangala-shubhakari-mata-maheshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=4Hwz9wRxA6s)
 
 ## Details
 
@@ -25,21 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: R2 / D (higher octave)* Weste
 ## Lyrics
 
 Mangala Shubhakari Mata Maheshwari
-Ambe Bhavani Akhilandeshwari [ Mangala Shubhakari ... ]
-Rajeeva Lochani Raja Rajeshwari
-Adi Parashakthi Sri Parameshwari
-Ananda Roopini Hey (Sai) Shiva Shankari
+Ambe Bhavani Akhilandeshwari
+Rajiva Lochani Raja Rajeshwari
+Adi Parashakti Sri Parameshwari
+Ananda Roopini Sai Shiva Shankari
 
 ## Lyrics (Devanagari)
 
 मंगल शुभकारी माता महेश्वरी
-अम्बे भवानी अखिलाण्डेश्वरी [ मंगल शुभकारी ... ]
+अम्बे भवानी अखिलाण्डेश्वरी
 राजीव लोचनी राजा राजेश्वरी
 आदि पराशक्ति श्री परमेश्वरी
-आनंद रूपिणी हे (साई) शिव शंकरी
+आनंद रूपिणी साई शिव शंकरी
 ## Meaning
 
-I propitiate Mother Maheshwari (Parvathi), who bestows auspiciousness, Mother Bhavani, the mother of the universe, the lotus-eyed Raja Rajeshwari and Shiva Shankari who is the personification of the primordial energy and eternal bliss. Glory to Lord Sai who is verily the Divine Mother.
+I propitiate Mother Maheshwari, who bestows auspiciousness, Mother Bhavani the mother of the Universe, the lotus eyed Raja Rajeshwari and Shiva Shankari who is the personification of the primordial energy and eternal bliss.
 
 ## Audio
 

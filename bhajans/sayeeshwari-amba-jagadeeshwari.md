@@ -1,6 +1,8 @@
-# Sayeeshwari Amba Jagadeeshwari
+# Saishwari Amba Jagadeeshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sayeeshwari-amba-jagadeeshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GPs2yPltRfs)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: n2 / B (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Sayeeshwari Amba Jagadeeshwari
-Kalyani Kanchi Puri Kamakshi [ Sayeeshwari Amba ... ]
-Partheeshwari Amba Parameshwari
-Matangi Madura Puri Meenakshi
+Saishwari Amba Jagadeeshwari
+Kalyani Kanchipuri Kamakshi
+Parthishwari Amba Parameshwari
+Mathangi Madurapuri Meenakshi
 
 ## Lyrics (Devanagari)
 
 साईश्वरी अम्बा जगदीश्वरी
-कल्याणी कांची पुरी कामाक्षी [ साईश्वरी अम्बा ... ]
+कल्याणी कांचीपुरी कामाक्षी
 पर्तीश्वरी अम्बा परमेश्वरी
-मातंगी मदुरा पुरी मीनाक्षी
+मातंगी मदुरापुरी मीनाक्षी
 ## Meaning
 
-Salutations to Mother Sai whose abode is Parthi, who is the mother to this entire universe. She is also the presiding deity in Kanchi (by name Kamakshi) and Madurai (by name Meenakshi).
+Salutations to the Divine Mother Sai whose abode is Parthi, who is the mother to this entire universe. She is also the presiding deity in Kanchi (by name Kamakshi) and Madurai (by name Meenakshi).
 
 ## Audio
 

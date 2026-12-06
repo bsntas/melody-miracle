@@ -1,6 +1,8 @@
-# Bolo Narayana Jai Jai Vittala
+# Bolo Narayana Jai Jai Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bolo-narayana-jai-jai-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pRCjN8b0-r8)
 
 ## Details
 
@@ -24,16 +26,16 @@ Lowest Note: d2 / A (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Bolo Narayana Jai Jai Vittala
-Sai Narayana Ranga Ranga Vittala [ Bolo Narayana ... ]
-Govinda Vittala Rakumayi Vittala
-Gopala Vittala Panduranga Vittala
-Sri Ranga Vittala Sai Ranga Vittala
+Bolo Narayana Jai Jai Vitthala
+Sai Narayana Ranga Ranga Vitthala
+Govinda Vitthala Rakhumayi Vitthala
+Gopala Vitthala Panduranga Vitthala
+Sri Ranga Vitthala Sai Ranga Vitthala
 
 ## Lyrics (Devanagari)
 
 बोलो नारायण जय जय विट्ठल
-साई नारायण रंग रंग विट्ठल [ बोलो नारायण ... ]
+साई नारायण रंग रंग विट्ठल
 गोविंद विट्ठल रखुमाई विट्ठल
 गोपाल विट्ठल पांडुरंग विट्ठल
 श्री रंग विट्ठल साई रंग विट्ठल

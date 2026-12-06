@@ -1,6 +1,8 @@
-# Sri Rama Rama Rama Raghuveera
+# Sri Rama Rama Rama Raghuveera Rama Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-rama-rama-rama-raghuveera)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mNa21lzHGMk)
 
 ## Details
 

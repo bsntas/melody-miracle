@@ -1,6 +1,8 @@
-# Chandra Vadana Kamala Nayana
+# Chandravadana Kamalanayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chandra-vadana-kamala-nayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cqJyk3BYBgI)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: M1 / FHighest Note: M1 / F (higher octave)* Western notes are in th
 
 ## Lyrics
 
-Chandra Vadana Kamala Nayana
+Chandravadana Kamalanayana
 Narayana Hari Narayana
-Anantha Shayana Deena Sharanya [ Narayana Sai ... ]
+Ananta Shayana Deena Sharanya
+Narayana Sai Narayana
 
 ## Lyrics (Devanagari)
 
-चंद्र वदन कमल नयन
+चन्द्रवदन कमलनयन
 नारायण हरि नारायण
-अनंत शयन दीन शरण्य [ नारायण साई ... ]
+अनंत शयन दीन शरण्य
+नारायण साई नारायण
 ## Meaning
 
-Glory to Lord Narayana who has a face pleasing like the moon and whose eyes are like lotus. He is reclining eternally on the Celestial Serpent Sesha and is the refuge to the weak and meek.
+O Lord Narayana with a face like the moon and the eyes like lotus, who reclines eternally on the serpent Adishesha and is the refuge to the meek and weak, You are indeed our Sai Narayana
 
 ## Audio
 

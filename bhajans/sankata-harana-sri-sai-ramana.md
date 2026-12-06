@@ -1,6 +1,8 @@
 # Sankata Harana Sri Sai Ramana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sankata-harana-sri-sai-ramana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CeyI4TPFTdM)
 
 ## Details
 
@@ -28,7 +30,8 @@ Sankata Harana Sri Sai Ramana
 Pankaja Charana Namo Namo
 Vedodharana Venkata Ramana
 Lakshmi (Sai) Narayana Namo Namo
-Namo Namo Namo Namo [ Pankaja Charana ... ]
+Namo Namo Namo Namo
+Pankaja Charana Namo Namo
 
 ## Lyrics (Devanagari)
 
@@ -36,10 +39,15 @@ Namo Namo Namo Namo [ Pankaja Charana ... ]
 पंकज चरण नमो नमो
 वेदोद्धारण वेंकट रमण
 लक्ष्मी (साई) नारायण नमो नमो
-नमो नमो नमो नमो [ पंकज चरण ... ]
+नमो नमो नमो नमो
+पंकज चरण नमो नमो
 ## Meaning
 
-Salutations to Lord Sai (who is also the Lord Srinivasa of Tirupati), the one with feet soft like Lotus, the one who is the upholder of Vedas and who is the Consort of Lakshmi.
+Lord Sai, the one whose feet are as soft as lotus, is the remover of all the troubles.
+
+He is the glorifier of Vedas and takes away all the burdens.
+
+I salute to that Lord Sai Narayana who is veryly the unison principle of Lakshmi-Narayana.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Devi Sai Ma Devi Saraswathi
+# Devi Sai Ma Devi Saraswati Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/devi-sai-ma-devi-saraswathi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eX8MzESzoao)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 
 ## Lyrics
 
-Devi Sai Ma Devi Saraswathi Ma
-Durga Bhavani Ma Kaali Kapalini Ma
+Devi Sai Ma Devi Saraswati Ma
+Durga Bhavani Ma Kali Kapalini Ma
 Jagadodharini Ma
-Sai Daya Karo Ma (Sathya)
+(Sathya) Sai Daya Karo Ma
 
 ## Lyrics (Devanagari)
 
 देवी साई माँ देवी सरस्वती माँ
 दुर्गा भवानी माँ काली कपालिनी माँ
 जगदुद्धारिणी माँ
-साई दया करो माँ (सत्य)
+(सत्य) साई दया करो माँ
 ## Meaning
 
-Worship Mother Sai, Mother Saraswathi (Goddess of knowledge and wisdom), Mother Durga Bhavani (Destroyer of the cycle of birth and death) and Mother Kaali (Destroyer of demonic qualities and the One holding a skull as a symbol). O Uplifter of the entire universe, please be compassionate towards us.
+Worship Mother Sai, who is Mother Saraswati (Goddess of knowledge and wisdom), Mother Durga Bhavani (Destroyer of cycle of birth and death) and Mother Kali (Destroyer of demonic qualities). She is the uplifter of the entire Universe.
 
 ## Audio
 

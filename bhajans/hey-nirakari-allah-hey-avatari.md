@@ -1,6 +1,8 @@
 # Hey Nirakari Allah Hey Avatari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-nirakari-allah-hey-avatari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=C-BUIDX2b4U)
 
 ## Details
 
@@ -24,19 +26,21 @@ Notes:* showing details for DarbariS R2 G1 M1 P D1 N1 SS D1 N1 P M1 P G1 M1 R2 S
 ## Lyrics
 
 Hey Nirakari Allah Hey Avatari Prabhu Ram
-Janam Janam Merey Saath Raho Tum Sathya Sai Bhagawan [ Hey Nirakari ... ]
-Nanak Yesu Buddha Mahavir
-Sab Hai Sai Bhagawan [ Janam Janam ... ]
+Janam Janam Mere Sath Raho Tum Sathya Sai Bhagawan
+Nanak Yesu Buddha Mahaveer
+Sab Hai Sai Bhagawan
+Janam Janam Mere Sath Raho Tum Sathya Sai Bhagawan
 
 ## Lyrics (Devanagari)
 
 हे निराकारी अल्लाह हे अवतारी प्रभु राम
-जनम जनम मेरे साथ रहो तुम सत्य साई भगवान [ हे निराकारी ... ]
+जनम जनम मेरे सत् रहो तुम सत्य साई भगवान
 नानक येसु बुद्ध महावीर
-सब है साई भगवान [ जनम जनम ... ]
+सब है साई भगवान
+जनम जनम मेरे सत् रहो तुम सत्य साई भगवान
 ## Meaning
 
-Oh Lord Sai, be with us through many lives. You are the Formless Allah, Guru Nanak, Yesu, Buddha, Mahavir and every other form of Divine Personage.
+O Lord Sai who is the formless Allah and who is personified as Lord Ram, be with me through many lives. You are verily Nanak, Yesu, Buddha and Mahaveer.
 
 ## Audio
 

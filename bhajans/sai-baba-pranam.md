@@ -1,6 +1,8 @@
 # Sai Baba Pranam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-baba-pranam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hrs1bCT-gSQ)
 
 ## Details
 
@@ -27,12 +29,12 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 Sai Baba Pranam
 Shirdi Baba Pranam
-O Merey Atma Ram
-Lelo Merey Pranam
-Eshwar Allah Ram
-Sab Ke Ghar Sai Ram
-Pooran Karo Merey Kaam
-Hey Parama Shanthi Priya Ram
+O Mere Atma Ram
+Lelo Mere Pranam
+Ishwar Allah Ram
+Sab Ke Prabhu Sai Ram
+Puran Karo Mere Kam
+Hey Parama Shanti Priya Ram
 
 ## Lyrics (Devanagari)
 
@@ -41,12 +43,12 @@ Hey Parama Shanthi Priya Ram
 ओ मेरे आत्मा राम
 लेलो मेरे प्रणाम
 ईश्वर अल्लाह राम
-सब के घर साई राम
-पूर्ण करो मेरे काम
+सब के प्रभु साई राम
+पुराण करो मेरे काम
 हे परम शांति प्रिय राम
 ## Meaning
 
-Kindly accept my offering of salutations, O indweller of my heart, Lord Sai Baba of Shirdi and Parthi. Chant the name of Eshwar, Allah and Ram. Sai belongs to all. O Lord who loves eternal peace, please bless me for successful completion of all my works.
+Kindly accept my offering of salutations, O indweller of every being, Sai Baba, who is the incarnation of the Sai of Shirdi. Sing the names of Sai like Ishwar, Allah and Ram, for he belongs to every Home. Please bless me for the successful completion of all my works, O embodiment of eternal Peace.
 
 ## Audio
 

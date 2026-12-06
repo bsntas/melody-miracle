@@ -1,6 +1,8 @@
-# Daya Sagara Karunakara
+# Dayasagara Karunakara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/daya-sagara-karunakara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eq2hQYn2HyE)
 
 ## Details
 
@@ -24,19 +26,19 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 ## Lyrics
 
 Daya Sagara Karunakara
-Jagadeeshwara Sayeeshwara [ Daya Sagara ]
+Jagadeeshwara Saishwara
 Bhuvaneshwara Akhileshwara
-Guna Gambhira Sayeeshwara (2)
+Guna Gambhira Saishwara (2)
 
 ## Lyrics (Devanagari)
 
 दया सागर करुणाकर
-जगदीश्वर साईश्वर [ दया सागर ]
+जगदीश्वर साईश्वर
 भुवनेश्वर अखिलेश्वर
 गुण गंभीर साईश्वर (2)
 ## Meaning
 
-Oh Lord Sai, you are the ocean of compassion and mercy. Oh Lord of the entire creation, Oh Sai eshwara You are the Lord of the entire world, You are the master of the entire world and the entire Universe Oh Lord Sai, You are the embodiment of all virtues qualities.
+O Lord Sai, You are the ocean of compassion and mercy. O Lord of the entire creation, O Saishwara You are the Lord of the entire world, You are the master of the entire world and the entire Universe. O Lord Sai, You are the embodiment of all virtues qualities.
 
 ## Audio
 

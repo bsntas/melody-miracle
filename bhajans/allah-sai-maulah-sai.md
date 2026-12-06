@@ -1,6 +1,8 @@
-# Allah Sai Maulah Sai
+# Allah Sai Maula Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/allah-sai-maulah-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=V9XH3MlM0Rs)
 
 ## Details
 
@@ -39,7 +41,7 @@ Sarva Dharma Priya Sathya Sai
 सर्व धर्म प्रिय सत्य साई
 ## Meaning
 
-O Lord Sai, You are Allah, the all pervading Divine Teacher, You are Guru Nanak and Jesus, the loving and compassionate one. You are the one fostering all faiths.
+O Lord Sai, You are Allah, the all pervading Divine Teacher, You are Nanak, Jesus, the Loving and Compassionate one. You love and foster all faiths.
 
 ## Audio
 

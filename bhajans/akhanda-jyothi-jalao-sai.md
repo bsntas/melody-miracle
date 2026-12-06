@@ -1,6 +1,8 @@
-# Akhanda Jyothi Jalao Sai
+# Akhanda Jyoti Jalao Sai
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/akhanda-jyothi-jalao-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MKJHkvELoOA)
 
 ## Details
 
@@ -25,17 +27,17 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 
 ## Lyrics
 
-Akhanda Jyothi Jalao Sai Man Mandir Mey
-Akhanda Jyothi Jalao
-Koti Surya Sama Teja Swaroopa
-Sai Tum Ho Divya Swaroopa
-Akhanda Jyothi Jalao (2)
-Divya Jyothi Gnana Jyothi Prema Jyothi Jalao
-Akhanda Jyothi Jalao
+Akhanda Jyoti Jalao Sai Man Mandir Me
+Akhanda Jyoti Jalao
+Koti Surya Sama Teja Swarupa
+Sai Tum Ho Divya Swarupa
+Akhanda Jyoti Jalao (2)
+Divya Jyothi Jnana Jyoti Prema Jyoti Jalao
+Akhanda Jyoti Jalao
 
 ## Lyrics (Devanagari)
 
-अखण्ड ज्योति जलाओ साई मन मंदिर मे
+अखण्ड ज्योति जलाओ साई मन मंदिर में
 अखण्ड ज्योति जलाओ
 कोटि सूर्य सम तेज स्वरूप
 साई तुम हो दिव्य स्वरूप

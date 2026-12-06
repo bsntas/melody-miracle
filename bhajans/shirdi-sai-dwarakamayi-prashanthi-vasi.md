@@ -1,6 +1,8 @@
-# Shirdi Sai Dwarakamayi Prashanthi Vasi
+# Shirdi Sai Dwarakamayi Prasanthivasi Sairam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shirdi-sai-dwarakamayi-prashanthi-vasi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gzIsQy2cSgo)
 
 ## Details
 
@@ -23,22 +25,28 @@ Notes:S R2 G1 M1 P D1 N1 SS D1 N1 P M1 P G1 M1 R2 SIn the Key of C:C D E♭ F G 
 
 ## Lyrics
 
-Shirdi Sai Dwarakamayi Prashanthi Vasi Sai Ram
-Sai Ram Sai Ram Ek Naam Sundara Naam [ Shirdi Sai ... ]
-Allah Eshwara Sai Ram
+Shirdi Sai Dwarakamayi Prasanthivasi Sairam
+Sairam Sairam Ek Nam Sundar Nam
+Shirdi Sai Dwarakamayi Prasanthivasi Sairam
+Allah Eshwar Sai Ram
 Parthipuri Ke Hey Bhagawan
-Daya Karo Krupa Karo Raksha Karo Hey Bhagawan [ Sai Ram ... ]
+Dayakaro Kripakaro Rakshakaro Hey Bhagawan
 
 ## Lyrics (Devanagari)
 
-शिरडी साई द्वारकामाई प्रशांति वासी साई राम
-साई राम साई राम एक नाम सुंदर नाम [ शिरडी साई ... ]
+शिरडी साई द्वारकामाई प्रशान्तिवासी साईराम
+साईराम साईराम एक नाम सुन्दर नाम
+शिरडी साई द्वारकामाई प्रशान्तिवासी साईराम
 अल्लाह ईश्वर साई राम
 पर्तीपुरी के हे भगवान
-दया करो कृपा करो रक्षा करो हे भगवान [ साई राम ... ]
+दयाकरो कृपाकरो रक्षाकरो हे भगवान
 ## Meaning
 
-Salutations to Lord Shirdi Baba, the Lord of Dwarakamayi and to the Lord of Prashanthi, Sai Ram, the name so enthralling. He is none other than Allah and Eshwar (Shiva) and the Lord of Parthi. O Lord show mercy and protect us.
+O Lord! You are the One who incarnated as Sai Baba of Shirdi and resided in the mosque which You called Dwarakamayi. You are the same One come again as Sathya Sai Baba who resided in Prasanthi Nilayam – the abode of supreme peace.
+O Lord! We adore You through Your beautiful name 'Sairam'!
+O Lord! You are the One whom some adore as Allah, some as Eshwar, and yet others as Sairam.
+O Lord! You are the Omnipotent and Omniscient One who incarnated in Puttaparthi!
+O Lord, the Almighty One! Please bless me with Thy grace, compassion and protection.
 
 ## Audio
 

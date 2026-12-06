@@ -1,6 +1,8 @@
 # Hey Brahma Hey Vishnu
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-brahma-hey-vishnu)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fZM26F4HhJc)
 
 ## Details
 
@@ -25,15 +27,17 @@ Notes:* showing details for Madhyamavati / Madhmad SarangS R2 M1 P N1 SS N1 P M1
 
 Hey Brahma Hey Vishnu
 Dayamaya Hey Maheshwara
-Sathya Sai Parameshwara [ Hey Brahma ... ]
-Maha Shakthi Shiva Sai Shankara
+Sathya Sai Parameshwara
+Hey Brahma Hey Vishnu
+Maha Shakti Shiva Sai Shankara
 Poorna Teja Sai Avatara
 
 ## Lyrics (Devanagari)
 
 हे ब्रह्म हे विष्णु
 दयामय हे महेश्वर
-सत्य साई परमेश्वर [ हे ब्रह्म ... ]
+सत्य साई परमेश्वर
+हे ब्रह्म हे विष्णु
 महा शक्ति शिव साई शंकर
 पूर्ण तेज साई अवतार
 ## Meaning

@@ -1,6 +1,8 @@
 # Prathama Vandana Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/prathama-vandana-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eYUwuJxqMBk)
 
 ## Details
 
@@ -24,21 +26,26 @@ Notes:S G1 M1 P N1 SS N1 D2 P M1 G1 R2 SIn the Key of C:C E♭ F G B♭ C C B♭
 ## Lyrics
 
 Prathama Vandana Gananatha
-Gajavadana Jaya Gananatha [ Prathama Vandana ... ]
+Gajavadana Jaya Gananatha
+Prathama Vandana Gananatha
 Vidya Dayaka Buddhi Pradayaka
 Vighna Vinashaka Vinayaka
-Suramuni Vanditha Vinayaka
+Suramuni Vandita Vinayaka
 
 ## Lyrics (Devanagari)
 
 प्रथम वंदन गणनाथ
-गजवदन जय गणनाथ [ प्रथम वंदन ... ]
+गजवदन जय गणनाथ
+प्रथम वंदन गणनाथ
 विद्या दायक बुद्धि प्रदायक
 विघ्न विनाशक विनायक
 सुरमुनि वन्दित विनायक
 ## Meaning
 
-Our first prayers to the Lord of the ganaas, the elephant-faced Lord Ganesh who confers knowledge and intelligence, the remover of obstacles in the spiritual path, the One who is praised and adored by the wise and saintly.
+Our foremost salutations to the Lord of Ganas
+O Elephant-faced Lord! Victory to Thee, the Master of all Celestial Beings.
+O Lord! You are the Bestower of all knowledge and wisdom.
+O Supreme Leader! You are the remover of all obstacles, and worshipped and adored by Saints and angels.
 
 ## Audio
 

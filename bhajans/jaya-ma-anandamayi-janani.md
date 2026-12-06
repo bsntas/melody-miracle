@@ -1,6 +1,8 @@
-# Jaya Ma Anandamayi Janani
+# Jaya Ma Ananda Mayi Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ma-anandamayi-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=odTzK6z4qOc)
 
 ## Details
 
@@ -25,9 +27,10 @@ Notes:S R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn the Key of C:C D E♭ F G G# B 
 
 Jaya Ma Anandamayi Janani
 Sab Ko Krupa Karo Janani
-Bhaktha Janon Ke Mangala Karini
+Bhakta Janon Ke Mangala Karini
 Mangala Karo Janani (Ma)
-Tum Ho Prema Dayini (Ma) [ Sab Ko Krupa ... ]
+Tum Ho Prema Dayini (Ma)
+Sab Ko Krupa Karo Janani
 
 ## Lyrics (Devanagari)
 
@@ -35,10 +38,11 @@ Tum Ho Prema Dayini (Ma) [ Sab Ko Krupa ... ]
 सब को कृपा करो जननी
 भक्त जनों के मंगल कारिणी
 मंगल करो जननी (माँ)
-तुम हो प्रेम दायिनी (माँ) [ सब को कृपा ... ]
+तुम हो प्रेम दायिनी (माँ)
+सब को कृपा करो जननी
 ## Meaning
 
-Victory to Thee, O Mother Sai, You are Bliss personified. Bless us all dear Mother, You bestow auspiciousness and Supreme Love on Your devotees.
+Bless everyone of us, O Mother who is Bliss personified. You confer great boons and Supreme Love on your devotees.
 
 ## Audio
 

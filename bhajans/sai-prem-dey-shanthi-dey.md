@@ -1,6 +1,8 @@
-# Sai Prem Dey Shanthi Dey
+# Sai Prem De Shanti De Anand De
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-prem-dey-shanthi-dey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=wo_TU8_ij6E)
 
 ## Details
 
@@ -24,26 +26,26 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Sai Prem Dey Shanthi Dey Ananda Dey Baba Prem Dey
+Sai Prem De Shanti De Anand De Baba Prem De
 Tum Ho Baba Daya Ke Sagar
-Tum Ho Guna Mandira Nata Naagar
-Adi Anantha Hey Sathya Sanathana
-Alakh Niranjana Sai Janardhana
+Tum Ho Guna Mandir Nata Nagar
+Adi Anant Hey Sathya Sanatana
+Alakha Niranjana Sai Janardana
 Satchidananda Prabho Krupa Karo
-Prem Dey Shanthi Dey Anand Dey Baba Prem Dey (Sai)
+Prem De Shanti De Anand De Baba Prem De (Sai)
 
 ## Lyrics (Devanagari)
 
 साई प्रेम दे शांति दे आनंद दे बाबा प्रेम दे
 तुम हो बाबा दया के सागर
-तुम हो गुण मंदिर नट नागर
+तुम हो गुण मंदिर नट नगर
 आदि अनंत हे सत्य सनातन
 अलख निरंजन साई जनार्दन
 सच्चिदानंद प्रभो कृपा करो
 प्रेम दे शांति दे आनंद दे बाबा प्रेम दे (साई)
 ## Meaning
 
-O Lord Sai, please grant us peace, bliss and love. O Lord, You are an ocean of compassion who possesses all good and pure qualities. Your form is infinite, eternal truth, with no beginning or end. You are beyond the perception of senses, always supremely pure. O Sai, uplifter of humanity, You are Satchidananda - Existence, Consciousness and Divine bliss. Please shower Your Grace on us.
+O Lord Sai! we pray to Thee to grant us Peace, Happiness and Love. You are the ocean of Grace and Mercy. The One who possesses all good and pure qualities, Your form is Infinite, Eternal Truth with no beginning or end. You are beyond the perception of senses, always supremely Pure, O Sai, uplifter of humanity, You are Sat-Chit-Ananda - Existence, Consciousness and Divine Bliss. Shower Your compassion on us.
 
 ## Audio
 
@@ -72,12 +74,6 @@ O Lord Sai, please grant us peace, bliss and love. O Lord, You are an ocean of
 - [▶ 1029 - Pining Sai Bhajans Vol - 10 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6dOQ7-haDOY&t=1134s) · 18:54–22:58
 - [▶ 886 - Relaxing Sai Bhajans Vol - 9 | Soothing | Must Listen | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SV_HGd1-SNQ&t=706s) · 11:46–15:40
 - [▶ 856 - Lilting Sai Bhajans Vol - 7 | Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=hWlCLLFPxAA&t=640s) · 10:40–14:36
-
-## Media Centre
-
-- **Prasanthi Mandir** (10 Nov 2024 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1731467623581.mp3) · [Source](https://www.sssmediacentre.org/listen/67-sai-prem-de-shanti-de-ananda-de-sai-prem-de-sri-sathya-sai-global-akhanda-bhajan-2024-nov-09th-10th-sai-kulwant-hall-prasanthi-nilayam)
-- **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649047588.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-prem-de-shanti-de-ananda-de-sai-prem-de-sung-by-ananth-v-s)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694234504989.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-prem-de-shanti-de-ananda-de-sai-prem-de-sung-by-s-ravi-kumar)
 
 ---
 

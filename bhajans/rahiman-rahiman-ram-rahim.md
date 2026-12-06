@@ -1,6 +1,8 @@
 # Rahiman Rahiman Ram Rahim
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rahiman-rahiman-ram-rahim)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fUKpy5r5rxU)
 
 ## Details
 
@@ -25,22 +27,22 @@ Notes:Songs in this Raga usually start in the lower octave as in the phrase P D2
 
 Rahiman Rahiman Ram Rahim
 Sai Ram Sai Ram Krishna Karim
-Buddha Zohrashtra Nanak Sai
-Yesu Pitha Prabhu Sai Tum Ho
-Bhajorey Manuva Ram Rahim
+Buddha Zoroastra Nanak Sai
+Yesu Pita Prabhu Sai Tum Ho
+Bhajore Manuva Ram Rahim
 Ram Rahim Sai Krishna Karim
 
 ## Lyrics (Devanagari)
 
 रहिमन रहिमन राम रहीम
 साई राम साई राम कृष्ण करीम
-बुद्ध ज़ोहराष्ट्र नानक साई
+बुद्ध ज़ोरोस्ट्र नानक साई
 येसु पिता प्रभु साई तुम हो
-भजो रे मनुवा राम रहीम
+भजोरे मनुवा राम रहीम
 राम रहीम साई कृष्ण करीम
 ## Meaning
 
-Oh Mind! Chant the various names of the same Lord Ram, Rahim the gracious One, Krishna, Karim (the compassionate), Sai Ram. Oh Lord Sai! You are Buddha, Zohrashtra, Nanak and You are the one who sent Jesus You are the embodiment of all that has come as One.
+O Mind! Chant the various names of the same Lord Ram, Rahim, the gracious One, Krishna, Karim, the compassionate. O Lord Sai You are Buddha, Zoroastra, Nanak and You are the One who sent Jesus. You are the embodiment of all that has come.
 
 ## Audio
 

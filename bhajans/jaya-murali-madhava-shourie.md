@@ -38,7 +38,7 @@ Sri Ranga (Sai) Natha Hrudayanta Ranga
 श्री रंग (साई) नाथ हृदयंत रंग
 ## Meaning
 
-Chant the different names of the Lord Krishna, Madhava the valorous one, Murali with the Flute in His Hand, Pandari Natha the Lord of Pandharpur. He is Vittala, the Supreme Consciousness and the highly sacred one and Lord of Purandara and Ranganatha, the indweller of the Heart.
+Murali Madhava !!One who has the flute in His hands!!Purest of the pure, O Pandarinatha! You are the Paramatma! Purandhara Vittala! Ranganatha !!Who resides in our inner hearts!! O Sainatha!! Who resides in our inner hearts!!
 
 ## Media Centre
 
@@ -50,6 +50,7 @@ Chant the different names of the Lord Krishna, Madhava the valorous one, Murali 
 - **Album** (Sai Krishnaamritam): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SAI_KRISHNAAMRITAM_VOL1_06_05_JAYA_MURALI_MADHAVA_SHOURI.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-murali-madhava-shouri-5f6d81e29e4c999cabb08fb0)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_394_JAYA_MURALI_MADHAVA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-murali-madhava)
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616826611215.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-murali-madhava-shouri)
+- Filled in from here: Meaning
 
 ---
 

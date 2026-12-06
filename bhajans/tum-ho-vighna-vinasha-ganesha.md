@@ -1,6 +1,8 @@
 # Tum Ho Vighna Vinasha Ganesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/tum-ho-vighna-vinasha-ganesha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FUwEgxkcefs)
 
 ## Details
 
@@ -24,9 +26,9 @@ Notes:n1 S G2 M1 P N1 SS N1 D2 P M1 G2 P M1 G2 M1 R2 SIn the Key of C:b♭ C E F
 ## Lyrics
 
 Tum Ho Vighna Vinasha Ganesha (3)
-Parvathi Nandana Paahi Gajanana
-Pranava Swaroopa Parthi Pureesha
-Paahi Ganesha Vighna Vinasha
+Parvati Nandana Pahi Gajanana
+Pranava Swarupa Parthi Purisha
+Pahi Ganesha Vighna Vinasha
 
 ## Lyrics (Devanagari)
 
@@ -36,7 +38,7 @@ Paahi Ganesha Vighna Vinasha
 पाहि गणेश विघ्न विनाश
 ## Meaning
 
-Protect me Oh Lord Ganesha, the destroyer of all obstacles, the son of Parvathi, the embodiment of primordial sound "OM" and the Lord of Parthi.
+Protect me O Lord Ganesha, the destroyer of all obstacles, the son of Parvati, the embodiment of primordial sound OM and the Lord of Parthi.
 
 ## Audio
 

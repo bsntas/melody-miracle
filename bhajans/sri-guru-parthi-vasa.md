@@ -1,6 +1,8 @@
-# Sri Guru Parthi Vasa
+# Sri Guru Parthivasa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-guru-parthi-vasa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=SmYb0Gft6Tk)
 
 ## Details
 
@@ -23,22 +25,36 @@ Notes:S R2 M1 P N2 SS N1 P M1 R2 SIn the Key of C:C D F G B C C B♭ G F D C
 
 ## Lyrics
 
-Sri Guru Parthi Vasa
-Sai Brahma Vishnu Mahesha [ Sri Guru ... ]
-Allah Bhi Tum Ho Maulah Bhi Tum Ho
-Zohrashtra Mahavira Yesu Bhi Tum Ho
+Sri Guru Parthivasa
+
+Sai Brahma Vishnu Mahesha
+
+Allah Bhi Tum Ho Maula Bhi Tum Ho
+
+Zoroastra Mahavir Yeshu Bhi Tum Ho
+
 Ram Rahim Ho Krishna Karim Ho
 
 ## Lyrics (Devanagari)
 
-श्री गुरु पर्ती वास
-साई ब्रह्म विष्णु महेश [ श्री गुरु ... ]
+श्री गुरु पर्तीवास
+
+साई ब्रह्म विष्णु महेश
+
 अल्लाह भी तुम हो मौला भी तुम हो
-ज़ोहराष्ट्र महावीर येसु भी तुम हो
+
+ज़ोरोस्ट्र महावीर येशु भी तुम हो
+
 राम रहीम हो कृष्ण करीम हो
 ## Meaning
 
-Chant the name of Lord of Parthi who is Guru, Brahma, Vishnu, Mahesha, Allah, Zohrashtra, Mahavira and He is also none other than Rama, Krishna and Karim.
+Oh Supreme Teacher! The resident of Puttaparthi!
+
+Oh Lord Sai! You are Brahma, Vishnu and Maheshwara
+
+Oh Lord Sai! You are Allah, Maula, Zoroastra, Mahavir and Jesus
+
+Oh Lord Sai! You are Ram and Krishna indeed.
 
 ## Audio
 

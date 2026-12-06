@@ -1,6 +1,8 @@
-# Sathya Narayana Govinda Madhava Sai
+# Sathya Narayana Govinda Madhava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sathya-narayana-govinda-madhava-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3mda96osbhs)
 
 ## Details
 
@@ -24,18 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D2 / A* Western notes are in 
 
 ## Lyrics
 
-Sathya Narayana Govinda Madhava Sai Narayana Govinda Keshava (3)
-Harey Rama Harey Rama Harey Rama Harey Harey
-Harey Krishna Harey Krishna Harey Krishna Harey Harey
+Sathya Narayana Govinda Madhava
+Sai Narayana Govinda Keshava (2)
+Hare Krishna Hare Krishna Hare Krishna Hare Hare
+Hare Rama Hare Rama Hare Rama Hare Hare
 
 ## Lyrics (Devanagari)
 
-सत्य नारायण गोविंद माधव साई नारायण गोविंद केशव (3)
-हरे राम हरे राम हरे राम हरे हरे
+सत्य नारायण गोविंद माधव
+साई नारायण गोविंद केशव (2)
 हरे कृष्ण हरे कृष्ण हरे कृष्ण हरे हरे
+हरे राम हरे राम हरे राम हरे हरे
 ## Meaning
 
-Salutations to Lord Sathya Narayana, also known as Govinda, Madhava, Narayana, Keshava, Rama and Krishna.
+Chant the holy names of Narayana, Govinda, Madhava, Sai, Keshava. Seek the divine names of Lord Rama and Krishna to eliminate the miseries of life.
 
 ## Audio
 

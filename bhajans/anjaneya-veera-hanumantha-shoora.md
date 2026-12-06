@@ -1,6 +1,8 @@
 # Anjaneya Veera Hanumantha Shoora
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/anjaneya-veera-hanumantha-shoora)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=YmXlvj-vqKM)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: G2 / EHighest Note: G2 / E (higher octave)* Western notes are in th
 ## Lyrics
 
 Anjaneya Veera Hanumantha Shoora
-Vayu Kumara Vanara Veera [ Anjaneya ... ]
 Vayu Kumara Vanara Veera
-Sri Ram Jaya Ram Jai Jai Ram Sita Ram Jai Radhey Shyam (4)
+Anjaneya Veera Hanumantha Shoora
+Vayu Kumara Vanara Veera
+Sri Ram Jai Ram Jai Jai Ram Sita Ram Jai Radhe Shyam (4)
 
 ## Lyrics (Devanagari)
 
 आंजनेय वीर हनुमंत शूर
-वायु कुमार वानर वीर [ आंजनेय ... ]
+वायु कुमार वानर वीर
+आंजनेय वीर हनुमंत शूर
 वायु कुमार वानर वीर
 श्री राम जय राम जय जय राम सीता राम जय राधे श्याम (4)
 ## Meaning
 
-Victory to the brave and powerful Lord Anjaneya (Hanuman), the offspring of the Wind God, Vayu. Chant the names of Lord Rama, Mother Sita and Lord Krishna (Shyam).
+The very name of Lord Shri Rama (personification of Divine delight) brings along with it the valour, courage and dedication of Hanuman, divine child of Wind God (vayu). Anjaneya (son of Anjana Devi) with his valour and dedication to Rama, became worthy of worship in spite of being a monkey.May there be victory always to the holy names of Sita Ram and Radhey Shyam.
 
 ## Audio
 

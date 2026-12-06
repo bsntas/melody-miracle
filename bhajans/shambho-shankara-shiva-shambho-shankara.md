@@ -1,6 +1,8 @@
 # Shambho Shankara Shiva Shambho Shankara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-shankara-shiva-shambho-shankara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=8MJRkmO7oQQ)
 
 ## Details
 
@@ -26,16 +28,18 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 Shambho Shankara Shiva Shambho Shankara
 Shambho Shankara Samba Sadashiva Shambho Shankara
-Parthi Nayaka Paramesha Paahi Maam (2) [ Shambho Shankara ... ]
+Parthi Nayaka Paramesha Pahi Mam (2)
+Shambho Shankara Samba Sadashiva Shambho Shankara
 
 ## Lyrics (Devanagari)
 
 शम्भो शंकर शिव शम्भो शंकर
 शम्भो शंकर साम्ब सदाशिव शम्भो शंकर
-पर्ती नायक परमेश पाहि माम् (2) [ शम्भो शंकर ... ]
+पर्ती नायक परमेश पाहि माम (2)
+शम्भो शंकर साम्ब सदाशिव शम्भो शंकर
 ## Meaning
 
-Salutations to Lord Sai, the Lord of Puttaparthi, who is none other than Lord Shiva also glorified as Shambho, Shankara, Sadashiva and Paramesha.
+Salutations to Lord Sai, who is none other than Shambho, Shiva ( giver of auspiciousness ), Shankara ( the one who gives realisation), Sadashiva and Paramesha.
 
 ## Audio
 

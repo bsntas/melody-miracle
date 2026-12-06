@@ -1,6 +1,8 @@
-# Shankara Sadashiva Chandrashekara
+# Shankara Sadashiva Chandrasekhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankara-sadashiva-chandrashekara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nTwO8Pe9Dbg)
 
 ## Details
 
@@ -25,20 +27,28 @@ Lowest Note: p / G (lower octave)Highest Note: G2 / E (higher octave)* Western n
 
 ## Lyrics
 
-Shankara Sadashiva Chandrashekara
-Chandrashekara (Sathya) Sai Shankara [ Shankara Sadashiva ... ]
-Neelakanta Shooladhari Sai Shankara
-Phaala Netra Tripura Haari Sai Shankara [ Chandrashekara ... ]
+Shankara Sadashiva Chandrasekhara
+Chandrasekhara Sai Shankara
+Om Shankara Sadashiva Chandrasekhara
+Neelakantha Shuladhari Sai Shankara
+Phalanetra Tripurahari Sai Shankara
+Chandrasekhara Sai Shankara
 
 ## Lyrics (Devanagari)
 
 शंकर सदाशिव चंद्रशेखर
-चंद्रशेखर (सत्य) साई शंकर [ शंकर सदाशिव ... ]
+चंद्रशेखर साई शंकर
+ॐ शंकर सदाशिव चंद्रशेखर
 नीलकंठ शूलधारी साई शंकर
-फाल नेत्र त्रिपुर हारी साई शंकर [ चंद्रशेखर ... ]
+फ़लनेत्र त्रिपुरहरि साई शंकर
+चंद्रशेखर साई शंकर
 ## Meaning
 
-Obeisance to Lord Sai who is none other than Lord Shankara (Shiva), the one who holds the crescent moon on His head. He is also known as Neelakanta, as His throat is blue in color (due to the poison He swallowed during the conflict between Gods and demons). Salutations to the one who holds the Trident and who has the Third Eye on His forehead and who slayed the demon Tripura.
+O Auspicious One, adorned with a Crescent on the head
+O Chandrasekhara, O Sai Shankara
+O blue throated One, the holder of the trident
+The One with the third eye, the destroyer of evil qualities
+O Chandrasekhara, O Sai Shankara
 
 ## Audio
 

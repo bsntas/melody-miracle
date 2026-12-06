@@ -1,6 +1,8 @@
-# Ayodhya Vasi Ram Ram Ram
+# Ayodhyavasi Ram Ram Ram Dasharatha Nandana Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ayodhya-vasi-ram-ram-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=jsAidBSQzhY)
 
 ## Details
 
@@ -24,9 +26,9 @@ Notes:S R2 G2 P D2 SS D2 P G2 R2 SIn the Key of C:C D E G A C C A G E D C
 ## Lyrics
 
 Ayodhya Vasi Ram Ram Ram Dasharatha Nandana Ram
-Patitha Pavana Janaki Jeevana Sita Mohana Ram
+Patita Pavana Janaki Jeevana Sita Mohana Ram
 Ayodhya Vasi Ram Ram Ram Dasharatha Nandana Ram
-Patitha Pavana Janaki Jeevana Sita Mohana Ram
+Patita Pavana Janaki Jeevana Sita Mohana Ram
 
 ## Lyrics (Devanagari)
 
@@ -61,8 +63,6 @@ Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the conso
 - **Prasanthi Mandir** (17 Jan 2025 · morning · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737086578913.mp3) · [Source](https://www.sssmediacentre.org/listen/09-ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram)
 - **Prasanthi Mandir** (19 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734611314658.mp3) · [Source](https://www.sssmediacentre.org/listen/11-ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram)
 - **Prasanthi Mandir** (19 Oct 2024 · evening · Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1737550365707.mp3) · [Source](https://www.sssmediacentre.org/listen/19-ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram)
-- **Prasanthi Mandir** (15 Apr 2007): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_2007_04_15_VISHU_09_RAMA_AYODHYA_VASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram)
-- **Prasanthi Mandir** (14 Nov 2006 · Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_2006_11_14_07_RAMA_KAUSTUBH_AYODHYA_VASI_RAM3.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5f6d81e29e4c999cabb089e1)
 - **Prasanthi Mandir** (Anish Tamang · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694679866882.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-sung-by-anish-tamang)
 - **Prasanthi Mandir** (Balaram Khamari · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696159497862.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-sung-by-balaram-khamari)
 - **Prasanthi Mandir** (Dr. P Sujith Kumar · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694494892549.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-sung-by-dr-p-sujith-kumar)
@@ -73,8 +73,6 @@ Chant the name of Rama, the Lord of Ayodhya, the Son of Dasharatha and the conso
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1693223525264.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-64ec8a65b04924075f793b87)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695886733382.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-sung-by-sumukh-nandan)
 - **Prasanthi Mandir** (Sung by Abishek H · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696468737812.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-dasharatha-nandana-ram-sung-by-abishek-h)
-- **Album** (Sathya Sai Namasankirtan): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_SS_NAMASANKIRTAN_VOL00_04_RAMA_AYODHYAVASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5f6d81e29e4c999cabb089e0)
-- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_500_AYODHYAVASI_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/ayodhya-vasi-ram-ram-ram-5fc6368755e853cb33881eb7)
 
 ---
 

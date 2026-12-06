@@ -1,6 +1,8 @@
 # Jaya Jaya Shankari Jaya Parameshwari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-shankari-jaya-parameshwari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DUvNZeef6qM)
 
 ## Details
 
@@ -28,7 +30,8 @@ Jaya Shiva Shankari Ma
 Jaya Vishweshwari Jaya Sarveshwari
 Vibhuti Sundari Ma
 Jaya Ma Jaya Ma
-Puttaparthi Pureeshwari Ma [ Vibhuti ... ]
+Puttaparthi Pureeshwari Ma
+Vibhuti Sundari Ma
 
 ## Lyrics (Devanagari)
 
@@ -37,10 +40,11 @@ Puttaparthi Pureeshwari Ma [ Vibhuti ... ]
 जय विश्वेश्वरि जय सर्वेश्वरी
 विभूति सुंदरी माँ
 जय माँ जय माँ
-पुट्टपर्ती पुरीश्वरी माँ [ विभूति ... ]
+पुट्टपर्ती पुरीश्वरी माँ
+विभूति सुंदरी माँ
 ## Meaning
 
-Victory to Mother Shankari (Parvathi), Goddess of the Universe, who is besmeared with Vibhuti (Holy Ash). She has presently incarnated in Parthi as Lord Sai.
+Victory to the Supreme mother Goddess, the divine consort of Lord Shankara. She rules the universe and has command over all beings. She is full of supreme beauty and glory (vibhuti). The divine Mother moves amidst us as the  Lord of Puttaparthi.
 
 ## Audio
 

@@ -1,6 +1,8 @@
 # Krishna Mukunda Govinda Giridhara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-mukunda-govinda-giridhara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=cZKMnkZYrjY)
 
 ## Details
 
@@ -25,20 +27,23 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 
 Krishna Mukunda Govinda Giridhara
 Murali Mohana Narayana
-Parthi Purandara Narayana (2)
+Parthi Purandara Narayana
 Madhava Sri Hari Mandara Giridhari
-Govinda Murahara Narayana (Harey) [ Parthi Purandara ...) ]
+Govinda Murahara Narayana
+Parthi Purandara Narayana (2)
 
 ## Lyrics (Devanagari)
 
 कृष्ण मुकुंद गोविंद गिरिधर
 मुरली मोहन नारायण
-पर्ती पुरंदर नारायण (2)
+पर्ती पुरंदर नारायण
 माधव श्री हरि मंदार गिरिधारी
-गोविंद मुरहर नारायण (हरे) [ पर्ती पुरंदर ...) ]
+गोविंद मुरहर नारायण
+पर्ती पुरंदर नारायण (2)
 ## Meaning
 
-Chant the names of Lord Krishna, Mukunda, Govinda, Giridhara, Murali, Narayana, Madhava, Hari, Murahara. Lord Sai is none other than Lord Krishna.
+Lord Krishna is verily Narayana himself, He holds the mountain, He confers liberation, the embodiment of supreme beauty.
+He removes ignorance of devotees. He rescued Mandara mountain and slayed the demon Mura. He has come again as the Lord of Parthi.
 
 ## Audio
 

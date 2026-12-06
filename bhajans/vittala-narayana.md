@@ -1,6 +1,8 @@
-# Vittala Narayana
+# Vitthala Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vittala-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7hBsfoswiJA)
 
 ## Details
 
@@ -24,30 +26,34 @@ Lowest Note: n2 / B (lower octave)Highest Note: M1 / F (higher octave)* Western 
 
 ## Lyrics
 
-Vittala Narayana
-Narayana Sai Narayana [ Vittala ... ]
-Madhusudhana Narayana
+Vitthala Narayana
+Narayana Hari Narayana
+Vitthala Narayana
+Madhusudana Narayana
 Hey Shesha Shayana Narayana
-Narayana (Hari) Sai Narayana (2)
-
-Vittala Vittala Panduranga Vittala (2)
-Vittala Vittala Parthi Ranga Vittala
-Vittala Vittala Sai Ranga Vittala
+Narayana Hari Narayana
+Narayana Sai Narayana
+Vitthala Vitthala Panduranga Vitthala (2)
+Vitthala Vitthala Parthi Ranga Vitthala (2)
+Vitthala Vitthala Sai Ranga Vitthala (2)
 
 ## Lyrics (Devanagari)
 
 विट्ठल नारायण
-नारायण साई नारायण [ विट्ठल ... ]
+नारायण हरि नारायण
+विट्ठल नारायण
 मधुसूदन नारायण
 हे शेष शयन नारायण
-नारायण (हरि) साई नारायण (2)
-
+नारायण हरि नारायण
+नारायण साई नारायण
 विट्ठल विट्ठल पांडुरंग विट्ठल (2)
-विट्ठल विट्ठल पर्ती रंग विट्ठल
-विट्ठल विट्ठल साई रंग विट्ठल
+विट्ठल विट्ठल पर्ती रंग विट्ठल (2)
+विट्ठल विट्ठल साई रंग विट्ठल (2)
 ## Meaning
 
-Sing the glory of Lord Vittala who is verily Lord Narayana reclining on Adi Sesha (the celestial Snake). He is also Madhusudhana (Krishna) and Lord Sai who resides in Parthi.
+The Lord Vittala is Narayana himself, the one who is the destiny of all being.
+He is called by different names: The slayer of demon Madhu (Madhusudhana) and One who rests on serpent Adishesha.
+Glory to that Lord Vittala.
 
 ## Audio
 

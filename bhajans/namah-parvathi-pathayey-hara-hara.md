@@ -1,6 +1,8 @@
-# Namah Parvathi Pathayey Hara Hara
+# Namah Parvathi Pataye Hara Hara
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/namah-parvathi-pathayey-hara-hara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=DD8NbA7gTjE)
 
 ## Details
 
@@ -23,15 +25,12 @@ Notes:S R2 G2 P D2 SS D2 P G2 R2 SIn the Key of C:C D E G A C C A G E D C
 
 ## Lyrics
 
-Namah Parvathi Pathayey Hara Hara
+Namah Parvathi Pataye Hara Hara
 Hara Hara Shankara Mahadeva
 Hara Hara Hara Hara Mahadeva
 Shiva Shiva Shiva Shiva Sadashiva
 Mahadeva Sadashiva
 Sadashiva Mahadeva
-Hara Hara Hara Hara Mahadeva (3)
-Shiva Shiva Shiva Shiva Sadashiva
-Mahadeva Sadashiva [ Sadashiva Mahadeva ]
 
 ## Lyrics (Devanagari)
 
@@ -41,12 +40,9 @@ Mahadeva Sadashiva [ Sadashiva Mahadeva ]
 शिव शिव शिव शिव सदाशिव
 महादेव सदाशिव
 सदाशिव महादेव
-हर हर हर हर महादेव (3)
-शिव शिव शिव शिव सदाशिव
-महादेव सदाशिव [ सदाशिव महादेव ]
 ## Meaning
 
-Salutations to Hara or Shiva, who is the Lord of Parvathi. You are Shankara or doer of good, you are the greatest Lord (Mahadeva), You are the Eternal Lord (Sadashiva).
+Our salutations to the Lord of Mother Parvathi, Supreme God who is ever auspicious, eternal and destroys all the negativities.
 
 ## Audio
 

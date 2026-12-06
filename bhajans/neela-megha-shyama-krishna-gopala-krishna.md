@@ -1,6 +1,8 @@
 # Neela Megha Shyama Krishna Gopala Krishna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/neela-megha-shyama-krishna-gopala-krishna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yYXmfOeNNYo)
 
 ## Details
 
@@ -26,7 +28,8 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 Neela Megha Shyama Krishna Gopala Krishna
 Radha Ramana Sathya Narayana
-Vata Patra Shayana Sai Narayana [ Neela Megha ... ]
+Vata Patra Shayana Sai Narayana
+Neela Megha Shyama Krishna Gopala Krishna
 Manusha Veshadhari Sathya Narayana
 Parthipuri Nayaka Sai Narayana
 
@@ -34,7 +37,8 @@ Parthipuri Nayaka Sai Narayana
 
 नील मेघ श्याम कृष्ण गोपाल कृष्ण
 राधा रमण सत्य नारायण
-वट पत्र शयन साई नारायण [ नील मेघ ... ]
+वट पत्र शयन साई नारायण
+नील मेघ श्याम कृष्ण गोपाल कृष्ण
 मानुष वेषधारी सत्य नारायण
 पर्तीपुरी नायक साई नारायण
 ## Meaning

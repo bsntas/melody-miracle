@@ -1,6 +1,8 @@
-# Baba Aao Merey Keertan Mey
+# Baba Aao Mere Kirtan Mein
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/baba-aao-merey-keertan-mey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=fzNBP7CXKWE)
 
 ## Details
 
@@ -25,22 +27,24 @@ Lowest Note: p / G (lower octave)Highest Note: N2 / B* Western notes are in the 
 
 ## Lyrics
 
-Baba Aao Merey Keertan Mey
+Baba Aao Mere Kirtan Mein
 Antaryami Darsha Dikhao
-Naiya Hamarey Paar Lagao [ Baba Aao ... ]
-Antar Jyothi Jalao Sai
-Jeevan Jyothi Tum Ho Sai
+Naiya Hamari Par Lagao
+Baba Aao Mere Kirtan Mein
+Antarjyoti Jalao Sai
+Jeevan Jyoti Tum Ho Sai
 
 ## Lyrics (Devanagari)
 
-बाबा आओ मेरे कीर्तन मे
+बाबा आओ मेरे कीर्तन में
 अंतर्यामी दर्श दिखाओ
-नैया हमारे पार लगाओ [ बाबा आओ ... ]
-अंतर ज्योति जलाओ साई
+नैया हमारी पर लगाओ
+बाबा आओ मेरे कीर्तन में
+अंतर्ज्योति जलाओ साई
 जीवन ज्योति तुम हो साई
 ## Meaning
 
-O beloved Baba, grant Your Divine Darshan while we sing Your glory and help us cross the boat of life. Kindle the lamp of wisdom in our hearts just as You illuminate our lives.
+O Beloved Baba! grant Your Divine Darshan while we sing Your glory and help us cross the river of life. Kindle the lamp of wisdom in our Hearts just as you illuminated our lives.
 
 ## Audio
 

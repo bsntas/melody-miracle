@@ -43,7 +43,7 @@ Govinda Bolo Gopala Bolo (3)
 गोविंद बोलो गोपाल बोलो (3)
 ## Meaning
 
-Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the name of Lord Mahadeva (Shiva) and Panduranga. Chant the name of Lord Rama, Krishna and Buddha. Chant the name of Lord Zohrashtra, Mahavira, Jesus Christ and Allah. Chant the name of Lord Sathya Sai who is the embodiment of Love and Peace.
+Chant the name of Lord Sai; chant the name of Lord Krishna who is Lord Govinda. Chant the name of Lord Shiva, The Great Lord; chant the name of Lord Krishna who is Lord Panduranga. Chant the names of Lord Rama, Lord Krishna and Lord Buddha. Let us adore L
 
 ## Audio
 
@@ -64,6 +64,7 @@ Sing the name of Lord Sai who is verily Lord Govinda (Krishna). Chant the nam
 - **Album** (Eternally Yours): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_DANA_GILLESPIE_ETERNALLY_YOURS_02_SAI_NAAM_BOLO_GOVINDA_NAAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09573)
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/Radio%20Sai%20Bhajan%20Classroom_147_Sai%20Naam%20Bolo%20Govinda%20Naam%20Bolo.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-5f6d81e29e4c999cabb09578)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_27_SAI_NAAMA_BOLO_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-nam-bolo-govinda-nam-bolo-bhajan-tutor-telugu)
+- Filled in from here: Meaning
 
 ## Video
 

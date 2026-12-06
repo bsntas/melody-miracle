@@ -1,6 +1,8 @@
 # Sri Raghu Nandana Dasharatha Nandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-raghu-nandana-dasharatha-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=nl2CuYGO5MY)
 
 ## Details
 

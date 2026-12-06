@@ -1,6 +1,8 @@
-# Mangala Kaarini Jai Sai Ma
+# Mangala Karini Jai Sai Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mangala-kaarini-jai-sai-ma)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=pd4x6B8BLBY)
 
 ## Details
 
@@ -23,26 +25,26 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 ## Lyrics
 
-Mangala Kaarini Jai Sai Ma
-Jai Sai Ma Jai Sai Ma [ Mangala Kaarini ... ]
-Bhagya Pradayini Sai Ma
-Bhava Bhaya Haarini Sai Ma
-Tribhuvana Palini Jai Sai Ma
-Mata Maheshwari Sai Ma
-Jai Jai Jai Sai Ma (3)
+Mangala Karini Jai Sai Maa
+Jai Sai Maa Jai Sai Maa
+Bhagya Pradayini Sai Maa
+Bhava Bhaya Harini Sai Maa
+Tribhuvana Palini Jai Sai Maa
+Mata Maheshwari Sai Maa
+Jai Jai Jai Sai Maa (3)
 
 ## Lyrics (Devanagari)
 
 मंगल कारिणी जय साई माँ
-जय साई माँ जय साई माँ [ मंगल कारिणी ... ]
+जय साई माँ जय साई माँ
 भाग्य प्रदायिनी साई माँ
-भव भय हारिणी साई माँ
+भव भय हरिणी साई माँ
 त्रिभुवन पालिनी जय साई माँ
 माता महेश्वरी साई माँ
 जय जय जय साई माँ (3)
 ## Meaning
 
-Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroyer of fear (worldly attachments) and who is the ruler of the three worlds.
+Victory to Mother Sai who bestows auspiciousness and wealth, who is the destroyer of fear of worldly attachments and who is the ruler of the three worlds.
 
 ## Audio
 

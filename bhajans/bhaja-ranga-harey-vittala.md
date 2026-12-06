@@ -1,6 +1,8 @@
-# Bhaja Ranga Harey Vittala
+# Bhaja Ranga Hare Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhaja-ranga-harey-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1VyMgWWtUHY)
 
 ## Details
 
@@ -22,20 +24,26 @@ Notes:S R1 G2 M1 P D1 N2 SS N2 D1 P M1 G2 R1 SIn the Key of C:C C# E F G G# B C 
 
 ## Lyrics
 
-Bhaja Ranga Harey Vittala
-Panduranga Harey Vittala
-Sai Ranga Harey Panduranga Harey
-Bhaja Rakumayi Ranga Vittala [ Panduranga Harey ... ]
+Bhaja Ranga Hare Vitthala
+Panduranga Hare Vitthala
+Sai Ranga Hare Panduranga Hare
+Bhaja Rakhumayi Ranga Vitthala
+Panduranga Hare Vitthala
+Vitthala Vitthala Panduranga Vitthala
+Vitthala Vitthala Parthi Vitthala
 
 ## Lyrics (Devanagari)
 
 भज रंग हरे विट्ठल
 पांडुरंग हरे विट्ठल
 साई रंग हरे पांडुरंग हरे
-भज रखुमाई रंग विट्ठल [ पांडुरंग हरे ... ]
+भज रखुमाई रंग विट्ठल
+पांडुरंग हरे विट्ठल
+विट्ठल विट्ठल पांडुरंग विट्ठल
+विट्ठल विट्ठल पर्ती विट्ठल
 ## Meaning
 
-Chant the Holy name of Lord Vittala. Glory to Lord Panduranga, the consort of Rakumayi. Sing the glory of Lord Sai who is none other than Lord Vittala.
+Chant the holy name of Lord Vitthala. Glory to Lord Panduranga, the consort of Rakhumayi. Sing the glory of Lord Sai who is none other than Lord Vitthala.
 
 ## Audio
 

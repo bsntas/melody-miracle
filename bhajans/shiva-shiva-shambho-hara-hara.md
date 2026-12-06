@@ -1,6 +1,8 @@
-# Shiva Shiva Shambho Hara Hara
+# Shiva Shiva Shambho Hara Hara Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shiva-shambho-hara-hara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QKaeHb59kes)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: S / C (higher octave)* Wester
 ## Lyrics
 
 Shiva Shiva Shambho Hara Hara Shambho Sai Shambho Shankara
-Vyagrambaradhara Vibhuti Sundara Sai Shambho Shankara
-Chandrakala Dhara Shankara Ganga Jatadhara Shankara
-Tandava Priyakara Natana Manohara Haalaahala Dhara Shankara [ Vyagrambaradhara ... ]
+Vyaghrambaradhara Vibhuti Sundara Sai Shambho Shankara
+Chandra Kaladhara Shankara Ganga Jatadhara Shankara
+Tandava Priyakara Natana Manohara Halahala Dhara Shankara
+Vyaghrambaradhara Vibhuti Sundara Sai Shambho Shankara
 
 ## Lyrics (Devanagari)
 
 शिव शिव शम्भो हर हर शम्भो साई शम्भो शंकर
 व्याघ्राम्बरधर विभूति सुंदर साई शम्भो शंकर
-चंद्रकला धर शंकर गंगा जटाधर शंकर
-तांडव प्रियकर नटन मनोहर हालाहल धर शंकर [ व्याघ्राम्बरधर ... ]
+चंद्र कलाधर शंकर गंगा जटाधर शंकर
+तांडव प्रियकर नटन मनोहर हलाहल धर शंकर
+व्याघ्राम्बरधर विभूति सुंदर साई शम्भो शंकर
 ## Meaning
 
-Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears ashes all over His body, the one with the crescent moon on His head and the Ganges flowing from His matted locks, the one who loves to do the Cosmic dance, the one who swallowed the deadly poison and held it inside His throat (during the conflict between the Gods and Demons. Hence, Lord Shiva is also called Neela Kanta, the blue-throated one).
+Sing the glory of Lord Shiva, the one who wears the tiger skin, who besmears ashes all over His body, the one with the crescent moon on His head and the Ganges flowing from His matted locks, the one who loves to do the Cosmic dance, the one who swallowed the poison and held it inside his throat.
 
 ## Audio
 

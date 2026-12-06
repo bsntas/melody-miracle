@@ -1,6 +1,8 @@
 # Jaya Jaya Mangala Sai Namo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-mangala-sai-namo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=siLw-12j9LE)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Jaya Jaya Mangala Sai Namo
-Jaya Partheeshwara Sai Namo [ Jaya Jaya ... ]
+Jaya Parthishwara Sai Namo
 Shiva Shaktheeshwara Sai Namo
 Sri Shaileshwara Sai Namo
 
 ## Lyrics (Devanagari)
 
 जय जय मंगल साई नमो
-जय पर्तीश्वर साई नमो [ जय जय ... ]
+जय पर्तीश्वर साई नमो
 शिव शक्तीश्वर साई नमो
 श्री शैलेश्वर साई नमो
 ## Meaning
 
-Prostrations to Lord Sai, the Lord of Parthi, the embodiment of Shiva and Shakthi (Matter and Energy) who also dwells at Shaila Mountains.
+Prostrations to Sai, the Lord of Parthi, the embodiment of Shiva And Shakthi (Matter and Energy) who also dwells at Shaila Mountains.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Guruvara Naam Pavana Naam
+# Guru Vara Nam Pavana Nam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guruvara-naam-pavana-naam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=b2A_u90f0XU)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G1 / E♭ (higher octave)* We
 
 ## Lyrics
 
-Guruvara Naam Pavana Naam
-Sadguru Naam Guru Nanak Naam
-Guruvara Naam Pavana Naam
-Sadguru Sai Baba Naam
-Jai Guru Sadguru Nanak Naam Jai Bolo Sai Baba Naam
+Guru Vara Nam Pavana Nam
+Sath Guru Nam Guru Nanak Nam
+Guru Vara Nam Pavana Nam
+Sadguru Sai Baba Nam
+Jai Guru Sadguru Nanak Nam Jai Bolo Sai Baba Nam
 
 ## Lyrics (Devanagari)
 
-गुरुवर नाम पावन नाम
-सद्गुरु नाम गुरु नानक नाम
-गुरुवर नाम पावन नाम
+गुरु वर नाम पावन नाम
+सत् गुरु नाम गुरु नानक नाम
+गुरु वर नाम पावन नाम
 सद्गुरु साई बाबा नाम
 जय गुरु सद्गुरु नानक नाम जय बोलो साई बाबा नाम
 ## Meaning
 
-Sing the names of the Guru - Guru Nanak and Sai Baba; these names purify one's heart.
+Chant the pristine name of the Guru who is the dispeller of darkness. Victory to the holy names of Bhagawan Sri Sathya Sai Baba and Sant Guru Nanak, which can purify one’s heart.
 
 ## Audio
 

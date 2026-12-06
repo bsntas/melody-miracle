@@ -1,6 +1,8 @@
 # Nanda Kishora Jaya Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/nanda-kishora-jaya-gopal)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ro5_YmtoUp8)
 
 ## Details
 
@@ -26,19 +28,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D1 / G#* Western notes are in
 ## Lyrics
 
 Nanda Kishora Jaya Gopal
-Navaneetha Chora Shyama Gopal
+Navanita Chora Shyama Gopal
 Meera Ke Nath Prabhu Giridhara Gopal
-Raasa Vilola Radhey Gopal
+Rasa Vilola Radhe Gopal
 
 ## Lyrics (Devanagari)
 
 नंद किशोर जय गोपाल
 नवनीत चोर श्याम गोपाल
 मीरा के नाथ प्रभु गिरिधर गोपाल
-रास विलोल राधे गोपाल
+रस विलोल राधे गोपाल
 ## Meaning
 
-Victory be to the beloved son of Nanda, the dark-hued Lord Krishna, the one who stole butter (analogy for a devotee's heart) and the one who lifted the Govardhana hill. He is the Lord of Meera and Radha and the one who performed the Raasa Leela dance with the Gopikas.
+Victory to Lord Gopal, the Divine cowherd and beloved child of King Nanda
+Victory to Him who is dark in complexion and who stole the fresh butter of Vrindavan
+Victory to the one who holds the mountain and adored by Meera
+Victory to Radha's eternal companion who enthralled people with His Divine dance Rasaleela
 
 ## Video
 

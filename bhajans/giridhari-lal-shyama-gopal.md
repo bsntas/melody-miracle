@@ -1,6 +1,8 @@
 # Giridhari Lal Shyama Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhari-lal-shyama-gopal)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_EYOMDg1NT0)
 
 ## Details
 
@@ -26,16 +28,16 @@ Lowest Note: d2 / A (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Giridhari Lal Shyama Gopal
-Natavara Lal Madana Gopal
+Natavaralal Madana Gopal
 Mathura Natha Krishna Gopal
-Sri Madhusudhana Murali Gopal
-Yashoda Ke Bal Nanda Gopal
+Sri Madhusudana Murali Gopal
+Yashoda ke Bal Nanda Gopal
 Eshwaramba Priya Sai Gopal
 
 ## Lyrics (Devanagari)
 
 गिरिधारी लाल श्याम गोपाल
-नटवर लाल मदन गोपाल
+नटवरलाल मदन गोपाल
 मथुरा नाथ कृष्ण गोपाल
 श्री मधुसूदन मुरली गोपाल
 यशोदा के बल नंद गोपाल

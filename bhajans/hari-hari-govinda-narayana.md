@@ -1,6 +1,8 @@
 # Hari Hari Govinda Narayana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-hari-govinda-narayana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iFlmfhZmyQs)
 
 ## Details
 
@@ -24,19 +26,19 @@ Notes:The notes R2 and D2 are also used occasionally. S R1 G1 M1 P D1 N1 SS N1 D
 ## Lyrics
 
 Hari Hari Govinda Narayana
-Sri Hari Bol Jaya Hari Bol [ Hari Hari ... ]
-Harey Rama Harey Krishna Prashanthi Raja Ram
+Sri Hari Bol Jaya Hari Bol
+Hare Rama Hare Krishna Prashanti Raja Ram
 Sai Ram Sai Ram Sai Ram Bolo
 
 ## Lyrics (Devanagari)
 
 हरि हरि गोविंद नारायण
-श्री हरि बोल जय हरि बोल [ हरि हरि ... ]
+श्री हरि बोल जय हरि बोल
 हरे राम हरे कृष्ण प्रशांति राजा राम
 साई राम साई राम साई राम बोलो
 ## Meaning
 
-Sing the Glory of the Lord Hari who is also known by different names Govinda, Narayana, Rama, Krishna. Sing the praises of Sai Ram who is the Divine Master of Prashanthi Nilayam.
+Sing the Glory of Lord Hari who is also known by different names Govinda, Narayana, Rama and Krishna. Sing the praises of Sai Ram who presides over Prashanti Nilayam.
 
 ## Audio
 

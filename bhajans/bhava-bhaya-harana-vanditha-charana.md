@@ -1,6 +1,8 @@
-# Bhava Bhaya Harana Vanditha Charana
+# Bhava Bhaya Harana Vandita Charana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhava-bhaya-harana-vanditha-charana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=BsLAyAsIRzE)
 
 ## Details
 

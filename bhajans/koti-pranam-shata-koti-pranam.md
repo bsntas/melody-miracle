@@ -1,6 +1,8 @@
 # Koti Pranam Shata Koti Pranam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/koti-pranam-shata-koti-pranam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_gPeExYWOto)
 
 ## Details
 
@@ -25,18 +27,18 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 ## Lyrics
 
 Koti Pranam Shata Koti Pranam
-Hey Deena Natha Sai Ram (3)
+Hey Deena Natha Sai Ram
 Tum Ho Bhakthon Ke Yuga Avatar
-Tum Ho Ananda Nanda Ke Lal
-Parthi Puri Ke Sai Gopal [ Hey Deena Natha ... ]
+Tum Ho Nanda Nanda Ke Lal
+Parthi Puri Ke Sai Gopal
 
 ## Lyrics (Devanagari)
 
 कोटि प्रणाम शत कोटि प्रणाम
-हे दीन नाथ साई राम (3)
+हे दीन नाथ साई राम
 तुम हो भक्तों के युग अवतार
-तुम हो आनंद नंद के लाल
-पर्ती पुरी के साई गोपाल [ हे दीन नाथ ... ]
+तुम हो नंद नंद के लाल
+पर्ती पुरी के साई गोपाल
 ## Meaning
 
 Many repeated salutations to You Lord Sai, the refuge of the forlorn. You were born as the son of Nanda and presently the incarnation of our age, Sai Gopala residing at Parthi.

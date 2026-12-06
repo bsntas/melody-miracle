@@ -1,6 +1,8 @@
-# Sita Ram Naam Bhajo
+# Sita Ram Nam Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sita-ram-naam-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QlJwUlZ3x6k)
 
 ## Details
 
@@ -24,18 +26,20 @@ Notes:The ascending notes for Raga Senjurutti also includes: G2 and N1. Below ar
 
 ## Lyrics
 
-Sita Ram Naam Bhajo
-Madhura Madhura Sai Naam Bhajo
-Radhey Shyam Naam Bhajo [ Madhura Madhura ... ]
+Sita Ram Nam Bhajo
+Madhura Madhura Sai Nam Bhajo
+Radhey Shyam Nam Bhajo
+Madhura Madhura Sai Nam Bhajo
 
 ## Lyrics (Devanagari)
 
 सीता राम नाम भजो
 मधुर मधुर साई नाम भजो
-राधे श्याम नाम भजो [ मधुर मधुर ... ]
+राधे श्याम नाम भजो
+मधुर मधुर साई नाम भजो
 ## Meaning
 
-Sing the Name and Glory of Lord Rama (Sita Ram), Lord Krishna (Radhey Shyam) and Lord Sai whose names are the sweetest of all.
+Sing the Names and glory of Sita Ram, Radhey Shyam and Lord Sai whose names are the sweetest of all.
 
 ## Video
 

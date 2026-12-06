@@ -1,6 +1,8 @@
-# Bhajarey Rama Charan Satatam Bhajarey
+# Bhajare Rama Charan Satatam Bhajare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/bhajarey-rama-charan-satatam-bhajarey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QhLNqueoaQY)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F (higher octave)* Western n
 
 ## Lyrics
 
-Bhajarey Rama Charan Satatam Bhajarey Rama Charan
-Bhajarey Janaki Jeevana Ramam
-Bhajarey Ramam Bhadrachala Ramam
-Bhajarey Pavana Taraka Naamam
-Bhajarey Sri Rama Ramethi Ramam
+Bhajare Rama Charan Satatam Bhajare Rama Charan
+Bhajare Janaki Jeevana Ramam
+Bhajare Ramam Bhadrachala Ramam
+Bhajare Pavana Taraka Namam
+Bhajare Sri Rama Rameti Ramam
 
 ## Lyrics (Devanagari)
 
 भजरे राम चरण सततं भजरे राम चरण
 भजरे जानकी जीवन रामम्
 भजरे रामम् भद्राचल रामम्
-भजरे पावन तारक नामं
+भजरे पावन तारक नमम
 भजरे श्री राम रामेति रामम्
 ## Meaning
 
-Constantly chant and pray to the Lotus feet of Lord Rama. Pray to the Lord of Janaki, Lord Rama, the resident of Bhadrachala. Chant the sacred and pious name of Lord Rama.
+Constantly chant and pray to the Lotus feet of Lord Rama. Pray to the Lord of Janaki, the resident of Bhadrachala. Chant the sacred and pious name of Lord Rama.
 
 ## Audio
 

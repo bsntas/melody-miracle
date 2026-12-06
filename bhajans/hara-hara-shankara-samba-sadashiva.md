@@ -1,6 +1,8 @@
 # Hara Hara Shankara Samba Sadashiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hara-hara-shankara-samba-sadashiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P6jjIxiPlk8)
 
 ## Details
 
@@ -25,19 +27,22 @@ Lowest Note: d1 / G# (lower octave)Highest Note: M1 / F (higher octave)* Western
 ## Lyrics
 
 Hara Hara Shankara Samba Sadashiva Esha Mahesha
-Tandava Priyakara Chandrakala Dhara Esha Mahesha
-Amba Guha Lambodhara Vanditha Esha Mahesha
-Vindhya Himachala Shringa Nivasita Esha Mahesha
+Tandava Priyakara Chandra Kaladhara Esha Mahesha
+Amba Guha Lambodara Vandita Esha Mahesha
+Tunga Himachala Shringa Nivasita Esha Mahesha
 
 ## Lyrics (Devanagari)
 
 हर हर शंकर साम्ब सदाशिव ईश महेश
-तांडव प्रियकर चंद्रकला धर ईश महेश
+तांडव प्रियकर चंद्र कलाधर ईश महेश
 अम्बा गुह लम्बोदर वन्दित ईश महेश
-विंध्य हिमाचल शृंग निवासित ईश महेश
+तुंग हिमाचल शृंग निवासित ईश महेश
 ## Meaning
 
-Chant the many names of the Lord Shiva - Shankara, Sadashiva and Mahesha. O Lord, You are fond of the Tandava Dance (cosmic dance). You are adorned with the moon on Your forehead. You are worshipped by the darling son of Mother Parvathi - Lord Ganesh, the pot-bellied one. You are the resident of the Himalayas. By chanting the above divine names, the Lord destroys evil and grants protection.
+Chant the many names of the Lord: Shankara, Samba Sadashiva and Mahesha.
+Oh Lord Mahesha! You are fond of the Tandava Dance (Cosmic Dance). You are adorned with the Moon as a decoration on your forehead.
+You are worshipped by the darling son of Mother Amba - Lord Ganesh, the one with a pot belly (Lambodara).
+Oh Lord! You are the resident of the Himalayas.
 
 ## Audio
 

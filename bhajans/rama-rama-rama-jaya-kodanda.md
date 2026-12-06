@@ -1,6 +1,8 @@
-# Rama Rama Rama Jaya Kodanda
+# Rama Rama Rama Jaya Kodanda Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-rama-rama-jaya-kodanda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=By03mq0Fk48)
 
 ## Details
 
@@ -24,12 +26,12 @@ Lowest Note: d2 / A (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Rama Rama Rama Jaya Kodanda Ram
+Rama Rama Rama Jaya Kodanda Rama
 Rama Rama Rama Jaya Kalyana Rama
 Rama Rama Rama Jaya Vaidehi Rama
 Rama Rama Rama Jaya Pattabhi Rama
-Rama Rama Rama Jaya Atmabhi Rama
-Rama Rama Rama Prabhu Sai Rama
+Rama Rama Rama Jaya Atmabhirama
+Rama Rama Rama Jaya Prabhu Sai Rama
 
 ## Lyrics (Devanagari)
 
@@ -38,10 +40,10 @@ Rama Rama Rama Prabhu Sai Rama
 राम राम राम जय वैदेही राम
 राम राम राम जय पट्टाभिराम
 राम राम राम जय आत्माभिराम
-राम राम राम प्रभु साई राम
+राम राम राम जय प्रभु साई राम
 ## Meaning
 
-Victory to Lord Rama, the one with the famous bow, Kodanda. Victory to Him, the bestower of auspiciousness. Victory to Him, the beloved of Vaidehi (Mother Sita). Victory to Lord Rama, the crown Prince, the one with the sweet form and who resides in our hearts, Victory to Lord Sai who is verily Lord Rama.
+Victory to Lord Rama who holds the mighty bow, who is ever holy and auspicious, who is the lord of mother sita (daughter of videha king),   who is reverential and royal, who is the source of life and who is verily the Lord Sai himself.
 
 ## Audio
 

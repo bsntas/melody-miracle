@@ -49,7 +49,7 @@ Sai Baba Tera Naam Sai Rama Tera Naam
 साई बाबा तेरा नाम साई राम तेरा नाम
 ## Meaning
 
-You are called Sai Baba, Sathya Sai Baba! You are Brahma (Creator) and Vishnu (Sustainer). You are Guru Nanak, Jesus Christ, Buddha, Zohrashtra, Allah and Mahavir. All are Sai Bhagawan. Your name is Sai Baba; Your Name is Allah Sai & Maulah Sai; Your name is Jesus Sai & Buddha Sai; Your name is Sai Baba and Sai Rama.
+Different names of Sai Baba are Brahma, Vishnu, Nanak, Yesu, Buddha and Mahavira. All names and forms are His. Everything is Sai Bhagavan.
 
 ## Audio
 
@@ -67,6 +67,7 @@ You are called Sai Baba, Sathya Sai Baba! You are Brahma (Creator) and Vishnu (S
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_442_SAI_BABA_TERA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb0953b)
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616566429169.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-605ad89d5fd1eda0da5fe847)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_280_SAI_BABA_TERA_NAM.mp3) · [Source](https://www.sssmediacentre.org/listen/sai-baba-tera-nam-5f6d81e29e4c999cabb0953d)
+- Filled in from here: Meaning
 
 ---
 

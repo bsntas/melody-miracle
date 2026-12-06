@@ -1,6 +1,8 @@
 # Janani Janani Sathya Sai Shubha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/janani-janani-sathya-sai-shubha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=FjA0fFR7dGU)
 
 ## Details
 
@@ -25,11 +27,11 @@ Lowest Note: d2 / A (lower octave)Highest Note: D2 / A* Western notes are in the
 ## Lyrics
 
 Janani Janani Sathya Sai Shubha Janani
-Jagat Karini Paripoorani Sayeeshwari Janani
+Jagat Kaarini Paripoorani Sayeeshwari Janani
 Sathya Swaroopini Janani
 Dharma Samvardhini Janani
-Shantha Swaroopini Janani
-Prema Pradayini Janani ( Sai )
+Shaanta Swaroopini Janani
+Prema Pradaayini Janani (Sai)
 
 ## Lyrics (Devanagari)
 
@@ -38,10 +40,15 @@ Prema Pradayini Janani ( Sai )
 सत्य स्वरूपिणी जननी
 धर्म संवर्धिनी जननी
 शांत स्वरूपिणी जननी
-प्रेम प्रदायिनी जननी ( साई )
+प्रेम प्रदायिनी जननी (साई)
 ## Meaning
 
-Let us sing the glory of Mother Sathya Sai, the one who personifies auspiciousness, the originator of the Universe and who is complete perfection. She is the embodiment of Truth, righteousness and peace and bestows Love.
+Oh Auspicious Mother Sathya Sai, You ferry the entire world across the ocean of life and death.
+You give in abundant measure.
+You are the very embodiment of Truth.
+You are the one who promotes right conduct in people.
+You are the embodiment of blissful peace.
+You give selfless love in abundance.
 
 ## Video
 

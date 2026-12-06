@@ -1,6 +1,8 @@
-# Jai Ganesh Jai Ganesh Jai
+# Jai Ganesh Jai Ganesh Jai Ganesha Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-ganesh-jai-ganesh-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mMX0IyRdwS0)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 ## Lyrics
 
 Jai Ganesh Jai Ganesh Jai Ganesha Deva
-Sri Ganesha Sri Ganesha Sri Ganesha Deva [ Jai Ganesh … ]
-Bhakthoddharana Bhaktha Jana Poshana
-Paapa Vinashana Bhaktha Samrakshana
-Omkaara Pranava Sri Roopa
+Sri Ganesha Sri Ganesha Sri Ganesha Deva
+Bhaktoddharana Bhaktha Jana Poshana
+Papavinashana Bhaktha Samrakshana
+Omkara Pranava Sri Roopa
 Parvathi Nandana Jaya Jagavandana
 
 ## Lyrics (Devanagari)
 
 जय गणेश जय गणेश जय गणेश देव
-श्री गणेश श्री गणेश श्री गणेश देव [ जय गणेश … ]
+श्री गणेश श्री गणेश श्री गणेश देव
 भक्तोद्धारण भक्त जन पोषण
-पाप विनाशन भक्त संरक्षण
+पापविनाशन भक्त संरक्षण
 ओंकार प्रणव श्री रूप
 पार्वती नंदन जय जगवन्दन
 ## Meaning
 
-Victory to Lord Ganesha, the lord of Ganas who is ever auspicious, always engaged in uplifting, nourishing, redeeming and protecting devotees. He is the source of the primordial sound, Pranava. He is the darling son of Mother Parvathi and is worshipped by the whole world.
+Victory to Lord Ganesha, the lord of Ganas who is ever auspicious, always engaged in uplifting, nourishing, redeeming and protecting devotees. He is the source of primordial sound, Pranava. He is the darling son of mother Parvati and worshipped by the whole world.
 
 ## Audio
 

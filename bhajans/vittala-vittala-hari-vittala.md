@@ -1,6 +1,8 @@
-# Vittala Vittala Hari Vittala
+# Vitthala Vitthala Hari Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vittala-vittala-hari-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=UlvZvAF3wUQ)
 
 ## Details
 
@@ -25,11 +27,11 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F* Western notes are in the 
 
 ## Lyrics
 
-Vittala Vittala Hari Vittala
-Vittala Vittala Naama Bhajo Hari Vittala
-Panduranga Vittala Vittala Vittala Naam
-Vittala Vittala Naama Bhajo Hari Vittala
-Vittala Vittala Hari (Sai) Vittala
+Vitthala Vitthala Hari Vitthala
+Vitthala Vitthala Nam Bhajo Hari Vitthala
+Panduranga Vitthala Vitthala Vitthala Nam
+Vitthala Vitthala Nam Bhajo Hari Vitthala
+Vitthala Vitthala Hari Vitthala
 
 ## Lyrics (Devanagari)
 
@@ -37,10 +39,11 @@ Vittala Vittala Hari (Sai) Vittala
 विट्ठल विट्ठल नाम भजो हरि विट्ठल
 पांडुरंग विट्ठल विट्ठल विट्ठल नाम
 विट्ठल विट्ठल नाम भजो हरि विट्ठल
-विट्ठल विट्ठल हरि (साई) विट्ठल
+विट्ठल विट्ठल हरि विट्ठल
 ## Meaning
 
-Chant the name and sing the glory of Lord Panduranga Vittala and Lord Sai who is verily Lord Vittala.
+Chant the name of Vitthala, Panduranga Vitthala, Hari Vitthala!
+Sing the glories of Lord Vitthala at all times!
 
 ## Audio
 

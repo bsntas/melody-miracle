@@ -1,6 +1,8 @@
 # Gowri Manohara Hey Nataraja
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gowri-manohara-hey-nataraja)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8VB0cz2lFs)
 
 ## Details
 
@@ -25,20 +27,25 @@ Notes: Raag Patdeep has the following ascending notes: N2 S G1 M1 P N2 S. The de
 
 Gowri Manohara Hey Nataraja
 Shiva Shiva Shankara Hey Shiva Raja
-Pavana Charitha Paahi Mahesha
-Paahi Mahesha Hey Jagadeesha
-Karunamaya Prabho Hey Jagadeesha
+Gowri Manohara Hey Nataraja
+Pavana Charita Pahi Mahesha
+Pahi Mahesha Hey Jagadeesha
+Karunamaya Prabhu Hey Jagadeesha
 
 ## Lyrics (Devanagari)
 
 गौरी मनोहर हे नटराज
 शिव शिव शंकर हे शिव राजा
+गौरी मनोहर हे नटराज
 पावन चरित पाहि महेश
 पाहि महेश हे जगदीश
-करुणामय प्रभो हे जगदीश
+करुणामय प्रभु हे जगदीश
 ## Meaning
 
-Glory to Thee, Lord Nataraja (dancing Shiva), the beloved of Gowri, You are the supreme God who grants us auspiciousness. Those who extol You merge in divinity. Protect us, oh Lord Mahesha, the compassionate Lord of the universe.
+O Nataraja (the Lord of dance), the Beloved of Mother Gowri,
+Shiva, the Lord of auspiciousness, Shiva, the Sovereign.
+Whose saga is itself purifying, I surrender to Thee O Lord Supreme!
+The embodiment of compassion, the Master and Lord of the Universe.
 
 ## Audio
 

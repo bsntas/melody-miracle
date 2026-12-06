@@ -1,6 +1,8 @@
 # Krishna Krishna Govinda Krishna Gopala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/krishna-krishna-govinda-krishna-gopala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tn5eBKw4NrU)
 
 ## Details
 
@@ -25,19 +27,19 @@ Lowest Note: p / G (lower octave)Highest Note: N1 / B♭* Western notes are in t
 ## Lyrics
 
 Krishna Krishna Govinda Krishna Gopala Bala Krishna
-Nanda Nandana Bhaktha Chandhana Gaana Lola Krishna
+Nanda Nandana Bhakta Chandana Gana Lola Krishna
 Sundara Vadana Saroja Nayana Radha Priya Krishna
 Yadava Krishna Yashoda Krishna Sathya Sai Krishna
 
 ## Lyrics (Devanagari)
 
 कृष्ण कृष्ण गोविंद कृष्ण गोपाल बाल कृष्ण
-नंद नंदन भक्त चंदन गान लोल कृष्ण
+नंद नंदन भक्त चंदन गण लोल कृष्ण
 सुंदर वदन सरोज नयन राधा प्रिय कृष्ण
 यादव कृष्ण यशोदा कृष्ण सत्य साई कृष्ण
 ## Meaning
 
-Glory to Lord Krishna, the son of Nanda and the one who is dear to His devotees and delights in music. He is Lotus eyed, with a charming countenance and is dear to Radha. He belongs to the Yadava clan, and is the son of Yashoda who has presently incarnated as Sathya Sai Krishna.
+Krishna, the son of Nanda, who is dear to His devotees delights in Music. He is Lotus eyed, with a charming countenance and dear to Radha. He belongs to the Yadava clan, son of Yashoda who has presently incarnated as Sathya Sai.
 
 ## Audio
 

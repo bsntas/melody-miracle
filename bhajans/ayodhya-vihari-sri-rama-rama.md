@@ -1,6 +1,8 @@
-# Ayodhya Vihari Sri Rama Rama
+# Ayodhya Vihari Sri Rama Rama Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ayodhya-vihari-sri-rama-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=1eK_-CqjEi4)
 
 ## Details
 
@@ -27,17 +29,17 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 Ayodhya Vihari Sri Rama Rama Rama
 Dwaraka Vihari Sri Krishna Krishna Krishna
 Saptagiri Vihari Govinda Govinda
-Nija Bhaktha Hrudaya Vihari Sri Sai Natha Deva
+Nija Bhaktha Hrudaya Vihari Sri Sainatha Deva
 
 ## Lyrics (Devanagari)
 
 अयोध्या विहारी श्री राम राम राम
 द्वारका विहारी श्री कृष्ण कृष्ण कृष्ण
 सप्तगिरि विहारी गोविंद गोविंद
-निज भक्त हृदय विहारी श्री साई नाथ देव
+निज भक्त हृदय विहारी श्री साईनाथ देव
 ## Meaning
 
-Sing the glory of Rama who is the resident of Ayodhya, Krishna the resident of Dwaraka and Govinda the God of seven hills. O Lord Sai, You revel in the hearts of devotees.
+Sing the glory of Sri Rama who is the resident of Ayodhya, Sri Krishna the resident of Dwaraka, Govinda the Lord of seven-hills and, Lord Sai the One who revel in the hearts of true devotees.
 
 ## Audio
 

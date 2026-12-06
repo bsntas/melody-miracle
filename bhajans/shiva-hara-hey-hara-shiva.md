@@ -1,6 +1,8 @@
-# Shiva Hara Hey Hara Shiva
+# Shiva Hara Hey Hara Shiva Hey
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-hara-hey-hara-shiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=IrFxYp-27YE)
 
 ## Details
 
@@ -27,7 +29,7 @@ Lowest Note: m1 / F (lower octave)Highest Note: S / C (higher octave)* Western n
 Shiva Hara Hey Hara Shiva Hey
 Samba Sadashiva Shiva Hara Hey
 Hara Hara Hara Hara Mahadeva
-Parvathi Ramana Sadashiva
+Parvathi Ramana Sada Shiva
 Namami Shankara Tava Charanam
 Bhajami Shankara Tava Charanam
 
@@ -36,12 +38,12 @@ Bhajami Shankara Tava Charanam
 शिव हर हे हर शिव हे
 साम्ब सदाशिव शिव हर हे
 हर हर हर हर महादेव
-पार्वती रमण सदाशिव
+पार्वती रमण सदा शिव
 नमामि शंकर तव चरणम्
 भजामि शंकर तव चरणम्
 ## Meaning
 
-We offer our obeisance at the feet of Lord Shiva who is worshipped as Sadashiva, Mahadeva and as the consort of Mother Parvathi.
+We offer our obeisances and worship at the feet of Lord Shiva who is worshipped as Sadashiva, Hara (the one who redeems from all troubles) Mahadeva and as the consort of Mother Parvathi.
 
 ## Audio
 

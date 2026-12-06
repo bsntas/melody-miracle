@@ -1,6 +1,8 @@
-# Allah Eshwar Tu
+# Allah Eshwar Tum Ho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/allah-eshwar-tu)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=l8QdYCJW9Bk)
 
 ## Details
 
@@ -24,30 +26,24 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Allah Eshwar Tu
-Yesu Buddha Prabhu Tu
-Zohrashtra Mahavira Tu
-Sai Rama Tu Sai Krishna Tu
-Sarva Dharma (Sathya Sai) Prabhu Tu
-Sathya Sai Prabhu Tu
-Treta Yug Mey Rama Prabhu Tu
-Dwapara Yug Mey Krishna Prabhu Tu
-Kali Yug Mey Sai Prabhu Tu [ Sarva Dhama ... ]
+Allah Eshwar Tum Ho
+Yeshu Buddha Prabhu Tum Ho
+Zohrashtra Mahavir Tum Ho
+Sai Rama Ho Sai Krishna Ho
+Sarvadharma Prabhu Tum Ho
+Sri Sathya Sai Prabhu Tum Ho
 
 ## Lyrics (Devanagari)
 
-अल्लाह ईश्वर तू
-येसु बुद्ध प्रभु तू
-ज़ोहराष्ट्र महावीर तू
-साई राम तू साई कृष्ण तू
-सर्व धर्म (सत्य साई) प्रभु तू
-सत्य साई प्रभु तू
-त्रेता युग मे राम प्रभु तू
-द्वापर युग मे कृष्ण प्रभु तू
-कलियुग मे साई प्रभु तू [ सर्व धाम ... ]
+अल्लाह ईश्वर तुम हो
+येशु बुद्ध प्रभु तुम हो
+ज़ोहराष्ट्र महावीर तुम हो
+साई राम हो साई कृष्ण हो
+सर्वधर्म प्रभु तुम हो
+श्री सत्य साई प्रभु तुम हो
 ## Meaning
 
-O Lord Sai, You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavir, Rama, Krishna. In the Treta Age, You incarnated as Lord Rama; in the Dwapara Age as Lord Krishna and in the Kali Age as Lord Sathya Sai who fosters the unity of all religions.
+O Lord Sai! You are Allah, Eshwar, Jesus, Buddha, Zohrashtra, Mahavira, Rama and Krishna. You are the Lord Sri Sathya Sai who is the Lord of all religions.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Janaki Jeevana Rama Raghuvara
+# Janaki Jeevana Rama Raghuveera
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/janaki-jeevana-rama-raghuvara)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vpHW_c8e7GU)
 
 ## Details
 
@@ -26,27 +28,24 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 ## Lyrics
 
 Janaki Jeevana Rama Raghuvara
-Jaya Bhuvaneshwara Raghava Sundara [ Janaki Jeevana ... ]
+Jaya Bhuvaneshwara Raghava Sundara
 Ravikula Mandana Asura Nikhandana
-Alakh Niranjana Rama [ Jaya Bhuvaneshwara ... ]
+Alakh Niranjana Rama
+Jaya Bhuvaneshwara Raghava Sundara
 
 ## Lyrics (Devanagari)
 
 जानकी जीवन राम रघुवर
-जय भुवनेश्वर राघव सुंदर [ जानकी जीवन ... ]
+जय भुवनेश्वर राघव सुंदर
 रविकुल मंडन असुर निखंडन
-अलख निरंजन राम [ जय भुवनेश्वर ... ]
+अलख निरंजन राम
+जय भुवनेश्वर राघव सुंदर
 ## Meaning
 
-Victory to Lord Rama of the Raghu clan, who is the very life of Mother Janaki (Sita), the one who is the Lord of the Earth and beauty personified. Glory be to the one who is the descendant of the Solar dynasty and who rooted out the demonic forces to protect the devotees.
-
-## Media Centre
-
-- **Prasanthi Mandir** (Aswath Narayan): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696043637074.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-sung-by-aswath-narayan)
-- **Prasanthi Mandir** (Prabhakar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694399401023.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-sung-by-prabhakar)
-- **Prasanthi Mandir** (S Ravi Kumar): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694225475364.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-sung-by-s-ravi-kumar)
-- **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_450_JANAKI_JEEVAN_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-5f6d81e29e4c999cabb08edc)
-- **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_291_JANAKI_JEEVAN_RAM.mp3) · [Source](https://www.sssmediacentre.org/listen/janaki-jeevana-rama-raghuvara-5f6d81e29e4c999cabb08edd)
+O Rama, the very life of Janaki, the best of the Raghu clan
+Victory O Lord of the World, Raghava the handsome One
+O jewel of the Solar Dynasty, who rooted out the demonic
+O spotless incomprehensible Rama
 
 ## Video
 

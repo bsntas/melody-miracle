@@ -1,6 +1,8 @@
-# Shivaya Namah Shiva Shivaya Namah
+# Shivaya Namah Shiva Shivaya Namah Shiva Shivaya Namah Om Namah Shivaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shivaya-namah-shiva-shivaya-namah)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Bkmj4uxy7ow)
 
 ## Details
 
@@ -63,16 +65,6 @@ Chant "Shivaya Namah Shiva" every moment of your life. Salutations to Lord Shiv
 
 ## Media Centre
 
-- **Prasanthi Mandir** (24 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1758717992587.mp3) · [Source](https://www.sssmediacentre.org/listen/15-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (8 Sep 2025 · evening): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1757335222880.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (1 Sep 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1756730073881.mp3) · [Source](https://www.sssmediacentre.org/listen/14-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (21 Apr 2025 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1745240393365.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya-6804589ac944ee0c76a9d5cf)
-- **Prasanthi Mandir** (27 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740616160918.mp3) · [Source](https://www.sssmediacentre.org/listen/16-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (25 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1740466512437.mp3) · [Source](https://www.sssmediacentre.org/listen/26-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (19 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1739945656241.mp3) · [Source](https://www.sssmediacentre.org/listen/12-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya-67b5591af96871d732fb9df6)
-- **Prasanthi Mandir** (1 Feb 2025 · morning · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1738382680544.mp3) · [Source](https://www.sssmediacentre.org/listen/09-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya)
-- **Prasanthi Mandir** (31 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1735648364492.mp3) · [Source](https://www.sssmediacentre.org/listen/13-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya-6762dbd71aa24131fac56088)
-- **Prasanthi Mandir** (23 Dec 2024 · evening · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1734956637359.mp3) · [Source](https://www.sssmediacentre.org/listen/15-shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-nama-shivaya-676151ac1aa241603cc55f7b)
 - **Prasanthi Mandir** (Ananth V S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696649478367.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-sung-by-ananth-v-s)
 - **Prasanthi Mandir** (P Srinivas): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1694323139009.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-sung-by-p-srinivas)
 - **Prasanthi Mandir** (Prajal Chettri): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695700310818.mp3) · [Source](https://www.sssmediacentre.org/listen/shivaya-namah-shiva-shivaya-namah-shiva-shivaya-namah-om-sung-by-prajal-chettri)

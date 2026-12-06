@@ -1,6 +1,8 @@
-# Narayana Hari Om Hari Om
+# Narayana Hari Om Hari Om Hari Om
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/narayana-hari-om-hari-om-0)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=itey_ss7Okw)
 
 ## Details
 
@@ -25,21 +27,23 @@ Lowest Note: m1 / F (lower octave)Highest Note: N1 / B♭* Western notes are in 
 ## Lyrics
 
 Narayana Hari Om Hari Om Hari Om
-Sai Narayana Hari Om Hari Om Hari Om [ Narayana Hari ... ]
-Shanthakara Bhujanga Shayana
+Sai Narayana Hari Om Hari Om Hari Om
+Shanthakara Bhujangashayana
 Padmanabha Hari Om
+Sai Narayana Hari Om
 Sai Narayana Hari Om
 
 ## Lyrics (Devanagari)
 
 नारायण हरि ॐ हरि ॐ हरि ॐ
-साई नारायण हरि ॐ हरि ॐ हरि ॐ [ नारायण हरि ... ]
-शान्ताकार भुजंग शयन
+साई नारायण हरि ॐ हरि ॐ हरि ॐ
+शान्ताकार भुजङ्गशयन
 पद्मनाभ हरि ॐ
+साई नारायण हरि ॐ
 साई नारायण हरि ॐ
 ## Meaning
 
-O Lord Narayana, You are the Lord Sai who is the incarnation of Hari. You are the embodiment of peace, You recline on the serpent Adi Sesha. You have a Lotus emerging from Your navel (symbolizes creation arising from the Lord). O Lord Sai! O Lord Narayana! Salutations to You.
+O Lord Narayana! You are the Lord Sai Who is the incarnation of Hari. You are the embodiment of peace, you recline on the serpent Adishesha. You have  a Lotus emerging from your navel (symbolizes creation arising from the Lord). O Lord Sai! O Lord Narayana! Salutations to you.
 
 ## Audio
 

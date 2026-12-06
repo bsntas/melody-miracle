@@ -1,6 +1,8 @@
-# Hari Bhajana Bina Sukh Shanthi
+# Hari Bhajan Bina Sukh Shanthi Nahin
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hari-bhajana-bina-sukh-shanthi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GO55CB87vE8)
 
 ## Details
 
@@ -25,30 +27,32 @@ Lowest Note: n2 / B (lower octave)Highest Note: G2 / E (higher octave)* Western 
 
 ## Lyrics
 
-Hari Bhajana Bina Sukh Shanthi Nahin
-Hari Naam Bina Ananda Nahin
-Prema Bhakthi Bina Uddhar Nahin
-Guru Seva Bina Nirvana Nahin [ Hari Bhajan ... ]
-Japa Dhyana Bina Sam Yoga Nahin
-Prabhu Darsha Bina Pragyana Nahin
-Daya Dharma Bina Sath Karma Nahin
+Hari Bhajan Bina Sukh Shanti Nahin
+Hari Nam Bina Anand Nahin
+Jap Dhyan Bina Samyog Nahin
+Prabhu Darsha Bina Pragnan Nahin
+Daya Dharma Bina Satkarma Nahin
 Bhagawan Bina Koi Apna Nahin
-Hari Naam Bina Paramatma Nahin
+Hari Nam Bina Paramatma Nahin
 
 ## Lyrics (Devanagari)
 
 हरि भजन बिना सुख शांति नहीं
 हरि नाम बिना आनंद नहीं
-प्रेम भक्ति बिना उद्धार नहीं
-गुरु सेवा बिना निर्वाण नहीं [ हरि भजन ... ]
-जप ध्यान बिना सम योग नहीं
+जप ध्यान बिना संयोग नहीं
 प्रभु दर्श बिना प्रज्ञान नहीं
-दया धर्म बिना सत् कर्म नहीं
+दया धर्म बिना सत्कर्म नहीं
 भगवान बिना कोई अपना नहीं
 हरि नाम बिना परमात्मा नहीं
 ## Meaning
 
-O Mind, understand that there is no peace without chanting the glory of the Lord Hari, which itself is Bliss. There is no progress without loving devotion to the Lord and no liberation without service to the feet of the Guru. There is no equanimity of mind without remembering the Lord's name and meditation. There is no integrated awareness without the Lord's vision. No deed or action can be deemed good if performed bereft of righteousness and compassion. Only the Lord is one's own, and no one else. There is no realization of the Supreme Consciousness without chanting the Lord's name.
+Without singing Hari Bhajan, it is not possible to find happiness and peace.
+Without chanting the name Hari, it is not possible to gain bliss.
+Without repetition of God's name and meditation, union with God is
+not possible.
+Without desire to realize God, Supreme Knowledge cannot be attained. Without compassion and right conduct, no act can be called noble.
+There is no one that we can call our own except God.
+There is no Supreme Lord except the Lord Hari’s name.
 
 ## Audio
 
@@ -56,10 +60,6 @@ O Mind, understand that there is no peace without chanting the glory of the Lord
 - **Audio**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bhajana-bina-sukh-shanthi_1.mp3)
 - **Swami's Voice**: [▶ Listen](https://sairhythms.sathyasai.org/sites/default/files/pages/songs/audio/hari-bhajana-bina-sukh-shanthi_2.mp3)
 - **Tutorial**: [▶ Listen](https://dl.radiosai.org/Radio_Sai_Bhajan_Classroom_100_Hari_Bhajana_bina_Sukh_Shanti_Nahi.mp3)
-
-## Media Centre
-
-- **Instrumental**: [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BI_A_VOL%20050_07_HARI%20BHAJANA%20BINA.mp3) · [Source](https://www.sssmediacentre.org/listen/hari-bhajana-bina)
 
 ## Video
 

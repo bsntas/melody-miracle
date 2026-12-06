@@ -1,6 +1,8 @@
-# Ayodhya Ke Sita Ram
+# Ayodhya Ke Sita Ram Brindavan Ke Radhe Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ayodhya-ke-sita-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=CPyk8K7UrkE)
 
 ## Details
 
@@ -23,19 +25,15 @@ Notes:S R2 M1 P N2 SS N1 P M1 R2 SIn the Key of C:C D F G B C C B♭ G F D C
 
 ## Lyrics
 
-Ayodhya Ke Sita Ram Brindavan Ke Radhey Shyam
-Radhey Shyam Jaya Radhey Shyam
-Radha Madhava Radhey Shyam
-Sai Ram Jaya Sai Ram
-Parthi Pureeshwara Sai Ram
+Ayodhya Ke Sita Ram, Brindavan Ke Radhe Shyam
+Radhe Shyam Jaya Radhe Shyam, Radha Madhava Radhe Shyam
+Sai Ram Sathya Sai Ram, Parthipurishwara Sai Ram
 
 ## Lyrics (Devanagari)
 
-अयोध्या के सीता राम बृन्दावन के राधे श्याम
-राधे श्याम जय राधे श्याम
-राधा माधव राधे श्याम
-साई राम जय साई राम
-पर्ती पुरीश्वर साई राम
+अयोध्या के सीता राम, बृन्दावन के राधे श्याम
+राधे श्याम जय राधे श्याम, राधा माधव राधे श्याम
+साई राम सत्य साई राम, पर्तीपुरीश्वर साई राम
 ## Meaning
 
 Chant the names of Sita Ram, the Lord of Ayodhya and Radhey Shyam who resides in Brindavan. Victory to Lord Sairam of Parthi.

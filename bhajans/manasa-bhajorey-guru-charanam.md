@@ -44,7 +44,7 @@ Omkaram Baba Omkaram Baba Omkaram Baba Om Namo Baba
 ओंकारम् बाबा ओंकारम् बाबा ओंकारम् बाबा ॐ नमो बाबा
 ## Meaning
 
-O mind, adhere to the feet of the Guru by singing His glory and take refuge under His feet, which enables us to cross the unconquerable ocean of life. Glory be to the venerable Guru Sainath. Chant repeatedly 'Om Nama Shivaya', 'Arunachala Shiva'. Prostrations to Baba who is the embodiment of Om.
+O mind! Meditate on the Lotus Feet of the Lord. That will take you safely across the ocean of life and death. Glory to the supreme guru, Lord Sathya Sai. Chant ‘Om Namah Shivaya’. Chant the name of Lord Shiva, the One who resides in Arunachala. Bow to Sai
 
 ## Audio
 
@@ -79,6 +79,7 @@ O mind, adhere to the feet of the Guru by singing His glory and take refuge unde
 - **Album** (Bhajans by Devotees): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_A_VOL%20055_08_GURU_MANASA%20BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara)
 - **Album** (Chaitanya Jyothi): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_CHAITANYA_JYOTI_0303_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915b)
 - **Album** (Tribute): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_TRIBUTE_VOL_05_03_SAI_MANASA_BHAJARE.mp3) · [Source](https://www.sssmediacentre.org/listen/manasa-bhajare-guru-charanam-dustara-5f6d81e29e4c999cabb0915d)
+- Filled in from here: Meaning
 
 ## Video
 

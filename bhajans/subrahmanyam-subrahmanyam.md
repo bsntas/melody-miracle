@@ -1,6 +1,8 @@
 # Subrahmanyam Subrahmanyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/subrahmanyam-subrahmanyam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9klCMdtsp7U)
 
 ## Details
 
@@ -28,8 +30,6 @@ Subrahmanyam Subrahmanyam Shanmukha Natha Subrahmanyam
 Subrahmanyam Subrahmanyam Sai Natha Subrahmanyam
 Shiva Shiva Shiva Shiva Subrahmanyam Hara Hara Hara Hara Subrahmanyam
 Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
-Shiva Sharavana Bhava Subrahmanyam Guru Sharavana Bhava Subrahmanyam
-Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
 
 ## Lyrics (Devanagari)
 
@@ -37,11 +37,12 @@ Shiva Shiva Hara Hara Subrahmanyam Hara Hara Shiva Shiva Subrahmanyam
 सुब्रह्मण्यम् सुब्रह्मण्यम् साई नाथ सुब्रह्मण्यम्
 शिव शिव शिव शिव सुब्रह्मण्यम् हर हर हर हर सुब्रह्मण्यम्
 शिव शिव हर हर सुब्रह्मण्यम् हर हर शिव शिव सुब्रह्मण्यम्
-शिव शरवण भव सुब्रह्मण्यम् गुरु शरवण भव सुब्रह्मण्यम्
-शिव शिव हर हर सुब्रह्मण्यम् हर हर शिव शिव सुब्रह्मण्यम्
 ## Meaning
 
-We take refuge in Lord Subrahmanya and praise Him as Sharavana. Glory to Lord Subrahmanya and Lord Sai Natha.
+Chant the Divine names of Lord Subrahmanya, the ever auspicious transcendental reality.
+He is referred as Shanmuka natha (6 faced God).
+He is the very embodiment of Shiva principle (auspiciousness).
+He is the Divine teacher and was born amidst lotuses/shrubs in a pond (Sharavana bhava).
 
 ## Audio
 

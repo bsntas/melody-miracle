@@ -1,6 +1,8 @@
-# Maha Ganapathey Namostuthey
+# Mahaganapathe Namostute Matangamukha Namostute
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/maha-ganapathey-namostuthey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=sloJBbAi3tM)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:S R2 G2 P D2 SS D2 P G2 R2 SIn the Key of C:C D E G A C C A G E D C
 
 ## Lyrics
 
-Maha Ganapathey Namostuthey
-Matanga Mukha Namostuthey [ Maha Ganapathey ... ]
-Himadrija Sutha Namostuthey
-Omkareshwara Namostuthey ( Sai )
+Mahaganapathe Namostute
+Matangamukha Namostute
+Himadrija Sutha Namostute
+Omkareshwara Namostute
 
 ## Lyrics (Devanagari)
 
-महा गणपते नमोस्तुते
-मतंग मुख नमोस्तुते [ महा गणपते ... ]
+महागणपते नमोस्तुते
+मतङ्गमुख नमोस्तुते
 हिमाद्रिज सुत नमोस्तुते
-ओंकारेश्वर नमोस्तुते ( साई )
+ओंकारेश्वर नमोस्तुते
 ## Meaning
 
-Salutations to the great Lord of Ganaas, Ganesha, the elephant headed son of Parvathi, born of Himalaya mountains and the very embodiment of sacred syllable Om.
+Salutations to the great Lord of the Ganas, the Elephant faced son of Parvathi, born of the Himalaya mountains and the very embodiment of the sacred sound Om.
 
 ## Audio
 

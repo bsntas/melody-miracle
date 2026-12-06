@@ -1,6 +1,8 @@
-# Ramachandra Prabhu Raghu Vamsha Rama
+# Ramachandra Prabhu Raghuvamsha Rama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ramachandra-prabhu-raghu-vamsha-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=rWa_8Kj5tkM)
 
 ## Details
 
@@ -23,24 +25,24 @@ Notes:S G2 M1 P N2 SS N1 P M1 G2 SIn the Key of C:C E F G B C C B♭ G F E C
 
 ## Lyrics
 
-Ramachandra Prabhu Raghu Vamsha Rama
-Sita Pathey Jaya Janaki Rama [ Ramachandra ... ]
+Ramachandra Prabhu Raghuvamsha Rama
+Sita Pathe Jaya Janaki Rama
 Ahalyodharaka Sugunabhi Rama
 Ravana Samhara Kodanda Rama
 Ayodhya Rama Pattabhi Rama
-Nava Nava Komala Sri Sai Rama [ Sita Pathey ... ]
+Nava Nava Komala Shri Sai Rama
 
 ## Lyrics (Devanagari)
 
-रामचंद्र प्रभु रघु वंश राम
-सीता पते जय जानकी राम [ रामचंद्र ... ]
+रामचंद्र प्रभु रघुवंश राम
+सीता पते जय जानकी राम
 अहल्योद्धारक सुगुणाभिराम
 रावण संहार कोदंड राम
 अयोध्या राम पट्टाभिराम
-नव नव कोमल श्री साई राम [ सीता पते ... ]
+नव नव कोमल श्री साई राम
 ## Meaning
 
-Oh Lord Rama! In the Raghu Dynasty You have incarnated as Lord Ramachandra, the husband of Sita, the Lord of Janaki (Sita). Oh Most virtuous Lord Rama! You liberated Ahalya (devotee), destroyed the demon Ravana, as you wielded the Kodanda bow. Oh Lord of Ayodhya (city in the North of India), the crowned King, Lord Ram! You have incarnated as Lord Sai Ram, the ever new and tender embodiment of Love!
+O Ramachandra, born in the Raghu dynasty, victory to You, the consort of Seetha. You uplifted Ahalya from her curse. You are the embodiment of fine qualities, You are the destroyer of Ravana, You are the One with a bow in one hand. You are the Rama of Ayodhya and You are verily our Sai Rama.
 
 ## Audio
 

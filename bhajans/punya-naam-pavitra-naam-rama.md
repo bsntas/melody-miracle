@@ -1,6 +1,8 @@
-# Punya Naam Pavitra Naam Rama
+# Punya Nam Pavithra Nam Ram Nam Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/punya-naam-pavitra-naam-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KeS9-GnQRy4)
 
 ## Details
 
@@ -24,18 +26,26 @@ Lowest Note: S / CHighest Note: S / C (higher octave)* Western notes are in the 
 
 ## Lyrics
 
-Punya Naam Pavitra Naam Rama Naam Sai Ram
-Harey Krishna Harey Ram Madhura (Amrutha) Naam Sai Ram [ Punya Naam ... ]
-Karuna Sindhu Sita Ram Deena Bandhu Radhey Shyam [ Harey Krishna ... ]
+Punya Nam Pavithra Nam Ram Nam Sai Ram
+Hare Krishna Hare Ram Madhura Nam Sai Ram
+Punya Nam Pavithra Nam Ram Nam Sai Ram
+Karuna Sindhu Sita Ram Deena Bandhu Radheshyam
+Hare Krishna Hare Ram Madhura Nam Sai Ram
 
 ## Lyrics (Devanagari)
 
 पुण्य नाम पवित्र नाम राम नाम साई राम
-हरे कृष्ण हरे राम मधुर (अमृत) नाम साई राम [ पुण्य नाम ... ]
-करुणा सिंधु सीता राम दीन बंधु राधे श्याम [ हरे कृष्ण ... ]
+हरे कृष्ण हरे राम मधुर नाम साई राम
+पुण्य नाम पवित्र नाम राम नाम साई राम
+करुणा सिंधु सीता राम दीन बंधु राधेश्याम
+हरे कृष्ण हरे राम मधुर नाम साई राम
 ## Meaning
 
-Recite the pure and holy name of Lord Sai Rama. Glory to the names of the Lord Rama, Krishna and Sai Ram that are sweet and nectarine. Chant the name of Lord Krishna, the protector of the dejected and miserable. Chant the name of Lord Rama, the ocean of mercy. The names confer auspiciousness.
+How purifying, how meritorious, the name of Lord Rama! Our Sai Rama!
+Krishna, Rama, Sai – all names so divine! So nectarine!
+How purifying, how meritorious, the name of Lord Rama! Our Sai Rama!
+Lord Rama, the ocean of Compassion! Lord Krishna, the refuge of the forlorn!
+Krishna, Rama, Sai – all names so divine! So nectarine!
 
 ## Audio
 

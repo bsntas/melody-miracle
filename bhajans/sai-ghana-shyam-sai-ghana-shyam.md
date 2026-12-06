@@ -1,6 +1,8 @@
 # Sai Ghana Shyam Sai Ghana Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sai-ghana-shyam-sai-ghana-shyam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=VwYgwUDnr9s)
 
 ## Details
 
@@ -24,16 +26,18 @@ Notes:* showing details for TilangS G2 M1 P N2 SS N1 P M1 G2 SIn the Key of C:C 
 ## Lyrics
 
 Sai Ghana Shyam Sai Ghana Shyam
-Radhey Govinda Bhajo Radhey Gopal Bhajo
-Murali Gopal Bhajo Sai Ghana Shyam
-Sai Ghana Shyam (Shyam) Sai Ghana Shyam
+Radhe Govinda Bhajo Radhe Gopala Bhajo
+Murali Gopala Bhajo Sai Ghana Shyam
+Sai Ghana Shyam Sai Ghana Shyam
+Sai Ghana Shyam Shyam Sai Ghana Shyam.
 
 ## Lyrics (Devanagari)
 
 साई घन श्याम साई घन श्याम
 राधे गोविंद भजो राधे गोपाल भजो
 मुरली गोपाल भजो साई घन श्याम
-साई घन श्याम (श्याम) साई घन श्याम
+साई घन श्याम साई घन श्याम
+साई घन श्याम श्याम साई घन श्याम.
 ## Meaning
 
 Sing the praises of Lord Krishna who is also known as Govinda and Gopala, who is of deep blue complexion, holding the Flute in His hands. He is none other than our beloved Sai.

@@ -1,6 +1,8 @@
 # Sundara Mukha Sri Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sundara-mukha-sri-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=u8qxMRBo8to)
 
 ## Details
 
@@ -25,21 +27,19 @@ Lowest Note: n2 / B (lower octave)Highest Note: N1 / B♭* Western notes are in 
 ## Lyrics
 
 Sundara Mukha Sri Gajanana
-Eka Dantha Sri Gajanana [ Sundara Mukha ... ]
+Eka Danta Sri Gajanana
 Prathama Namami Gajanana
-Rishi Muni Vanditha Gajanana
-Gajanana Om Gajanana (3)
+Sura Muni Vandita Shubhanana
 
 ## Lyrics (Devanagari)
 
 सुंदर मुख श्री गजानन
-एक दंत श्री गजानन [ सुंदर मुख ... ]
+एक दंत श्री गजानन
 प्रथम नमामि गजानन
-ऋषि मुनि वन्दित गजानन
-गजानन ॐ गजानन (3)
+सुर मुनि वन्दित शुभानन
 ## Meaning
 
-Salutations to Lord Ganesh, the beautiful elephant-faced Lord with a single tusk and the one whom the entire universe worships first. The wise and noble sages too worship Him first.
+Salutations to Lord Ganesha, the beautiful elephant faced Lord with a single tusk to whom worship is offered first, and the One who is worshiped by Gods and Sages.
 
 ## Audio
 

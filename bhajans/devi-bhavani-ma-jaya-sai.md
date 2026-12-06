@@ -1,6 +1,8 @@
-# Devi Bhavani Ma Jaya Sai
+# Devi Bhavani Maa Jaya Sai Bhavani Maa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/devi-bhavani-ma-jaya-sai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=J9uCGhnWkJc)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: p / G (lower octave)Highest Note: G1 / E♭ (higher octave)* Wester
 
 ## Lyrics
 
-Devi Bhavani Ma Jaya Sai Bhavani Ma
-Daya Karo Sai Ma Krupa Karo Sai Ma
-Jaya Ma Jaya Ma Jaya Devi Bhavani Ma
-Jaya Parthi Nivasini Ma Jaya Sai Bhavani Ma
+Devi Bhavani MaaJaya Sai Bhavani Maa
+Daya Karo Sai Maa Krupa Karo Sai Maa
+Jaya Ma Jaya Maa Jaya Devi Bhavani Maa
+Jaya Parthi Nivasini Maa Jaya Sai Bhavani Maa
 
 ## Lyrics (Devanagari)
 
-देवी भवानी माँ जय साई भवानी माँ
+देवी भवानी माजय साई भवानी माँ
 दया करो साई माँ कृपा करो साई माँ
 जय माँ जय माँ जय देवी भवानी माँ
 जय पर्ती निवासिनी माँ जय साई भवानी माँ
 ## Meaning
 
-Victory to Mother Sai, the destroyer of the cycle of birth and death. O Mother Sai, bestow on us Your mercy and compassion. O Mother, the resident of Parthi, victory to Thee.
+Victory to Mother Sai Bhavani, the destroyer of the cycle of birth and demise. O Sai Ma, bestow upon us Your mercy and compassion. O Mother, resident of Parthi, victory and glory to You
 
 ## Audio
 

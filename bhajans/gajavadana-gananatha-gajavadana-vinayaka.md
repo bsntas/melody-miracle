@@ -1,6 +1,8 @@
 # Gajavadana Gananatha Gajavadana Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajavadana-gananatha-gajavadana-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5DCUqhDAt4c)
 
 ## Details
 
@@ -28,8 +30,8 @@ Lowest Note: d2 / A (lower octave)Highest Note: P / G* Western notes are in the 
 Gajavadana Gananatha Gajavadana Vinayaka
 Siddhi Vidhata Shiva Tanaya
 Buddhi Pradayaka Gajanana
-Parvathi Nandana Bhava Bhaya Bhanjana
-Yuga Yuga Vanditha Jaya Sri Ganesha
+Parvati Nandana Bhava Bhaya Bhanjana
+Yuga Yuga Vandita Jaya Sri Ganesha
 
 ## Lyrics (Devanagari)
 
@@ -40,7 +42,7 @@ Yuga Yuga Vanditha Jaya Sri Ganesha
 युग युग वन्दित जय श्री गणेश
 ## Meaning
 
-Worship the elephant-faced Ganesha, the Lord of the demigods, the son of Lord Shiva who can bestow powers and intellectual prowess. O Son of Mother Parvathi, You remove the fear of the cycle of birth and death and help cross it. Victory to Lord Ganesha, who is worshipped in all ages (yugas).
+Worship the Elephant faced Lord of the Demi-Gods. The beloved son of Lord Shiva who can bestow all the Siddhis and the intelectual prowess. O Son of Parvati, you remove the fear of cycle of birth and demise and help cross it. Victory to Lord Ganesha who is worshipped and prayed to in all the ages.
 
 ## Audio
 

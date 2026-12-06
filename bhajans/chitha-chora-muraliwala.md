@@ -1,6 +1,8 @@
-# Chitha Chora Muraliwala
+# Chitta Chora Muraliwala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/chitha-chora-muraliwala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-1VbtY0M68I)
 
 ## Details
 
@@ -23,13 +25,15 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 ## Lyrics
 
-Chitha Chora Muraliwala
+Chitta Chora Muraliwala
 Nandalala Nanda Gopala
 Nandalala Nandalala
+
 Brindavana Shyama Gopala
-Mathura Vraja Gokula Bala
+Mathura Braj Gokula Bala
 Mana Mohana Madana Gopala
 Nandalala Nandalala
+
 Nandalala Nanda Gopala
 Nandalala Nandalala
 
@@ -38,15 +42,27 @@ Nandalala Nandalala
 चित्त चोर मुरलीवाला
 नंदलाल नंद गोपाल
 नंदलाल नंदलाल
+
 बृन्दावन श्याम गोपाल
-मथुरा व्रज गोकुल बाल
+मथुरा ब्रज गोकुल बाल
 मन मोहन मदन गोपाल
 नंदलाल नंदलाल
+
 नंदलाल नंद गोपाल
 नंदलाल नंदलाल
 ## Meaning
 
-Chant the many names of Lord Krishna, the stealer of hearts, the seat of consciousness, the enchanting Flutist, the dark-blue complexioned Lord Gopala moving about in Brindavan.
+The stealer of hearts, the enchanting Flautist,
+O beloved child of Nanda (Nandalala), the delightful little Cowherd
+Nandalala! Nandalala!
+
+The dark-blue complexioned cowherd of Brindavan,
+The little boy of Mathura, Braj and Gokul
+O delightful little Cowherd, who captivates our minds
+Nandalala! Nandalala!
+
+O beloved child of Nanda (Nandalala), the delightful little Cowherd
+Nandalala! Nandalala!
 
 ## Audio
 

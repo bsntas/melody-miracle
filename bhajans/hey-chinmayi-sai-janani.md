@@ -1,6 +1,8 @@
 # Hey Chinmayi Sai Janani
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-chinmayi-sai-janani)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vCmQp_9iug0)
 
 ## Details
 
@@ -26,7 +28,7 @@ Notes:S R1 G2 M1 P D2 N1 SS N1 D2 P M1 G2 R1 SIn the Key of C:C C# E F G A B♭ 
 Hey Chinmayi Sai Janani
 Mata Jaganmayi Sai Janani
 Shabdha Brahmamayi Sai Janani
-Parathparamayi Sai Janani
+Paratparamayi Sai Janani
 Shiva Shakthimayi Sai Janani
 Nithyanandamayi Sai Janani
 
@@ -40,7 +42,7 @@ Nithyanandamayi Sai Janani
 नित्यानन्दमयी साई जननी
 ## Meaning
 
-Oh Mother Sai! You are that Pure Consciousness, Mother of the entire universe and the originator of the Primordial sound 'Om' from which this Universe has come into being. Oh Mother! You are superior even to the best, the embodiment of Matter and Energy principle and the ever-blissful.
+O Mother Sai! You are that Pure Consciousness, Mother of the Entire Universe and the originator of the Primordial sound by which the Universe has come into being. O Mother! You are superior even to the best, the embodiment of Matter and Energy principle and the Ever Blissful.
 
 ## Audio
 

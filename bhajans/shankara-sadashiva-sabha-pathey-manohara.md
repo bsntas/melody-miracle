@@ -36,7 +36,7 @@ Eshwara Sayeeshwara (Partheeshwara) [ Chandrashekara ... ]
 ईश्वर साईश्वर (पर्तीश्वर) [ चंद्रशेखर ... ]
 ## Meaning
 
-Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the crescent moon in His matted hair. We offer our humble salutations to the consort of Goddess Uma (Parvathi). Lord Shiva is none other than Lord Sai of Puttaparthi.
+Lord Shiva is the embodiment of auspiciousness, He is eternal and the master of all the creations, He leads mankind to liberation by dissolving the mind. He holds moon as His ornament in the matted hairs. Lord, along with His divine consort Uma, in princi
 
 ## Audio
 
@@ -59,6 +59,7 @@ Salutations to Lord Shankara (Shiva) the master of stage, the one who holds the
 - **Bhajan Tutor** (Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/RADIO_SAI_BHAJAN_CLASSROOM_217_SHANKARA_SADASHIVA_SABHAPATE.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-5f6d81e29e4c999cabb0969b)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_89_SHANKARA_SADASIVA_SABHAPATE_MANOHARA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_076_SHANKARA_SADASHIVA_SABHAPATE.mp3) · [Source](https://www.sssmediacentre.org/listen/shankara-sada-shiva-sabhapate-manohara-5f6d81e29e4c999cabb0969c)
+- Filled in from here: Meaning
 
 ## Video
 

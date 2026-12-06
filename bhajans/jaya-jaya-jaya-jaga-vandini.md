@@ -1,6 +1,8 @@
-# Jaya Jaya Jaya Jaga Vandini
+# Jaya Jaya Jaya Jagavandini Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-jaya-jaya-jaga-vandini)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=gGOQ1a75vMo)
 
 ## Details
 
@@ -24,24 +26,24 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Jaya Jaya Jaya Jaga Vandini Ma
-Jaya Paramesha Hrudvasini Ma [ Jaya Jaya ... ]
+Jaya Jaya Jaya Jagavandini Ma
+Jaya Paramesha Hrudvasini Ma
 Adi Shakthi Parabrahma Swaroopini
 Jagat Janani Chathur Veda Vilasini
 Samba Vinodini Mata Bhavani
-Sambhavi Shankari Moksha Pradayini
+Srikari Shankari Moksha Pradayini
 
 ## Lyrics (Devanagari)
 
-जय जय जय जग वंदिनी माँ
-जय परमेश हृद्वासिनी माँ [ जय जय ... ]
+जय जय जय जगवन्दिनी माँ
+जय परमेश हृद्वासिनी माँ
 आदि शक्ति परब्रह्म स्वरूपिणी
 जगत जननी चतुर वेद विलासिनी
 साम्ब विनोदिनी माता भवानी
-शाम्भवी शंकरी मोक्ष प्रदायिनी
+श्रीकरी शंकरी मोक्ष प्रदायिनी
 ## Meaning
 
-Salutations to the Divine Mother who is adored by the entire Universe, the indweller and embodiment of Supreme Energy, the one whom the four Vedas describe and the consort of Lord Shiva. She confers liberation and is known by many names such as Bhavani, Srikari, Shankari and Sambhavi.
+Salutations to the Divine Mother who is adored by the entire Universe, the indweller and embodiment of Supreme Energy, the one whom the four Vedas describe and the consort of Lord Shiva. She confers liberation and is known by many names such as Bhavani, Shankari and Srikari, the bestower of auspiciousness.
 
 ## Video
 

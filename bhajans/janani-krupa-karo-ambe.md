@@ -1,6 +1,8 @@
 # Janani Krupa Karo Ambe
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/janani-krupa-karo-ambe)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qn34w_d9pkE)
 
 ## Details
 
@@ -26,21 +28,21 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 Janani Krupa Karo Ambe
 Sai Janani Jaya Jagadambe
-Janani Janani Janani Janani [ Janani Krupa ... ]
+Janani Janani Janani Janani
 Mata Maheshwari Mangala Karini Ambe
 Mangala Karini Tripureshwari Jagadambe
 Abhaya Dayini Amrutha Bhaashini Ambe
-Sai Janani Jaya Jagadambe [ Janani Janani ... ]
+Sai Janani Jaya Jagadambe
 
 ## Lyrics (Devanagari)
 
 जननी कृपा करो अम्बे
 साई जननी जय जगदम्बे
-जननी जननी जननी जननी [ जननी कृपा ... ]
+जननी जननी जननी जननी
 माता महेश्वरी मंगल कारिणी अम्बे
 मंगल कारिणी त्रिपुरेश्वरी जगदम्बे
 अभय दायिनी अमृत भाषिणी अम्बे
-साई जननी जय जगदम्बे [ जननी जननी ... ]
+साई जननी जय जगदम्बे
 ## Meaning
 
 Shower Your choicest blessings on us, O Mother Sai. You are the Sovereign Mother of the three worlds, who blesses all with good fortune. O Mother Sai, You are the one of nectarine words who grants freedom from fear.

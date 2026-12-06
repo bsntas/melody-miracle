@@ -37,7 +37,7 @@ Nithyananda Roopa Sai Gopala [ Jaya Radhey ... ]
 नित्यानंद रूप साई गोपाल [ जय राधे ... ]
 ## Meaning
 
-Victory to Lord Gopala (Krishna), the consort of Radha. Victory to Lord Sai who is ever in the bliss of pure Consciousness and who is verily Lord Kirshna.
+Chant the name of Gopala, the consort of Radha. Chant the name of Sai Gopala who is ever in the Bliss of Pure Consciousness.
 
 ## Audio
 
@@ -58,6 +58,7 @@ Victory to Lord Gopala (Krishna), the consort of Radha. Victory to Lord Sai 
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_MANDIR%20BHAJANS_VOL%20003_04_KRISHNA_JAYA%20GOPALA%20.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gopala-jaya-gopala-5f6d81e29e4c999cabb08ef2)
 - **Prasanthi Mandir** (Students): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/MBV_RAO_KRISHNA_JAYA%20GOPALA%20JAYA.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gopala-jaya-gopala-5f6d81e29e4c999cabb08ef6)
 - **Prasanthi Mandir** (Sumukh Nandan · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1695954736606.mp3) · [Source](https://www.sssmediacentre.org/listen/jaya-gopala-jaya-gopala-sung-by-sumukh-nandan)
+- Filled in from here: Meaning
 
 ## Video
 

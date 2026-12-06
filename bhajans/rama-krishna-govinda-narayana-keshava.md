@@ -1,6 +1,8 @@
 # Rama Krishna Govinda Narayana Keshava
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-krishna-govinda-narayana-keshava)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=qqPpVsfxFjI)
 
 ## Details
 
@@ -26,16 +28,18 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 Rama Krishna Govinda Narayana Keshava
 Radhika Ramana Madhava Jaya Ranga Deva
-Harey Rama Harey Krishna Sita Rama Raghava [ Radhika Ramana ... ]
+Hare Rama Hare Krishna Sita Rama Raghava
+Radhika Ramana Madhava Jaya Ranga Deva
 
 ## Lyrics (Devanagari)
 
 राम कृष्ण गोविंद नारायण केशव
 राधिका रमण माधव जय रंग देव
-हरे राम हरे कृष्ण सीता राम राघव [ राधिका रमण ... ]
+हरे राम हरे कृष्ण सीता राम राघव
+राधिका रमण माधव जय रंग देव
 ## Meaning
 
-Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava (names of Krishna), the one adored by Radhika (Radha). Victory to You, the Lord of the stage (world). Glory to Lord Rama and Lord Krishna.
+Chant the names of the Lord Rama, Krishna, Narayana, Keshava and Madhava. The one adored by Radha, Lord of Lakshmi, victory to you the Lord of the World.
 
 ## Audio
 

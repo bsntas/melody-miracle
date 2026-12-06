@@ -36,7 +36,7 @@ Parthi Vihara Sai Gopala
 पर्ती विहार साई गोपाल
 ## Meaning
 
-O mind, worship Lord Krishna, the beautiful one with His flute, son of Nanda. He resides in Parthi as Lord Sai Gopala.
+O mind, worship Lord Krishna, the beautiful one with His flute, son of Nanda. He resides in Parthi as Lord Sai Gopala.
 
 ## Audio
 
@@ -57,6 +57,7 @@ O mind, worship Lord Krishna, the beautiful one with His flute, son of Nanda.
 - **Prasanthi Mandir** (Viswanath A S · Students): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1696909580836.mp3) · [Source](https://www.sssmediacentre.org/listen/bhaja-mana-radhey-shyama-gopala-sung-by-viswanath-a-s)
 - **Album** (Nam Sankirthan Sadhana): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/BV_NAM_SANKIRTHAN_01_17_KRISHNA_BHAJMAN_RADHE.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-radhe-shyama-gopala-5f6d81e29e4c999cabb08a22)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_24_BHAJAMANA_RADHE_SHAYAMA_GOPALA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/bhajamana-radhe-shyama-gopala-bhajan-tutor-telugu)
+- Filled in from here: Meaning
 
 ---
 

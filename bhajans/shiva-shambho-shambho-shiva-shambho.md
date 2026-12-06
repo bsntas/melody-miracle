@@ -1,6 +1,8 @@
 # Shiva Shambho Shambho Shiva Shambho
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shambho-shambho-shiva-shambho)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=yx1UlZzIfso)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: n2 / B (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Shiva Shambho Shambho Shiva Shambho Mahadeva
-Hara Hara Hara Hara Mahadeva Shiva Shambho Mahadeva
-Haalaahala Dhara Shambho Anatha Natha Shambho
-Hari Om (Om Om) Hari Om Hari Om Namah Shivaya
+Hara Hara Hara Hara Mahadeva  Shiva Shambho Mahadeva
+Halahaladhara Shambho Anatha Natha Shambho
+Hari Om Hari Om Hari Om Namah Shivaya
+Hari Om Om Om Hari Om Hari Om Namah Shivaya
 
 ## Lyrics (Devanagari)
 
 शिव शम्भो शम्भो शिव शम्भो महादेव
-हर हर हर हर महादेव शिव शम्भो महादेव
-हालाहल धर शम्भो अनाथ नाथ शम्भो
-हरि ॐ (ॐ ॐ) हरि ॐ हरि ॐ नमः शिवाय
+हर हर हर हर महादेव  शिव शम्भो महादेव
+हलाहलधर शम्भो अनाथ नाथ शम्भो
+हरि ॐ हरि ॐ हरि ॐ नमः शिवाय
+हरि ॐ ॐ ॐ हरि ॐ हरि ॐ नमः शिवाय
 ## Meaning
 
-We sing the glory of Lord Shiva (Shambho Mahadeva), the one who has consumed the poison to save the world and the one who is compassionate and protects the needy and downtrodden. We pray to You, O Lord Shiva and offer our salutations.
+We sing the glory of Lord Shiva, the auspicious one, the Supreme Lord who has consumed the poison to save the world and the one who protects the needy and the downtrodden.We pray to you, O Lord Shiva and offer our salutations!
 
 ## Audio
 

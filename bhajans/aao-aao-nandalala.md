@@ -1,6 +1,8 @@
 # Aao Aao Nandalala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/aao-aao-nandalala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=5ZY87YFdtzk)
 
 ## Details
 
@@ -25,23 +27,23 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: N1 / B♭* Western notes are 
 ## Lyrics
 
 Aao Aao Nandalala
-Sundara Shyama Gopala [ Aao Aao ... ]
-Tum Hi Ho Bansidhari Shyama
-Ayodhya Pathi Sita Rama
+Sundara Shyama Gopala
+Tum Hi Ho Bansi Dhari Shyama
+Ayodhya Pati Sita Rama
 Parthi Baba Karuna Nidhan
-Maakhan Chora Yashoda Bala
+Makhan Chora Yashoda Bala
 
 ## Lyrics (Devanagari)
 
 आओ आओ नंदलाल
-सुंदर श्याम गोपाल [ आओ आओ ... ]
-तुम ही हो बंसीधारी श्याम
+सुंदर श्याम गोपाल
+तुम ही हो बंसी धारी श्याम
 अयोध्या पति सीता राम
 पर्ती बाबा करुणा निधान
 माखन चोर यशोदा बाल
 ## Meaning
 
-Welcome O Nandalala (Krishna), You are the beautiful, dark-hued one with the divine flute. You are Lord Rama of Ayodhya, the Lord of Sita. You are Lord Sai of Parthi, the compassionate one. You are also the butter-stealing son of Mother Yashoda.
+Welcome O Krishna, the son of Nanda. One with beautiful form, and the holder of the divine flute. You are Lord Rama of Ayodhya, the Lord of Sita. You are Lord Sai of Parthi, the compassionate one. You are also the butter-stealing son of Mother Yashoda.
 
 ## Audio
 

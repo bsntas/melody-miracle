@@ -1,6 +1,8 @@
 # Gajavadana Gajanana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajavadana-gajanana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=KxHIpegnt70)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: n2 / B (lower octave)Highest Note: S / C (higher octave)* Western n
 ## Lyrics
 
 Gajavadana Gajanana
-Gowri Tanaya Gajanana [ Gajavadana ... ]
+Gowri Tanaya Gajanana
 Jai Jai Jai Jai Gajanana (3)
-Devadi Deva Gajanana [ Gowri Tanaya ... ]
+Devadi Deva Gajanana
+Gowri Tanaya Gajanana
 
 ## Lyrics (Devanagari)
 
 गजवदन गजानन
-गौरी तनय गजानन [ गजवदन ... ]
+गौरी तनय गजानन
 जय जय जय जय गजानन (3)
-देवादि देव गजानन [ गौरी तनय ... ]
+देवादि देव गजानन
+गौरी तनय गजानन
 ## Meaning
 
-Victory to the Lords of Lords, Lord Gajanana, the elephant-faced Lord, the beloved son of Mother Gowri. Chant the different names of Lord Ganesha.
+Victory to the Lords of Lords, Lord Gajanana, the Elephant faced Lord, the beloved son of Mother Gowri. Chant the different names of Lord Ganesha.
 
 ## Audio
 

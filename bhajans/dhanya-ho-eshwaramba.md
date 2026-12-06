@@ -1,6 +1,8 @@
 # Dhanya Ho Eshwaramba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/dhanya-ho-eshwaramba)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=AfLDWmyCkyk)
 
 ## Details
 
@@ -25,13 +27,13 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 ## Lyrics
 
 Dhanya Ho Eshwaramba
-Jag Ko Deejo Lal Baba
+Jag Ko Deejo Laal Baba
 Dhanya Ho Dhanya Ho
 Kali Yug Mey Avatar Liye
 Sakala Charachara Ke Bhagawan
-Jagadodhara Sai Narayana
+Jagadoddhara Sai Narayana
 Dhanya Ho Dhanya Ho
-Dhanya Ho Eshwaramba (2)
+Dhanya Ho Eshwaramba
 
 ## Lyrics (Devanagari)
 
@@ -42,10 +44,10 @@ Dhanya Ho Eshwaramba (2)
 सकल चराचर के भगवान
 जगदुद्धार साई नारायण
 धन्य हो धन्य हो
-धन्य हो ईश्वराम्बा (2)
+धन्य हो ईश्वराम्बा
 ## Meaning
 
-Glory to Thee, O auspicious Mother Eshwaramba, You have gifted Lord Sai to the world in the present Kali age. Lord Sai is verily Lord Narayana who is omnipresent and has come for the deliverance of mankind.
+Glory to Thee, O Mother Eshwaramba! You have gifted Lord Sai to the world in the present Kali age. Sai Narayana, the Lord of the entire Universe, has come for the deliverance of mankind.
 
 ## Audio
 

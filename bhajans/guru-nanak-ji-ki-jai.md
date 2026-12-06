@@ -1,6 +1,8 @@
-# Guru Nanak Ji Ki Jai
+# Guru Nanak Ji Ki Jai Jai Kar
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-nanak-ji-ki-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0UGH3HW3Awk)
 
 ## Details
 
@@ -25,24 +27,26 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 
 ## Lyrics
 
-Guru Nanak Ji Ki Jai Jai Kaar
-Jo Boley So Hoyey Nihaal
-Allah (Maulah) Sai Lelo Salaam
-Salaam Salaam Lakhon (Mera) Salaam
-Yesu Pitha Prabhu Sai Ram
-Buddha Zohrashtra Mahavira Naam [ Salaam Salaam ... ]
+Guru Nanak Ji Ki Jai Jai Kar
+Jo Bole So Hoye Nihar
+Allah (Maula) Sai Lelo Salam
+Salam Salam Lakhon (Mera) Salam
+Yesu Pita Prabhu Sai Ram
+Buddha Zoroastra Mahaveer Nam
+Salam Salam Lakhon (Mera) Salam
 
 ## Lyrics (Devanagari)
 
-गुरु नानक जी की जय जय कार
-जो बोले सो होये निहाल
+गुरु नानक जी की जय जय कर
+जो बोले सो होये निहार
 अल्लाह (मौला) साई लेलो सलाम
 सलाम सलाम लाखों (मेरा) सलाम
 येसु पिता प्रभु साई राम
-बुद्ध ज़ोहराष्ट्र महावीर नाम [ सलाम सलाम ... ]
+बुद्ध ज़ोरोस्ट्र महावीर नाम
+सलाम सलाम लाखों (मेरा) सलाम
 ## Meaning
 
-Glory to Guru Nanak; whoever sings thus, that person becomes liberated. Accept my salutations, O Lord Sai, You are Allah; Accept these ten million salutations of mine; O Sai, You are Father Jesus, our Lord and You are Buddha, Zohrashtra and Mahavira.
+Glory to Guru Nanak! Who ever sings thus, that person becomes liberated. Accept my salutations, Sai Baba, who is Allah; ten million salutations, accept these salutations of mine. You are father Jesus, our Lord. You are Buddha, Zoroaster and Mahaveera. Please accept my salutations.
 
 ## Audio
 

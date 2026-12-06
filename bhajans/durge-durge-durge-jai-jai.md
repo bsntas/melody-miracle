@@ -1,6 +1,8 @@
-# Durge Durge Durge Jai Jai
+# Durge Durge Durge Jai Jai Ma
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/durge-durge-durge-jai-jai)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=n44glQ5Zmfk)
 
 ## Details
 
@@ -24,22 +26,24 @@ Lowest Note: m1 / F (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Durge Durge Durge Jai Jai Ma (2)
+Durge Durge Durge Jai Jai Ma
+Amba Durge Durge Durge Jai Jai Ma
 Karuna Sagari Ma
-Kaali Kapalini Ma
-Jagadodharini Ma
-(Amba) Durge Jai Jai (Sai) Ma
+Kali Kapalini Ma
+Jagadoddharini Ma
+Amba Durge Jai Jai Ma
 
 ## Lyrics (Devanagari)
 
-दुर्गे दुर्गे दुर्गे जय जय माँ (2)
+दुर्गे दुर्गे दुर्गे जय जय माँ
+अम्बा दुर्गे दुर्गे दुर्गे जय जय माँ
 करुणा सागरी माँ
 काली कपालिनी माँ
-जगदुद्धारिणी माँ
-(अम्बा) दुर्गे जय जय (साई) माँ
+जगदोद्धारिणी माँ
+अम्बा दुर्गे जय जय माँ
 ## Meaning
 
-Victory to Mother Durga, the ocean of compassion. Glory to Mother Kaali, who is adorned with a garland of human skulls (represents the destruction of our ego) and who uplifts the whole world. Victory to Mother Durga who is none other than our dear Mother Sai.
+Victory to Mother Durga! O Mother, You are the ocean of compassion! O Mother Kali, adorned with a garland of human skulls (which represents the destruction of our ego), you uplift the whole world. Victory to you O Divine Mother Durga!
 
 ## Audio
 

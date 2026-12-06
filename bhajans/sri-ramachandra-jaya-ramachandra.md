@@ -1,6 +1,8 @@
-# Sri Ramachandra Jaya Ramachandra
+# Sri Rama Chandra Jaya Rama Chandra
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sri-ramachandra-jaya-ramachandra)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=w_m0OQsXexA)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: S / CHighest Note: M1 / F (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Sri Ramachandra Jaya Ramachandra
-Raghuveera Ranadheera Raghukula Rama [ Sri Ramachandra ... ]
-Dasharatha Nandana Dayabhi Rama
+Sri Rama Chandra Jaya Rama Chandra
+Raghuveera Ranadheera Raghukula Rama
+Dasaratha Nandana Dayabhi Rama
 Danava Bhanjana Kodanda Rama
-Kalyana Rama Kamaneeya Rama [ Raghuveera ... ]
+Kalyana Rama Kamaneeya Rama
 
 ## Lyrics (Devanagari)
 
-श्री रामचंद्र जय रामचंद्र
-रघुवीर रणधीर रघुकुल राम [ श्री रामचंद्र ... ]
+श्री राम चंद्र जय राम चंद्र
+रघुवीर रणधीर रघुकुल राम
 दशरथ नंदन दयाभिराम
 दानव भंजन कोदंड राम
-कल्याण राम कमनीय राम [ रघुवीर ... ]
+कल्याण राम कमनीय राम
 ## Meaning
 
-Victory to Lord Rama, the valiant hero of the battlefield, the son of Dasharatha. Lord Rama is the most compassionate one, the slayer of demons, the wielder of the sacred bow Kodanda, one who does good to everyone and who is very attractive to look at.
+Victory to Lord Rama, the valiant hero of the battlefield, the son of Dasaratha, the compassionate one. He is the slayer of demons and the wields of the sacred bow kodanda. The one with an attractive countenance and the one who does good to everyone.
 
 ## Audio
 

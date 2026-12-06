@@ -44,7 +44,7 @@ Natavara Sundara Shyam Sathya Sai Sundara Shyam
 नटवर सुंदर श्याम सत्य साई सुंदर श्याम
 ## Meaning
 
-O Krishna, son of Nanda, You are unsurpassingly beautiful. You are dark as the clouds and is adored in Brindavan as Radhey Govinda, Madhusudhana and Giridhari. O lotus-eyed Lord Sathya Sai, You are beloved to Your devotees and adored as the same dancing Shyam (Krishna).
+Krishna!! Who has the incomparable charm on His face and who is dear to Nanda and who lives in Brindavan . He is Madhava and is adored by Radha as Govinda. he who destroys the desires (Madhu) in us and also lifts us up in our difficult times, like how He lifts the mountain Mandhara. He whose eyes are that of a lotus and who is so dear to His devotees, Partheeswara Sai!! He is Shyam, who dances gracefully and is verily Sai Shyam!!
 
 ## Audio
 
@@ -71,6 +71,7 @@ O Krishna, son of Nanda, You are unsurpassingly beautiful. You are dark as the
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616737826605.mp3) · [Source](https://www.sssmediacentre.org/listen/anupama-sundara-nanda-kishora-605d76235fd1edb5e65fe85b)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SPECIAL_MANASA_BHAJARE_SAI_PRASAD_94_ANUPAMA_SUNDARA_NANDA_KISHORA_TELUGU.mp3) · [Source](https://www.sssmediacentre.org/listen/anupama-sundara-nanda-kishora-bhajan-tutor-telugu)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_109_ANUPAM_SUNDAR.mp3) · [Source](https://www.sssmediacentre.org/listen/anupama-sundara-nanda-kishora-5f6d81e29e4c999cabb089ac)
+- Filled in from here: Meaning
 
 ---
 

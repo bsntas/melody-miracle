@@ -1,6 +1,8 @@
-# Sharadey Jaya Sharadey Vaagvilasini Sharadey
+# Sharade Jaya Sharade Vagvilasini Sharade­
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/sharadey-jaya-sharadey-vaagvilasini-sharadey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=_aYglQ_8Wo4)
 
 ## Details
 
@@ -24,20 +26,23 @@ Lowest Note: n2 / B (lower octave)Highest Note: P / G (higher octave)* Western n
 
 ## Lyrics
 
-Sharadey Jaya Sharadey Vaagvilasini Sharadey
-Sharadey Jaya Sharadey Vidya Dayini Sharadey
-Sharadey Jaya Sharadey Veda Mata Sharadey
-Veda Mata Sharadey
+Sharade Jaya Sharade Vagvilasini  Sharade­
+Sharade Jaya Sharade Vidyadayini Sharade­    ­
+Sharade Jaya Sharade Vedamatha Sharade­
+Vedamatha Sharade
 
 ## Lyrics (Devanagari)
 
-शारदे जय शारदे वाग्विलासिनी शारदे
-शारदे जय शारदे विद्या दायिनी शारदे
-शारदे जय शारदे वेद माता शारदे
-वेद माता शारदे
+शारदे जय शारदे वाग्विलासिनी  शारदे­
+शारदे जय शारदे विद्यादायिनी शारदे­    ­
+शारदे जय शारदे वेदमाता शारदे­
+वेदमाता शारदे
 ## Meaning
 
-Victory to Mother Sharada (Saraswathi) who resides in our speech, who is the embodiment of knowledge and who is the mother of all Vedas.
+Glory to You O Mother Sharada,
+You are the One who resides in every being as the faculty of speech,
+You are the One who confers Supreme Knowledge,
+You are the very source of Vedas!
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Shiva Maheshwara Shiva Maheshwara Shiva
+# Shiva Maheshwara Shiva Maheshwara Shiva Maheshwara Sairam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-maheshwara-shiva-maheshwara-shiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=vDhQYrttxVE)
 
 ## Details
 
@@ -25,22 +27,23 @@ Lowest Note: S / CHighest Note: G1 / E♭ (higher octave)* Western notes are in 
 
 ## Lyrics
 
-Shiva Maheshwara Shiva Maheshwara Shiva Maheshwara Sai Ram
+Shiva Maheshwara Shiva Maheshwara Shiva Maheshwara Sairam
 Shiva Maheshwara Shiva Shankara Shiva Mahadeva Sai Ram
 Kailasa Vasa Mahadeva
-Jagadeeshwara Hara Mahadeva
+Jagadishwara Hara Mahadeva
 Tribhuvana Pala Baba Sai Deva
 
 ## Lyrics (Devanagari)
 
-शिव महेश्वर शिव महेश्वर शिव महेश्वर साई राम
+शिव महेश्वर शिव महेश्वर शिव महेश्वर साईराम
 शिव महेश्वर शिव शंकर शिव महादेव साई राम
 कैलास वास महादेव
 जगदीश्वर हर महादेव
 त्रिभुवन पाल बाबा साई देव
 ## Meaning
 
-Salutations to Lord Shiva, also known as Maheshwara, who resides in the holy mountains of Kailasa. We sing Your glory, O Lord Sai, You are the Lord and protector of all creatures in the three worlds. (According to Hindu mythology there are three worlds, Sky, Earth and Sub-terrain.)
+O Lord Sai, the Almighty and the embodiment of  auspiciousness.
+You are the Lord of lords with Kailasa as your abode. You are the ruler of all the three worlds.
 
 ## Audio
 

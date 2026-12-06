@@ -1,6 +1,8 @@
-# Jai Jai Jai Mana Mohana
+# Jai Jai Jai Manamohana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-jai-mana-mohana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=6ciyj5CthYk)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D1 / G#* Western notes are in
 
 ## Lyrics
 
-Jai Jai Jai Mana Mohana Jai Jai Jai Madhusudhana
+Jai Jai Jai Manamohana
+Jai Jai Jai Madhusudana
 Madhava Keshava
-Keshava Madhava
-Gopala Gopalana
+Gopala Gopalana (Sai)
 
 ## Lyrics (Devanagari)
 
-जय जय जय मन मोहन जय जय जय मधुसूदन
+जय जय जय मनमोहन
+जय जय जय मधुसूदन
 माधव केशव
-केशव माधव
-गोपाल गोपालन
+गोपाल गोपालन (साई)
 ## Meaning
 
-Victory to Lord Krishna who is known by many names: Gopala, Madhava and Keshava. He is the divine charmer who destroyed the demon Madhu.
+Victory to the enchanting divine form of the lord krishna, the killer of demons madhu and keshi. He is the very breath of cowherds of gokul vrindavan.
 
 ## Audio
 

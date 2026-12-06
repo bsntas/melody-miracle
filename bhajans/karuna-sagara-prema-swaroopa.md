@@ -1,6 +1,8 @@
 # Karuna Sagara Prema Swaroopa
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/karuna-sagara-prema-swaroopa)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ESTpfEuvhio)
 
 ## Details
 
@@ -25,23 +27,29 @@ Lowest Note: n2 / B (lower octave)Highest Note: R2 / D (higher octave)* Western 
 ## Lyrics
 
 Karuna Sagara Prema Swaroopa
-Paapa Vimochana Ram
+Shaapa Vimochana Ram
 Dukha Bhanjana Sri Ram
-Allah Eshwar Terey Naam
-Nanak Yesu Terey Naam
-Parthi Pureeshwara Deena Dayaghana [ Dukha Bhanjana ... ]
+Dukha Bhanjana Sai Ram
+Allah Eshwar Tere Naam
+Nanak Yesu Tere Naam
+Parthi Pureeshwara Deena Daya Ghana
+Dukha Bhanjana Sri Ram
+Dukha Bhanjana Sai Ram
 
 ## Lyrics (Devanagari)
 
 करुणा सागर प्रेम स्वरूप
-पाप विमोचन राम
+शाप विमोचन राम
 दुख भंजन श्री राम
+दुख भंजन साई राम
 अल्लाह ईश्वर तेरे नाम
 नानक येसु तेरे नाम
-पर्ती पुरीश्वर दीन दयाघन [ दुख भंजन ... ]
+पर्ती पुरीश्वर दीन दया घन
+दुख भंजन श्री राम
+दुख भंजन साई राम
 ## Meaning
 
-Lord Sai is an embodiment of Love, the ocean of compassion who removes sin and destroys sorrow. Allah, Eshwar, Nanak and Jesus are all His names. He is highly compassionate towards the distressed and is the Lord of Parthi.
+Lord Sai is an embodiment of Divinity, Ocean of compassion, redeems our sins and destroys the sorrow. Allah, Eshwar, Nanak and Yesu are your names  O Lord! The Lord of Parthi is highly compassionate towards the distressed.
 
 ## Audio
 

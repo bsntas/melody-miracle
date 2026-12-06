@@ -1,6 +1,8 @@
-# Matanga Vadana Maam Palaya
+# Matanga Vadana Mam Palaya
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/matanga-vadana-maam-palaya)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=iz80KtK7pnA)
 
 ## Details
 
@@ -23,18 +25,18 @@ Notes:S M1 P D2 N1 D2 SS N1 D2 P M1 SIn the Key of C:C F G A B♭ A C C B♭ A G
 
 ## Lyrics
 
-Matanga Vadana Maam Palaya
-Mouleeshwara Shiva Gowri Nandana (2)
+Matanga Vadana Mam Palaya
+Moulishwara Shiva Gowri Nandana (2)
 Mangala Dayaka Siddhi Vinayaka
 
 ## Lyrics (Devanagari)
 
-मतंग वदन माम् पालय
-मौलीश्वर शिव गौरी नंदन (2)
+मतंग वदन माम पालय
+मौलिश्वर शिव गौरी नंदन (2)
 मंगल दायक सिद्धि विनायक
 ## Meaning
 
-O elephant-faced Lord Ganesha, protect me. O beloved son of Lord Shiva and Gowri, You are the one who bestows auspiciousness and success in our endeavors.
+O Elephant faced Lord Ganesha, protect me. O beloved son of Lord Shiva and Gowri, You are the one who bestows auspiciousness and success in our endeavours.
 
 ## Audio
 

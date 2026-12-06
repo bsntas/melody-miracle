@@ -1,6 +1,8 @@
-# Vittala Hari Vittala
+# Vitthala Hari Vitthala
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vittala-hari-vittala)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=MN7mfQxKf1Y)
 
 ## Details
 
@@ -24,20 +26,24 @@ Lowest Note: p / G (lower octave)Highest Note: M1 / F* Western notes are in the 
 
 ## Lyrics
 
-Vittala Hari Vittala (3)
-Panduranga (Purandara) Vittaley Hari Narayana
+Vitthala Hari Vitthala
+Panduranga Vitthale Hari Narayana
+Purandhara Vitthala Hari Narayana
 Hari Narayana Bhajo Narayana
 Sai Narayana Sathya Narayana
 
 ## Lyrics (Devanagari)
 
-विट्ठल हरि विट्ठल (3)
-पांडुरंग (पुरंदर) विट्ठले हरि नारायण
+विट्ठल हरि विट्ठल
+पांडुरंग विट्ठले हरि नारायण
+पुरन्दर विट्ठल हरि नारायण
 हरि नारायण भजो नारायण
 साई नारायण सत्य नारायण
 ## Meaning
 
-Sing the glory of Hari Vittala, also known as Panduranga Vittala, Purandara Vittala, Sai Narayana and Sathya Narayana.
+Chant the divine names Vitthala, Hari, Narayana.
+Praise the Lord Panduranga Vitthal, the Master of Purandhara.
+Sing the glory of Lord Hari Narayana who is none other than Sai Narayana.
 
 ## Audio
 

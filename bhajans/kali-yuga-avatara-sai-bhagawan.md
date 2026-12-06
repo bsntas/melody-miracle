@@ -1,6 +1,8 @@
-# Kali Yuga Avatara Sai Bhagawan
+# Kaliyuga Avatara Sai Bhagawan
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/kali-yuga-avatara-sai-bhagawan)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=tdjGeE2toZU)
 
 ## Details
 
@@ -24,21 +26,21 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 
 ## Lyrics
 
-Kali Yuga Avatara Sai Bhagawan
-Krupa Nidhey Deenon Ke Pran [ Kali Yuga Avatara ... ]
+Kaliyuga Avatara Sai Bhagawan
+Krupa Nidhe Deeno Ke Praan
 Eshwaramba Nandana Sai Bhagawan
 Antaryami Sai Bhagawan
 Karuna Sindhu Sai Bhagawan
-Parthi Pureeshwara Sai Bhagawan
+Parthipurishwara Sai Bhagawan
 
 ## Lyrics (Devanagari)
 
 कलियुग अवतार साई भगवान
-कृपा निधे दीनों के प्राण [ कलियुग अवतार ... ]
+कृपा निधे दीनो के प्राण
 ईश्वराम्बा नंदन साई भगवान
 अंतर्यामी साई भगवान
 करुणा सिंधु साई भगवान
-पर्ती पुरीश्वर साई भगवान
+पर्तीपुरीश्वर साई भगवान
 ## Meaning
 
 Sing the Glory of Lord Sai, the Incarnation of the Kali Age, son of Mother Eshwaramba, the indweller of every being, the ocean of compassion, the very life of the underprivileged and the Lord of Puttaparthi.

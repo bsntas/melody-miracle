@@ -33,6 +33,15 @@ Aao Hum Sab Milkar Deep Se Deep Jalayey
 Sathya Deep Sai Ne Jalaya
 Hum Man Ka Deep Jalayey
 
+## Lyrics (Devanagari)
+
+Come Let's All together, Light The Lamps Of Our Hearts
+Light The Truth Sathya Sai Has Ignited
+Let Our Souls Merge With The Light
+
+आओ हम सब मिलकर दीप से दीप जलाये
+सत्य दीप साई ने जलाया
+हम मन का दीप जलाये
 ---
 
 *Scraped from [sairhythms.sathyasai.org](https://sairhythms.sathyasai.org) — Sri Sathya Sai International Organization*

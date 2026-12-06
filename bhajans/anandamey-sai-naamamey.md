@@ -37,7 +37,7 @@ Sundaramey Sai Roopamey (Ati)
 சுந்தரமே சாய் ரூபமே (அதி)
 ## Meaning
 
-Oh Lord Sai! Chanting Your divine name is true bliss and singing Your glory confers ecstasy. Your infinite effulgence is all pervading and Your form is beauty personified.
+O Mind, chant the name of Sai which makes you feel ever Blissful!! His song is the wondrous of wonders!! He, the vast expansive Light and the beauty embodied Form!!
 
 ## Audio
 
@@ -70,6 +70,7 @@ Oh Lord Sai! Chanting Your divine name is true bliss and singing Your glory con
 - **Bhajan Tutor** (Bhajan Tutor · Tamil): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1616825085890.mp3) · [Source](https://www.sssmediacentre.org/listen/anandame-sai-namame)
 - **Bhajan Tutor** (Bhajan Tutor · Telugu): [▶ Listen](https://content.sssmediacentre.org/audio/audio_file/audio_file_1__SPLIT__1704554488975.mp3) · [Source](https://www.sssmediacentre.org/listen/aanandame-sai-namame)
 - **Bhajan Tutor** (Short Bhajan Tutor): [▶ Listen](https://content.sssmediacentre.org/audio/Audio_96/SHORT_BHAJAN_TUTOR_257_ANANDAME_SAI_NAMAME.mp3) · [Source](https://www.sssmediacentre.org/listen/anandame-sai-namame-5f6d81e29e4c999cabb08990)
+- Filled in from here: Meaning
 
 ---
 

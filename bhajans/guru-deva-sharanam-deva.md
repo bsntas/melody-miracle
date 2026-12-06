@@ -1,6 +1,8 @@
 # Guru Deva Sharanam Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/guru-deva-sharanam-deva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=kpRwd5rCV40)
 
 ## Details
 
@@ -26,19 +28,24 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 ## Lyrics
 
 Guru Deva Sharanam Deva
-Paahi Prabho Sharanam Deva [ Guru Deva ... ]
+Pahi Prabho Sharanam Deva
+Guru Deva Sharanam Deva
 Sundara Roopa Sri Sai Deva
 Sharanam Sharanam Sadguru Deva
 
 ## Lyrics (Devanagari)
 
 गुरु देव शरणम् देव
-पाहि प्रभो शरणम् देव [ गुरु देव ... ]
+पाहि प्रभो शरणम् देव
+गुरु देव शरणम् देव
 सुंदर रूप श्री साई देव
 शरणम् शरणम् सद्गुरु देव
 ## Meaning
 
-We surrender to our Guru and God, Lord Sai. Protect us O Lord, Your form is beauty itself. We surrender to You, our true guru.
+O Lord, the Supreme Teacher, we surrender to Thee.
+O Lord protect us.
+O Lord Sai, You are beauty-personified.
+O Lord, the truest teacher, we surrender to Thee.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Shankara Naam Bhajo
+# Shankara Nam Bhajo
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankara-naam-bhajo)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=PS5uJfvvz28)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: p / G (lower octave)Highest Note: P / G* Western notes are in the K
 
 ## Lyrics
 
-Shankara Naam Bhajo
-Shankara Shankara Naam Bhajo (3) [ Shankara Naam ... ]
-Peetambara Dhara Sai Shankara
+Shankara Nam Bhajo
+Shankara Shankara Nam Bhajo (2)
+Pitambara Dhara Sai Shankara
 Chandrakala Dhara Gowri Manohara
 
 ## Lyrics (Devanagari)
 
 शंकर नाम भजो
-शंकर शंकर नाम भजो (3) [ शंकर नाम ... ]
+शंकर शंकर नाम भजो (2)
 पीताम्बर धर साई शंकर
 चंद्रकला धर गौरी मनोहर
 ## Meaning
 
-Chant the name of Lord Shankara (Shiva) the consort of Gowri. Lord Sai, the one who adorns the yellow dress (Peetambara) is verily Lord Shiva who has the crescent Moon on the head.
+Chant the name of Lord Shankara the consort of Gowri, the one who adorns yellow dress and has the crescent moon on His head.
 
 ## Audio
 

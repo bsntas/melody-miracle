@@ -1,6 +1,8 @@
-# Hey Brij Bal Yadu Nanda
+# Hey Brajabal Yadunanda Gopal
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/hey-brij-bal-yadu-nanda)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=P-FKuuHwU-E)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:While ascending, the notes S and P are usually skipped and rendered as N R
 
 ## Lyrics
 
-Hey Brij Bal Yadu Nanda Gopal
-Shyama Sundara Mohana Gopal [ Hey Brij ... ]
-Yashoda Ke Bal Yadu Nanda Gopal
+Hey Brajabal Yadunanda Gopal
+Shyama Sundara Mohana Gopal
+Yashoda Ke Bal Yadunanda Gopal
 Gopal Gopal Gokula Bal
 
 ## Lyrics (Devanagari)
 
-हे ब्रिज बल यदु नंद गोपाल
-श्याम सुंदर मोहन गोपाल [ हे ब्रिज ... ]
-यशोदा के बल यदु नंद गोपाल
+हे ब्रजबाल यदुनन्द गोपाल
+श्याम सुंदर मोहन गोपाल
+यशोदा के बल यदुनन्द गोपाल
 गोपाल गोपाल गोकुल बल
 ## Meaning
 
-Oh Lord Gopala, You are the son of Nanda and Yashoda and of the Yadava lineage. You are the one who moved about in the thick bushes of Brindavan, is of dark complexion and attractive to behold.
+O Lord Gopala, You are the son of Nanda and Yashoda and of the Yadava lineage. You are the one who moved about in the thick forests of Brindavan, is of dark complexion and attractive to behold.
 
 ## Audio
 

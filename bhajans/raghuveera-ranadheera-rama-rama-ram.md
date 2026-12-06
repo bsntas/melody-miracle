@@ -1,6 +1,8 @@
 # Raghuveera Ranadheera Rama Rama Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghuveera-ranadheera-rama-rama-ram)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=XB4gk5U15DY)
 
 ## Details
 
@@ -26,19 +28,19 @@ Lowest Note: p / G (lower octave)Highest Note: D2 / A* Western notes are in the 
 ## Lyrics
 
 Raghuveera Ranadheera Rama Rama Ram
-Rakumayi Vittala Shyama Shyama Shyam [ Raghuveera ... ]
+Rakhumayi Vitthala Shyama Shyama Shyam
 Sukumara Sundara Rama Rama Ram
-Shirdeesha Partheesha (Sayeesha) Rama Rama Ram
+Shirdisha Parthisha Shyama Shyama Shyam
 
 ## Lyrics (Devanagari)
 
 रघुवीर रणधीर राम राम राम
-रखुमाई विट्ठल श्याम श्याम श्याम [ रघुवीर ... ]
+रखुमाई विट्ठल श्याम श्याम श्याम
 सुकुमार सुंदर राम राम राम
-शिरडीश पर्तीश (साईश) राम राम राम
+शिरडीश पर्तीश श्याम श्याम श्याम
 ## Meaning
 
-Let us sing the glories of Lord Rama, the champion of Raghu dynasty, the one who is mighty and valorous. Chant the name of Lord Vittala, the dark hued one and His consort Rakumayi. Victory to the good, young and handsome Rama, who is verily Sai, the Lord of Shirdi and Parthi.
+Let us sing the glories of Ram, champion of the Raghu dynasty, one of might and courage. Chant the name of Lord Vitthala of Rakhumayi, the dark hued one. Victory to the good, young and handsome Ram, the Lord of Shirdi and Parthi.
 
 ## Audio
 

@@ -1,6 +1,8 @@
-# Giridhara Gopala Muralidhara Harey
+# Giridhara Gopala Muralidhara Hare
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/giridhara-gopala-muralidhara-harey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3tyl5PijADY)
 
 ## Details
 
@@ -24,18 +26,21 @@ Lowest Note: p / G (lower octave)Highest Note: D1 / G#* Western notes are in the
 
 ## Lyrics
 
-Giridhara Gopala Muralidhara Harey
+Giridhara Gopala Muralidhara Hare
 Govinda Gopala Damodara
-Giridhara Gopala Muralidhara Harey [ Govinda Gopala ... ]
+Giridhara Gopala Muralidhara Hare
+Govinda Gopala Damodara
 
 ## Lyrics (Devanagari)
 
 गिरिधर गोपाल मुरलीधर हरे
 गोविंद गोपाल दामोदर
-गिरिधर गोपाल मुरलीधर हरे [ गोविंद गोपाल ... ]
+गिरिधर गोपाल मुरलीधर हरे
+गोविंद गोपाल दामोदर
 ## Meaning
 
-Chant the names of the Lord Krishna - Gopala, Giridhara. Glory to the One with the flute who is also called Damodara.
+Chant the name of Lord Krishna, the
+cowherd boy, who held aloft the Govardhana mountain, the One with the flute and in whom resides the whole Universe.
 
 ## Audio
 

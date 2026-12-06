@@ -1,6 +1,8 @@
 # Ananda Ram Ananda Shyam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/ananda-ram-ananda-shyam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=-U9tQjkTkqg)
 
 ## Details
 
@@ -27,9 +29,9 @@ Lowest Note: d2 / A (lower octave)Highest Note: N1 / B♭* Western notes are in 
 Ananda Ram Ananda Shyam
 Narayana Hari Narayana
 Narayana Sai Narayana
-Prema Swaroopa Brahmananda
+Prema Swarupa Brahmananda
 Satchidananda Hari Narayana
-Narayana Hari Narayana [ Narayana Sai ... ]
+Narayana Hari Narayana
 
 ## Lyrics (Devanagari)
 
@@ -38,10 +40,10 @@ Narayana Hari Narayana [ Narayana Sai ... ]
 नारायण साई नारायण
 प्रेम स्वरूप ब्रह्मानंद
 सच्चिदानंद हरि नारायण
-नारायण हरि नारायण [ नारायण साई ... ]
+नारायण हरि नारायण
 ## Meaning
 
-O blissful Lord Ram and Shyam (Krishna), we chant Your name Narayana, Hari and Sai. O Lord, You are the embodiment of Divine Love, truth, awareness and bliss.
+O Blissful Lord Ram and Shyam, we chant your name Narayana, Hari and Sai, You are the embodiment of Divine Love, Truth, Awareness and Bliss.
 
 ## Audio
 

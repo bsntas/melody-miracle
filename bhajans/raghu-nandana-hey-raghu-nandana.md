@@ -1,6 +1,8 @@
-# Raghu Nandana Hey Raghu Nandana
+# Raghunandana Hey Raghunandana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/raghu-nandana-hey-raghu-nandana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=WvpAxkK5JKs)
 
 ## Details
 
@@ -24,24 +26,28 @@ Lowest Note: n2 / B (lower octave)Highest Note: M1 / F (higher octave)* Western 
 
 ## Lyrics
 
-Raghu Nandana Hey Raghu Nandana (2)
-Pyaarey Merey Nandana Raghu Nandana [ Raghu Nandana ... ]
-Rajeeva Lochana Raghu Nandana
-Dasharatha Tanaya Raghu Nandana
-Dasha Mukha Mardhana Raghu Nandana
-Janaki Jeevana Raghu Nandana [ Raghu Nandana ... ]
+Raghunandana Hey Raghunandana (2)
+Pyare Mere Nandana Raghunandana
+Raghunandana Hey Raghunandana
+Janaki Jeevana Raghunandana
+Dasharatha Tanaya Raghunandana
+Dashamukha Mardana Raghunandana
+Rajeeva Lochana Raghunandana
+Raghunandana Hey Raghunandana
 
 ## Lyrics (Devanagari)
 
-रघु नंदन हे रघु नंदन (2)
-प्यारे मेरे नंदन रघु नंदन [ रघु नंदन ... ]
-राजीव लोचन रघु नंदन
-दशरथ तनय रघु नंदन
-दश मुख मर्दन रघु नंदन
-जानकी जीवन रघु नंदन [ रघु नंदन ... ]
+रघुनन्दन हे रघुनन्दन (2)
+प्यारे मेरे नंदन रघुनन्दन
+रघुनन्दन हे रघुनन्दन
+जानकी जीवन रघुनन्दन
+दशरथ तनय रघुनन्दन
+दशमुख मर्दन रघुनन्दन
+राजीव लोचन रघुनन्दन
+रघुनन्दन हे रघुनन्दन
 ## Meaning
 
-I bow to the lotus-eyed Lord Rama of Raghu Dynasty who is beloved to me. He is the beloved Prince of King Dasharatha and is the destroyer of the ten-headed Ravana. Salutations to the one who is the very life of Mother Janaki (Sita).
+I bow down to Lord Rama of the Raghu dynasty who is beloved to me. He is the life-breath of mother Janaki. The prince of King Dasharatha, the destroyer of ten-headed Ravana, I bow down to You O Lotus-eyed prince of the Raghu dynasty.
 
 ## Audio
 

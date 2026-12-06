@@ -1,6 +1,8 @@
-# Lambodhara Hey Vinayaka
+# Lambodara Hey Vinayaka
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/lambodhara-hey-vinayaka)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=7UnBk6IElAw)
 
 ## Details
 
@@ -24,22 +26,25 @@ Notes:S R2 M1 P D2 SS D2 P M1 R2 SIn the Key of C:C D F G A C C A G F D C
 
 ## Lyrics
 
-Lambodhara Hey Vinayaka
-Vighna Harana Girija Nandana
-Shambhu Kumara Kalusha Vidhura
+Lambodara Hey Vinayaka
+Vighnaharana Girija Nandana
+Shambhu Kumara Kalusha Vidura
 Siddhi Sadana Hey Gananatha
-Pranavakaara Pashupathi Tanaya [ Vighna Harana ... ]
+Pranavakara Pashupati Tanaya
+Vighnaharana Girija Nandana
 
 ## Lyrics (Devanagari)
 
 लम्बोदर हे विनायक
-विघ्न हरण गिरिजा नंदन
-शम्भु कुमार कलुष विदूर
+विघ्नहरण गिरिजा नंदन
+शम्भु कुमार कलुष विदुर
 सिद्धि सदन हे गणनाथ
-प्रणवाकार पशुपति तनय [ विघ्न हरण ... ]
+प्रणवाकार पशुपति तनय
+विघ्नहरण गिरिजा नंदन
 ## Meaning
 
-Glory be to the Lord of the Ganas, Lord Ganesha, the remover of obstacles, son of Mother Parvathi and Lord Shiva, one who removes our impurities and bestows us with power and wisdom, the very embodiment of the Pranava (Om).
+Lord Ganesh is extolled in various ways. He has a large belly, representing large capacity to accept the pure offerings of devotees (lambodara). He is has no leader above (Vinayak). He removes all the obstacles and he is the darling son of mother Parvati (Girija) and Lord Shiva.
+He removes the inauspicious qualities. He is the store house of various divine magical power and the leader of Ganas. He is the embodiment of 'Aum' principle.
 
 ## Video
 

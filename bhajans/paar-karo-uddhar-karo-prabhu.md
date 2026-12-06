@@ -1,6 +1,8 @@
-# Paar Karo Uddhar Karo Prabhu
+# Par Karo Uddhar Karo Prabhu
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/paar-karo-uddhar-karo-prabhu)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=aNQxDxv08Co)
 
 ## Details
 
@@ -23,20 +25,20 @@ Notes:S R2 G2 M1 P D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key of C:C D E F G A B C C 
 
 ## Lyrics
 
-Paar Karo Uddhar Karo Prabhu Parthi Puri Bhagawan
-Harey Ram Ram Ram Ghana Shyam Shyam Shyam Hey Sai Natha Bhagawan
-Deena Dayakara Karuna Murthy Kali Yuga Avatar Sai Bhagawan
-Allah Sai Buddha Zohrashtra Yesu Christhu Bhagawan
+Par Karo Uddhar Karo Prabhu Parthi Puri Bhagawan
+Hare Ram Ram Ram Ghana Shyam Shyam Shyam Hey Sai Natha Bhagawan
+Deena Daya Kara Karuna Murthy Kali Yuga Avatar Sai Bhagawan
+Allah Sai Buddha Zoroastra Yesu Christhu Bhagawan
 
 ## Lyrics (Devanagari)
 
-पार करो उद्धार करो प्रभु पर्ती पुरी भगवान
+पर करो उद्धार करो प्रभु पर्ती पुरी भगवान
 हरे राम राम राम घन श्याम श्याम श्याम हे साई नाथ भगवान
-दीन दयाकर करुणा मूर्ति कलियुग अवतार साई भगवान
-अल्लाह साई बुद्ध ज़ोहराष्ट्र येसु क्रिस्तु भगवान
+दीन दया कर करुणा मूर्ति कलियुग अवतार साई भगवान
+अल्लाह साई बुद्ध ज़ोरोस्ट्र येसु क्रिस्तु भगवान
 ## Meaning
 
-O Lord Sai, Lord of Parthi, please save us and liberate us from the cycle of birth and death. O the most compassionate and merciful Lord, You are the Incarnation of this Kali Age. Chant the name of the Lord Ram, Ghana Shyam (deep blue hued Lord Krishna), Allah, Buddha, Zohrashtra, Jesus Christ.
+O Lord of Parthi! Save me and help me to get released from the cycle of birth and demise. O Merciful Lord Sai Ram! You are the Incarnation of the Kali Age, the embodiment of all names - Ram, Krishna, Allah, Buddha, Zoroaster and Jesus Christ.
 
 ## Audio
 

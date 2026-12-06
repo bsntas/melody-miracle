@@ -1,6 +1,8 @@
 # Shambho Mahadeva Mallikarjuna
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shambho-mahadeva-mallikarjuna)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=i-pYVgjrC1A)
 
 ## Details
 
@@ -26,20 +28,20 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: M1 / F (higher octave)* Weste
 
 Shambho Mahadeva Mallikarjuna
 Mangala Charana Trilochana
-Pinaka Paani Parvathi Ramana [ Shambho Mahadeva ... ]
-Bhava Bhaya Harana Sanathana
-Parthi Pureeshwara Patitha Pavana
+Pinaka Pani Parvati Ramana
+Bhava Bhaya Harana Sanatana
+Parthi Purishwara Patita Pavana
 
 ## Lyrics (Devanagari)
 
 शम्भो महादेव मल्लिकार्जुन
 मंगल चरण त्रिलोचन
-पिनाक पानी पार्वती रमण [ शम्भो महादेव ... ]
+पिनाक पानी पार्वती रमण
 भव भय हरण सनातन
-पर्ती पुरीश्वर पतित पावन
+पर्ती पूरीश्वर पतित पावन
 ## Meaning
 
-Our salutations at the sacred feet of Lord Shiva, (also known as Shambho, Mahadeva and Mallikarjuna) who wields the Bow (Pinaka), who is the consort of Parvathi, who destroys the fear of materialistic world and who is none other than Lord Sai of Parthi.
+Our salutations at the Lotus Feet of Lord Shiva who wields the bow Pinaka, who is the consort of mother Parvati, who destroys the fear of materialistic world and who is none other than our Lord Sai of Parthi.
 
 ## Audio
 

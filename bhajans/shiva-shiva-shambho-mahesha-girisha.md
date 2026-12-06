@@ -1,6 +1,8 @@
-# Shiva Shiva Shambho Mahesha Girisha
+# Shiva Shiva Shambho Mahesha Gireesha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shiva-shiva-shambho-mahesha-girisha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9j9RRr9HBJ8)
 
 ## Details
 
@@ -24,19 +26,19 @@ Lowest Note: S / CHighest Note: R2 / D (higher octave)* Western notes are in the
 
 ## Lyrics
 
-Shiva Shiva Shambho Mahesha Girisha
-Hara Hara Sai Mahadeva [ Shiva Shiva ... ]
-Nandi Vahana Naga Bhooshana
-Phaala Lochana Tripura Samhari
+Shiva Shiva Shambho Mahesha Gireesha
+Hara Hara Sai Mahadeva
+Nandi Vahana Naga Bhushana
+Phala Lochana Tripura Samhari
 Parama Purusha Shiva Ganga Dhari
 Chandrakaladhara Parvathi Ramana
 
 ## Lyrics (Devanagari)
 
 शिव शिव शम्भो महेश गिरीश
-हर हर साई महादेव [ शिव शिव ... ]
+हर हर साई महादेव
 नंदी वाहन नाग भूषण
-फाल लोचन त्रिपुर संहारी
+फल लोचन त्रिपुर संहारी
 परम पुरुष शिव गंगा धारी
 चंद्रकलाधर पार्वती रमण
 ## Meaning

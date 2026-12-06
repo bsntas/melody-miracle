@@ -1,6 +1,8 @@
-# Radhey Govinda Krishna Murari
+# Radhe Govinda Krishna Murari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/radhey-govinda-krishna-murari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=0-1C3RjxTAY)
 
 ## Details
 
@@ -24,22 +26,22 @@ Lowest Note: m1 / F (lower octave)Highest Note: S / C (higher octave)* Western n
 
 ## Lyrics
 
-Radhey Govinda Krishna Murari
-Jaya (Sathya) Sai Mukunda Murari [ Radhey Govinda ... ]
-Nanda Ananda Radhey Govinda
-Radhey Govinda Sai Govinda
+Radhe Govinda Krishna Murari
+Sathya Sai Mukunda Murari
+Nanda Ananda Radhe Govinda
+Radhe Govinda Sai Govinda
 Sathya Sai Mukunda Murari
 
 ## Lyrics (Devanagari)
 
 राधे गोविंद कृष्ण मुरारी
-जय (सत्य) साई मुकुंद मुरारी [ राधे गोविंद ... ]
+सत्य साई मुकुंद मुरारी
 नंद आनंद राधे गोविंद
 राधे गोविंद साई गोविंद
 सत्य साई मुकुंद मुरारी
 ## Meaning
 
-O blue-complexioned Lord Krishna, beloved of Radha, You are the destroyer of the demon Mura. Victory to You Lord Sai, You are verily Lord Krishna, the one who bestows liberation. Victory to the blissful son of Nanda, Lord Govinda, the protector of all beings.
+O blue-complexioned Lord Govinda, beloved of Radha! You are the destroyer of the demon Mura. Victory to You Lord Sai, who bestows liberation. Victory to the blissful son of Nanda, the Lord of Radha, protector of all beings.
 
 ## Audio
 

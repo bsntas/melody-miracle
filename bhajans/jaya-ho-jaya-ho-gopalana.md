@@ -1,6 +1,8 @@
 # Jaya Ho Jaya Ho Gopalana
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jaya-ho-jaya-ho-gopalana)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=mDQWGPTnTD8)
 
 ## Details
 
@@ -26,7 +28,7 @@ Notes:S R2 G1 M1 P D1 N1 SS D1 N1 P M1 P G1 M1 R2 SIn the Key of C:C D E♭ F G 
 
 Jaya Ho Jaya Ho Gopalana
 Jaya Ho Jaya Ho Narayana
-Jaya Ho Jaya Ho Janardhana
+Jaya Ho Jaya Ho Janardana
 Jaya Ho Jaya Ho Niranjana
 
 ## Lyrics (Devanagari)
@@ -37,7 +39,7 @@ Jaya Ho Jaya Ho Niranjana
 जय हो जय हो निरंजन
 ## Meaning
 
-Victory to Lord Krishna who fosters cowherds, victory to the one whom man is a part of, victory to the one who uplifts humanity and the one who is faultless and pure.
+Victory to Lord Gopala, the divine cowherd, the supreme path of human life, the impeccable, the eternal and the impeccable.
 
 ## Audio
 

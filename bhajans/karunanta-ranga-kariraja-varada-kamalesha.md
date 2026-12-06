@@ -1,6 +1,8 @@
-# Karunanta Ranga Kariraja Varada Kamalesha
+# Karunantaranga Karirajavarada
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/karunanta-ranga-kariraja-varada-kamalesha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Qj8KBo_n7S4)
 
 ## Details
 
@@ -24,20 +26,20 @@ Lowest Note: p / G (lower octave)Highest Note: S / C (higher octave)* Western no
 
 ## Lyrics
 
-Karunanta Ranga Kariraja Varada Kamalesha Sri Sai Rama
-Omkara Rama Prashanthi Rama
+Karunantaranga Karirajavarada Kamalesha Sri Sai Rama
+Omkara Rama Prasanthi Rama
 Parabrahma Sathya Sai Rama
 Kamalesha Sri Sai Rama
 
 ## Lyrics (Devanagari)
 
-करुणांत रंग करिराज वरद कमलेश श्री साई राम
-ओंकार राम प्रशांति राम
+करुणान्तरंग करिराजवरद कमलेश श्री साई राम
+ओंकार राम प्रशान्ति राम
 परब्रह्म सत्य साई राम
 कमलेश श्री साई राम
 ## Meaning
 
-Glory to the lotus-eyed and compassionate Lord Sai Rama, the one who saved the elephant king Gajendra, as Lord Narayana. He is the embodiment of Om and the Supreme Lord whose abode is Prashanthi Nilayam at Puttaparthi.
+The lotus eyed and compassionate Sai Rama, the one who saved the elephant king is verily the cosmic soul Sathya Sai Rama, the embodiment of Om residing in Parthi.
 
 ## Audio
 

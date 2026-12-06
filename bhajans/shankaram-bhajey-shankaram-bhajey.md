@@ -1,6 +1,8 @@
 # Shankaram Bhajey Shankaram Bhajey
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankaram-bhajey-shankaram-bhajey)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=QetjnWSlFBg)
 
 ## Details
 
@@ -38,7 +40,7 @@ Satchidananda Guru Sadgurum Bhajey
 सच्चिदानंद गुरु सद्गुरुम भजे
 ## Meaning
 
-Chant the name of Lord Sai who resides at Parthi, who is none other than Lord Shankara (Shiva). Chant the name of the Universal Preceptor who is the very embodiment of bliss.
+Chant the name of Lord Sai whose abode is Parthi, who is none other than Lord Shankara, chant the name of the Universal Preceptor who is the embodiment of bliss.
 
 ## Audio
 

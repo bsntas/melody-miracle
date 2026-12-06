@@ -1,6 +1,8 @@
-# Jai Jai Jai Jai Ganapathi
+# Jai Jai Jai Jai Ganapati Deva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/jai-jai-jai-jai-ganapathi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=9yJGk_x1yAA)
 
 ## Details
 
@@ -24,20 +26,18 @@ Lowest Note: m1 / F (lower octave)Highest Note: P / G* Western notes are in the 
 
 ## Lyrics
 
-Jai Jai Jai Jai Ganapathi Deva (3)
-Mata Parvathi Pitha Mahadeva (2) [ Jai Jai ... ]
+Jai Jai Jai Jai Ganapati Deva
 Gajanana Gajanana
-Gajanana Hey Ganapathi Deva
+Gajanana Hey Ganapati Deva
 
 ## Lyrics (Devanagari)
 
-जय जय जय जय गणपति देव (3)
-माता पार्वती पिता महादेव (2) [ जय जय ... ]
+जय जय जय जय गणपति देव
 गजानन गजानन
 गजानन हे गणपति देव
 ## Meaning
 
-Glory to the elephant-faced Lord of Ganaas (Shiva's tribe) whose Mother is Parvathi and Father Mahadeva (Lord Shiva).
+Victory to the Supreme Lord, the Elephant-faced Lord of Ganas!
 
 ## Audio
 

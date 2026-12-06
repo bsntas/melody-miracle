@@ -1,6 +1,8 @@
 # Gajavadana Gananatha
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/gajavadana-gananatha)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=GsY87pd7ddc)
 
 ## Details
 
@@ -25,19 +27,21 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: G2 / E (higher octave)* Weste
 ## Lyrics
 
 Gajavadana Gananatha
-Gowri Tanaya Dayamaya [ Gajavadana ... ]
-Bhuvanaadhara Pranava Swaroopa
-Palaya Palaya Parthi Pureesha
+Gowri Tanaya Dayamaya
+Gajavadana Gananatha
+Bhuvana Dhara Pranava Swarupa
+Palaya Palaya Parthi Purisha
 
 ## Lyrics (Devanagari)
 
 गजवदन गणनाथ
-गौरी तनय दयामय [ गजवदन ... ]
-भुवनाधार प्रणव स्वरूप
+गौरी तनय दयामय
+गजवदन गणनाथ
+भुवन धर प्रणव स्वरूप
 पालय पालय पर्ती पुरीश
 ## Meaning
 
-O Lord Ganesha, the elephant-faced Lord, the son of Mother Parvathi, You are extremely compassionate. You are the one whose is the very form of the Pranava (Om) and who is the basis of the entire creation. Protect us, O Sai, the Lord of Parthi, You are verily Lord Ganesha.
+O Lord Ganesha, the Elephant-faced Lord, Son of Mother Parvathi, You are extremely compassionate. O The one whose form is the Pranava and who is the sustainer of the entire creation, protect us O Lord of Parthi
 
 ## Audio
 

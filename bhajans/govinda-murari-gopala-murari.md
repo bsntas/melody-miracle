@@ -1,6 +1,8 @@
 # Govinda Murari Gopala Murari
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govinda-murari-gopala-murari)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=eQYGRZCOGyY)
 
 ## Details
 
@@ -24,16 +26,18 @@ Notes:* showing details for KeeravaniS R2 G1 M1 P D1 N2 SS N2 D1 P M1 G1 R2 SIn 
 ## Lyrics
 
 Govinda Murari Gopala Murari
-Vittala Sri Hari Panduranga
-Hrdaya Vihari Hey Giridhari
+Vitthala Sri Hari Panduranga
+Hrudaya Vihari Jaya Giridhari
 Murahara Shourie Panduranga
+[Panduranga Hari Jai Jai Panduranga Hari Hari]
 
 ## Lyrics (Devanagari)
 
 गोविंद मुरारी गोपाल मुरारी
 विट्ठल श्री हरि पांडुरंग
-हृदय विहारी हे गिरिधारी
+हृदय विहारी जय गिरिधारी
 मुरहर शौरि पांडुरंग
+[पांडुरंग हरि जय जय पांडुरंग हरि हरि]
 ## Meaning
 
 Glory be to Lord Govinda, the protector of cows (Veda, senses), who slayed the demon Mura. Glory to Lord Vittala who stands on a brick (or the idol of knowledge) in the city of Pandharpur and to Lord Giridhari, who lifted the mountain and who resides in our hearts.

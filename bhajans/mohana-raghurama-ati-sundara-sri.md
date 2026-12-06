@@ -1,6 +1,8 @@
-# Mohana Raghurama Ati Sundara Sri
+# Mohana Raghurama
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/mohana-raghurama-ati-sundara-sri)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=Q6hVg3ie8v8)
 
 ## Details
 
@@ -27,20 +29,25 @@ Lowest Note: p / G (lower octave)Highest Note: R2 / D (higher octave)* Western n
 
 Mohana Raghurama
 Ati Sundara Sri Rama
-Maruti Sevitha Rama
-Sri Rama Rama Jaya Rama (2)
-(Sri) Rama Rama Sai Rama
+Maruti Sevita Rama
+Sri Rama Rama Jaya Rama
+Sri Rama Rama Jaya Rama
+Rama Rama Sai Rama
 
 ## Lyrics (Devanagari)
 
 मोहन रघुराम
 अति सुंदर श्री राम
 मारुति सेवित राम
-श्री राम राम जय राम (2)
-(श्री) राम राम साई राम
+श्री राम राम जय राम
+श्री राम राम जय राम
+राम राम साई राम
 ## Meaning
 
-Chant the name of the enchanting Lord Rama of Raghu dynasty, the ever beautiful Sri Rama, who is served by Maruti (Hanuman). Victory to Thee, O Rama.
+O enchanting Lord Rama of the Raghu dynasty.
+Exceptionally Beautiful Sri Rama
+Lord Rama, who is served by Maruti (Hanuman).
+Victory to Thee, O Rama.
 
 ## Audio
 

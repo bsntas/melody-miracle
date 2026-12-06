@@ -1,6 +1,8 @@
 # Govindethi Sada Snanam
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/govindethi-sada-snanam)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=RCknsZVn4GY)
 
 ## Details
 
@@ -27,17 +29,17 @@ Notes:In Raga Yaman, the ascending notes are rendered as N R G M D N S skipping 
 Govindethi Sada Snanam
 Govindethi Sada Japam
 Govindethi Sada Dhyanam
-Sada Govinda Keertanam
+Sada Govinda Keerthanam
 
 ## Lyrics (Devanagari)
 
 गोविन्देति सदा स्नानं
 गोविन्देति सदा जपं
 गोविन्देति सदा ध्यानम्
-सदा गोविंद कीर्तनम्
+सदा गोविंद कीर्तनम
 ## Meaning
 
-Always immerse (wash sins away) yourself in the name of Lord Govinda. Always chant, meditate and sing on the name of Govinda.
+Always immerse yourself in the name of Govinda. Always chant His sacred name. Always meditate upon His divine form. Always sing His divine Glory.
 
 ## Audio
 

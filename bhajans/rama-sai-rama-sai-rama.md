@@ -1,6 +1,8 @@
-# Rama Sai Rama Sai Rama
+# Rama Sai Rama Sai Rama Sai Ram
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/rama-sai-rama-sai-rama)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=v1pYjqT0h4I)
 
 ## Details
 
@@ -27,10 +29,10 @@ Lowest Note: n2 / B (lower octave)Highest Note: M1 / F (higher octave)* Western 
 Rama Sai Rama Sai Rama Sai Ram (2)
 Kausalya Nandana Dasharatha Ram
 Janaki Vallabha Jaya Jaya Ram
-Lakshmana Sevitha Lavanya Ram
+Lakshmana Sevita Lavanya Ram
 Ravana Mardhana Ranadheera Ram
 Ayodhya Vasi Raja Ram
-Anjana Priya Sutha Atmabhi Ram
+Anjana Priya Suta Atmabhi Ram
 
 ## Lyrics (Devanagari)
 
@@ -43,7 +45,7 @@ Anjana Priya Sutha Atmabhi Ram
 अंजन प्रिय सुत आत्माभिराम
 ## Meaning
 
-Chant the name of Lord Rama, who has incarnated in this Kali Age as Lord Sai Ram. O Lord Rama, the darling son of Kausalya and Dasharatha, victory to Thee, the beloved of Sita. Glory to the gentle Lord who was served by brother Lakshmana. Glory to the illustrious warrior who destroyed the demon Ravana. Glory to the resident King of Ayodhya, who is the indwelling Lord of Hanuman, the dear son of Anjana.
+Chant the name of Rama, who has come as Sai Rama. Victory to Rama the darling son of Kausalya and Dasaratha and the beloved of Sita. The gentle Lord who was served by brother Lakshmana, the illustrious warrior Rama who destroyed demon King Ravana. The resident King of Ayodhya, the indwelling Lord of the dear son of Anjana (Hanuman).
 
 ## Audio
 

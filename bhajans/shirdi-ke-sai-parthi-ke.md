@@ -1,6 +1,8 @@
-# Shirdi Ke Sai Parthi Ke
+# Shirdi Ke Sai Parthi Ke Baba
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shirdi-ke-sai-parthi-ke)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=j2Q8sgTZMYM)
 
 ## Details
 
@@ -24,21 +26,21 @@ Notes:This Raga is similar to the Asavari thaat of Hindustani music. S R2 G1 M1 
 ## Lyrics
 
 Shirdi Ke Sai Parthi Ke Baba
-Tum Ho Hamarey Pyaarey Sai Baba [ Shirdi Ke ... ]
-Premamaya Sai Prema Pradatha
+Tum Ho Hamare Pyare Sai Baba
+Premamaya Sai Prema Pradaata
 Eshwaramba Nandana Jagat Paripala
-Paapa Vinashaka Parama Krupala
+Papa Vinakashaka Parama Krupala
 
 ## Lyrics (Devanagari)
 
 शिरडी के साई पर्ती के बाबा
-तुम हो हमारे प्यारे साई बाबा [ शिरडी के ... ]
+तुम हो हमारे प्यारे साई बाबा
 प्रेममय साई प्रेम प्रदाता
 ईश्वराम्बा नंदन जगत परिपाल
-पाप विनाशक परम कृपाल
+पाप वीणाकशक परम कृपाल
 ## Meaning
 
-O Lord Sai, Shirdi and Parthi are Your abodes. You are our loving Sai Baba. You are embodiment of Love and the bestower of Love. O the compassionate Son of Mother Eshwaramba, You are the sustainer of this entire Universe. O Lord, please annihilate our sins.
+O Lord Sai! You are the Avatar of Shirdi and as well as Parthi! You are our loving Sai Baba! You are the supreme Lord of this Universe, personification of love, bestower of divine love! O compassionate son of mother Eshwaramba, annihilate our sins.
 
 ## Audio
 

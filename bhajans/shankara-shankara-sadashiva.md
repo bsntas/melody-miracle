@@ -1,6 +1,8 @@
-# Shankara Shankara Sadashiva
+# Shankara Shankara Sada Shiva
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/shankara-shankara-sadashiva)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=ter5U3IX-Zw)
 
 ## Details
 
@@ -24,20 +26,22 @@ Lowest Note: n1 / B♭ (lower octave)Highest Note: D1 / G#* Western notes are in
 
 ## Lyrics
 
-Shankara Shankara Sadashiva
-Sadashiva Hey Samba Shiva [ Shankara ... ]
+Shankara Shankara Sada Shiva
+Sada Shiva Hey Samba Shiva
+Shankara Shankara Sada Shiva
 Amba Sahita Samba Shiva
-Samba Shiva Hey Sadashiva
+Samba Shiva Hey Sada Shiva
 
 ## Lyrics (Devanagari)
 
-शंकर शंकर सदाशिव
-सदाशिव हे साम्ब शिव [ शंकर ... ]
+शंकर शंकर सदा शिव
+सदा शिव हे साम्ब शिव
+शंकर शंकर सदा शिव
 अम्बा सहित साम्ब शिव
-साम्ब शिव हे सदाशिव
+साम्ब शिव हे सदा शिव
 ## Meaning
 
-Pray to the ever blissfull Lord Shankara (Shiva) who is always with Mother Amba (Parvathi).
+Pray to the Universal Lord Shankara, the ever auspicious Lord, who is always accompanied by Mother Parvathi
 
 ## Audio
 

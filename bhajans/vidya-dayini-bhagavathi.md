@@ -1,6 +1,8 @@
-# Vidya Dayini Bhagavathi
+# Vidyadayini Bhagawati
 
 > **Source:** [Sai Rhythms](https://sairhythms.sathyasai.org/song/vidya-dayini-bhagavathi)
+>
+> **Lyrics:** [Sri Sathya Sai Bhajans](https://www.youtube.com/watch?v=3PT6kzyDO4o)
 
 ## Details
 
@@ -23,18 +25,20 @@ Notes:* showing details for MaandS G2 M1 D2 N2 SS N2 D2 P M1 G2 R2 SIn the Key o
 
 ## Lyrics
 
-Vidya Dayini Bhagavathi
-Namo Namo Namo Sai Narayani [ Vidya Dayini ... ]
-Chinmaya Roopini Naada Swaroopini [ Namo Namo ... ]
+Vidya Dayini Bhagavati
+Namo Namo Namo Sai Narayani
+Chinmaya Roopini Nada Swarupini
+Namo Namo Namo Sai Narayani
 
 ## Lyrics (Devanagari)
 
 विद्या दायिनी भगवती
-नमो नमो नमो साई नारायणी [ विद्या दायिनी ... ]
-चिन्मय रूपिणी नाद स्वरूपिणी [ नमो नमो ... ]
+नमो नमो नमो साई नारायणी
+चिन्मय रूपिणी नाद स्वरूपिणी
+नमो नमो नमो साई नारायणी
 ## Meaning
 
-Obeisance to the Goddess who bestows Knowledge and who plays musical instruments (Goddess Saraswathi), the embodiment of sound, energy and Cosmic consciousness.
+Obeisance to the Goddess who bestows Knowledge and who plays musical instruments (Goddess Saraswati), the embodiment of sound, energy and Cosmic consciousness.
 
 ## Audio
 
