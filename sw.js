@@ -1,9 +1,9 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261206.8'; // Watch plays videos in place, with autoplay
+const CACHE = 'melody-miracle-20261210.1'; // Back closes the bhajan details
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261206.8'; // app.js (Watch: inline player with autoplay through the results)
+const V_APP        = '20261210.1'; // app.js (bhajan details get a history entry; Edit returns to them)
 const V_GH         = '20261206.3'; // github-store.js (stats read titles from the catalog)
 const V_CSS        = '20261206.8'; // style.css (Watch's inline player and Up next)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
