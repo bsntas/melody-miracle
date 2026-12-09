@@ -430,11 +430,25 @@ class App {
 
   _route() {
     // #bhajan/<id> is a bhajan's permalink: the detail modal over the view it
-    // was opened from (Browse when the link was opened directly).
+    // was opened from (Browse when the link was opened directly). The modal has
+    // its own history entry, so Back closes it like any other page.
+    const modalOpen = !document.getElementById('modal-bhajan').classList.contains('hidden');
+    if (this._bhajanSkipRoute != null) {
+      // The modal's ✕ went back: the view behind it is already on screen
+      const skip = location.hash === this._bhajanSkipRoute;
+      this._bhajanSkipRoute = null;
+      if (skip) return;
+    }
+    if (modalOpen && !location.hash.startsWith('#bhajan/')) {
+      const toBase = location.hash === this._bhajanHashBase;
+      this._closeBhajanModal({ fromHistory: true });
+      if (toBase) return;
+    }
     let pendingBhajan = null;
     if (location.hash.startsWith('#bhajan/')) {
       const id = decodeURIComponent(location.hash.slice('#bhajan/'.length));
-      const modalOpen = !document.getElementById('modal-bhajan').classList.contains('hidden');
+      // Forward (or a reload) onto the modal's entry: it remembers the view behind
+      if (this._bhajanHashBase == null && history.state?.bhajanBase) this._bhajanHashBase = history.state.bhajanBase;
       if (!this.bhajans.getById(id)) {
         history.replaceState(null, '', this._bhajanHashBase || '#browse');
         this._bhajanHashBase = null;
@@ -857,8 +871,8 @@ class App {
     // New / Edit Bhajan
     document.getElementById('btn-new-bhajan')?.addEventListener('click', () => this._openNewBhajanModal());
     document.getElementById('mbhajan-edit')?.addEventListener('click', () => {
+      // The form opens over the details, which show the changes once it's saved
       const id = document.getElementById('mbhajan-add-to-session').dataset.bhajanId;
-      this._closeBhajanModal();
       this._openEditBhajanModal(id);
     });
 
@@ -3589,6 +3603,7 @@ class App {
     this._editBhajanId = null;
     this._closeModal('modal-new-bhajan');
     this._renderBrowse();
+    if (isEdit && this._bhajanModalId === id) this._openBhajanModal(id, this._bhajanModalContext);
 
     const action    = isEdit ? 'updated' : 'added';
     const commitMsg = isEdit ? `Edit bhajan: ${title}` : `Add bhajan: ${title}`;
@@ -3655,10 +3670,18 @@ class App {
 
     this._bhajanModalContext = context;
     this._bhajanModalId = id;
-    // Show the permalink in the address bar. replaceState fires no hashchange,
-    // so the view behind the modal isn't re-rendered; closing puts it back.
-    if (this._bhajanHashBase == null) this._bhajanHashBase = this._viewHash() || '#dashboard';
-    window.history.replaceState(null, '', `#bhajan/${encodeURIComponent(id)}`);
+    // Show the permalink in the address bar, as a history entry of its own so
+    // Back closes the modal. pushState / replaceState fire no hashchange, so
+    // the view behind the modal isn't re-rendered; prev / next replace the entry.
+    const hash = `#bhajan/${encodeURIComponent(id)}`;
+    if (this._bhajanHashBase == null) {
+      this._bhajanHashBase = this._viewHash() || '#dashboard';
+      // Opened from a link: put the view it sits over behind it
+      if (location.hash.startsWith('#bhajan/')) window.history.replaceState(null, '', this._bhajanHashBase);
+      window.history.pushState({ bhajanBase: this._bhajanHashBase }, '', hash);
+    } else {
+      window.history.replaceState({ bhajanBase: this._bhajanHashBase }, '', hash);
+    }
     // A playing <audio> keeps playing after innerHTML replaces it, so stop it
     // before rendering the next bhajan (prev/next) or it plays under the new one.
     this._stopBhajanAudio();
@@ -3781,12 +3804,17 @@ class App {
     }
   }
 
-  _closeBhajanModal() {
+  // fromHistory: Back already left the modal's history entry
+  _closeBhajanModal({ fromHistory = false } = {}) {
     this._closeModal('modal-sources');
     this._bhajanModalContext = null;
     this._bhajanModalId = null;
     if (this._bhajanHashBase != null) {
-      history.replaceState(null, '', this._bhajanHashBase);
+      // Leave the modal's entry the way Back does, onto the view behind it
+      if (!fromHistory && location.hash.startsWith('#bhajan/')) {
+        this._bhajanSkipRoute = this._bhajanHashBase;
+        history.back();
+      }
       this._bhajanHashBase = null;
     }
     this._closeModal('modal-bhajan');
