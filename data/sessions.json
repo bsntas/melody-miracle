@@ -12316,5 +12316,122 @@
     "createdAt": "2026-06-28T06:39:50.116Z",
     "startTime": null,
     "duration": null
+  },
+  {
+    "bhajans": [
+      {
+        "addedAt": 1797093903975,
+        "bhajan_deity": "Ganesha",
+        "bhajan_id": "sharanam-sharanam-paahi-gajananam",
+        "bhajan_title": "Sharanam Sharanam Paahi Gajananam",
+        "id": "e_mxknb6ufsr2r",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Isha"
+        ]
+      },
+      {
+        "addedAt": 1797093858651,
+        "bhajan_deity": "Guru",
+        "bhajan_id": "jaya-guru-omkara-jaya-jaya",
+        "bhajan_title": "Jaya Guru Omkara Jaya Jaya",
+        "id": "e_mxkna7veq5rj",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Sayujya"
+        ]
+      },
+      {
+        "addedAt": 1797093936252,
+        "bhajan_deity": "Shiva",
+        "bhajan_id": "shambho-mahadeva-shiva-shambho-mahadeva",
+        "bhajan_title": "Shambho Mahadeva Shiva Shambho Mahadeva",
+        "id": "e_mxknbvr0qpdz",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Gyalchen"
+        ]
+      },
+      {
+        "addedAt": 1797093971270,
+        "bhajan_deity": "Anjaneya",
+        "bhajan_id": "vayu-kumara-vanara-veera",
+        "bhajan_title": "Vayu Kumara Vanara Veera",
+        "id": "e_mxkncmrpf9bc",
+        "pitch": "2 Pancham / D",
+        "pitch_indian": "2 Pancham",
+        "pitch_western": "D",
+        "singers": [
+          "Gigme"
+        ]
+      },
+      {
+        "addedAt": 1797093998921,
+        "bhajan_deity": "Sarva Dharma",
+        "bhajan_id": "allah-eshwar-tu",
+        "bhajan_title": "Allah Eshwar Tum Ho",
+        "id": "e_mxknd83t3x2k",
+        "pitch": "6 Pancham / A",
+        "pitch_indian": "6 Pancham",
+        "pitch_western": "A",
+        "singers": [
+          "Bhawana"
+        ]
+      },
+      {
+        "addedAt": 1797094035849,
+        "bhajan_deity": "Shiva",
+        "bhajan_id": "nataraja-nataraja-narthana-sundara-nataraja",
+        "bhajan_title": "Nataraja Nataraja Nartana Sundara Nataraja",
+        "id": "e_mxkne0llyyn6",
+        "pitch": "7 Pancham / B",
+        "pitch_indian": "7 Pancham",
+        "pitch_western": "B",
+        "singers": [
+          "Bishal"
+        ]
+      },
+      {
+        "addedAt": 1797094064166,
+        "bhajan_deity": "Rama",
+        "bhajan_id": "ayodhya-vasi-ram-ram-ram",
+        "bhajan_title": "Ayodhyavasi Ram Ram Ram Dasharatha Nandana Ram",
+        "id": "e_mxknemg6ihr2",
+        "pitch": "1 Pancham / C",
+        "pitch_indian": "1 Pancham",
+        "pitch_western": "C",
+        "singers": [
+          "Ashik"
+        ]
+      }
+    ],
+    "createdAt": "2026-12-12T16:43:02.281Z",
+    "currentBhajan": "e_mxknemg6ihr2",
+    "date": "2026-12-12",
+    "id": "weekendbhajansecityhsr-2026-12-12",
+    "isBackdated": false,
+    "label": "Weekend Bhajans E-City HSR",
+    "phase": "playing",
+    "roomCode": "weekendbhajansecityhsr-2026-12-12",
+    "series": "Weekend Bhajans E-City HSR",
+    "startedAt": "2026-12-12T16:48:27.709Z",
+    "status": "completed",
+    "singers": [
+      "Isha",
+      "Sayujya",
+      "Gyalchen",
+      "Gigme",
+      "Bhawana",
+      "Bishal",
+      "Ashik"
+    ],
+    "endedAt": "2026-12-12T16:48:51.108Z",
+    "duration": 23
   }
 ]
