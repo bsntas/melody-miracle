@@ -6,7 +6,10 @@
 //   - localStorage is the immediate write-through cache (fast, offline)
 //   - GitHub is the authoritative cross-device store
 //   - Commits are debounced + serialised to avoid SHA conflicts
-//   - On 409 conflict: fetch latest → merge by session ID → retry once
+//   - On conflict: fetch latest → merge by session ID, keeping unsent edits
+//     (session-sync.js) → retry
+
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending } from './session-sync.js?v=20261222.4';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -70,9 +73,14 @@ export class GitHubStore {
 
       this._setSync('ok', `Synced ${new Date().toLocaleTimeString()}`);
 
-      // If local had extra sessions that GitHub didn't, push them up
-      if (merged.length > sessions.length) {
-        this._scheduleCommit('Sync local sessions to GitHub');
+      // If this device has sessions or edits that GitHub doesn't, push them up
+      const remoteIds = new Set(sessions.map(s => s.id));
+      const mergedIds = new Set(merged.map(s => s.id));
+      const unsent = merged.filter(s => !remoteIds.has(s.id) || isPending(s.id));
+      if (unsent.length || hasPending()) {
+        for (const s of [...unsent, ...sessions.filter(s => !mergedIds.has(s.id))])
+          if (s.series) this._dirtySeries.add(s.series);
+        this._scheduleCommit(0, 'Sync local sessions to GitHub');
       }
 
       return merged;
@@ -99,9 +107,11 @@ export class GitHubStore {
   all()  { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
   get(id) { return this._sessions.find(s => s.id === id) || null; }
 
-  // local:true → write to localStorage only; caller must call commitNow() when ready.
-  save(session, { local = false } = {}) {
+  // local:true → write to localStorage only; caller must call commitNow() or
+  // syncPending() when ready. migration:true → a data backfill, not a user's edit.
+  save(session, { local = false, migration = false } = {}) {
     const idx = this._sessions.findIndex(s => s.id === session.id);
+    if (!migration) trackEdit(this._sessions[idx], session);
     if (idx >= 0) this._sessions[idx] = { ...session };
     else          this._sessions.push({ ...session });
     this._saveCache();
@@ -112,6 +122,7 @@ export class GitHubStore {
   delete(id) {
     const session = this._sessions.find(s => s.id === id);
     this._sessions = this._sessions.filter(s => s.id !== id);
+    if (session) trackDeletes([session]);
     this._saveCache();
     if (session?.series) this._dirtySeries.add(session.series);
     this._scheduleCommit(0);  // immediate — user explicitly confirmed
@@ -124,6 +135,7 @@ export class GitHubStore {
     this._busy = false;
 
     const hadSessions = this._sessions.some(s => s.series === series);
+    trackDeletes(this._sessions.filter(s => s.series === series));
     this._sessions = this._sessions.filter(s => s.series !== series);
     if (this._knownSeries) this._knownSeries.delete(series);
     this._saveCache();
@@ -145,6 +157,16 @@ export class GitHubStore {
     clearTimeout(this._commitTimer);
     this._commitTimer = null;
     this._runCommit(msg);
+  }
+
+  // Upload edits and deletions GitHub doesn't have yet, if any. Returns whether there were some.
+  syncPending(msg) {
+    if (!hasPending()) {
+      if (this.syncStatus === 'pending' && !this._commitTimer) this._setSync('ok');
+      return false;
+    }
+    this.commitNow(msg);
+    return true;
   }
 
   // Draft (session in progress) — local only, no commit needed
@@ -418,7 +440,7 @@ export class GitHubStore {
   // ── GitHub API ────────────────────────────────────────────────────────────────
 
   async _fetchFromGitHub(signal) {
-    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${SESSIONS_PATH}?ref=${BRANCH}`, null, signal);
+    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${SESSIONS_PATH}?ref=${BRANCH}`, null, signal, 'no-store');
     if (res.status === 404) { const e = new Error('Not found'); e.status = 404; throw e; }
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
@@ -427,13 +449,15 @@ export class GitHubStore {
   }
 
   async _commitToGitHub(message = 'Update bhajan sessions') {
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(this._sessions, null, 2))));
+    const json = JSON.stringify(this._sessions, null, 2);
+    const content = btoa(unescape(encodeURIComponent(json)));
     const body = { message: `${message} [${new Date().toISOString().slice(0,10)}]`, content, branch: BRANCH };
     if (this._sha) body.sha = this._sha;
 
     const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${SESSIONS_PATH}`, body);
 
-    if (res.status === 409) {
+    // 422 without a SHA: the first load failed (e.g. offline), so we never got one
+    if (res.status === 409 || (res.status === 422 && !this._sha)) {
       // Conflict: another device committed first. Fetch latest, merge, retry.
       const { sessions: remote, sha } = await this._fetchFromGitHub();
       this._sha = sha;
@@ -449,6 +473,7 @@ export class GitHubStore {
 
     const data = await res.json();
     this._sha = data.content?.sha;
+    markCommitted(JSON.parse(json), this._sessions);
     // Record last sync time
     try { localStorage.setItem(SYNC_META_KEY, JSON.stringify({ ts: Date.now() })); } catch {}
   }
@@ -457,10 +482,11 @@ export class GitHubStore {
   _scheduleCommit(delay, msg) {
     if (msg) this._pendingMsg = msg;
     clearTimeout(this._commitTimer);
+    this._commitTimer = null;
     if (delay === 0) {
       this._runCommit();
     } else {
-      this._commitTimer = setTimeout(() => this._runCommit(), delay);
+      this._commitTimer = setTimeout(() => { this._commitTimer = null; this._runCommit(); }, delay);
     }
   }
 
@@ -475,7 +501,9 @@ export class GitHubStore {
     this._setSync('syncing');
     this._commitToGitHub(message)
       .then(() => {
-        this._setSync('ok', `Saved ${new Date().toLocaleTimeString()}`);
+        // Edits made while the commit was in flight are still to be uploaded
+        if (hasPending()) this._setSync('pending');
+        else this._setSync('ok', `Saved ${new Date().toLocaleTimeString()}`);
         this._busy = false;
         if (this._dirty) {
           this._dirty = false;
@@ -698,10 +726,11 @@ export class GitHubStore {
     this._fundsSha = data.content?.sha;
   }
 
-  _api(method, path, body, signal) {
+  _api(method, path, body, signal, cache) {
     return fetch(`${API_BASE}${path}`, {
       method,
       signal,
+      ...(cache ? { cache } : {}),
       headers: {
         'Authorization': `Bearer ${this._pat}`,
         'Accept': 'application/vnd.github+json',
@@ -712,13 +741,8 @@ export class GitHubStore {
     });
   }
 
-  // Merge two session arrays by ID — remote wins on conflict
-  _mergeSessions(remote, local) {
-    const map = new Map();
-    for (const s of remote) map.set(s.id, s);
-    for (const s of local)  if (!map.has(s.id)) map.set(s.id, s);
-    return [...map.values()].sort((a,b) => b.date.localeCompare(a.date));
-  }
+  // Merge two session arrays by ID — remote wins, with unsent local edits kept
+  _mergeSessions(remote, local) { return mergeWithRemote(remote, local); }
 
   // ── Cache ─────────────────────────────────────────────────────────────────────
 

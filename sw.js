@@ -1,15 +1,16 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261210.1'; // Back closes the bhajan details
+const CACHE = 'melody-miracle-20261222.4'; // Deleted sessions stay deleted
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261210.1'; // app.js (bhajan details get a history entry; Edit returns to them)
-const V_GH         = '20261206.3'; // github-store.js (stats read titles from the catalog)
+const V_APP        = '20261222.4'; // app.js (connecting no longer re-saves deleted sessions)
+const V_GH         = '20261222.4'; // github-store.js (tracks deletions until uploaded)
+const V_SYNC       = '20261222.4'; // session-sync.js (tells deleted sessions from ones not uploaded yet)
 const V_CSS        = '20261206.8'; // style.css (Watch's inline player and Up next)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)
-const V_CORE       = '20261206.5'; // store.js (sound-alike search; stats read titles from the catalog)
+const V_CORE       = '20261222.4'; // store.js (drops sessions deleted elsewhere)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [
   './',
@@ -19,6 +20,7 @@ const PRECACHE = [
   `./js/app.js?v=${V_APP}`,
   `./js/store.js?v=${V_CORE}`,
   `./js/github-store.js?v=${V_GH}`,
+  `./js/session-sync.js?v=${V_SYNC}`,
   `./js/live.js?v=${V_LIVE}`,
   `./js/auth.js?v=${V_AUTH}`,
   `./js/favourites.js?v=${V_FAV}`,

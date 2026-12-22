@@ -1,3 +1,5 @@
+import { trackEdit, forgetEdits, isPending, applyDeletes } from './session-sync.js?v=20261222.4';
+
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
 
@@ -332,10 +334,12 @@ export class SessionStore {
       if (!res.ok) return false;
       const remote = await res.json();
       if (!Array.isArray(remote) || !remote.length) return false;
-      // Remote (GitHub) wins on ID conflict; keep any local-only sessions too
+      // Remote (GitHub) wins on ID conflict, unless this device has edits GitHub
+      // hasn't got; keep any local-only sessions too
+      const kept = applyDeletes(remote, this._sessions);
       const map = new Map();
-      for (const s of remote) map.set(s.id, s);
-      for (const s of this._sessions) if (!map.has(s.id)) map.set(s.id, s);
+      for (const s of kept.remote) map.set(s.id, s);
+      for (const s of kept.local) if (!map.has(s.id) || isPending(s.id)) map.set(s.id, s);
       this._sessions = [...map.values()].sort((a, b) => b.date.localeCompare(a.date));
       this._save();
       return true;
@@ -356,8 +360,9 @@ export class SessionStore {
 
   get(id) { return this._sessions.find(s => s.id === id) || null; }
 
-  save(session) {
+  save(session, { migration = false } = {}) {
     const idx = this._sessions.findIndex(s => s.id === session.id);
+    if (!migration) trackEdit(this._sessions[idx], session);
     if (idx >= 0) {
       this._sessions[idx] = { ...session };
     } else {
@@ -368,6 +373,7 @@ export class SessionStore {
 
   delete(id) {
     this._sessions = this._sessions.filter(s => s.id !== id);
+    forgetEdits([id]);
     this._save();
   }
 
@@ -388,6 +394,7 @@ export class SessionStore {
   }
 
   deleteSeries(series) {
+    forgetEdits(this._sessions.filter(s => s.series === series).map(s => s.id));
     this._sessions = this._sessions.filter(s => s.series !== series);
     this._save();
   }
