@@ -1,9 +1,9 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261222.1'; // Session edits survive sync conflicts; Done uploads
+const CACHE = 'melody-miracle-20261222.2'; // Enter saves inline session edits
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261222.1'; // app.js (Done / leaving a past session uploads its edits)
+const V_APP        = '20261222.2'; // app.js (Enter saves inline notes / singer / date edits)
 const V_GH         = '20261222.1'; // github-store.js (conflicts merge unsent edits)
 const V_SYNC       = '20261222.1'; // session-sync.js (tracks and merges unsent session edits)
 const V_CSS        = '20261206.8'; // style.css (Watch's inline player and Up next)

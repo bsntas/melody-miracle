@@ -6154,7 +6154,7 @@ class App {
 
     let done = false;
     inp.addEventListener('keydown', ev => {
-      if (ev.key === 'Enter')  { done = true; inp.blur(); }
+      if (ev.key === 'Enter')  inp.blur(); // blur saves
       if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
     });
     inp.addEventListener('blur', () => { if (!done) { done = true; save(); } });
@@ -6196,7 +6196,7 @@ class App {
     let done = false;
     inp.addEventListener('change', () => { if (!done) { done = true; save(); } });
     inp.addEventListener('keydown', ev => {
-      if (ev.key === 'Enter')  { if (!done) { done = true; inp.blur(); } }
+      if (ev.key === 'Enter')  inp.blur(); // blur saves
       if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
     });
     inp.addEventListener('blur', () => { if (!done) { done = true; save(); } });
@@ -6248,7 +6248,7 @@ class App {
 
     let done = false;
     inp.addEventListener('keydown', ev => {
-      if (ev.key === 'Enter')  { done = true; inp.blur(); }
+      if (ev.key === 'Enter')  inp.blur(); // blur saves
       if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
     });
     inp.addEventListener('blur', () => { if (!done) { done = true; save(); } });
