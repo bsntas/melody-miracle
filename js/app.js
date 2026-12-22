@@ -6194,8 +6194,12 @@ class App {
     };
 
     let done = false;
-    inp.addEventListener('change', () => { if (!done) { done = true; save(); } });
+    // A date typed by keyboard fires 'change' on every digit (each partial entry is
+    // a valid date), so wait for Enter / blur then; a picked date saves at once.
+    let typing = false;
+    inp.addEventListener('change', () => { if (!done && !typing) { done = true; save(); } });
     inp.addEventListener('keydown', ev => {
+      typing = true;
       if (ev.key === 'Enter')  inp.blur(); // blur saves
       if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
     });
