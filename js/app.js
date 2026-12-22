@@ -1,5 +1,5 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.1';
-import { GitHubStore } from './github-store.js?v=20261222.1';
+import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.4';
+import { GitHubStore } from './github-store.js?v=20261222.4';
 import { LiveSession, listOpenSessions } from './live.js?v=20260811.3';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
@@ -1518,22 +1518,12 @@ class App {
     const ghStore = new GitHubStore(rawVal);
     ghStore.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
 
-    // Migrate any existing local sessions before switching
-    const localStore = new SessionStore();
-    const localSessions = localStore.all();
-
     this.sessions = ghStore;
     this._updateSyncIndicator('syncing');
 
-    // Initial load from GitHub (merges with local)
+    // Initial load from GitHub: merges with this device's sessions and pushes any
+    // that weren't there. Don't re-save missing ones here — they were deleted.
     await this.sessions.load();
-
-    // Ensure any local sessions that weren't on GitHub are pushed
-    if (localSessions.length) {
-      for (const s of localSessions) {
-        if (!this.sessions.get(s.id)) this.sessions.save(s);
-      }
-    }
 
     // Push any bhajans added in-memory before the PAT was configured
     const locallyAdded = this.bhajans.bhajans.length - (this.bhajans._originalCount ?? this.bhajans.bhajans.length);
@@ -1577,13 +1567,9 @@ class App {
       if (!pat) return;
       const ghStore = new GitHubStore(pat);
       ghStore.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
-      const localSessions = new SessionStore().all();
       this.sessions = ghStore;
       this._updateSyncIndicator('syncing');
       try { await this.sessions.load(); } catch (e) { console.warn('Firebase PAT GitHub sync failed:', e); }
-      for (const s of localSessions) {
-        if (!this.sessions.get(s.id)) this.sessions.save(s);
-      }
     } catch (_e) {
       // User is not whitelisted or Firebase is unreachable — silently continue without sync
     }

@@ -130,6 +130,7 @@ Reasons passed per action:
 1. Local draft → `localStorage` (key: `bm-draft-session`)
 2. Completed sessions → `localStorage` cache (key: `bm-sessions-v2`) + `data/sessions.json` committed to GitHub via `GitHubStore` (requires a PAT stored in localStorage)
    - Every `save()` records the session's pre-edit copy in `bm-pending-sessions` until a commit succeeds (`session-sync.js`); on load or a 409 the edits are merged onto the GitHub copy (per field and per bhajan entry, local wins a tie). Backfills pass `{ migration: true }` so they don't count as edits.
+   - Deletions made while synced wait in `bm-pending-deletes` until a commit succeeds. `bm-synced-ids` lists every id the device has seen on GitHub: a cached session that was seen there but is gone now was deleted elsewhere, so it is dropped rather than re-uploaded (unless it has unsent edits). Never re-`save()` sessions missing after a load — that resurrects them.
    - Edits in the detail view are saved `{ local: true }` and uploaded by **Done**, **↑ Save** or leaving the page (`syncPending()`); any left over upload on the next load.
 3. Live sync → Firebase Realtime DB (host writes, observers read)
 

@@ -9,7 +9,7 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, forgetEdits, markCommitted, mergeWithRemote, hasPending, isPending } from './session-sync.js?v=20261222.1';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending } from './session-sync.js?v=20261222.4';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -74,8 +74,12 @@ export class GitHubStore {
       this._setSync('ok', `Synced ${new Date().toLocaleTimeString()}`);
 
       // If this device has sessions or edits that GitHub doesn't, push them up
-      if (merged.length > sessions.length || hasPending()) {
-        for (const s of merged) if (s.series && isPending(s.id)) this._dirtySeries.add(s.series);
+      const remoteIds = new Set(sessions.map(s => s.id));
+      const mergedIds = new Set(merged.map(s => s.id));
+      const unsent = merged.filter(s => !remoteIds.has(s.id) || isPending(s.id));
+      if (unsent.length || hasPending()) {
+        for (const s of [...unsent, ...sessions.filter(s => !mergedIds.has(s.id))])
+          if (s.series) this._dirtySeries.add(s.series);
         this._scheduleCommit(0, 'Sync local sessions to GitHub');
       }
 
@@ -118,7 +122,7 @@ export class GitHubStore {
   delete(id) {
     const session = this._sessions.find(s => s.id === id);
     this._sessions = this._sessions.filter(s => s.id !== id);
-    forgetEdits([id]);
+    if (session) trackDeletes([session]);
     this._saveCache();
     if (session?.series) this._dirtySeries.add(session.series);
     this._scheduleCommit(0);  // immediate — user explicitly confirmed
@@ -131,7 +135,7 @@ export class GitHubStore {
     this._busy = false;
 
     const hadSessions = this._sessions.some(s => s.series === series);
-    forgetEdits(this._sessions.filter(s => s.series === series).map(s => s.id));
+    trackDeletes(this._sessions.filter(s => s.series === series));
     this._sessions = this._sessions.filter(s => s.series !== series);
     if (this._knownSeries) this._knownSeries.delete(series);
     this._saveCache();
@@ -155,7 +159,7 @@ export class GitHubStore {
     this._runCommit(msg);
   }
 
-  // Upload edits GitHub doesn't have yet, if any. Returns whether there were some.
+  // Upload edits and deletions GitHub doesn't have yet, if any. Returns whether there were some.
   syncPending(msg) {
     if (!hasPending()) {
       if (this.syncStatus === 'pending' && !this._commitTimer) this._setSync('ok');

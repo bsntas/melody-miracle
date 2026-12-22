@@ -1,16 +1,16 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261222.3'; // A typed session date saves once complete
+const CACHE = 'melody-miracle-20261222.4'; // Deleted sessions stay deleted
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261222.3'; // app.js (typed session date waits for Enter / blur)
-const V_GH         = '20261222.1'; // github-store.js (conflicts merge unsent edits)
-const V_SYNC       = '20261222.1'; // session-sync.js (tracks and merges unsent session edits)
+const V_APP        = '20261222.4'; // app.js (connecting no longer re-saves deleted sessions)
+const V_GH         = '20261222.4'; // github-store.js (tracks deletions until uploaded)
+const V_SYNC       = '20261222.4'; // session-sync.js (tells deleted sessions from ones not uploaded yet)
 const V_CSS        = '20261206.8'; // style.css (Watch's inline player and Up next)
 const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20260816.2'; // live.js (unchanged)
-const V_CORE       = '20261222.1'; // store.js (reload keeps unsent edits)
+const V_CORE       = '20261222.4'; // store.js (drops sessions deleted elsewhere)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [
   './',

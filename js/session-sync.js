@@ -6,23 +6,45 @@
 // PENDING_KEY holds { sessionId: base }, where base is the session as it was
 // before the unsent edits (null for one GitHub hasn't seen). It is the common
 // ancestor for the three-way merge in mergeSession().
+//
+// DELETED_KEY holds { sessionId: session } for deletions GitHub hasn't got yet.
+// SEEN_KEY lists every session id this device has seen on GitHub. A cached session
+// that was seen there but is gone now was deleted elsewhere; one never seen there
+// just hasn't been uploaded. The list only grows, so another tab can't forget an id.
 
 const PENDING_KEY = 'bm-pending-sessions';
+const DELETED_KEY = 'bm-pending-deletes';
+const SEEN_KEY    = 'bm-synced-ids';
 
-function _read() {
-  try { return JSON.parse(localStorage.getItem(PENDING_KEY)) || {}; } catch { return {}; }
+function _read(key = PENDING_KEY) {
+  try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; }
 }
 
-function _write(pending) {
+function _write(pending, key = PENDING_KEY) {
   try {
-    if (Object.keys(pending).length) localStorage.setItem(PENDING_KEY, JSON.stringify(pending));
-    else localStorage.removeItem(PENDING_KEY);
+    if (Object.keys(pending).length) localStorage.setItem(key, JSON.stringify(pending));
+    else localStorage.removeItem(key);
   } catch { /* storage full / unavailable */ }
+}
+
+function _seenIds() {
+  try { return new Set(JSON.parse(localStorage.getItem(SEEN_KEY)) || []); } catch { return new Set(); }
+}
+
+function _markSeen(sessions) {
+  const seen = _seenIds();
+  const before = seen.size;
+  for (const s of sessions) seen.add(String(s.id));
+  if (seen.size === before) return;
+  try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])); } catch { /* storage full */ }
 }
 
 const _same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
-export function hasPending() { return Object.keys(_read()).length > 0; }
+// Any edits or deletions still to be uploaded?
+export function hasPending() {
+  return Object.keys(_read()).length > 0 || Object.keys(_read(DELETED_KEY)).length > 0;
+}
 
 export function isPending(id) { return String(id) in _read(); }
 
@@ -30,6 +52,12 @@ export function isPending(id) { return String(id) in _read(); }
 export function trackEdit(prev, next) {
   const pending = _read();
   const id = String(next.id);
+  const deleted = _read(DELETED_KEY);
+  if (id in deleted) { // re-created before the deletion was uploaded: replaces the old one
+    prev = prev || deleted[id];
+    delete deleted[id];
+    _write(deleted, DELETED_KEY);
+  }
   if (!(id in pending)) {
     if (prev && _same(prev, next)) return;
     pending[id] = prev || null;
@@ -45,6 +73,13 @@ export function forgetEdits(ids) {
   _write(pending);
 }
 
+export function trackDeletes(sessions) {
+  const deleted = _read(DELETED_KEY);
+  for (const s of sessions) deleted[String(s.id)] = s;
+  _write(deleted, DELETED_KEY);
+  forgetEdits(sessions.map(s => s.id));
+}
+
 // A commit of `sent` succeeded. Sessions edited again meanwhile stay pending.
 export function markCommitted(sent, current) {
   const pending = _read();
@@ -56,11 +91,35 @@ export function markCommitted(sent, current) {
     else pending[id] = sentById.get(id);
   }
   _write(pending);
+  const deleted = _read(DELETED_KEY);
+  for (const id of Object.keys(deleted)) if (!sentById.has(id)) delete deleted[id];
+  _write(deleted, DELETED_KEY);
+  _markSeen(sent);
+}
+
+// Reconcile deletions made on either side, before merging what's left:
+// drop from `remote` what this device deleted, and from `local` what was deleted
+// elsewhere. A session with unsent edits here is kept, so the edits aren't lost.
+export function applyDeletes(remote, local) {
+  const deleted = _read(DELETED_KEY);
+  const pending = _read();
+  const seen = _seenIds();
+  const remoteIds = new Set(remote.map(s => String(s.id)));
+  _markSeen(remote);
+  return {
+    remote: remote.filter(s => !(String(s.id) in deleted)),
+    // An empty remote means the file was reset, not that everything was deleted
+    local: !remote.length ? local : local.filter(s => {
+      const id = String(s.id);
+      return remoteIds.has(id) || id in pending || !seen.has(id);
+    }),
+  };
 }
 
 // Merge GitHub's sessions with this device's. Remote wins, except that unsent
-// edits are merged on top of it. Local-only sessions are kept.
-export function mergeWithRemote(remote, local) {
+// edits are merged on top of it. Sessions not uploaded yet are kept.
+export function mergeWithRemote(allRemote, allLocal) {
+  const { remote, local } = applyDeletes(allRemote, allLocal);
   const pending = _read();
   const map = new Map(remote.map(s => [s.id, s]));
   for (const s of local) {

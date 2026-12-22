@@ -1,4 +1,4 @@
-import { trackEdit, forgetEdits, isPending } from './session-sync.js?v=20261222.1';
+import { trackEdit, forgetEdits, isPending, applyDeletes } from './session-sync.js?v=20261222.4';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -336,9 +336,10 @@ export class SessionStore {
       if (!Array.isArray(remote) || !remote.length) return false;
       // Remote (GitHub) wins on ID conflict, unless this device has edits GitHub
       // hasn't got; keep any local-only sessions too
+      const kept = applyDeletes(remote, this._sessions);
       const map = new Map();
-      for (const s of remote) map.set(s.id, s);
-      for (const s of this._sessions) if (!map.has(s.id) || isPending(s.id)) map.set(s.id, s);
+      for (const s of kept.remote) map.set(s.id, s);
+      for (const s of kept.local) if (!map.has(s.id) || isPending(s.id)) map.set(s.id, s);
       this._sessions = [...map.values()].sort((a, b) => b.date.localeCompare(a.date));
       this._save();
       return true;
