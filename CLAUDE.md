@@ -30,7 +30,7 @@ js/favourites.js    Per-user favourites in Firebase
 css/style.css       All styles in one file (~93 KB)
 data/bhajans.json   Generated catalog of ~1 450 bhajans (run scripts/build-bhajans.py)
 data/series/        Session history, one file per series (source of truth for history view)
-data/sessions.json, data/series.json, data/funds.json   Unused leftovers from before series had members
+data/sessions.json, data/series.json   Unused leftovers from before series had members
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts
 ```
@@ -71,7 +71,7 @@ A series is a group that uses the app without seeing or affecting the others. Th
 - **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
 - **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo and live rooms are open to any signed-in user.
 - **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`, `mm-singer-aliases`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
-- **First-time setup**: when the first series isn't in Firebase, the app admin's gate offers it (`setUpFirstSeries()`): everyone with a profile, sync access or an access request becomes a member, and `data/funds.json` moves to Firebase.
+- **First-time setup**: when the first series isn't in Firebase, the app admin's gate offers it (`setUpFirstSeries()`): everyone with a profile, sync access or an access request becomes a member, and `data/funds.json` moves to Firebase (done; the file has since been deleted, and is in git history).
 - **Funds** (`series/<id>/funds`): `FundsLive.save()` writes only the changed houses/payments. A series without a cashier shows "Set up funds". GitHub write access (the shared PAT) is still granted separately in Settings.
 
 ## Browse modes: All / Listen / Watch
