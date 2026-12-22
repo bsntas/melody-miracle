@@ -1,5 +1,5 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261206.5';
-import { GitHubStore } from './github-store.js?v=20261206.3';
+import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.1';
+import { GitHubStore } from './github-store.js?v=20261222.1';
 import { LiveSession, listOpenSessions } from './live.js?v=20260811.3';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
@@ -285,7 +285,11 @@ class App {
     if (!bhajansOk) this._toast('Bhajan catalog failed to load — browse & search unavailable', 'error');
     this._initSeriesFilter();
     this._route();
-    window.addEventListener('hashchange', () => this._route());
+    window.addEventListener('hashchange', e => {
+      this._route();
+      // Leaving a past session without tapping Done still uploads its edits
+      if (e.oldURL?.includes('#session-detail/')) this.sessions.syncPending?.('Save session to GitHub');
+    });
     this._initInstallPrompt();
     this._cleanupExpiredBgSessions();
     this._updateBgBadge();
@@ -326,7 +330,7 @@ class App {
           }
           return e;
         }),
-      });
+      }, { migration: true });
     }
   }
 
@@ -346,7 +350,7 @@ class App {
           }
           return e;
         }),
-      });
+      }, { migration: true });
     }
   }
 
@@ -1356,7 +1360,7 @@ class App {
     const dot = document.getElementById('sync-indicator');
     if (!dot) return;
     dot.className = `sync-dot sync-${status}`;
-    const titles = { idle: 'Not connected', syncing: 'Syncing…', ok: 'Synced to GitHub', error: 'Sync error', local: 'Local storage only', pending: 'Unsaved changes — tap Save' };
+    const titles = { idle: 'Not connected', syncing: 'Syncing…', ok: 'Synced to GitHub', error: 'Sync error', local: 'Local storage only', pending: 'Changes not uploaded yet' };
     dot.title = titles[status] || status;
   }
 
@@ -6373,6 +6377,7 @@ class App {
         this._detailEditSnapshot = JSON.parse(JSON.stringify(this.sessions.get(id)));
       } else {
         this._detailEditSnapshot = null;
+        if (this.sessions.syncPending?.('Save session to GitHub')) this._toast('Saving to GitHub…', 'success');
       }
       this._detailEditMode = !this._detailEditMode;
       this._renderSessionDetail(id);
@@ -6389,14 +6394,17 @@ class App {
     // Edit-mode-only controls
     if (isEditMode) {
       document.getElementById('btn-detail-save')?.addEventListener('click', () => {
-        this.sessions.commitNow?.('Save session to GitHub');
-        this._toast('Saving to GitHub…', 'success');
+        // Same as Done. Staying in edit mode would let Cancel undo what was just
+        // uploaded, including other people's changes merged in by the sync.
+        document.getElementById('btn-detail-edit-toggle')?.click();
       });
 
       document.getElementById('btn-detail-cancel')?.addEventListener('click', () => {
         if (this._detailEditSnapshot) {
           this.sessions.save(this._detailEditSnapshot, { local: true });
           this._detailEditSnapshot = null;
+          // If a sync ran while editing, undo the cancelled edits on GitHub too
+          this.sessions.syncPending?.('Save session to GitHub');
         }
         this._detailEditMode = false;
         this._renderSessionDetail(id);
@@ -6600,7 +6608,8 @@ class App {
       const newBhajans = this._insertWithSequencing(session.bhajans || [], entry, b);
       const sessionSingers = [...new Set(newBhajans.flatMap(e => e.singers || (e.singer ? [e.singer] : [])))];
       const updated = { ...session, bhajans: newBhajans, singers: sessionSingers };
-      this.sessions.save(updated, { local: true });
+      // In edit mode, Done uploads; outside it there's no Done, so upload shortly
+      this.sessions.save(updated, { local: this._detailEditMode });
 
       this._closeModal('modal-add-bhajan'); // cleanup hook restores liveState/live/origConfirm
       this._renderSessionDetail(session.id);

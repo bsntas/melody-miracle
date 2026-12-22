@@ -2,7 +2,7 @@
 
 ## IMPORTANT: Version bump required on every change
 
-Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`, `js/auth.js`, `js/store.js`, or `js/favourites.js` is modified, you **must** bump versions in the same commit:
+Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`, `js/auth.js`, `js/store.js`, `js/session-sync.js`, or `js/favourites.js` is modified, you **must** bump versions in the same commit:
 
 1. **`sw.js`** — update `CACHE` and the matching `V_*` constant(s) for every changed file. Use the format `YYYYMMDD.N` (today's date, incrementing N from the current highest value). Update the inline comment to describe the change.
 2. **`index.html`** — update the `?v=` query strings on `<link>` and `<script>` tags for every changed file to match the new `V_*` values in `sw.js`.
@@ -20,6 +20,7 @@ index.html          Single-page shell; all views declared here as hidden divs
 js/app.js           Main controller (~4 400 lines) — routing, rendering, all UI logic
 js/store.js         BhajanStore (bhajans.json wrapper) + SessionStore (localStorage + fetch)
 js/github-store.js  Extends SessionStore — commits sessions.json to GitHub via PAT
+js/session-sync.js  Tracks session edits not yet on GitHub; three-way merge on conflict
 js/live.js          Firebase Realtime DB — live session sync between host and participants
 js/auth.js          Google auth via Firebase
 js/favourites.js    Per-user favourites in Firebase
@@ -128,6 +129,8 @@ Reasons passed per action:
 
 1. Local draft → `localStorage` (key: `bm-draft-session`)
 2. Completed sessions → `localStorage` cache (key: `bm-sessions-v2`) + `data/sessions.json` committed to GitHub via `GitHubStore` (requires a PAT stored in localStorage)
+   - Every `save()` records the session's pre-edit copy in `bm-pending-sessions` until a commit succeeds (`session-sync.js`); on load or a 409 the edits are merged onto the GitHub copy (per field and per bhajan entry, local wins a tie). Backfills pass `{ migration: true }` so they don't count as edits.
+   - Edits in the detail view are saved `{ local: true }` and uploaded by **Done**, **↑ Save** or leaving the page (`syncPending()`); any left over upload on the next load.
 3. Live sync → Firebase Realtime DB (host writes, observers read)
 
 ## Session management — key rules and constraints
