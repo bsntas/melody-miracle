@@ -125,7 +125,6 @@ img { max-width: 100%; }
   color: #fff; box-shadow: 0 2px 8px color-mix(in srgb, var(--saffron) 35%, transparent);
 }
 .logo-om svg { width: 18px; height: 18px; }
-.logo-text { font-size: 1.05rem; font-weight: 750; color: var(--text); letter-spacing: -0.015em; }
 
 .top-nav { display: none; gap: 0.25rem; }
 .top-nav .nav-link {
@@ -162,51 +161,57 @@ img { max-width: 100%; }
 :root:not([data-theme="dark"]) .global-live-ribbon { background: #dcfce7; border-color: #86efac; color: #15803d; }
 :root[data-theme="light"] .global-live-ribbon { background: #dcfce7; border-color: #86efac; color: #15803d; }
 
-/* ─── Series Strip ───────────────────────────────────────────────────────── */
-.series-strip {
-  position: sticky; top: calc(var(--header-h) + var(--ribbon-h)); z-index: 40;
-  background: var(--glass);
-  backdrop-filter: blur(20px) saturate(180%);
-  -webkit-backdrop-filter: blur(20px) saturate(180%);
-  border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+/* ─── Gate (nothing opens until you're in a series) ──────────────────────── */
+.gate {
+  min-height: 100dvh; display: grid; place-items: center;
+  padding: 1.5rem 1rem calc(1.5rem + var(--safe-bottom));
 }
-.series-strip-inner {
-  max-width: 1100px; margin: 0 auto;
-  display: flex; align-items: center; gap: 0.5rem;
-  padding: 0.45rem 1rem;
+.gate-card { width: 100%; max-width: 22rem; text-align: center; }
+.gate-logo { width: 60px; height: 60px; border-radius: 18px; margin: 0 auto 1rem; }
+.gate-logo svg { width: 32px; height: 32px; }
+.gate-title { font-size: 1.6rem; font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.75rem; }
+.gate-body { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.gate-heading { font-size: 1.05rem; font-weight: 650; }
+.gate-text { color: var(--text-2); font-size: 0.95rem; }
+.gate-hint { color: var(--text-2); font-size: 0.82rem; }
+.gate-email {
+  width: 100%; padding: 0.7rem 1rem; border-radius: var(--radius-sm);
+  background: var(--surface); border: 1px solid var(--border);
+  font-weight: 600; overflow-wrap: anywhere; user-select: all;
 }
-.series-strip-label {
-  font-size: 0.66rem; font-weight: 700; color: var(--text-3);
-  white-space: nowrap; text-transform: uppercase; letter-spacing: 0.08em;
+
+/* ─── Series name in the header ──────────────────────────────────────────── */
+.header-brand { display: flex; align-items: center; gap: 0.55rem; min-width: 0; flex: 0 1 auto; }
+.header-brand .app-logo, .header-actions { flex-shrink: 0; }
+.series-switch { display: flex; flex-direction: column; min-width: 0; line-height: 1.2; color: var(--text); padding: 0.35rem 0.25rem; }
+.series-switch-app { font-size: 0.7rem; color: var(--text-2); white-space: nowrap; }
+.series-switch-row { display: flex; align-items: center; gap: 0.2rem; min-width: 0; }
+.series-switch-row svg { flex-shrink: 0; color: var(--saffron); }
+.series-switch-name { font-size: 0.92rem; font-weight: 700; letter-spacing: -0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.series-switch:hover .series-switch-name, .series-switch.active .series-switch-name { color: var(--saffron); }
+
+/* ─── Series page ────────────────────────────────────────────────────────── */
+.series-add { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+.series-add .form-input { flex: 1; min-width: 0; }
+.series-rows {
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden;
 }
-.series-pills {
-  display: flex; gap: 0.4rem; padding: 0.3rem 0.15rem; margin: -0.3rem 0;
-  overflow-x: auto; -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-}
-.series-pills::-webkit-scrollbar { display: none; }
-.series-pill {
-  padding: 0.3rem 0.9rem; border-radius: 99px;
-  font-size: 0.8rem; font-weight: 600; white-space: nowrap;
-  border: 1.5px solid transparent; color: var(--text-2);
-  background: var(--surface-2); transition: background .15s, color .15s, box-shadow .15s;
-}
-.series-pill:hover { color: var(--text); }
-.series-pill-active, .series-pill-active:hover { color: #fff; background: var(--saffron); }
-.series-pill-new { border-style: dashed; border-color: var(--border); background: transparent; color: var(--text-3); margin-left: 0.25rem; }
-.series-pill-new:hover { border-color: var(--saffron); color: var(--saffron); background: var(--saffron-bg); border-style: solid; }
-@keyframes pill-press {
-  0%   { transform: scale(1);    border-color: var(--border); }
-  100% { transform: scale(0.93); border-color: var(--red,#dc2626); color: var(--red,#dc2626); box-shadow: 0 0 0 4px rgba(220,38,38,.12); }
-}
-.series-pill-pressing { animation: pill-press 0.6s ease forwards; cursor: wait; }
-.series-readonly-display {
-  padding: 0.55rem 0.75rem;
-  background: var(--surface-2);
-  border: 1.5px solid var(--border);
-  border-radius: var(--radius);
-  font-size: 0.9rem; font-weight: 500; color: var(--text);
-}
+.series-rows > p { padding: 1rem; }
+.series-row { display: flex; align-items: center; gap: 0.75rem; width: 100%; padding: 0.65rem 0.9rem; text-align: left; color: var(--text); min-height: 56px; }
+.series-row + .series-row { border-top: 1px solid var(--border); }
+.series-row-link:hover { background: var(--saffron-bg); }
+.series-row-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.series-row-name { font-size: 0.92rem; font-weight: 600; overflow-wrap: anywhere; }
+.series-row-sub { font-size: 0.78rem; color: var(--text-2); overflow: hidden; text-overflow: ellipsis; }
+.series-row-go { display: inline-flex; align-items: center; gap: 0.2rem; color: var(--saffron); font-size: 0.85rem; font-weight: 600; }
+.series-row .btn { flex-shrink: 0; color: var(--text-2); }
+.series-avatar { flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; }
+.series-avatar-invited { background: var(--surface-2); color: var(--text-2); }
+.series-you { font-size: 0.72rem; font-weight: 600; color: var(--saffron); margin-left: 0.25rem; }
+.series-foot { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
+.series-foot .series-danger { color: var(--red); }
+.session-home-past { display: block; text-align: center; padding: 0.75rem 0 0.25rem; font-size: 0.85rem; font-weight: 600; }
 
 /* ─── Main Content ───────────────────────────────────────────────────────── */
 #app-main {
@@ -1373,78 +1378,6 @@ body.has-mini-player { --mini-offset: 68px; }
 
 /* ─── Session Create Section ─────────────────────────────────────────────── */
 .session-section { margin-bottom: 1rem; }
-
-/* ─── Series Cards ───────────────────────────────────────────────────────── */
-.series-list {
-  display: flex; flex-direction: column; gap: 0.45rem;
-  margin-bottom: 0.25rem;
-}
-.series-card {
-  display: flex; align-items: stretch;
-  background: var(--surface); border: 1px solid var(--border);
-  border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow);
-  transition: border-color 0.15s, box-shadow 0.15s;
-  min-height: 64px;
-}
-.series-card:hover {
-  border-color: color-mix(in srgb, var(--saffron) 30%, var(--border)); box-shadow: var(--shadow-md);
-}
-.series-card-accent {
-  width: 4px; flex-shrink: 0; background: linear-gradient(180deg, #fb923c, var(--saffron-dark));
-}
-.series-card-content {
-  flex: 1; min-width: 0; padding: 0.75rem 0.9rem;
-  display: flex; flex-direction: column; justify-content: center;
-}
-.series-card-name {
-  display: block; font-weight: 650; font-size: 0.95rem; letter-spacing: -0.01em; color: var(--text);
-  text-align: left; padding: 0; line-height: 1.35; word-break: break-word;
-  background: none; border: none; cursor: pointer;
-  transition: color 0.12s;
-}
-.series-card-name:hover { color: var(--saffron); }
-.series-card-meta {
-  font-size: 0.75rem; color: var(--text-3); margin-top: 0.2rem; line-height: 1.2;
-}
-.series-card-actions {
-  display: flex; align-items: center; gap: 0.375rem;
-  padding: 0 0.6rem; flex-shrink: 0;
-}
-.series-card-secondary {
-  display: flex; overflow: hidden;
-  max-width: 0; opacity: 0; pointer-events: none;
-  transition: max-width 0.2s ease, opacity 0.15s ease;
-}
-.series-card-secondary.visible {
-  max-width: 3rem; opacity: 1; pointer-events: auto;
-}
-.series-delete-btn {
-  display: flex; align-items: center; justify-content: center;
-  color: var(--red); padding: 0.4rem; border-radius: var(--radius-sm);
-  background: none; border: none; cursor: pointer; line-height: 0;
-  transition: background 0.15s;
-}
-.series-delete-btn:hover { background: var(--red-light); }
-.series-more-btn {
-  display: flex; align-items: center; justify-content: center;
-  color: var(--text-3); padding: 0.25rem 0.3rem; border-radius: var(--radius-sm);
-  background: none; border: none; cursor: pointer;
-  font-size: 0.85rem; letter-spacing: 0.05em; line-height: 1;
-  transition: color 0.15s, background 0.15s;
-}
-.series-more-btn:hover { color: var(--text-2); background: var(--surface-2); }
-.series-new-card {
-  display: flex; align-items: center; justify-content: center; gap: 0.35rem;
-  width: 100%; padding: 0.75rem 1rem;
-  border: 1.5px dashed color-mix(in srgb, var(--saffron) 35%, var(--border)); border-radius: var(--radius);
-  color: var(--saffron); font-size: 0.85rem; font-weight: 600;
-  background: none; cursor: pointer; font-family: inherit;
-  transition: border-color 0.15s, background 0.15s;
-}
-.series-new-card:hover { border-color: var(--saffron); background: var(--saffron-bg); }
-.series-empty-state {
-  font-size: 0.875rem; color: var(--text-3); padding: 0.75rem 0; text-align: center;
-}
 
 /* ─── Open Sessions List ─────────────────────────────────────────────────── */
 .open-sessions-section {

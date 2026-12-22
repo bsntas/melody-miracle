@@ -1,16 +1,17 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261222.4'; // Deleted sessions stay deleted
+const CACHE = 'melody-miracle-20261222.5'; // Sign-in required; series have members and their own data
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261222.4'; // app.js (connecting no longer re-saves deleted sessions)
-const V_GH         = '20261222.4'; // github-store.js (tracks deletions until uploaded)
-const V_SYNC       = '20261222.4'; // session-sync.js (tells deleted sessions from ones not uploaded yet)
-const V_CSS        = '20261206.8'; // style.css (Watch's inline player and Up next)
-const V_FUNDS_LIVE = '20260903.1'; // funds-live.js (Firebase pending queue for funds)
+const V_APP        = '20261222.5'; // app.js (sign-in gate, series page, funds from Firebase)
+const V_GH         = '20261222.5'; // github-store.js (one history file per series)
+const V_SYNC       = '20261222.5'; // session-sync.js (device storage kept per series)
+const V_CSS        = '20261222.5'; // style.css (gate, series page, series name in the header)
+const V_FUNDS_LIVE = '20261222.5'; // funds-live.js (funds kept in Firebase per series)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
-const V_LIVE       = '20260816.2'; // live.js (unchanged)
-const V_CORE       = '20261222.4'; // store.js (drops sessions deleted elsewhere)
+const V_LIVE       = '20261222.5'; // live.js (setup notes point to the rules file)
+const V_CORE       = '20261222.5'; // store.js (loads the series' own file)
+const V_SERIES     = '20261222.5'; // series.js (new: members, invites, first-time setup)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [
   './',
@@ -21,6 +22,7 @@ const PRECACHE = [
   `./js/store.js?v=${V_CORE}`,
   `./js/github-store.js?v=${V_GH}`,
   `./js/session-sync.js?v=${V_SYNC}`,
+  `./js/series.js?v=${V_SERIES}`,
   `./js/live.js?v=${V_LIVE}`,
   `./js/auth.js?v=${V_AUTH}`,
   `./js/favourites.js?v=${V_FAV}`,

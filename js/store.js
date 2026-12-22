@@ -1,4 +1,4 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes } from './session-sync.js?v=20261222.4';
+import { trackEdit, forgetEdits, isPending, applyDeletes, scoped } from './session-sync.js?v=20261222.5';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -301,6 +301,12 @@ export class BhajanStore {
 const STORAGE_KEY = 'bm-sessions-v2';
 const DRAFT_KEY   = 'bm-draft-session';
 
+// The series' history file in the repo. Its slug keeps word breaks as hyphens
+// ("weekend-bhajans-e-city-hsr"), unlike the series id, which has none.
+export function seriesPath(name) {
+  return `data/series/${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
+}
+
 export class SessionStore {
   // The app points this at the catalog (titleOf = id → current title), so
   // stats show a retitled bhajan's new title rather than the one saved with the entry
@@ -308,28 +314,29 @@ export class SessionStore {
     return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
   }
 
-  constructor() {
+  // series: { id, name } — a store only ever holds one series' sessions
+  constructor(series) {
+    this.series = series;
     this._sessions = this._load();
-    this._seriesFilter = null;
   }
 
   _load() {
     try {
-      const raw = localStorage.getItem(STORAGE_KEY);
+      const raw = localStorage.getItem(scoped(STORAGE_KEY));
       return raw ? JSON.parse(raw) : [];
     } catch {
       return [];
     }
   }
 
-  // Fetch public sessions.json (served via GitHub Pages) and merge with local.
+  // Fetch the series' public file (served via GitHub Pages) and merge with local.
   // Used by non-PAT users so they can see history saved by the PAT user.
   // Returns true if any new sessions were merged in.
   async load(force = false) {
     try {
       const abort = new AbortController();
       const timer = setTimeout(() => abort.abort(), 5000);
-      const res = await fetch('./data/sessions.json', { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
+      const res = await fetch(`./${seriesPath(this.series.name)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
       clearTimeout(timer);
       if (!res.ok) return false;
       const remote = await res.json();
@@ -350,7 +357,7 @@ export class SessionStore {
 
   _save() {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(this._sessions));
+      localStorage.setItem(scoped(STORAGE_KEY), JSON.stringify(this._sessions));
     } catch (e) {
       console.warn('SessionStore: localStorage save failed', e);
     }
@@ -379,51 +386,24 @@ export class SessionStore {
 
   // Draft: in-progress session so host can recover on refresh
   saveDraft(session) {
-    try { localStorage.setItem(DRAFT_KEY, JSON.stringify(session)); } catch {}
+    try { localStorage.setItem(scoped(DRAFT_KEY), JSON.stringify(session)); } catch {}
   }
 
   getDraft() {
     try {
-      const raw = localStorage.getItem(DRAFT_KEY);
+      const raw = localStorage.getItem(scoped(DRAFT_KEY));
       return raw ? JSON.parse(raw) : null;
     } catch { return null; }
   }
 
   clearDraft() {
-    try { localStorage.removeItem(DRAFT_KEY); } catch {}
-  }
-
-  deleteSeries(series) {
-    forgetEdits(this._sessions.filter(s => s.series === series).map(s => s.id));
-    this._sessions = this._sessions.filter(s => s.series !== series);
-    this._save();
-  }
-
-  // No-op in base class; GitHubStore overrides to commit the series to GitHub.
-  addSeries(_name) {}
-
-  knownSeries() {
-    const s = new Set();
-    for (const sess of this._sessions) if (sess.series) s.add(sess.series);
-    return [...s].sort();
-  }
-
-  setSeriesFilter(series) { this._seriesFilter = series || null; }
-
-  get _activeSessions() {
-    if (!this._seriesFilter) return this._sessions;
-    return this._sessions.filter(s => s.series === this._seriesFilter);
-  }
-
-  // Like all() but respects the active series filter — use this for display lists.
-  activeAll() {
-    return [...this._activeSessions].sort((a, b) => b.date.localeCompare(a.date));
+    try { localStorage.removeItem(scoped(DRAFT_KEY)); } catch {}
   }
 
   // ── Analytics ──────────────────────────────────────────────────────────────
 
   stats() {
-    const sessions = this._activeSessions;
+    const sessions = this._sessions;
     const total = sessions.length;
 
     const allBhajans = sessions.flatMap(s => s.bhajans || []);
@@ -441,7 +421,7 @@ export class SessionStore {
   topBhajans(n = 10) {
     const counts = {};
     const titles = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       for (const e of (s.bhajans || [])) {
         counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
         titles[e.bhajan_id] = this._title(e);
@@ -455,7 +435,7 @@ export class SessionStore {
 
   bhajanSungCounts() {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if (e.bhajan_id) counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
     return counts;
@@ -463,7 +443,7 @@ export class SessionStore {
 
   bhajanHistory(bhajanId) {
     const rows = [];
-    for (const s of [...this._activeSessions].sort((a, b) => b.date.localeCompare(a.date))) {
+    for (const s of [...this._sessions].sort((a, b) => b.date.localeCompare(a.date))) {
       for (const e of (s.bhajans || [])) {
         if (e.bhajan_id === bhajanId) {
           rows.push({
@@ -481,7 +461,7 @@ export class SessionStore {
 
   topSingers(n = 10) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         for (const name of (e.singers || (e.singer ? [e.singer] : [])))
           counts[name] = (counts[name] || 0) + 1;
@@ -493,7 +473,7 @@ export class SessionStore {
 
   deityDistribution() {
     const counts = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       for (const e of (s.bhajans || [])) {
         const deity = e.bhajan_deity;
         if (deity) {
@@ -517,7 +497,7 @@ export class SessionStore {
       const key = _localDate(d);
       days[key] = 0;
     }
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (days[s.date] !== undefined) days[s.date]++;
     }
     return Object.entries(days).map(([date, count]) => ({ date, count }));
@@ -546,7 +526,7 @@ export class SessionStore {
       const month    = monday.toLocaleDateString('en-IN', { month: 'short' });
       weeks.push({ startKey, endKey, label: fmt(monday), month, count: 0 });
     }
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       const w = weeks.find(w => s.date >= w.startKey && s.date <= w.endKey);
       if (w) w.count += (s.bhajans || []).length;
     }
@@ -565,7 +545,7 @@ export class SessionStore {
       const month = d.toLocaleDateString('en-IN', { month: 'short' });
       months.push({ startKey, endKey, label, month, count: 0 });
     }
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       const m = months.find(m => s.date >= m.startKey && s.date <= m.endKey);
       if (m) m.count += (s.bhajans || []).length;
     }
@@ -574,7 +554,7 @@ export class SessionStore {
 
   singerHistory(name) {
     const hasSinger = e => (e.singers || (e.singer ? [e.singer] : [])).includes(name);
-    const sessions = this._activeSessions
+    const sessions = this._sessions
       .filter(s => (s.bhajans || []).some(hasSinger))
       .sort((a, b) => b.date.localeCompare(a.date));
 
@@ -605,7 +585,7 @@ export class SessionStore {
   // Return the pitch a given singer most commonly uses (from all history)
   singerUsualPitch(singerName) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if ((e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.pitch)
           counts[e.pitch] = (counts[e.pitch] || 0) + 1;
@@ -614,7 +594,7 @@ export class SessionStore {
 
   // Return pitch a singer used for a specific bhajan
   singerBhajanPitch(singerName, bhajanId) {
-    for (const s of [...this._activeSessions].reverse()) {
+    for (const s of [...this._sessions].reverse()) {
       const e = (s.bhajans || []).find(e =>
         (e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.bhajan_id === bhajanId);
       if (e?.pitch) return e.pitch;
@@ -624,7 +604,7 @@ export class SessionStore {
 
   allSingerNames() {
     const names = new Set();
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       (s.bhajans || []).forEach(e =>
         (e.singers || (e.singer ? [e.singer] : [])).forEach(n => names.add(n)));
     return [...names].sort();
@@ -632,7 +612,7 @@ export class SessionStore {
 
   allSingersWithStats(fromDate = null) {
     const singers = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
         for (const name of (e.singers || (e.singer ? [e.singer] : []))) {
@@ -656,7 +636,7 @@ export class SessionStore {
 
   singerDeityStats(name) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_deity)
           e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
@@ -668,7 +648,7 @@ export class SessionStore {
 
   coSingers(name) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || [])) {
         const names = e.singers || (e.singer ? [e.singer] : []);
         if (names.includes(name)) names.forEach(n => { if (n !== name) counts[n] = (counts[n] || 0) + 1; });
@@ -679,7 +659,7 @@ export class SessionStore {
 
   topBhajansFrom(n = 5, fromDate = null) {
     const counts = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
         if (!e.bhajan_id) continue;
@@ -692,7 +672,7 @@ export class SessionStore {
 
   topSingersFrom(n = 5, fromDate = null) {
     const counts = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
         (e.singers || (e.singer ? [e.singer] : [])).forEach(name => { counts[name] = (counts[name] || 0) + 1; });

@@ -12,23 +12,54 @@
 // that was seen there but is gone now was deleted elsewhere; one never seen there
 // just hasn't been uploaded. The list only grows, so another tab can't forget an id.
 
+// Everything a series keeps on this device sits under keys ending in its id, so
+// two series never mix: see setSeriesScope() and scoped().
+
+let _scope = '';
+
+export const scoped = key => (_scope ? `${key}:${_scope}` : key);
+
+// Call before creating a store. `adopt` is for the one series that predates the
+// ids, by name: what this device kept under the plain keys becomes its own.
+export function setSeriesScope(id, { adopt = null } = {}) {
+  _scope = id;
+  if (!adopt) return;
+  try {
+    for (const key of ['bm-sessions-v2', 'bm-draft-session', PENDING_KEY, DELETED_KEY, SEEN_KEY, 'mm-bg-sessions', 'mm-singer-aliases']) {
+      const old = localStorage.getItem(key);
+      if (old === null) continue;
+      if (localStorage.getItem(scoped(key)) === null) localStorage.setItem(scoped(key), old);
+      localStorage.removeItem(key);
+      if (key !== 'bm-sessions-v2') continue;
+      // Sessions of other series that were only ever tried out on this device
+      const all  = JSON.parse(old) || [];
+      const mine = all.filter(s => !s.series || s.series === adopt);
+      if (mine.length === all.length) continue;
+      localStorage.setItem(scoped(key), JSON.stringify(mine));
+      const pending = JSON.parse(localStorage.getItem(PENDING_KEY)) || {};
+      for (const s of all) if (!mine.includes(s)) delete pending[s.id];
+      localStorage.setItem(PENDING_KEY, JSON.stringify(pending));
+    }
+  } catch { /* storage full / unavailable */ }
+}
+
 const PENDING_KEY = 'bm-pending-sessions';
 const DELETED_KEY = 'bm-pending-deletes';
 const SEEN_KEY    = 'bm-synced-ids';
 
 function _read(key = PENDING_KEY) {
-  try { return JSON.parse(localStorage.getItem(key)) || {}; } catch { return {}; }
+  try { return JSON.parse(localStorage.getItem(scoped(key))) || {}; } catch { return {}; }
 }
 
 function _write(pending, key = PENDING_KEY) {
   try {
-    if (Object.keys(pending).length) localStorage.setItem(key, JSON.stringify(pending));
-    else localStorage.removeItem(key);
+    if (Object.keys(pending).length) localStorage.setItem(scoped(key), JSON.stringify(pending));
+    else localStorage.removeItem(scoped(key));
   } catch { /* storage full / unavailable */ }
 }
 
 function _seenIds() {
-  try { return new Set(JSON.parse(localStorage.getItem(SEEN_KEY)) || []); } catch { return new Set(); }
+  try { return new Set(JSON.parse(localStorage.getItem(scoped(SEEN_KEY))) || []); } catch { return new Set(); }
 }
 
 function _markSeen(sessions) {
@@ -36,7 +67,7 @@ function _markSeen(sessions) {
   const before = seen.size;
   for (const s of sessions) seen.add(String(s.id));
   if (seen.size === before) return;
-  try { localStorage.setItem(SEEN_KEY, JSON.stringify([...seen])); } catch { /* storage full */ }
+  try { localStorage.setItem(scoped(SEEN_KEY), JSON.stringify([...seen])); } catch { /* storage full */ }
 }
 
 const _same = (a, b) => JSON.stringify(a) === JSON.stringify(b);

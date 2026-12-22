@@ -4,12 +4,12 @@ A Progressive Web App for managing bhajan (devotional song) sessions. Built for 
 
 ## Features
 
-- **Live session hosting** — start a session and share it; others join instantly using the series & date
+- **Live session hosting** — start a session; others in your series see it and join
 - **Real-time sync** — Firebase Realtime Database keeps all participants in sync as bhajans are added
 - **Bhajan catalog** — ~1 450 bhajans with deity, raga, beat, tempo, pitch, lyrics, and audio links
 - **Deity tracking** — every bhajan is tagged by deity; session headers show a colour-coded deity summary so singers can pick variety
 - **Pitch guidance** — gents/ladies pitch in Indian (Pancham/Madhyam) and Western notation
-- **Session history** — completed sessions committed to GitHub as `data/sessions.json`; browse by date, series, or singer
+- **Session history** — completed sessions committed to GitHub, one file per series; browse by date or singer
 - **Singer profiles** — per-singer stats: session count, bhajan count, deity distribution, usual pitch
 - **Offline-first** — service worker caches the app shell; only data files (bhajans, sessions) need the network
 - **Installable PWA** — add to home screen on iOS/Android; works like a native app
@@ -28,7 +28,7 @@ npx serve .
 python3 -m http.server
 ```
 
-Sign in with Google (top-right) to enable favourites and host live sessions.
+The app opens after you sign in with Google and someone in a series has added you to it.
 
 To sync completed sessions to GitHub, enter a [GitHub PAT](https://github.com/settings/tokens) with `contents: write` scope in **Settings → GitHub Token**.
 
@@ -48,7 +48,9 @@ To sync completed sessions to GitHub, enter a [GitHub PAT](https://github.com/se
 index.html          App shell (all views as hidden divs)
 js/app.js           Main controller — routing, rendering, all UI logic
 js/store.js         BhajanStore + SessionStore
-js/github-store.js  Commits sessions.json to GitHub via PAT
+js/github-store.js  Commits a series' history (data/series/<slug>.json) to GitHub via PAT
+js/series.js        Series members and invites in Firebase
+js/funds-live.js    A series' funds in Firebase
 js/live.js          Firebase live-session sync
 js/auth.js          Google Auth via Firebase
 js/favourites.js    Per-user favourites in Firebase
@@ -90,20 +92,19 @@ Each session has a deterministic ID from its series name and date (`series-slug-
 
 You can set up sessions for future dates (next Sunday, next month) in advance. Only one session can be **actively in setup or playing** at a time per browser, but others can be backgrounded.
 
-### Running sessions across multiple series
+### Series
 
-A single host can manage sessions across different series:
+A series is a group with its own members, sessions, singers and funds. The app shows one at a time.
 
-1. Start a session for Series A.
-2. Tap **Background** — the session stays open on Firebase (observers can still add bhajans), and you return to the home screen.
-3. Switch the series filter to Series B, then start a new session for that series.
-4. Resume a backgrounded session at any time from the **Backgrounded Sessions** list on the Session home screen.
+- Tap the series name in the header to see members, add someone by their Google email, switch series or create one.
+- Any member can add or remove people. Someone who isn't in a series can't get past the sign-in screen.
+- Switching with a live session open sends it to **My Sessions** in its own series, still open for others.
 
 Backgrounded sessions expire automatically after 2 days if not resumed, and their Firebase nodes are cleaned up.
 
 ### Observer flow
 
-Observers join via **Live Now** on the dashboard — the app probes for active sessions across all known series for dates ranging from yesterday to +6 days ahead. Observers can add bhajans (in setup phase) and edit pitches/singers in edit mode, both behind a sign-in gate. If the host disconnects, any observer can tap **Claim Host** to take over.
+Observers join via **Live Now** on the dashboard — the app looks for the series' open sessions dated ranging from yesterday to +6 days ahead. Observers can add bhajans (in setup phase) and edit pitches/singers in edit mode. If the host disconnects, any observer can tap **Claim Host** to take over.
 
 ### Backdated sessions
 
@@ -121,4 +122,6 @@ After changing `js/app.js` or `css/style.css`, bump the version strings so the s
 
 ## Firebase setup
 
-The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object near the top of `js/auth.js` and `js/live.js`, and update the Realtime Database paths accordingly.
+Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). The app can't open without them.
+
+The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object in `js/auth.js`, `js/live.js`, `js/series.js`, `js/favourites.js` and `js/funds-live.js`, and update the Realtime Database paths accordingly.

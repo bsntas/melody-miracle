@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261206.8">
+  <link rel="stylesheet" href="css/style.css?v=20261222.5">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -44,18 +44,34 @@
     <div id="loading-text" class="loading-text">Loading bhajans…</div>
   </div>
 
+  <!-- The gate: sign-in, "not in a series yet", first-time setup (_showGate) -->
+  <div id="gate" class="gate hidden">
+    <div class="gate-card">
+      <span class="logo-om gate-logo" aria-hidden="true">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+      </span>
+      <h1 class="gate-title">Melody Miracle</h1>
+      <div id="gate-body" class="gate-body" aria-live="polite"></div>
+    </div>
+  </div>
+
   <!-- App shell (hidden until loaded) -->
   <div id="app" class="hidden">
 
     <!-- Header -->
     <header id="app-header">
       <div class="header-inner">
-        <a href="#dashboard" class="app-logo">
+        <div class="header-brand">
+        <a href="#dashboard" class="app-logo" aria-label="Melody Miracle, dashboard">
           <span class="logo-om" aria-hidden="true">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
           </span>
-          <span class="logo-text">Melody Miracle</span>
         </a>
+        <a href="#series" class="series-switch" data-view="series" title="Series and members">
+          <span class="series-switch-app">Melody Miracle</span>
+          <span class="series-switch-row"><span id="series-name" class="series-switch-name"></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span>
+        </a>
+        </div>
         <nav class="top-nav" id="top-nav">
           <a href="#dashboard" class="nav-link" data-view="dashboard">Dashboard</a>
           <a href="#browse" class="nav-link" data-view="browse">Browse</a>
@@ -98,14 +114,6 @@
       <span class="live-dot"></span>
       <span id="global-live-text">Session in progress</span>
       <button class="btn btn-sm btn-warning" id="btn-goto-live">Go Live →</button>
-    </div>
-
-    <!-- Series filter strip (shown when multiple series exist) -->
-    <div id="series-strip" class="series-strip hidden">
-      <div class="series-strip-inner">
-        <span class="series-strip-label">Series</span>
-        <div id="series-pills" class="series-pills"></div>
-      </div>
     </div>
 
     <!-- Main content area -->
@@ -183,6 +191,41 @@
             </div>
               <p>No sessions yet. Start one!</p>
             </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Series: members and switching -->
+      <div id="view-series" class="view">
+        <div class="view-content">
+          <div class="page-header">
+            <div>
+              <h2 class="page-title" id="series-title"></h2>
+              <p class="page-subtitle">Its sessions, singers and funds are kept apart from every other series.</p>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <h3 class="section-title">Members <span class="section-count" id="series-count"></span></h3>
+          </div>
+          <form id="series-add-form" class="series-add" novalidate>
+            <input type="email" id="series-add-email" class="form-input" placeholder="Add someone by Google email"
+              aria-label="Google email of the person to add" autocomplete="off" autocapitalize="off" spellcheck="false">
+            <button type="submit" class="btn btn-primary" id="btn-series-add">Add</button>
+          </form>
+          <div id="series-people" class="series-rows"><p class="text-muted text-small">Loading…</p></div>
+
+          <div id="series-mine-section" class="hidden">
+            <div class="section-header section-header-spaced">
+              <h3 class="section-title">Your other series</h3>
+            </div>
+            <div id="series-mine" class="series-rows"></div>
+          </div>
+
+          <div class="series-foot">
+            <button class="btn btn-outline btn-sm" id="btn-new-series">+ New series</button>
+            <button class="btn btn-ghost btn-sm" id="btn-series-leave">Leave series</button>
+            <button class="btn btn-ghost btn-sm series-danger hidden" id="btn-series-delete">Delete series</button>
           </div>
         </div>
       </div>
@@ -431,10 +474,6 @@
       </div>
       <div class="modal-body">
         <form id="session-form">
-          <div class="form-group" id="sf-series-group">
-            <label class="form-label">Series</label>
-            <select id="sf-series" class="form-input"></select>
-          </div>
           <div class="form-group">
             <label class="form-label">Date</label>
             <input type="date" id="sf-date" class="form-input">
@@ -568,13 +607,6 @@
         <button class="modal-close" id="mjoin-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       </div>
       <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label">Series</label>
-          <select id="mjoin-series" class="form-input">
-            <option value="" disabled selected>Loading…</option>
-          </select>
-          <div id="mjoin-fetch-error" class="form-hint" style="display:none;color:var(--error)"></div>
-        </div>
         <div class="form-group">
           <label class="form-label">Date</label>
           <input type="date" id="mjoin-date" class="form-input">
@@ -729,26 +761,6 @@
     </div>
   </div>
 
-  <!-- Delete Series Modal -->
-  <div id="modal-del-series" class="modal-overlay hidden">
-    <div class="modal-box modal-sm">
-      <div class="modal-header">
-        <h3 class="modal-title">Delete Series</h3>
-        <button class="modal-close" id="btn-mdel-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
-      </div>
-      <div class="modal-body">
-        <p>Permanently delete <strong id="mdel-series-name"></strong> and
-          <strong id="mdel-session-count"></strong>?</p>
-        <p class="form-hint" id="mdel-sync-note"></p>
-        <p class="form-hint" style="color:var(--error,#dc2626)">This cannot be undone.</p>
-      </div>
-      <div class="modal-footer">
-        <button class="btn btn-ghost" id="btn-mdel-cancel">Cancel</button>
-        <button class="btn btn-danger" id="btn-mdel-confirm">Delete</button>
-      </div>
-    </div>
-  </div>
-
   <!-- New Series Modal -->
   <div id="modal-new-series" class="modal-overlay hidden">
     <div class="modal-box modal-sm">
@@ -761,12 +773,12 @@
           <label class="form-label">Series Name</label>
           <input type="text" id="mnewseries-name" class="form-input"
             placeholder="e.g. Thursday Satsang" autocomplete="off">
-          <div class="form-hint">Use the same name every week so sessions stay grouped</div>
+          <div class="form-hint">A separate space with its own members, sessions and funds. You'll be its first member.</div>
         </div>
       </div>
       <div class="modal-footer">
         <button class="btn btn-ghost" id="btn-mnewseries-cancel">Cancel</button>
-        <button class="btn btn-primary" id="btn-mnewseries-create">Create &amp; Select</button>
+        <button class="btn btn-primary" id="btn-mnewseries-create">Create</button>
       </div>
     </div>
   </div>
@@ -923,13 +935,6 @@
           <input type="text" id="onboard-singer-new" class="form-input"
             placeholder="Enter your name…" autocomplete="off">
         </div>
-        <div class="form-group" id="onboard-series-group">
-          <label class="form-label">Your series</label>
-          <select id="onboard-series-select" class="form-input">
-            <option value="">— Pick your series (optional) —</option>
-          </select>
-          <div class="form-hint">The satsang series you typically attend — filters your session view</div>
-        </div>
       </div>
       <div class="modal-footer">
         <button class="btn btn-ghost" id="btn-onboard-skip">Skip for now</button>
@@ -938,7 +943,6 @@
     </div>
   </div>
 
-  <!-- Auth-required Dialog — shown when a feature needs sign-in -->
   <!-- Generic Confirm Modal — replaces native confirm() dialogs app-wide -->
   <div id="modal-confirm" class="modal-overlay hidden">
     <div class="modal-box modal-sm">
@@ -952,22 +956,6 @@
       <div class="modal-footer">
         <button class="btn btn-ghost" id="btn-mconfirm-cancel">Cancel</button>
         <button class="btn btn-primary" id="btn-mconfirm-ok">Confirm</button>
-      </div>
-    </div>
-  </div>
-
-  <div id="modal-require-auth" class="modal-overlay hidden">
-    <div class="modal-box modal-sm">
-      <div class="modal-header">
-        <h3 class="modal-title">Sign in required</h3>
-        <button class="modal-close" id="mrauth-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
-      </div>
-      <div class="modal-body">
-        <p class="modal-desc" id="mrauth-message">This feature requires you to be signed in.</p>
-      </div>
-      <div class="modal-footer">
-        <button class="btn btn-ghost" id="btn-mrauth-cancel">Go back</button>
-        <button class="btn btn-primary" id="btn-mrauth-signin">Sign in with Google</button>
       </div>
     </div>
   </div>
@@ -1258,7 +1246,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261222.4"></script>
+  <script type="module" src="js/app.js?v=20261222.5"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

@@ -2,16 +2,17 @@
 
 ## IMPORTANT: Version bump required on every change
 
-Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`, `js/auth.js`, `js/store.js`, `js/session-sync.js`, or `js/favourites.js` is modified, you **must** bump versions in the same commit:
+Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`, `js/auth.js`, `js/store.js`, `js/session-sync.js`, `js/series.js`, `js/funds-live.js`, or `js/favourites.js` is modified, you **must** bump versions in the same commit:
 
 1. **`sw.js`** — update `CACHE` and the matching `V_*` constant(s) for every changed file. Use the format `YYYYMMDD.N` (today's date, incrementing N from the current highest value). Update the inline comment to describe the change.
 2. **`index.html`** — update the `?v=` query strings on `<link>` and `<script>` tags for every changed file to match the new `V_*` values in `sw.js`.
+3. **`import … ?v=`** — the same versions in the import lines of `js/app.js`, `js/store.js`, `js/github-store.js` and `js/series.js`. A module imported under two versions loads twice (`session-sync.js` holds the series scope, so that breaks saving).
 
 Forgetting this means the service worker serves stale cached files and users won't see the changes.
 
 ## What this is
 
-A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as a JSON file.
+A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Sign-in is required, and the app opens only for members of a series.
 
 ## Architecture at a glance
 
@@ -19,14 +20,17 @@ A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framewor
 index.html          Single-page shell; all views declared here as hidden divs
 js/app.js           Main controller (~4 400 lines) — routing, rendering, all UI logic
 js/store.js         BhajanStore (bhajans.json wrapper) + SessionStore (localStorage + fetch)
-js/github-store.js  Extends SessionStore — commits sessions.json to GitHub via PAT
+js/github-store.js  One series' SessionStore on GitHub: commits data/series/<slug>.json (and the shared bhajan catalog) via PAT
+js/series.js        Series membership in Firebase: members, invites, creating, first-time setup
+js/funds-live.js    A series' funds in Firebase
 js/session-sync.js  Tracks session edits not yet on GitHub; three-way merge on conflict
 js/live.js          Firebase Realtime DB — live session sync between host and participants
 js/auth.js          Google auth via Firebase
 js/favourites.js    Per-user favourites in Firebase
 css/style.css       All styles in one file (~93 KB)
 data/bhajans.json   Generated catalog of ~1 450 bhajans (run scripts/build-bhajans.py)
-data/sessions.json  Committed session history (source of truth for history view)
+data/series/        Session history, one file per series (source of truth for history view)
+data/sessions.json, data/series.json, data/funds.json   Unused leftovers from before series had members
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts
 ```
@@ -41,7 +45,7 @@ ladies_pitch_indian, ladies_pitch_western, scale, lyrics, meaning,
 audio_url, source_url, lyrics_native?, lyrics_script?
 ```
 
-**Session** (stored in `data/sessions.json` and localStorage draft):
+**Session** (stored in `data/series/<slug>.json` and localStorage draft):
 ```
 id, label, date, series, status ("live"|"completed"), phase ("setup"|"playing"|"ended"),
 roomCode, createdAt, startedAt, endedAt, duration, isBackdated,
@@ -56,7 +60,19 @@ singers[], notes, addedAt
 
 ## Routing
 
-Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via a `_route()` method. Main views: `#dashboard`, `#browse`, `#session`, `#session-detail/<id>`, `#singer/<name>`, `#history`.
+Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via a `_route()` method. Main views: `#dashboard`, `#browse`, `#session`, `#session-detail/<id>`, `#singer/<name>`, `#history`, `#funds`, `#series`.
+
+## Series: one group, one app
+
+A series is a group that uses the app without seeing or affecting the others. The app shows exactly one at a time (`this.series = { id, name, createdBy }`); there is no "All" view and no series picker in any form.
+
+- **Startup**: `_init()` → `_onAuthStateChange()` → signed out or in no series: the gate (`#gate`, `_showGate('signin' | 'waiting' | 'setup' | 'error')`); otherwise `_openSeries()` → `_start()` (the old init) → `_onSignedIn()`. The user's list is cached in `mm-my-series:<uid>` so the app opens at once and offline, then checked by `_refreshMySeries()`.
+- **Members** are equal: anyone can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they're waiting. Being removed (`watchRemoved()`) reloads to the gate. Any member can create a series; only its creator or the app admin can delete it.
+- **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
+- **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo and live rooms are open to any signed-in user.
+- **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`, `mm-singer-aliases`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
+- **First-time setup**: when the first series isn't in Firebase, the app admin's gate offers it (`setUpFirstSeries()`): everyone with a profile, sync access or an access request becomes a member, and `data/funds.json` moves to Firebase.
+- **Funds** (`series/<id>/funds`): `FundsLive.save()` writes only the changed houses/payments. A series without a cashier shows "Set up funds". GitHub write access (the shared PAT) is still granted separately in Settings.
 
 ## Browse modes: All / Listen / Watch
 
@@ -88,7 +104,7 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 ## Firebase
 
 Project: `melody-miracle`, region: `asia-southeast1`.
-DB paths: `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`.
+DB paths: `melody-miracle/series/<id>/{meta,members,invited,funds}`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`.
 
 ## Pitch vocabulary
 
@@ -112,23 +128,10 @@ Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` t
 
 `python scripts/fetch-mediacentre.py crawl` walks sssmediacentre.org's Listen sitemap and fetches (1 req/s, cached and resumable in `.mediacentre/`) the posts whose URL looks like a catalog title; `… write` matches them to bhajans (shared matcher: `scripts/bhajan_match.py`) and writes a `## Media Centre` section — `- **Prasanthi Mandir** (18 Oct 2005 · Students): [▶ Listen](mp3) · [Source](post)` lines that `build-bhajans.py` reads as `audio_tracks` with a `source` link. Kinds: Swami's Voice (`golden`, incl. bhajans He sang in discourses), Prasanthi Mandir (`mandir`: dated Mandir recordings, live sessions from 2024 on, students' albums), Album (`album`: devotees' albums), Instrumental, Karaoke and Bhajan Tutor (`tutorial`). Karaoke tracks and Bhajan Tutor lessons that Sai Rhythms also links (radiosai's copy of the same file, matched on the post's `file_name`) are kept here and their `## Audio` lines removed, since Sai Rhythms took them from the Media Centre. It also fills deity / raga / beat / tempo / pitch where a bhajan has none (never overwriting), and replaces the Sai Rhythms lyrics (the few posts that have them) and meaning with the Media Centre's, unless the bhajan takes them from YouTube — noted in the section. The player shows Swami's Voice / Prasanthi / Sai Rhythms as sources (in that order; the Sai Rhythms tab also holds albums and hand-added audio) and links each Media Centre recording to its post. sssbpt.org's MP3s are http-only (its https certificate is broken), so they can't play in the app and aren't used.
 
-## Auth gate pattern
-
-Protected write actions call `await this.requireAuth(reason)` at the top. If the user is not signed in, this shows a `modal-require-auth` dialog (in `index.html`) with the `reason` string and two buttons — **Go back** (returns `false`, caller bails) and **Sign in with Google** (triggers the Firebase Google popup, returns `true` on success). The underlying helper is `_openAuthRequiredDialog(reason)` which returns a Promise.
-
-Reasons passed per action:
-- Create/manage sessions → "Sign in to create or manage sessions"
-- Resume draft → "Sign in to resume your session"
-- Join session → "Sign in to join a session"
-- Add bhajan → "Sign in to add bhajans"
-- Claim host → "Sign in to claim host"
-- Edit mode → "Sign in to edit the session"
-- Toggle favourite → "Sign in to save favourites"
-
 ## Persistence flow
 
-1. Local draft → `localStorage` (key: `bm-draft-session`)
-2. Completed sessions → `localStorage` cache (key: `bm-sessions-v2`) + `data/sessions.json` committed to GitHub via `GitHubStore` (requires a PAT stored in localStorage)
+1. Local draft → `localStorage` (key: `bm-draft-session:<seriesId>`)
+2. Completed sessions → `localStorage` cache (key: `bm-sessions-v2:<seriesId>`) + `data/series/<slug>.json` committed to GitHub via `GitHubStore` (requires a PAT stored in localStorage)
    - Every `save()` records the session's pre-edit copy in `bm-pending-sessions` until a commit succeeds (`session-sync.js`); on load or a 409 the edits are merged onto the GitHub copy (per field and per bhajan entry, local wins a tie). Backfills pass `{ migration: true }` so they don't count as edits.
    - Deletions made while synced wait in `bm-pending-deletes` until a commit succeeds. `bm-synced-ids` lists every id the device has seen on GitHub: a cached session that was seen there but is gone now was deleted elsewhere, so it is dropped rather than re-uploaded (unless it has unsent edits). Never re-`save()` sessions missing after a load — that resurrects them.
    - Edits in the detail view are saved `{ local: true }` and uploaded by **Done**, **↑ Save** or leaving the page (`syncPending()`); any left over upload on the next load.
@@ -137,11 +140,11 @@ Reasons passed per action:
 ## Session management — key rules and constraints
 
 ### Session identity
-`id` and `roomCode` are both set to `_sessionRoomCode(series, date)` → `seriesslug-YYYY-MM-DD`. The slug is `series.toLowerCase().replace(/[^a-z0-9]/g,'')`. Same series + same date always produces the same ID; creating a duplicate is blocked with a redirect to the existing session.
+`id` and `roomCode` are both set to `_roomCode(date)` → `<seriesId>-YYYY-MM-DD`. The series id is `seriesId(name)`: `name.toLowerCase().replace(/[^a-z0-9]/g,'')`. Same series + same date always produces the same ID; creating a duplicate is blocked with a redirect to the existing session.
 
 ### Multiple sessions per series
 - **Same series, same date**: hard-blocked (deterministic ID collision).
-- **Same series, different dates**: fully allowed — no limit. Each session gets its own Firebase node and its own row in `data/sessions.json`.
+- **Same series, different dates**: fully allowed — no limit. Each session gets its own Firebase node and its own row in the series' file.
 
 ### Session form date constraints
 - Default: today's date.
@@ -152,7 +155,7 @@ Reasons passed per action:
 `this.liveState` and `this.live` are singletons — only one session can be actively hosted at a time. Starting a new session while one is active automatically backgrounds the running session (with a confirmation prompt) before opening the new session form.
 
 ### Background sessions
-`_bgSessions` (localStorage key `mm-bg-sessions`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Multiple sessions from different series can be backgrounded simultaneously. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Live Now probe covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
+`_bgSessions` (localStorage key `mm-bg-sessions:<seriesId>`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Several can be backgrounded at once; each series has its own list. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Live Now probe covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
 
 **Entry fields:**
 - `roomCode` — Firebase node key, used as the session identifier.
@@ -176,11 +179,11 @@ Reasons passed per action:
 | Backdated at creation | `'completed'` | — | Yes — `sessions.save()` |
 | Discarded | _(deleted)_ | _(Firebase cleaned)_ | Never |
 
-`data/sessions.json` and localStorage cache (`bm-sessions-v2`) only ever receive `status: 'completed'` sessions. A session in the draft (`bm-draft-session`) has `status: 'live'` and is not yet in the permanent store.
+The series' file and localStorage cache only ever receive `status: 'completed'` sessions. A session in the draft (`bm-draft-session`) has `status: 'live'` and is not yet in the permanent store.
 
 ### Host vs observer
 - **Host**: set by calling `live.host()`. Has exclusive control over Start/End/Discard/Background buttons and wake-lock. Writes all state changes to Firebase.
-- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over (behind auth gate). Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
 - Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only in app.js.
 
 ### My Sessions card variants
@@ -192,17 +195,5 @@ Three visually distinct card types in `_sessionHomeHTML()`:
 ### Confirm dialog
 `_confirm(title, body, confirmLabel, { danger })` — styled `Promise<boolean>` dialog using `#modal-confirm`. Replaces all native `window.confirm()` calls throughout app.js. The cancel button, close (✕), and overlay backdrop all resolve `false`; OK resolves `true`. Danger variant uses `btn-danger` on the confirm button.
 
-### Series storage (four sources merged)
-1. `mm-local-series` localStorage — series names created via "+ New Series" modal, device-local.
-2. `bm-sessions-v2` localStorage — unique `series` values from completed sessions via `knownSeries()`.
-3. `data/series.json` in the GitHub repo — committed by `GitHubStore._commitSeriesIndex()` after each sync.
-4. `data/series/<slug>.json` per-series files — sessions for that series only; not directly fetched by the app at runtime.
-
-`_fetchKnownSeries()` merges all four **plus** the active `liveState.series` and any draft's series, ensuring a brand-new series is always present in the join modal even before it's been committed anywhere.
-
-### Slug divergence (intentional)
-`_seriesSlug(name)` strips all non-alphanumeric characters (e.g. `"Thursday Satsang"` → `"thursdaysatsang"`). This is used in **Firebase room codes** (`thursdaysatsang-2026-08-17`).
-
-`GitHubStore._slugify(name)` replaces non-alphanumeric characters with hyphens (e.g. `"Thursday Satsang"` → `"thursday-satsang"`). This is used in **GitHub file paths** (`data/series/thursday-satsang.json`).
-
-The two slugs serve different namespaces and must never be derived from each other.
+### Two series slugs (intentional)
+`seriesId(name)` (series.js) strips all non-alphanumeric characters (`"Thursday Satsang"` → `thursdaysatsang`): the Firebase key and **room code** prefix. `seriesPath(name)` (store.js) keeps word breaks as hyphens: the **GitHub file** `data/series/thursday-satsang.json`. Never derive one from the other. Ids are unique (the rules refuse to overwrite one), so paths are too.

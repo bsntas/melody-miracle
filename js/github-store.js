@@ -1,6 +1,8 @@
 // ─── GitHubStore ─────────────────────────────────────────────────────────────
-// Stores bhajan sessions as data/sessions.json committed directly to the
-// melody-miracle repo on the main branch via the GitHub Contents API.
+// Stores one series' sessions as data/series/<slug>.json, committed directly to
+// the melody-miracle repo on the main branch via the GitHub Contents API. Each
+// series has its own file, so groups never touch (or wait for) each other's.
+// Also commits the bhajan catalog, which all series share.
 //
 // Design:
 //   - localStorage is the immediate write-through cache (fast, offline)
@@ -9,7 +11,8 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending } from './session-sync.js?v=20261222.4';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, scoped } from './session-sync.js?v=20261222.5';
+import { seriesPath } from './store.js?v=20261222.5';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -21,10 +24,7 @@ function _localDate(d) {
 const OWNER         = 'bsntas';
 const REPO          = 'melody-miracle';
 const BRANCH        = 'main';
-const SESSIONS_PATH = 'data/sessions.json';
 const BHAJANS_PATH  = 'data/bhajans.json';
-const FUNDS_PATH_GH = 'data/funds.json';
-const SERIES_DIR    = 'data/series';
 const API_BASE      = 'https://api.github.com';
 const CACHE_KEY     = 'bm-sessions-v2';          // same key as SessionStore
 const PAT_KEY       = 'bm-github-pat';
@@ -37,16 +37,13 @@ export class GitHubStore {
     return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
   }
 
-  constructor(pat) {
+  constructor(pat, series) {
     this._pat          = pat;
+    this.series        = series;                    // { id, name }
+    this._path         = seriesPath(series.name);
     this._sessions     = this._loadCache();
-    this._seriesFilter = null;
-    this._sha           = null;   // SHA of data/sessions.json
+    this._sha           = null;   // SHA of the series' file
     this._bhajansSha    = null;   // SHA of data/bhajans.json
-    this._fundsSha      = null;   // SHA of data/funds.json
-    this._seriesShas    = {};     // { seriesPath: sha } for per-series files
-    this._seriesIndexSha = null;  // SHA of data/series.json
-    this._dirtySeries  = new Set(); // series whose files need updating after next commit
     this._busy         = false;  // commit in-flight?
     this._dirty        = false;  // changed while commit was in-flight?
     this._commitTimer  = null;   // debounce timer for auto-commit
@@ -75,11 +72,8 @@ export class GitHubStore {
 
       // If this device has sessions or edits that GitHub doesn't, push them up
       const remoteIds = new Set(sessions.map(s => s.id));
-      const mergedIds = new Set(merged.map(s => s.id));
       const unsent = merged.filter(s => !remoteIds.has(s.id) || isPending(s.id));
       if (unsent.length || hasPending()) {
-        for (const s of [...unsent, ...sessions.filter(s => !mergedIds.has(s.id))])
-          if (s.series) this._dirtySeries.add(s.series);
         this._scheduleCommit(0, 'Sync local sessions to GitHub');
       }
 
@@ -91,9 +85,10 @@ export class GitHubStore {
         return this._sessions;
       }
       if (err.status === 404) {
-        // sessions.json doesn't exist yet — start empty (or use local cache)
+        // New series: the file is created by the first upload
         this._sha = null;
         this._setSync('ok', 'No remote sessions yet');
+        if (hasPending()) this._scheduleCommit(0, 'Sync local sessions to GitHub');
         return this._sessions;
       }
       this._setSync('error', err.message || 'Sync failed');
@@ -115,7 +110,6 @@ export class GitHubStore {
     if (idx >= 0) this._sessions[idx] = { ...session };
     else          this._sessions.push({ ...session });
     this._saveCache();
-    if (session.series) this._dirtySeries.add(session.series);
     if (local) { this._setSync('pending'); } else { this._scheduleCommit(30000); }
   }
 
@@ -124,32 +118,21 @@ export class GitHubStore {
     this._sessions = this._sessions.filter(s => s.id !== id);
     if (session) trackDeletes([session]);
     this._saveCache();
-    if (session?.series) this._dirtySeries.add(session.series);
     this._scheduleCommit(0);  // immediate — user explicitly confirmed
   }
 
-  // Delete all sessions for a series and sync to GitHub.
-  async deleteSeries(series) {
+  // Delete the series' whole history file.
+  async deleteAll() {
     clearTimeout(this._commitTimer);
     this._commitTimer = null;
-    this._busy = false;
-
-    const hadSessions = this._sessions.some(s => s.series === series);
-    trackDeletes(this._sessions.filter(s => s.series === series));
-    this._sessions = this._sessions.filter(s => s.series !== series);
-    if (this._knownSeries) this._knownSeries.delete(series);
-    this._saveCache();
-
-    this._setSync('syncing');
-    try {
-      const ops = [this._deleteSeriesFile(series), this._commitSeriesIndex()];
-      if (hadSessions) ops.unshift(this._commitToGitHub(`Delete series "${series}"`));
-      await Promise.all(ops);
-      this._setSync('ok', `Synced ${new Date().toLocaleTimeString()}`);
-    } catch (e) {
-      this._setSync('error', e.message || 'Sync failed');
-      throw e;
-    }
+    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${this._path}?ref=${BRANCH}`, null, undefined, 'no-store');
+    if (res.status === 404) return; // never uploaded
+    if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
+    const { sha } = await res.json();
+    const del = await this._api('DELETE', `/repos/${OWNER}/${REPO}/contents/${this._path}`, {
+      message: `Delete series "${this.series.name}" [${new Date().toISOString().slice(0, 10)}]`, sha, branch: BRANCH,
+    });
+    if (!del.ok) throw new Error(`GitHub write error: ${del.status}`);
   }
 
   // Force an immediate GitHub commit (cancels any pending debounce timer).
@@ -169,15 +152,22 @@ export class GitHubStore {
     return true;
   }
 
+  // Upload what's left and wait for it (within reason) before leaving the series
+  async flush(ms = 8000) {
+    this.syncPending();
+    const until = Date.now() + ms;
+    while (this._busy && Date.now() < until) await new Promise(r => setTimeout(r, 100));
+  }
+
   // Draft (session in progress) — local only, no commit needed
-  saveDraft(s)  { try { localStorage.setItem('bm-draft-session', JSON.stringify(s)); } catch {} }
-  getDraft()    { try { return JSON.parse(localStorage.getItem('bm-draft-session')); } catch { return null; } }
-  clearDraft()  { try { localStorage.removeItem('bm-draft-session'); } catch {} }
+  saveDraft(s)  { try { localStorage.setItem(scoped('bm-draft-session'), JSON.stringify(s)); } catch {} }
+  getDraft()    { try { return JSON.parse(localStorage.getItem(scoped('bm-draft-session'))); } catch { return null; } }
+  clearDraft()  { try { localStorage.removeItem(scoped('bm-draft-session')); } catch {} }
 
   // ── Analytics (identical to SessionStore) ────────────────────────────────────
 
   stats() {
-    const sessions      = this._activeSessions;
+    const sessions      = this._sessions;
     const total         = sessions.length;
     const allBhajans    = sessions.flatMap(s => s.bhajans || []);
     const totalBhajans  = allBhajans.length;
@@ -190,7 +180,7 @@ export class GitHubStore {
 
   topBhajans(n = 10) {
     const counts = {}; const titles = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || [])) {
         counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
         titles[e.bhajan_id] = this._title(e);
@@ -201,7 +191,7 @@ export class GitHubStore {
 
   bhajanSungCounts() {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if (e.bhajan_id) counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
     return counts;
@@ -209,7 +199,7 @@ export class GitHubStore {
 
   bhajanHistory(bhajanId) {
     const rows = [];
-    for (const s of [...this._activeSessions].sort((a,b) => b.date.localeCompare(a.date))) {
+    for (const s of [...this._sessions].sort((a,b) => b.date.localeCompare(a.date))) {
       for (const e of (s.bhajans || [])) {
         if (e.bhajan_id === bhajanId) {
           rows.push({
@@ -227,7 +217,7 @@ export class GitHubStore {
 
   topSingers(n = 10) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         for (const name of (e.singers || (e.singer ? [e.singer] : [])))
           counts[name] = (counts[name] || 0) + 1;
@@ -237,7 +227,7 @@ export class GitHubStore {
 
   deityDistribution() {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if (e.bhajan_deity)
           e.bhajan_deity.split(/[,/]/).map(d=>d.trim()).filter(Boolean)
@@ -253,7 +243,7 @@ export class GitHubStore {
       const d = new Date(now); d.setDate(d.getDate()-i);
       days[_localDate(d)] = 0;
     }
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       if (days[s.date] !== undefined) days[s.date]++;
     return Object.entries(days).map(([date,count])=>({ date, count }));
   }
@@ -277,7 +267,7 @@ export class GitHubStore {
       const month    = monday.toLocaleDateString('en-IN', { month: 'short' });
       weeks.push({ startKey, endKey, label: fmt(monday), month, count: 0 });
     }
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       const w = weeks.find(w => s.date >= w.startKey && s.date <= w.endKey);
       if (w) w.count += (s.bhajans || []).length;
     }
@@ -296,7 +286,7 @@ export class GitHubStore {
       const month = d.toLocaleDateString('en-IN', { month: 'short' });
       months.push({ startKey, endKey, label, month, count: 0 });
     }
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       const m = months.find(m => s.date >= m.startKey && s.date <= m.endKey);
       if (m) m.count += (s.bhajans || []).length;
     }
@@ -305,7 +295,7 @@ export class GitHubStore {
 
   singerHistory(name) {
     const hasSinger = e => (e.singers || (e.singer ? [e.singer] : [])).includes(name);
-    const sessions = this._activeSessions
+    const sessions = this._sessions
       .filter(s => (s.bhajans||[]).some(hasSinger))
       .sort((a,b)=>b.date.localeCompare(a.date));
     const bhajans = sessions.flatMap(s =>
@@ -325,7 +315,7 @@ export class GitHubStore {
 
   singerUsualPitch(name) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans||[]))
         if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.pitch)
           counts[e.pitch]=(counts[e.pitch]||0)+1;
@@ -333,7 +323,7 @@ export class GitHubStore {
   }
 
   singerBhajanPitch(name, bhajanId) {
-    for (const s of [...this._activeSessions].reverse()) {
+    for (const s of [...this._sessions].reverse()) {
       const e = (s.bhajans||[]).find(e=>
         (e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_id===bhajanId);
       if (e?.pitch) return e.pitch;
@@ -343,7 +333,7 @@ export class GitHubStore {
 
   allSingerNames() {
     const names = new Set();
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       (s.bhajans||[]).forEach(e =>
         (e.singers || (e.singer ? [e.singer] : [])).forEach(n => names.add(n)));
     return [...names].sort();
@@ -351,7 +341,7 @@ export class GitHubStore {
 
   allSingersWithStats(fromDate = null) {
     const singers = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
         for (const name of (e.singers || (e.singer ? [e.singer] : []))) {
@@ -375,7 +365,7 @@ export class GitHubStore {
 
   singerDeityStats(name) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || []))
         if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_deity)
           e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
@@ -387,7 +377,7 @@ export class GitHubStore {
 
   coSingers(name) {
     const counts = {};
-    for (const s of this._activeSessions)
+    for (const s of this._sessions)
       for (const e of (s.bhajans || [])) {
         const names = e.singers || (e.singer ? [e.singer] : []);
         if (names.includes(name)) names.forEach(n => { if (n !== name) counts[n] = (counts[n] || 0) + 1; });
@@ -398,7 +388,7 @@ export class GitHubStore {
 
   topBhajansFrom(n = 5, fromDate = null) {
     const counts = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
         if (!e.bhajan_id) continue;
@@ -411,7 +401,7 @@ export class GitHubStore {
 
   topSingersFrom(n = 5, fromDate = null) {
     const counts = {};
-    for (const s of this._activeSessions) {
+    for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
         (e.singers || (e.singer ? [e.singer] : [])).forEach(name => { counts[name] = (counts[name] || 0) + 1; });
@@ -420,27 +410,10 @@ export class GitHubStore {
       .map(([name, count]) => ({ name, count }));
   }
 
-  knownSeries() {
-    const s = new Set();
-    for (const sess of this._sessions) if (sess.series) s.add(sess.series);
-    return [...s].sort();
-  }
-
-  setSeriesFilter(series) { this._seriesFilter = series || null; }
-
-  get _activeSessions() {
-    if (!this._seriesFilter) return this._sessions;
-    return this._sessions.filter(s => s.series === this._seriesFilter);
-  }
-
-  activeAll() {
-    return [...this._activeSessions].sort((a, b) => b.date.localeCompare(a.date));
-  }
-
   // ── GitHub API ────────────────────────────────────────────────────────────────
 
   async _fetchFromGitHub(signal) {
-    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${SESSIONS_PATH}?ref=${BRANCH}`, null, signal, 'no-store');
+    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${this._path}?ref=${BRANCH}`, null, signal, 'no-store');
     if (res.status === 404) { const e = new Error('Not found'); e.status = 404; throw e; }
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
@@ -449,12 +422,13 @@ export class GitHubStore {
   }
 
   async _commitToGitHub(message = 'Update bhajan sessions') {
+    // The series' name goes in the message, so the history shows whose change it was
     const json = JSON.stringify(this._sessions, null, 2);
     const content = btoa(unescape(encodeURIComponent(json)));
-    const body = { message: `${message} [${new Date().toISOString().slice(0,10)}]`, content, branch: BRANCH };
+    const body = { message: `${message} (${this.series.name}) [${new Date().toISOString().slice(0,10)}]`, content, branch: BRANCH };
     if (this._sha) body.sha = this._sha;
 
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${SESSIONS_PATH}`, body);
+    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${this._path}`, body);
 
     // 422 without a SHA: the first load failed (e.g. offline), so we never got one
     if (res.status === 409 || (res.status === 422 && !this._sha)) {
@@ -496,8 +470,6 @@ export class GitHubStore {
     if (this._busy) { this._dirty = true; return; }
     this._busy = true;
     this._dirty = false;
-    const seriesSnapshot = new Set(this._dirtySeries);
-    this._dirtySeries.clear();
     this._setSync('syncing');
     this._commitToGitHub(message)
       .then(() => {
@@ -509,127 +481,15 @@ export class GitHubStore {
           this._dirty = false;
           this._scheduleCommit(30000);
         }
-        // Write per-series files and update the series index (fire-and-forget)
-        for (const series of seriesSnapshot) {
-          this._commitSeriesFile(series).catch(() => {});
-        }
-        this._commitSeriesIndex().catch(() => {});
       })
       .catch(err => {
         this._busy = false;
         this._dirty = false;
-        // Restore dirty series so they're retried on next commit
-        for (const s of seriesSnapshot) this._dirtySeries.add(s);
         this._setSync('error', err.message || 'Sync failed');
       });
   }
 
-  // ── Per-series files ──────────────────────────────────────────────────────────
-
-  _slugify(name) {
-    return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'unnamed';
-  }
-
-  _seriesPath(series) {
-    return `${SERIES_DIR}/${this._slugify(series)}.json`;
-  }
-
-  async _commitSeriesFile(series) {
-    const sessions = this._sessions.filter(s => s.series === series);
-    if (sessions.length === 0) {
-      return this._deleteSeriesFile(series);
-    }
-    const path = this._seriesPath(series);
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(sessions, null, 2))));
-    let sha = this._seriesShas[path] || null;
-
-    // If we don't have the SHA, try to fetch it (file may already exist)
-    if (!sha) {
-      const r = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`);
-      if (r.ok) { const d = await r.json(); sha = d.sha; this._seriesShas[path] = sha; }
-    }
-
-    const body = {
-      message: `Update ${series} sessions [${new Date().toISOString().slice(0, 10)}]`,
-      content,
-      branch: BRANCH,
-      ...(sha ? { sha } : {}),
-    };
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${path}`, body);
-    if (res.status === 409) {
-      // Conflict: re-fetch SHA and retry once
-      const r = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`);
-      if (r.ok) {
-        const d = await r.json();
-        this._seriesShas[path] = d.sha;
-        return this._commitSeriesFile(series);
-      }
-    }
-    if (res.ok) {
-      const d = await res.json();
-      this._seriesShas[path] = d.content?.sha;
-    }
-  }
-
-  async _deleteSeriesFile(series) {
-    const path = this._seriesPath(series);
-    const sha = this._seriesShas[path] ||
-      await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`)
-        .then(r => r.ok ? r.json().then(d => d.sha) : null).catch(() => null);
-    if (!sha) return; // File doesn't exist
-    await this._api('DELETE', `/repos/${OWNER}/${REPO}/contents/${path}`, {
-      message: `Delete series "${series}" [${new Date().toISOString().slice(0, 10)}]`,
-      sha,
-      branch: BRANCH,
-    });
-    delete this._seriesShas[path];
-  }
-
-  // Add a series name immediately so observers can discover it within ~30 s via
-  // the existing _loadOpenSessions() auto-refresh, even before any session is completed.
-  addSeries(name) {
-    if (!name) return;
-    if (!this._knownSeries) this._knownSeries = new Set();
-    this._knownSeries.add(name);
-    this._commitSeriesIndex().catch(() => {});
-  }
-
-  // Keeps data/series.json in sync with all series present in this._sessions
-  // plus any series added via addSeries() (newly created, not yet completed).
-  async _commitSeriesIndex() {
-    const allSeries = [...new Set([
-      ...this._sessions.map(s => s.series).filter(Boolean),
-      ...(this._knownSeries || []),
-    ])].sort();
-    const path = 'data/series.json';
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(allSeries, null, 2))));
-    let sha = this._seriesIndexSha;
-
-    if (!sha) {
-      const r = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`);
-      if (r.ok) { const d = await r.json(); sha = d.sha; this._seriesIndexSha = sha; }
-    }
-
-    const body = {
-      message: `Update series index [${new Date().toISOString().slice(0, 10)}]`,
-      content,
-      branch: BRANCH,
-      ...(sha ? { sha } : {}),
-    };
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${path}`, body);
-    if (res.status === 409) {
-      const r = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${path}?ref=${BRANCH}`);
-      if (r.ok) {
-        const d = await r.json();
-        this._seriesIndexSha = d.sha;
-        return this._commitSeriesIndex();
-      }
-    }
-    if (res.ok) {
-      const d = await res.json();
-      this._seriesIndexSha = d.content?.sha;
-    }
-  }
+  // ── Bhajan catalog (shared by all series) ───────────────────────────────────
 
   // Fetch the blob SHA for data/bhajans.json using the Git Trees API.
   // The Contents API GET fails for files >1 MB, so we walk the tree instead.
@@ -676,56 +536,6 @@ export class GitHubStore {
     this._bhajansSha = data.content?.sha;
   }
 
-  // ── Funds ─────────────────────────────────────────────────────────────────────
-
-  async fetchFunds() {
-    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${FUNDS_PATH_GH}?ref=${BRANCH}`);
-    if (res.status === 404) return { cashier: 'anishalingsey1994@gmail.com', payments: [] };
-    if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
-    const data = await res.json();
-    this._fundsSha = data.sha;
-    return JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g, '')))));
-  }
-
-  async commitFunds(fundsData, message = 'Update funds', _retried = false) {
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(fundsData, null, 2))));
-    const body = {
-      message: `${message} [${new Date().toISOString().slice(0, 10)}]`,
-      content,
-      branch: BRANCH,
-      ...(this._fundsSha ? { sha: this._fundsSha } : {}),
-    };
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${FUNDS_PATH_GH}`, body);
-    if (res.status === 409 || res.status === 422) {
-      if (_retried) {
-        const err = await res.json().catch(() => ({}));
-        throw new Error(err.message || `GitHub conflict: ${res.status}`);
-      }
-      // Conflict: fetch the current remote state, merge our new payments on top, then retry once.
-      // Without merging, a stale local fundsData would silently overwrite payments committed
-      // from another device or tab since this session's last load.
-      const r = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${FUNDS_PATH_GH}?ref=${BRANCH}`);
-      if (r.ok) {
-        const d = await r.json();
-        this._fundsSha = d.sha;
-        const remote = JSON.parse(decodeURIComponent(escape(atob(d.content.replace(/\n/g, '')))));
-        const remoteIds = new Set((remote.payments || []).map(p => p.id));
-        const newPayments = (fundsData.payments || []).filter(p => !remoteIds.has(p.id));
-        fundsData.payments = [...(remote.payments || []), ...newPayments];
-        fundsData.cashier  = remote.cashier;
-      } else {
-        this._fundsSha = null;
-      }
-      return this.commitFunds(fundsData, message, true);
-    }
-    if (!res.ok) {
-      const err = await res.json().catch(() => ({}));
-      throw new Error(err.message || `GitHub write error: ${res.status}`);
-    }
-    const data = await res.json();
-    this._fundsSha = data.content?.sha;
-  }
-
   _api(method, path, body, signal, cache) {
     return fetch(`${API_BASE}${path}`, {
       method,
@@ -747,11 +557,11 @@ export class GitHubStore {
   // ── Cache ─────────────────────────────────────────────────────────────────────
 
   _loadCache() {
-    try { return JSON.parse(localStorage.getItem(CACHE_KEY)) || []; } catch { return []; }
+    try { return JSON.parse(localStorage.getItem(scoped(CACHE_KEY))) || []; } catch { return []; }
   }
 
   _saveCache() {
-    try { localStorage.setItem(CACHE_KEY, JSON.stringify(this._sessions)); } catch {}
+    try { localStorage.setItem(scoped(CACHE_KEY), JSON.stringify(this._sessions)); } catch {}
   }
 
   _setSync(status, message) {

@@ -1,9 +1,11 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.4';
-import { GitHubStore } from './github-store.js?v=20261222.4';
-import { LiveSession, listOpenSessions } from './live.js?v=20260811.3';
+import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.5';
+import { GitHubStore } from './github-store.js?v=20261222.5';
+import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
-import { FundsLive } from './funds-live.js?v=20260903.1';
+import { FundsLive } from './funds-live.js?v=20261222.5';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261222.5';
+import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
 
@@ -178,7 +180,10 @@ class App {
 
   constructor() {
     this.bhajans   = new BhajanStore();
-    this.sessions  = new SessionStore();  // replaced by GitHubStore if PAT set
+    this.sessions  = null;       // the open series' SessionStore, or GitHubStore with a PAT (_openSeries)
+    this.series    = null;       // { id, name, createdBy } of the open series; null while on the gate
+    this._mySeries = [];         // every series this user belongs to
+    this._dir      = null;       // SeriesDirectory for the signed-in user
     this.live           = null;  // LiveSession instance when active
     this.liveState      = null;  // current live session state (host or observer)
     this._liveObservers = [];    // observer details list kept by host
@@ -212,39 +217,28 @@ class App {
     } catch {}
 
     // Funds
-    this._fundsData    = null;   // { cashier, rate, startWeek, households[], payments[] } from GitHub
+    this._fundsData    = null;   // { cashier, rate, startWeek, households[], payments[] } from Firebase
     this._fundsPending = [];     // pending submissions from Firebase
     this._fundsMonth   = null;   // YYYY-MM filter (null = current month)
     this._fundsLive    = null;   // FundsLive instance
     this._fundsLoaded  = false;
+    this._singerAliases = {};    // { aliasName -> canonicalName }
+    this._bgSessions    = [];    // backgrounded sessions: [{roomCode, label, series, date}]
     this._fundsTab     = 'weekly';  // 'weekly' | 'transactions'
     this._fundsPicker  = null;   // { prefix, editId, selected:Set<weekKey> } for the open pay/submit modal
-
-    // Series filter (null = all series)
-    try {
-      this._selectedSeries = localStorage.getItem('mm-series-filter') || null;
-    } catch { this._selectedSeries = null; }
-
-    // Locally-created series names (persisted until browser data cleared)
-    try {
-      this._localSeries = JSON.parse(localStorage.getItem('mm-local-series') || '[]');
-    } catch { this._localSeries = []; }
-
-    // Singer aliases: { aliasName -> canonicalName }
-    try {
-      this._singerAliases = JSON.parse(localStorage.getItem('mm-singer-aliases') || '{}');
-    } catch { this._singerAliases = {}; }
-
-    // Backgrounded sessions: [{roomCode, label, series, date}]
-    // Persists across page reloads; auto-cleaned when dates expire.
-    try {
-      this._bgSessions = JSON.parse(localStorage.getItem('mm-bg-sessions') || '[]');
-    } catch { this._bgSessions = []; }
 
     this._init();
   }
 
-  async _init() {
+  // Nothing opens until we know who this is and which series they're in:
+  // _onAuthStateChange() → the gate, or _openSeries() → _start()
+  _init() {
+    this._initTheme();
+    this._bindGate();
+    this._initAuth();
+  }
+
+  async _start() {
     let bhajansOk = true;
     let pat;
     try {
@@ -257,15 +251,14 @@ class App {
       // Upgrade to GitHub-backed store if a PAT is saved
       pat = GitHubStore.getPat();
       if (pat) {
-        const ghStore = new GitHubStore(pat);
-        ghStore.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
-        this.sessions = ghStore;
+        this._useGitHub(pat);
         document.getElementById('loading-text').textContent = 'Syncing sessions…';
         try { await this.sessions.load(); } catch (e) { console.warn('GitHub sync failed on startup:', e); }
       } else {
-        // No PAT: load public sessions.json in the background — never block app startup
-        this.sessions.load().then(changed => {
-          if (changed) { this._initSeriesFilter(); this._route(); }
+        // No PAT: load the series' public file in the background — never block app startup
+        const store = this.sessions;
+        store.load().then(changed => {
+          if (changed && this.sessions === store) this._route();
         });
       }
 
@@ -275,6 +268,7 @@ class App {
       this._bindGlobal();
       this._bindSettings();
       this._bindFunds();
+      this._bindSeriesPage();
       this._initKeyboardAdjust();
     } catch (e) {
       console.error('App init error:', e);
@@ -283,7 +277,7 @@ class App {
     }
     this._updateSyncIndicator(pat ? this.sessions.syncStatus : 'local');
     if (!bhajansOk) this._toast('Bhajan catalog failed to load — browse & search unavailable', 'error');
-    this._initSeriesFilter();
+    this._renderSeriesName();
     this._route();
     window.addEventListener('hashchange', e => {
       this._route();
@@ -293,8 +287,13 @@ class App {
     this._initInstallPrompt();
     this._cleanupExpiredBgSessions();
     this._updateBgBadge();
-    this._initAuth();
     if (bhajansOk) this._initBhajanRefresh();
+  }
+
+  _useGitHub(pat) {
+    const store = new GitHubStore(pat, this.series);
+    store.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
+    this.sessions = store;
   }
 
   // Pull bhajan edits straight from the repo instead of waiting for GitHub Pages
@@ -401,7 +400,7 @@ class App {
   }
 
   _saveAliases() {
-    localStorage.setItem('mm-singer-aliases', JSON.stringify(this._singerAliases));
+    localStorage.setItem(scoped('mm-singer-aliases'), JSON.stringify(this._singerAliases));
   }
 
   _addAlias(fromName, toName) {
@@ -466,7 +465,7 @@ class App {
     const hash = this._viewHash().slice(1) || 'dashboard';
     const [view, param] = hash.split('/');
 
-    const views = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds'];
+    const views = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds', 'series'];
     views.forEach(v => document.getElementById(`view-${v}`)?.classList.remove('active'));
 
     const viewEl = document.getElementById(`view-${view}`);
@@ -476,14 +475,7 @@ class App {
       el.classList.toggle('active', el.dataset.view === view);
     });
 
-    // Series strip is shown on the dashboard and all its analytics sub-views so
-    // the filter context is always visible and the stats stay consistent.
-    const dashboardViews = new Set(['dashboard', 'singers', 'sung', 'singer', 'browse']);
-    if (dashboardViews.has(view)) {
-      this._renderSeriesStrip();
-    } else {
-      document.getElementById('series-strip')?.classList.add('hidden');
-    }
+    if (view !== 'series') this._closeSeriesPage();
 
     if (view !== 'browse') this._closeWatch();
 
@@ -509,6 +501,7 @@ class App {
         if (!this._fundsLoaded) this._loadFunds();
         else this._renderFunds();
         break;
+      case 'series':        this._openSeriesPage(); break;
     }
 
     if (pendingBhajan) this._openBhajanModal(pendingBhajan);
@@ -531,241 +524,377 @@ class App {
     this._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
   }
 
-  // ─── Series Filter ────────────────────────────────────────────────────────
+  // ─── Series ───────────────────────────────────────────────────────────────
+  // The app shows one series at a time (this.series). Its sessions, singers,
+  // funds and device storage are all its own, so switching is a clean reload
+  // rather than an attempt to swap everything in place.
 
-  _initSeriesFilter() {
-    const allSeries = this.sessions.knownSeries();
-    const draft = this.sessions.getDraft?.();
-
-    // If a series is already selected (restored from localStorage), keep it —
-    // it may belong to a live draft session not yet in knownSeries().
-    // Only auto-select if there is genuinely no preference saved.
-    // Default is "All" (null); only override when there's an in-progress draft.
-    if (!this._selectedSeries) {
-      let stored = null;
-      try { stored = localStorage.getItem('mm-series-filter'); } catch {}
-      if (stored !== null) {
-        // Any stored value (including "") is an explicit choice — respect it.
-        // stored === "" means "All" → _selectedSeries stays null.
-        this._selectedSeries = stored || null;
-      } else if (draft?.series) {
-        // No stored preference and a draft is in progress — highlight its series.
-        this._selectedSeries = draft.series;
-      }
-      // Otherwise: no stored preference, no draft → default "All" (null).
-    }
-
-    this.sessions.setSeriesFilter(this._selectedSeries);
-    this._renderSeriesStrip();
-    // Background-fetch data/series.json so the strip shows series that exist on
-    // GitHub but haven't been completed locally yet (e.g. observer joining a new series).
-    this._fetchKnownSeries().then(() => this._renderSeriesStrip()).catch(() => {});
-  }
-
-  _setSeriesFilter(series) {
-    this._selectedSeries = series || null;
-    try { localStorage.setItem('mm-series-filter', this._selectedSeries || ''); } catch {}
-    this.sessions.setSeriesFilter(this._selectedSeries);
-    this._renderSeriesStrip();
-    this._route();
-    // Persist selection to user profile so it roams across devices.
-    // When "All" is selected (series falsy), clear the stored preference so the
-    // other device doesn't re-apply a named series on next login.
-    if (series) {
-      this._saveSeriesPreference(series);
-    } else {
-      this._clearSeriesPreference();
-    }
-  }
-
-  async _saveSeriesPreference(series) {
-    const user = this.auth?.currentUser;
-    if (!user || !this._userProfile) return;
-    const existing = this._userProfile.preferredSeries || [];
-    if (existing[0] === series) return; // already at front, nothing to do
-    const updated = [series, ...existing.filter(s => s !== series)];
-    const profile = { ...this._userProfile, preferredSeries: updated };
-    try {
-      await this.auth.saveProfile(user.uid, profile);
-      this._userProfile = profile;
-    } catch { /* non-critical */ }
-  }
-
-  async _clearSeriesPreference() {
-    const user = this.auth?.currentUser;
-    if (!user || !this._userProfile) return;
-    if (!this._userProfile.preferredSeries?.length) return;
-    const profile = { ...this._userProfile, preferredSeries: [] };
-    try {
-      await this.auth.saveProfile(user.uid, profile);
-      this._userProfile = profile;
-    } catch { /* non-critical */ }
-  }
-
-  _renderSeriesStrip() {
-    const strip = document.getElementById('series-strip');
-    if (!strip) return;
-    const sel = this._selectedSeries;
-    let allSeries = this.sessions.knownSeries();
-    // Merge locally-created series (persisted in localStorage, survive until
-    // browser data is cleared — independent of which series is currently active).
-    for (const s of this._localSeries) {
-      if (!allSeries.includes(s)) allSeries.push(s);
-    }
-    // Include series fetched from data/series.json (covers remote/observer devices
-    // that haven't completed any sessions locally for a given series).
-    for (const s of (this._remoteSeries || [])) {
-      if (!allSeries.includes(s)) allSeries.push(s);
-    }
-    // Also include the draft's series (live session in progress).
-    const draftSeries = this.sessions.getDraft?.()?.series;
-    if (draftSeries && !allSeries.includes(draftSeries)) allSeries.push(draftSeries);
-    // Also include the currently selected series (catches edge cases).
-    if (sel && !allSeries.includes(sel)) allSeries.push(sel);
-    // Sort by session count descending; ties broken alphabetically.
-    const counts = {};
-    for (const s of this.sessions.all()) if (s.series) counts[s.series] = (counts[s.series] || 0) + 1;
-    allSeries.sort((a, b) => (counts[b] || 0) - (counts[a] || 0) || a.localeCompare(b));
-    strip.classList.remove('hidden');
-    const pillsEl = document.getElementById('series-pills');
-
-    const seriesPillHtml = (s) => {
-      const active = s === sel;
-      if (active) {
-        return `<span class="series-pill series-pill-active">${escHtml(s)}</span>`;
-      }
-      return `<button class="series-pill" data-series="${escHtml(s)}">${escHtml(s)}</button>`;
-    };
-
-    if (allSeries.length === 0) {
-      strip.classList.add('hidden');
+  // onAuthStateChanged: fires once at startup, then on sign-in / sign-out
+  _onAuthStateChange(user) {
+    if (this.series) { // app is open
+      if (user?.uid !== this._dir.user.uid) this._leaveApp();
       return;
     }
-    // For 1 or more series: always show an "All" pill so the active-state accurately
-    // reflects the filter (null → All active) and the user can always opt out of a filter.
-    pillsEl.innerHTML =
-      `<button class="series-pill${!sel ? ' series-pill-active' : ''}" data-series="">All</button>` +
-      allSeries.map(s => seriesPillHtml(s)).join('');
-    pillsEl.querySelectorAll('.series-pill[data-series]').forEach(btn => {
-      btn.addEventListener('click', () => this._setSeriesFilter(btn.dataset.series));
+    this._stopGateWatch();
+    if (!user) { this._dir = null; this._showGate('signin'); return; }
+    this._dir = new SeriesDirectory(user);
+    // Open straight from the last known list; check it in the background
+    const cached = this._dir.cached();
+    if (cached.length) this._openSeries(cached).then(() => this._refreshMySeries());
+    else this._checkAccess();
+  }
+
+  async _checkAccess() {
+    const dir = this._dir;
+    this._stopGateWatch();
+    this._showGate('checking');
+    try {
+      const mine = await this._inTime(dir.mine());
+      if (dir !== this._dir || this.series) return;
+      if (mine.length) { this._openSeries(mine); return; }
+      if (this.auth.isAdmin() && !await this._inTime(dir.firstSeriesExists())) { this._showGate('setup'); return; }
+      if (dir !== this._dir) return;
+      this._showGate('waiting');
+      this._gateWatch = dir.watchAccess(() => this._checkAccess());
+    } catch (e) {
+      console.warn('Series check failed:', e);
+      if (dir === this._dir) this._showGate('error');
+    }
+  }
+
+  _inTime(promise, ms = 15000) {
+    return Promise.race([promise, new Promise((_, no) => setTimeout(() => no(new Error('Timed out')), ms))]);
+  }
+
+  _stopGateWatch() {
+    this._gateWatch?.();
+    this._gateWatch = null;
+  }
+
+  async _openSeries(mine) {
+    const user = this._dir.user;
+    let last = null;
+    try { last = localStorage.getItem(`mm-series:${user.uid}`); } catch {}
+    this._mySeries = mine;
+    this.series = mine.find(s => s.id === last) || mine[0];
+
+    const { id } = this.series;
+    setSeriesScope(id, { adopt: id === FIRST_SERIES.id ? FIRST_SERIES.name : null });
+    const read = (key, empty) => { try { return JSON.parse(localStorage.getItem(scoped(key))) || empty; } catch { return empty; } };
+    this._singerAliases = read('mm-singer-aliases', {});
+    this._bgSessions    = read('mm-bg-sessions', []);
+    this.sessions = new SessionStore(this.series);
+
+    this._showGate(null);
+    await this._start();
+
+    this._dir.watchRemoved(id, () => {
+      // Leaving or deleting shows here before the server has confirmed it
+      if (!this._leavingSeries) this._exitSeries(`You're no longer in "${this.series.name}"`);
+    });
+    this._dir.watchInvites(() => this._refreshMySeries());
+    this._onSignedIn(user);
+  }
+
+  _exitSeries(msg) {
+    this._dir.forget(this.series.id);
+    this._notice(msg);
+    history.replaceState(null, '', '#dashboard');
+    location.reload();
+  }
+
+  // Pick up series this user was added to, or removed from, since the list was saved
+  async _refreshMySeries() {
+    if (this._refreshingSeries) return;
+    this._refreshingSeries = true;
+    try {
+      const before = new Set(this._mySeries.map(s => s.id));
+      const mine = await this._dir.mine();
+      if (!mine.some(s => s.id === this.series.id)) { location.reload(); return; }
+      this._mySeries = mine;
+      const added = mine.filter(s => !before.has(s.id));
+      if (added.length) this._toast(`You've been added to "${added[0].name}"`, 'success');
+      this._renderSeriesName();
+      this._renderSeriesPage();
+    } catch { /* offline: carry on with the saved list */ } finally {
+      this._refreshingSeries = false;
+    }
+  }
+
+  // Signed out, or signed in as someone else
+  _leaveApp() {
+    // The saved playlist stays with the account: drop it from this device
+    try { sessionStorage.removeItem('mm-playlist'); } catch {}
+    history.replaceState(null, '', '#dashboard');
+    location.reload();
+  }
+
+  // A toast to show after the reload
+  _notice(msg) { try { sessionStorage.setItem('mm-notice', msg); } catch {} }
+
+  _showNotice() {
+    try {
+      const msg = sessionStorage.getItem('mm-notice');
+      sessionStorage.removeItem('mm-notice');
+      if (msg) this._toast(msg);
+      return !!msg;
+    } catch { return false; }
+  }
+
+  async _switchSeries(id) {
+    const to = this._mySeries.find(s => s.id === id);
+    if (!to || id === this.series.id) return;
+    if (this.liveState && this.live) this._backgroundSession({ silent: true }); // waits in My Sessions
+    this._toast(`Opening "${to.name}"…`);
+    await this.sessions.flush?.();
+    try { localStorage.setItem(`mm-series:${this._dir.user.uid}`, id); } catch {}
+    history.replaceState(null, '', '#dashboard');
+    location.reload();
+  }
+
+  _renderSeriesName() {
+    document.getElementById('series-name').textContent = this.series.name;
+  }
+
+  // ── The gate: what's on screen while no series is open ──────────────────────
+
+  _bindGate() {
+    document.getElementById('gate').addEventListener('click', e => {
+      const act = e.target.closest('[data-gate]')?.dataset.gate;
+      if (act === 'signin')  this._handleSignIn();
+      if (act === 'signout') this.auth?.signOut();
+      if (act === 'retry')   this._dir ? this._checkAccess() : location.reload();
+      if (act === 'setup')   this._setUpFirstSeries();
+      if (act === 'share')   this._shareGateEmail();
     });
   }
 
-  _addLongPress(el, seriesOrCb) {
-    const MS = 600;
-    let timer = null, startX = 0, startY = 0;
-    const invoke = () => typeof seriesOrCb === 'function'
-      ? seriesOrCb()
-      : this._confirmDeleteSeries(seriesOrCb);
-    const trigger = () => {
-      timer = null;
-      el.classList.remove('series-pill-pressing');
-      invoke();
-    };
-    const start = (e) => {
-      if (e.button === 2) return;
-      startX = e.clientX; startY = e.clientY;
-      el.classList.add('series-pill-pressing');
-      timer = setTimeout(trigger, MS);
-    };
-    const cancel = () => {
-      clearTimeout(timer); timer = null;
-      el.classList.remove('series-pill-pressing');
-    };
-    el.addEventListener('pointerdown', start);
-    el.addEventListener('pointerup', cancel);
-    el.addEventListener('pointercancel', cancel);
-    el.addEventListener('pointermove', (e) => {
-      if (!timer) return;
-      const dx = e.clientX - startX, dy = e.clientY - startY;
-      if (dx * dx + dy * dy > 100) cancel();
+  _showGate(state) {
+    const gate = document.getElementById('gate');
+    const loading = document.getElementById('loading-screen');
+    gate.classList.toggle('hidden', !state || state === 'checking');
+    loading.style.display = !state || state === 'checking' ? '' : 'none';
+    if (state === 'checking') document.getElementById('loading-text').textContent = 'Finding your series…';
+    if (!state) document.getElementById('loading-text').textContent = 'Loading bhajans…';
+    if (!state || state === 'checking') return;
+
+    const email = this._dir?.user.email || '';
+    const signOut = `<button class="btn btn-ghost btn-sm" data-gate="signout">Use another account</button>`;
+    document.getElementById('gate-body').innerHTML = {
+      signin: `
+        <p class="gate-text">Bhajans, sessions and singers for your satsang. Sign in to open your series.</p>
+        <button class="btn btn-primary btn-block" data-gate="signin">Sign in with Google</button>`,
+      waiting: `
+        <h2 class="gate-heading">You're not in a series yet</h2>
+        <p class="gate-text">Ask anyone in your series to add you with this email:</p>
+        <div class="gate-email">${escHtml(email)}</div>
+        <button class="btn btn-primary btn-block" data-gate="share">${navigator.share ? 'Send it to them' : 'Copy email'}</button>
+        <p class="gate-hint">The app opens by itself once you're added.</p>
+        ${signOut}`,
+      setup: `
+        <h2 class="gate-heading">Set up ${escHtml(FIRST_SERIES.name)}</h2>
+        <p class="gate-text">This creates the series, makes everyone who has signed in so far a member, and moves its funds over. Session history stays where it is.</p>
+        <button class="btn btn-primary btn-block" data-gate="setup">Set up series</button>
+        ${signOut}`,
+      error: `
+        <h2 class="gate-heading">Couldn't check your series</h2>
+        <p class="gate-text">Check your connection and try again.${this.auth?.isAdmin() ? ' If this keeps happening, make sure the rules in firebase-access-rules.json are published.' : ''}</p>
+        <button class="btn btn-primary btn-block" data-gate="retry">Try again</button>
+        ${this._dir ? signOut : ''}`,
+    }[state];
+    this._showNotice();
+  }
+
+  async _shareGateEmail() {
+    const email = this._dir?.user.email || '';
+    try {
+      if (navigator.share) await navigator.share({ text: `Please add me to your series on Melody Miracle: ${email}` });
+      else { await navigator.clipboard.writeText(email); this._toast('Email copied', 'success'); }
+    } catch { /* closed the share sheet */ }
+  }
+
+  async _setUpFirstSeries() {
+    const btn = document.querySelector('[data-gate="setup"]');
+    btn.disabled = true; btn.textContent = 'Setting up…';
+    try {
+      const res = await fetch('./data/funds.json', { cache: 'no-store' });
+      if (!res.ok && res.status !== 404) throw new Error(`Could not read the funds (${res.status})`);
+      const n = await this._dir.setUpFirstSeries(res.ok ? await res.json() : null);
+      this._notice(`Series ready with ${n} member${n !== 1 ? 's' : ''}`);
+      this._checkAccess();
+    } catch (e) {
+      this._toast(`Setup failed: ${e.message || 'please try again'}`, 'error');
+      btn.disabled = false; btn.textContent = 'Set up series';
+    }
+  }
+
+  // ── Series page (#series): members, adding people, switching ────────────────
+
+  _bindSeriesPage() {
+    document.getElementById('series-add-form').addEventListener('submit', e => { e.preventDefault(); this._addMember(); });
+    document.getElementById('btn-new-series').addEventListener('click', () => this._openNewSeriesModal());
+    document.getElementById('btn-series-leave').addEventListener('click', () => this._leaveSeries());
+    document.getElementById('btn-series-delete').addEventListener('click', () => this._deleteSeries());
+    document.getElementById('series-mine').addEventListener('click', e => {
+      const id = e.target.closest('[data-switch-series]')?.dataset.switchSeries;
+      if (id) this._switchSeries(id);
     });
-    el.addEventListener('contextmenu', (e) => {
-      e.preventDefault(); cancel(); invoke();
+    document.getElementById('series-people').addEventListener('click', e => {
+      const { removeUid, cancelKey } = e.target.closest('button')?.dataset || {};
+      if (removeUid) this._removeMember(removeUid);
+      if (cancelKey) this._cancelInvite(cancelKey);
     });
   }
 
-  async _openNewSeriesModal() {
-    if (!await this._warnNoPat('This new series')) return;
+  _openSeriesPage() {
+    this._renderSeriesPage();
+    if (this._peopleUnsub) return;
+    this._peopleUnsub = this._dir.watchPeople(this.series.id,
+      people => { this._people = people; this._renderSeriesPage(); },
+      () => {
+        if (!this._people) document.getElementById('series-people').innerHTML = '<p class="text-muted text-small">Could not load the members.</p>';
+      });
+  }
+
+  _closeSeriesPage() {
+    this._peopleUnsub?.();
+    this._peopleUnsub = null;
+  }
+
+  _renderSeriesPage() {
+    if (!document.getElementById('view-series').classList.contains('active')) return;
+    const me = this._dir.user.uid;
+    document.getElementById('series-title').textContent = this.series.name;
+
+    const others = this._mySeries.filter(s => s.id !== this.series.id);
+    document.getElementById('series-mine').innerHTML = others.map(s => `
+      <button class="series-row series-row-link" data-switch-series="${escHtml(s.id)}">
+        <span class="series-row-main"><span class="series-row-name">${escHtml(s.name)}</span></span>
+        <span class="series-row-go">Open ${ICONS.chevronRight}</span>
+      </button>`).join('');
+    document.getElementById('series-mine-section').classList.toggle('hidden', !others.length);
+    document.getElementById('btn-series-delete').classList.toggle('hidden',
+      this.series.createdBy !== me && !this.auth.isAdmin());
+
+    if (!this._people) return;
+    const label = p => p.name || p.email || 'Member';
+    const members = [...this._people.members].sort((a, b) => label(a).localeCompare(label(b)));
+    const invited = [...this._people.invited].sort((a, b) => a.email.localeCompare(b.email));
+    document.getElementById('series-count').textContent = members.length;
+    document.getElementById('btn-series-leave').classList.toggle('hidden', members.length < 2);
+    document.getElementById('series-people').innerHTML = members.map(p => {
+      const hue = this._singerHue(label(p));
+      return `
+      <div class="series-row">
+        <span class="series-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,30%)">${escHtml(label(p)[0].toUpperCase())}</span>
+        <span class="series-row-main">
+          <span class="series-row-name">${escHtml(label(p))}${p.uid === me ? ' <span class="series-you">You</span>' : ''}</span>
+          ${p.email && p.email !== label(p) ? `<span class="series-row-sub">${escHtml(p.email)}</span>` : ''}
+        </span>
+        ${p.uid === me ? '' : `<button class="btn btn-ghost btn-sm" data-remove-uid="${escHtml(p.uid)}" aria-label="Remove ${escHtml(label(p))}">Remove</button>`}
+      </div>`;
+    }).join('') + invited.map(p => `
+      <div class="series-row">
+        <span class="series-avatar series-avatar-invited">${ICONS.clock}</span>
+        <span class="series-row-main">
+          <span class="series-row-name">${escHtml(p.email)}</span>
+          <span class="series-row-sub">Added · hasn't signed in yet</span>
+        </span>
+        <button class="btn btn-ghost btn-sm" data-cancel-key="${escHtml(p.key)}" aria-label="Cancel for ${escHtml(p.email)}">Cancel</button>
+      </div>`).join('');
+  }
+
+  async _addMember() {
+    const input = document.getElementById('series-add-email');
+    const email = input.value.trim().toLowerCase();
+    if (!isEmail(email)) { this._toast('Enter their Google email', 'warn'); return; }
+    if (this._people?.members.some(p => p.email?.toLowerCase() === email)) { this._toast('They\'re already in this series', 'warn'); return; }
+    const btn = document.getElementById('btn-series-add');
+    btn.disabled = true;
+    try {
+      await this._dir.add(this.series, email);
+      input.value = '';
+      this._toast(`${email} can now sign in to this series`, 'success');
+    } catch (e) {
+      this._toast('Could not add them. Please try again', 'error');
+    } finally { btn.disabled = false; }
+  }
+
+  async _removeMember(uid) {
+    const p = this._people?.members.find(m => m.uid === uid);
+    if (!p) return;
+    const name = p.name || p.email || 'this person';
+    if (!await this._confirm(`Remove ${name}?`,
+      `They won't be able to open "${this.series.name}" until someone adds them again. Their past bhajans stay in the history.`,
+      'Remove', { danger: true })) return;
+    try { await this._dir.remove(this.series.id, uid); this._toast(`${name} removed`); }
+    catch { this._toast('Could not remove them. Please try again', 'error'); }
+  }
+
+  async _cancelInvite(key) {
+    try { await this._dir.cancelInvite(this.series.id, key); }
+    catch { this._toast('Could not cancel. Please try again', 'error'); }
+  }
+
+  async _leaveSeries() {
+    if (!await this._confirm(`Leave "${this.series.name}"?`,
+      'You\'ll need someone in the series to add you back.', 'Leave', { danger: true })) return;
+    await this.sessions.flush?.();
+    this._leavingSeries = true;
+    try {
+      await this._dir.remove(this.series.id, this._dir.user.uid);
+      this._exitSeries(`You left "${this.series.name}"`);
+    } catch {
+      this._leavingSeries = false;
+      this._toast('Could not leave. Please try again', 'error');
+    }
+  }
+
+  _openNewSeriesModal() {
     document.getElementById('mnewseries-name').value = '';
     this._openModal('modal-new-series');
     setTimeout(() => document.getElementById('mnewseries-name').focus(), 100);
   }
 
-  _submitNewSeries() {
-    const name = document.getElementById('mnewseries-name').value.trim();
+  async _submitNewSeries() {
+    const name = document.getElementById('mnewseries-name').value.trim().replace(/\s+/g, ' ');
+    const id = seriesId(name);
     if (!name) { this._toast('Please enter a series name', 'error'); return; }
-
-    const newSlug = this._seriesSlug(name);
-    const allKnown = [...new Set([...this._localSeries, ...this.sessions.knownSeries()])];
-
-    // Block names that share a room-code slug with an existing series — they would
-    // collide in Firebase (same series+date → same room code).
-    const slugCollision = allKnown.find(s => s !== name && this._seriesSlug(s) === newSlug);
-    if (slugCollision) {
-      this._toast(`'${slugCollision}' already uses an equivalent name`, 'error');
-      return;
-    }
-
-    this._closeModal('modal-new-series');
-    // Only add to _localSeries if the name isn't already tracked anywhere.
-    if (!allKnown.includes(name)) {
-      this._localSeries.push(name);
-      try { localStorage.setItem('mm-local-series', JSON.stringify(this._localSeries)); } catch {}
-      // Commit the new series to GitHub immediately so observers can discover it
-      // within ~30 s via the existing Live Now auto-refresh.
-      this.sessions.addSeries(name);
-    }
-    this._setSeriesFilter(name);
-  }
-
-  _confirmDeleteSeries(series) {
-    const count = this.sessions.all().filter(s => s.series === series).length;
-    const hasPat = this.sessions instanceof GitHubStore;
-    const syncNote = this.sessions.deleteSeries && this.sessions.constructor?.name !== 'SessionStore'
-      ? ' Synced data will be removed from GitHub.'
-      : '';
-    document.getElementById('mdel-series-name').textContent = series;
-    document.getElementById('mdel-session-count').textContent =
-      count === 0 ? 'no sessions' : `${count} session${count !== 1 ? 's' : ''}`;
-    document.getElementById('mdel-sync-note').textContent = syncNote;
-    this._pendingDeleteSeries = series;
-    this._openModal('modal-del-series');
-  }
-
-  async _executeDeleteSeries() {
-    const series = this._pendingDeleteSeries;
-    if (!series) return;
-    this._pendingDeleteSeries = null;
-    this._closeModal('modal-del-series');
-
-    // Remove from locally-tracked series
-    this._localSeries = this._localSeries.filter(s => s !== series);
-    try { localStorage.setItem('mm-local-series', JSON.stringify(this._localSeries)); } catch {}
-
-    // Clear any draft that belongs to this series
-    if (this.sessions.getDraft?.()?.series === series) this.sessions.clearDraft?.();
-
+    if (!id) { this._toast('Use at least one English letter or number in the name', 'error'); return; }
+    const btn = document.getElementById('btn-mnewseries-create');
+    btn.disabled = true;
     try {
-      await this.sessions.deleteSeries?.(series);
-    } catch {
-      this._toast(`Could not sync deletion to GitHub`, 'error');
+      const series = await this._dir.create(name);
+      this._closeModal('modal-new-series');
+      this._mySeries = [...this._mySeries, series];
+      this._dir._cache(this._mySeries);
+      this._switchSeries(id);
+    } catch (e) {
+      const taken = /permission.?denied/i.test(`${e.code} ${e.message}`);
+      this._toast(taken ? 'That name is already taken. Try another' : 'Could not create the series. Please try again', 'error');
+    } finally { btn.disabled = false; }
+  }
+
+  // Creator or app admin only
+  async _deleteSeries() {
+    const { id, name } = this.series;
+    if (!(this.sessions instanceof GitHubStore)) {
+      this._toast('Turn on GitHub sync in Settings first, so its history can be deleted too', 'warn');
       return;
     }
-
-    // Drop from in-memory remote-series cache so the strip and home page
-    // don't re-show the series before the next _fetchKnownSeries() call.
-    if (this._remoteSeries) this._remoteSeries = this._remoteSeries.filter(s => s !== series);
-
-    // Switch away from the deleted series
-    if (this._selectedSeries === series) {
-      const remaining = [...this.sessions.knownSeries(), ...this._localSeries].filter(s => s !== series);
-      this._setSeriesFilter(remaining[0] || null);
-    } else {
-      this._renderSeriesStrip();
-      this._route();
+    const n = this.sessions.all().length;
+    if (!await this._confirm(`Delete "${name}"?`,
+      `Its ${n} session${n !== 1 ? 's' : ''}, members and funds are deleted for everyone. This cannot be undone.`,
+      'Delete series', { danger: true })) return;
+    this._leavingSeries = true;
+    try {
+      await this.sessions.deleteAll();
+      await this._dir.destroy(id);
+      this._exitSeries(`"${name}" deleted`);
+    } catch (e) {
+      this._leavingSeries = false;
+      this._toast(`Could not delete the series: ${e.message}`, 'error');
     }
-    this._toast(`"${series}" deleted`, 'success');
   }
 
   // ─── Refresh ──────────────────────────────────────────────────────────────
@@ -775,7 +904,6 @@ class App {
     if (btn) { btn.disabled = true; btn.classList.add('spinning'); }
     try {
       await this.sessions.load(true);
-      this._initSeriesFilter();
       this._route();
       this._toast('Data refreshed', 'success');
     } catch {
@@ -813,8 +941,6 @@ class App {
   }
 
   _bindGlobal() {
-    this._initTheme();
-
     // Refresh button
     document.getElementById('btn-refresh')?.addEventListener('click', () => this._refreshData());
 
@@ -841,7 +967,7 @@ class App {
     this._initPlaylist();
 
     // History
-    document.getElementById('btn-add-backdated')?.addEventListener('click', () => this._openNewSession(this._selectedSeries, true));
+    document.getElementById('btn-add-backdated')?.addEventListener('click', () => this._openNewSession(true));
     document.getElementById('btn-history-back')?.addEventListener('click', () => {
       location.hash = this._historyBackTo || '#dashboard';
       this._historyBackTo = null;
@@ -948,13 +1074,6 @@ class App {
     document.getElementById('mnewseries-name')?.addEventListener('keydown', e => { if (e.key === 'Enter') this._submitNewSeries(); });
     document.getElementById('modal-new-series')?.addEventListener('click', e => {
       if (e.target === document.getElementById('modal-new-series')) this._closeModal('modal-new-series');
-    });
-    // Delete Series modal
-    document.getElementById('btn-mdel-close')?.addEventListener('click', () => this._closeModal('modal-del-series'));
-    document.getElementById('btn-mdel-cancel')?.addEventListener('click', () => this._closeModal('modal-del-series'));
-    document.getElementById('btn-mdel-confirm')?.addEventListener('click', () => this._executeDeleteSeries());
-    document.getElementById('modal-del-series')?.addEventListener('click', e => {
-      if (e.target === document.getElementById('modal-del-series')) this._closeModal('modal-del-series');
     });
     // Add Bhajan modal
     document.getElementById('mab-close')?.addEventListener('click', () => this._closeModal('modal-add-bhajan'));
@@ -1443,7 +1562,7 @@ class App {
     // Migrate row: show if there are local sessions not on GitHub
     // (show whenever we're not using GitHub store, as a convenience)
     const migrateRow = document.getElementById('settings-migrate-row');
-    const localSessions = new SessionStore().all();
+    const localSessions = new SessionStore(this.series).all();
     migrateRow.classList.toggle('hidden', !(localSessions.length && !pat));
 
     // Singer alias management
@@ -1515,10 +1634,7 @@ class App {
 
     // Save PAT and switch to GitHub store
     GitHubStore.setPat(rawVal);
-    const ghStore = new GitHubStore(rawVal);
-    ghStore.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
-
-    this.sessions = ghStore;
+    this._useGitHub(rawVal);
     this._updateSyncIndicator('syncing');
 
     // Initial load from GitHub: merges with this device's sessions and pushes any
@@ -1552,7 +1668,7 @@ class App {
       'Disconnect'
     )) return;
     GitHubStore.clearPat();
-    this.sessions = new SessionStore();
+    this.sessions = new SessionStore(this.series);
     this._updateSyncIndicator('local');
     this._closeModal('modal-settings');
     this._toast('Disconnected from GitHub');
@@ -1565,9 +1681,7 @@ class App {
     try {
       const pat = await this.auth.fetchGithubPat();
       if (!pat) return;
-      const ghStore = new GitHubStore(pat);
-      ghStore.onSyncChange = (status, msg) => this._onSyncChange(status, msg);
-      this.sessions = ghStore;
+      this._useGitHub(pat);
       this._updateSyncIndicator('syncing');
       try { await this.sessions.load(); } catch (e) { console.warn('Firebase PAT GitHub sync failed:', e); }
     } catch (_e) {
@@ -1598,7 +1712,7 @@ class App {
         // Currently connected — verify PAT is still readable (not revoked)
         const pat = await this.auth.fetchGithubPat();
         if (!pat) {
-          this.sessions = new SessionStore();
+          this.sessions = new SessionStore(this.series);
           this._updateSyncIndicator('local');
           this._toast('GitHub sync access has been revoked', 'warn');
         }
@@ -1901,7 +2015,7 @@ class App {
       : '<p class="text-muted text-small">No sessions yet</p>';
 
     // Recent sessions
-    const recent = this.sessions.activeAll().slice(0, 4);
+    const recent = this.sessions.all().slice(0, 4);
     document.getElementById('dash-recent-sessions').innerHTML = recent.length
       ? recent.map(s => this._sessionCardHTML(s)).join('')
       : `<div class="empty-state"><div class="empty-icon">${ICONS.calendarLg}</div><p>No sessions recorded yet. Start one!</p></div>`;
@@ -1963,50 +2077,16 @@ class App {
     return h > 0 ? `${h}h ${m}m` : `${m}m`;
   }
 
-  _seriesSlug(name) {
-    // Strips all non-alphanumeric chars. Intentionally different from GitHubStore._slugify
-    // (which replaces with hyphens) — the two slugs serve different namespaces: this produces
-    // Firebase room codes like "thursdaysatsang-2026-08-17"; _slugify produces GitHub file
-    // paths like data/series/thursday-satsang.json. Never derive one from the other.
-    return (name || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-  }
+  // A session's id and Firebase room: one per series per date
+  _roomCode(date) { return `${this.series.id}-${date}`; }
 
-  _sessionRoomCode(series, date) {
-    const slug = this._seriesSlug(series);
-    return slug ? `${slug}-${date}` : date;
-  }
-
-  async _fetchKnownSeries() {
-    const series = new Set(this.sessions.knownSeries?.() || []);
-    // Include locally-created series that may not yet have any completed sessions
-    // or committed data/series.json entries (e.g. a brand-new series with only a draft).
-    (this._localSeries || []).forEach(s => series.add(s));
-    // Include the active session and any draft so the Join modal and Live Now probe
-    // see a brand-new series immediately, before any GitHub sync runs.
-    if (this.liveState?.series) series.add(this.liveState.series);
-    const draft = this.sessions.getDraft?.();
-    if (draft?.series) series.add(draft.series);
-    try {
-      const res = await fetch('./data/series.json');
-      if (res.ok) {
-        const defaults = await res.json();
-        if (Array.isArray(defaults)) defaults.forEach(s => series.add(s));
-      }
-    } catch {}
-    const result = [...series].sort();
-    this._remoteSeries = result; // keep strip in sync with GitHub-sourced series
-    return result;
-  }
-
-  _populateSeriesSelect(select, series, includeNew) {
-    const opts = series.map(s => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('');
-    const newOpt = includeNew ? '<option value="__new__">— New series —</option>' : '';
-    select.innerHTML = opts + newOpt;
-    if (series.length) {
-      const preferred = this._selectedSeries && series.includes(this._selectedSeries)
-        ? this._selectedSeries : series[0];
-      select.value = preferred;
-    }
+  // This series' open live sessions, yesterday to 6 days ahead (upcoming weekends)
+  _openRooms() {
+    return listOpenSessions(Array.from({ length: 8 }, (_, i) => {
+      const d = new Date();
+      d.setDate(d.getDate() + i - 1);
+      return this._roomCode(_localDate(d));
+    }));
   }
 
   _moveBhajanEntry(entryId, direction, bhajansArray) {
@@ -2467,7 +2547,7 @@ class App {
     }
     const ids = new Set();
     if (value === 'sung') {
-      for (const s of this.sessions.activeAll())
+      for (const s of this.sessions.all())
         for (const e of (s.bhajans || []))
           if (e.bhajan_id) ids.add(e.bhajan_id);
     } else {
@@ -2476,7 +2556,7 @@ class App {
         .filter(([, canon]) => canon === value)
         .map(([alias]) => alias);
       const allNames = new Set([value, ...aliases]);
-      for (const s of this.sessions.activeAll())
+      for (const s of this.sessions.all())
         for (const e of (s.bhajans || []))
           if ((e.singers || (e.singer ? [e.singer] : [])).some(n => allNames.has(n)))
             if (e.bhajan_id) ids.add(e.bhajan_id);
@@ -3625,7 +3705,7 @@ class App {
 
   _renderSung() {
     const titleEl = document.querySelector('#view-sung .page-title');
-    if (titleEl) titleEl.textContent = this._selectedSeries ? `${this._selectedSeries} — Bhajans Sung` : 'Sung Bhajans';
+    if (titleEl) titleEl.textContent = 'Sung Bhajans';
 
     this._bhajanCounts = this.sessions.bhajanSungCounts();
     const counts = this._bhajanCounts;
@@ -4337,7 +4417,6 @@ class App {
     //   1. Draft    — an incomplete form submit; not yet connected to Firebase.
     //   2. Host bg  — a session you own, backgrounded; Firebase node is alive.
     //   3. Observer — a session you joined (or edited) but do not own.
-    // No series filter applied here — all in-progress sessions are shown.
     const ownSessions = [];
     if (draft) {
       ownSessions.push({ roomCode: draft.roomCode, label: draft.label, series: draft.series, date: draft.date, isHost: true, _isDraft: true });
@@ -4402,21 +4481,11 @@ class App {
         </div>`;
     }).join('');
 
-    // Build per-series creation rows — include GitHub-sourced remote series so
-    // observers see series that have no local completed sessions yet.
-    const allSeries = [...new Set([
-      ...this.sessions.knownSeries(),
-      ...this._localSeries,
-      ...(this._remoteSeries || []),
-    ])].sort();
-    this._seriesSectionFingerprint = allSeries.join('|');
-
     return `
       <div class="session-home">
         <div class="session-section">
-          <div class="open-sessions-header">Series</div>
-          <div class="series-list" id="session-series-section">${this._seriesRowsHTML(allSeries)}</div>
-          <button class="series-new-card" id="btn-session-new-series">+ New Series</button>
+          <button class="btn btn-primary btn-block" id="btn-session-start">Start a session</button>
+          <a href="#history" class="session-home-past">${this.sessions.all().length} past sessions →</a>
         </div>
         <div class="open-sessions-section"${ownSessions.length ? '' : ' hidden'} id="my-sessions-section">
           <div class="open-sessions-header">My Sessions</div>
@@ -4429,94 +4498,15 @@ class App {
           </div>
         </div>
         <div class="session-home-actions" style="margin-top:0.25rem">
-          <button class="btn btn-outline btn-block" id="btn-session-join">Join by Series &amp; Date →</button>
+          <button class="btn btn-outline btn-block" id="btn-session-join">Join by Date →</button>
         </div>
       </div>`;
   }
 
-  _seriesRowsHTML(allSeries) {
-    if (allSeries.length === 0) {
-      return `<div class="series-empty-state">No series yet. Create one to get started.</div>`;
-    }
-    const counts = {};
-    for (const s of this.sessions.all()) {
-      if (s.series) counts[s.series] = (counts[s.series] || 0) + 1;
-    }
-    return allSeries.map(s => {
-      const n = counts[s] || 0;
-      const meta = n === 0 ? 'No sessions yet' : `${n} session${n !== 1 ? 's' : ''}`;
-      return `
-        <div class="series-card">
-          <div class="series-card-accent"></div>
-          <div class="series-card-content">
-            <button class="series-card-name" data-series-history="${escHtml(s)}">${escHtml(s)}</button>
-            <div class="series-card-meta">${escHtml(meta)}</div>
-          </div>
-          <div class="series-card-actions">
-            <div class="series-card-secondary">
-              <button class="series-delete-btn" data-delete-series="${escHtml(s)}" aria-label="Delete ${escHtml(s)}">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="3 6 5 6 21 6"/>
-                  <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/>
-                  <path d="M10 11v6M14 11v6"/>
-                  <path d="M9 6V4h6v2"/>
-                </svg>
-              </button>
-            </div>
-            <button class="series-more-btn" data-series-more="${escHtml(s)}" aria-label="More options for ${escHtml(s)}">···</button>
-            <button class="btn btn-sm btn-primary" data-start-series="${escHtml(s)}">+ Live</button>
-          </div>
-        </div>`;
-    }).join('');
-  }
-
-  // Bind event handlers for the series rows inside `container` (an Element or document).
-  // Safe to call again after an in-place innerHTML update — old listeners are gone with old nodes.
-  _bindSeriesRows(container) {
-    container.querySelectorAll('[data-start-series]').forEach(btn =>
-      btn.addEventListener('click', () => this._openNewSession(btn.dataset.startSeries, false))
-    );
-    container.querySelectorAll('[data-delete-series]').forEach(btn =>
-      btn.addEventListener('click', () => this._confirmDeleteSeries(btn.dataset.deleteSeries))
-    );
-    // Tap series name → navigate to its history.
-    container.querySelectorAll('[data-series-history]').forEach(nameBtn => {
-      const series = nameBtn.dataset.seriesHistory;
-      nameBtn.addEventListener('click', () => {
-        hideAllSecondary();
-        this._historyBackTo = '#session';
-        this._setSeriesFilter(series);
-        location.hash = '#history';
-      });
-    });
-    // ··· button → toggle the delete button for that card; dismiss others.
-    const hideAllSecondary = () =>
-      document.querySelectorAll('.series-card-secondary.visible')
-        .forEach(el => el.classList.remove('visible'));
-    container.querySelectorAll('[data-series-more]').forEach(btn => {
-      btn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const secondary = btn.closest('.series-card-actions').querySelector('.series-card-secondary');
-        const wasVisible = secondary.classList.contains('visible');
-        hideAllSecondary();
-        if (!wasVisible) secondary.classList.add('visible');
-      });
-    });
-    // Dismiss on outside tap — re-register so there's only ever one listener.
-    if (this._seriesSecondaryDismiss) {
-      document.removeEventListener('click', this._seriesSecondaryDismiss);
-    }
-    this._seriesSecondaryDismiss = (e) => {
-      if (!e.target.closest('.series-card')) hideAllSecondary();
-    };
-    document.addEventListener('click', this._seriesSecondaryDismiss);
-  }
-
   _bindSessionHome(draft) {
     document.getElementById('btn-session-join')?.addEventListener('click', () => this._openJoinModal());
-    document.getElementById('btn-session-new-series')?.addEventListener('click', () => this._openNewSeriesModal());
-
-    this._bindSeriesRows(document);
+    document.getElementById('btn-session-start')?.addEventListener('click', () => this._openNewSession());
+    document.querySelector('.session-home-past')?.addEventListener('click', () => { this._historyBackTo = '#session'; });
     document.querySelectorAll('[data-own-resume]').forEach(btn => {
       const roomCode = btn.dataset.ownResume;
       const isDraft = btn.dataset.ownIsDraft === '1';
@@ -4552,39 +4542,7 @@ class App {
     ]);
 
     try {
-      const allSeries = await this._fetchKnownSeries();
-
-      // If _fetchKnownSeries() returned new series not yet in the rendered list,
-      // update the series section in-place so the user sees them without a reload.
-      const sectionEl = document.getElementById('session-series-section');
-      if (sectionEl?.isConnected) {
-        const merged = [...new Set([
-          ...this.sessions.knownSeries(),
-          ...this._localSeries,
-          ...(this._remoteSeries || []),
-        ])].sort();
-        const fp = merged.join('|');
-        if (fp !== this._seriesSectionFingerprint) {
-          this._seriesSectionFingerprint = fp;
-          sectionEl.innerHTML = this._seriesRowsHTML(merged);
-          this._bindSeriesRows(sectionEl);
-        }
-      }
-
-      // Always probe all known series — Live Now is independent of the series strip filter.
-      const series = allSeries;
-      // Check yesterday through 6 days ahead — covers sessions created for upcoming weekends
-      const now = new Date();
-      const dates = Array.from({ length: 8 }, (_, i) => {
-        const d = new Date(now);
-        d.setDate(d.getDate() + i - 1);
-        return _localDate(d);
-      });
-      const codes = [...new Set(
-        dates.flatMap(date => series.map(s => this._sessionRoomCode(s, date)))
-      )];
-
-      const open = await listOpenSessions(codes);
+      const open = await this._openRooms();
 
       if (!el.isConnected) return;
 
@@ -4615,95 +4573,6 @@ class App {
     } catch {
       const el2 = document.getElementById('open-sessions-list');
       if (el2?.isConnected) el2.innerHTML = '<div class="open-sessions-empty">Could not check for active sessions</div>';
-    }
-  }
-
-  async _loadDashOpenSessions() {
-    const container = document.getElementById('dash-open-sessions');
-    if (!container) return;
-
-    const draft = this.sessions.getDraft();
-    const draftCode = draft?.roomCode || null;
-    // Build a map of roomCode → {isHost, isDraft} for sessions known locally
-    const ownMap = new Map();
-    if (draftCode) ownMap.set(draftCode, { isHost: true, isDraft: true });
-    for (const s of (this._bgSessions || [])) {
-      if (!ownMap.has(s.roomCode)) ownMap.set(s.roomCode, { isHost: s.isHost === true, isDraft: false });
-    }
-
-    try {
-      const allSeries = await this._fetchKnownSeries();
-      // Always probe all series — Live Now is independent of the series strip filter.
-      const series = allSeries;
-
-      const now = new Date();
-      const dates = Array.from({ length: 8 }, (_, i) => {
-        const d = new Date(now);
-        d.setDate(d.getDate() + i - 1);
-        return _localDate(d);
-      });
-      const codes = [...new Set(
-        dates.flatMap(date => series.map(s => this._sessionRoomCode(s, date)))
-      )];
-
-      const open = await listOpenSessions(codes);
-
-      if (!container.isConnected) return;
-
-      if (!open.length) {
-        container.classList.add('hidden');
-        return;
-      }
-
-      container.classList.remove('hidden');
-      container.innerHTML = `
-        <div class="dash-open-sessions-header">
-          <span class="dash-open-sessions-title">Open Sessions</span>
-          <a href="#session" class="section-link">Session →</a>
-        </div>
-        <div class="open-sessions-list">
-          ${open.map(({ code, state }) => {
-            const own = ownMap.get(code);
-            const actionLabel = own
-              ? (own.isHost ? 'Resume →' : 'Rejoin →')
-              : 'Join →';
-            const noAction = own?.isDraft && !own.isHost;
-            return `
-              <div class="open-session-card${noAction ? ' open-session-card--no-action' : ''}" data-code="${escHtml(code)}" data-own-is-host="${own?.isHost ? '1' : '0'}" data-own-is-draft="${own?.isDraft ? '1' : '0'}">
-                <div class="open-session-info">
-                  <div class="open-session-label">${escHtml(state.label || code)}</div>
-                  <div class="open-session-meta">
-                    <span class="live-dot"></span>
-                    ${state.phase === 'playing' ? 'Playing now' : 'In setup'}
-                    · ${escHtml(formatDate(state.date || ''))}
-                  </div>
-                </div>
-                ${noAction ? '' : `<span class="open-session-join">${actionLabel}</span>`}
-              </div>`;
-          }).join('')}
-        </div>
-      `;
-
-      container.querySelectorAll('.open-session-card:not(.open-session-card--no-action)').forEach(btn => {
-        const code = btn.dataset.code;
-        const isHost = btn.dataset.ownIsHost === '1';
-        const isDraft = btn.dataset.ownIsDraft === '1';
-        btn.addEventListener('click', () => {
-          if (isDraft) {
-            this._resumeDraftSession();
-          } else if (ownMap.has(code)) {
-            if (isHost) {
-              this._resumeBgSession(code);
-            } else {
-              this._joinSessionWithCode(code);
-            }
-          } else {
-            this._joinSessionWithCode(code);
-          }
-        });
-      });
-    } catch {
-      document.getElementById('dash-open-sessions')?.classList.add('hidden');
     }
   }
 
@@ -4817,8 +4686,7 @@ class App {
     // Bhajan title / full-row click → handled by persistent delegated listener in _bindGlobal.
 
     document.getElementById('btn-claim-host')?.addEventListener('click', async () => {
-      if (!await this.requireAuth('Sign in to claim host')) return;
-      this.live.claimHost();
+        this.live.claimHost();
       this._renderLiveSession(el);
     });
 
@@ -4835,7 +4703,6 @@ class App {
 
     if (!isPlaying) {
       document.getElementById('btn-live-edit-toggle')?.addEventListener('click', async () => {
-        if (!this._liveEditMode && !await this.requireAuth('Sign in to edit the session')) return;
         this._liveEditMode = !this._liveEditMode;
         this._renderLiveSession(el);
       });
@@ -5014,12 +4881,10 @@ class App {
   // ─── New Session Modal ────────────────────────────────────────────────────
 
   _sfIsBackdated = false;
-  _pendingDeleteSeries = null;
   _detailEditMode = false;
   _liveEditMode = false;
 
-  async _openNewSession(series = null, backdated = false) {
-    if (!await this.requireAuth('Sign in to create or manage sessions')) return;
+  async _openNewSession(backdated = false) {
     if (!await this._warnNoPat('This session')) return;
 
     // If a session is currently live, background it before starting a new one.
@@ -5056,15 +4921,6 @@ class App {
 
     this._sfIsBackdated = backdated;
 
-    // Populate series dropdown; pre-select the series this was opened from
-    const allSeries = [...new Set([...this.sessions.knownSeries(), ...this._localSeries])].sort();
-    const seriesSelect = document.getElementById('sf-series');
-    if (seriesSelect) {
-      seriesSelect.innerHTML = allSeries.length
-        ? allSeries.map(s => `<option value="${escHtml(s)}"${s === series ? ' selected' : ''}>${escHtml(s)}</option>`).join('')
-        : `<option value="">— no series yet —</option>`;
-    }
-
     const dateInput = document.getElementById('sf-date');
     if (dateInput) dateInput.value = todayISO();
 
@@ -5079,21 +4935,19 @@ class App {
   }
 
   _submitSessionForm() {
-    const series    = document.getElementById('sf-series')?.value || this._selectedSeries;
+    const series    = this.series.name;
     const backdated = this._sfIsBackdated;
-
-    if (!series) { this._toast('Please select a series', 'error'); return; }
 
     const date = document.getElementById('sf-date')?.value;
     if (!date) { this._toast('Please set a date', 'error'); return; }
 
     this._closeModal('modal-session-form');
 
-    const roomCode = this._sessionRoomCode(series, date);
+    const roomCode = this._roomCode(date);
 
     if (backdated) {
       if (this.sessions.get(roomCode)) {
-        this._toast('A session for this series on this date already exists', 'warn');
+        this._toast('A session on this date already exists', 'warn');
         location.hash = `#session-detail/${roomCode}`;
         return;
       }
@@ -5109,7 +4963,7 @@ class App {
     } else {
       // Live session
       if (this.sessions.get(roomCode)) {
-        this._toast('A session for this series on this date already exists', 'warn');
+        this._toast('A session on this date already exists', 'warn');
         location.hash = `#session-detail/${roomCode}`;
         return;
       }
@@ -5269,7 +5123,6 @@ class App {
   }
 
   async _resumeDraftSession(draft) {
-    if (!await this.requireAuth('Sign in to resume your session')) return;
     const sessionData = { ...draft, status: 'live' };
     // Pass resuming:true so host() checks Firebase first and won't overwrite
     // participant edits. Phase and bhajans are delivered via onStateChange once
@@ -5329,43 +5182,20 @@ class App {
 
   // ─── Join Session ─────────────────────────────────────────────────────────
 
-  async _openJoinModal() {
-    if (!await this.requireAuth('Sign in to join a session')) return;
-
-    const select = document.getElementById('mjoin-series');
-    const errEl  = document.getElementById('mjoin-fetch-error');
-    select.innerHTML = '<option value="" disabled selected>Loading…</option>';
-    errEl.style.display = 'none';
+  _openJoinModal() {
     document.getElementById('mjoin-date').value = todayISO();
-
     this._openModal('modal-join-session');
-    setTimeout(() => select.focus(), 100);
-
-    const series = await this._fetchKnownSeries();
-    if (!series.length) {
-      errEl.textContent = 'No series found yet. Ask the host for the session code.';
-      errEl.style.display = '';
-      select.innerHTML = '<option value="" disabled selected>No series available</option>';
-    } else {
-      this._populateSeriesSelect(select, series, false);
-      errEl.style.display = 'none';
-    }
+    setTimeout(() => document.getElementById('mjoin-date').focus(), 100);
   }
 
   _joinSession() {
-    const series = document.getElementById('mjoin-series').value;
-    const date   = document.getElementById('mjoin-date').value;
-
-    if (!series) { this._toast('Please select a series', 'error'); return; }
-    if (!date)   { this._toast('Please select a date', 'error'); return; }
-
-    const code = this._sessionRoomCode(series, date);
+    const date = document.getElementById('mjoin-date').value;
+    if (!date) { this._toast('Please select a date', 'error'); return; }
     this._closeModal('modal-join-session');
-    this._joinSessionWithCode(code);
+    this._joinSessionWithCode(this._roomCode(date));
   }
 
   async _joinSessionWithCode(code) {
-    if (!await this.requireAuth('Sign in to join a session')) return;
     // Detach any existing connection without destroying its Firebase node
     if (this.live) { this.live.detach(); this.live = null; }
 
@@ -5421,7 +5251,6 @@ class App {
   // ─── Add Bhajan Modal ─────────────────────────────────────────────────────
 
   async _openAddBhajanModal(preselect = null) {
-    if (!await this.requireAuth('Sign in to add bhajans')) return;
     this._mabSelected = preselect || null;
     this._mabStep = preselect ? 2 : 1;
 
@@ -5804,7 +5633,7 @@ class App {
 
   _saveBgSessions() {
     if (this._bgSessions.length > 10) this._bgSessions = this._bgSessions.slice(0, 10);
-    try { localStorage.setItem('mm-bg-sessions', JSON.stringify(this._bgSessions)); } catch {}
+    try { localStorage.setItem(scoped('mm-bg-sessions'), JSON.stringify(this._bgSessions)); } catch {}
     this._updateBgBadge();
   }
 
@@ -5828,7 +5657,6 @@ class App {
   async _resumeBgSession(roomCode) {
     const entry = this._bgSessions.find(s => s.roomCode === roomCode);
     if (!entry) return;
-    if (!await this.requireAuth('Sign in to resume your session')) return;
     // Seed from the snapshot so the UI is populated immediately; Firebase then
     // overwrites with authoritative state once the connection is established.
     const sessionData = entry.snapshot ? { ...entry.snapshot } : {
@@ -5970,13 +5798,13 @@ class App {
 
   _renderHistory() {
     const titleEl = document.querySelector('#view-history .page-title');
-    if (titleEl) titleEl.textContent = this._selectedSeries ? `${this._selectedSeries} — History` : 'Session History';
+    if (titleEl) titleEl.textContent = 'Session History';
     const backBtn = document.getElementById('btn-history-back');
     if (backBtn) backBtn.innerHTML = this._historyBackTo === '#session'
       ? `${ICONS.chevronLeft}Sessions`
       : `${ICONS.chevronLeft}Dashboard`;
 
-    const all = this.sessions.activeAll();
+    const all = this.sessions.all();
     const el  = document.getElementById('history-list');
 
     if (!all.length) {
@@ -6643,7 +6471,7 @@ class App {
 
   _renderSingers() {
     const titleEl = document.querySelector('#view-singers .page-title');
-    if (titleEl) titleEl.textContent = this._selectedSeries ? `${this._selectedSeries} — Singers` : 'All Singers';
+    if (titleEl) titleEl.textContent = 'Singers';
 
     const rawStats = this.sessions.allSingersWithStats();
 
@@ -6835,43 +6663,6 @@ class App {
 
   // ─── Auth ─────────────────────────────────────────────────────────────────
 
-  // Shows a dialog explaining why sign-in is needed. Resolves true if the user
-  // clicks "Sign in", false if they dismiss or click "Go back".
-  _openAuthRequiredDialog(reason = '') {
-    return new Promise(resolve => {
-      const modal = document.getElementById('modal-require-auth');
-      document.getElementById('mrauth-message').textContent =
-        reason || 'This feature requires you to be signed in.';
-
-      let settled = false;
-      const settle = (val) => {
-        if (settled) return;
-        settled = true;
-        modal.classList.add('hidden');
-        resolve(val);
-      };
-
-      document.getElementById('btn-mrauth-signin').onclick = () => settle(true);
-      document.getElementById('btn-mrauth-cancel').onclick  = () => settle(false);
-      document.getElementById('mrauth-close').onclick       = () => settle(false);
-      modal.onclick = (e) => { if (e.target === modal) settle(false); };
-
-      modal.classList.remove('hidden');
-    });
-  }
-
-  // Returns true if the user is (or becomes) signed in. Shows a confirmation
-  // dialog first so the user can opt out before the sign-in popup appears.
-  // Call with `if (!await this.requireAuth()) return;` at the top of any write
-  // action that requires an authenticated user.
-  async requireAuth(reason = '') {
-    if (this.auth?.currentUser) return true;
-    const confirmed = await this._openAuthRequiredDialog(reason);
-    if (!confirmed) return false;
-    try { await this._handleSignIn(); } catch { return false; }
-    return !!(this.auth?.currentUser);
-  }
-
   // Shows a non-blocking info modal when an action is taken without a GitHub PAT.
   // Resolves when dismissed so callers can `await` it before opening a form modal.
   // Returns true if the action should proceed, false if the user chose to set up sync instead.
@@ -6936,18 +6727,6 @@ class App {
     const textInp = document.getElementById('onboard-singer-new');
     if (textInp) textInp.value = '';
 
-    // Populate series selector
-    const seriesSelect = document.getElementById('onboard-series-select');
-    if (seriesSelect) {
-      const allSeries = this.sessions.knownSeries();
-      for (const s of this._localSeries) if (!allSeries.includes(s)) allSeries.push(s);
-      seriesSelect.innerHTML =
-        `<option value="">— Pick your series (optional) —</option>` +
-        allSeries.sort().map(s => `<option value="${escHtml(s)}">${escHtml(s)}</option>`).join('');
-      const prefSeries = this._userProfile?.preferredSeries?.[0] || this._selectedSeries;
-      if (prefSeries) seriesSelect.value = prefSeries;
-    }
-
     this._openModal('modal-onboarding');
     setTimeout(() => select?.focus(), 100);
   }
@@ -6959,32 +6738,20 @@ class App {
     const textInp  = document.getElementById('onboard-singer-new');
     const singerName = (textInp?.value.trim() || select?.value || '').trim();
     if (!singerName) { this._toast('Please enter or select a name', 'warn'); return; }
-    const seriesEl = document.getElementById('onboard-series-select');
-    const selectedSeries = seriesEl?.value || '';
-    const existingPreferred = this._userProfile?.preferredSeries || [];
-    const preferredSeries = selectedSeries
-      ? [selectedSeries, ...existingPreferred.filter(s => s !== selectedSeries)]
-      : existingPreferred;
-
     const profile = {
       singerName,
       displayName: user.displayName || '',
       email:       user.email       || '',
       photoURL:    user.photoURL    || '',
       updatedAt:   Date.now(),
-      ...(preferredSeries.length ? { preferredSeries } : {}),
     };
     try {
       await this.auth.saveProfile(user.uid, profile);
       this._userProfile = profile;
       this._closeModal('modal-onboarding');
       this._renderAuthButton(user);
-      // Apply selected series immediately
-      if (selectedSeries && selectedSeries !== this._selectedSeries) {
-        this._setSeriesFilter(selectedSeries);
-      } else {
-        this._route();
-      }
+      this._dir.rename(this.series.id, singerName).catch(() => {});
+      this._route();
       this._toast(`Singer name set to "${singerName}"`, 'success');
     } catch {
       this._toast('Could not save — please try again', 'error');
@@ -6997,27 +6764,19 @@ class App {
       this._bindAuth();
     } catch (e) {
       console.warn('Auth init failed:', e);
+      this._showGate('error');
     }
   }
 
   _bindAuth() {
-    document.getElementById('btn-auth')?.addEventListener('click', async () => {
-      if (this.auth?.currentUser) {
-        document.getElementById('auth-dropdown')?.classList.toggle('hidden');
-      } else {
-        if (!await this._confirm(
-          'Sign in with Google?',
-          'Your sessions, favourites, and live collaboration all require a Google account.',
-          'Sign in'
-        )) return;
-        await this._handleSignIn();
-      }
+    document.getElementById('btn-auth')?.addEventListener('click', () => {
+      document.getElementById('auth-dropdown')?.classList.toggle('hidden');
     });
 
     document.getElementById('btn-sign-out')?.addEventListener('click', async () => {
       document.getElementById('auth-dropdown')?.classList.add('hidden');
-      await this.auth?.signOut();
-      this._toast('Signed out');
+      await this.sessions?.flush?.();
+      await this.auth?.signOut(); // _onAuthStateChange goes back to the gate
     });
 
     document.getElementById('auth-favourites-link')?.addEventListener('click', e => {
@@ -7048,73 +6807,27 @@ class App {
     }
   }
 
-  async _onAuthStateChange(user) {
-    if (user) {
-      // Load profile first so _renderAuthButton can show singerName
-      try {
-        this._userProfile = await this.auth.loadProfile(user.uid);
-      } catch {
-        this._userProfile = null;
-      }
-      this._renderAuthButton(user);
-      // First sign-in or no singer name set — show onboarding
-      if (!this._userProfile?.singerName) {
-        this._openOnboardingModal();
-      } else {
-        // Apply series preference from profile across devices
-        const preferred = this._userProfile.preferredSeries;
-        if (preferred?.length) {
-          // Only override the local filter if the user hasn't already made a choice
-          // in this session (i.e. the localStorage value is absent or matches the profile).
-          // localStorage value of "" means the user explicitly chose "All" — don't override.
-          const localFilter = localStorage.getItem('mm-series-filter');
-          const localIsAll = localFilter === '';
-          if (!localIsAll && (!localFilter || localFilter === preferred[0])) {
-            this.sessions.setSeriesFilter(preferred[0]);
-            this._selectedSeries = preferred[0];
-            try { localStorage.setItem('mm-series-filter', preferred[0]); } catch {}
-            this._renderSeriesStrip();
-          }
-        } else if (this._selectedSeries) {
-          // Silently migrate: user has singerName but no preferredSeries stored yet
-          this._saveSeriesPreference(this._selectedSeries);
-        }
-      }
-      this._loadAccountPlaylist(user.uid);
-      try {
-        await this.favourites.load(user.uid, () => this._syncFavUI());
-        this._syncFavUI();
-        const name = this._userProfile?.singerName || user.displayName || user.email;
-        this._toast(`Welcome, ${name}!`, 'success');
-      } catch (e) {
-        console.warn('Favourites load failed:', e);
-      }
-      // Auto-connect via Firebase-hosted PAT if the user is whitelisted
-      await this._tryAutoConnectGitHub();
-      // If still not connected, watch for the admin granting access in real time
-      if (!(this.sessions instanceof GitHubStore) && !this.auth.isAdmin()) {
-        this._setupAccessGrantWatcher(user.uid);
-      }
-      this._route(); // re-render to apply personalization (greeting, browse filter, etc.)
-    } else {
-      this._userProfile = null;
-      this._renderAuthButton(user);
-      this.favourites.unload();
+  // Profile, favourites and GitHub sync, once a series is open
+  async _onSignedIn(user) {
+    this._userProfile = await this.auth.loadProfile(user.uid);
+    this._renderAuthButton(user);
+    if (!this._userProfile?.singerName) this._openOnboardingModal();
+    this._loadAccountPlaylist(user.uid);
+    try {
+      await this.favourites.load(user.uid, () => this._syncFavUI());
       this._syncFavUI();
-      // The saved playlist stays with the account: drop it from this device
-      if (this.playlistStore.loaded) {
-        this.playlistStore.unload();
-        this._setPlaylist([], { remote: true });
-      }
-      // Tear down any access-grant watcher
-      if (this._accessGrantWatcher) { this._accessGrantWatcher(); this._accessGrantWatcher = null; }
-      // If the session was using a Firebase-sourced PAT (no local PAT), revert to local store
-      if (this.sessions instanceof GitHubStore && !GitHubStore.getPat()) {
-        this.sessions = new SessionStore();
-        this._updateSyncIndicator('local');
-      }
-      this._route();
+      const name = this._userProfile?.singerName || user.displayName || user.email;
+      if (!this._showNotice()) this._toast(`Welcome, ${name}!`, 'success');
+    } catch (e) {
+      console.warn('Favourites load failed:', e);
     }
+    // Auto-connect via Firebase-hosted PAT if the user is whitelisted
+    await this._tryAutoConnectGitHub();
+    // If still not connected, watch for the admin granting access in real time
+    if (!(this.sessions instanceof GitHubStore) && !this.auth.isAdmin()) {
+      this._setupAccessGrantWatcher(user.uid);
+    }
+    this._route(); // re-render to apply personalization (greeting, browse filter, etc.)
   }
 
   _syncFavUI() {
@@ -7185,7 +6898,7 @@ class App {
 
   // ─── Funds ────────────────────────────────────────────────────────────────
   //
-  // Data model (data/funds.json):
+  // Data model (Firebase, series/<id>/funds — see funds-live.js):
   //   cashier     email of the cashier
   //   rate        ₹ per house per week (default 100)
   //   startWeek   first week dues are collected (week key, see _fundsWeekKey)
@@ -7201,7 +6914,7 @@ class App {
 
   _isFundsCashier() {
     const email = this.auth?.currentUser?.email;
-    return !!(email && this._fundsData && email === this._fundsData.cashier);
+    return !!(email && email.toLowerCase() === this._fundsData?.cashier?.toLowerCase());
   }
 
   _fundsCurrentMonth() {
@@ -7270,11 +6983,10 @@ class App {
   }
 
   // Weeks a house owes for, up to and including the current week.
-  // Week keys in which a completed session was held (optionally limited to fundsData.series).
+  // Week keys in which a completed session was held.
   _fundsSessionWeeks() {
-    const series = this._fundsData?.series || null;
     return new Set((this.sessions?.all?.() || [])
-      .filter(s => s.date && s.status === 'completed' && (!series || s.series === series))
+      .filter(s => s.date && s.status === 'completed')
       .map(s => this._fundsWeekKey(s.date)));
   }
 
@@ -7413,67 +7125,37 @@ class App {
     });
   }
 
-  async _fundsRefresh() {
-    const btn = document.getElementById('btn-funds-refresh');
-    if (btn) { btn.disabled = true; btn.classList.add('loading'); }
+  // Starts listening: every change, from any device, lands here
+  async _loadFunds() {
+    const container = document.getElementById('funds-content');
+    if (!container || this._fundsLive) return;
+    container.innerHTML = '<div class="funds-loading">Loading…</div>';
+    const live = this._fundsLive = new FundsLive(this.series.id);
     try {
-      if (this.sessions?.fetchFunds) {
-        this._fundsNormalize(await this.sessions.fetchFunds());
-      } else {
-        const res = await fetch('./data/funds.json?_=' + Date.now());
-        if (res.ok) this._fundsNormalize(await res.json());
-      }
+      await live.listen((data, pending) => {
+        this._fundsNormalize(data);
+        this._fundsPending = pending;
+        this._fundsLoaded  = true;
+        if (location.hash === '#funds') this._renderFunds();
+      });
     } catch (e) {
-      console.warn('[Funds] Refresh failed:', e.message);
-    } finally {
-      this._renderFunds();
+      console.warn('[Funds] Load failed:', e.message);
+      live.destroy();
+      this._fundsLive = null;
+      this._fundsLoaded = false;
+      container.innerHTML = '<div class="funds-loading">Could not load funds. Please try again later.</div>';
     }
   }
 
-  async _loadFunds() {
-    const container = document.getElementById('funds-content');
-    if (!container) return;
-    container.innerHTML = '<div class="funds-loading">Loading…</div>';
-
-    let data;
+  // Saves this._fundsData; if that fails, puts back what's in the database
+  async _fundsSave() {
     try {
-      if (this.sessions?.fetchFunds) {
-        data = await this.sessions.fetchFunds();
-      } else {
-        // Fall back to local fetch (no PAT)
-        const res = await fetch('./data/funds.json');
-        data = res.ok ? await res.json() : null;
-      }
-    } catch { data = null; }
-    this._fundsNormalize(data || { cashier: 'anishalingsey1994@gmail.com', payments: [] });
-
-    // Start listening to Firebase pending queue
-    if (this._fundsLive) { this._fundsLive.destroy(); this._fundsLive = null; }
-    this._fundsPending = [];
-    try {
-      const live = new FundsLive({
-        onPendingAdded: (id, item) => {
-          if (!this._fundsPending.find(p => p.id === id)) {
-            this._fundsPending.push(item);
-          }
-          if (location.hash === '#funds') this._renderFunds();
-        },
-        onPendingRemoved: (id) => {
-          this._fundsPending = this._fundsPending.filter(p => p.id !== id);
-          if (location.hash === '#funds') this._renderFunds();
-        },
-      });
-      live.listen();
-      this._fundsLive = live;
-      // One-shot fetch of existing pending entries
-      const existing = await live.getAll();
-      this._fundsPending = existing;
+      await this._fundsLive.save(this._fundsData);
     } catch (e) {
-      console.warn('[Funds] Firebase pending unavailable:', e.message);
+      this._fundsNormalize(this._fundsLive.current());
+      this._renderFunds();
+      throw e;
     }
-
-    this._fundsLoaded = true;
-    this._renderFunds();
   }
 
   _renderFunds() {
@@ -7484,7 +7166,16 @@ class App {
       container.innerHTML = '<div class="funds-loading">Loading funds data…</div>';
       return;
     }
-    // commitFunds() may have merged in remote payments without houses/weeks
+    if (!this._fundsData.cashier) {
+      container.innerHTML = `
+        <div class="empty-state">
+          <p>This series doesn't collect funds yet.</p>
+          <button class="btn btn-primary btn-sm" id="btn-funds-setup" style="margin-top:.75rem">Set up funds</button>
+        </div>`;
+      document.getElementById('btn-funds-setup').addEventListener('click', () => this._openFundsSettingsModal());
+      return;
+    }
+    // Session history may have loaded since
     this._fundsNormalize(this._fundsData);
 
     const tab         = this._fundsTab || 'weekly';
@@ -7494,7 +7185,6 @@ class App {
     const ledger      = this._fundsLedger();
     const outstanding = ledger.reduce((s, l) => s + l.owes, 0);
     const pending     = this._fundsPending;
-    const isSignedIn  = !!this.auth?.currentUser;
 
     const cashierSection = isCashier && pending.length ? `
       <div class="section-header">
@@ -7529,16 +7219,10 @@ class App {
         </div>
         <div class="funds-header-actions">
           ${isCashier ? `<button class="btn btn-primary btn-sm" id="btn-funds-add">+ Record Payment</button>` : ''}
-          ${isSignedIn && !isCashier ? `<button class="btn btn-outline btn-sm" id="btn-funds-submit">Submit Receipt</button>` : ''}
-          <button class="btn btn-ghost btn-icon" id="btn-funds-refresh" title="Refresh from GitHub" aria-label="Refresh funds data">${ICONS.refresh}</button>
+          ${!isCashier ? `<button class="btn btn-outline btn-sm" id="btn-funds-submit">Submit Receipt</button>` : ''}
           ${isCashier ? `<button class="btn btn-ghost btn-icon" id="btn-funds-settings" title="Funds settings" aria-label="Funds settings">${ICONS.pencil}</button>` : ''}
         </div>
       </div>
-
-      ${!isCashier && !isSignedIn ? `
-        <div class="info-banner" style="margin-bottom:1rem">
-          <a href="#" id="btn-funds-signin-prompt">Sign in</a> to submit a payment receipt for cashier approval.
-        </div>` : ''}
 
       ${cashierSection}
 
@@ -7567,31 +7251,19 @@ class App {
       this._renderFunds();
     });
 
-    // Refresh funds data from GitHub
-    document.getElementById('btn-funds-refresh')?.addEventListener('click', () => {
-      this._fundsRefresh();
-    });
-
     // Cashier: record payment directly
     document.getElementById('btn-funds-add')?.addEventListener('click', () => {
       this._openFundsPayModal();
     });
 
     // Member: submit receipt
-    document.getElementById('btn-funds-submit')?.addEventListener('click', async () => {
-      if (!await this.requireAuth('Sign in to submit a payment receipt')) return;
-      this._openFundsSubmitModal();
+    document.getElementById('btn-funds-submit')?.addEventListener('click', () => {
+        this._openFundsSubmitModal();
     });
 
     // Cashier settings
     document.getElementById('btn-funds-settings')?.addEventListener('click', () => {
       this._openFundsSettingsModal();
-    });
-
-    // Sign-in prompt
-    document.getElementById('btn-funds-signin-prompt')?.addEventListener('click', async e => {
-      e.preventDefault();
-      await this.requireAuth('Sign in to submit a payment receipt');
     });
   }
 
@@ -7722,7 +7394,7 @@ class App {
 
   _fundsPendingCardHTML(p) {
     const user   = this.auth?.currentUser;
-    const canAct = user?.email === this._fundsData?.cashier;
+    const canAct = this._isFundsCashier();
     const hh     = this._fundsHousehold(p.household) || this._fundsFindHousehold(p.member, p.memberEmail);
     const dateLabel = p.date
       ? new Date(p.date + 'T00:00:00').toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' })
@@ -7952,7 +7624,7 @@ class App {
   }
 
   _openFundsSettingsModal() {
-    document.getElementById('mfsettings-cashier').value = this._fundsData?.cashier || '';
+    document.getElementById('mfsettings-cashier').value = this._fundsData?.cashier || this.auth.currentUser?.email || '';
     document.getElementById('mfsettings-rate').value    = this._fundsRate();
     document.getElementById('mfsettings-start').value   = this._fundsData?.startWeek || '';
     const box = document.getElementById('mfsettings-houses');
@@ -8025,12 +7697,8 @@ class App {
           weeks,
         };
         this._fundsData.payments = payments;
-        if (this.sessions?.commitFunds) {
-          await this.sessions.commitFunds(this._fundsData, `Edit payment: ${payer}`);
-          this._toast('Payment updated and saved to GitHub', 'success');
-        } else {
-          this._toast('Payment updated locally', '');
-        }
+        await this._fundsSave();
+        this._toast('Payment updated', 'success');
         this._renderFunds();
       } else {
         const payment = {
@@ -8048,7 +7716,7 @@ class App {
           approvedAt:    new Date().toISOString(),
           approvedBy:    user?.email || 'cashier',
         };
-        await this._fundsCommitPayment(payment, `Record payment: ${payer}`);
+        await this._fundsAddPayment(payment);
       }
       this._closeModal('modal-funds-pay');
     } catch (e) {
@@ -8068,16 +7736,12 @@ class App {
     );
     if (!ok) return;
     this._fundsData.payments = this._fundsData.payments.filter(p => p.id !== paymentId);
-    if (this.sessions?.commitFunds) {
-      try {
-        await this.sessions.commitFunds(this._fundsData, `Delete payment: ${payment.member}`);
-        this._toast('Payment deleted', 'success');
-      } catch (e) {
-        this._toast('Error deleting: ' + (e.message || ''), 'error');
-        return;
-      }
-    } else {
-      this._toast('Payment deleted locally', '');
+    try {
+      await this._fundsSave();
+      this._toast('Payment deleted', 'success');
+    } catch (e) {
+      this._toast('Error deleting: ' + (e.message || ''), 'error');
+      return;
     }
     this._renderFunds();
   }
@@ -8170,7 +7834,7 @@ class App {
     };
 
     try {
-      await this._fundsCommitPayment(payment, `Approve payment: ${item.member}`);
+      await this._fundsAddPayment(payment);
       await this._fundsLive?.removePending(pendingId);
       this._toast('Payment approved and recorded', 'success');
     } catch (e) {
@@ -8197,16 +7861,10 @@ class App {
     }
   }
 
-  async _fundsCommitPayment(payment, msg) {
-    if (!this._fundsData) return;
+  async _fundsAddPayment(payment) {
     this._fundsData.payments = [...(this._fundsData.payments || []), payment];
-
-    if (this.sessions?.commitFunds) {
-      await this.sessions.commitFunds(this._fundsData, msg);
-      this._toast('Payment recorded and saved to GitHub', 'success');
-    } else {
-      this._toast('Payment recorded locally (GitHub sync not enabled)', '');
-    }
+    await this._fundsSave();
+    this._toast('Payment recorded', 'success');
     this._renderFunds();
   }
 
@@ -8277,23 +7935,16 @@ class App {
       if (!ok) return;
     }
 
-    const old = JSON.parse(JSON.stringify({ cashier: this._fundsData.cashier, rate: this._fundsData.rate,
-                  startWeek: this._fundsData.startWeek, households: this._fundsData.households, payments: this._fundsData.payments }));
     Object.assign(this._fundsData, { cashier: email, rate, startWeek: this._fundsWeekKey(start), households: mergedHouses });
     for (const p of this._fundsData.payments || []) if (reassign.has(p.household)) p.household = reassign.get(p.household);
     for (const id of new Set(reassign.values())) this._fundsResolveOverlaps(id);
 
-    if (this.sessions?.commitFunds) {
-      try {
-        await this.sessions.commitFunds(this._fundsData, merges.size ? 'Merge funds houses' : 'Update funds settings');
-        this._toast('Funds settings saved', 'success');
-      } catch (e) {
-        Object.assign(this._fundsData, old);
-        this._toast('Error saving: ' + (e.message || ''), 'error');
-        return;
-      }
-    } else {
-      this._toast('Settings updated locally (GitHub sync not enabled)', '');
+    try {
+      await this._fundsSave();
+      this._toast('Funds settings saved', 'success');
+    } catch (e) {
+      this._toast('Error saving: ' + (e.message || ''), 'error');
+      return;
     }
     this._closeModal('modal-funds-settings');
     this._renderFunds();
@@ -8357,7 +8008,6 @@ class App {
   // ─── Favourites ───────────────────────────────────────────────────────────
 
   async _toggleBhajanFavourite(bhajanId) {
-    if (!await this.requireAuth('Sign in to save favourites')) return;
     try {
       const added = await this.favourites.toggle(bhajanId);
       this._updateFavButton(bhajanId);
