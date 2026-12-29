@@ -1,4 +1,5 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.6';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.10';
+import { SessionBase, localDate } from './session-base.js?v=20261229.10';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -18,6 +19,37 @@ function _writeOverrides(o) {
     else localStorage.removeItem(OVERRIDES_KEY);
     _unstored = null;
   } catch { _unstored = o; /* storage full / unavailable: keep them until the app closes */ }
+}
+
+// ── The catalog as text, and the copy of it kept on this device ──────────────
+// One bhajan per line: smaller than indented, and an edit changes one line of the
+// file. scripts/catalog.py writes the same.
+export function catalogText(list) {
+  return `[\n${list.map(b => JSON.stringify(b)).join(',\n')}\n]\n`;
+}
+
+// Kept in the service worker's data cache (sw.js, DATA_CACHE) under the file's own
+// address, so it is also what the worker serves offline. A copy the worker put there
+// itself has no commit on it and doesn't count.
+const _savedUrl = () => new URL('data/bhajans.json', document.baseURI).href;
+
+async function _readSaved() {
+  try {
+    const res = await (await caches.open('melody-miracle-data')).match(_savedUrl());
+    const sha = res?.headers.get('x-mm-sha');
+    if (!sha) return null;
+    const list = await res.json();
+    return Array.isArray(list) && list.length ? { list, sha, time: Number(res.headers.get('x-mm-time')) || null } : null;
+  } catch { return null; }
+}
+
+async function _writeSaved(text, sha, time) {
+  try {
+    await (await caches.open('melody-miracle-data')).put(_savedUrl(), new Response(text, { headers: {
+      'content-type': 'application/json', 'x-mm-sha': sha, 'x-mm-time': String(time || ''),
+      ...(time ? { 'last-modified': new Date(time).toUTCString() } : {}),
+    } }));
+  } catch { /* no room, or no Cache API: downloaded again next time */ }
 }
 
 // ── Merging edits of one bhajan ──────────────────────────────────────────────
@@ -127,16 +159,34 @@ export class BhajanStore {
     this._index = null; // search index, built on demand (_buildIndex)
   }
 
-  // Load the catalog from the deployed site (GitHub Pages). 'no-cache' forces a
-  // conditional revalidation so the browser's HTTP cache (max-age=600 on Pages)
-  // can't serve a copy that is up to 10 minutes stale. Local edits that Pages
-  // hasn't caught up with yet are layered on top (see recordLocalEdit).
+  // Load the copy kept on this device, or the first time the deployed one (GitHub
+  // Pages). refreshFromRepo() then downloads the catalog again only if it has changed:
+  // Pages gives every file a new date with each deploy, so its own caching would fetch
+  // 1.7 MB again after every saved session. Local edits that aren't in it yet are
+  // layered on top (see recordLocalEdit).
   async load() {
-    const res = await fetch('data/bhajans.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error('Failed to load bhajan catalog');
-    const lm = Date.parse(res.headers.get('last-modified') || '');
-    this._setCatalog(await res.json(), Number.isFinite(lm) ? lm : null);
+    const saved = await _readSaved();
+    if (saved) {
+      this._sha = saved.sha;
+      this._fromSaved = true;
+      this._setCatalog(saved.list, saved.time);
+      return this.bhajans;
+    }
+    const page = await this._fetchPage();
+    if (!page) throw new Error('Failed to load bhajan catalog');
+    this._unsaved = page.text; // kept once refreshFromRepo() knows its commit
+    this._setCatalog(page.list, page.time);
     return this.bhajans;
+  }
+
+  // The deployed copy. 'no-cache' revalidates, so the browser's HTTP cache (max-age=600
+  // on Pages) can't serve one that is up to 10 minutes stale.
+  async _fetchPage() {
+    const res = await fetch('data/bhajans.json', { cache: 'no-cache' });
+    if (!res.ok) return null;
+    const time = Date.parse(res.headers.get('last-modified') || '');
+    const text = await res.text();
+    return { text, list: JSON.parse(text), time: Number.isFinite(time) ? time : null };
   }
 
   _setCatalog(list, sourceTime) {
@@ -203,7 +253,10 @@ export class BhajanStore {
         : { ...e, bhajan: { ...e.bhajan, id: saved.id }, base: { ...sent[id].bhajan, id: saved.id } };
     }
     _writeOverrides(o);
-    if (sha) this._sha = sha;
+    if (sha) {
+      this._sha = sha;
+      _writeSaved(catalogText(list), sha, time);
+    }
     this._setCatalog(list, time);
   }
 
@@ -243,8 +296,8 @@ export class BhajanStore {
       const res = await fetch(
         `https://api.github.com/repos/${REPO_SLUG}/commits?path=data/bhajans.json&sha=main&per_page=1`,
         { headers, cache: 'no-store' },
-      );
-      if (!res.ok) return false;
+      ).catch(() => null);
+      if (!res?.ok) return await this._refreshFromPage();
       const [latest] = await res.json();
       const sha = latest?.sha;
       if (!sha) return false;
@@ -253,6 +306,8 @@ export class BhajanStore {
       if (sha === this._sha) return false;  // already showing this commit
       if (this._sha == null && commitTime && this._sourceTime && this._sourceTime >= commitTime) {
         this._sha = sha;                    // Pages copy was deployed after this commit
+        if (this._unsaved) await _writeSaved(this._unsaved, sha, commitTime);
+        this._unsaved = null;
         return false;
       }
 
@@ -261,9 +316,12 @@ export class BhajanStore {
         { cache: 'no-store' },
       );
       if (!raw.ok) return false;
-      const list = await raw.json();
+      const text = await raw.text();
+      const list = JSON.parse(text);
       if (!Array.isArray(list) || !list.length) return false;
       this._sha = sha;
+      this._unsaved = null;
+      await _writeSaved(text, sha, commitTime);
       this._setCatalog(list, commitTime);
       return true;
     } catch {
@@ -271,6 +329,19 @@ export class BhajanStore {
     } finally {
       this._refreshing = false;
     }
+  }
+
+  // GitHub's API won't answer (its hourly limit, mostly): without it a saved copy could
+  // stay old, so use the deployed one if that is newer. Once per visit.
+  async _refreshFromPage() {
+    if (!this._fromSaved) return false;
+    this._fromSaved = false;
+    const page = await this._fetchPage();
+    if (!page?.time || page.time <= this._sourceTime) return false;
+    this._sha = null;
+    this._unsaved = page.text;
+    this._setCatalog(page.list, page.time);
+    return true;
   }
 
   _buildIndex() {
@@ -446,7 +517,6 @@ export class BhajanStore {
 // CRUD for bhajan sessions in localStorage.
 
 const STORAGE_KEY = 'bm-sessions-v2';
-const DRAFT_KEY   = 'bm-draft-session';
 
 // The series' history file in the repo. Its slug keeps word breaks as hyphens
 // ("weekend-bhajans-e-city-hsr"), unlike the series id, which has none. A renamed
@@ -455,16 +525,11 @@ export function seriesPath(series) {
   return `data/series/${(series.file || series.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
 }
 
-export class SessionStore {
-  // The app points this at the catalog (titleOf = id → current title), so
-  // stats show a retitled bhajan's new title rather than the one saved with the entry
-  _title(e) {
-    return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
-  }
-
+export class SessionStore extends SessionBase {
   // series: { id, name } — a store only ever holds one series' sessions. null (no
   // series open): stays empty and never touches what's saved on this device.
   constructor(series) {
+    super();
     this.series = series;
     this._sessions = this._load();
   }
@@ -520,12 +585,6 @@ export class SessionStore {
     }
   }
 
-  all() { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
-
-  get(id) { return this._sessions.find(s => s.id === id) || null; }
-
-  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
-
   // On GitHub, so deleting it here alone wouldn't last: the next load brings it back
   isShared(id) { return this._sharedIds ? this._sharedIds.has(String(id)) : wasSeen(id); }
 
@@ -545,316 +604,9 @@ export class SessionStore {
     forgetEdits([id]);
     this._save();
   }
-
-  // Draft: in-progress session so host can recover on refresh
-  saveDraft(session) {
-    try { localStorage.setItem(scoped(DRAFT_KEY), JSON.stringify(session)); } catch {}
-  }
-
-  getDraft() {
-    try {
-      const raw = localStorage.getItem(scoped(DRAFT_KEY));
-      return raw ? JSON.parse(raw) : null;
-    } catch { return null; }
-  }
-
-  clearDraft() {
-    try { localStorage.removeItem(scoped(DRAFT_KEY)); } catch {}
-  }
-
-  // ── Analytics ──────────────────────────────────────────────────────────────
-
-  stats() {
-    const sessions = this._sessions;
-    const total = sessions.length;
-
-    const allBhajans = sessions.flatMap(s => s.bhajans || []);
-    const totalBhajans = allBhajans.length;
-
-    const singers = new Set(sessions.flatMap(s => s.singers || []));
-
-    const now = new Date();
-    const monthStart = _localDate(new Date(now.getFullYear(), now.getMonth(), 1));
-    const thisMonth = sessions.filter(s => s.date >= monthStart).length;
-
-    return { total, totalBhajans, singers: singers.size, thisMonth };
-  }
-
-  topBhajans(n = 10) {
-    const counts = {};
-    const titles = {};
-    for (const s of this._sessions) {
-      for (const e of (s.bhajans || [])) {
-        counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-        titles[e.bhajan_id] = this._title(e);
-      }
-    }
-    return Object.entries(counts)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, n)
-      .map(([id, count]) => ({ id, title: titles[id], count }));
-  }
-
-  bhajanSungCounts() {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        if (e.bhajan_id) counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-    return counts;
-  }
-
-  bhajanHistory(bhajanId) {
-    const rows = [];
-    for (const s of [...this._sessions].sort((a, b) => b.date.localeCompare(a.date))) {
-      for (const e of (s.bhajans || [])) {
-        if (e.bhajan_id === bhajanId) {
-          rows.push({
-            date: s.date,
-            sessionLabel: s.label || '',
-            singer: e.singers?.join(' · ') || e.singer || '',
-            pitch_indian: e.pitch_indian || '',
-            pitch_western: e.pitch_western || '',
-          });
-        }
-      }
-    }
-    return rows;
-  }
-
-  topSingers(n = 10) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        for (const name of (e.singers || (e.singer ? [e.singer] : [])))
-          counts[name] = (counts[name] || 0) + 1;
-    return Object.entries(counts)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, n)
-      .map(([name, count]) => ({ name, count }));
-  }
-
-  deityDistribution(fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || [])) {
-        const deity = e.bhajan_deity;
-        if (deity) {
-          deity.split(/[,/]/).map(d => d.trim()).filter(Boolean).forEach(d => {
-            counts[d] = (counts[d] || 0) + 1;
-          });
-        }
-      }
-    }
-    return Object.entries(counts)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 8)
-      .map(([name, count]) => ({ name, count }));
-  }
-
-  activityLast30Days() {
-    const days = {};
-    const now = new Date();
-    for (let i = 29; i >= 0; i--) {
-      const d = new Date(now); d.setDate(d.getDate() - i);
-      const key = _localDate(d);
-      days[key] = 0;
-    }
-    for (const s of this._sessions) {
-      if (days[s.date] !== undefined) days[s.date]++;
-    }
-    return Object.entries(days).map(([date, count]) => ({ date, count }));
-  }
-
-  activityByWeek(n = 16) {
-    // Use ISO weeks (Mon–Sun) so Saturday and Sunday of the same weekend
-    // always fall in the same bar.
-    // Use local date components (not toISOString) to avoid UTC offset shifting
-    // week boundaries by one day for users in IST and other UTC+ timezones.
-    const now = new Date();
-    const dow = now.getDay(); // 0=Sun … 6=Sat
-    const thisMonday = new Date(now);
-    thisMonday.setDate(now.getDate() + (dow === 0 ? -6 : 1 - dow));
-    thisMonday.setHours(0, 0, 0, 0);
-
-    const fmt = d => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-    const weeks = [];
-    for (let i = n - 1; i >= 0; i--) {
-      const monday = new Date(thisMonday);
-      monday.setDate(thisMonday.getDate() - i * 7);
-      const sunday = new Date(monday);
-      sunday.setDate(monday.getDate() + 6);
-      const startKey = _localDate(monday);
-      const endKey   = _localDate(sunday);
-      const month    = monday.toLocaleDateString('en-IN', { month: 'short' });
-      weeks.push({ startKey, endKey, label: fmt(monday), month, count: 0 });
-    }
-    for (const s of this._sessions) {
-      const w = weeks.find(w => s.date >= w.startKey && s.date <= w.endKey);
-      if (w) w.count += (s.bhajans || []).length;
-    }
-    return weeks;
-  }
-
-  activityByMonth(n = 12) {
-    const now = new Date();
-    const months = [];
-    for (let i = n - 1; i >= 0; i--) {
-      const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
-      const y = d.getFullYear(), mo = d.getMonth();
-      const startKey = `${y}-${String(mo + 1).padStart(2, '0')}-01`;
-      const endKey = _localDate(new Date(y, mo + 1, 0));
-      const label = d.toLocaleDateString('en-IN', { month: 'short', year: '2-digit' });
-      const month = d.toLocaleDateString('en-IN', { month: 'short' });
-      months.push({ startKey, endKey, label, month, count: 0 });
-    }
-    for (const s of this._sessions) {
-      const m = months.find(m => s.date >= m.startKey && s.date <= m.endKey);
-      if (m) m.count += (s.bhajans || []).length;
-    }
-    return months;
-  }
-
-  singerHistory(name) {
-    const hasSinger = e => (e.singers || (e.singer ? [e.singer] : [])).includes(name);
-    const sessions = this._sessions
-      .filter(s => (s.bhajans || []).some(hasSinger))
-      .sort((a, b) => b.date.localeCompare(a.date));
-
-    const bhajans = sessions.flatMap(s =>
-      (s.bhajans || [])
-        .filter(hasSinger)
-        .map(e => ({ ...e, sessionDate: s.date, sessionLabel: s.label }))
-    );
-
-    const pitchCounts = {};
-    for (const e of bhajans) {
-      if (e.pitch) pitchCounts[e.pitch] = (pitchCounts[e.pitch] || 0) + 1;
-    }
-    const usualPitch = Object.entries(pitchCounts).sort((a, b) => b[1] - a[1])[0]?.[0];
-
-    const bhajansById = {};
-    for (const e of bhajans) {
-      if (!bhajansById[e.bhajan_id]) {
-        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0, lastPitch: e.pitch };
-      }
-      bhajansById[e.bhajan_id].count++;
-    }
-    const uniqueBhajans = Object.values(bhajansById).sort((a, b) => b.count - a.count);
-
-    return { sessions, bhajans, usualPitch, uniqueBhajans };
-  }
-
-  // Return the pitch a given singer most commonly uses (from all history)
-  singerUsualPitch(singerName) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.pitch)
-          counts[e.pitch] = (counts[e.pitch] || 0) + 1;
-    return Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
-  }
-
-  // Return pitch a singer used for a specific bhajan
-  singerBhajanPitch(singerName, bhajanId) {
-    for (const s of this.all()) { // newest first: the pitch they last used
-      const e = (s.bhajans || []).find(e =>
-        (e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.bhajan_id === bhajanId);
-      if (e?.pitch) return e.pitch;
-    }
-    return null;
-  }
-
-  allSingerNames() {
-    const names = new Set();
-    for (const s of this._sessions)
-      (s.bhajans || []).forEach(e =>
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(n => names.add(n)));
-    return [...names].sort();
-  }
-
-  allSingersWithStats(fromDate = null) {
-    const singers = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || []))
-        for (const name of (e.singers || (e.singer ? [e.singer] : []))) {
-          if (!singers[name]) singers[name] = { name, _sess: new Set(), bhajans: 0, deities: {}, pitches: {} };
-          singers[name]._sess.add(s.id);
-          singers[name].bhajans++;
-          if (e.bhajan_deity)
-            e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
-              .forEach(d => { singers[name].deities[d] = (singers[name].deities[d] || 0) + 1; });
-          if (e.pitch) singers[name].pitches[e.pitch] = (singers[name].pitches[e.pitch] || 0) + 1;
-        }
-    }
-    return Object.values(singers).map(s => ({
-      name: s.name, sessionCount: s._sess.size, bhajanCount: s.bhajans,
-      topDeity: Object.entries(s.deities).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-      deities: s.deities,
-      pitches: s.pitches,
-      usualPitch: Object.entries(s.pitches).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-    })).sort((a, b) => b.bhajanCount - a.bhajanCount);
-  }
-
-  singerDeityStats(name) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_deity)
-          e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
-            .forEach(d => { counts[d] = (counts[d] || 0) + 1; });
-    const total = Object.values(counts).reduce((a, b) => a + b, 0);
-    return Object.entries(counts).sort((a, b) => b[1] - a[1])
-      .map(([deity, count]) => ({ deity, count, pct: total ? Math.round(count / total * 100) : 0 }));
-  }
-
-  coSingers(name) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || [])) {
-        const names = e.singers || (e.singer ? [e.singer] : []);
-        if (names.includes(name)) names.forEach(n => { if (n !== name) counts[n] = (counts[n] || 0) + 1; });
-      }
-    return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 5)
-      .map(([name, count]) => ({ name, count }));
-  }
-
-  topBhajansFrom(n = 5, fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || [])) {
-        if (!e.bhajan_id) continue;
-        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0 };
-        counts[e.bhajan_id].count++;
-      }
-    }
-    return Object.values(counts).sort((a, b) => b.count - a.count).slice(0, n);
-  }
-
-  topSingersFrom(n = 5, fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || []))
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(name => { counts[name] = (counts[name] || 0) + 1; });
-    }
-    return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, n)
-      .map(([name, count]) => ({ name, count }));
-  }
 }
 
 // ─── Helpers ─────────────────────────────────────────────────────────────────
-
-// Local YYYY-MM-DD — avoids UTC-offset shifting dates in toISOString() for
-// users in UTC+ timezones (e.g. IST) where local midnight is the previous UTC day.
-function _localDate(d) {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
-}
 
 // "721 - Allah Eshwar Tum Ho | Sri Sathya Sai Bhajans" → "allah eshwar tum ho"
 function _videoTitleName(title) {
@@ -961,7 +713,7 @@ export function formatTime(ts) {
 }
 
 export function todayISO() {
-  return _localDate(new Date());
+  return localDate(new Date());
 }
 
 export function monthLabel(dateStr) {

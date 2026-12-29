@@ -62,26 +62,30 @@ Run from the repo root. Each script's header has the details.
 | `fetch-mediacentre.py` | Recordings from the Sri Sathya Sai Media Centre |
 | `fetch-youtube.py`, `fetch-youtube-lyrics.py` | Videos, and lyrics from their descriptions |
 | `transliterate-lyrics.py` | Lyrics in native scripts (dictionaries in `scripts/translit/`) |
-| `bhajan_match.py` | Shared title matching, used by the others |
+| `bhajan_match.py`, `catalog.py` | Shared title matching and catalog writing, used by the others |
 
 ## Project layout
 
 ```
 index.html          App shell (all views as hidden divs)
-js/app.js           Main controller — routing, rendering, all UI logic
+js/app.js           Startup, routing, dialogs
+js/app/             Everything else on screen, one file per area
 js/store.js         BhajanStore + SessionStore
+js/session-base.js  Statistics shared by both session stores
 js/github-store.js  Commits a series' history (data/series/<slug>.json) to GitHub via PAT
 js/session-sync.js  Tracks edits not yet on GitHub and merges conflicts
 js/series.js        Series members, roles, invites and requests in Firebase
 js/funds-live.js    A series' funds in Firebase
 js/live.js          Firebase live-session sync
+js/firebase.js      Firebase config
 js/auth.js          Google Auth via Firebase
 js/favourites.js    Per-user favourites and playlist in Firebase
 css/style.css       All styles
 data/bhajans.json   Generated bhajan catalog (do not edit manually)
 data/series/        Session history, one file per series
 bhajans/            Markdown source files, one per bhajan
-scripts/            Python data-pipeline scripts
+scripts/            Python data-pipeline scripts, and bump.mjs (the version)
+tests/              Unit, browser and Firebase emulator tests
 sw.js               Service worker (cache-first shell, network-first data)
 firebase-access-rules.json  Realtime Database rules
 ```
@@ -142,14 +146,24 @@ Use **History → + Add Past Session** to record sessions that weren't tracked l
 
 The app is a static site — deploy the repository root to any static host (GitHub Pages, Netlify, Vercel, etc.).
 
-After changing any file in `js/` or `css/style.css`, bump the version strings in the same commit so the service worker refreshes all clients:
+After changing the app (`index.html`, `sw.js`, or anything in `js/`, `css/` or `icons/`), give it a new version in the same commit, so the service worker refreshes all clients:
 
-1. In `sw.js`, set the changed file's `V_*` constant to a new `YYYYMMDD.N`.
-2. Bump `CACHE` in `sw.js` to the same value.
-3. Update the matching `?v=` in `index.html` (`app.js`, `style.css`) and in the `import` lines of the other `js/` files. All three places must agree: a module imported under two versions loads twice.
+```
+npm run bump
+```
+
+## Checks
+
+```
+npm install
+npm test                # version, lint, unit and browser tests
+npm run test:emulator   # Firebase rules and live sessions (needs Java)
+```
+
+The browser tests need Chromium: `npx playwright install chromium`. GitHub Actions runs everything on pull requests and on `main`.
 
 ## Firebase setup
 
 Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). Publish them again whenever the file changes: without them, series don't open, live sessions don't start and the series list doesn't load.
 
-The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object in `js/auth.js`, `js/live.js`, `js/series.js`, `js/favourites.js` and `js/funds-live.js`, and update the Realtime Database paths accordingly.
+The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object in `js/firebase.js`, and update the Realtime Database paths accordingly.

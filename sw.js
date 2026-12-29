@@ -1,37 +1,48 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
-// Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261229.9'; // Keyboard access, contrast, tap targets, undo a removal
+// One version for the whole app: `npm run bump` sets it here and in every ?v=, so a
+// change to any file reaches everyone, and no file is ever loaded under two versions.
+const VERSION = '20261229.10';
+const CACHE = `melody-miracle-${VERSION}`;
 
 // Bhajans and session history, kept across app updates so an update doesn't leave the
 // app without them until it is next online.
 const DATA_CACHE = 'melody-miracle-data';
 const isData = url => url.pathname.endsWith('.json') && url.pathname.includes('/data/');
 
-// Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261229.9'; // app.js (dialogs and keyboard, undo a removal)
-const V_GH         = '20261229.9'; // github-store.js (deities by period)
-const V_SYNC       = '20261229.6'; // session-sync.js (missing ids)
-const V_CSS        = '20261229.9'; // style.css (contrast, tap targets)
-const V_FUNDS_LIVE = '20261229.8'; // funds-live.js (amounts by week, receipts approved in one write)
-const V_AUTH       = '20261229.8'; // auth.js (profile that could not be read)
-const V_LIVE       = '20261229.9'; // live.js (no session found: said at once)
-const V_CORE       = '20261229.9'; // store.js (deities by period)
-const V_SERIES     = '20261229.4'; // series.js (roles, sync per series)
-const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
+// Every file requested with ?v= (tests/unit/version.test.mjs checks none is missing)
+const CODE = [
+  'css/style.css',
+  'js/app.js',
+  'js/auth.js',
+  'js/favourites.js',
+  'js/firebase.js',
+  'js/funds-live.js',
+  'js/github-store.js',
+  'js/live.js',
+  'js/series.js',
+  'js/session-base.js',
+  'js/session-sync.js',
+  'js/store.js',
+  'js/app/account.js',
+  'js/app/add-bhajan.js',
+  'js/app/bhajan-form.js',
+  'js/app/bhajan.js',
+  'js/app/browse.js',
+  'js/app/dashboard.js',
+  'js/app/funds.js',
+  'js/app/history.js',
+  'js/app/install.js',
+  'js/app/live-session.js',
+  'js/app/player.js',
+  'js/app/series.js',
+  'js/app/settings.js',
+  'js/app/shared.js',
+];
 const PRECACHE = [
   './',
   './index.html',
   './manifest.json',
-  `./css/style.css?v=${V_CSS}`,
-  `./js/app.js?v=${V_APP}`,
-  `./js/store.js?v=${V_CORE}`,
-  `./js/github-store.js?v=${V_GH}`,
-  `./js/session-sync.js?v=${V_SYNC}`,
-  `./js/series.js?v=${V_SERIES}`,
-  `./js/live.js?v=${V_LIVE}`,
-  `./js/auth.js?v=${V_AUTH}`,
-  `./js/favourites.js?v=${V_FAV}`,
-  `./js/funds-live.js?v=${V_FUNDS_LIVE}`,
+  ...CODE.map(f => `./${f}?v=${VERSION}`),
   './icons/icon-192.png',
   './icons/icon-512.png',
   './favicon.png',
@@ -86,7 +97,7 @@ async function moveData(from) {
 }
 
 // ── Fetch strategy ────────────────────────────────────────────────────────────
-// Data files (bhajans.json, sessions.json): network-first so updates are seen immediately.
+// Data files (bhajans.json, series/*.json): network-first so updates are seen immediately.
 // Everything else: cache-first for offline reliability.
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);

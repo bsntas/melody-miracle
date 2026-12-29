@@ -321,7 +321,6 @@ body:not(.is-app-admin) .app-admin-only { display: none !important; }
 }
 .page-title { font-size: 1.65rem; font-weight: 800; color: var(--text); letter-spacing: -0.025em; line-height: 1.15; }
 .page-subtitle { color: var(--text-3); font-size: 0.85rem; font-weight: 500; margin-top: 0.3rem; }
-.dash-quick-actions { display: flex; gap: 0.5rem; flex-shrink: 0; padding-top: 0.25rem; }
 
 /* ─── Buttons ────────────────────────────────────────────────────────────── */
 .btn {
@@ -344,11 +343,8 @@ body:not(.is-app-admin) .app-admin-only { display: none !important; }
 .btn-ghost:hover { color: var(--saffron-text); background: var(--saffron-bg); }
 .btn-warning { background: var(--gold-fill); color: #fff; }
 .btn-danger { background: var(--red); color: #fff; }
-.btn-danger-ghost { color: var(--text-3); }
-.btn-danger-ghost:hover { color: var(--red-text); background: var(--red-light); }
 .btn-success { background: var(--green); color: #fff; box-shadow: 0 2px 8px color-mix(in srgb, var(--green) 30%, transparent); }
 .btn-sm { padding: 0.35rem 0.75rem; font-size: 0.8rem; }
-.btn-lg { padding: 0.75rem 1.75rem; font-size: 1rem; }
 .btn-block { width: 100%; }
 .btn-back {
   display: inline-flex; align-items: center; gap: 0.3rem;
@@ -416,19 +412,6 @@ body:not(.is-app-admin) .app-admin-only { display: none !important; }
 .stat-card-link:active { transform: scale(0.98); }
 
 /* ─── Dashboard Open Sessions ────────────────────────────────────────────── */
-.dash-open-sessions {
-  margin-bottom: 1rem;
-}
-.dash-open-sessions-header {
-  display: flex; align-items: center; justify-content: space-between;
-  margin-bottom: 0.5rem;
-}
-.dash-open-sessions-title {
-  font-size: 0.66rem; font-weight: 700; text-transform: uppercase;
-  letter-spacing: 0.08em; color: var(--text-3);
-}
-.dash-open-sessions .open-sessions-list { gap: 0.4rem; }
-.dash-open-sessions .open-session-card { padding: 0.6rem 0.875rem; }
 
 /* ─── Live Dot (shared) ──────────────────────────────────────────────────── */
 .live-dot {
@@ -516,7 +499,6 @@ a.rank-name:hover { color: var(--saffron-text); }
 .session-card-singers > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .session-card-badge { font-size: 0.66rem; font-weight: 700; letter-spacing: .04em; padding: 0.18rem 0.5rem; border-radius: 999px; flex-shrink: 0; }
 .badge-live { background: var(--green-light); color: var(--green-text); }
-.badge-completed { background: var(--saffron-bg); color: var(--saffron-text); }
 .badge-backdated { background: var(--gold-light); color: var(--gold-text); }
 
 /* ─── Empty State ────────────────────────────────────────────────────────── */
@@ -1080,8 +1062,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .entry-pitch-row { display: flex; align-items: center; gap: 0.4rem; flex-wrap: wrap; margin-top: 0.3rem; }
 .entry-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 0.5rem; }
 .entry-title-row .deity-pill { flex-shrink: 0; }
-.tl-title-row { display: flex; align-items: baseline; gap: 0.35rem; flex-wrap: wrap; margin-bottom: 0.1rem; }
-.tl-title-row .deity-pill { flex-shrink: 0; }
 
 /* Singer chip in session list entries */
 .entry-singer-row { display: flex; align-items: center; gap: 0.35rem; margin-top: 0.25rem; flex-wrap: wrap; }
@@ -1236,7 +1216,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .bh-details { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.15rem; }
 .bh-singer { color: var(--text-2); }
 .bh-pitch { color: var(--blue); font-weight: 600; }
-.bhajan-pitch-row { display: flex; gap: 1rem; margin-bottom: 0.5rem; }
 
 /* Audio player — custom controls over a hidden <audio> */
 .bd-player {
@@ -1424,13 +1403,7 @@ body.has-mini-player { --mini-offset: 68px; }
   display: flex; flex-direction: column;
   padding: 1rem 1rem 2rem;
 }
-.session-home-icon { font-size: 3rem; margin-bottom: 1rem; }
-.session-home-title { font-size: 1.3rem; font-weight: 700; margin-bottom: 0.5rem; }
-.session-home-desc { color: var(--text-2); font-size: 0.9rem; margin-bottom: 2rem; }
 .session-home-actions { display: flex; flex-direction: column; gap: 0.75rem; width: 100%; }
-.session-home-or { color: var(--text-3); font-size: 0.85rem; }
-.session-join-row { display: flex; gap: 0.5rem; width: 100%; }
-.session-join-row input { flex: 1; }
 
 /* ─── Session Create Section ─────────────────────────────────────────────── */
 .session-section { margin-bottom: 1rem; }
@@ -1456,12 +1429,6 @@ body.has-mini-player { --mini-offset: 68px; }
   border-color: color-mix(in srgb, var(--saffron) 30%, var(--border)); box-shadow: var(--shadow-md);
 }
 .open-session-card:active { transform: scale(0.99); }
-.open-session-card--no-action {
-  cursor: default; pointer-events: none; opacity: 0.75;
-}
-.open-session-card--no-action:hover {
-  border-color: var(--border); box-shadow: none;
-}
 .open-session-info { flex: 1; min-width: 0; }
 .open-session-label {
   font-weight: 600; font-size: 0.9rem; margin-bottom: 0.25rem;
@@ -1474,10 +1441,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .open-session-join {
   color: var(--saffron-text); font-weight: 600; font-size: 0.85rem;
   flex-shrink: 0; margin-left: 0.75rem;
-}
-.open-session-join-blocked {
-  font-size: 0.72rem; color: var(--text-3); flex-shrink: 0;
-  margin-left: 0.75rem; text-align: right;
 }
 .open-sessions-loading {
   display: flex; align-items: center; gap: 0.5rem;
@@ -1561,11 +1524,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .live-header-right { display: flex; flex-direction: column; align-items: flex-end; gap: 0.35rem; flex-shrink: 0; }
 .live-session-label { font-weight: 750; font-size: 1.1rem; letter-spacing: -0.015em; line-height: 1.3; }
 .live-session-date { font-size: 0.8rem; color: var(--text-2); margin-top: 0.1rem; }
-.observer-count { font-size: 0.78rem; color: var(--text-2); }
-
-.singers-strip { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
-.singers-strip-compact { display: flex; flex-wrap: wrap; gap: 0.25rem; max-width: 160px; justify-content: flex-end; }
-.singer-avatar-overflow { background: var(--text-3); cursor: default; font-size: 0.62rem; }
 .singer-avatar-sm {
   width: 26px; height: 26px; border-radius: 50%;
   background: var(--saffron-fill); color: #fff;
@@ -1580,12 +1538,6 @@ body.has-mini-player { --mini-offset: 68px; }
   background: var(--saffron-bg); color: var(--saffron-text);
   border-radius: 999px; padding: 0.2rem 0.6rem 0.2rem 0.2rem;
   font-size: 0.8rem; font-weight: 600;
-}
-.singer-avatar {
-  width: 22px; height: 22px; border-radius: 50%;
-  background: var(--saffron-fill); color: #fff;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 0.7rem; font-weight: 700;
 }
 .singer-chip.clickable { cursor: pointer; }
 .singer-chip.clickable:hover { background: var(--saffron-light); }
@@ -1605,12 +1557,6 @@ body.has-mini-player { --mini-offset: 68px; }
 }
 .btn-link-muted:hover { color: var(--text-2); text-decoration: underline; }
 .btn-link-danger:hover { color: var(--red-text); }
-
-/* keep legacy classes harmless */
-.session-add-btn-row { display: flex; gap: 0.5rem; margin-bottom: 1rem; flex-wrap: wrap; }
-.session-setup-controls { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 1rem; }
-
-.btn-aarati { color: var(--gold-text); border: 1px solid var(--gold-light); }
 
 /* ─── Playing-phase floating control pill ────────────────────────────────── */
 .playing-float-pill {
@@ -1678,16 +1624,6 @@ body.has-mini-player { --mini-offset: 68px; }
 }
 .playing-entry-header .entry-title { font-size: 1.05rem; font-weight: 750; letter-spacing: -0.01em; color: var(--maroon); white-space: normal; }
 .playing-entry-header .entry-meta  { font-size: 0.83rem; color: var(--saffron-text); margin-top: 0.2rem; }
-.playing-nav-btns { display: flex; gap: 0.2rem; flex-shrink: 0; margin-top: 0.05rem; }
-.btn-nav-compact {
-  width: 30px; height: 30px;
-  display: flex; align-items: center; justify-content: center;
-  border-radius: var(--radius-sm); font-size: 1.2rem; font-weight: 700;
-  color: var(--saffron-text); border: 1.5px solid var(--saffron-light);
-  background: var(--surface);
-}
-.btn-nav-compact:hover:not(:disabled) { background: var(--saffron-fill); color: #fff; border-color: var(--saffron); }
-.btn-nav-compact:disabled { opacity: .3; pointer-events: none; }
 /* Singer pill in expanded playing entry */
 .playing-singer-display { margin: 0.55rem 0 0 calc(24px + 0.6rem); }
 .playing-singer-pill {
@@ -1782,7 +1718,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .entry-main { flex: 1; min-width: 0; }
 .entry-title { font-weight: 600; font-size: 0.9rem; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .entry-meta { font-size: 0.77rem; color: var(--text-2); margin-top: 0.1rem; }
-.entry-time { font-size: 0.72rem; color: var(--text-3); flex-shrink: 0; }
 /* .entry-actions / .entry-action-btn kept for session-detail timeline which still uses them */
 .entry-actions { display: flex; gap: 0.25rem; }
 .entry-action-btn { font-size: 0.85rem; padding: 0.5rem 0.65rem; border-radius: var(--radius-sm); color: var(--text-3); min-width: 2.75rem; min-height: 2.75rem; display: flex; align-items: center; justify-content: center; }
@@ -1790,7 +1725,6 @@ body.has-mini-player { --mini-offset: 68px; }
 .ganesh-placeholder { opacity: 0.85; }
 .ganesh-placeholder .entry-num { background: transparent; border: 1.5px dashed var(--text-3); }
 .ganesh-placeholder-label { font-style: italic; color: var(--text-3); font-size: 0.85rem; }
-
 
 /* Observer mode */
 .observer-meta {
@@ -1897,8 +1831,6 @@ body.has-mini-player { --mini-offset: 68px; }
   display: flex; align-items: center; gap: 0.4rem;
   margin-top: 0.9rem; flex-wrap: wrap;
 }
-/* keep old class in case referenced elsewhere */
-.session-singers-row { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.75rem; }
 
 .session-bhajan-timeline { }
 .session-bhajan-timeline {
@@ -1906,26 +1838,7 @@ body.has-mini-player { --mini-offset: 68px; }
   border-radius: var(--radius); box-shadow: var(--shadow); padding: 0 1rem;
 }
 .session-bhajan-timeline:empty { display: none; }
-.timeline-item {
-  display: flex; gap: 0.75rem; align-items: flex-start;
-  padding: 0.75rem 0; border-bottom: 1px solid var(--border);
-}
-.timeline-item:last-child { border-bottom: none; }
-.tl-num {
-  width: 28px; height: 28px; border-radius: 50%;
-  background: var(--saffron-bg); color: var(--saffron-text);
-  font-size: 0.78rem; font-weight: 700;
-  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  margin-top: 0.1rem;
-}
-.tl-main { flex: 1; }
-.tl-title { font-weight: 650; font-size: 0.92rem; letter-spacing: -0.005em; }
-.tl-meta { font-size: 0.78rem; color: var(--text-2); margin-top: 0.15rem; }
-.tl-notes { font-size: 0.78rem; color: var(--text-3); font-style: italic; margin-top: 0.1rem; }
 .tl-time { font-size: 0.72rem; color: var(--text-3); flex-shrink: 0; }
-/* Session detail timeline action column */
-.tl-actions { display: flex; flex-direction: column; align-items: flex-end; gap: 0.3rem; }
-
 
 /* ─── Singer Profile ─────────────────────────────────────────────────────── */
 .singer-big-avatar {
@@ -1988,25 +1901,6 @@ select.form-input {
 .mnb-section { margin-bottom: 1rem; }
 .mnb-section > summary { cursor: pointer; margin-bottom: 0.6rem; }
 
-.singers-input-wrap { border: 1.5px solid var(--border); border-radius: var(--radius-sm); padding: 0.5rem; }
-.singers-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.4rem; min-height: 24px; }
-.singer-remove-chip {
-  display: inline-flex; align-items: center; gap: 0.3rem;
-  background: var(--saffron-bg); color: var(--saffron-text);
-  border-radius: 999px; padding: 0.2rem 0.5rem 0.2rem 0.7rem;
-  font-size: 0.8rem; font-weight: 600; border: 1px solid var(--saffron-light);
-}
-.singer-remove-chip button { position: relative; min-width: 1.25rem; }
-.singer-remove-chip button::after { content: ''; position: absolute; inset: -0.75rem -0.5rem; }
-.singer-remove-chip button { color: var(--saffron-text); font-size: 0.9rem; padding: 0; margin-left: 0.15rem; }
-.singer-add-row { display: flex; gap: 0.4rem; }
-.singer-add-row .form-input { flex: 1; }
-
-.code-input {
-  font-family: 'Courier New', monospace; font-size: 1.4rem;
-  font-weight: 800; letter-spacing: .2em; text-align: center; text-transform: uppercase;
-}
-
 .info-banner {
   background: var(--gold-light); border: 1px solid #fcd34d;
   border-radius: var(--radius-sm); padding: 0.6rem 0.85rem;
@@ -2015,8 +1909,6 @@ select.form-input {
 
 /* ─── Pitch picker ───────────────────────────────────────────────────────── */
 .pitch-row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }
-.btn-pitch { flex-shrink: 0; }
-.pitch-input { flex: 1; min-width: 120px; }
 .pitch-hint { font-size: 0.75rem; color: var(--text-3); margin-top: 0.3rem; }
 
 /* Suggested pitch chips */
@@ -2164,7 +2056,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .divider { height: 1px; background: var(--border); margin: 1rem 0; }
 .text-muted { color: var(--text-2); }
 .text-small { font-size: 0.82rem; }
-.mono { font-family: 'Courier New', monospace; }
 
 .session-offline-note {
   text-align: center; padding: 1rem; font-size: 0.82rem; color: var(--text-3);
@@ -2218,7 +2109,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .singers-hint { font-size: 0.78rem; color: var(--text-3); margin-top: 0.3rem; }
 
 /* ─── Settings modal ─────────────────────────────────────────────────────── */
-.settings-desc { font-size: 0.88rem; color: var(--text-2); margin-bottom: 1rem; line-height: 1.5; }
 
 .settings-how { display: flex; flex-direction: column; gap: 0.6rem; margin-bottom: 0.5rem; }
 .settings-step { display: flex; align-items: flex-start; gap: 0.6rem; font-size: 0.82rem; color: var(--text-2); }
@@ -2247,15 +2137,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 
 /* ─── Form hint ──────────────────────────────────────────────────────────── */
 .form-hint { font-size: 0.75rem; color: var(--text-3); margin-top: 0.3rem; line-height: 1.4; }
-
-/* ─── Session code display (derived, not random) ─────────────────────────── */
-.session-code-derived {
-  font-family: 'Courier New', monospace; font-size: 0.78rem;
-  background: var(--saffron-bg); color: var(--saffron-text);
-  padding: 0.25rem 0.5rem; border-radius: var(--radius-sm);
-  cursor: pointer; user-select: all; max-width: 100%; word-break: break-all;
-}
-.session-code-label { font-size: 0.7rem; color: var(--text-3); margin-bottom: 0.2rem; }
 
 /* ─── Bhajan modal footer layout ────────────────────────────────────────── */
 .mbhajan-footer { justify-content: space-between; align-items: center; }
@@ -2288,34 +2169,12 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .session-bhajan-entry.dragging .entry-content { background: var(--surface-2); }
 .session-bhajan-entry.drag-over-above { border-top: 2px solid var(--saffron, #ea580c); }
 .session-bhajan-entry.drag-over-below { border-bottom: 2px solid var(--saffron, #ea580c); }
-/* Drag states for historic session detail timeline */
-.timeline-item.dragging { opacity: 0.4; background: var(--surface-2); border-radius: 8px; }
-.timeline-item.drag-over-above { border-top: 2px solid var(--saffron, #ea580c); }
-.timeline-item.drag-over-below { border-bottom: 2px solid var(--saffron, #ea580c); }
 
 /* Bhajan entry title clickable */
 .entry-title-link { cursor: pointer; color: inherit; }
 .entry-title-link:hover { color: var(--saffron-text); text-decoration: underline; }
 .tl-title-link { cursor: pointer; }
 .tl-title-link:hover { color: var(--saffron-text); }
-
-/* ─── Join modal series+date ─────────────────────────────────────────────── */
-.join-or-row { display: flex; align-items: center; gap: 0.75rem; margin: 0.75rem 0; }
-.join-or-line { flex: 1; height: 1px; background: var(--border); }
-.join-or-text { font-size: 0.75rem; color: var(--text-3); white-space: nowrap; }
-
-/* ─── Singer suggestion chips (Add Bhajan modal) ────────────────────────── */
-.singer-suggestions {
-  display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.5rem;
-}
-.singer-sugg-chip {
-  font-size: 0.8rem; padding: 0.22rem 0.8rem; min-height: 2.5rem; border-radius: 999px;
-  border: 1px solid var(--border); background: var(--bg-2, var(--saffron-bg));
-  color: var(--text-2); cursor: pointer; transition: background 0.13s, border-color 0.13s;
-  line-height: 1.4;
-}
-.singer-sugg-chip:hover { background: var(--saffron-light); border-color: var(--saffron); color: var(--saffron-text); }
-.singer-sugg-chip.hidden { display: none; }
 
 /* ─── Singer links in session cards ─────────────────────────────────────── */
 .session-meta-singers a.singer-link {
@@ -2602,13 +2461,10 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   :root:not([data-theme="light"]) .playing-singer-pill { background: #451a03; color: #fde68a; }
   :root:not([data-theme="light"]) .singer-chip { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .singer-chip.clickable:hover { background: #9a3412; }
-  :root:not([data-theme="light"]) .singer-remove-chip { background: #431407; color: #fed7aa; border-color: #9a3412; }
   :root:not([data-theme="light"]) .singer-chip-sm { background: #9a3412; color: #fed7aa; }
   :root:not([data-theme="light"]) .singer-card-pitch { background: #431407; color: #fed7aa; }
-  :root:not([data-theme="light"]) .tl-num { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .step-num { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .info-banner { background: #3b2a00; border-color: #92400e; color: #fde68a; }
-  :root:not([data-theme="light"]) .session-code-derived { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .singer-bhajan-count { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .bhajan-count-badge { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .period-tab:hover:not(.active) { background: rgba(0,0,0,0.2); }
@@ -2627,7 +2483,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
     border-color: #9a3412;
   }
   :root:not([data-theme="light"]) .badge-live      { background: #052e16; color: #86efac; }
-  :root:not([data-theme="light"]) .badge-completed { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .badge-backdated { background: #3b2a00; color: #fde68a; }
   :root:not([data-theme="light"]) .sync-banner-ok    { background: #052e16; color: #86efac; border-color: #166534; }
   :root:not([data-theme="light"]) .sync-banner-error { background: #450a0a; color: #fca5a5; border-color: #991b1b; }
@@ -2647,11 +2502,9 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   :root:not([data-theme="light"]) .fmodal-select.active { color: #fb923c; }
   :root:not([data-theme="light"]) .fmodal-chip-btn.active { background: #431407; color: #fed7aa; }
   :root:not([data-theme="light"]) .bhajan-tag-sung { background: #431407; color: #fed7aa; }
-  :root:not([data-theme="light"]) .btn-nav-compact { color: #fb923c; border-color: #9a3412; }
   :root:not([data-theme="light"]) .playing-entry-header .entry-meta { color: #fed7aa; }
   :root:not([data-theme="light"]) .mab-sel-meta { color: #fed7aa; }
   :root:not([data-theme="light"]) .pitch-pill { background: #431407; color: #fed7aa; }
-  :root:not([data-theme="light"]) .singer-sugg-chip:hover { background: #9a3412; color: #fed7aa; }
 }
 
 :root[data-theme="dark"] .pitch-gents  { background: #1e3a5f; color: #93c5fd; }
@@ -2675,13 +2528,10 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 :root[data-theme="dark"] .playing-singer-pill { background: #451a03; color: #fde68a; }
 :root[data-theme="dark"] .singer-chip { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .singer-chip.clickable:hover { background: #9a3412; }
-:root[data-theme="dark"] .singer-remove-chip { background: #431407; color: #fed7aa; border-color: #9a3412; }
 :root[data-theme="dark"] .singer-chip-sm { background: #9a3412; color: #fed7aa; }
 :root[data-theme="dark"] .singer-card-pitch { background: #431407; color: #fed7aa; }
-:root[data-theme="dark"] .tl-num { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .step-num { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .info-banner { background: #3b2a00; border-color: #92400e; color: #fde68a; }
-:root[data-theme="dark"] .session-code-derived { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .singer-bhajan-count { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .bhajan-count-badge { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .period-tab:hover:not(.active) { background: rgba(0,0,0,0.2); }
@@ -2700,7 +2550,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   border-color: #9a3412;
 }
 :root[data-theme="dark"] .badge-live      { background: #052e16; color: #86efac; }
-:root[data-theme="dark"] .badge-completed { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .badge-backdated { background: #3b2a00; color: #fde68a; }
 :root[data-theme="dark"] .sync-banner-ok    { background: #052e16; color: #86efac; border-color: #166534; }
 :root[data-theme="dark"] .sync-banner-error { background: #450a0a; color: #fca5a5; border-color: #991b1b; }
@@ -2720,12 +2569,9 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 :root[data-theme="dark"] .fmodal-select.active { color: #fb923c; }
 :root[data-theme="dark"] .fmodal-chip-btn.active { background: #431407; color: #fed7aa; }
 :root[data-theme="dark"] .bhajan-tag-sung { background: #431407; color: #fed7aa; }
-:root[data-theme="dark"] .btn-nav-compact { color: #fb923c; border-color: #9a3412; }
 :root[data-theme="dark"] .playing-entry-header .entry-meta { color: #fed7aa; }
 :root[data-theme="dark"] .mab-sel-meta { color: #fed7aa; }
 :root[data-theme="dark"] .pitch-pill { background: #431407; color: #fed7aa; }
-:root[data-theme="dark"] .singer-sugg-chip:hover { background: #9a3412; color: #fed7aa; }
-
 
 /* ─── Offline / freeze banner ────────────────────────────────────────────── */
 .session-offline-banner {
@@ -2831,16 +2677,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   gap: 0.3rem;
   flex-shrink: 0;
 }
-.install-prompt-close {
-  position: absolute;
-  top: 0.5rem;
-  right: 0.6rem;
-  font-size: 0.85rem;
-  color: var(--text-3);
-  padding: 0.2rem 0.3rem;
-  line-height: 1;
-}
-.install-prompt-close:hover { color: var(--text-2); }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) .install-prompt {
@@ -2872,8 +2708,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 
 /* ─── Responsive tweaks ──────────────────────────────────────────────────── */
 @media (max-width: 400px) {
-  .dash-quick-actions { flex-direction: column; align-self: stretch; }
-  .dash-quick-actions .btn { flex: 1; }
   .bhajan-item-pitches { gap: 0.15rem; }
   .bhajan-item-pitches .pitch-badge { font-size: 0.62rem; padding: 0.1rem 0.3rem; }
   .singers-grid { grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); }
@@ -3129,14 +2963,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   height: 2rem;
   background: var(--border);
   margin: 0 .25rem;
-}
-.funds-ms-warn .funds-ms-num {
-  color: var(--gold-text);
-}
-
-.stat-card-warn {
-  border-color: var(--warning, #f59e0b);
-  background: color-mix(in srgb, var(--warning, #f59e0b) 8%, var(--card-bg));
 }
 
 .funds-stat-amount {

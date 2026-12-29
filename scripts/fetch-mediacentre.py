@@ -42,6 +42,8 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import build_index, lyrics_similarity, match, replace_section  # noqa: E402
 
+from catalog import save_catalog
+
 SITE = 'https://www.sssmediacentre.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
 DELAY = 1.0  # robots.txt: Crawl-delay: 1
@@ -480,8 +482,7 @@ def refresh_catalog(catalog, ids):
                 continue
             if entry.get(k) != v:
                 entry[k] = v
-    with open(CATALOG, 'w', encoding='utf-8') as f:
-        json.dump(catalog, f, ensure_ascii=False, indent=2)
+    save_catalog(catalog, CATALOG)
     print(f'Updated {len(ids)} entries in {CATALOG}')
 
 

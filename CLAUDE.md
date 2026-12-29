@@ -2,24 +2,28 @@
 
 ## IMPORTANT: Version bump required on every change
 
-Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`, `js/auth.js`, `js/store.js`, `js/session-sync.js`, `js/series.js`, `js/funds-live.js`, or `js/favourites.js` is modified, you **must** bump versions in the same commit:
+Whenever `index.html`, `manifest.json`, `sw.js`, an icon, or anything in `js/` or `css/` changes, run this in the same commit:
 
-1. **`sw.js`** — update `CACHE` and the matching `V_*` constant(s) for every changed file. Use the format `YYYYMMDD.N` (today's date, incrementing N from the current highest value). Update the inline comment to describe the change.
-2. **`index.html`** — update the `?v=` query strings on `<link>` and `<script>` tags for every changed file to match the new `V_*` values in `sw.js`.
-3. **`import … ?v=`** — the same versions in the import lines of `js/app.js`, `js/store.js`, `js/github-store.js`, `js/live.js` and `js/series.js`. A module imported under two versions loads twice (`session-sync.js` holds the series scope, so that breaks saving).
+```
+npm run bump        # needs only Node, no npm install
+```
 
-Forgetting this means the service worker serves stale cached files and users won't see the changes.
+It sets one new version (`YYYYMMDD.N`) for the whole app: `VERSION` in `sw.js`, and every `?v=` in `index.html` and in the `import` lines. Without it the service worker keeps serving the old files. Never edit a `?v=` by hand: a module imported under two versions loads twice (`session-sync.js` holds the series scope, so that breaks saving). After a merge conflict in the versions, take either side and run it again.
+
+A new file in `js/` is imported with a `?v=` and listed in `CODE` in `sw.js`. The checks fail if either is missing, or if the app changed and the version didn't.
 
 ## What this is
 
-A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Anyone can browse bhajans; everything else opens only for members of a series.
+A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step (`package.json` is only for the checks) — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Anyone can browse bhajans; everything else opens only for members of a series.
 
 ## Architecture at a glance
 
 ```
 index.html          Single-page shell; all views declared here as hidden divs
-js/app.js           Main controller (~8 100 lines, one class) — routing, rendering, all UI logic
-js/store.js         BhajanStore (bhajans.json wrapper) + SessionStore (localStorage + fetch)
+js/app.js           The App class: startup, routing, dialogs, toasts; mixes in the parts below
+js/app/             The rest of App, by area (see "How app.js is split")
+js/store.js         BhajanStore (catalog, search) + SessionStore (localStorage + fetch)
+js/session-base.js  SessionBase: what both session stores share (statistics, draft, lookups)
 js/github-store.js  One series' SessionStore on GitHub: commits data/series/<slug>.json (and the shared bhajan catalog) via PAT
 js/series.js        Series membership in Firebase: members, invites, public series list, requests to join, roles, creating
 js/funds-live.js    A series' funds in Firebase
@@ -27,17 +31,37 @@ js/session-sync.js  Tracks session edits not yet on GitHub; three-way merge on c
 js/live.js          Firebase Realtime DB — live session sync between host and participants
 js/auth.js          Google auth via Firebase
 js/favourites.js    Per-user favourites and Listen playlist in Firebase
-js/live-mock.js     Unused in-memory stand-in for live.js (nothing imports it)
+js/firebase.js      Firebase config and the one app: getApp(), getDb()
 sw.js               Service worker: cache-first shell, network-first /data/*.json (own cache, kept across updates)
 firebase-access-rules.json  All Realtime Database rules (published by hand in the console)
 css/style.css       All styles in one file (~3 400 lines, light + dark)
 data/bhajans.json   Generated catalog of ~3 640 bhajans, ~10 MB (see "How to add a bhajan")
 data/series/        Session history, one file per series (source of truth for history view)
-data/sessions.json, data/series.json   Unused leftovers from before series had members
 bhajans/            Markdown source files, one per bhajan
-scripts/            Python data-pipeline scripts
+scripts/            Python data-pipeline scripts, and bump.mjs (the version)
+tests/              Unit, browser and emulator tests (see "Checking a change")
 docs/PENDING.md     Known issues and to-dos: check it before starting, tick off what you finish
 ```
+
+## How app.js is split
+
+Each file in `js/app/` exports a class (`FundsPart`, …) whose methods `app.js` copies onto `App.prototype`. So `this` is the app in every file, any method can call any other, and a name can be used only once (starting the app fails otherwise). State is set up in `App`'s constructor, not as class fields. Constants and helpers used by several parts are in `js/app/shared.js`.
+
+| File | Holds |
+|---|---|
+| `series.js` | startup access, series page, members, roles, requests, creating, switching |
+| `settings.js` | settings, GitHub connection, sync indicator, no-sync warning, theme |
+| `account.js` | sign-in, account menu, singer name, favourites |
+| `dashboard.js` | dashboard and singers directory |
+| `browse.js` | search, filters, All / Listen / Watch lists, Sung Bhajans |
+| `player.js` | inline Watch player, mini-player, playlist |
+| `bhajan.js` | bhajan detail sheet |
+| `bhajan-form.js` | New / Edit Bhajan, uploading catalog edits |
+| `add-bhajan.js` | Add Bhajan sheet |
+| `live-session.js` | Session view: hosting, joining, background sessions |
+| `history.js` | history list, saved session, editing in place |
+| `funds.js` | funds |
+| `install.js` | install prompt |
 
 ## Key data models
 
@@ -96,13 +120,13 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 
 22 deity values in catalog: Allah, Anjaneya, Ayyappa, Buddha, Devi, Ganesha, Gayathri, Guru, Hari, Jehovah, Jesus, Krishna, Narasimha, Narayana, Patriotic, Rama, Sai, Sarva Dharma, Shiva, Subrahmanya, Surya, Vittala.
 
-**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour.
+**`_deitySlug(deity)`** (browse.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour.
 
 **Deity CSS**: `.deity-pill.deity-<slug>` gives color-coded pills. Dark-mode overrides exist. Search `css/style.css` for `.deity-ganesha` to find the light and dark definitions, and the `.deity-fill-*` bar colours.
 
 **Ganesha first-bhajan convention**: If no Ganesha bhajan is in the session yet, a dashed placeholder shows at position 1. Enforced in `_sessionBhajansHTML()` and the add-bhajan flow.
 
-## Key rendering methods (all in app.js)
+## Key rendering methods
 
 | Method | What it renders |
 |---|---|
@@ -122,11 +146,11 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 Project: `melody-miracle`, region: `asia-southeast1`.
 DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/series/<id>/rooms/<roomCode>/{state,host,observers}` (live sessions, members only; `roomPath()` in live.js), `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
 
-The config object is repeated in `auth.js`, `live.js`, `series.js`, `favourites.js` and `funds-live.js`; all share one app via `getApps()`. The SDK (10.12.0) is imported from `www.gstatic.com`, so the app doesn't start where that host is blocked: stub those URLs to test there. Only `auth.js` signs anyone in (Google popup).
+The config is in `js/firebase.js`; every other module gets the database from its `getDb()`. The SDK (10.12.0) is imported from `www.gstatic.com`, so the app doesn't start where that host is blocked: stub those URLs to test there. Only `auth.js` signs anyone in (Google popup).
 
 ## Pitch vocabulary
 
-24 options defined in `PITCH_OPTIONS` (app.js): two series (Pancham / Madhyam), each with `{ combined, indian, western, series }`.
+24 options defined in `PITCH_OPTIONS` (`js/app/shared.js`): two series (Pancham / Madhyam), each with `{ combined, indian, western, series }`.
 
 ## How to add a bhajan
 
@@ -134,16 +158,16 @@ Edit a Markdown file in `bhajans/`, then run **both**, in this order:
 
 ```
 python scripts/build-bhajans.py     # markdown → data/bhajans.json
-python scripts/add-pitch-scale.py   # split pitches, scale; restores the indented format
+python scripts/add-pitch-scale.py   # split pitches, scale
 ```
 
-The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan and rewrites the file on one line. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild.
+The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild. The catalog is written one bhajan per line, by `save_catalog()` (`scripts/catalog.py`) and by the app (`catalogText()`, store.js): keep the two the same.
 
 **In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) and, for the rest, the fields listed in the bhajan's `edited` (added by `applyBhajanEdits()`), and prints them. `build-bhajans.py --markdown <id> …` goes back to the markdown for those bhajans.
 
 An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
 
-**Catalog freshness**: `BhajanStore` loads the deployed file, then `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and loads that. `mm-bhajan-overrides` lays a device's own edits over it: queued ones until uploaded, others until the catalog catches up or 3 days pass.
+**Catalog freshness**: the catalog is kept in the Cache API (`melody-miracle-data`, with its commit in `x-mm-sha`), and `BhajanStore.load()` starts from that copy. `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and downloads the 1.6 MB only if the catalog changed: GitHub Pages gives every file a new date with each deploy, so its own caching would fetch it again after every saved session. A first visit loads the deployed file; so does one where GitHub's API doesn't answer, if that file is newer. `mm-bhajan-overrides` lays a device's own edits over it: queued ones until uploaded, others until the catalog catches up or 3 days pass.
 
 ## Native-script lyrics
 
@@ -172,9 +196,10 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 
 - **Search** (`BhajanStore`, store.js): titles, deity, raga, lyrics and so on are indexed by a phonetic key (`_phon`) so spelling variants of a transliterated word match; `_FIELDS` sets each field's weight. Use it rather than writing another matcher. The Python scripts have their own (`bhajan_match.py`).
 - **Adding to a session** (`_insertWithSequencing()`): Ganesha bhajans go first, the rest by tempo, slow to fast; unknown tempo goes last. Order is free after that (drag to reorder).
+- **The Add Bhajan sheet** (`_openAddBhajanModal(bhajan, sessionId)`) adds to the live session, or to the saved session whose id it is given (`_mabSessionId`). A saved one has no blocks: no singer, a duplicate or a second Ganesha bhajan are all fine there.
 - **Closing Aarati** (`AARTI_ID`, `_isAutoAarti()`): added as the last entry when play starts and removed before saving. Only the automatic copy is removed; one added on purpose stays.
 - **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
-- **Funds** (`_funds*` in app.js, `funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write.
+- **Funds** (`_funds*` in `js/app/funds.js`, `funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write.
 - **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`; skipping is remembered (`mm-name-skipped:<uid>`). It links an account to its history, by exact name.
 - **No sync** (`_warnNoPat()`): warns before a write that will stay on this device. Only **Continue** goes on; ✕, Escape and a tap outside cancel.
 - **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`. `_setupDialogs()` watches every overlay's `hidden` class and handles the rest: dialog role, focus in and back, `inert` on what is behind, and Escape, which clicks the modal's `.modal-close`. So every modal needs a `.modal-title` and a `.modal-close` that cancels.
@@ -192,7 +217,21 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 
 ## Checking a change
 
-There are no tests, linter or CI. Serve the folder (`python3 -m http.server`) and try the change as a guest and as a member, at phone width and in dark mode. Block service workers while testing, or a cached copy may be what you see.
+```
+npm install             # once
+npm test                # version, lint, unit and browser tests (about 2 minutes)
+npm run test:emulator   # rules and live sessions on Firebase's emulator (needs Java)
+```
+
+Run part of it with `node --test --test-name-pattern="undo" tests/browser/`. GitHub Actions (`.github/workflows/checks.yml`) runs everything on pull requests and on `main`, except for commits that only change data.
+
+- `tests/unit`: search, catalog and session merging, statistics, versions.
+- `tests/browser`: the app in Chromium at phone size, with a stand-in for Firebase (`firebase-stub.js`) and small made-up data (`tests/fixtures`). `app.mjs` has the helpers: `open()`, `goTo()`, `host()`, `dbSet()`. `layout.test.mjs` goes through every screen for contrast, tap targets and overflow: add new screens to its `tour()`.
+- `tests/emulator`: `firebase-access-rules.json` and `js/live.js` with several people at once.
+
+Playwright is pinned to the version whose browser is preinstalled in Claude's cloud sessions.
+
+Not covered: real phones, Google sign-in, writing to the real GitHub, video playback. To look at the app, serve the folder (`python3 -m http.server`), and block service workers, or a cached copy may be what you see.
 
 ## Session management — key rules and constraints
 
@@ -248,7 +287,7 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 - A redraw waits while an entry is being edited or dragged (`_liveBusy()`).
 - Resuming checks the room first (`_canReopen()`): one that is gone isn't opened again without asking.
 - **Start** sets `date` to today, unless today already has another session (`_startDate()`).
-- Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only in app.js.
+- Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only.
 
 ### My Sessions card variants
 Three visually distinct card types in `_sessionHomeHTML()`:
@@ -257,7 +296,7 @@ Three visually distinct card types in `_sessionHomeHTML()`:
 3. **Observer bookmark** — shows "Joined" badge, left accent via `.own-session-observer-card`. Buttons: Rejoin, Leave.
 
 ### Confirm dialog
-`_confirm(title, body, confirmLabel, { danger })` — styled `Promise<boolean>` dialog using `#modal-confirm`. Replaces all native `window.confirm()` calls throughout app.js. The cancel button, close (✕), and overlay backdrop all resolve `false`; OK resolves `true`. Danger variant uses `btn-danger` on the confirm button.
+`_confirm(title, body, confirmLabel, { danger })` — styled `Promise<boolean>` dialog using `#modal-confirm`. Replaces all native `window.confirm()` calls. The cancel button, close (✕), and overlay backdrop all resolve `false`; OK resolves `true`. Danger variant uses `btn-danger` on the confirm button.
 
 ### Two series slugs (intentional)
 `seriesId(name)` (series.js) strips all non-alphanumeric characters (`"Thursday Satsang"` → `thursdaysatsang`): the Firebase key and **room code** prefix. `seriesPath(series)` (store.js) keeps word breaks as hyphens: the **GitHub file** `data/series/thursday-satsang.json`. Never derive one from the other. Ids are unique (the rules refuse to overwrite one), so paths are too. Admins can rename a series (`renameSeries()`): only `meta/name` and `series_index` change. The id stays, and `meta/file` keeps the original name for `seriesPath()`, so don't derive either from the current name.

@@ -10,6 +10,8 @@ Transform data/bhajans.json:
 import json, re, sys
 from pathlib import Path
 
+from catalog import save_catalog
+
 # ── Pitch parser ──────────────────────────────────────────────────────────────
 
 PITCH_RE = re.compile(r'^([\d.]+)\s+(Madhyam|Pancham)\s*(?:/\s*(.+))?$', re.IGNORECASE)
@@ -272,10 +274,7 @@ def transform(src, dst):
         for r in sorted(missing_ragas):
             print(f'  {r!r}')
 
-    Path(dst).write_text(
-        json.dumps(data, ensure_ascii=False, indent=2),
-        encoding='utf-8'
-    )
+    save_catalog(data, dst)
     print(f'Written {len(data)} entries to {dst}')
 
 if __name__ == '__main__':

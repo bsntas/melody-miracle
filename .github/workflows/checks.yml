@@ -1,0 +1,68 @@
+name: Checks
+
+# Not for commits that only change data: the app makes those itself, for every saved
+# session or edited bhajan
+on:
+  pull_request:
+    paths-ignore: ['data/**', 'bhajans/**', '**/*.md']
+  push:
+    branches: [main]
+    paths-ignore: ['data/**', 'bhajans/**', '**/*.md']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Version changed along with the app
+        if: github.event_name == 'pull_request'
+        run: npm run check:version -- --base "origin/$BASE"
+        env:
+          BASE: ${{ github.base_ref }}
+      - run: npm run check:version
+      - run: npm run lint
+      - run: npm run test:unit
+
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:browser
+
+  emulator:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci
+      - run: npm run test:emulator
