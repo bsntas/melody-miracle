@@ -7,7 +7,7 @@ Usage (from repo root):
 
 Existing files are skipped unless --force is given. Newly written bhajans are
 merged into data/bhajans.json (existing entries are kept untouched — a full
-build-bhajans.py rebuild would drop catalog entries that have no .md file).
+build-bhajans.py rebuild would undo edits made in the app).
 Pitch split and scale are filled in for the new entries.
 """
 

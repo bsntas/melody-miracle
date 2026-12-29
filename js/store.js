@@ -1,4 +1,4 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, scoped } from './session-sync.js?v=20261229.5';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.6';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -7,18 +7,113 @@ const REPO_SLUG     = 'bsntas/melody-miracle';
 const OVERRIDES_KEY = 'mm-bhajan-overrides';
 const OVERRIDE_TTL  = 3 * 24 * 60 * 60 * 1000;
 
+let _unstored = null; // the edits, when this device's storage won't take them
 function _readOverrides() {
+  if (_unstored) return _unstored;
   try { return JSON.parse(localStorage.getItem(OVERRIDES_KEY) || '{}') || {}; } catch { return {}; }
 }
 function _writeOverrides(o) {
   try {
     if (Object.keys(o).length) localStorage.setItem(OVERRIDES_KEY, JSON.stringify(o));
     else localStorage.removeItem(OVERRIDES_KEY);
-  } catch { /* storage full / unavailable — overlay is best-effort */ }
+    _unstored = null;
+  } catch { _unstored = o; /* storage full / unavailable: keep them until the app closes */ }
 }
-function _sameBhajan(a, b) {
-  const norm = x => JSON.stringify(Object.keys(x).sort().map(k => [k, x[k] ?? null]));
-  return norm(a) === norm(b);
+
+// ── Merging edits of one bhajan ──────────────────────────────────────────────
+// null, '' and [] all mean "not filled in": the edit form writes '' where the
+// catalog has null, and that isn't a change.
+const _norm = v => (v == null || v === '' || (Array.isArray(v) && !v.length) ? null
+  : typeof v !== 'object' ? v
+  : Array.isArray(v) ? v.map(_norm)
+  : Object.keys(v).sort().map(k => [k, _norm(v[k])]).filter(([, x]) => x !== null));
+const _eq = (a, b) => JSON.stringify(_norm(a)) === JSON.stringify(_norm(b));
+
+// Fields that only make sense together, so they are taken from one side as a whole
+const _GROUPS = [
+  ['gents_pitch', 'gents_pitch_indian', 'gents_pitch_western'],
+  ['ladies_pitch', 'ladies_pitch_indian', 'ladies_pitch_western'],
+  ['lyrics_native', 'lyrics_script'],
+];
+// Lists merged item by item: what tells one item from another
+const _LISTS = {
+  tags:         t => t,
+  audio_tracks: t => t.url,
+  videos:       v => `${v.id}@${v.start ?? ''}`,
+};
+
+// Our order, then what they added; an item either side removed stays removed
+function _mergeList(base, theirs, ours, key) {
+  const map = l => new Map((l || []).map(x => [key(x), x]));
+  const b = map(base), t = map(theirs), o = map(ours);
+  const out = [];
+  for (const [k, mine] of o) {
+    if (b.has(k) && !t.has(k)) continue;
+    out.push(t.has(k) && _eq(mine, b.get(k)) ? t.get(k) : mine);
+  }
+  for (const [k, x] of t) if (!o.has(k) && !b.has(k)) out.push(x);
+  return out;
+}
+
+// Three-way merge: each side's changes since `base` are kept. Where both changed
+// the same field ours wins, and `conflicts` (if given) gets the field's name.
+export function mergeBhajan(base, theirs, ours, conflicts = null) {
+  const out = { ...theirs };
+  const fields = new Set([...Object.keys(theirs), ...Object.keys(ours)]);
+  for (const f of fields) if (f !== 'audio_url' && !_GROUPS.some(g => g.includes(f))) take([f]);
+  for (const g of _GROUPS) if (g.some(f => fields.has(f))) take(g);
+
+  function take(group) {
+    if (group.every(f => _eq(base?.[f], ours[f]))) return; // we didn't change it
+    const theyDid = !group.every(f => _eq(base?.[f], theirs[f]));
+    const key = _LISTS[group[0]];
+    if (theyDid && key) {
+      out[group[0]] = _mergeList(base?.[group[0]], theirs[group[0]], ours[group[0]], key);
+      return;
+    }
+    if (theyDid && !group.every(f => _eq(theirs[f], ours[f]))) conflicts?.push(group[0]);
+    for (const f of group) { if (ours[f] === undefined) delete out[f]; else out[f] = ours[f]; }
+  }
+  // audio_url is the main recording (build-bhajans.py)
+  if (!_eq(out.audio_tracks, theirs.audio_tracks)) {
+    out.audio_url = out.audio_tracks?.find(x => x.type === 'main')?.url || null;
+  }
+  return out;
+}
+
+// Put edits ({ id: { base, bhajan } }) into a freshly fetched catalog. Everything
+// else in it is left as it is. Returns the new list, whether anything changed, what
+// each edited bhajan is now, and which fields someone else had changed too.
+export function applyBhajanEdits(catalog, edits) {
+  const list = [...catalog], committed = {}, conflicts = [];
+  let changed = false;
+  for (const [id, { base, bhajan }] of Object.entries(edits)) {
+    const idx = list.findIndex(b => b.id === id);
+    const theirs = idx >= 0 ? list[idx] : null;
+    let now = bhajan;
+    if (theirs && base) {
+      const both = [];
+      now = mergeBhajan(base, theirs, bhajan, both);
+      if (both.length) conflicts.push({ title: now.title, fields: both });
+      if (_eq(now, theirs)) now = theirs;
+    } else if (theirs && _eq(theirs, bhajan)) {
+      now = theirs; // already uploaded
+    } else if (theirs) {
+      // Someone else added another bhajan by this title meanwhile: keep both
+      let n = 2;
+      while (list.some(b => b.id === `${id}-${n}` && !_eq({ ...b, id }, bhajan))) n++;
+      now = { ...bhajan, id: `${id}-${n}` };
+      const at = list.findIndex(b => b.id === now.id);
+      if (at < 0) { list.push(now); changed = true; }
+      committed[id] = now;
+      continue;
+    }
+    committed[id] = now;
+    if (now === theirs) continue;
+    if (idx >= 0) list[idx] = now; else list.push(now);
+    changed = true;
+  }
+  return { list, changed, committed, conflicts };
 }
 
 export class BhajanStore {
@@ -43,7 +138,6 @@ export class BhajanStore {
     this.bhajans = list;
     this._sourceTime = sourceTime;
     this._applyOverrides();
-    this._originalCount = this.bhajans.length;
     // The search index takes a moment to build — do it when the browser is
     // idle, or on the first search if that comes sooner
     this._index = null;
@@ -51,33 +145,81 @@ export class BhajanStore {
     idle(() => { if (!this._index) this._buildIndex(); });
   }
 
-  // ── Local edit overlay ──────────────────────────────────────────────────────
-  // After an edit is committed, GitHub Pages takes a minute or more to redeploy,
-  // so a reload would otherwise show the old version. Edited bhajans are kept in
-  // localStorage and re-applied until the loaded catalog is newer than the edit
-  // (or contains it verbatim). Entries expire after 3 days regardless.
+  // ── Edits made on this device ───────────────────────────────────────────────
+  // Kept in localStorage as { id: { bhajan, at, base, pending } } and laid over
+  // whichever catalog loads.
+  //   pending: still to be uploaded (App._uploadBhajans). Stays until it has been.
+  //     base is the bhajan as it was before the edit, null for a new one, so the
+  //     edit can be merged with what others changed meanwhile.
+  //   otherwise: uploaded, but GitHub Pages takes a minute or more to redeploy; or
+  //     made without sync. Dropped once the loaded catalog is newer than the edit
+  //     (or contains it), and after 3 days regardless.
 
-  recordLocalEdit(bhajan) {
-    const o = _readOverrides();
-    o[bhajan.id] = { bhajan, at: Date.now() };
+  // opened: the bhajan as the edit form showed it (null for a new one). The catalog
+  // may have been refreshed since, so only what was changed in the form is applied.
+  // Returns the bhajan as it is now.
+  recordLocalEdit(opened, edited, pending) {
+    const o = _readOverrides(), id = edited.id, prev = o[id];
+    const current = this.getById(id);
+    const bhajan = opened && current ? mergeBhajan(opened, current, edited) : edited;
+    // Edited before and not uploaded yet: those changes still count from the catalog's copy
+    const base = prev && 'base' in prev ? (prev.base && (this._under?.[id] || prev.base)) : current;
+    o[id] = { bhajan, at: Date.now(), base, ...(pending || prev?.pending ? { pending: true } : {}) };
     _writeOverrides(o);
+
+    const idx = this.bhajans.findIndex(b => b.id === id);
+    if (idx >= 0) this.bhajans[idx] = bhajan; else this.bhajans.push(bhajan);
+    this._buildIndex();
+    return bhajan;
+  }
+
+  // { id: { base, bhajan, at } } still to be uploaded
+  pendingEdits() {
+    return Object.fromEntries(Object.entries(_readOverrides()).filter(([, e]) => e.pending));
+  }
+
+  // Bhajans added on this device before it had sync are to be uploaded too
+  queueAdditions() {
+    const o = _readOverrides();
+    for (const e of Object.values(o)) if ('base' in e && !e.base) e.pending = true;
+    _writeOverrides(o);
+  }
+
+  // `sent` (from pendingEdits) is on GitHub. committed: { id: bhajan as saved };
+  // list: the whole catalog as it is there now, at commit `sha` made at `time`.
+  markUploaded(sent, { committed, list, sha, time }) {
+    const o = _readOverrides();
+    for (const [id, { at }] of Object.entries(sent)) {
+      const e = o[id], saved = committed[id];
+      if (!e) continue;
+      delete o[id];
+      // Edited again meanwhile: only what changed since is left to upload
+      o[saved.id] = e.at === at ? { bhajan: saved, at: time }
+        : { ...e, bhajan: { ...e.bhajan, id: saved.id }, base: { ...sent[id].bhajan, id: saved.id } };
+    }
+    _writeOverrides(o);
+    if (sha) this._sha = sha;
+    this._setCatalog(list, time);
   }
 
   _applyOverrides() {
     const o = _readOverrides();
     const ids = Object.keys(o);
+    this._under = {}; // the catalog's own copy of each edited bhajan
     if (!ids.length) return;
     const now = Date.now();
     let changed = false;
     for (const id of ids) {
-      const { bhajan, at } = o[id] || {};
+      const { bhajan, at, base, pending } = o[id] || {};
       const idx = this.bhajans.findIndex(b => b.id === id);
       const current = idx >= 0 ? this.bhajans[idx] : null;
       const caughtUp = (this._sourceTime && this._sourceTime > at)
-        || (current && _sameBhajan(current, bhajan));
-      if (!bhajan || caughtUp || now - at > OVERRIDE_TTL) { delete o[id]; changed = true; continue; }
-      if (idx >= 0) this.bhajans[idx] = bhajan;
-      else          this.bhajans.push(bhajan);
+        || (current && _eq(current, bhajan));
+      if (!bhajan || (!pending && (caughtUp || now - at > OVERRIDE_TTL))) { delete o[id]; changed = true; continue; }
+      if (current) this._under[id] = current;
+      const shown = current && base ? mergeBhajan(base, current, bhajan) : bhajan;
+      if (idx >= 0) this.bhajans[idx] = shown;
+      else          this.bhajans.push(shown);
     }
     if (changed) _writeOverrides(o);
   }
@@ -326,7 +468,7 @@ export class SessionStore {
     if (!this.series) return [];
     try {
       const raw = localStorage.getItem(scoped(STORAGE_KEY));
-      return raw ? JSON.parse(raw) : [];
+      return raw ? withIds(JSON.parse(raw), this.series.id) : [];
     } catch {
       return [];
     }
@@ -343,8 +485,10 @@ export class SessionStore {
       const res = await fetch(`./${seriesPath(this.series)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
       clearTimeout(timer);
       if (!res.ok) return false;
-      const remote = await res.json();
-      if (!Array.isArray(remote) || !remote.length) return false;
+      const file = await res.json();
+      if (!Array.isArray(file) || !file.length) return false;
+      const remote = withIds(file, this.series.id);
+      this._sharedIds = new Set(remote.map(s => String(s.id)));
       // Remote (GitHub) wins on ID conflict, unless this device has edits GitHub
       // hasn't got; keep any local-only sessions too
       const kept = applyDeletes(remote, this._sessions);
@@ -370,6 +514,11 @@ export class SessionStore {
   all() { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
 
   get(id) { return this._sessions.find(s => s.id === id) || null; }
+
+  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
+
+  // On GitHub, so deleting it here alone wouldn't last: the next load brings it back
+  isShared(id) { return this._sharedIds ? this._sharedIds.has(String(id)) : wasSeen(id); }
 
   save(session, { migration = false } = {}) {
     const idx = this._sessions.findIndex(s => s.id === session.id);
@@ -598,7 +747,7 @@ export class SessionStore {
 
   // Return pitch a singer used for a specific bhajan
   singerBhajanPitch(singerName, bhajanId) {
-    for (const s of [...this._sessions].reverse()) {
+    for (const s of this.all()) { // newest first: the pitch they last used
       const e = (s.bhajans || []).find(e =>
         (e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.bhajan_id === bhajanId);
       if (e?.pitch) return e.pitch;

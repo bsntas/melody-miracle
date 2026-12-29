@@ -15,15 +15,16 @@
 // Freeze / offline behaviour:
 //   Each participant tracks their own Firebase WebSocket state via /.info/connected.
 //   When a mobile browser backgrounds and drops the WebSocket, onConnectionChange(false)
-//   fires so the UI can show a freeze banner and disable write actions. State
+//   fires so the UI can show a freeze banner. State
 //   remains readable (Firebase client cache). onConnectionChange(true) fires on
 //   reconnect and Firebase auto-delivers the latest state. No grace timers needed.
 //
 // Session data is never deleted on a disconnect — only on explicit end()/leave().
 //
 // Data layout:
-//   melody-miracle/sessions/<roomCode>/state       ← full session state
-//   melody-miracle/sessions/<roomCode>/observers/  ← { joined: ts } per participant
+//   melody-miracle/series/<seriesId>/rooms/<roomCode>/state       ← full session state
+//   melody-miracle/series/<seriesId>/rooms/<roomCode>/observers/  ← { joined: ts } per participant
+//     Under the series so the rules can keep rooms to its members.
 //     (no onDisconnect on observers — a backgrounded device must not reduce the count)
 //
 // ─── One-time Firebase setup ─────────────────────────────────────────────────
@@ -53,7 +54,8 @@ import {
   goOffline, goOnline,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
 
-const DB_PATH = 'melody-miracle/sessions';
+// roomCode is <seriesId>-YYYY-MM-DD (app.js _roomCode)
+const roomPath = code => `melody-miracle/series/${code.replace(/-\d{4}-\d{2}-\d{2}$/, '')}/rooms/${code}`;
 
 function _getDb() {
   if (FIREBASE_CONFIG.apiKey.startsWith('REPLACE_')) {
@@ -64,8 +66,9 @@ function _getDb() {
 }
 
 export class LiveSession {
-  constructor({ onStateChange, onPeerChange, onObserversChange, onConnectionChange, onError }) {
+  constructor({ onStateChange, onRemoved, onPeerChange, onObserversChange, onConnectionChange, onError }) {
     this.onStateChange      = onStateChange;
+    this.onRemoved          = onRemoved || null; // host: the room was discarded by someone else
     this.onPeerChange       = onPeerChange;
     this.onObserversChange  = onObserversChange || null;
     this.onConnectionChange = onConnectionChange || null;
@@ -93,9 +96,9 @@ export class LiveSession {
 
     try {
       this._db       = _getDb();
-      const sessRef  = ref(this._db, `${DB_PATH}/${code}`);
-      this._stateRef = ref(this._db, `${DB_PATH}/${code}/state`);
-      const obsRef   = ref(this._db, `${DB_PATH}/${code}/observers`);
+      const sessRef  = ref(this._db, roomPath(code));
+      this._stateRef = ref(this._db, `${roomPath(code)}/state`);
+      const obsRef   = ref(this._db, `${roomPath(code)}/observers`);
 
       const attachListeners = () => {
         if (!this._db) { this._pendingInit = false; return; }
@@ -167,8 +170,8 @@ export class LiveSession {
         return;
       }
 
-      this._stateRef = ref(db, `${DB_PATH}/${code}/state`);
-      const obsRef   = ref(db, `${DB_PATH}/${code}/observers`);
+      this._stateRef = ref(db, `${roomPath(code)}/state`);
+      const obsRef   = ref(db, `${roomPath(code)}/observers`);
 
       let resolved = false;
       let hasState  = false;
@@ -209,7 +212,7 @@ export class LiveSession {
           if (name)  presData.name  = name;
           let presRef;
           if (uid) {
-            presRef = ref(db, `${DB_PATH}/${code}/observers/${uid}`);
+            presRef = ref(db, `${roomPath(code)}/observers/${uid}`);
             set(presRef, presData).catch(() => {});
           } else {
             presRef = push(obsRef, presData);
@@ -236,7 +239,7 @@ export class LiveSession {
       remove(this._presenceRef).catch(() => {});
       this._presenceRef = null;
     }
-    const obsRef = ref(this._db, `${DB_PATH}/${this.roomCode}/observers`);
+    const obsRef = ref(this._db, `${roomPath(this.roomCode)}/observers`);
     this._bindObserverListeners(obsRef);
   }
 
@@ -274,29 +277,26 @@ export class LiveSession {
     if (!this._stateRef) { this._cleanup(); return; }
 
     const stateRef   = this._stateRef;
-    const sessRef    = ref(this._db, `${DB_PATH}/${this.roomCode}`);
+    const sessRef    = ref(this._db, roomPath(this.roomCode));
     const finalState = { ...this._localState, phase: 'ended' };
 
+    this._cleanup(); // first, so our own write isn't taken for someone else's
     // Write 'ended' so participants see a clean close, then remove after a
     // short wait. Non-critical: stale nodes are harmless and date-scoped.
     set(stateRef, finalState)
       .then(() => new Promise(r => setTimeout(r, 3000)))
       .then(() => remove(sessRef))
       .catch(() => {});
-
-    this._cleanup();
   }
 
   // ── Leave: voluntary exit for coordinator (discard) or participant ─────────
   leave() {
-    if (this._presenceRef) {
-      remove(this._presenceRef).catch(() => {}); // explicit leave → immediate cleanup
-    }
-    if (this.isHost && this._db && this.roomCode) {
-      // Coordinator discarding: remove the session so participants know it's gone
-      remove(ref(this._db, `${DB_PATH}/${this.roomCode}`)).catch(() => {});
-    }
-    this._cleanup();
+    const presenceRef = this._presenceRef;
+    // Coordinator discarding: remove the session so participants know it's gone
+    const sessRef = this.isHost && this._db && this.roomCode ? ref(this._db, roomPath(this.roomCode)) : null;
+    this._cleanup(); // first, so our own removal isn't taken for someone else's
+    if (presenceRef) remove(presenceRef).catch(() => {});
+    if (sessRef) remove(sessRef).catch(() => {});
   }
 
   // ── Detach: disconnect listeners without deleting the Firebase session node ──
@@ -319,7 +319,7 @@ export class LiveSession {
     if (!roomCode) return;
     try {
       const db = _getDb();
-      await remove(ref(db, `${DB_PATH}/${roomCode}`));
+      await remove(ref(db, roomPath(roomCode)));
     } catch { /* non-critical */ }
   }
 
@@ -328,8 +328,16 @@ export class LiveSession {
   // Attach onValue on stateRef. If a callback is provided it's used instead of
   // this.onStateChange (allows join() to have its own setup logic inline).
   _watchState(rawCallback) {
+    // end() and leave() stop listening before they write, so for the host an ended
+    // or missing room means someone else took over and closed it.
+    let hadState = false;
     const cb = rawCallback || ((state, isNull) => {
-      if (isNull) return;
+      if (isNull) {
+        if (hadState) { this._cleanup(); this.onRemoved?.(); }
+        return;
+      }
+      hadState = true;
+      if (state.phase === 'ended') { this._cleanup(); this.onStateChange(state); return; }
       this._localState = { ...state };
       this.onStateChange(state);
     });
@@ -418,7 +426,7 @@ export async function listOpenSessions(roomCodes) {
 
   const results = await Promise.allSettled(
     roomCodes.map(async code => {
-      const snap = await get(ref(db, `${DB_PATH}/${code}/state`));
+      const snap = await get(ref(db, `${roomPath(code)}/state`));
       const state = snap.val();
       if (!state || state.phase === 'ended') return null;
       return { code, state };

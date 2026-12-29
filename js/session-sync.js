@@ -70,6 +70,23 @@ function _markSeen(sessions) {
   try { localStorage.setItem(scoped(SEEN_KEY), JSON.stringify([...seen])); } catch { /* storage full */ }
 }
 
+// Has this device ever seen this session on GitHub?
+export function wasSeen(id) { return _seenIds().has(String(id)); }
+
+// Gives a session saved without an id one, or it can't be opened. The id comes from
+// the date, so every device picks the same one; the next upload stores it.
+export function withIds(sessions, seriesId) {
+  if (sessions.every(s => s.id)) return sessions;
+  const taken = new Set(sessions.map(s => s.id));
+  return sessions.map(s => {
+    if (s.id) return s;
+    let id = `${seriesId}-${s.date}`;
+    while (taken.has(id)) id += '-2';
+    taken.add(id);
+    return { ...s, id };
+  });
+}
+
 const _same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
 
 // Any edits or deletions still to be uploaded?

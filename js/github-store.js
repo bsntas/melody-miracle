@@ -11,8 +11,8 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, scoped } from './session-sync.js?v=20261229.5';
-import { seriesPath } from './store.js?v=20261229.5';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.6';
+import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.7';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -43,7 +43,6 @@ export class GitHubStore {
     this._path         = seriesPath(series);
     this._sessions     = this._loadCache();
     this._sha           = null;   // SHA of the series' file
-    this._bhajansSha    = null;   // SHA of data/bhajans.json
     this._busy         = false;  // commit in-flight?
     this._dirty        = false;  // changed while commit was in-flight?
     this._commitTimer  = null;   // debounce timer for auto-commit
@@ -101,6 +100,7 @@ export class GitHubStore {
 
   all()  { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
   get(id) { return this._sessions.find(s => s.id === id) || null; }
+  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
 
   // local:true → write to localStorage only; caller must call commitNow() or
   // syncPending() when ready. migration:true → a data backfill, not a user's edit.
@@ -323,7 +323,7 @@ export class GitHubStore {
   }
 
   singerBhajanPitch(name, bhajanId) {
-    for (const s of [...this._sessions].reverse()) {
+    for (const s of this.all()) { // newest first: the pitch they last used
       const e = (s.bhajans||[]).find(e=>
         (e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_id===bhajanId);
       if (e?.pitch) return e.pitch;
@@ -418,7 +418,7 @@ export class GitHubStore {
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
     const content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g,'')))));
-    return { sessions: content, sha: data.sha };
+    return { sessions: withIds(content, this.series.id), sha: data.sha };
   }
 
   async _commitToGitHub(message = 'Update bhajan sessions') {
@@ -491,59 +491,57 @@ export class GitHubStore {
 
   // ── Bhajan catalog (shared by all series) ───────────────────────────────────
 
-  // Fetch the blob SHA for data/bhajans.json using the Git Trees API.
-  // The Contents API GET fails for files >1 MB, so we walk the tree instead.
-  async _fetchBhajansSha() {
-    const refRes = await this._api('GET', `/repos/${OWNER}/${REPO}/git/ref/heads/${BRANCH}`);
-    if (!refRes.ok) return null;
-    const refData = await refRes.json();
-    const commitSha = refData.object?.sha;
-    if (!commitSha) return null;
-    const treeRes = await this._api('GET', `/repos/${OWNER}/${REPO}/git/trees/${commitSha}?recursive=1`);
-    if (!treeRes.ok) return null;
-    const treeData = await treeRes.json();
-    return (treeData.tree || []).find(e => e.path === BHAJANS_PATH)?.sha ?? null;
-  }
+  // Upload edits ({ id: { base, bhajan } }) to data/bhajans.json. They are merged into
+  // the newest catalog on GitHub, never into this device's copy, which may be old. If
+  // someone else commits in between, GitHub refuses the write and it starts over.
+  // Resolves with what BhajanStore.markUploaded() needs, plus conflicts.
+  async commitBhajans(edits, message = 'Update bhajan catalog') {
+    for (let attempt = 1; ; attempt++) {
+      const { list: latest, sha } = await this._fetchBhajans();
+      const { list, changed, committed, conflicts } = applyBhajanEdits(latest, edits);
+      if (!changed) return { list, committed, conflicts, sha: null, time: Date.now() };
 
-  // Commit the full bhajan catalog to data/bhajans.json on the main branch.
-  async commitBhajans(bhajans, message = 'Update bhajan catalog') {
-    if (!this._bhajansSha) {
-      this._bhajansSha = await this._fetchBhajansSha();
-    }
-
-    const content = btoa(unescape(encodeURIComponent(JSON.stringify(bhajans, null, 2))));
-    const body = {
-      message: `${message} [${new Date().toISOString().slice(0, 10)}]`,
-      content,
-      branch: BRANCH,
-      ...(this._bhajansSha ? { sha: this._bhajansSha } : {}),
-    };
-
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${BHAJANS_PATH}`, body);
-
-    if (res.status === 409 || res.status === 422) {
-      // Conflict or SHA mismatch: re-fetch SHA and retry once
-      this._bhajansSha = null;
-      return this.commitBhajans(bhajans, message);
-    }
-
-    if (!res.ok) {
+      const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${BHAJANS_PATH}`, {
+        message: `${message} [${new Date().toISOString().slice(0, 10)}]`,
+        content: btoa(unescape(encodeURIComponent(JSON.stringify(list, null, 2)))),
+        branch: BRANCH,
+        sha,
+      });
+      if (res.ok) {
+        const { commit } = await res.json();
+        return { list, committed, conflicts, sha: commit?.sha, time: Date.parse(commit?.committer?.date) || Date.now() };
+      }
+      if ((res.status === 409 || res.status === 422) && attempt < 4) {
+        await new Promise(r => setTimeout(r, attempt * 1000 * (0.5 + Math.random())));
+        continue;
+      }
       const err = await res.json().catch(() => ({}));
       throw new Error(err.message || `GitHub write error: ${res.status}`);
     }
-
-    const data = await res.json();
-    this._bhajansSha = data.content?.sha;
   }
 
-  _api(method, path, body, signal, cache) {
+  // The catalog as it is on GitHub now, with the SHA to write over. The Contents API
+  // doesn't return files over 1 MB, so: the SHA from the folder, then that exact blob.
+  async _fetchBhajans() {
+    const dir = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/data?ref=${BRANCH}`, null, undefined, 'no-store');
+    if (!dir.ok) throw new Error(`GitHub API error: ${dir.status}`);
+    const sha = (await dir.json()).find(f => f.path === BHAJANS_PATH)?.sha;
+    if (!sha) throw new Error('Bhajan catalog not found on GitHub');
+    const blob = await this._api('GET', `/repos/${OWNER}/${REPO}/git/blobs/${sha}`, null, undefined, undefined, 'application/vnd.github.raw+json');
+    if (!blob.ok) throw new Error(`GitHub API error: ${blob.status}`);
+    const list = await blob.json();
+    if (!Array.isArray(list) || !list.length) throw new Error('Bhajan catalog on GitHub could not be read');
+    return { list, sha };
+  }
+
+  _api(method, path, body, signal, cache, accept = 'application/vnd.github+json') {
     return fetch(`${API_BASE}${path}`, {
       method,
       signal,
       ...(cache ? { cache } : {}),
       headers: {
         'Authorization': `Bearer ${this._pat}`,
-        'Accept': 'application/vnd.github+json',
+        'Accept': accept,
         'X-GitHub-Api-Version': '2022-11-28',
         ...(body ? { 'Content-Type': 'application/json' } : {}),
       },
@@ -557,7 +555,7 @@ export class GitHubStore {
   // ── Cache ─────────────────────────────────────────────────────────────────────
 
   _loadCache() {
-    try { return JSON.parse(localStorage.getItem(scoped(CACHE_KEY))) || []; } catch { return []; }
+    try { return withIds(JSON.parse(localStorage.getItem(scoped(CACHE_KEY))) || [], this.series.id); } catch { return []; }
   }
 
   _saveCache() {

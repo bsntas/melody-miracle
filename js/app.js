@@ -1,11 +1,11 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.5';
-import { GitHubStore } from './github-store.js?v=20261229.5';
-import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.7';
+import { GitHubStore } from './github-store.js?v=20261229.7';
+import { LiveSession, listOpenSessions } from './live.js?v=20261229.6';
 import { AuthManager } from './auth.js?v=20261229.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261229.3';
 import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.4';
-import { setSeriesScope, scoped } from './session-sync.js?v=20261229.5';
+import { setSeriesScope, scoped } from './session-sync.js?v=20261229.6';
 
 console.log('[MM] app.js v20261128.2 loaded');
 
@@ -299,6 +299,8 @@ class App {
     this._cleanupExpiredBgSessions();
     this._updateBgBadge();
     if (bhajansOk) this._initBhajanRefresh();
+    this._uploadBhajans();
+    window.addEventListener('online', () => this._uploadBhajans());
   }
 
   _useGitHub(pat) {
@@ -322,7 +324,9 @@ class App {
     };
     refresh();
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') refresh();
+      if (document.visibilityState !== 'visible') return;
+      this._uploadBhajans();
+      refresh();
     });
   }
 
@@ -695,6 +699,7 @@ class App {
     this._useGitHub(pat);
     this._updateSyncIndicator('syncing');
     try { await this.sessions.load(); } catch (e) { console.warn('GitHub sync failed:', e); }
+    this._uploadBhajans();
   }
 
   // How many people are waiting to join, next to the series name in the header
@@ -1868,19 +1873,9 @@ class App {
     // that weren't there. Don't re-save missing ones here — they were deleted.
     await this.sessions.load();
 
-    // Push any bhajans added in-memory before the PAT was configured
-    const locallyAdded = this.bhajans.bhajans.length - (this.bhajans._originalCount ?? this.bhajans.bhajans.length);
-    if (locallyAdded > 0) {
-      try {
-        this._updateSyncIndicator('syncing');
-        await this.sessions.commitBhajans(
-          this.bhajans.bhajans,
-          `Add ${locallyAdded} bhajan${locallyAdded === 1 ? '' : 's'} added offline`,
-        );
-      } catch (e) {
-        console.error('Failed to sync offline bhajans:', e);
-      }
-    }
+    // And any bhajans added before there was a token
+    this.bhajans.queueAdditions();
+    this._uploadBhajans();
 
     document.getElementById('btn-settings-save').disabled = false;
     this._closeModal('modal-settings');
@@ -2137,7 +2132,7 @@ class App {
         </div>`
       : '';
 
-    return `<div class="session-card" data-id="${s.id}">
+    return `<div class="session-card" data-id="${escHtml(s.id)}">
       ${dateTile}
       <div class="session-card-body">
         <div class="session-card-header">
@@ -3512,6 +3507,7 @@ class App {
     if (!b) return;
     if (!await this._warnNoPat('Changes to this bhajan')) return;
     this._editBhajanId = id;
+    this._editBhajanFrom = b;
     document.getElementById('mnb-modal-title').textContent = 'Edit Bhajan';
     document.getElementById('btn-mnb-submit').textContent = 'Save Changes';
     document.getElementById('mnb-hint').textContent =
@@ -3696,7 +3692,7 @@ class App {
       }
     }
 
-    const existing = isEdit ? (this.bhajans.getById(id) || {}) : {};
+    const existing = isEdit ? this._editBhajanFrom : {}; // as the form was filled
     const val = id => document.getElementById(id).value.trim();
 
     const gentsRaw  = val('mnb-gents-pitch');
@@ -3739,39 +3735,51 @@ class App {
     if (native) Object.assign(bhajan, { lyrics_native: native, lyrics_script: script });
     else { delete bhajan.lyrics_native; delete bhajan.lyrics_script; }
 
-    if (isEdit) {
-      const idx = this.bhajans.bhajans.findIndex(b => b.id === id);
-      if (idx >= 0) this.bhajans.bhajans[idx] = bhajan;
-    } else {
-      this.bhajans.bhajans.push(bhajan);
-    }
-
-    this.bhajans._buildIndex();
-    // Keep the edit visible across reloads until GitHub Pages serves it
-    this.bhajans.recordLocalEdit(bhajan);
+    // Roles not known yet (offline start): queue it, in case this person can sync
+    const queued = this.sessions instanceof GitHubStore || !this._roles || this._canSync();
+    this.bhajans.recordLocalEdit(isEdit ? existing : null, bhajan, queued);
     this._editBhajanId = null;
     this._closeModal('modal-new-bhajan');
     this._renderBrowse();
     if (isEdit && this._bhajanModalId === id) this._openBhajanModal(id, this._bhajanModalContext);
 
-    const action    = isEdit ? 'updated' : 'added';
-    const commitMsg = isEdit ? `Edit bhajan: ${title}` : `Add bhajan: ${title}`;
-
+    const action = isEdit ? 'updated' : 'added';
     if (this.sessions instanceof GitHubStore) {
       this._toast(`"${title}" ${action} — saving to GitHub…`);
-      this._updateSyncIndicator('syncing');
-      this.sessions.commitBhajans(this.bhajans.bhajans, commitMsg)
-        .then(() => {
-          this._updateSyncIndicator('ok');
-          this._toast(`"${title}" saved to GitHub`, 'success');
-        })
-        .catch(err => {
-          this._updateSyncIndicator('error');
-          this._toast(`Saved locally — GitHub sync failed: ${err.message}`, 'error');
-        });
+      this._uploadBhajans();
     } else {
-      this._toast(`"${title}" ${action} (session only — no GitHub sync)`, 'success');
+      this._toast(queued ? `"${title}" ${action} on this device. It uploads once connected to GitHub`
+        : `"${title}" ${action} (session only — no GitHub sync)`, 'success');
     }
+  }
+
+  // Upload the bhajan edits GitHub hasn't got yet. They stay queued on this device
+  // until it has: tried after each edit, on connecting, and on coming back to the app.
+  async _uploadBhajans() {
+    if (!(this.sessions instanceof GitHubStore) || !this.bhajans.bhajans.length) return;
+    if (this._uploadingBhajans) { this._uploadBhajansAgain = true; return; }
+    const sent = this.bhajans.pendingEdits(), edits = Object.values(sent);
+    if (!edits.length) return;
+    this._uploadingBhajans = true;
+    const what = edits.length === 1 ? `"${edits[0].bhajan.title}"` : `${edits.length} bhajans`;
+    this._updateSyncIndicator('syncing');
+    try {
+      const done = await this.sessions.commitBhajans(sent, edits.length > 1 ? `Update ${edits.length} bhajans`
+        : `${edits[0].base ? 'Edit' : 'Add'} bhajan: ${edits[0].bhajan.title}`);
+      this.bhajans.markUploaded(sent, done);
+      this._updateSyncIndicator('ok');
+      const both = done.conflicts.map(c => `${c.title}: ${c.fields.map(f => f.replace(/_/g, ' ')).join(', ')}`).join('; ');
+      if (both) this._toast(`Saved. Someone else had changed the same fields, and yours replaced them (${both})`, 'warn');
+      else this._toast(`${what} saved to GitHub`, 'success');
+      if (this._viewHash().startsWith('#browse')) this._renderBrowse();
+    } catch (err) {
+      console.warn('Bhajans not uploaded:', err);
+      this._updateSyncIndicator('error');
+      this._toast(`${what} kept on this device, will try GitHub again later: ${err.message}`, 'error');
+    } finally {
+      this._uploadingBhajans = false;
+    }
+    if (this._uploadBhajansAgain) { this._uploadBhajansAgain = false; this._uploadBhajans(); }
   }
 
   // Video id of a YouTube link (watch?v=, youtu.be/, shorts/, embed/), or null
@@ -4906,7 +4914,7 @@ class App {
             <span class="entry-num entry-num-playing">▶</span>
             <div class="entry-main">
               <div class="entry-title-row">
-                <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+                <span class="entry-title entry-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                 ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
               </div>
               ${e.notes ? `<div class="entry-meta"><em>${escHtml(e.notes)}</em></div>` : ''}
@@ -4927,25 +4935,25 @@ class App {
       const pitchIndian  = e.pitch_indian  || e.pitch?.split(' / ')[0] || '';
       const pitchWestern = e.pitch_western || e.pitch?.split(' / ')[1] || '';
       return `
-      <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${e.id}">
+      <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${escHtml(e.id)}">
         ${isEditMode ? `<div class="entry-delete-bg"><span class="entry-delete-icon">${ICONS.trash}</span></div>` : ''}
         <div class="entry-content">
           ${!isPlaying && isEditMode ? `<div class="drag-handle" title="Hold and drag to reorder">⠿</div>` : ''}
           <div class="entry-num">${displayNum}</div>
           <div class="entry-main">
             <div class="entry-title-row">
-              <span class="entry-title entry-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+              <span class="entry-title entry-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
               ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
             </div>
             ${(e.singers?.length || e.singer) ? `<div class="entry-singer-row">
-              <span class="entry-singer-chip${!isPlaying && isEditMode ? ' singer-editable' : ''}" data-entry-id="${e.id}" data-mode="live" title="${!isPlaying && isEditMode ? 'Edit singer' : ''}">${ICONS.person} ${escHtml(e.singers?.join(' · ') || e.singer)}</span>
-              ${!isPlaying && isEditMode ? `<span class="notes-editable entry-notes-inline" data-entry-id="${e.id}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>` : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
+              <span class="entry-singer-chip${!isPlaying && isEditMode ? ' singer-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Edit singer' : ''}">${ICONS.person} ${escHtml(e.singers?.join(' · ') || e.singer)}</span>
+              ${!isPlaying && isEditMode ? `<span class="notes-editable entry-notes-inline" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>` : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
             </div>` : `<div class="entry-meta">
-              ${!isPlaying && isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${e.id}" data-mode="live" title="Add singer">+ singer</span>` : ''}
-              ${!isPlaying && isEditMode ? `<span class="notes-editable" data-entry-id="${e.id}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
+              ${!isPlaying && isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Add singer">+ singer</span>` : ''}
+              ${!isPlaying && isEditMode ? `<span class="notes-editable" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
             </div>`}
             <div class="entry-pitch-row">
-              <span class="${!isPlaying && isEditMode ? 'pitch-editable' : ''}" data-entry-id="${e.id}" data-mode="live" title="${!isPlaying && isEditMode ? 'Tap to edit pitch' : ''}">
+              <span class="${!isPlaying && isEditMode ? 'pitch-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Tap to edit pitch' : ''}">
                 ${e.pitch
                   ? `<span class="pitch-badge pitch-gents session-pitch-badge">${escHtml(pitchIndian)}${pitchWestern ? `<span class="pitch-sep"> •</span><span class="pitch-western-bold"> ${escHtml(pitchWestern)}</span>` : ''}${eScale ? `<span class="pitch-scale"> ${escHtml(eScale)}</span>` : ''}</span>`
                   : (!isPlaying && isEditMode ? `<span class="pitch-unset">+ pitch</span>` : '')}
@@ -5024,12 +5032,17 @@ class App {
 
     const roomCode = this._roomCode(date);
 
+    // By date, not just id: older sessions have other ids, and a session's date can change
+    const onDate = this.sessions.onDate(date);
+    const taken  = onDate || this.sessions.get(roomCode);
+    if (taken) {
+      this._toast(onDate ? 'A session on this date already exists'
+        : `The session first made for this date is now dated ${formatDate(taken.date)}`, 'warn');
+      location.hash = `#session-detail/${taken.id}`;
+      return;
+    }
+
     if (backdated) {
-      if (this.sessions.get(roomCode)) {
-        this._toast('A session on this date already exists', 'warn');
-        location.hash = `#session-detail/${roomCode}`;
-        return;
-      }
       this.sessions.save({
         id: roomCode, label: series, series, date, roomCode,
         singers: [], bhajans: [],
@@ -5041,12 +5054,6 @@ class App {
       location.hash = `#session-detail/${roomCode}`;
     } else {
       // Live session
-      if (this.sessions.get(roomCode)) {
-        this._toast('A session on this date already exists', 'warn');
-        location.hash = `#session-detail/${roomCode}`;
-        return;
-      }
-
       this._startLiveSession({
         id: roomCode, label: series, series, date, roomCode,
         singers: [], bhajans: [],
@@ -5113,9 +5120,11 @@ class App {
 
     this.live = new LiveSession({
       onStateChange: (state) => {
+        if (state.phase === 'ended') { this._onEndedElsewhere(state); return; }
         this.liveState = state;
         this._onLiveStateChange();
       },
+      onRemoved: () => this._onEndedElsewhere(null),
       onPeerChange: (count) => this._updateObserverCount(count),
       onObserversChange: (observers) => {
         this._liveObservers = observers;
@@ -5218,14 +5227,37 @@ class App {
       if (this.liveState) this._renderLiveSession(el);
     }
     if (this.live?.isHost && this.liveState) {
-      // Don't persist ended state — clearDraft() already ran in _endSession(), and
-      // Firebase's synchronous local echo from end()'s set() would otherwise
-      // re-write the draft here before _endSession() nulls this.live.
-      if (this.liveState.phase !== 'ended') {
-        this.sessions.saveDraft(this.liveState);
-      }
+      this.sessions.saveDraft(this.liveState);
       if (this.liveState.phase === 'playing' && !this._wakeLock) this._acquireWakeLock();
     }
+  }
+
+  // Someone else took over as host and ended the session (state: its last state)
+  // or discarded it (null). This device's own End and Discard don't come here.
+  _onEndedElsewhere(state) {
+    const mine = this.liveState;
+    this._closeModal('modal-add-bhajan');
+    this._releaseWakeLock();
+    this.live = null;
+    this.liveState = null;
+    this._liveEditMode = false;
+
+    const code = state?.roomCode || mine?.roomCode;
+    if (state) {
+      // Whoever ended it may not have sync; this device keeps it for everyone if it can
+      if (state.id && this.sessions instanceof GitHubStore && !this.sessions.get(state.id)) {
+        this.sessions.save(this._finishedSession(state));
+      }
+      this.sessions.clearDraft();
+    } // Discarded: the draft stays, so this host can still resume it
+    this._bgSessions = this._bgSessions.filter(s => s.roomCode !== code);
+    this._saveBgSessions();
+
+    document.getElementById('bnav-session-icon').classList.remove('is-live');
+    this._updateLiveRibbon();
+    if (document.getElementById('view-session').classList.contains('active')) this._renderSession();
+    this._toast(state ? 'The session was ended by another host.'
+      : 'The session was discarded by another host. Your copy is in My Sessions.', 'info');
   }
 
   _handleConnectionChange(isOnline) {
@@ -5804,23 +5836,28 @@ class App {
     this._toast('Session discarded');
   }
 
-  _endSession() {
-    const startTs   = this.liveState.startedAt || this.liveState.createdAt;
-    const started   = startTs ? new Date(startTs) : null;
-    const duration  = started ? Math.round((Date.now() - started.getTime()) / 1000) : null;
-    const endedCode = this.liveState.roomCode;
+  // A live session's state as it goes into history
+  _finishedSession(state) {
+    const startTs  = state.startedAt || state.createdAt;
+    const started  = startTs ? new Date(startTs) : null;
+    const duration = started ? Math.round((Date.now() - started.getTime()) / 1000) : null;
 
-    const bhajans = (this.liveState.bhajans || []).filter(e => !_isAutoAarti(e));
+    const bhajans = (state.bhajans || []).filter(e => !_isAutoAarti(e));
     const singers = [...new Set(bhajans.flatMap(e => e.singers || (e.singer ? [e.singer] : [])))];
 
-    const finalSession = {
-      ...this.liveState,
+    return {
+      ...state,
       bhajans,
       singers,
       status: 'completed',
       endedAt: new Date().toISOString(),
       duration,
     };
+  }
+
+  _endSession() {
+    const endedCode    = this.liveState.roomCode;
+    const finalSession = this._finishedSession(this.liveState);
 
     this.sessions.save(finalSession);
     this.sessions.commitNow?.('End bhajan session');
@@ -5853,8 +5890,9 @@ class App {
           ${s.singers?.length ? `<div><div class="end-stat-num">${s.singers.length}</div><div class="end-stat-label">Singers</div></div>` : ''}
           ${s.duration ? `<div><div class="end-stat-num">${this._formatDuration(s.duration)}</div><div class="end-stat-label">Duration</div></div>` : ''}
         </div>
-        <button class="btn btn-primary" onclick="location.hash='#session-detail/${s.id}'">View Session →</button>
+        <button class="btn btn-primary" id="btn-end-view">View Session →</button>
       </div>`;
+    document.getElementById('btn-end-view').addEventListener('click', () => { location.hash = `#session-detail/${s.id}`; });
   }
 
   // ─── Backdated Session ────────────────────────────────────────────────────
@@ -6073,6 +6111,11 @@ class App {
         inp.replaceWith(triggerEl);
         return;
       }
+      if (this.sessions.onDate(newDate)) {
+        this._toast('A session on this date already exists', 'warn');
+        inp.replaceWith(triggerEl);
+        return;
+      }
       const isNowBackdated = newDate < todayISO();
       const updated = { ...session, date: newDate, isBackdated: isNowBackdated };
       this.sessions.save(updated, { local: true });
@@ -6208,28 +6251,28 @@ class App {
               const pitchWestern = e.pitch_western || e.pitch?.split(' / ')[1] || '';
               const hasSinger = e.singers?.length || e.singer;
               return `
-              <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${e.id}">
+              <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${escHtml(e.id)}">
                 <div class="entry-content">
                   ${isEditMode ? '<div class="drag-handle" title="Hold and drag to reorder">⠿</div>' : ''}
                   <div class="entry-num">${i + 1}</div>
                   <div class="entry-main">
                     <div class="entry-title-row">
-                      <span class="entry-title tl-title-link" data-bhajan-id="${e.bhajan_id}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+                      <span class="entry-title tl-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                       ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
                     </div>
                     ${hasSinger ? `
                       <div class="entry-singer-row">
-                        <span class="entry-singer-chip${isEditMode ? ' singer-editable' : ''}" data-entry-id="${e.id}" data-mode="detail" title="${isEditMode ? 'Edit singer' : ''}">${escHtml(e.singers?.join(' · ') || e.singer)}</span>
+                        <span class="entry-singer-chip${isEditMode ? ' singer-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit singer' : ''}">${escHtml(e.singers?.join(' · ') || e.singer)}</span>
                         ${isEditMode
-                          ? `<span class="notes-editable entry-notes-inline" data-entry-id="${e.id}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>`
+                          ? `<span class="notes-editable entry-notes-inline" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>`
                           : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
                       </div>` : `
                       <div class="entry-meta">
-                        ${isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${e.id}" data-mode="detail" title="Add singer">+ singer</span>` : ''}
-                        ${isEditMode ? `<span class="notes-editable" data-entry-id="${e.id}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
+                        ${isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Add singer">+ singer</span>` : ''}
+                        ${isEditMode ? `<span class="notes-editable" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
                       </div>`}
                     <div class="entry-pitch-row">
-                      <span class="${isEditMode ? 'pitch-editable' : ''}" data-entry-id="${e.id}" data-mode="detail" title="${isEditMode ? 'Edit pitch' : ''}">
+                      <span class="${isEditMode ? 'pitch-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit pitch' : ''}">
                         ${e.pitch
                           ? `<span class="pitch-badge pitch-gents session-pitch-badge">${escHtml(pitchIndian)}${pitchWestern ? `<span class="pitch-sep"> •</span><span class="pitch-western-bold"> ${escHtml(pitchWestern)}</span>` : ''}${eScale ? `<span class="pitch-scale"> ${escHtml(eScale)}</span>` : ''}</span>`
                           : (isEditMode ? `<span class="pitch-unset">+ pitch</span>` : '')}
@@ -6238,7 +6281,7 @@ class App {
                   </div>
                   <div class="entry-actions">
                     <span class="tl-time">${formatTime(e.addedAt)}</span>
-                    ${isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${e.id}" aria-label="Remove ${escHtml(this._entryTitle(e))}">${ICONS.xSm}</button>` : ''}
+                    ${isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${escHtml(e.id)}" aria-label="Remove ${escHtml(this._entryTitle(e))}">${ICONS.xSm}</button>` : ''}
                   </div>
                 </div>
               </div>`;
@@ -6443,6 +6486,11 @@ class App {
     }
 
     document.getElementById('btn-detail-delete').addEventListener('click', async () => {
+      if (!(this.sessions instanceof GitHubStore) && this.sessions.isShared(id)) {
+        // It would only go from this device, and come back with the next load
+        this._toast(`Can't delete a shared session without GitHub sync. ${this._noSyncReason()}`, 'warn');
+        return;
+      }
       if (await this._confirm('Delete this session?', 'This cannot be undone.', 'Delete', { danger: true })) {
         this.sessions.delete(id);
         location.hash = '#history';
@@ -6535,7 +6583,7 @@ class App {
     if (d.includes('rama') || d.includes('ram')) return 'rama';
     if (d.includes('krishna') || d.includes('govinda') || d.includes('hari')) return 'krishna';
     if (d.includes('hanuman') || d.includes('anjaneya')) return 'hanuman';
-    if (d.includes('subramanya') || d.includes('murugan') || d.includes('kartikeya')) return 'murugan';
+    if (d.includes('subrahmanya') || d.includes('subramanya') || d.includes('murugan') || d.includes('kartikeya')) return 'murugan';
     if (d.includes('ayyappa') || d.includes('sastha')) return 'ayyappa';
     return 'other';
   }
@@ -6657,7 +6705,7 @@ class App {
       ${uniqueBhajans.length
         ? `<div class="bhajan-list">
             ${uniqueBhajans.map(b => `
-              <div class="singer-bhajan-item" data-bhajan-id="${b.id}">
+              <div class="singer-bhajan-item" data-bhajan-id="${escHtml(b.id)}">
                 <div class="bhajan-item-main">
                   <div class="bhajan-item-title">${escHtml(b.title || b.id)}${isNew(b.id) ? ' <span class="singer-new-tag">New</span>' : ''}</div>
                   ${b.lastPitch ? `<div class="bhajan-item-meta">Last key: ${escHtml(b.lastPitch.split(' / ')[1] || b.lastPitch)}</div>` : ''}
@@ -7542,7 +7590,7 @@ class App {
     weeks.sort();
 
     box.innerHTML = weeks.length ? weeks.map(w => `
-      <button type="button" class="funds-week-chip ${pk.selected.has(w) ? 'active' : ''} ${w > thisWeek ? 'future' : ''} ${w === thisWeek ? 'current' : ''}" data-week="${w}">
+      <button type="button" class="funds-week-chip ${pk.selected.has(w) ? 'active' : ''} ${w > thisWeek ? 'future' : ''} ${w === thisWeek ? 'current' : ''}" data-week="${escHtml(w)}">
         ${this._fundsWeekLabel(w)}${w.slice(0, 4) !== thisWeek.slice(0, 4) ? ` <small>${w.slice(0, 4)}</small>` : ''}
       </button>`).join('')
       : '<div class="form-hint">No weeks available.</div>';

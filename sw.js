@@ -1,16 +1,16 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261229.5'; // Singer aliases removed
+const CACHE = 'melody-miracle-20261229.7'; // Bhajan edits no longer overwrite each other
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261229.5'; // app.js (singer aliases removed)
-const V_GH         = '20261229.5'; // github-store.js (session-sync, store imports)
-const V_SYNC       = '20261229.5'; // session-sync.js (singer aliases removed)
+const V_APP        = '20261229.7'; // app.js (bhajan edits queued until uploaded)
+const V_GH         = '20261229.7'; // github-store.js (bhajan edits merged into the newest catalog)
+const V_SYNC       = '20261229.6'; // session-sync.js (missing ids)
 const V_CSS        = '20261229.5'; // style.css (singer aliases removed)
 const V_FUNDS_LIVE = '20261229.3'; // funds-live.js (cashier set by an admin)
 const V_AUTH       = '20261229.3'; // auth.js (per-person sync grants removed)
-const V_LIVE       = '20261222.5'; // live.js (setup notes point to the rules file)
-const V_CORE       = '20261229.5'; // store.js (session-sync import)
+const V_LIVE       = '20261229.6'; // live.js (rooms under their series)
+const V_CORE       = '20261229.7'; // store.js (merging bhajan edits)
 const V_SERIES     = '20261229.4'; // series.js (roles, sync per series)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [

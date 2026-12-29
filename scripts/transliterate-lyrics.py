@@ -280,8 +280,8 @@ def main(argv):
             changed += 1
     print(f'{changed} of {len(songs)} bhajan files updated', file=sys.stderr)
 
-    # Only the two native fields change in the catalog — it also holds JSON-only
-    # and hand-corrected entries that a full build-bhajans.py run would drop
+    # Only the two native fields change in the catalog — it also holds edits
+    # made in the app that a full build-bhajans.py run would undo
     for b in catalog:
         b.pop('lyrics_script', None), b.pop('lyrics_native', None)
         if b['id'] in native:
