@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261222.5">
+  <link rel="stylesheet" href="css/style.css?v=20261229.1">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -44,7 +44,7 @@
     <div id="loading-text" class="loading-text">Loading bhajans…</div>
   </div>
 
-  <!-- The gate: sign-in, "not in a series yet", first-time setup (_showGate) -->
+  <!-- The gate: first-time setup, or the series check failed (_showGate) -->
   <div id="gate" class="gate hidden">
     <div class="gate-card">
       <span class="logo-om gate-logo" aria-hidden="true">
@@ -69,16 +69,18 @@
         </a>
         <a href="#series" class="series-switch" data-view="series" title="Series and members">
           <span class="series-switch-app">Melody Miracle</span>
-          <span class="series-switch-row"><span id="series-name" class="series-switch-name"></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span>
+          <span class="series-switch-row"><span id="series-name" class="series-switch-name"></span><span id="series-req-badge" class="series-req-badge hidden"></span><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></span>
         </a>
         </div>
         <nav class="top-nav" id="top-nav">
-          <a href="#dashboard" class="nav-link" data-view="dashboard">Dashboard</a>
+          <a href="#dashboard" class="nav-link member-only" data-view="dashboard">Dashboard</a>
           <a href="#browse" class="nav-link" data-view="browse">Browse</a>
-          <a href="#session" class="nav-link" data-view="session">Session</a>
+          <a href="#session" class="nav-link member-only" data-view="session">Session</a>
+          <a href="#series" class="nav-link guest-only" data-view="series">Series</a>
         </nav>
         <div class="header-actions">
-          <div class="auth-wrap">
+          <button class="btn btn-primary btn-sm signed-out-only" id="btn-sign-in">Sign in</button>
+          <div class="auth-wrap signed-in-only">
             <button class="btn btn-ghost btn-icon" id="btn-auth" title="Sign in with Google" aria-label="Sign in">
               <span id="auth-avatar" class="auth-avatar">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
@@ -89,16 +91,16 @@
                 <div class="auth-user-name" id="auth-user-name"></div>
                 <div class="auth-user-email" id="auth-user-email"></div>
               </div>
-              <a href="#" id="auth-profile-link" class="btn btn-ghost btn-sm btn-block auth-dropdown-link hidden">My Profile</a>
+              <a href="#" id="auth-profile-link" class="member-only btn btn-ghost btn-sm btn-block auth-dropdown-link hidden">My Profile</a>
               <a href="#" id="auth-favourites-link" class="btn btn-ghost btn-sm btn-block auth-dropdown-link hidden">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
                 My Favourites
               </a>
-              <button class="btn btn-ghost btn-sm btn-block auth-dropdown-link" id="btn-set-singer-name">Set singer name</button>
+              <button class="btn btn-ghost btn-sm btn-block auth-dropdown-link member-only" id="btn-set-singer-name">Set singer name</button>
               <button class="btn btn-ghost btn-sm btn-block" id="btn-sign-out">Sign out</button>
             </div>
           </div>
-          <a href="#funds" class="btn btn-ghost btn-icon" id="btn-funds-nav" data-view="funds" title="Funds" aria-label="Funds">
+          <a href="#funds" class="btn btn-ghost btn-icon member-only" id="btn-funds-nav" data-view="funds" title="Funds" aria-label="Funds">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12M6 8h12M6 13h3a5 5 0 0 0 0-10M9 13l7 8"/></svg>
           </a>
           <button class="btn btn-ghost btn-icon" id="btn-settings" title="Sync settings" aria-label="Settings">
@@ -195,14 +197,23 @@
         </div>
       </div>
 
-      <!-- Series: members and switching -->
+      <!-- Series: members, switching, and the list of all series to ask to join -->
       <div id="view-series" class="view">
         <div class="view-content">
           <div class="page-header">
             <div>
               <h2 class="page-title" id="series-title"></h2>
-              <p class="page-subtitle">Its sessions, singers and funds are kept apart from every other series.</p>
+              <p class="page-subtitle member-only">Its sessions, singers and funds are kept apart from every other series.</p>
+              <p class="page-subtitle guest-only">A series is a group with its own sessions, singers and funds. Ask to join yours, and it opens here once a member adds you.</p>
             </div>
+          </div>
+
+          <div class="member-only">
+          <div id="series-requests-section" class="hidden series-requests">
+            <div class="section-header">
+              <h3 class="section-title">Asking to join <span class="section-count" id="series-requests-count"></span></h3>
+            </div>
+            <div id="series-requests" class="series-rows"></div>
           </div>
 
           <div class="section-header">
@@ -222,7 +233,19 @@
             <div id="series-mine" class="series-rows"></div>
           </div>
 
-          <div class="series-foot">
+          <div class="section-header section-header-spaced">
+            <h3 class="section-title">Join another series</h3>
+          </div>
+          </div>
+
+          <div id="series-all" class="series-rows"><p class="text-muted text-small">Loading…</p></div>
+
+          <div class="guest-only signed-in-only series-email">
+            <p class="text-muted text-small">Or ask a member to add you with your email, <strong id="series-my-email"></strong></p>
+            <button class="btn btn-outline btn-sm" id="btn-series-share">Share email</button>
+          </div>
+
+          <div class="series-foot member-only">
             <button class="btn btn-outline btn-sm" id="btn-new-series">+ New series</button>
             <button class="btn btn-ghost btn-sm" id="btn-series-leave">Leave series</button>
             <button class="btn btn-ghost btn-sm series-danger hidden" id="btn-series-delete">Delete series</button>
@@ -237,7 +260,7 @@
             <h2 class="page-title">Browse Bhajans</h2>
             <div style="display:flex;align-items:center;gap:.5rem;flex-shrink:0">
               <span class="bhajan-count-badge" id="browse-count-badge">1439</span>
-              <button class="btn btn-primary btn-sm" id="btn-new-bhajan">+ New</button>
+              <button class="btn btn-primary btn-sm member-only" id="btn-new-bhajan">+ New</button>
             </div>
           </div>
 
@@ -383,7 +406,7 @@
 
     <!-- Bottom nav (mobile) -->
     <nav id="bottom-nav">
-      <a href="#dashboard" class="bnav-item" data-view="dashboard">
+      <a href="#dashboard" class="bnav-item member-only" data-view="dashboard">
         <span class="bnav-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="3" width="7" height="7" rx="1.5"/>
@@ -403,7 +426,7 @@
         </span>
         <span class="bnav-label">Browse</span>
       </a>
-      <a href="#session" class="bnav-item" data-view="session">
+      <a href="#session" class="bnav-item member-only" data-view="session">
         <span class="bnav-icon live-session-icon" id="bnav-session-icon">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M9 18V5l12-2v13"/>
@@ -413,6 +436,14 @@
           <span id="bnav-bg-badge" class="bnav-bg-badge hidden" aria-label="backgrounded sessions"></span>
         </span>
         <span class="bnav-label">Session</span>
+      </a>
+      <a href="#series" class="bnav-item guest-only" data-view="series">
+        <span class="bnav-icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.4c2.1.8 3.5 2.8 3.5 5.6"/>
+          </svg>
+        </span>
+        <span class="bnav-label">Series</span>
       </a>
     </nav>
 
@@ -457,7 +488,7 @@
           <button class="btn btn-ghost btn-sm btn-fav" id="mbhajan-fav" title="Add to favourites" aria-label="Favourite"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
           <button class="btn btn-ghost btn-sm mbhajan-add-btn" id="mbhajan-add-to-session" title="Add to session" aria-label="Add to session"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
           <button class="btn btn-ghost btn-sm" id="mbhajan-share" title="Share link" aria-label="Share link"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg></button>
-          <button class="btn btn-ghost btn-sm" id="mbhajan-edit" title="Edit bhajan" aria-label="Edit bhajan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
+          <button class="btn btn-ghost btn-sm member-only" id="mbhajan-edit" title="Edit bhajan" aria-label="Edit bhajan"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
           <button class="btn btn-ghost btn-sm" id="mbhajan-sources" title="Sources" aria-label="Sources"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></button>
         </div>
         <button class="mbhajan-nav-btn invis" id="mbhajan-next" title="Next bhajan" aria-label="Next bhajan"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg></button>
@@ -638,6 +669,7 @@
           <button class="btn btn-ghost btn-sm" id="btn-refresh" aria-label="Refresh data" style="display:inline-flex;align-items:center;gap:.35rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>Refresh bhajans</button>
         </div>
 
+        <div class="member-only">
         <div class="divider" style="margin-top:1rem;margin-bottom:1rem"></div>
         <div class="settings-section-title" style="margin-bottom:0.5rem">
           GitHub Sync
@@ -753,8 +785,9 @@
           <datalist id="alias-to-list"></datalist>
           <button class="btn btn-primary btn-sm" id="btn-add-alias">Add</button>
         </div>
+        </div>
       </div>
-      <div class="modal-footer">
+      <div class="modal-footer member-only">
         <button class="btn btn-ghost" id="btn-settings-cancel">Cancel</button>
         <button class="btn btn-primary" id="btn-settings-save">Save &amp; Connect</button>
       </div>
@@ -1246,7 +1279,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261222.5"></script>
+  <script type="module" src="js/app.js?v=20261229.1"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

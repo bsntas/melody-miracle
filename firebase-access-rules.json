@@ -21,12 +21,31 @@
               ".write": "auth != null && (root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() || (!newData.exists() && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key))"
             }
           },
+          "requests": {
+            "$uid": {
+              ".read":  "auth != null && auth.uid == $uid",
+              ".write": "auth != null && ((auth.uid == $uid && (!newData.exists() || (root.child('melody-miracle/series/' + $sid + '/meta').exists() && !root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()))) || (!newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()))",
+              ".validate": "newData.hasChildren(['email', 'requestedAt']) && newData.child('email').val() == auth.token.email && newData.child('requestedAt').isNumber()",
+              "name":  { ".validate": "newData.isString() && newData.val().length <= 80" },
+              "photo": { ".validate": "newData.isString() && newData.val().length <= 500" },
+              "email": { ".validate": true },
+              "requestedAt": { ".validate": true },
+              "$other": { ".validate": false }
+            }
+          },
           "funds": {
             ".write": "auth != null && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() && (!data.child('settings/cashier').exists() || data.child('settings/cashier').val() == auth.token.email)",
             "pending": {
               ".write": "auth != null && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()"
             }
           }
+        }
+      },
+      "series_index": {
+        ".read": true,
+        "$sid": {
+          ".write":    "auth != null && ((newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()) || (!newData.exists() && !root.child('melody-miracle/series/' + $sid).exists()))",
+          ".validate": "newData.isString() && newData.val() == root.child('melody-miracle/series/' + $sid + '/meta/name').val()"
         }
       },
       "memberships": {

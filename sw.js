@@ -1,17 +1,17 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261222.5'; // Sign-in required; series have members and their own data
+const CACHE = 'melody-miracle-20261229.1'; // Browse without signing in; series list and requests to join
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261222.5'; // app.js (sign-in gate, series page, funds from Firebase)
-const V_GH         = '20261222.5'; // github-store.js (one history file per series)
+const V_APP        = '20261229.1'; // app.js (guests can browse; ask to join a series, answer requests)
+const V_GH         = '20261229.1'; // github-store.js (imports the new store.js)
 const V_SYNC       = '20261222.5'; // session-sync.js (device storage kept per series)
-const V_CSS        = '20261222.5'; // style.css (gate, series page, series name in the header)
+const V_CSS        = '20261229.1'; // style.css (guest visibility, join requests)
 const V_FUNDS_LIVE = '20261222.5'; // funds-live.js (funds kept in Firebase per series)
 const V_AUTH       = '20260818.3'; // auth.js (unchanged)
 const V_LIVE       = '20261222.5'; // live.js (setup notes point to the rules file)
-const V_CORE       = '20261222.5'; // store.js (loads the series' own file)
-const V_SERIES     = '20261222.5'; // series.js (new: members, invites, first-time setup)
+const V_CORE       = '20261229.1'; // store.js (empty store while no series is open)
+const V_SERIES     = '20261229.1'; // series.js (public series list, requests to join)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [
   './',

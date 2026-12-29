@@ -1,10 +1,10 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261222.5';
-import { GitHubStore } from './github-store.js?v=20261222.5';
+import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.1';
+import { GitHubStore } from './github-store.js?v=20261229.1';
 import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261222.5';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261222.5';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.1';
 import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
@@ -168,6 +168,9 @@ const ICONS = {
   chevronRight: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>`,
 };
 
+// What's open to someone who isn't in a series: signed out, or not added to one yet
+const GUEST_VIEWS = ['browse', 'series'];
+
 // ─── App ──────────────────────────────────────────────────────────────────────
 
 class App {
@@ -181,9 +184,12 @@ class App {
   constructor() {
     this.bhajans   = new BhajanStore();
     this.sessions  = null;       // the open series' SessionStore, or GitHubStore with a PAT (_openSeries)
-    this.series    = null;       // { id, name, createdBy } of the open series; null while on the gate
+    this.series    = null;       // { id, name, createdBy } of the open series; null on the gate and for guests
     this._mySeries = [];         // every series this user belongs to
-    this._dir      = null;       // SeriesDirectory for the signed-in user
+    this._dir      = null;       // SeriesDirectory for the signed-in user (its .user is null when signed out)
+    this._guest    = false;      // open without a series: only GUEST_VIEWS (_openGuest)
+    this._allSeries = null;      // [{ id, name, requested }], the public list of series
+    this._requests  = [];        // people asking to join the open series
     this.live           = null;  // LiveSession instance when active
     this.liveState      = null;  // current live session state (host or observer)
     this._liveObservers = [];    // observer details list kept by host
@@ -231,7 +237,8 @@ class App {
   }
 
   // Nothing opens until we know who this is and which series they're in:
-  // _onAuthStateChange() → the gate, or _openSeries() → _start()
+  // _onAuthStateChange() → _openSeries(), or _openGuest() for anyone without
+  // one → _start()
   _init() {
     this._initTheme();
     this._bindGate();
@@ -249,7 +256,7 @@ class App {
       }
 
       // Upgrade to GitHub-backed store if a PAT is saved
-      pat = GitHubStore.getPat();
+      pat = this.series && GitHubStore.getPat();
       if (pat) {
         this._useGitHub(pat);
         document.getElementById('loading-text').textContent = 'Syncing sessions…';
@@ -462,7 +469,14 @@ class App {
     } else {
       this._bhajanHashBase = null;
     }
-    const hash = this._viewHash().slice(1) || 'dashboard';
+    let hash = this._viewHash().slice(1) || 'dashboard';
+    if (!this.series && !GUEST_VIEWS.includes(hash.split('/')[0])) {
+      // Series pages need a series. Signing in from here goes on to the page asked for
+      if (!this._dir.user) this._wantedHash = `#${hash}`;
+      hash = this._dir.user && !pendingBhajan ? 'series' : 'browse';
+      if (!pendingBhajan) history.replaceState(null, '', `#${hash}`);
+      else this._bhajanHashBase = `#${hash}`;
+    }
     const [view, param] = hash.split('/');
 
     const views = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds', 'series'];
@@ -535,9 +549,16 @@ class App {
       if (user?.uid !== this._dir.user.uid) this._leaveApp();
       return;
     }
-    this._stopGateWatch();
-    if (!user) { this._dir = null; this._showGate('signin'); return; }
+    if (this._guest) {
+      if (this._dir.user) { if (user?.uid !== this._dir.user.uid) this._leaveApp(); return; }
+      if (!user) return;
+      // Signed in: start over as them, on the same page (or the one they first asked for)
+      if (this._wantedHash && location.hash === '#browse') history.replaceState(null, '', this._wantedHash);
+      location.reload();
+      return;
+    }
     this._dir = new SeriesDirectory(user);
+    if (!user) { this._openGuest(); return; }
     // Open straight from the last known list; check it in the background
     const cached = this._dir.cached();
     if (cached.length) this._openSeries(cached).then(() => this._refreshMySeries());
@@ -546,7 +567,6 @@ class App {
 
   async _checkAccess() {
     const dir = this._dir;
-    this._stopGateWatch();
     this._showGate('checking');
     try {
       const mine = await this._inTime(dir.mine());
@@ -554,8 +574,7 @@ class App {
       if (mine.length) { this._openSeries(mine); return; }
       if (this.auth.isAdmin() && !await this._inTime(dir.firstSeriesExists())) { this._showGate('setup'); return; }
       if (dir !== this._dir) return;
-      this._showGate('waiting');
-      this._gateWatch = dir.watchAccess(() => this._checkAccess());
+      this._openGuest();
     } catch (e) {
       console.warn('Series check failed:', e);
       if (dir === this._dir) this._showGate('error');
@@ -566,9 +585,37 @@ class App {
     return Promise.race([promise, new Promise((_, no) => setTimeout(() => no(new Error('Timed out')), ms))]);
   }
 
-  _stopGateWatch() {
-    this._gateWatch?.();
-    this._gateWatch = null;
+  // No series: signed out, or signed in but not added to one yet. Browse and the
+  // list of series work; everything that belongs to a series is hidden
+  // (.member-only) and out of reach (_route).
+  async _openGuest() {
+    const { user } = this._dir;
+    this._guest = true;
+    document.body.classList.add('is-guest');
+    document.body.classList.toggle('is-signed-out', !user);
+    setSeriesScope('guest');
+    this.sessions = new SessionStore(null);
+    this._showGate(null);
+    await this._start();
+    this._showNotice();
+    if (!user) return;
+
+    this._userProfile = await this.auth.loadProfile(user.uid);
+    this._renderAuthButton(user);
+    this._sendWantedRequest();
+    this._loadAccountPlaylist(user.uid);
+    this.favourites.load(user.uid, () => this._syncFavUI())
+      .then(() => this._syncFavUI())
+      .catch(e => console.warn('Favourites load failed:', e));
+    this._dir.watchAccess(async () => {
+      try {
+        const mine = await this._dir.mine();
+        if (!mine.length) return;
+        this._notice(`You've been added to "${mine[0].name}"`);
+        history.replaceState(null, '', '#dashboard');
+        location.reload();
+      } catch (e) { console.warn('Series check failed:', e); }
+    });
   }
 
   async _openSeries(mine) {
@@ -576,6 +623,13 @@ class App {
     let last = null;
     try { last = localStorage.getItem(`mm-series:${user.uid}`); } catch {}
     this._mySeries = mine;
+    // Asked to join this one before signing in, but they're in it already
+    const wanted = this._wantedSeries();
+    if (mine.some(s => s.id === wanted?.id)) {
+      last = wanted.id;
+      this._wantedSeries(null);
+      try { localStorage.setItem(`mm-series:${user.uid}`, last); } catch {}
+    }
     this.series = mine.find(s => s.id === last) || mine[0];
 
     const { id } = this.series;
@@ -592,8 +646,9 @@ class App {
       // Leaving or deleting shows here before the server has confirmed it
       if (!this._leavingSeries) this._exitSeries(`You're no longer in "${this.series.name}"`);
     });
-    this._dir.watchInvites(() => this._refreshMySeries());
-    this._onSignedIn(user);
+    this._dir.watchAccess(() => { if (!this._leavingSeries) this._refreshMySeries(); }, () => this._mySeries.map(s => s.id));
+    this._dir.watchRequests(id, requests => { this._requests = requests; this._renderRequestBadge(); this._renderSeriesPage(); });
+    this._onSignedIn(user).then(() => this._sendWantedRequest());
   }
 
   _exitSeries(msg) {
@@ -653,19 +708,26 @@ class App {
   }
 
   _renderSeriesName() {
-    document.getElementById('series-name').textContent = this.series.name;
+    document.getElementById('series-name').textContent = this.series?.name || 'All series';
   }
 
-  // ── The gate: what's on screen while no series is open ──────────────────────
+  // How many people are waiting to join, next to the series name in the header
+  _renderRequestBadge() {
+    const n = this._requests.length;
+    const badge = document.getElementById('series-req-badge');
+    badge.textContent = n;
+    badge.setAttribute('aria-label', `${n} request${n !== 1 ? 's' : ''} to join`);
+    badge.classList.toggle('hidden', !n);
+  }
+
+  // ── The gate: first-time setup, or the series check failed ──────────────────
 
   _bindGate() {
     document.getElementById('gate').addEventListener('click', e => {
       const act = e.target.closest('[data-gate]')?.dataset.gate;
-      if (act === 'signin')  this._handleSignIn();
       if (act === 'signout') this.auth?.signOut();
       if (act === 'retry')   this._dir ? this._checkAccess() : location.reload();
       if (act === 'setup')   this._setUpFirstSeries();
-      if (act === 'share')   this._shareGateEmail();
     });
   }
 
@@ -678,19 +740,8 @@ class App {
     if (!state) document.getElementById('loading-text').textContent = 'Loading bhajans…';
     if (!state || state === 'checking') return;
 
-    const email = this._dir?.user.email || '';
     const signOut = `<button class="btn btn-ghost btn-sm" data-gate="signout">Use another account</button>`;
     document.getElementById('gate-body').innerHTML = {
-      signin: `
-        <p class="gate-text">Bhajans, sessions and singers for your satsang. Sign in to open your series.</p>
-        <button class="btn btn-primary btn-block" data-gate="signin">Sign in with Google</button>`,
-      waiting: `
-        <h2 class="gate-heading">You're not in a series yet</h2>
-        <p class="gate-text">Ask anyone in your series to add you with this email:</p>
-        <div class="gate-email">${escHtml(email)}</div>
-        <button class="btn btn-primary btn-block" data-gate="share">${navigator.share ? 'Send it to them' : 'Copy email'}</button>
-        <p class="gate-hint">The app opens by itself once you're added.</p>
-        ${signOut}`,
       setup: `
         <h2 class="gate-heading">Set up ${escHtml(FIRST_SERIES.name)}</h2>
         <p class="gate-text">This creates the series, makes everyone who has signed in so far a member, and moves its funds over. Session history stays where it is.</p>
@@ -705,8 +756,8 @@ class App {
     this._showNotice();
   }
 
-  async _shareGateEmail() {
-    const email = this._dir?.user.email || '';
+  async _shareMyEmail() {
+    const email = this._dir.user.email || '';
     try {
       if (navigator.share) await navigator.share({ text: `Please add me to your series on Melody Miracle: ${email}` });
       else { await navigator.clipboard.writeText(email); this._toast('Email copied', 'success'); }
@@ -728,7 +779,7 @@ class App {
     }
   }
 
-  // ── Series page (#series): members, adding people, switching ────────────────
+  // ── Series page (#series): members, adding people, switching, asking to join ─
 
   _bindSeriesPage() {
     document.getElementById('series-add-form').addEventListener('submit', e => { e.preventDefault(); this._addMember(); });
@@ -744,11 +795,29 @@ class App {
       if (removeUid) this._removeMember(removeUid);
       if (cancelKey) this._cancelInvite(cancelKey);
     });
+    document.getElementById('series-requests').addEventListener('click', e => {
+      const { acceptUid, declineUid } = e.target.closest('button')?.dataset || {};
+      if (acceptUid)  this._acceptRequest(acceptUid, e.target.closest('button'));
+      if (declineUid) this._declineRequest(declineUid);
+    });
+    document.getElementById('series-all').addEventListener('click', e => {
+      const btn = e.target.closest('button');
+      const { joinId, unjoinId } = btn?.dataset || {};
+      const s = this._allSeries?.find(s => s.id === (joinId || unjoinId));
+      if (s) joinId ? this._askToJoin(s, btn) : this._cancelJoin(s, btn);
+    });
+    document.getElementById('btn-series-share').addEventListener('click', () => this._shareMyEmail());
   }
 
   _openSeriesPage() {
     this._renderSeriesPage();
-    if (this._peopleUnsub) return;
+    this._listUnsub ||= this._dir.watchList(
+      list => { this._allSeries = list; this._renderSeriesList(); },
+      () => {
+        this._allSeries = null;
+        document.getElementById('series-all').innerHTML = '<p class="text-muted text-small">Could not load the list of series.</p>';
+      });
+    if (!this.series || this._peopleUnsub) return;
     this._peopleUnsub = this._dir.watchPeople(this.series.id,
       people => { this._people = people; this._renderSeriesPage(); },
       () => {
@@ -759,10 +828,95 @@ class App {
   _closeSeriesPage() {
     this._peopleUnsub?.();
     this._peopleUnsub = null;
+    this._listUnsub?.();
+    this._listUnsub = null;
+  }
+
+  // Every series this user isn't in, with a button to ask to join
+  _renderSeriesList() {
+    const el = document.getElementById('series-all');
+    if (!this._allSeries) {
+      if (!navigator.onLine) el.innerHTML = '<p class="text-muted text-small">You\'re offline. The list needs a connection.</p>';
+      return;
+    }
+    const list = this._allSeries.filter(s => !this._mySeries.some(m => m.id === s.id));
+    el.innerHTML = list.map(s => `
+      <div class="series-row">
+        <span class="series-row-main">
+          <span class="series-row-name">${escHtml(s.name)}</span>
+          ${s.requested ? '<span class="series-row-sub">Request sent</span>' : ''}
+        </span>
+        ${s.requested
+          ? `<button class="btn btn-ghost btn-sm" data-unjoin-id="${escHtml(s.id)}" aria-label="Cancel request to join ${escHtml(s.name)}">Cancel</button>`
+          : `<button class="btn btn-outline btn-sm" data-join-id="${escHtml(s.id)}" aria-label="Ask to join ${escHtml(s.name)}">Ask to join</button>`}
+      </div>`).join('') || `<p class="text-muted text-small">${this._mySeries.length ? 'No other series yet.' : 'No series yet.'}</p>`;
+  }
+
+  // The series a signed-out person asked to join: kept while they sign in (the
+  // page reloads). Call with a value to set it, null to clear it.
+  _wantedSeries(set) {
+    try {
+      if (set === undefined) return JSON.parse(sessionStorage.getItem('mm-join'));
+      if (set) sessionStorage.setItem('mm-join', JSON.stringify(set));
+      else sessionStorage.removeItem('mm-join');
+    } catch {}
+    return null;
+  }
+
+  _sendWantedRequest() {
+    const s = this._wantedSeries();
+    this._wantedSeries(null);
+    if (s?.id) this._askToJoin(s);
+  }
+
+  async _askToJoin(s, btn) {
+    if (!this._dir.user) {
+      this._wantedSeries({ id: s.id, name: s.name });
+      if (!await this._handleSignIn()) this._wantedSeries(null);
+      return;
+    }
+    if (btn) btn.disabled = true;
+    try {
+      await this._dir.request(s.id, this._userProfile?.singerName);
+      this._toast(`Request sent to "${s.name}"`, 'success');
+    } catch {
+      this._toast('Could not send the request. Please try again', 'error');
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  async _cancelJoin(s, btn) {
+    btn.disabled = true;
+    try { await this._dir.cancelRequest(s.id); }
+    catch { this._toast('Could not cancel. Please try again', 'error'); btn.disabled = false; }
+  }
+
+  async _acceptRequest(uid, btn) {
+    const r = this._requests.find(r => r.uid === uid);
+    if (!r) return;
+    if (btn) btn.disabled = true;
+    try {
+      await this._dir.accept(this.series.id, r);
+      this._toast(`${r.name || r.email} added`, 'success');
+    } catch {
+      this._toast('Could not add them. Please try again', 'error');
+      if (btn) btn.disabled = false;
+    }
+  }
+
+  async _declineRequest(uid) {
+    try { await this._dir.cancelRequest(this.series.id, uid); }
+    catch { this._toast('Could not decline. Please try again', 'error'); }
   }
 
   _renderSeriesPage() {
     if (!document.getElementById('view-series').classList.contains('active')) return;
+    this._renderSeriesList();
+    if (!this.series) {
+      document.getElementById('series-title').textContent = 'Series';
+      document.getElementById('series-my-email').textContent = this._dir.user?.email || '';
+      return;
+    }
     const me = this._dir.user.uid;
     document.getElementById('series-title').textContent = this.series.name;
 
@@ -776,24 +930,38 @@ class App {
     document.getElementById('btn-series-delete').classList.toggle('hidden',
       this.series.createdBy !== me && !this.auth.isAdmin());
 
-    if (!this._people) return;
     const label = p => p.name || p.email || 'Member';
+    const avatar = p => {
+      const hue = this._singerHue(label(p));
+      return `<span class="series-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,30%)">${escHtml(label(p)[0].toUpperCase())}</span>`;
+    };
+    document.getElementById('series-requests-section').classList.toggle('hidden', !this._requests.length);
+    document.getElementById('series-requests-count').textContent = this._requests.length;
+    document.getElementById('series-requests').innerHTML = this._requests.map(r => `
+      <div class="series-row">
+        ${avatar(r)}
+        <span class="series-row-main">
+          <span class="series-row-name">${escHtml(label(r))}</span>
+          ${r.email && r.email !== label(r) ? `<span class="series-row-sub">${escHtml(r.email)}</span>` : ''}
+        </span>
+        <button class="btn btn-ghost btn-sm" data-decline-uid="${escHtml(r.uid)}" aria-label="Decline ${escHtml(label(r))}">Decline</button>
+        <button class="btn btn-primary btn-sm" data-accept-uid="${escHtml(r.uid)}" aria-label="Add ${escHtml(label(r))}">Add</button>
+      </div>`).join('');
+
+    if (!this._people) return;
     const members = [...this._people.members].sort((a, b) => label(a).localeCompare(label(b)));
     const invited = [...this._people.invited].sort((a, b) => a.email.localeCompare(b.email));
     document.getElementById('series-count').textContent = members.length;
     document.getElementById('btn-series-leave').classList.toggle('hidden', members.length < 2);
-    document.getElementById('series-people').innerHTML = members.map(p => {
-      const hue = this._singerHue(label(p));
-      return `
+    document.getElementById('series-people').innerHTML = members.map(p => `
       <div class="series-row">
-        <span class="series-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,30%)">${escHtml(label(p)[0].toUpperCase())}</span>
+        ${avatar(p)}
         <span class="series-row-main">
           <span class="series-row-name">${escHtml(label(p))}${p.uid === me ? ' <span class="series-you">You</span>' : ''}</span>
           ${p.email && p.email !== label(p) ? `<span class="series-row-sub">${escHtml(p.email)}</span>` : ''}
         </span>
         ${p.uid === me ? '' : `<button class="btn btn-ghost btn-sm" data-remove-uid="${escHtml(p.uid)}" aria-label="Remove ${escHtml(label(p))}">Remove</button>`}
-      </div>`;
-    }).join('') + invited.map(p => `
+      </div>`).join('') + invited.map(p => `
       <div class="series-row">
         <span class="series-avatar series-avatar-invited">${ICONS.clock}</span>
         <span class="series-row-main">
@@ -809,6 +977,8 @@ class App {
     const email = input.value.trim().toLowerCase();
     if (!isEmail(email)) { this._toast('Enter their Google email', 'warn'); return; }
     if (this._people?.members.some(p => p.email?.toLowerCase() === email)) { this._toast('They\'re already in this series', 'warn'); return; }
+    const asked = this._requests.find(r => r.email?.toLowerCase() === email);
+    if (asked) { input.value = ''; this._acceptRequest(asked.uid); return; }
     const btn = document.getElementById('btn-series-add');
     btn.disabled = true;
     try {
@@ -863,6 +1033,7 @@ class App {
     if (!id) { this._toast('Use at least one English letter or number in the name', 'error'); return; }
     const btn = document.getElementById('btn-mnewseries-create');
     btn.disabled = true;
+    this._leavingSeries = true; // about to switch: not an "added to" to announce
     try {
       const series = await this._dir.create(name);
       this._closeModal('modal-new-series');
@@ -870,6 +1041,7 @@ class App {
       this._dir._cache(this._mySeries);
       this._switchSeries(id);
     } catch (e) {
+      this._leavingSeries = false;
       const taken = /permission.?denied/i.test(`${e.code} ${e.message}`);
       this._toast(taken ? 'That name is already taken. Try another' : 'Could not create the series. Please try again', 'error');
     } finally { btn.disabled = false; }
@@ -2311,7 +2483,7 @@ class App {
         });
         toggleRow.append(btn);
       }
-      {
+      if (this.series) {
         const btn = document.createElement('button');
         btn.type = 'button'; btn.className = 'fmodal-toggle-btn';
         btn.id = 'fmodal-toggle-allsung'; btn.innerHTML = `${ICONS.star} All Sung`;
@@ -3843,7 +4015,7 @@ class App {
               <dd>${escHtml(v)}</dd>
             </div>`).join('')}
         </dl>` : ''}
-      <div class="bhajan-section-title">Session History${history.length ? ` (${history.length})` : ''}</div>
+      ${!this.series ? '' : `<div class="bhajan-section-title">Session History${history.length ? ` (${history.length})` : ''}</div>
       ${history.length ? `
         <div class="bhajan-history">
           ${history.map(h => {
@@ -3857,7 +4029,7 @@ class App {
             </div>`;
           }).join('')}
         </div>` :
-        `<p class="text-muted text-small">Not recorded in any session yet</p>`}
+        `<p class="text-muted text-small">Not recorded in any session yet</p>`}`}
     `;
 
     this._bindLyricsScript(document.getElementById('mbhajan-body'));
@@ -6769,6 +6941,7 @@ class App {
   }
 
   _bindAuth() {
+    document.getElementById('btn-sign-in')?.addEventListener('click', () => this._handleSignIn());
     document.getElementById('btn-auth')?.addEventListener('click', () => {
       document.getElementById('auth-dropdown')?.classList.toggle('hidden');
     });
@@ -6776,7 +6949,7 @@ class App {
     document.getElementById('btn-sign-out')?.addEventListener('click', async () => {
       document.getElementById('auth-dropdown')?.classList.add('hidden');
       await this.sessions?.flush?.();
-      await this.auth?.signOut(); // _onAuthStateChange goes back to the gate
+      await this.auth?.signOut(); // _onAuthStateChange restarts signed out
     });
 
     document.getElementById('auth-favourites-link')?.addEventListener('click', e => {
@@ -6797,13 +6970,16 @@ class App {
     });
   }
 
+  // Resolves true once signed in (_onAuthStateChange takes it from there)
   async _handleSignIn() {
     try {
       await this.auth?.signIn();
+      return true;
     } catch (e) {
       if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') {
         this._toast('Sign-in failed. Please try again.', 'error');
       }
+      return false;
     }
   }
 
@@ -8008,6 +8184,7 @@ class App {
   // ─── Favourites ───────────────────────────────────────────────────────────
 
   async _toggleBhajanFavourite(bhajanId) {
+    if (!this.auth?.currentUser) { this._toast('Sign in to keep favourites', 'warn'); return; }
     try {
       const added = await this.favourites.toggle(bhajanId);
       this._updateFavButton(bhajanId);
