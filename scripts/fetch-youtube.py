@@ -44,10 +44,9 @@ import urllib.request
 
 from bhajan_match import build_index, match, replace_section
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 BHAJANS = 'bhajans'
-CATALOG = 'data/bhajans.json'
 UNMATCHED = '.youtube-unmatched.tsv'
 CACHE = '.youtube'                          # saved listings + per-video chapters (gitignored)
 MIN_CHAPTER = 60                            # seconds; shorter chapters are preludes, not bhajans

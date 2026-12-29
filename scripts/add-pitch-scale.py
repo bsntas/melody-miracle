@@ -10,7 +10,7 @@ Transform data/bhajans.json:
 import json, re, sys
 from pathlib import Path
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 # ── Pitch parser ──────────────────────────────────────────────────────────────
 
@@ -278,6 +278,6 @@ def transform(src, dst):
     print(f'Written {len(data)} entries to {dst}')
 
 if __name__ == '__main__':
-    src = sys.argv[1] if len(sys.argv) > 1 else 'data/bhajans.json'
+    src = sys.argv[1] if len(sys.argv) > 1 else CATALOG
     dst = sys.argv[2] if len(sys.argv) > 2 else src
     transform(src, dst)

@@ -14,7 +14,7 @@ A new file in `js/` is imported with a `?v=` and listed in `CODE` in `sw.js`. Th
 
 ## What this is
 
-A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step (`package.json` is only for the checks) — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Anyone can browse bhajans; everything else opens only for members of a series.
+A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step (`package.json` is only for the checks) — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series, in a repository of their own (see "The data repository"). Anyone can browse bhajans; everything else opens only for members of a series.
 
 ## Architecture at a glance
 
@@ -32,16 +32,20 @@ js/live.js          Firebase Realtime DB — live session sync between host and 
 js/auth.js          Google auth via Firebase
 js/favourites.js    Per-user favourites and Listen playlist in Firebase
 js/firebase.js      Firebase config and the one app: getApp(), getDb()
-sw.js               Service worker: cache-first shell, network-first /data/*.json (own cache, kept across updates)
+sw.js               Service worker: cache-first shell (the data is kept by store.js)
 firebase-access-rules.json  All Realtime Database rules (published by hand in the console)
 css/style.css       All styles in one file (~3 400 lines, light + dark)
-data/bhajans.json   Generated catalog of ~3 640 bhajans, ~10 MB (see "How to add a bhajan")
-data/series/        Session history, one file per series (source of truth for history view)
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts, and bump.mjs (the version)
 tests/              Unit, browser and emulator tests (see "Checking a change")
 docs/PENDING.md     Known issues and to-dos: check it before starting, tick off what you finish
 ```
+
+## The data repository
+
+`data/bhajans.json` (generated catalog of ~3 640 bhajans, ~10 MB, see "How to add a bhajan") and `data/series/<slug>.json` (session history, one file per series, the source of truth for the history view) are in **`bsntas/melody-miracle-data`** (`DATA_REPO`, store.js), not here. The token that saves them is on many devices, so it may reach only that repository: `GitHubStore.testPat()` refuses one that can write to this one. The data repository has to be public, because guests and members without sync read it with no token: from `raw.githubusercontent.com` (main can be 5 minutes old there) or GitHub's API (60 requests an hour per address without a token).
+
+Until the switch is finished (`docs/PENDING.md`), this repository still has a `data/` folder for devices on an old version. The app and the scripts don't use it.
 
 ## How app.js is split
 
@@ -103,10 +107,10 @@ A series is a group that uses the app without seeing or affecting the others. Th
 - **Guests** (`_openGuest()`: signed out, or signed in but in no series; `this.series` is null, `this._guest` true): only `GUEST_VIEWS` (`#browse`, `#series`, bhajan permalinks) route; anything else is redirected in `_route()`. `body.is-guest` / `body.is-signed-out` drive the `.member-only`, `.guest-only`, `.signed-in-only`, `.signed-out-only` classes: put `.member-only` on any new UI that belongs to a series. The session store is `new SessionStore(null)`, always empty, so series data cached on the device isn't read. Signing in or being added reloads the page.
 - **Series list and requests**: `series_index/<id>` = name is publicly readable; members' apps fill it in (`publish()`, from `mine()` and again when `#series` finds one missing). `#series` lists every series: **Open** for the user's own, **Ask to join** for the rest, which writes `series/<id>/requests/<uid>`; signed out, it asks for sign-in first and sends the request after the reload (`mm-join` in sessionStorage). An admin can **Add** (`accept()`) or **Decline** on `#series`; the count shows as a badge by the series name.
 - **Roles** (`_onRoles()`, `watchRoles()`; enforced by the rules): several **admins** (`series/<id>/admins/<uid>`) add and remove people, choose admins, editors and the cashier, and can delete the series. One **cashier** (email in `funds/settings/cashier`) writes the funds; admins only choose who it is. The creator is the first admin (series from before roles: made admin when they next open it). The UI keeps at least one admin (`_isLastAdmin()`). The app admin (`AuthManager.isAdmin()`) counts as admin everywhere and gets **Join** instead of **Ask to join**. Roles are changed in the **Manage** sheet (`#modal-member`). Mark UI with `.admin-only` (series admins) or `.app-admin-only`.
-- **GitHub sync by role** (`_syncByRole()`): one token covers the whole repo and anyone can create a series, so the app admin turns sync on per series (Settings → Series that sync), which copies the token to `series_pat/<id>` and sets `series/<id>/sync`. That series' admins and **editors** ("Can save sessions") then connect by themselves, and disconnect when the role goes. Only the app admin keeps a token in localStorage; saving a new one updates every copy.
+- **GitHub sync by role** (`_syncByRole()`): one token covers the whole data repo and anyone can create a series, so the app admin turns sync on per series (Settings → Series that sync), which copies the token to `series_pat/<id>` and sets `series/<id>/sync`. That series' admins and **editors** ("Can save sessions") then connect by themselves, and disconnect when the role goes. Only the app admin keeps a token in localStorage; saving a new one updates every copy.
 - **Members**: an admin can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they have the app open. Being removed (`watchRemoved()`) reloads them into another of their series, or as a guest. Anyone in a series can create another.
 - **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
-- **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo (live rooms are for members only).
+- **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public data repo (live rooms are for members only).
 - **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
 - **Funds** (`series/<id>/funds`): `FundsLive.save()` writes only the changed houses/payments. Funds need no GitHub access.
 
@@ -154,10 +158,10 @@ The config is in `js/firebase.js`; every other module gets the database from its
 
 ## How to add a bhajan
 
-Edit a Markdown file in `bhajans/`, then run **both**, in this order:
+Edit a Markdown file in `bhajans/`, with a checkout of `melody-miracle-data` next to this one (or `MELODY_DATA` set to it), then run **both**, in this order, and commit in both repositories:
 
 ```
-python scripts/build-bhajans.py     # markdown → data/bhajans.json
+python scripts/build-bhajans.py     # markdown → the catalog
 python scripts/add-pitch-scale.py   # split pitches, scale
 ```
 
@@ -167,7 +171,7 @@ The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every
 
 An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
 
-**Catalog freshness**: the catalog is kept in the Cache API (`melody-miracle-data`, with its commit in `x-mm-sha`), and `BhajanStore.load()` starts from that copy. `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and downloads the 1.6 MB only if the catalog changed: GitHub Pages gives every file a new date with each deploy, so its own caching would fetch it again after every saved session. A first visit loads the deployed file; so does one where GitHub's API doesn't answer, if that file is newer. `mm-bhajan-overrides` lays a device's own edits over it: queued ones until uploaded, others until the catalog catches up or 3 days pass.
+**Catalog freshness**: the catalog is kept in the Cache API (`melody-miracle-data`, with its commit in `x-mm-sha`), and `BhajanStore.load()` starts from that copy. `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and downloads the 1.6 MB only if the catalog changed. Where GitHub's API doesn't answer, it takes `main` as it is, once per visit. `mm-bhajan-overrides` lays a device's own edits over it: queued ones until uploaded, others until the catalog catches up or 3 days pass.
 
 ## Native-script lyrics
 

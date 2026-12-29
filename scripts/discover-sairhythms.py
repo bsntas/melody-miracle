@@ -23,6 +23,8 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
+from catalog import CATALOG
+
 BASE = 'https://sairhythms.sathyasai.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
 NON_SONG = {'glossary', 'tags', 'slides', 'signup', 'submit-new-song'}
@@ -50,7 +52,7 @@ def local_id(slug):
 
 def known_ids():
     ids = {f[:-3] for f in os.listdir('bhajans') if f.endswith('.md')}
-    with open('data/bhajans.json', encoding='utf-8') as f:
+    with open(CATALOG, encoding='utf-8') as f:
         for b in json.load(f):
             ids.add(b['id'])
             m = re.search(r'/song/([^/?#]+)', b.get('source_url') or '')

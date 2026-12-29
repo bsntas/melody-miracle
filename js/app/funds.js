@@ -1,9 +1,9 @@
 // Funds: what each house owes, payments, receipts and settings.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, todayISO, escHtml } from '../store.js?v=20261229.11';
-import { FundsLive } from '../funds-live.js?v=20261229.11';
-import { ICONS } from './shared.js?v=20261229.11';
+import { genId, todayISO, escHtml } from '../store.js?v=20261229.12';
+import { FundsLive } from '../funds-live.js?v=20261229.12';
+import { ICONS } from './shared.js?v=20261229.12';
 
 export class FundsPart {
   // ─── Funds ────────────────────────────────────────────────────────────────

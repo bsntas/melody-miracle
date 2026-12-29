@@ -12,7 +12,7 @@ import re
 import json
 import sys
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 
 # ## Audio section headings -> track type (see fetch-sairhythms.py); the last three
@@ -207,8 +207,8 @@ def main():
     # Bhajans added or edited in the app live only in data/bhajans.json (the
     # app commits that file, not markdown); keep the ones with no markdown file
     kept = []
-    if os.path.exists('data/bhajans.json'):
-        with open('data/bhajans.json', encoding='utf-8') as f:
+    if os.path.exists(CATALOG):
+        with open(CATALOG, encoding='utf-8') as f:
             current = json.load(f)
         built = {b['id'] for b in bhajans}
         kept = [b for b in current if b.get('id') and b['id'] not in built]
@@ -222,7 +222,7 @@ def main():
     # Sort by title (case-insensitive)
     bhajans.sort(key=lambda b: b['title'].lower())
 
-    output_path = 'data/bhajans.json'
+    output_path = CATALOG
     save_catalog(bhajans, output_path)
 
     size_kb = os.path.getsize(output_path) / 1024

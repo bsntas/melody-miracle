@@ -42,7 +42,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import build_index, lyrics_similarity, match, replace_section  # noqa: E402
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 SITE = 'https://www.sssmediacentre.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
@@ -51,7 +51,6 @@ CACHE = '.mediacentre'
 POSTS = os.path.join(CACHE, 'posts')
 SITEMAP = os.path.join(CACHE, 'sitemap.txt')
 BHAJANS = 'bhajans'
-CATALOG = 'data/bhajans.json'
 HEADING = 'Media Centre'
 
 

@@ -1,10 +1,15 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.11';
-import { SessionBase, localDate } from './session-base.js?v=20261229.11';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.12';
+import { SessionBase, localDate } from './session-base.js?v=20261229.12';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
 
-const REPO_SLUG     = 'bsntas/melody-miracle';
+// Catalog and history live apart from the code: the token that saves them is on many
+// devices, and must not be able to change the app
+export const DATA_REPO = 'bsntas/melody-miracle-data';
+// `at`: a commit, or main (which GitHub may answer from a copy up to 5 minutes old)
+const _rawUrl = (path, at = 'main') => `https://raw.githubusercontent.com/${DATA_REPO}/${at}/${path}`;
+
 const OVERRIDES_KEY = 'mm-bhajan-overrides';
 const OVERRIDE_TTL  = 3 * 24 * 60 * 60 * 1000;
 
@@ -28,26 +33,24 @@ export function catalogText(list) {
   return `[\n${list.map(b => JSON.stringify(b)).join(',\n')}\n]\n`;
 }
 
-// Kept in the service worker's data cache (sw.js, DATA_CACHE) under the file's own
-// address, so it is also what the worker serves offline. A copy the worker put there
-// itself has no commit on it and doesn't count.
+// Kept in a cache that app updates leave alone (sw.js, DATA_CACHE), with its commit
+// (none if that isn't known: then the next refresh downloads it)
 const _savedUrl = () => new URL('data/bhajans.json', document.baseURI).href;
 
 async function _readSaved() {
   try {
     const res = await (await caches.open('melody-miracle-data')).match(_savedUrl());
-    const sha = res?.headers.get('x-mm-sha');
-    if (!sha) return null;
+    if (!res) return null;
     const list = await res.json();
-    return Array.isArray(list) && list.length ? { list, sha, time: Number(res.headers.get('x-mm-time')) || null } : null;
+    if (!Array.isArray(list) || !list.length) return null;
+    return { list, sha: res.headers.get('x-mm-sha') || null, time: Number(res.headers.get('x-mm-time')) || null };
   } catch { return null; }
 }
 
 async function _writeSaved(text, sha, time) {
   try {
     await (await caches.open('melody-miracle-data')).put(_savedUrl(), new Response(text, { headers: {
-      'content-type': 'application/json', 'x-mm-sha': sha, 'x-mm-time': String(time || ''),
-      ...(time ? { 'last-modified': new Date(time).toUTCString() } : {}),
+      'content-type': 'application/json', 'x-mm-sha': sha || '', 'x-mm-time': String(time || ''),
     } }));
   } catch { /* no room, or no Cache API: downloaded again next time */ }
 }
@@ -159,11 +162,9 @@ export class BhajanStore {
     this._index = null; // search index, built on demand (_buildIndex)
   }
 
-  // Load the copy kept on this device, or the first time the deployed one (GitHub
-  // Pages). refreshFromRepo() then downloads the catalog again only if it has changed:
-  // Pages gives every file a new date with each deploy, so its own caching would fetch
-  // 1.7 MB again after every saved session. Local edits that aren't in it yet are
-  // layered on top (see recordLocalEdit).
+  // Load the copy kept on this device, or the first time the one on GitHub.
+  // refreshFromRepo() then downloads it again only if it has changed. Local edits
+  // that aren't in it yet are layered on top (see recordLocalEdit).
   async load() {
     const saved = await _readSaved();
     if (saved) {
@@ -172,21 +173,37 @@ export class BhajanStore {
       this._setCatalog(saved.list, saved.time);
       return this.bhajans;
     }
-    const page = await this._fetchPage();
-    if (!page) throw new Error('Failed to load bhajan catalog');
-    this._unsaved = page.text; // kept once refreshFromRepo() knows its commit
-    this._setCatalog(page.list, page.time);
+    const latest = await this._latestCommit();
+    if (!(latest && await this._download(latest)) && !(await this._download())) throw new Error('Failed to load bhajan catalog');
     return this.bhajans;
   }
 
-  // The deployed copy. 'no-cache' revalidates, so the browser's HTTP cache (max-age=600
-  // on Pages) can't serve one that is up to 10 minutes stale.
-  async _fetchPage() {
-    const res = await fetch('data/bhajans.json', { cache: 'no-cache' });
-    if (!res.ok) return null;
-    const time = Date.parse(res.headers.get('last-modified') || '');
-    const text = await res.text();
-    return { text, list: JSON.parse(text), time: Number.isFinite(time) ? time : null };
+  // The newest commit that changed the catalog; null if GitHub's API won't answer
+  async _latestCommit(pat = null) {
+    try {
+      const res = await fetch(`https://api.github.com/repos/${DATA_REPO}/commits?path=data/bhajans.json&sha=main&per_page=1`, {
+        headers: { Accept: 'application/vnd.github+json', ...(pat ? { Authorization: `Bearer ${pat}` } : {}) },
+        cache: 'no-store',
+      });
+      const [latest] = res.ok ? await res.json() : [];
+      return latest?.sha ? { sha: latest.sha, time: Date.parse(latest.commit?.committer?.date || '') || null } : null;
+    } catch { return null; }
+  }
+
+  // Download, show and keep the catalog as it was at a commit, or as main has it.
+  // A commit's address never changes its content, so it is never stale.
+  async _download({ sha = null, time = null } = {}) {
+    try {
+      const res = await fetch(_rawUrl('data/bhajans.json', sha || 'main'), { cache: sha ? 'no-store' : 'no-cache' });
+      if (!res.ok) return false;
+      const text = await res.text();
+      const list = JSON.parse(text);
+      if (!Array.isArray(list) || !list.length) return false;
+      await _writeSaved(text, sha, time);
+      this._sha = sha;
+      this._setCatalog(list, time);
+      return true;
+    } catch { return false; }
   }
 
   _setCatalog(list, sourceTime) {
@@ -206,8 +223,7 @@ export class BhajanStore {
   //   pending: still to be uploaded (App._uploadBhajans). Stays until it has been.
   //     base is the bhajan as it was before the edit, null for a new one, so the
   //     edit can be merged with what others changed meanwhile.
-  //   otherwise: uploaded, but GitHub Pages takes a minute or more to redeploy; or
-  //     made without sync. Dropped once the loaded catalog is newer than the edit
+  //   otherwise: uploaded, but this catalog doesn't have it yet; or made without sync. Dropped once the loaded catalog is newer than the edit
   //     (or contains it), and after 3 days regardless.
 
   // opened: the bhajan as the edit form showed it (null for a new one). The catalog
@@ -282,66 +298,22 @@ export class BhajanStore {
     if (changed) _writeOverrides(o);
   }
 
-  // ── Fresh copy straight from the repo ───────────────────────────────────────
-  // Asks the GitHub API for the latest commit touching data/bhajans.json. If the
-  // copy we loaded predates it (Pages not redeployed yet, or a stale cache), the
-  // file is fetched from raw.githubusercontent.com at that exact commit SHA —
-  // an immutable URL, so it is never stale. Resolves true if the catalog changed.
+  // ── Fresh copy ──────────────────────────────────────────────────────────────
+  // Resolves true if the catalog had changed on GitHub.
   async refreshFromRepo(pat = null) {
     if (this._refreshing) return false;
     this._refreshing = true;
     try {
-      const headers = { Accept: 'application/vnd.github+json' };
-      if (pat) headers.Authorization = `Bearer ${pat}`;
-      const res = await fetch(
-        `https://api.github.com/repos/${REPO_SLUG}/commits?path=data/bhajans.json&sha=main&per_page=1`,
-        { headers, cache: 'no-store' },
-      ).catch(() => null);
-      if (!res?.ok) return await this._refreshFromPage();
-      const [latest] = await res.json();
-      const sha = latest?.sha;
-      if (!sha) return false;
-      const commitTime = Date.parse(latest.commit?.committer?.date || '') || null;
-
-      if (sha === this._sha) return false;  // already showing this commit
-      if (this._sha == null && commitTime && this._sourceTime && this._sourceTime >= commitTime) {
-        this._sha = sha;                    // Pages copy was deployed after this commit
-        if (this._unsaved) await _writeSaved(this._unsaved, sha, commitTime);
-        this._unsaved = null;
-        return false;
-      }
-
-      const raw = await fetch(
-        `https://raw.githubusercontent.com/${REPO_SLUG}/${sha}/data/bhajans.json`,
-        { cache: 'no-store' },
-      );
-      if (!raw.ok) return false;
-      const text = await raw.text();
-      const list = JSON.parse(text);
-      if (!Array.isArray(list) || !list.length) return false;
-      this._sha = sha;
-      this._unsaved = null;
-      await _writeSaved(text, sha, commitTime);
-      this._setCatalog(list, commitTime);
-      return true;
-    } catch {
-      return false;
+      const latest = await this._latestCommit(pat);
+      if (latest) return latest.sha !== this._sha && await this._download(latest);
+      // GitHub's API won't answer (its hourly limit, mostly). So that a saved copy can't
+      // stay old: main as it is, once per visit, unless main may still be behind it.
+      if (!this._fromSaved || Date.now() - this._sourceTime < 10 * 60 * 1000) return false;
+      this._fromSaved = false;
+      return await this._download();
     } finally {
       this._refreshing = false;
     }
-  }
-
-  // GitHub's API won't answer (its hourly limit, mostly): without it a saved copy could
-  // stay old, so use the deployed one if that is newer. Once per visit.
-  async _refreshFromPage() {
-    if (!this._fromSaved) return false;
-    this._fromSaved = false;
-    const page = await this._fetchPage();
-    if (!page?.time || page.time <= this._sourceTime) return false;
-    this._sha = null;
-    this._unsaved = page.text;
-    this._setCatalog(page.list, page.time);
-    return true;
   }
 
   _buildIndex() {
@@ -544,19 +516,21 @@ export class SessionStore extends SessionBase {
     }
   }
 
-  // Fetch the series' public file (served via GitHub Pages) and merge with local.
-  // Used by non-PAT users so they can see history saved by the PAT user.
-  // Returns true if any new sessions were merged in. loadFailed: the file couldn't be
-  // read, or this is the service worker's saved copy.
+  // Fetch the series' public file and merge with local, for people without sync.
+  // force: past GitHub's 5-minute copy, through its API (which has an hourly limit).
+  // Returns true if any new sessions were merged in. loadFailed: it couldn't be read.
   async load(force = false) {
     this.loadFailed = false;
     if (!this.series) return false;
     try {
       const abort = new AbortController();
       const timer = setTimeout(() => abort.abort(), 5000);
-      const res = await fetch(`./${seriesPath(this.series)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
+      const path = seriesPath(this.series), { signal } = abort;
+      let res = force ? await fetch(`https://api.github.com/repos/${DATA_REPO}/contents/${path}?ref=main`,
+        { signal, cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } }).catch(() => null) : null;
+      if (!res?.ok) res = await fetch(_rawUrl(path), { signal, cache: 'no-cache' });
       clearTimeout(timer);
-      this.loadFailed = (!res.ok && res.status !== 404) || res.headers.has('x-mm-saved-copy');
+      this.loadFailed = !res.ok && res.status !== 404;
       if (!res.ok) return false;
       const file = await res.json();
       if (!Array.isArray(file) || !file.length) return false;

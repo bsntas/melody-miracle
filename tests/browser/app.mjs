@@ -65,9 +65,7 @@ export async function serve(handler = null) {
   const server = http.createServer(async (req, res) => {
     const url = decodeURIComponent(req.url.split('?')[0]).replace(/\/$/, '/index.html');
     if (await handler?.(url, req, res)) return;
-    const file = url === '/data/bhajans.json' ? path.join(HERE, '../fixtures/bhajans.json')
-      : url.startsWith('/data/series/') ? path.join(HERE, '../fixtures/sessions.json')
-      : path.join(ROOT, path.normalize(url));
+    const file = path.join(ROOT, path.normalize(url));
     if (!existsSync(file)) return res.writeHead(404).end();
     res.writeHead(200, { 'content-type': TYPES[path.extname(file)] || 'text/plain' });
     res.end(await readFile(file));
@@ -115,6 +113,9 @@ export async function open({ guest = false, viewport = { width: 390, height: 844
     if (!route.request().url().includes('gstatic.com/firebasejs')) return route.abort();
     return route.fulfill({ contentType: 'text/javascript', headers: CORS, body: `export * from '${url}tests/browser/firebase-stub.js'` });
   });
+  // The data repository. The API stays out of reach unless a test answers for it.
+  await context.route('https://raw.githubusercontent.com/bsntas/melody-miracle-data/**', route =>
+    route.fulfill({ json: route.request().url().endsWith('/data/bhajans.json') ? BHAJANS : SESSIONS }));
   await context.route('**/firebase-stub.js', async route =>
     route.fulfill({ contentType: 'text/javascript', headers: CORS, body: await readFile(path.join(HERE, 'firebase-stub.js'), 'utf8') }));
   await page.goto(url);

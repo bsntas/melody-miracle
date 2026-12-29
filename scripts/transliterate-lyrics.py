@@ -24,10 +24,9 @@ import time
 import urllib.parse
 import urllib.request
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 BHAJANS = 'bhajans'
-CATALOG = 'data/bhajans.json'
 DICT_DIR = os.path.join(os.path.dirname(__file__), 'translit')
 
 # Input Tools code → script name shown in the app

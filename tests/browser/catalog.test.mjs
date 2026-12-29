@@ -334,61 +334,74 @@ check('opening a bhajan in the form and saving it changes nothing', async () => 
 
 // The public side of GitHub: which commit the catalog is at, and its text
 async function publicCatalog(page, state) {
-  const count = { api: 0, raw: 0, page: 0 };
-  await page.context().route('https://api.github.com/repos/*/*/commits?**', route => {
+  const count = { api: 0, commit: 0, main: 0 };
+  await page.context().route('https://api.github.com/repos/bsntas/melody-miracle-data/commits?**', route => {
     count.api++;
     if (state.limited) return route.fulfill({ status: 403, json: { message: 'rate limit' } });
     return route.fulfill({ json: [{ sha: state.sha, commit: { committer: { date: state.date } } }] });
   });
   await page.context().route('https://raw.githubusercontent.com/**', route => {
-    count.raw++;
-    return route.fulfill({ json: state.list });
+    count[route.request().url().includes(`/${state.sha}/`) ? 'commit' : 'main']++;
+    return state.offline ? route.abort() : route.fulfill({ json: state.list });
   });
-  await page.context().route('http://localhost:*/data/bhajans.json', route => {
-    count.page++;
-    return state.offline ? route.abort()
-      : route.fulfill({ json: state.list, headers: { 'last-modified': new Date(state.deployed).toUTCString() } });
-  });
-  const visit = async () => {
-    Object.assign(count, { api: 0, raw: 0, page: 0 });
+  return async () => {
+    Object.assign(count, { api: 0, commit: 0, main: 0 });
     await page.reload();
     await wait(page, 1500);
     const title = await page.evaluate(() => window._app.bhajans.bhajans[0].title);
-    return `${title} api:${count.api} raw:${count.raw} page:${count.page}`;
+    return `${title} commit:${count.commit} main:${count.main}`;
   };
-  return visit;
 }
+const forget = page => page.evaluate(() => caches.delete('melody-miracle-data'));
 
 test('the catalog is downloaded again only when it has changed', async () => {
   const page = await openApp({ guest: true });
   const named = title => [{ ...BHAJANS[0], title }, ...BHAJANS.slice(1)];
-  const state = { sha: 'c1', date: '2026-01-01T00:00:00Z', deployed: '2026-01-02T00:00:00Z', list: named('One') };
+  const state = { sha: 'c1', date: '2026-01-01T00:00:00Z', list: named('One') };
   const visit = await publicCatalog(page, state);
 
-  assert.equal(await visit(), 'One api:1 raw:0 page:1', 'first visit: the deployed copy');
-  state.deployed = '2026-02-01T00:00:00Z';
-  assert.equal(await visit(), 'One api:1 raw:0 page:0', 'deployed again, catalog unchanged: nothing is downloaded');
-
+  await forget(page);
+  assert.equal(await visit(), 'One commit:1 main:0', 'first visit');
+  assert.equal(await visit(), 'One commit:0 main:0', 'unchanged: nothing is downloaded');
   Object.assign(state, { sha: 'c2', date: '2026-03-01T00:00:00Z', list: named('Two') });
-  assert.equal(await visit(), 'Two api:1 raw:1 page:0', 'changed: the new one');
-  assert.equal(await visit(), 'Two api:1 raw:0 page:0', 'and it is kept');
+  assert.equal(await visit(), 'Two commit:1 main:0', 'changed: the new one');
+  assert.equal(await visit(), 'Two commit:0 main:0', 'and it is kept');
 
-  // GitHub's hourly limit is used up: the deployed copy, if it is newer
-  Object.assign(state, { limited: true, list: named('Three'), deployed: '2026-02-15T00:00:00Z' });
-  assert.equal(await visit(), 'Two api:1 raw:0 page:1', 'an older deployed copy is not used');
-  state.deployed = '2026-04-01T00:00:00Z';
-  assert.equal(await visit(), 'Three api:1 raw:0 page:1', 'a newer one is');
+  // GitHub's hourly limit is used up
+  Object.assign(state, { limited: true, list: named('Three') });
+  assert.equal(await visit(), 'Three commit:0 main:1', 'main as it is');
+  state.offline = true;
+  assert.equal(await visit(), 'Three commit:0 main:1', 'no network: what is on the device');
+  Object.assign(state, { offline: false });
+  await forget(page);
+  assert.equal(await visit(), 'Three commit:0 main:1', 'first visit without the API');
+  Object.assign(state, { limited: false });
+  assert.equal(await visit(), 'Three commit:1 main:0', 'the API is back: the exact commit');
 
-  // No network at all
-  Object.assign(state, { offline: true });
-  assert.equal(await visit(), 'Two api:1 raw:0 page:1', 'offline: what is on the device');
-
-  // A damaged copy counts as none
-  Object.assign(state, { offline: false, limited: false });
+  // A damaged copy counts as none; one from before the data moved has another commit
   await page.evaluate(async () => {
     const cache = await caches.open('melody-miracle-data');
     await cache.put('/data/bhajans.json', new Response('[{"id":', { headers: { 'x-mm-sha': 'c2' } }));
   });
-  assert.equal(await visit(), 'Three api:1 raw:0 page:1', 'damaged: downloaded again');
+  assert.equal(await visit(), 'Three commit:1 main:0', 'damaged: downloaded again');
   assert.deepEqual(page.errors, []);
+});
+
+check('a token must reach the data, and nothing else', async () => {
+  const p = await openApp();
+  const tries = { good: [201, 403], old: [403, 201], broad: [201, 201], bad: [401, 401] };
+  let now;
+  await p.context().route('https://api.github.com/repos/bsntas/*/git/blobs', route =>
+    route.fulfill({ status: now[route.request().url().includes('melody-miracle-data') ? 0 : 1], json: {} }));
+  const said = {};
+  for (const [name, answers] of Object.entries(tries)) {
+    now = answers;
+    said[name] = await p.evaluate(async () => {
+      const { GitHubStore } = await window.__import('github-store.js');
+      return GitHubStore.testPat('t').then(() => 'ok', e => e.message);
+    });
+  }
+  return {
+    ok: said.good === 'ok' && /can't save/.test(said.old) && /change the app/.test(said.broad) && /Invalid/.test(said.bad), ...said,
+  };
 });

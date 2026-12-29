@@ -1,12 +1,12 @@
 // The Session view: My Sessions, Open Sessions, and hosting or joining a live session.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.11';
-import { localDate } from '../session-base.js?v=20261229.11';
-import { GitHubStore } from '../github-store.js?v=20261229.11';
-import { LiveSession, listOpenSessions } from '../live.js?v=20261229.11';
-import { scoped } from '../session-sync.js?v=20261229.11';
-import { AARTI_ID, _isAutoAarti, KEY_BUTTON, ICONS } from './shared.js?v=20261229.11';
+import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.12';
+import { localDate } from '../session-base.js?v=20261229.12';
+import { GitHubStore } from '../github-store.js?v=20261229.12';
+import { LiveSession, listOpenSessions } from '../live.js?v=20261229.12';
+import { scoped } from '../session-sync.js?v=20261229.12';
+import { AARTI_ID, _isAutoAarti, KEY_BUTTON, ICONS } from './shared.js?v=20261229.12';
 
 export class LiveSessionPart {
   _bindSession() {

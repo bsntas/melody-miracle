@@ -1,6 +1,6 @@
 // ─── GitHubStore ─────────────────────────────────────────────────────────────
 // Stores one series' sessions as data/series/<slug>.json, committed directly to
-// the melody-miracle repo on the main branch via the GitHub Contents API. Each
+// the melody-miracle-data repo on the main branch via the GitHub Contents API. Each
 // series has its own file, so groups never touch (or wait for) each other's.
 // Also commits the bhajan catalog, which all series share.
 //
@@ -11,12 +11,11 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.11';
-import { SessionBase } from './session-base.js?v=20261229.11';
-import { seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261229.11';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.12';
+import { SessionBase } from './session-base.js?v=20261229.12';
+import { DATA_REPO, seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261229.12';
 
-const OWNER         = 'bsntas';
-const REPO          = 'melody-miracle';
+const APP_REPO      = 'bsntas/melody-miracle';   // the code: no token may reach it
 const BRANCH        = 'main';
 const BHAJANS_PATH  = 'data/bhajans.json';
 const API_BASE      = 'https://api.github.com';
@@ -112,11 +111,11 @@ export class GitHubStore extends SessionBase {
   async deleteAll() {
     clearTimeout(this._commitTimer);
     this._commitTimer = null;
-    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${this._path}?ref=${BRANCH}`, null, undefined, 'no-store');
+    const res = await this._api('GET', `/repos/${DATA_REPO}/contents/${this._path}?ref=${BRANCH}`, null, undefined, 'no-store');
     if (res.status === 404) return; // never uploaded
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const { sha } = await res.json();
-    const del = await this._api('DELETE', `/repos/${OWNER}/${REPO}/contents/${this._path}`, {
+    const del = await this._api('DELETE', `/repos/${DATA_REPO}/contents/${this._path}`, {
       message: `Delete series "${this.series.name}" [${new Date().toISOString().slice(0, 10)}]`, sha, branch: BRANCH,
     });
     if (!del.ok) throw new Error(`GitHub write error: ${del.status}`);
@@ -149,14 +148,14 @@ export class GitHubStore extends SessionBase {
   // ── GitHub API ────────────────────────────────────────────────────────────────
 
   async _fetchFromGitHub(signal) {
-    const res = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/${this._path}?ref=${BRANCH}`, null, signal, 'no-store');
+    const res = await this._api('GET', `/repos/${DATA_REPO}/contents/${this._path}?ref=${BRANCH}`, null, signal, 'no-store');
     if (res.status === 404) { const e = new Error('Not found'); e.status = 404; throw e; }
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
     let content;
     if (data.content) content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g,'')))));
     else { // over 1 MB: the Contents API leaves it out
-      const blob = await this._api('GET', `/repos/${OWNER}/${REPO}/git/blobs/${data.sha}`, null, signal, undefined, 'application/vnd.github.raw+json');
+      const blob = await this._api('GET', `/repos/${DATA_REPO}/git/blobs/${data.sha}`, null, signal, undefined, 'application/vnd.github.raw+json');
       if (!blob.ok) throw new Error(`GitHub API error: ${blob.status}`);
       content = await blob.json();
     }
@@ -170,7 +169,7 @@ export class GitHubStore extends SessionBase {
     const body = { message: `${message} (${this.series.name}) [${new Date().toISOString().slice(0,10)}]`, content, branch: BRANCH };
     if (this._sha) body.sha = this._sha;
 
-    const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${this._path}`, body);
+    const res = await this._api('PUT', `/repos/${DATA_REPO}/contents/${this._path}`, body);
 
     // 422 without a SHA: the first load failed (e.g. offline), so we never got one
     // Given up after a few tries: the edits stay pending and go with the next upload
@@ -245,7 +244,7 @@ export class GitHubStore extends SessionBase {
       const { list, changed, committed, conflicts } = applyBhajanEdits(latest, edits);
       if (!changed) return { list, committed, conflicts, sha: null, time: Date.now() };
 
-      const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${BHAJANS_PATH}`, {
+      const res = await this._api('PUT', `/repos/${DATA_REPO}/contents/${BHAJANS_PATH}`, {
         message: `${message} [${new Date().toISOString().slice(0, 10)}]`,
         content: btoa(unescape(encodeURIComponent(catalogText(list)))),
         branch: BRANCH,
@@ -267,11 +266,11 @@ export class GitHubStore extends SessionBase {
   // The catalog as it is on GitHub now, with the SHA to write over. The Contents API
   // doesn't return files over 1 MB, so: the SHA from the folder, then that exact blob.
   async _fetchBhajans() {
-    const dir = await this._api('GET', `/repos/${OWNER}/${REPO}/contents/data?ref=${BRANCH}`, null, undefined, 'no-store');
+    const dir = await this._api('GET', `/repos/${DATA_REPO}/contents/data?ref=${BRANCH}`, null, undefined, 'no-store');
     if (!dir.ok) throw new Error(`GitHub API error: ${dir.status}`);
     const sha = (await dir.json()).find(f => f.path === BHAJANS_PATH)?.sha;
     if (!sha) throw new Error('Bhajan catalog not found on GitHub');
-    const blob = await this._api('GET', `/repos/${OWNER}/${REPO}/git/blobs/${sha}`, null, undefined, undefined, 'application/vnd.github.raw+json');
+    const blob = await this._api('GET', `/repos/${DATA_REPO}/git/blobs/${sha}`, null, undefined, undefined, 'application/vnd.github.raw+json');
     if (!blob.ok) throw new Error(`GitHub API error: ${blob.status}`);
     const list = await blob.json();
     if (!Array.isArray(list) || !list.length) throw new Error('Bhajan catalog on GitHub could not be read');
@@ -332,20 +331,21 @@ export class GitHubStore extends SessionBase {
     } catch { return null; }
   }
 
-  // Test a PAT by fetching repo info
+  // Can this token save the data, and nothing but the data? Tried by storing a
+  // blob that no commit uses, so it appears nowhere: what the API says of permissions is the user's own.
   static async testPat(pat) {
-    const res = await fetch(`${API_BASE}/repos/${OWNER}/${REPO}`, {
-      headers: {
-        'Authorization': `Bearer ${pat}`,
-        'Accept': 'application/vnd.github+json',
-        'X-GitHub-Api-Version': '2022-11-28',
-      }
-    });
-    if (res.status === 401) throw new Error('Invalid token — check it and try again');
-    if (res.status === 404) throw new Error('Repo not found or token lacks repo access');
-    if (!res.ok) throw new Error(`GitHub error: ${res.status}`);
-    const data = await res.json();
-    if (!data.permissions?.push) throw new Error('Token needs write permission to this repo');
+    const canWrite = async repo => {
+      const res = await fetch(`${API_BASE}/repos/${repo}/git/blobs`, {
+        method: 'POST',
+        headers: { 'Authorization': `Bearer ${pat}`, 'Accept': 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28' },
+        body: JSON.stringify({ content: 'token check', encoding: 'utf-8' }),
+      });
+      if (res.status === 401) throw new Error('Invalid token — check it and try again');
+      if (res.ok || res.status === 403 || res.status === 404) return res.ok;
+      throw new Error(`GitHub error: ${res.status}`);
+    };
+    if (!(await canWrite(DATA_REPO))) throw new Error(`This token can't save. It needs Contents: Read and write on ${DATA_REPO}`);
+    if (await canWrite(APP_REPO)) throw new Error(`This token can also change the app. Make one for ${DATA_REPO} only`);
     return true;
   }
 }
