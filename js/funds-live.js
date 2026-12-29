@@ -2,7 +2,7 @@
 // A series' funds, in Firebase (rules: firebase-access-rules.json).
 //
 // Data layout (melody-miracle/series/<seriesId>/funds/):
-//   settings              { cashier, rate, startWeek }
+//   settings              { cashier, rate, startWeek }   cashier: set by an admin (series.js)
 //   households/<id>       { name, members[], emails[], since, until }
 //   payments/<id>         { household, member, amount, date, weeks, … }
 //   pending/<pushId>      receipts waiting for the cashier

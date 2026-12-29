@@ -5,6 +5,10 @@
 // Data layout (Firebase Realtime Database, under melody-miracle/):
 //   series/<id>/meta               { name, createdBy, createdAt }
 //   series/<id>/members/<uid>      { name, email, photo, addedBy, addedAt }
+//   series/<id>/admins/<uid>       true
+//   series/<id>/editors/<uid>      true    may save sessions to GitHub (admins may anyway)
+//   series/<id>/sync               true    the app admin turned on GitHub sync
+//   series_pat/<id>                the GitHub token, for that series' admins and editors
 //   series/<id>/invited/<emailKey> { email, addedBy, addedAt }   added, not signed in yet
 //   series/<id>/requests/<uid>     { name, email, photo, requestedAt }   asked to join
 //   series/<id>/funds/…            see funds-live.js
@@ -15,10 +19,14 @@
 // Session history isn't here: it's data/series/<slug>.json in the GitHub repo.
 // The rules are in firebase-access-rules.json.
 //
-// Every member is equal: any of them can add or remove people. Adding goes by
-// Google email. It leaves an invite, which claimInvites() turns into a membership
-// when that person signs in (or at once, if they have the app open). Someone who
-// asked to join (requests/) becomes a member as soon as any member accepts.
+// Roles: admins add and remove people, choose the cashier, admins and editors, and
+// can delete the series. One cashier (an email, funds/settings/cashier) runs the
+// funds. Everyone else is a member. Whoever creates a series is its first admin.
+// The app admin (AuthManager.isAdmin) can do all an admin can, in every series.
+//
+// Adding goes by Google email. It leaves an invite, which claimInvites() turns into
+// a membership when that person signs in (or at once, if they have the app open). Someone who
+// asked to join (requests/) becomes a member as soon as an admin accepts.
 //
 // series_index holds names only. Members' apps keep it up to date (publish), so
 // series from before it existed get listed the next time a member opens the app.
@@ -28,7 +36,6 @@ import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12
 import {
   getDatabase, ref, get, update, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { encodeFunds } from './funds-live.js?v=20261222.5';
 
 const FIREBASE_CONFIG = {
   apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
@@ -138,7 +145,7 @@ export class SeriesDirectory {
   }
 
   // Calls back when this user is invited to a series, or made a member of one
-  // that isn't in known() (a request accepted, setUpFirstSeries)
+  // that isn't in known() (a request accepted)
   watchAccess(onAccess, known = () => []) {
     const offs = [
       this.watchInvites(onAccess),
@@ -182,6 +189,12 @@ export class SeriesDirectory {
     return () => { offIndex(); Object.values(offs).forEach(off => off()); };
   }
 
+  // The list once: [{ id, name }]
+  async names() {
+    return Object.entries((await get(this._ref('series_index'))).val() || {})
+      .map(([id, name]) => ({ id, name })).sort((a, b) => a.name.localeCompare(b.name));
+  }
+
   async request(id, name) {
     const u = this.user;
     await update(this._ref(`series/${id}/requests`), { [u.uid]: {
@@ -189,12 +202,12 @@ export class SeriesDirectory {
     } });
   }
 
-  // Take back this user's own request, or (for members) decline someone's
+  // Take back this user's own request, or (for admins) decline someone's
   async cancelRequest(id, uid = this.user.uid) {
     await update(this._ref(`series/${id}/requests`), { [uid]: null });
   }
 
-  // For members: onRequests([{ uid, name, email, … }]), oldest first
+  // For admins: onRequests([{ uid, name, email, … }]), oldest first
   watchRequests(id, onRequests) {
     return onValue(this._ref(`series/${id}/requests`), s => onRequests(
       Object.entries(s.val() || {}).map(([uid, r]) => ({ ...r, uid })).sort((a, b) => a.requestedAt - b.requestedAt),
@@ -239,8 +252,70 @@ export class SeriesDirectory {
     await update(this._ref(), { [`series/${id}/invited/${key}`]: null, [`invites/${key}/${id}`]: null });
   }
 
-  async remove(id, uid) {
-    await update(this._ref(), { [`memberships/${uid}/${id}`]: null, [`series/${id}/members/${uid}`]: null });
+  // Takes their roles with them
+  async remove(id, uid, { isCashier = false } = {}) {
+    await update(this._ref(), {
+      [`memberships/${uid}/${id}`]: null,
+      [`series/${id}/members/${uid}`]: null,
+      [`series/${id}/admins/${uid}`]: null,
+      [`series/${id}/editors/${uid}`]: null,
+      ...(isCashier ? { [`series/${id}/funds/settings/cashier`]: null } : {}),
+    });
+  }
+
+  // The app admin can add themselves to any series
+  async joinAsAppAdmin(id) {
+    const uid = this.user.uid;
+    await update(this._ref(), {
+      [`series/${id}/members/${uid}`]: this._member(uid),
+      [`series/${id}/requests/${uid}`]: null,
+      [`memberships/${uid}/${id}`]: true,
+    });
+  }
+
+  // ── Roles ───────────────────────────────────────────────────────────────────
+
+  // onRoles({ admins: { uid: true }, editors: { uid: true }, sync, cashier })
+  watchRoles(id, onRoles) {
+    const now = {}, paths = { admins: 'admins', editors: 'editors', sync: 'sync', cashier: 'funds/settings/cashier' };
+    const offs = Object.entries(paths).map(([key, path]) => onValue(this._ref(`series/${id}/${path}`), s => {
+      now[key] = s.val();
+      if (Object.keys(now).length < 4) return;
+      onRoles({ admins: now.admins || {}, editors: now.editors || {}, sync: !!now.sync, cashier: now.cashier || null });
+    }, () => {}));
+    return () => offs.forEach(off => off());
+  }
+
+  // role: 'admins' | 'editors'
+  async setRole(id, role, uid, on) {
+    await update(this._ref(`series/${id}/${role}`), { [uid]: on ? true : null });
+  }
+
+  async setCashier(id, email) {
+    await update(this._ref(`series/${id}/funds/settings`), { cashier: email ? email.toLowerCase() : null });
+  }
+
+  // ── GitHub sync ─────────────────────────────────────────────────────────────
+  // One token covers the whole repo, so the app admin turns sync on per series.
+
+  async fetchPat(id) { return (await get(this._ref(`series_pat/${id}`))).val(); }
+
+  // App admin: ids of the series with sync on. Read from the series, not from
+  // series_pat: a deleted series leaves its entry there, and its name can be reused.
+  async syncedSeries() {
+    const ids = (await this.names()).map(s => s.id);
+    const on = await Promise.all(ids.map(id => get(this._ref(`series/${id}/sync`))));
+    return ids.filter((_, i) => on[i].val());
+  }
+
+  // App admin: turn sync on (pat) or off (null) for these series
+  async setSync(ids, pat) {
+    const changes = {};
+    for (const id of ids) {
+      changes[`series_pat/${id}`] = pat;
+      changes[`series/${id}/sync`] = pat ? true : null;
+    }
+    if (ids.length) await update(this._ref(), changes);
   }
 
   // Keep this member's name in step with the singer name they chose
@@ -257,6 +332,7 @@ export class SeriesDirectory {
       [`series/${id}`]: {
         meta: { name, createdBy: uid, createdAt: Date.now() },
         members: { [uid]: this._member(uid) },
+        admins: { [uid]: true },
       },
       [`memberships/${uid}/${id}`]: true,
     });
@@ -271,41 +347,5 @@ export class SeriesDirectory {
     await update(this._ref(), changes);
     await update(this._ref('series'), { [id]: null });
     await update(this._ref('series_index'), { [id]: null }).catch(e => console.warn('Series still listed:', e));
-  }
-
-  // ── One-time setup (app admin) ──────────────────────────────────────────────
-  // Creates the first series with everyone who has used the app so far as a
-  // member, and moves its funds out of data/funds.json.
-
-  async firstSeriesExists() {
-    return (await get(this._ref(`series/${FIRST_SERIES.id}/meta`))).exists();
-  }
-
-  async setUpFirstSeries(funds) {
-    const [users, allowed, requests, pending] = (await Promise.all(
-      ['users', 'config/allowed_uids', 'access_requests', 'funds/pending'].map(p => get(this._ref(p)))
-    )).map(s => s.val() || {});
-
-    const { id, name } = FIRST_SERIES;
-    const uid = this.user.uid, addedAt = Date.now();
-    const members = {}, changes = {};
-    for (const u of new Set([...Object.keys(users), ...Object.keys(allowed), ...Object.keys(requests)])) {
-      const p = users[u]?.profile || {}, r = requests[u] || {};
-      const email = p.email || r.email || (typeof allowed[u] === 'string' ? allowed[u] : '');
-      members[u] = {
-        name: p.singerName || p.displayName || r.displayName || email.split('@')[0] || 'Member',
-        email, photo: p.photoURL || '', addedBy: uid, addedAt,
-      };
-      changes[`memberships/${u}/${id}`] = true;
-    }
-    members[uid] = members[uid] || this._member(uid);
-    changes[`memberships/${uid}/${id}`] = true;
-    changes[`series/${id}`] = {
-      meta: { name, createdBy: uid, createdAt: addedAt },
-      members,
-      funds: { ...encodeFunds(funds), pending },
-    };
-    await update(this._ref(), changes);
-    return Object.keys(members).length;
   }
 }

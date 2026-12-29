@@ -1,10 +1,10 @@
-import { BhajanStore, SessionStore, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.1';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.1';
 import { GitHubStore } from './github-store.js?v=20261229.1';
 import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
-import { AuthManager } from './auth.js?v=20260818.3';
+import { AuthManager } from './auth.js?v=20261229.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
-import { FundsLive } from './funds-live.js?v=20261222.5';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.2';
+import { FundsLive } from './funds-live.js?v=20261229.3';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.3';
 import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
@@ -190,6 +190,7 @@ class App {
     this._guest    = false;      // open without a series: only GUEST_VIEWS (_openGuest)
     this._allSeries = null;      // [{ id, name, requested }], the public list of series
     this._listFailed = false;    // the list was refused
+    this._roles     = null;      // { admins, editors, sync, cashier } of the open series, once known
     this._requests  = [];        // people asking to join the open series
     this.live           = null;  // LiveSession instance when active
     this.liveState      = null;  // current live session state (host or observer)
@@ -257,6 +258,9 @@ class App {
       }
 
       // Upgrade to GitHub-backed store if a PAT is saved
+      // Only the app admin keeps a token on the device; everyone else gets it by
+      // role (_syncByRole), so drop one left from before roles
+      if (this.series && !this.auth.isAdmin() && GitHubStore.getPat()) GitHubStore.clearPat();
       pat = this.series && GitHubStore.getPat();
       if (pat) {
         this._useGitHub(pat);
@@ -573,8 +577,6 @@ class App {
       const mine = await this._inTime(dir.mine());
       if (dir !== this._dir || this.series) return;
       if (mine.length) { this._openSeries(mine); return; }
-      if (this.auth.isAdmin() && !await this._inTime(dir.firstSeriesExists())) { this._showGate('setup'); return; }
-      if (dir !== this._dir) return;
       this._openGuest();
     } catch (e) {
       console.warn('Series check failed:', e);
@@ -648,6 +650,8 @@ class App {
       if (!this._leavingSeries) this._exitSeries(`You're no longer in "${this.series.name}"`);
     });
     this._dir.watchAccess(() => { if (!this._leavingSeries) this._refreshMySeries(); }, () => this._mySeries.map(s => s.id));
+    document.body.classList.toggle('is-app-admin', this.auth.isAdmin());
+    this._dir.watchRoles(id, roles => this._onRoles(roles));
     this._dir.watchRequests(id, requests => { this._requests = requests; this._renderRequestBadge(); this._renderSeriesPage(); });
     this._onSignedIn(user).then(() => this._sendWantedRequest());
   }
@@ -712,23 +716,75 @@ class App {
     document.getElementById('series-name').textContent = this.series?.name || 'All series';
   }
 
+  // ── Roles ───────────────────────────────────────────────────────────────────
+  // Admins run the series, one cashier runs its funds (series.js). Enforced by
+  // the Firebase rules; here it only decides what's shown (.admin-only).
+
+  _amAdmin() { return this.auth.isAdmin() || !!this._roles?.admins[this._dir.user?.uid]; }
+
+  _isCashierEmail(email) { return !!email && email.toLowerCase() === this._roles?.cashier?.toLowerCase(); }
+
+  _onRoles(roles) {
+    const me = this._dir.user.uid;
+    this._roles = roles;
+    // Series from before roles: whoever created it is its first admin
+    if (!this._leavingSeries && !Object.keys(roles.admins).length && this.series.createdBy === me) {
+      this._dir.setRole(this.series.id, 'admins', me, true).catch(e => console.warn('Could not become admin:', e));
+    }
+    document.body.classList.toggle('is-series-admin', this._amAdmin());
+    this._renderRequestBadge();
+    this._renderSeriesPage();
+    if (location.hash === '#funds') this._renderFunds();
+    this._syncByRole();
+  }
+
+  // Connect to GitHub, or stop, as this user's role and the series allow
+  _canSync() {
+    const me = this._dir.user.uid, r = this._roles;
+    return this.auth.isAdmin() || !!(r?.sync && (r.admins[me] || r.editors[me]));
+  }
+
+  _syncByRole() {
+    if (this.auth.isAdmin()) return; // has their own token (_onSignedIn)
+    this._syncJob = (this._syncJob || Promise.resolve()).then(async () => {
+      const on = this.sessions instanceof GitHubStore;
+      if (this._canSync() === on) return;
+      if (on) {
+        this.sessions = new SessionStore(this.series);
+        this._updateSyncIndicator('local');
+        this._toast('You can no longer save to GitHub. Sessions stay on this device', 'warn');
+      } else {
+        const pat = await this._dir.fetchPat(this.series.id);
+        if (!pat) return;
+        await this._connectGitHub(pat);
+        if (!this._detailEditMode) this._route();
+      }
+      this._refreshGithubSection();
+    }).catch(e => console.warn('GitHub sync by role failed:', e));
+  }
+
+  async _connectGitHub(pat) {
+    this._useGitHub(pat);
+    this._updateSyncIndicator('syncing');
+    try { await this.sessions.load(); } catch (e) { console.warn('GitHub sync failed:', e); }
+  }
+
   // How many people are waiting to join, next to the series name in the header
   _renderRequestBadge() {
-    const n = this._requests.length;
+    const n = this._amAdmin() ? this._requests.length : 0;
     const badge = document.getElementById('series-req-badge');
     badge.textContent = n;
     badge.setAttribute('aria-label', `${n} request${n !== 1 ? 's' : ''} to join`);
     badge.classList.toggle('hidden', !n);
   }
 
-  // ── The gate: first-time setup, or the series check failed ──────────────────
+  // ── The gate: the series check failed ──────────────────
 
   _bindGate() {
     document.getElementById('gate').addEventListener('click', e => {
       const act = e.target.closest('[data-gate]')?.dataset.gate;
       if (act === 'signout') this.auth?.signOut();
       if (act === 'retry')   this._dir ? this._checkAccess() : location.reload();
-      if (act === 'setup')   this._setUpFirstSeries();
     });
   }
 
@@ -743,11 +799,6 @@ class App {
 
     const signOut = `<button class="btn btn-ghost btn-sm" data-gate="signout">Use another account</button>`;
     document.getElementById('gate-body').innerHTML = {
-      setup: `
-        <h2 class="gate-heading">Set up ${escHtml(FIRST_SERIES.name)}</h2>
-        <p class="gate-text">This creates the series, makes everyone who has signed in so far a member, and moves its funds over. Session history stays where it is.</p>
-        <button class="btn btn-primary btn-block" data-gate="setup">Set up series</button>
-        ${signOut}`,
       error: `
         <h2 class="gate-heading">Couldn't check your series</h2>
         <p class="gate-text">Check your connection and try again.${this.auth?.isAdmin() ? ' If this keeps happening, make sure the rules in firebase-access-rules.json are published.' : ''}</p>
@@ -765,21 +816,6 @@ class App {
     } catch { /* closed the share sheet */ }
   }
 
-  async _setUpFirstSeries() {
-    const btn = document.querySelector('[data-gate="setup"]');
-    btn.disabled = true; btn.textContent = 'Setting up…';
-    try {
-      const res = await fetch('./data/funds.json', { cache: 'no-store' });
-      if (!res.ok && res.status !== 404) throw new Error(`Could not read the funds (${res.status})`);
-      const n = await this._dir.setUpFirstSeries(res.ok ? await res.json() : null);
-      this._notice(`Series ready with ${n} member${n !== 1 ? 's' : ''}`);
-      this._checkAccess();
-    } catch (e) {
-      this._toast(`Setup failed: ${e.message || 'please try again'}`, 'error');
-      btn.disabled = false; btn.textContent = 'Set up series';
-    }
-  }
-
   // ── Series page (#series): members, adding people, switching, asking to join ─
 
   _bindSeriesPage() {
@@ -788,8 +824,8 @@ class App {
     document.getElementById('btn-series-leave').addEventListener('click', () => this._leaveSeries());
     document.getElementById('btn-series-delete').addEventListener('click', () => this._deleteSeries());
     document.getElementById('series-people').addEventListener('click', e => {
-      const { removeUid, cancelKey } = e.target.closest('button')?.dataset || {};
-      if (removeUid) this._removeMember(removeUid);
+      const { manageUid, cancelKey } = e.target.closest('button')?.dataset || {};
+      if (manageUid) this._openMember(manageUid);
       if (cancelKey) this._cancelInvite(cancelKey);
     });
     document.getElementById('series-requests').addEventListener('click', e => {
@@ -803,6 +839,14 @@ class App {
       if (switchSeries) { this._switchSeries(switchSeries); return; }
       const s = this._allSeries?.find(s => s.id === (joinId || unjoinId));
       if (s) joinId ? this._askToJoin(s, btn) : this._cancelJoin(s, btn);
+    });
+    document.getElementById('mmember-close').addEventListener('click', () => this._closeMember());
+    document.getElementById('modal-member').addEventListener('click', e => {
+      if (e.target.id === 'modal-member') { this._closeMember(); return; }
+      if (e.target.closest('#btn-mmember-remove')) this._removeMember(this._memberUid);
+    });
+    document.getElementById('modal-member').addEventListener('change', e => {
+      if (e.target.dataset.role) this._setMemberRole(this._memberUid, e.target.dataset.role, e.target);
     });
     document.getElementById('btn-series-share').addEventListener('click', () => this._shareMyEmail());
   }
@@ -846,6 +890,7 @@ class App {
     const mine = this._mySeries;
     const rows = [...mine, ...(this._allSeries || []).filter(s => !mine.some(m => m.id === s.id))]
       .sort((a, b) => a.name.localeCompare(b.name));
+    const ask = this.auth?.isAdmin() ? 'Join' : 'Ask to join';
     const note = this._listFailed ? 'Could not load the list of series.'
       : !this._allSeries ? (navigator.onLine ? 'Loading…' : "You're offline. The list needs a connection.")
       : !rows.length ? 'No series yet.' : '';
@@ -865,7 +910,7 @@ class App {
         <span class="series-row-main">${name}${s.requested ? '<span class="series-row-sub">Request sent</span>' : ''}</span>
         ${s.requested
           ? `<button class="btn btn-ghost btn-sm" data-unjoin-id="${escHtml(s.id)}" aria-label="Cancel request to join ${escHtml(s.name)}">Cancel</button>`
-          : `<button class="btn btn-outline btn-sm" data-join-id="${escHtml(s.id)}" aria-label="Ask to join ${escHtml(s.name)}">Ask to join</button>`}
+          : `<button class="btn btn-outline btn-sm" data-join-id="${escHtml(s.id)}" aria-label="${ask} ${escHtml(s.name)}">${ask}</button>`}
       </div>`;
     }).join('') + (note ? `<p class="text-muted text-small">${note}</p>` : '');
   }
@@ -895,6 +940,7 @@ class App {
     }
     if (btn) btn.disabled = true;
     try {
+      if (this.auth.isAdmin()) { await this._dir.joinAsAppAdmin(s.id); return; }
       await this._dir.request(s.id, this._userProfile?.singerName);
       this._toast(`Request sent to "${s.name}"`, 'success');
     } catch {
@@ -938,8 +984,6 @@ class App {
     const me = this._dir.user.uid;
     document.getElementById('series-title').textContent = this.series.name;
 
-    document.getElementById('btn-series-delete').classList.toggle('hidden',
-      this.series.createdBy !== me && !this.auth.isAdmin());
 
     const label = p => p.name || p.email || 'Member';
     const avatar = p => {
@@ -960,6 +1004,7 @@ class App {
       </div>`).join('');
 
     if (!this._people) return;
+    this._renderMember();
     const members = [...this._people.members].sort((a, b) => label(a).localeCompare(label(b)));
     const invited = [...this._people.invited].sort((a, b) => a.email.localeCompare(b.email));
     document.getElementById('series-count').textContent = members.length;
@@ -968,10 +1013,10 @@ class App {
       <div class="series-row">
         ${avatar(p)}
         <span class="series-row-main">
-          <span class="series-row-name">${escHtml(label(p))}${p.uid === me ? ' <span class="series-you">You</span>' : ''}</span>
+          <span class="series-row-name">${escHtml(label(p))}${p.uid === me ? ' <span class="series-you">You</span>' : ''}${this._roleBadgesHTML(p)}</span>
           ${p.email && p.email !== label(p) ? `<span class="series-row-sub">${escHtml(p.email)}</span>` : ''}
         </span>
-        ${p.uid === me ? '' : `<button class="btn btn-ghost btn-sm" data-remove-uid="${escHtml(p.uid)}" aria-label="Remove ${escHtml(label(p))}">Remove</button>`}
+        <button class="btn btn-ghost btn-sm admin-only" data-manage-uid="${escHtml(p.uid)}" aria-label="Manage ${escHtml(label(p))}">Manage</button>
       </div>`).join('') + invited.map(p => `
       <div class="series-row">
         <span class="series-avatar series-avatar-invited">${ICONS.clock}</span>
@@ -979,8 +1024,80 @@ class App {
           <span class="series-row-name">${escHtml(p.email)}</span>
           <span class="series-row-sub">Added · hasn't signed in yet</span>
         </span>
-        <button class="btn btn-ghost btn-sm" data-cancel-key="${escHtml(p.key)}" aria-label="Cancel for ${escHtml(p.email)}">Cancel</button>
+        <button class="btn btn-ghost btn-sm admin-only" data-cancel-key="${escHtml(p.key)}" aria-label="Cancel for ${escHtml(p.email)}">Cancel</button>
       </div>`).join('');
+  }
+
+  _roleBadgesHTML(p) {
+    const r = this._roles;
+    if (!r) return '';
+    return [r.admins[p.uid] && 'Admin', this._isCashierEmail(p.email) && 'Cashier']
+      .filter(Boolean).map(t => ` <span class="series-role">${t}</span>`).join('');
+  }
+
+  // ── Manage a member: roles and removing (admins) ────────────────────────────
+
+  _openMember(uid) {
+    this._memberUid = uid;
+    this._renderMember();
+    if (this._memberUid) this._openModal('modal-member');
+  }
+
+  _closeMember() {
+    this._memberUid = null;
+    this._closeModal('modal-member');
+  }
+
+  _renderMember() {
+    const p = this._people?.members.find(m => m.uid === this._memberUid);
+    if (!p || !this._roles || !this._amAdmin()) { if (this._memberUid) this._closeMember(); return; }
+    const { admins, editors, sync } = this._roles;
+    const isAdmin = !!admins[p.uid];
+    document.getElementById('mmember-name').textContent = p.name || p.email || 'Member';
+    document.getElementById('mmember-email').textContent = p.email || '';
+    const row = (role, on, title, hint, disabled = false) => `
+      <label class="role-row">
+        <span class="series-row-main"><span class="series-row-name">${title}</span><span class="series-row-sub">${hint}</span></span>
+        <input type="checkbox" class="role-check" data-role="${role}" ${on ? 'checked' : ''} ${disabled ? 'disabled' : ''}>
+      </label>`;
+    document.getElementById('mmember-roles').innerHTML =
+      row('admins', isAdmin, 'Admin', 'Adds and removes people, and chooses admins and the cashier.')
+      + row('cashier', this._isCashierEmail(p.email), 'Cashier', 'Records payments and approves receipts. One person at a time.', !p.email)
+      + row('editors', isAdmin || !!editors[p.uid], 'Can save sessions', !sync
+        ? 'Works once the app admin turns on GitHub sync for this series.'
+        : isAdmin ? 'Admins always can.' : 'Their sessions and bhajan edits are saved to GitHub for everyone.', isAdmin);
+    document.getElementById('btn-mmember-remove').classList.toggle('hidden', p.uid === this._dir.user.uid);
+  }
+
+  // A series keeps at least one admin, or nobody could run it
+  _isLastAdmin(uid) {
+    const { admins } = this._roles || { admins: {} };
+    return !!admins[uid] && !this._people?.members.some(m => m.uid !== uid && admins[m.uid]);
+  }
+
+  async _setMemberRole(uid, role, box) {
+    const p = this._people?.members.find(m => m.uid === uid);
+    if (!p) return;
+    const on = box.checked, { id } = this.series;
+    const name = p.name || p.email || 'They';
+    if (role === 'admins' && !on && this._isLastAdmin(uid)) {
+      box.checked = true;
+      this._toast('Make someone else an admin first', 'warn');
+      return;
+    }
+    if (role === 'cashier' && on && this._roles.cashier) {
+      const now = this._people.members.find(m => this._isCashierEmail(m.email));
+      if (!await this._confirm('Change cashier?',
+        `${name} takes over the funds from ${now?.name || this._roles.cashier}, who can then only view them.`, 'Change')) { box.checked = false; return; }
+    }
+    box.disabled = true;
+    try {
+      if (role === 'cashier') await this._dir.setCashier(id, on ? p.email : null);
+      else await this._dir.setRole(id, role, uid, on);
+    } catch {
+      this._toast('Could not change that. Please try again', 'error');
+    }
+    this._renderMember();
   }
 
   async _addMember() {
@@ -1004,11 +1121,12 @@ class App {
   async _removeMember(uid) {
     const p = this._people?.members.find(m => m.uid === uid);
     if (!p) return;
+    if (this._isLastAdmin(uid)) { this._toast('Make someone else an admin first', 'warn'); return; }
     const name = p.name || p.email || 'this person';
     if (!await this._confirm(`Remove ${name}?`,
-      `They won't be able to open "${this.series.name}" until someone adds them again. Their past bhajans stay in the history.`,
+      `They won't be able to open "${this.series.name}" until an admin adds them again. Their past bhajans stay in the history.`,
       'Remove', { danger: true })) return;
-    try { await this._dir.remove(this.series.id, uid); this._toast(`${name} removed`); }
+    try { await this._dir.remove(this.series.id, uid, { isCashier: this._isCashierEmail(p.email) }); this._toast(`${name} removed`); }
     catch { this._toast('Could not remove them. Please try again', 'error'); }
   }
 
@@ -1018,12 +1136,13 @@ class App {
   }
 
   async _leaveSeries() {
+    if (this._isLastAdmin(this._dir.user.uid)) { this._toast('Make someone else an admin first', 'warn'); return; }
     if (!await this._confirm(`Leave "${this.series.name}"?`,
-      'You\'ll need someone in the series to add you back.', 'Leave', { danger: true })) return;
+      'You\'ll need an admin of the series to add you back.', 'Leave', { danger: true })) return;
     await this.sessions.flush?.();
     this._leavingSeries = true;
     try {
-      await this._dir.remove(this.series.id, this._dir.user.uid);
+      await this._dir.remove(this.series.id, this._dir.user.uid, { isCashier: this._isCashierEmail(this._dir.user.email) });
       this._exitSeries(`You left "${this.series.name}"`);
     } catch {
       this._leavingSeries = false;
@@ -1058,12 +1177,17 @@ class App {
     } finally { btn.disabled = false; }
   }
 
-  // Creator or app admin only
+  // Admins only
   async _deleteSeries() {
     const { id, name } = this.series;
-    if (!(this.sessions instanceof GitHubStore)) {
-      this._toast('Turn on GitHub sync in Settings first, so its history can be deleted too', 'warn');
-      return;
+    const synced = this.sessions instanceof GitHubStore;
+    if (!synced) {
+      // Without sync the history file, if there is one, can't be deleted from here
+      const res = await fetch(`./${seriesPath(name)}`, { cache: 'no-store' }).catch(() => null);
+      if (res?.status !== 404) {
+        this._toast('Its history is on GitHub. Ask the app admin to turn on sync first, so that is deleted too', 'warn');
+        return;
+      }
     }
     const n = this.sessions.all().length;
     if (!await this._confirm(`Delete "${name}"?`,
@@ -1071,7 +1195,7 @@ class App {
       'Delete series', { danger: true })) return;
     this._leavingSeries = true;
     try {
-      await this.sessions.deleteAll();
+      if (synced) await this.sessions.deleteAll();
       await this._dir.destroy(id);
       this._exitSeries(`"${name}" deleted`);
     } catch (e) {
@@ -1698,10 +1822,7 @@ class App {
     document.getElementById('btn-gh-info')?.addEventListener('click', () => {
       document.getElementById('settings-how')?.classList.toggle('hidden');
     });
-    document.getElementById('btn-share-pat')?.addEventListener('click', () => this._sharePatToFirebase());
-    document.getElementById('btn-request-access')?.addEventListener('click', () => this._requestGithubAccess());
-    document.getElementById('btn-refresh-access')?.addEventListener('click', () => this._loadAccessManagement());
-    document.getElementById('btn-check-sync')?.addEventListener('click', () => this._recheckGithubAccess());
+    document.getElementById('settings-sync-list').addEventListener('change', e => this._toggleSeriesSync(e.target));
   }
 
   _openSettings() {
@@ -1719,7 +1840,7 @@ class App {
     document.getElementById('settings-pat').type = 'password';
     document.getElementById('btn-settings-toggle-pat').textContent = 'Show token';
 
-    // Status banner
+    // Status banner (app admin; _refreshGithubSection sets it for everyone else)
     const banner = document.getElementById('sync-status-banner');
     if (pat) {
       const last = GitHubStore.lastSynced();
@@ -1746,7 +1867,7 @@ class App {
     // (show whenever we're not using GitHub store, as a convenience)
     const migrateRow = document.getElementById('settings-migrate-row');
     const localSessions = new SessionStore(this.series).all();
-    migrateRow.classList.toggle('hidden', !(localSessions.length && !pat));
+    migrateRow.classList.toggle('hidden', !(this.auth.isAdmin() && localSessions.length && !pat));
 
     // Singer alias management
     this._renderAliasList();
@@ -1817,6 +1938,7 @@ class App {
 
     // Save PAT and switch to GitHub store
     GitHubStore.setPat(rawVal);
+    this._sharePat(rawVal);
     this._useGitHub(rawVal);
     this._updateSyncIndicator('syncing');
 
@@ -1857,218 +1979,74 @@ class App {
     this._toast('Disconnected from GitHub');
   }
 
-  // Auto-connect to GitHub using a PAT fetched from Firebase (for whitelisted users).
+  // App admin on a device without the token: it's kept in Firebase for them
   async _tryAutoConnectGitHub() {
-    if (this.sessions instanceof GitHubStore) return;
-    if (!this.auth?.currentUser) return;
-    try {
-      const pat = await this.auth.fetchGithubPat();
-      if (!pat) return;
-      this._useGitHub(pat);
-      this._updateSyncIndicator('syncing');
-      try { await this.sessions.load(); } catch (e) { console.warn('Firebase PAT GitHub sync failed:', e); }
-    } catch (_e) {
-      // User is not whitelisted or Firebase is unreachable — silently continue without sync
-    }
+    if (this.sessions instanceof GitHubStore || !this.auth?.isAdmin()) return;
+    const pat = await this.auth.fetchGithubPat();
+    if (pat) await this._connectGitHub(pat);
   }
 
-  // Watch for access being granted in real time and auto-connect when it is.
-  _setupAccessGrantWatcher(uid) {
-    if (this._accessGrantWatcher) return;
-    this._accessGrantWatcher = this.auth.watchAccessGrant(uid, async () => {
-      if (this._accessGrantWatcher) { this._accessGrantWatcher(); this._accessGrantWatcher = null; }
-      await this._tryAutoConnectGitHub();
-      this._refreshGithubSection();
-      if (this.sessions instanceof GitHubStore) {
-        this._toast('GitHub sync access granted — you\'re now connected!', 'success');
-      }
-    });
-  }
-
-  // Non-admin: manually re-check access state (handles both grant and revoke).
-  async _recheckGithubAccess() {
-    const btn = document.getElementById('btn-check-sync');
-    if (btn) { btn.disabled = true; btn.textContent = 'Checking…'; }
-    try {
-      const hasSharedPat = (this.sessions instanceof GitHubStore) && !GitHubStore.getPat();
-      if (hasSharedPat) {
-        // Currently connected — verify PAT is still readable (not revoked)
-        const pat = await this.auth.fetchGithubPat();
-        if (!pat) {
-          this.sessions = new SessionStore(this.series);
-          this._updateSyncIndicator('local');
-          this._toast('GitHub sync access has been revoked', 'warn');
-        }
-      } else {
-        // Not yet connected — try to connect now
-        await this._tryAutoConnectGitHub();
-        if (this.sessions instanceof GitHubStore) {
-          this._toast('GitHub sync access granted — you\'re now connected!', 'success');
-        }
-      }
-      this._refreshGithubSection();
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = '↺ Refresh sync status'; }
-    }
-  }
-
-  // Admin: publish the locally-stored PAT to Firebase so whitelisted users can sync automatically.
-  async _sharePatToFirebase() {
-    const pat = GitHubStore.getPat();
-    if (!pat) { this._toast('Save a token first', 'warn'); return; }
-    const btn = document.getElementById('btn-share-pat');
-    if (btn) { btn.disabled = true; btn.textContent = 'Sharing…'; }
+  // App admin: keep a new token in Firebase, and pass it on to every series with sync on
+  async _sharePat(pat) {
     try {
       await this.auth.setRemotePat(pat);
-      this._toast('Token shared — whitelisted users will sync automatically', 'success');
+      await this._dir.setSync(await this._dir.syncedSeries(), pat);
     } catch (e) {
-      this._toast('Failed to share token — check Firebase rules', 'error');
-    } finally {
-      if (btn) { btn.disabled = false; btn.textContent = 'Share this token with allowed users'; }
+      console.warn('Token not shared:', e);
+      this._toast('The token works here, but could not be shared with your series', 'warn');
     }
   }
 
-  // Non-admin user: submit a request for GitHub sync access to the admin.
-  async _requestGithubAccess() {
-    const btn = document.getElementById('btn-request-access');
-    if (btn) { btn.disabled = true; btn.textContent = 'Sending…'; }
+  // App admin: which series sync to GitHub
+  async _loadSeriesSync() {
+    const el = document.getElementById('settings-sync-list');
     try {
-      await this.auth.submitAccessRequest();
-      this._toast('Access request sent — admin will grant access soon', 'success');
-      if (btn) { btn.textContent = 'Request sent ✓'; }
-    } catch (e) {
-      this._toast('Failed to send request', 'error');
-      if (btn) { btn.disabled = false; btn.textContent = 'Request GitHub sync access'; }
-    }
-  }
-
-  // Admin: load and render the access management section in Settings.
-  async _loadAccessManagement() {
-    if (!this.auth?.isAdmin?.()) return;
-    const requestsSection = document.getElementById('settings-access-requests');
-    const requestsList    = document.getElementById('settings-access-requests-list');
-    const grantedList     = document.getElementById('settings-access-granted-list');
-    if (requestsList) requestsList.innerHTML = '<p class="text-small text-muted">Loading…</p>';
-    if (grantedList)  grantedList.innerHTML  = '<p class="text-small text-muted">Loading…</p>';
-    try {
-      const [requests, allowed] = await Promise.all([
-        this.auth.getAccessRequests(),
-        this.auth.getAllowedUids(),
-      ]);
-
-      // Pending requests
-      if (requests.length) {
-        requestsSection?.classList.remove('hidden');
-        requestsList.innerHTML = requests.map(r => `
-          <div style="display:flex;align-items:center;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid var(--border)">
-            <span style="font-size:.83rem;color:var(--text-1)">${escHtml(r.email)}</span>
-            <button class="btn btn-primary btn-sm btn-grant" data-uid="${escHtml(r.uid)}" data-email="${escHtml(r.email)}">Grant</button>
-          </div>`).join('');
-        requestsList.querySelectorAll('.btn-grant').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            btn.disabled = true; btn.textContent = 'Granting…';
-            try {
-              await this.auth.grantAccess(btn.dataset.uid, btn.dataset.email);
-              this._toast(`Access granted to ${btn.dataset.email}`, 'success');
-              this._loadAccessManagement();
-            } catch {
-              this._toast('Failed to grant access', 'error');
-              btn.disabled = false; btn.textContent = 'Grant';
-            }
-          });
-        });
-      } else {
-        requestsSection?.classList.add('hidden');
-      }
-
-      // Allowed users
-      if (allowed.length) {
-        grantedList.innerHTML = allowed.map(u => `
-          <div style="display:flex;align-items:center;justify-content:space-between;padding:.3rem 0;border-bottom:1px solid var(--border)">
-            <span style="font-size:.83rem;color:var(--text-1)">${escHtml(u.email)}</span>
-            <button class="btn btn-ghost btn-sm btn-revoke" data-uid="${escHtml(u.uid)}" data-email="${escHtml(u.email)}" style="color:var(--text-3)">Revoke</button>
-          </div>`).join('');
-        grantedList.querySelectorAll('.btn-revoke').forEach(btn => {
-          btn.addEventListener('click', async () => {
-            if (!await this._confirm(`Remove access for ${btn.dataset.email}?`, 'They will no longer sync automatically.', 'Remove')) return;
-            btn.disabled = true;
-            try {
-              await this.auth.revokeAccess(btn.dataset.uid);
-              this._toast(`Access revoked for ${btn.dataset.email}`);
-              this._loadAccessManagement();
-            } catch {
-              this._toast('Failed to revoke access', 'error');
-              btn.disabled = false;
-            }
-          });
-        });
-      } else {
-        grantedList.innerHTML = '<p class="text-small text-muted">No users granted access yet.</p>';
-      }
+      const [list, synced] = await Promise.all([this._dir.names(), this._dir.syncedSeries()]);
+      el.innerHTML = list.map(s => `
+        <label class="role-row">
+          <span class="series-row-name">${escHtml(s.name)}</span>
+          <input type="checkbox" class="role-check" data-sync-id="${escHtml(s.id)}" ${synced.includes(s.id) ? 'checked' : ''}>
+        </label>`).join('') || '<p class="text-small text-muted">No series yet.</p>';
     } catch {
-      if (requestsList) requestsList.innerHTML = '<p class="text-small text-muted">Failed to load.</p>';
-      if (grantedList)  grantedList.innerHTML  = '<p class="text-small text-muted">Failed to load.</p>';
+      el.innerHTML = '<p class="text-small text-muted">Could not load the series.</p>';
     }
   }
 
-  // Update the GitHub sync section of the Settings modal based on auth state and access level.
+  async _toggleSeriesSync(box) {
+    const id = box.dataset.syncId, on = box.checked;
+    if (!id) return;
+    box.disabled = true;
+    try {
+      const pat = on ? GitHubStore.getPat() || await this.auth.fetchGithubPat() : null;
+      if (on && !pat) { box.checked = false; this._toast('Save a token first', 'warn'); return; }
+      await this._dir.setSync([id], pat);
+    } catch {
+      box.checked = !on;
+      this._toast('Could not change that. Please try again', 'error');
+    } finally { box.disabled = false; }
+  }
+
+  // Settings → GitHub Sync. The app admin has the token and the list of series
+  // (.app-admin-only); everyone else sees whether their role syncs, and why not.
   _refreshGithubSection() {
-    const user        = this.auth?.currentUser;
-    const isAdmin     = this.auth?.isAdmin?.();
-    const hasLocalPat = !!GitHubStore.getPat();
-    const hasSharedPat = (this.sessions instanceof GitHubStore) && !hasLocalPat;
-
-    const patGroup   = document.getElementById('settings-pat-group');
-    const ghInfoBtn  = document.getElementById('btn-gh-info');
-    const howSection = document.getElementById('settings-how');
-    const clearRow   = document.getElementById('settings-clear-row');
-    const banner     = document.getElementById('sync-status-banner');
-
-    // Reset the sections added for shared-access
-    ['settings-shared-banner','settings-check-sync-row','settings-request-row','settings-admin-share-row','settings-access-mgmt']
-      .forEach(id => document.getElementById(id)?.classList.add('hidden'));
-    // Restore elements that may have been hidden in a prior open
-    patGroup?.classList.remove('hidden');
-    ghInfoBtn?.classList.remove('hidden');
-    clearRow?.classList.remove('hidden');
-
-    if (!user) return; // Not signed in — show default PAT entry flow
-
-    if (hasSharedPat && !isAdmin) {
-      // Whitelisted non-admin: hide PAT entry, show a status banner
-      patGroup?.classList.add('hidden');
-      ghInfoBtn?.classList.add('hidden');
-      howSection?.classList.add('hidden');
-      clearRow?.classList.add('hidden');
-      const sharedBanner = document.getElementById('settings-shared-banner');
-      if (sharedBanner) {
-        sharedBanner.className = 'sync-banner sync-banner-ok';
-        sharedBanner.innerHTML = `${ICONS.check} GitHub sync enabled via shared access`;
-        sharedBanner.classList.remove('hidden');
-      }
-      if (banner) {
-        const last = GitHubStore.lastSynced();
-        banner.className = 'sync-banner sync-banner-ok';
-        banner.innerHTML = `${ICONS.check} ${last ? `Synced ${last.toLocaleTimeString()}` : 'Connected via shared access'}`;
-        banner.classList.remove('hidden');
-      }
-      document.getElementById('settings-check-sync-row')?.classList.remove('hidden');
-      return;
+    if (!this.series) return;
+    const on = this.sessions instanceof GitHubStore;
+    if (this.auth.isAdmin()) {
+      this._loadSeriesSync();
+      if (!on || GitHubStore.getPat()) return; // else: the token kept in Firebase
     }
+    const last = GitHubStore.lastSynced();
+    const banner = document.getElementById('sync-status-banner');
+    banner.className = `sync-banner sync-banner-${on ? 'ok' : 'info'}`;
+    banner.innerHTML = on
+      ? `${ICONS.check} ${last ? `Synced ${escHtml(last.toLocaleTimeString())}` : 'Connected to GitHub'}`
+      : `${ICONS.info} ${escHtml(this._noSyncReason())}`;
+  }
 
-    if (isAdmin) {
-      // Admin: keep the normal PAT section, add share button and access management
-      if (hasLocalPat) document.getElementById('settings-admin-share-row')?.classList.remove('hidden');
-      document.getElementById('settings-access-mgmt')?.classList.remove('hidden');
-      this._loadAccessManagement();
-      return;
-    }
-
-    // Signed in, not whitelisted, no local PAT → show request-access row + refresh button
-    if (!hasLocalPat) {
-      document.getElementById('settings-request-row')?.classList.remove('hidden');
-      document.getElementById('settings-check-sync-row')?.classList.remove('hidden');
-    }
+  _noSyncReason() {
+    if (this.auth?.isAdmin()) return 'Add your GitHub token in Settings to share them.';
+    if (!this._roles?.sync) return "GitHub sync isn't on for this series yet. The app admin can turn it on.";
+    return this._canSync() ? 'Connecting to GitHub…' : 'To save for everyone, ask an admin of this series to let you save sessions.';
   }
 
   async _migrateLocalToGitHub() {
@@ -6854,9 +6832,7 @@ class App {
     return new Promise(resolve => {
       const modal = document.getElementById('modal-no-pat-warn');
       document.getElementById('mnopat-message').textContent =
-        `${actionLabel} will be saved to this device only and won't be visible to other users. ` +
-        `Session history, bhajans, and series are all stored in GitHub — set up a GitHub token ` +
-        `in Settings to enable sync.`;
+        `${actionLabel} will be saved to this device only, so others won't see it. ${this._noSyncReason()}`;
 
       let settled = false;
       const settle = (proceed) => {
@@ -7008,12 +6984,7 @@ class App {
     } catch (e) {
       console.warn('Favourites load failed:', e);
     }
-    // Auto-connect via Firebase-hosted PAT if the user is whitelisted
     await this._tryAutoConnectGitHub();
-    // If still not connected, watch for the admin granting access in real time
-    if (!(this.sessions instanceof GitHubStore) && !this.auth.isAdmin()) {
-      this._setupAccessGrantWatcher(user.uid);
-    }
     this._route(); // re-render to apply personalization (greeting, browse filter, etc.)
   }
 
@@ -7353,13 +7324,13 @@ class App {
       container.innerHTML = '<div class="funds-loading">Loading funds data…</div>';
       return;
     }
-    if (!this._fundsData.cashier) {
-      container.innerHTML = `
-        <div class="empty-state">
-          <p>This series doesn't collect funds yet.</p>
-          <button class="btn btn-primary btn-sm" id="btn-funds-setup" style="margin-top:.75rem">Set up funds</button>
-        </div>`;
-      document.getElementById('btn-funds-setup').addEventListener('click', () => this._openFundsSettingsModal());
+    // Without a cashier nobody can record payments; what's there stays visible
+    const { cashier, households, payments } = this._fundsData;
+    const noCashier = cashier ? '' : this._amAdmin()
+      ? 'Choose a cashier on the <a href="#series">series page</a>: tap Manage next to their name.'
+      : 'An admin of this series can choose a cashier.';
+    if (!cashier && !households?.length && !payments?.length) {
+      container.innerHTML = `<div class="empty-state"><p>This series doesn't collect funds yet. ${noCashier}</p></div>`;
       return;
     }
     // Session history may have loaded since
@@ -7406,11 +7377,12 @@ class App {
         </div>
         <div class="funds-header-actions">
           ${isCashier ? `<button class="btn btn-primary btn-sm" id="btn-funds-add">+ Record Payment</button>` : ''}
-          ${!isCashier ? `<button class="btn btn-outline btn-sm" id="btn-funds-submit">Submit Receipt</button>` : ''}
+          ${!isCashier && cashier ? `<button class="btn btn-outline btn-sm" id="btn-funds-submit">Submit Receipt</button>` : ''}
           ${isCashier ? `<button class="btn btn-ghost btn-icon" id="btn-funds-settings" title="Funds settings" aria-label="Funds settings">${ICONS.pencil}</button>` : ''}
         </div>
       </div>
 
+      ${noCashier ? `<div class="info-banner funds-no-cashier">There's no cashier right now. ${noCashier}</div>` : ''}
       ${cashierSection}
 
       ${tab === 'weekly' ? this._fundsWeeklyHTML(ledger) : this._fundsTransactionsHTML()}
@@ -7811,7 +7783,6 @@ class App {
   }
 
   _openFundsSettingsModal() {
-    document.getElementById('mfsettings-cashier').value = this._fundsData?.cashier || this.auth.currentUser?.email || '';
     document.getElementById('mfsettings-rate').value    = this._fundsRate();
     document.getElementById('mfsettings-start').value   = this._fundsData?.startWeek || '';
     const box = document.getElementById('mfsettings-houses');
@@ -8055,11 +8026,9 @@ class App {
     this._renderFunds();
   }
 
-  async _fundsSaveCashier() {
-    const email = document.getElementById('mfsettings-cashier').value.trim().toLowerCase();
+  async _fundsSaveSettings() {
     const rate  = parseInt(document.getElementById('mfsettings-rate').value, 10);
     const start = document.getElementById('mfsettings-start').value;
-    if (!email || !email.includes('@')) { this._toast('Enter a valid email', 'error'); return; }
     if (!rate || rate <= 0) { this._toast('Enter a valid weekly amount', 'error'); return; }
     if (!start) { this._toast('Collection start date is required', 'error'); return; }
     if (!this._fundsData) return;
@@ -8122,7 +8091,7 @@ class App {
       if (!ok) return;
     }
 
-    Object.assign(this._fundsData, { cashier: email, rate, startWeek: this._fundsWeekKey(start), households: mergedHouses });
+    Object.assign(this._fundsData, { rate, startWeek: this._fundsWeekKey(start), households: mergedHouses });
     for (const p of this._fundsData.payments || []) if (reassign.has(p.household)) p.household = reassign.get(p.household);
     for (const id of new Set(reassign.values())) this._fundsResolveOverlaps(id);
 
@@ -8160,7 +8129,7 @@ class App {
     document.getElementById('modal-funds-settings')?.addEventListener('click', e => {
       if (e.target === document.getElementById('modal-funds-settings')) this._closeModal('modal-funds-settings');
     });
-    document.getElementById('btn-mfsettings-save')?.addEventListener('click', () => this._fundsSaveCashier());
+    document.getElementById('btn-mfsettings-save')?.addEventListener('click', () => this._fundsSaveSettings());
     document.getElementById('btn-mfsettings-add-house')?.addEventListener('click', () => {
       const box = document.getElementById('mfsettings-houses');
       box.insertAdjacentHTML('beforeend', this._fundsHouseRowHTML());

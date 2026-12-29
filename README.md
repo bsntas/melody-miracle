@@ -28,9 +28,9 @@ npx serve .
 python3 -m http.server
 ```
 
-Anyone can browse bhajans without signing in. Sessions, singers and funds open once you sign in with Google and a member of a series has added you, either by email or by accepting your request to join.
+Anyone can browse bhajans without signing in. Sessions, singers and funds open once you sign in with Google and an admin of a series has added you, either by email or by accepting your request to join.
 
-To sync completed sessions to GitHub, enter a [GitHub PAT](https://github.com/settings/tokens) with `contents: write` scope in **Settings → GitHub Token**.
+To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https://github.com/settings/tokens) with `contents: write` scope in **Settings** and turns sync on for each series they trust. That series' admins, and members allowed to save sessions, then sync automatically.
 
 ## Adding bhajans
 
@@ -97,8 +97,9 @@ You can set up sessions for future dates (next Sunday, next month) in advance. O
 A series is a group with its own members, sessions, singers and funds. The app shows one at a time.
 
 - Tap the series name in the header to see members, add someone by their Google email, switch series or create one.
-- Any member can add or remove people. Someone who isn't in a series can only browse bhajans and see the list of series.
-- The same page lists every series. **Ask to join** sends a request that any of its members can accept or decline.
+- A series has **admins**, one **cashier** and **members**. Admins add and remove people and choose the other admins, the cashier and who can save sessions. The cashier records payments. Whoever creates a series is its first admin.
+- Someone who isn't in a series can only browse bhajans and see the list of series.
+- The same page lists every series. **Ask to join** sends a request that any of its admins can accept or decline.
 - Switching with a live session open sends it to **My Sessions** in its own series, still open for others.
 
 Backgrounded sessions expire automatically after 2 days if not resumed, and their Firebase nodes are cleaned up.
