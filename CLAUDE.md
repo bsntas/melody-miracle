@@ -137,9 +137,11 @@ python scripts/add-pitch-scale.py   # split pitches, scale; restores the indente
 
 The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan and rewrites the file on one line. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild.
 
-**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them). `commitBhajans()` uploads the whole catalog as this device has it, without merging, so an older copy undoes newer catalog changes.
+**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them). 
 
-**Catalog freshness**: `BhajanStore` loads the deployed file, then `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and loads that. `mm-bhajan-overrides` shows a device its own edits for up to 3 days, until the catalog catches up.
+An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
+
+**Catalog freshness**: `BhajanStore` loads the deployed file, then `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and loads that. `mm-bhajan-overrides` lays a device's own edits over it: queued ones until uploaded, others until the catalog catches up or 3 days pass.
 
 ## Native-script lyrics
 

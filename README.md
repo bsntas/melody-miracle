@@ -48,7 +48,7 @@ To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https:
    The first regenerates `data/bhajans.json`; the second adds back the split pitches and scale, which the first leaves out.
 3. Commit both the `.md` file and the updated `data/bhajans.json`.
 
-Members whose app syncs to GitHub can also add and edit bhajans in the app. That changes `data/bhajans.json` only, so copy edits of existing bhajans into their Markdown files before the next rebuild, or it undoes them.
+Members whose app syncs to GitHub can also add and edit bhajans in the app. Edits by several people are merged, and wait on the device if GitHub can't be reached. That changes `data/bhajans.json` only, so copy edits of existing bhajans into their Markdown files before the next rebuild, or it undoes them.
 
 ### Data scripts
 

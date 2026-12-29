@@ -1,5 +1,5 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.6';
-import { GitHubStore } from './github-store.js?v=20261229.6';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.7';
+import { GitHubStore } from './github-store.js?v=20261229.7';
 import { LiveSession, listOpenSessions } from './live.js?v=20261229.6';
 import { AuthManager } from './auth.js?v=20261229.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
@@ -299,6 +299,8 @@ class App {
     this._cleanupExpiredBgSessions();
     this._updateBgBadge();
     if (bhajansOk) this._initBhajanRefresh();
+    this._uploadBhajans();
+    window.addEventListener('online', () => this._uploadBhajans());
   }
 
   _useGitHub(pat) {
@@ -322,7 +324,9 @@ class App {
     };
     refresh();
     document.addEventListener('visibilitychange', () => {
-      if (document.visibilityState === 'visible') refresh();
+      if (document.visibilityState !== 'visible') return;
+      this._uploadBhajans();
+      refresh();
     });
   }
 
@@ -695,6 +699,7 @@ class App {
     this._useGitHub(pat);
     this._updateSyncIndicator('syncing');
     try { await this.sessions.load(); } catch (e) { console.warn('GitHub sync failed:', e); }
+    this._uploadBhajans();
   }
 
   // How many people are waiting to join, next to the series name in the header
@@ -1868,19 +1873,9 @@ class App {
     // that weren't there. Don't re-save missing ones here — they were deleted.
     await this.sessions.load();
 
-    // Push any bhajans added in-memory before the PAT was configured
-    const locallyAdded = this.bhajans.bhajans.length - (this.bhajans._originalCount ?? this.bhajans.bhajans.length);
-    if (locallyAdded > 0) {
-      try {
-        this._updateSyncIndicator('syncing');
-        await this.sessions.commitBhajans(
-          this.bhajans.bhajans,
-          `Add ${locallyAdded} bhajan${locallyAdded === 1 ? '' : 's'} added offline`,
-        );
-      } catch (e) {
-        console.error('Failed to sync offline bhajans:', e);
-      }
-    }
+    // And any bhajans added before there was a token
+    this.bhajans.queueAdditions();
+    this._uploadBhajans();
 
     document.getElementById('btn-settings-save').disabled = false;
     this._closeModal('modal-settings');
@@ -3512,6 +3507,7 @@ class App {
     if (!b) return;
     if (!await this._warnNoPat('Changes to this bhajan')) return;
     this._editBhajanId = id;
+    this._editBhajanFrom = b;
     document.getElementById('mnb-modal-title').textContent = 'Edit Bhajan';
     document.getElementById('btn-mnb-submit').textContent = 'Save Changes';
     document.getElementById('mnb-hint').textContent =
@@ -3696,7 +3692,7 @@ class App {
       }
     }
 
-    const existing = isEdit ? (this.bhajans.getById(id) || {}) : {};
+    const existing = isEdit ? this._editBhajanFrom : {}; // as the form was filled
     const val = id => document.getElementById(id).value.trim();
 
     const gentsRaw  = val('mnb-gents-pitch');
@@ -3739,39 +3735,51 @@ class App {
     if (native) Object.assign(bhajan, { lyrics_native: native, lyrics_script: script });
     else { delete bhajan.lyrics_native; delete bhajan.lyrics_script; }
 
-    if (isEdit) {
-      const idx = this.bhajans.bhajans.findIndex(b => b.id === id);
-      if (idx >= 0) this.bhajans.bhajans[idx] = bhajan;
-    } else {
-      this.bhajans.bhajans.push(bhajan);
-    }
-
-    this.bhajans._buildIndex();
-    // Keep the edit visible across reloads until GitHub Pages serves it
-    this.bhajans.recordLocalEdit(bhajan);
+    // Roles not known yet (offline start): queue it, in case this person can sync
+    const queued = this.sessions instanceof GitHubStore || !this._roles || this._canSync();
+    this.bhajans.recordLocalEdit(isEdit ? existing : null, bhajan, queued);
     this._editBhajanId = null;
     this._closeModal('modal-new-bhajan');
     this._renderBrowse();
     if (isEdit && this._bhajanModalId === id) this._openBhajanModal(id, this._bhajanModalContext);
 
-    const action    = isEdit ? 'updated' : 'added';
-    const commitMsg = isEdit ? `Edit bhajan: ${title}` : `Add bhajan: ${title}`;
-
+    const action = isEdit ? 'updated' : 'added';
     if (this.sessions instanceof GitHubStore) {
       this._toast(`"${title}" ${action} — saving to GitHub…`);
-      this._updateSyncIndicator('syncing');
-      this.sessions.commitBhajans(this.bhajans.bhajans, commitMsg)
-        .then(() => {
-          this._updateSyncIndicator('ok');
-          this._toast(`"${title}" saved to GitHub`, 'success');
-        })
-        .catch(err => {
-          this._updateSyncIndicator('error');
-          this._toast(`Saved locally — GitHub sync failed: ${err.message}`, 'error');
-        });
+      this._uploadBhajans();
     } else {
-      this._toast(`"${title}" ${action} (session only — no GitHub sync)`, 'success');
+      this._toast(queued ? `"${title}" ${action} on this device. It uploads once connected to GitHub`
+        : `"${title}" ${action} (session only — no GitHub sync)`, 'success');
     }
+  }
+
+  // Upload the bhajan edits GitHub hasn't got yet. They stay queued on this device
+  // until it has: tried after each edit, on connecting, and on coming back to the app.
+  async _uploadBhajans() {
+    if (!(this.sessions instanceof GitHubStore) || !this.bhajans.bhajans.length) return;
+    if (this._uploadingBhajans) { this._uploadBhajansAgain = true; return; }
+    const sent = this.bhajans.pendingEdits(), edits = Object.values(sent);
+    if (!edits.length) return;
+    this._uploadingBhajans = true;
+    const what = edits.length === 1 ? `"${edits[0].bhajan.title}"` : `${edits.length} bhajans`;
+    this._updateSyncIndicator('syncing');
+    try {
+      const done = await this.sessions.commitBhajans(sent, edits.length > 1 ? `Update ${edits.length} bhajans`
+        : `${edits[0].base ? 'Edit' : 'Add'} bhajan: ${edits[0].bhajan.title}`);
+      this.bhajans.markUploaded(sent, done);
+      this._updateSyncIndicator('ok');
+      const both = done.conflicts.map(c => `${c.title}: ${c.fields.map(f => f.replace(/_/g, ' ')).join(', ')}`).join('; ');
+      if (both) this._toast(`Saved. Someone else had changed the same fields, and yours replaced them (${both})`, 'warn');
+      else this._toast(`${what} saved to GitHub`, 'success');
+      if (this._viewHash().startsWith('#browse')) this._renderBrowse();
+    } catch (err) {
+      console.warn('Bhajans not uploaded:', err);
+      this._updateSyncIndicator('error');
+      this._toast(`${what} kept on this device, will try GitHub again later: ${err.message}`, 'error');
+    } finally {
+      this._uploadingBhajans = false;
+    }
+    if (this._uploadBhajansAgain) { this._uploadBhajansAgain = false; this._uploadBhajans(); }
   }
 
   // Video id of a YouTube link (watch?v=, youtu.be/, shorts/, embed/), or null
