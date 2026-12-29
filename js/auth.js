@@ -51,12 +51,13 @@ export class AuthManager {
     await _fbSignOut(this._auth);
   }
 
+  // null: no profile yet. undefined: it couldn't be read (e.g. offline)
   async loadProfile(uid) {
     try {
       const snap = await get(ref(this._db, `${PROFILE_BASE}/${uid}/profile`));
       return snap.val() || null;
     } catch {
-      return null;
+      return undefined;
     }
   }
 

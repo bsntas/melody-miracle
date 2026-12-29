@@ -4,32 +4,14 @@ Open items from the app review of December 2026, most important first. Remove an
 
 ## To do by hand
 
-- [ ] Publish `firebase-access-rules.json` in the Firebase console. **Live sessions need it** since rooms moved to `series/<id>/rooms`.
-- [ ] Then delete the unused `melody-miracle/sessions` data there.
+- [ ] Delete the unused `melody-miracle/sessions` data in the Firebase console.
 - [ ] Check that Google is the only sign-in method enabled in Firebase Authentication.
-- [ ] Try one live session with two phones, and one bhajan edit (it should appear on GitHub).
+- [ ] Try one live session with two phones (edit at the same time, then **Claim host**), and one bhajan edit (it should appear on GitHub).
 
 ## Security
 
 - [ ] Narrow what the shared GitHub token can reach. Preferred: move history and catalog to a separate data repo. **Needs a decision.**
 - [ ] Validate `funds/pending` entries in the Firebase rules.
-
-## Logic
-
-- [ ] Live session: every edit writes the whole state, so simultaneous edits overwrite each other.
-- [ ] Live session: **Claim host** has no confirmation, and the previous host isn't told.
-- [ ] Live session: resuming a backgrounded session whose room is gone starts it again from this device's copy, even if it was ended elsewhere.
-- [ ] Live session: a Firebase update redraws the view and can close an inline edit.
-- [ ] **Start** changes the date to today without checking for another session that day.
-- [ ] "Data refreshed" and "sessions synced!" appear even when loading failed.
-- [ ] Session history: the retry after a GitHub conflict has no limit (`_commitToGitHub()`).
-- [ ] Session history: sync stops working once a series' file passes 1 MB (the first series is at about 340 KB).
-- [ ] Funds: changing the weekly rate changes past balances.
-- [ ] Funds: opening the page can move paid weeks, going by that device's session history.
-- [ ] Funds: approving a receipt is two writes; a failure in between allows approving it twice.
-- [ ] Offline: an app update clears the saved catalog until the next online load. `sw.js` also caches data responses without checking they succeeded.
-- [ ] The singer-name prompt can appear when the profile fails to load, and returns on every load after **Skip**.
-- [ ] Catalog rebuilds undo in-app edits to bhajans that have a Markdown file.
 
 ## UI/UX
 

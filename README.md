@@ -132,7 +132,7 @@ Backgrounded sessions expire automatically after 2 days if not resumed, and thei
 
 ### Observer flow
 
-Observers join from **Open Sessions** in the Session tab, which lists the series' sessions dated from yesterday to 6 days ahead. **Join by Date** opens any other. Observers can add bhajans (in setup phase) and edit pitches/singers in edit mode. If the host disconnects, any observer can tap **Claim Host** to take over.
+Observers join from **Open Sessions** in the Session tab, which lists the series' sessions dated from yesterday to 6 days ahead. **Join by Date** opens any other. Observers can add bhajans (in setup phase) and edit pitches/singers in edit mode. If the host disconnects, any observer can tap **Claim host** to take over; the previous host then becomes a co-editor. Several people can edit at the same time.
 
 ### Backdated sessions
 

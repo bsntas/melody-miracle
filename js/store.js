@@ -96,6 +96,11 @@ export function applyBhajanEdits(catalog, edits) {
       now = mergeBhajan(base, theirs, bhajan, both);
       if (both.length) conflicts.push({ title: now.title, fields: both });
       if (_eq(now, theirs)) now = theirs;
+      else {
+        // Fields set in the app: build-bhajans.py keeps them over the markdown's
+        const set = [...new Set([...Object.keys(theirs), ...Object.keys(now)])].filter(f => f !== 'edited' && !_eq(theirs[f], now[f]));
+        now = { ...now, edited: [...new Set([...(theirs.edited || []), ...set])].sort() };
+      }
     } else if (theirs && _eq(theirs, bhajan)) {
       now = theirs; // already uploaded
     } else if (theirs) {
@@ -476,14 +481,17 @@ export class SessionStore {
 
   // Fetch the series' public file (served via GitHub Pages) and merge with local.
   // Used by non-PAT users so they can see history saved by the PAT user.
-  // Returns true if any new sessions were merged in.
+  // Returns true if any new sessions were merged in. loadFailed: the file couldn't be
+  // read, or this is the service worker's saved copy.
   async load(force = false) {
+    this.loadFailed = false;
     if (!this.series) return false;
     try {
       const abort = new AbortController();
       const timer = setTimeout(() => abort.abort(), 5000);
       const res = await fetch(`./${seriesPath(this.series)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
       clearTimeout(timer);
+      this.loadFailed = (!res.ok && res.status !== 404) || res.headers.has('x-mm-saved-copy');
       if (!res.ok) return false;
       const file = await res.json();
       if (!Array.isArray(file) || !file.length) return false;
@@ -499,6 +507,7 @@ export class SessionStore {
       this._save();
       return true;
     } catch {
+      this.loadFailed = true;
       return false;
     }
   }

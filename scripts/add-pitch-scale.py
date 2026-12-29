@@ -259,7 +259,7 @@ def transform(src, dst):
 
         # Scale — entries with no raga keep any hand-set value
         raga = b.get('raga') or ''
-        if raga:
+        if raga and 'scale' not in (b.get('edited') or []):  # not set by hand in the app
             scale = get_scale(raga)
             b['scale'] = scale
             if not scale:

@@ -6,7 +6,7 @@ Whenever any of `js/app.js`, `css/style.css`, `js/github-store.js`, `js/live.js`
 
 1. **`sw.js`** — update `CACHE` and the matching `V_*` constant(s) for every changed file. Use the format `YYYYMMDD.N` (today's date, incrementing N from the current highest value). Update the inline comment to describe the change.
 2. **`index.html`** — update the `?v=` query strings on `<link>` and `<script>` tags for every changed file to match the new `V_*` values in `sw.js`.
-3. **`import … ?v=`** — the same versions in the import lines of `js/app.js`, `js/store.js`, `js/github-store.js` and `js/series.js`. A module imported under two versions loads twice (`session-sync.js` holds the series scope, so that breaks saving).
+3. **`import … ?v=`** — the same versions in the import lines of `js/app.js`, `js/store.js`, `js/github-store.js`, `js/live.js` and `js/series.js`. A module imported under two versions loads twice (`session-sync.js` holds the series scope, so that breaks saving).
 
 Forgetting this means the service worker serves stale cached files and users won't see the changes.
 
@@ -28,7 +28,7 @@ js/live.js          Firebase Realtime DB — live session sync between host and 
 js/auth.js          Google auth via Firebase
 js/favourites.js    Per-user favourites and Listen playlist in Firebase
 js/live-mock.js     Unused in-memory stand-in for live.js (nothing imports it)
-sw.js               Service worker: cache-first shell, network-first /data/*.json
+sw.js               Service worker: cache-first shell, network-first /data/*.json (own cache, kept across updates)
 firebase-access-rules.json  All Realtime Database rules (published by hand in the console)
 css/style.css       All styles in one file (~3 400 lines, light + dark)
 data/bhajans.json   Generated catalog of ~3 640 bhajans, ~10 MB (see "How to add a bhajan")
@@ -120,7 +120,7 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 ## Firebase
 
 Project: `melody-miracle`, region: `asia-southeast1`.
-DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/series/<id>/rooms/<roomCode>/{state,observers}` (live sessions, members only; `roomPath()` in live.js), `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
+DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/series/<id>/rooms/<roomCode>/{state,host,observers}` (live sessions, members only; `roomPath()` in live.js), `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
 
 The config object is repeated in `auth.js`, `live.js`, `series.js`, `favourites.js` and `funds-live.js`; all share one app via `getApps()`. The SDK (10.12.0) is imported from `www.gstatic.com`, so the app doesn't start where that host is blocked: stub those URLs to test there. Only `auth.js` signs anyone in (Google popup).
 
@@ -139,7 +139,7 @@ python scripts/add-pitch-scale.py   # split pitches, scale; restores the indente
 
 The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan and rewrites the file on one line. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild.
 
-**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them).
+**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) and, for the rest, the fields listed in the bhajan's `edited` (added by `applyBhajanEdits()`), and prints them. `build-bhajans.py --markdown <id> …` goes back to the markdown for those bhajans.
 
 An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
 
@@ -174,8 +174,8 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 - **Adding to a session** (`_insertWithSequencing()`): Ganesha bhajans go first, the rest by tempo, slow to fast; unknown tempo goes last. Order is free after that (drag to reorder).
 - **Closing Aarati** (`AARTI_ID`, `_isAutoAarti()`): added as the last entry when play starts and removed before saving. Only the automatic copy is removed; one added on purpose stays.
 - **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
-- **Funds** (`_funds*` in app.js, `funds-live.js`): each house owes `rate` per week; weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device. Members submit receipts to `funds/pending`; the cashier approves them.
-- **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`. It links an account to its history, by exact name.
+- **Funds** (`_funds*` in app.js, `funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write.
+- **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`; skipping is remembered (`mm-name-skipped:<uid>`). It links an account to its history, by exact name.
 - **No sync** (`_warnNoPat()`): warns before a write that will stay on this device.
 - **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`.
 - **Escaping**: views are built as HTML strings. Pass every value through `escHtml()`, ids and attributes included, above all anything from Firebase.
@@ -183,7 +183,7 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 
 ## Browser storage
 
-`localStorage`, per series (through `scoped()`, so `<key>:<seriesId>`): `bm-sessions-v2`, `bm-draft-session`, `bm-pending-sessions`, `bm-pending-deletes`, `bm-synced-ids`, `mm-bg-sessions`. Per user: `mm-series:<uid>`, `mm-my-series:<uid>`. Per device: `bm-github-pat`, `bm-sync-meta`, `mm-bhajan-overrides`, `mm-theme`, `mm-lyrics-script`, `mm-watch-autoplay`, `mm-install-dismissed`.
+`localStorage`, per series (through `scoped()`, so `<key>:<seriesId>`): `bm-sessions-v2`, `bm-draft-session`, `bm-pending-sessions`, `bm-pending-deletes`, `bm-synced-ids`, `mm-bg-sessions`. Per user: `mm-series:<uid>`, `mm-my-series:<uid>`, `mm-name-skipped:<uid>`. Per device: `bm-github-pat`, `bm-sync-meta`, `mm-bhajan-overrides`, `mm-theme`, `mm-lyrics-script`, `mm-watch-autoplay`, `mm-install-dismissed`.
 `sessionStorage`: `mm-notice`, `mm-join`, `mm-playlist`, `mm-playlist-owner`.
 
 ## Checking a change
@@ -238,9 +238,12 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 
 ### Host vs observer
 - **Host**: set by calling `live.host()`. Has exclusive control over Start/End/Discard/Background buttons and wake-lock. Writes all state changes to Firebase.
-- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over; the previous host isn't told and stays host too. When one of the two ends or discards the session, the other's screen closes (`_onEndedElsewhere()`): after an end, a device with GitHub sync also saves the session; after a discard, the original host keeps its draft. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can take over (`_claimHost()`, after a confirmation): `rooms/<code>/host` `{ id, uid, name }` names the one host, and a host that sees another id there becomes a participant and is told (`_onHostLost()`). Resuming a session someone else has taken over also joins as a participant. When the session is ended or discarded elsewhere, `_onEndedElsewhere()` closes the screen: a device that has hosted it (`live.hosted`) saves it if it has GitHub sync, or after a discard keeps a draft. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
 - `end()` and `leave()` stop listening before they write, so an `ended` or missing room always means someone else did it. Keep that order.
-- Every edit writes the whole `state`, so when two people edit at once the last write wins.
+- Both use one `LiveSession` made by `_newLive()`. `updateState(newState)` writes only what changed since the state last received, in a transaction that merges it into the room (`mergeLiveState()`), so simultaneous edits are kept; for the same field the last one wins. Build `newState` from the current `this.liveState`, not from a copy taken before an `await`.
+- A redraw waits while an entry is being edited or dragged (`_liveBusy()`).
+- Resuming checks the room first (`_canReopen()`): one that is gone isn't opened again without asking.
+- **Start** sets `date` to today, unless today already has another session (`_startDate()`).
 - Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only in app.js.
 
 ### My Sessions card variants
