@@ -18,7 +18,7 @@ A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framewor
 
 ```
 index.html          Single-page shell; all views declared here as hidden divs
-js/app.js           Main controller (~4 400 lines) — routing, rendering, all UI logic
+js/app.js           Main controller (~8 100 lines, one class) — routing, rendering, all UI logic
 js/store.js         BhajanStore (bhajans.json wrapper) + SessionStore (localStorage + fetch)
 js/github-store.js  One series' SessionStore on GitHub: commits data/series/<slug>.json (and the shared bhajan catalog) via PAT
 js/series.js        Series membership in Firebase: members, invites, public series list, requests to join, roles, creating
@@ -26,9 +26,12 @@ js/funds-live.js    A series' funds in Firebase
 js/session-sync.js  Tracks session edits not yet on GitHub; three-way merge on conflict
 js/live.js          Firebase Realtime DB — live session sync between host and participants
 js/auth.js          Google auth via Firebase
-js/favourites.js    Per-user favourites in Firebase
-css/style.css       All styles in one file (~93 KB)
-data/bhajans.json   Generated catalog of ~1 450 bhajans (run scripts/build-bhajans.py)
+js/favourites.js    Per-user favourites and Listen playlist in Firebase
+js/live-mock.js     Unused in-memory stand-in for live.js (nothing imports it)
+sw.js               Service worker: cache-first shell, network-first /data/*.json
+firebase-access-rules.json  All Realtime Database rules (published by hand in the console)
+css/style.css       All styles in one file (~3 400 lines, light + dark)
+data/bhajans.json   Generated catalog of ~3 640 bhajans, ~10 MB (see "How to add a bhajan")
 data/series/        Session history, one file per series (source of truth for history view)
 data/sessions.json, data/series.json   Unused leftovers from before series had members
 bhajans/            Markdown source files, one per bhajan
@@ -42,25 +45,30 @@ scripts/            Python data-pipeline scripts
 id, title, deity, language, raga, beat, tempo, level,
 gents_pitch, ladies_pitch, gents_pitch_indian, gents_pitch_western,
 ladies_pitch_indian, ladies_pitch_western, scale, lyrics, meaning,
-audio_url, source_url, lyrics_native?, lyrics_script?
+audio_url, source_url, type, tags[], audio_tracks[{type, label, url, source?}],
+videos?[{id, title, start?, end?}], lyrics_native?, lyrics_script?
 ```
+`type` is a key of `SONG_TYPES` (bhajan, stotram, prayer, arathi, kriti, carol, song); missing means bhajan. Many fields can be null or `''`: about 1 100 bhajans have no tempo or level, about 280 no deity.
 
 **Session** (stored in `data/series/<slug>.json` and localStorage draft):
 ```
 id, label, date, series, status ("live"|"completed"), phase ("setup"|"playing"|"ended"),
-roomCode, createdAt, startedAt, endedAt, duration, isBackdated,
+roomCode, createdAt, startTime, startedAt, endedAt, duration, isBackdated,
 currentBhajan, singers[], bhajans[]
 ```
 
 **Session bhajan entry** (each item in `session.bhajans[]`):
 ```
 id, bhajan_id, bhajan_title, bhajan_deity, pitch, pitch_indian, pitch_western,
-singers[], notes, addedAt
+singers[], notes, addedAt, autoAarti? (live only, see "Closing Aarati")
 ```
+History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session has no `id` at all.
 
 ## Routing
 
-Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via a `_route()` method. Main views: `#dashboard`, `#browse`, `#session`, `#session-detail/<id>`, `#singer/<name>`, `#history`, `#funds`, `#series`.
+Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via a `_route()` method. Views: `#dashboard`, `#browse[/listen|/watch]`, `#session`, `#session-detail/<id>`, `#history`, `#singers`, `#singer/<name>`, `#sung`, `#funds`, `#series`.
+
+`#bhajan/<id>` is a permalink, not a view: the detail modal over the view it was opened from (Browse if opened directly), with its own history entry so Back closes it. While it is open, `_viewHash()` gives the hash of the view behind it: use that, not `location.hash`, to ask which view is showing.
 
 ## Series: one group, one app
 
@@ -85,11 +93,11 @@ Browse has a segmented switch (`_setBrowseMode()`, kept in the hash as `#browse/
 
 Deity is a first-class field. Every bhajan has a `deity` string (can be comma-separated for multi-deity, e.g. `"Sai, Rama, Narayana"`). Session entries denormalize it as `bhajan_deity`.
 
-20 deity values in catalog: Allah, Anjaneya, Ayyappa, Buddha, Devi, Ganesha, Guru, Hari, Jehovah, Jesus, Krishna, Narasimha, Narayana, Patriotic, Rama, Sai, Sarva Dharma, Shiva, Subrahmanya, Vittala.
+22 deity values in catalog: Allah, Anjaneya, Ayyappa, Buddha, Devi, Ganesha, Gayathri, Guru, Hari, Jehovah, Jesus, Krishna, Narasimha, Narayana, Patriotic, Rama, Sai, Sarva Dharma, Shiva, Subrahmanya, Surya, Vittala.
 
-**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`).
+**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour. It looks for `subramanya`, which the catalog's `Subrahmanya` doesn't contain, so those bhajans get `other`.
 
-**Deity CSS**: `.deity-pill.deity-<slug>` gives color-coded pills. Dark-mode overrides exist. All color definitions are in `css/style.css` lines ~1290–1320 (light) and ~1509–1520 (dark).
+**Deity CSS**: `.deity-pill.deity-<slug>` gives color-coded pills. Dark-mode overrides exist. Search `css/style.css` for `.deity-ganesha` to find the light and dark definitions, and the `.deity-fill-*` bar colours.
 
 **Ganesha first-bhajan convention**: If no Ganesha bhajan is in the session yet, a dashed placeholder shows at position 1. Enforced in `_sessionBhajansHTML()` and the add-bhajan flow.
 
@@ -102,20 +110,37 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 | `_renderSessionDetail(id)` | Completed session detail (timeline of bhajans) |
 | `_sessionCardHTML(session)` | Session cards on dashboard and history list |
 | `_renderSingers()` | Singers directory with per-singer stats |
-| `_renderBrowse()` | Browse/search view with deity filter |
+| `_renderBrowse()` / `_applyBrowseFilters()` | Browse/search view: filters, the three modes, paging |
+| `_renderLiveSession(el)` | Whole live session view; runs again on every Firebase update |
+| `_openBhajanModal(id)` | Bhajan detail sheet |
+| `_renderDashboard()` | Stats and insights |
+| `_renderFunds()` | Funds: weekly grid and transactions |
 
 ## Firebase
 
 Project: `melody-miracle`, region: `asia-southeast1`.
-DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`.
+DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
+
+The config object is repeated in `auth.js`, `live.js`, `series.js`, `favourites.js` and `funds-live.js`; all share one app via `getApps()`. The SDK (10.12.0) is imported from `www.gstatic.com`, so the app doesn't start where that host is blocked: stub those URLs to test there. Only `auth.js` signs anyone in (Google popup).
 
 ## Pitch vocabulary
 
-24 options defined in `PITCH_OPTIONS` (app.js lines 15–40): two series (Pancham / Madhyam), each with `{ combined, indian, western, series }`.
+24 options defined in `PITCH_OPTIONS` (app.js): two series (Pancham / Madhyam), each with `{ combined, indian, western, series }`.
 
 ## How to add a bhajan
 
-Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` to regenerate `data/bhajans.json`.
+Edit a Markdown file in `bhajans/`, then run **both**, in this order:
+
+```
+python scripts/build-bhajans.py     # markdown → data/bhajans.json
+python scripts/add-pitch-scale.py   # split pitches, scale; restores the indented format
+```
+
+The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan and rewrites the file on one line. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild.
+
+**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them). `commitBhajans()` uploads the whole catalog as this device has it, without merging, so an older copy undoes newer catalog changes.
+
+**Catalog freshness**: `BhajanStore` loads the deployed file, then `refreshFromRepo()` checks the newest commit on GitHub (at start, then on return to the app, at most every 2 minutes) and loads that. `mm-bhajan-overrides` shows a device its own edits for up to 3 days, until the catalog catches up.
 
 ## Native-script lyrics
 
@@ -140,13 +165,37 @@ Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` t
    - Edits in the detail view are saved `{ local: true }` and uploaded by **Done**, **↑ Save** or leaving the page (`syncPending()`); any left over upload on the next load.
 3. Live sync → Firebase Realtime DB (host writes, observers read)
 
+## Other features worth knowing
+
+- **Search** (`BhajanStore`, store.js): titles, deity, raga, lyrics and so on are indexed by a phonetic key (`_phon`) so spelling variants of a transliterated word match; `_FIELDS` sets each field's weight. Use it rather than writing another matcher. The Python scripts have their own (`bhajan_match.py`).
+- **Adding to a session** (`_insertWithSequencing()`): Ganesha bhajans go first, the rest by tempo, slow to fast; unknown tempo goes last. Order is free after that (drag to reorder).
+- **Closing Aarati** (`AARTI_ID`, `_isAutoAarti()`): added as the last entry when play starts and removed before saving. Only the automatic copy is removed; one added on purpose stays.
+- **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
+- **Funds** (`_funds*` in app.js, `funds-live.js`): each house owes `rate` per week; weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device. Members submit receipts to `funds/pending`; the cashier approves them.
+- **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`. It links an account to its history, by exact name.
+- **No sync** (`_warnNoPat()`): warns before a write that will stay on this device.
+- **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`.
+- **Escaping**: views are built as HTML strings. Pass every value through `escHtml()`, ids and attributes included, above all anything from Firebase.
+- **Analytics**: `index.html` loads Google Analytics (gtag).
+
+## Browser storage
+
+`localStorage`, per series (through `scoped()`, so `<key>:<seriesId>`): `bm-sessions-v2`, `bm-draft-session`, `bm-pending-sessions`, `bm-pending-deletes`, `bm-synced-ids`, `mm-bg-sessions`. Per user: `mm-series:<uid>`, `mm-my-series:<uid>`. Per device: `bm-github-pat`, `bm-sync-meta`, `mm-bhajan-overrides`, `mm-theme`, `mm-lyrics-script`, `mm-watch-autoplay`, `mm-install-dismissed`.
+`sessionStorage`: `mm-notice`, `mm-join`, `mm-playlist`, `mm-playlist-owner`.
+
+## Checking a change
+
+There are no tests, linter or CI. Serve the folder (`python3 -m http.server`) and try the change as a guest and as a member, at phone width and in dark mode. Block service workers while testing, or a cached copy may be what you see.
+
 ## Session management — key rules and constraints
 
 ### Session identity
 `id` and `roomCode` are both set to `_roomCode(date)` → `<seriesId>-YYYY-MM-DD`. The series id is `seriesId(name)`: `name.toLowerCase().replace(/[^a-z0-9]/g,'')`. Same series + same date always produces the same ID; creating a duplicate is blocked with a redirect to the existing session.
 
+The check compares **ids, not dates**. Only sessions created under the current scheme have such an id: most of the first series' history uses older ones (`weekendbhaja-YYYY-MM-DD`, `s_…`), so a second session on one of those dates isn't blocked. Nor do id and date always agree: **Start** sets `date` to today and dates can be edited, but the id never changes. Read `date` for the date; never parse it from the id.
+
 ### Multiple sessions per series
-- **Same series, same date**: hard-blocked (deterministic ID collision).
+- **Same series, same date**: blocked when the existing session has the current id format (see above).
 - **Same series, different dates**: fully allowed — no limit. Each session gets its own Firebase node and its own row in the series' file.
 
 ### Session form date constraints
@@ -158,7 +207,7 @@ Edit a Markdown file in `bhajans/`, then run `python scripts/build-bhajans.py` t
 `this.liveState` and `this.live` are singletons — only one session can be actively hosted at a time. Starting a new session while one is active automatically backgrounds the running session (with a confirmation prompt) before opening the new session form.
 
 ### Background sessions
-`_bgSessions` (localStorage key `mm-bg-sessions:<seriesId>`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Several can be backgrounded at once; each series has its own list. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Live Now probe covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
+`_bgSessions` (localStorage key `mm-bg-sessions:<seriesId>`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Several can be backgrounded at once; each series has its own list. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Open Sessions list (Session view; "Live Now" in older comments) covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
 
 **Entry fields:**
 - `roomCode` — Firebase node key, used as the session identifier.
@@ -186,7 +235,8 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 
 ### Host vs observer
 - **Host**: set by calling `live.host()`. Has exclusive control over Start/End/Discard/Background buttons and wake-lock. Writes all state changes to Firebase.
-- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over; the previous host isn't told and stays host too. When one of the two ends the session, the claimer's screen closes but the original host's doesn't. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- Every edit writes the whole `state`, so when two people edit at once the last write wins.
 - Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only in app.js.
 
 ### My Sessions card variants

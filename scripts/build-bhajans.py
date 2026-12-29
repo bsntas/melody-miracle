@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Parse all bhajan markdown files and generate data/bhajans.json."""
+"""Parse all bhajan markdown files and generate data/bhajans.json.
+
+Run scripts/add-pitch-scale.py afterwards: this leaves out the split pitch and
+scale fields it adds. Edits made in the app to a bhajan that has a markdown file
+are overwritten by the markdown.
+"""
 
 import os
 import re
