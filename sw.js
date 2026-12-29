@@ -1,13 +1,12 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // One version for the whole app: `npm run bump` sets it here and in every ?v=, so a
 // change to any file reaches everyone, and no file is ever loaded under two versions.
-const VERSION = '20261229.10';
+const VERSION = '20261229.12';
 const CACHE = `melody-miracle-${VERSION}`;
 
-// Bhajans and session history, kept across app updates so an update doesn't leave the
-// app without them until it is next online.
+// The bhajan catalog, which js/store.js keeps there itself: not this app's shell, so
+// updates leave it alone.
 const DATA_CACHE = 'melody-miracle-data';
-const isData = url => url.pathname.endsWith('.json') && url.pathname.includes('/data/');
 
 // Every file requested with ?v= (tests/unit/version.test.mjs checks none is missing)
 const CODE = [
@@ -67,12 +66,10 @@ self.addEventListener('install', e => {
 self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys()
-      .then(async keys => {
+      .then(keys => {
         // Only this app's: other pages on this origin have caches too
         const stale = keys.filter(k => k.startsWith('melody-miracle-') && k !== CACHE && k !== DATA_CACHE);
         const isUpdate = stale.length > 0;
-        // Versions before DATA_CACHE kept the data with the app shell
-        if (isUpdate && !keys.includes(DATA_CACHE)) await moveData(stale).catch(() => {});
         return Promise.all(stale.map(k => caches.delete(k)))
           .then(() => self.clients.claim())
           .then(() => {
@@ -85,50 +82,11 @@ self.addEventListener('activate', e => {
   );
 });
 
-async function moveData(from) {
-  const data = await caches.open(DATA_CACHE);
-  for (const name of from) {
-    const old = await caches.open(name);
-    for (const req of await old.keys()) {
-      const res = isData(new URL(req.url)) && await old.match(req);
-      if (res?.ok) await data.put(req, res);
-    }
-  }
-}
-
-// ── Fetch strategy ────────────────────────────────────────────────────────────
-// Data files (bhajans.json, series/*.json): network-first so updates are seen immediately.
-// Everything else: cache-first for offline reliability.
+// ── Fetch: cache first, for fast loads that work offline ─────────────────────
 self.addEventListener('fetch', e => {
-  const url = new URL(e.request.url);
-  // Cross-origin requests (GitHub API, raw.githubusercontent.com, Firebase) go
-  // straight to the network — never cache them here.
-  if (url.origin !== self.location.origin) return;
-
-  if (isData(url)) {
-    // Network-first: fresh data when online, fall back to cache when offline.
-    // Only good answers are kept: an error page would replace the last good copy.
-    e.respondWith(
-      fetch(e.request)
-        .then(res => {
-          if (res.ok) {
-            const clone = res.clone();
-            e.waitUntil(caches.open(DATA_CACHE).then(c => c.put(e.request, clone)).catch(() => {}));
-          }
-          return res;
-        })
-        .catch(async () => {
-          const saved = await caches.match(e.request);
-          if (!saved) return Response.error();
-          const headers = new Headers(saved.headers);
-          headers.set('x-mm-saved-copy', '1'); // SessionStore.load() reads this
-          return new Response(saved.body, { status: saved.status, headers });
-        })
-    );
-  } else {
-    // Cache-first: fast loads, works offline.
-    e.respondWith(
-      caches.match(e.request).then(cached => cached || fetch(e.request))
-    );
-  }
+  // Cross-origin requests (the data on GitHub, Firebase) go straight to the network
+  if (new URL(e.request.url).origin !== self.location.origin) return;
+  e.respondWith(
+    caches.match(e.request, { cacheName: CACHE }).then(cached => cached || fetch(e.request))
+  );
 });

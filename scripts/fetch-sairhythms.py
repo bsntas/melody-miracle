@@ -21,7 +21,7 @@ import time
 import urllib.parse
 import urllib.request
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 BASE = 'https://sairhythms.sathyasai.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
@@ -220,7 +220,7 @@ def _load_script(name):
     return mod
 
 
-def merge_into_catalog(slugs, catalog='data/bhajans.json'):
+def merge_into_catalog(slugs, catalog=CATALOG):
     """Add/replace only the given bhajans in the catalog. Other entries (incl.
     hand-corrected ones and JSON-only ones) and their order are left as-is."""
     build = _load_script('build-bhajans')

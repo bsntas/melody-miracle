@@ -34,10 +34,9 @@ from difflib import SequenceMatcher
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import lyrics_similarity, squash  # noqa: E402
 
-from catalog import save_catalog
+from catalog import CATALOG, save_catalog
 
 BHAJANS = 'bhajans'
-CATALOG = 'data/bhajans.json'
 CACHE = os.path.join('.youtube', 'descriptions')  # <video id>.json: {title, description}
 WATCH_URL = 'https://www.youtube.com/watch?v='
 MIN_SIMILAR = 0.5  # squashed-lyrics similarity below which a video is taken for another bhajan

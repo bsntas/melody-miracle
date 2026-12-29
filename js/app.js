@@ -1,22 +1,22 @@
 // The app: startup, routing, dialogs and toasts. Everything else is in js/app/, by area.
 
-import { BhajanStore } from './store.js?v=20261229.10';
-import { GitHubStore } from './github-store.js?v=20261229.10';
-import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261229.10';
-import { BROWSE_MODES, splitPitchCombined } from './app/shared.js?v=20261229.10';
-import { SeriesPart } from './app/series.js?v=20261229.10';
-import { SettingsPart } from './app/settings.js?v=20261229.10';
-import { AccountPart } from './app/account.js?v=20261229.10';
-import { DashboardPart } from './app/dashboard.js?v=20261229.10';
-import { BrowsePart } from './app/browse.js?v=20261229.10';
-import { PlayerPart } from './app/player.js?v=20261229.10';
-import { BhajanPart } from './app/bhajan.js?v=20261229.10';
-import { BhajanFormPart } from './app/bhajan-form.js?v=20261229.10';
-import { AddBhajanPart } from './app/add-bhajan.js?v=20261229.10';
-import { LiveSessionPart } from './app/live-session.js?v=20261229.10';
-import { HistoryPart } from './app/history.js?v=20261229.10';
-import { FundsPart } from './app/funds.js?v=20261229.10';
-import { InstallPart } from './app/install.js?v=20261229.10';
+import { BhajanStore } from './store.js?v=20261229.12';
+import { GitHubStore } from './github-store.js?v=20261229.12';
+import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261229.12';
+import { BROWSE_MODES, splitPitchCombined } from './app/shared.js?v=20261229.12';
+import { SeriesPart } from './app/series.js?v=20261229.12';
+import { SettingsPart } from './app/settings.js?v=20261229.12';
+import { AccountPart } from './app/account.js?v=20261229.12';
+import { DashboardPart } from './app/dashboard.js?v=20261229.12';
+import { BrowsePart } from './app/browse.js?v=20261229.12';
+import { PlayerPart } from './app/player.js?v=20261229.12';
+import { BhajanPart } from './app/bhajan.js?v=20261229.12';
+import { BhajanFormPart } from './app/bhajan-form.js?v=20261229.12';
+import { AddBhajanPart } from './app/add-bhajan.js?v=20261229.12';
+import { LiveSessionPart } from './app/live-session.js?v=20261229.12';
+import { HistoryPart } from './app/history.js?v=20261229.12';
+import { FundsPart } from './app/funds.js?v=20261229.12';
+import { InstallPart } from './app/install.js?v=20261229.12';
 
 // What's open to someone who isn't in a series: signed out, or not added to one yet
 const GUEST_VIEWS = ['browse', 'series'];
@@ -161,7 +161,7 @@ class App {
     this.sessions = store;
   }
 
-  // Pull bhajan edits straight from the repo instead of waiting for GitHub Pages
+  // Pull bhajan edits straight from the repo while the app is open
   // to redeploy: once after startup, then whenever the app comes back to the
   // foreground (throttled so we stay well inside GitHub's API rate limit).
   _initBhajanRefresh() {

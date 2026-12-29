@@ -191,3 +191,29 @@ check('approving a receipt twice records one payment', async () => {
     errors: p.errors,
   };
 });
+
+check('a receipt that pays for fewer weeks than it lists', async () => {
+  const p = await FP(funds(null, { pending: { '-N1': {
+    id: '-N1', household: 'h1', member: 'Isha', amount: 100, date: wk(-1), transactionId: 'R',
+    weeks: [wk(-2), wk(-1)], submittedAt: '2', submittedBy: 'r@example.com',
+  } } }), [-2, -1]);
+  const card = await p.innerText('.funds-pending-card');
+  await click(p, '.btn-funds-approve');
+  await wait(p);
+  const payment = (await dbGet(p, `${F}payments`))['r_-N1'];
+  return { ok: /doesn't cover these weeks/.test(card) && payment.weeks === wk(-2) && !p.errors.length, card, payment, errors: p.errors };
+});
+
+check('submitting a receipt', async () => {
+  const p = await FP(funds(null), [-2, -1]);
+  await p.evaluate(() => window._app._openFundsSubmitModal());
+  await wait(p);
+  await p.fill('#mfsub-amount', '100');
+  await p.fill('#mfsub-txn', 'UTR 1');
+  await click(p, '#btn-mfsub-submit');
+  await wait(p);
+  const [receipt] = Object.values((await dbGet(p, `${F}pending`)) || {});
+  // The rules refuse any other field
+  const known = ['id', 'household', 'member', 'memberEmail', 'amount', 'date', 'transactionId', 'note', 'weeks', 'submittedAt', 'submittedBy'];
+  return { ok: receipt?.amount === 100 && Object.keys(receipt).every(k => known.includes(k)) && !p.errors.length, receipt, errors: p.errors };
+});

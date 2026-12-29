@@ -167,7 +167,7 @@ check('Refresh says when it only has the saved copy', async () => {
   await click(p, '#btn-refresh');
   await wait(p, 700);
   const b = await toast(p);
-  await p.context().route('**/data/series/**', r => r.fulfill({ json: SESSIONS, headers: { 'x-mm-saved-copy': '1' } }));
+  await p.context().route('**/data/series/**', r => r.fulfill({ json: SESSIONS  , status: 500 }));
   await click(p, '#btn-refresh');
   await wait(p, 700);
   const c = await toast(p);

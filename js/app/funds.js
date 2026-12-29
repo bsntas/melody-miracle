@@ -1,9 +1,9 @@
 // Funds: what each house owes, payments, receipts and settings.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, todayISO, escHtml } from '../store.js?v=20261229.10';
-import { FundsLive } from '../funds-live.js?v=20261229.10';
-import { ICONS } from './shared.js?v=20261229.10';
+import { genId, todayISO, escHtml } from '../store.js?v=20261229.12';
+import { FundsLive } from '../funds-live.js?v=20261229.12';
+import { ICONS } from './shared.js?v=20261229.12';
 
 export class FundsPart {
   // ─── Funds ────────────────────────────────────────────────────────────────
@@ -568,6 +568,7 @@ export class FundsPart {
           ${p.memberEmail ? `<span class="funds-pc-email">${escHtml(p.memberEmail)}</span>` : ''}
         </div>
         <div class="funds-weeks-line">For weeks: ${escHtml(Array.isArray(p.weeks) ? this._fundsWeeksSummary(p.weeks) : 'oldest unpaid (auto)')}</div>
+        ${this._fundsCost(p.weeks || []) > Number(p.amount || 0) ? `<div class="funds-weeks-line funds-warn-text">The amount doesn't cover these weeks. Approving records only the ones it pays for.</div>` : ''}
         ${!hh ? `<div class="funds-weeks-line funds-warn-text">No matching house — one will be created on approval.</div>` : ''}
         ${canAct ? `
           <div class="funds-pc-actions">
@@ -920,6 +921,7 @@ export class FundsPart {
     if (!member) { this._toast('Your name is required — please sign in', 'error'); return; }
     if (!hhId) { this._toast('Select the house you are paying for', 'error'); return; }
     if (!amount || amount <= 0) { this._toast('Enter a valid amount', 'error'); return; }
+    if (amount > 1000000) { this._toast('The amount is too large', 'error'); return; }
     if (!date) { this._toast('Receipt date is required', 'error'); return; }
     if (!txn) { this._toast('UTR / Transaction ID is required', 'error'); return; }
     if (this._fundsCost(weeks) > amount) { this._toast('Amount does not cover the selected weeks', 'error'); return; }
@@ -972,10 +974,13 @@ export class FundsPart {
              emails: item.memberEmail ? [item.memberEmail] : [], since: this._fundsData.startWeek, until: null };
       this._fundsData.households.push(hh);
     }
-    // Keep the member's chosen weeks unless another payment already covers them,
+    // Keep the member's chosen weeks that no other payment covers already and that the
+    // amount pays for (a receipt can be sent without the form, which checks that),
     // then top up oldest-first to what the amount pays for.
     const covered = this._fundsCoverage(hh.id);
-    const weeks   = (item.weeks || []).filter(w => !covered.has(w));
+    let paid = Number(item.amount || 0);
+    const weeks = [...(item.weeks || [])].sort()
+      .filter(w => !covered.has(w) && (paid -= this._fundsRateFor(w)) >= 0);
     if (!Array.isArray(item.weeks) || weeks.length < (item.weeks || []).length) {
       let left = Number(item.amount || 0) - this._fundsCost(weeks);
       for (const w of this._fundsSuggestWeeks(hh.id, 520)) {

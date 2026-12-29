@@ -35,7 +35,7 @@ python3 -m http.server
 
 Anyone can browse bhajans without signing in. Sessions, singers and funds open once you sign in with Google and an admin of a series has added you, either by email or by accepting your request to join.
 
-To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https://github.com/settings/tokens) with `contents: write` scope in **Settings** and turns sync on for each series they trust. That series' admins, and members allowed to save sessions, then sync automatically.
+To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https://github.com/settings/tokens) for the [melody-miracle-data](https://github.com/bsntas/melody-miracle-data) repository only, with `Contents: Read and write`, in **Settings** and turns sync on for each series they trust. That series' admins, and members allowed to save sessions, then sync automatically.
 
 ## Adding bhajans
 
@@ -45,8 +45,8 @@ To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https:
    python scripts/build-bhajans.py
    python scripts/add-pitch-scale.py
    ```
-   The first regenerates `data/bhajans.json`; the second adds back the split pitches and scale, which the first leaves out.
-3. Commit both the `.md` file and the updated `data/bhajans.json`.
+   The scripts need a checkout of [melody-miracle-data](https://github.com/bsntas/melody-miracle-data), which holds the catalog, next to this one (or its path in `MELODY_DATA`). The first regenerates `data/bhajans.json` there; the second adds back the split pitches and scale, which the first leaves out.
+3. Commit the `.md` file here and the updated `data/bhajans.json` in `melody-miracle-data`.
 
 Members whose app syncs to GitHub can also add and edit bhajans in the app. Edits by several people are merged, and wait on the device if GitHub can't be reached. That changes `data/bhajans.json` only, so copy edits of existing bhajans into their Markdown files before the next rebuild, or it undoes them.
 
@@ -81,12 +81,10 @@ js/firebase.js      Firebase config
 js/auth.js          Google Auth via Firebase
 js/favourites.js    Per-user favourites and playlist in Firebase
 css/style.css       All styles
-data/bhajans.json   Generated bhajan catalog (do not edit manually)
-data/series/        Session history, one file per series
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts, and bump.mjs (the version)
 tests/              Unit, browser and Firebase emulator tests
-sw.js               Service worker (cache-first shell, network-first data)
+sw.js               Service worker (cache-first shell)
 firebase-access-rules.json  Realtime Database rules
 ```
 

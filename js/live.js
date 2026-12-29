@@ -39,8 +39,8 @@ import {
   onValue, onChildAdded, onChildRemoved, runTransaction,
   goOffline, goOnline,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getDb } from './firebase.js?v=20261229.10';
-import { mergeSession } from './session-sync.js?v=20261229.10';
+import { getDb } from './firebase.js?v=20261229.12';
+import { mergeSession } from './session-sync.js?v=20261229.12';
 
 // roomCode is <seriesId>-YYYY-MM-DD (app.js _roomCode)
 const roomPath = code => `melody-miracle/series/${code.replace(/-\d{4}-\d{2}-\d{2}$/, '')}/rooms/${code}`;

@@ -23,7 +23,7 @@
 import {
   ref, set, remove, get, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getDb } from './firebase.js?v=20261229.10';
+import { getDb } from './firebase.js?v=20261229.12';
 
 const FAV_BASE = 'melody-miracle/users';
 
