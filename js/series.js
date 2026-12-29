@@ -20,7 +20,7 @@
 // when that person signs in (or at once, if they have the app open). Someone who
 // asked to join (requests/) becomes a member as soon as any member accepts.
 //
-// series_index holds names only. Members' apps keep it up to date (_publish), so
+// series_index holds names only. Members' apps keep it up to date (publish), so
 // series from before it existed get listed the next time a member opens the app.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -90,12 +90,12 @@ export class SeriesDirectory {
     if (gone.length) await update(this._ref(`memberships/${this.user.uid}`), Object.fromEntries(gone.map(id => [id, null])));
     const list = found.filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
     this._cache(list);
-    this._publish(list).catch(e => console.warn('Series list not updated:', e));
+    this.publish(list).catch(e => console.warn('Series list not updated:', e));
     return list;
   }
 
   // List this user's series in the public index, where missing
-  async _publish(list) {
+  async publish(list) {
     if (!list.length) return;
     const index = (await get(this._ref('series_index'))).val() || {};
     for (const { id, name } of list) {

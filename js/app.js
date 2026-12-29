@@ -4,7 +4,7 @@ import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
 import { AuthManager } from './auth.js?v=20260818.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261222.5';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.1';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.2';
 import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
@@ -189,6 +189,7 @@ class App {
     this._dir      = null;       // SeriesDirectory for the signed-in user (its .user is null when signed out)
     this._guest    = false;      // open without a series: only GUEST_VIEWS (_openGuest)
     this._allSeries = null;      // [{ id, name, requested }], the public list of series
+    this._listFailed = false;    // the list was refused
     this._requests  = [];        // people asking to join the open series
     this.live           = null;  // LiveSession instance when active
     this.liveState      = null;  // current live session state (host or observer)
@@ -786,10 +787,6 @@ class App {
     document.getElementById('btn-new-series').addEventListener('click', () => this._openNewSeriesModal());
     document.getElementById('btn-series-leave').addEventListener('click', () => this._leaveSeries());
     document.getElementById('btn-series-delete').addEventListener('click', () => this._deleteSeries());
-    document.getElementById('series-mine').addEventListener('click', e => {
-      const id = e.target.closest('[data-switch-series]')?.dataset.switchSeries;
-      if (id) this._switchSeries(id);
-    });
     document.getElementById('series-people').addEventListener('click', e => {
       const { removeUid, cancelKey } = e.target.closest('button')?.dataset || {};
       if (removeUid) this._removeMember(removeUid);
@@ -802,7 +799,8 @@ class App {
     });
     document.getElementById('series-all').addEventListener('click', e => {
       const btn = e.target.closest('button');
-      const { joinId, unjoinId } = btn?.dataset || {};
+      const { joinId, unjoinId, switchSeries } = btn?.dataset || {};
+      if (switchSeries) { this._switchSeries(switchSeries); return; }
       const s = this._allSeries?.find(s => s.id === (joinId || unjoinId));
       if (s) joinId ? this._askToJoin(s, btn) : this._cancelJoin(s, btn);
     });
@@ -812,10 +810,20 @@ class App {
   _openSeriesPage() {
     this._renderSeriesPage();
     this._listUnsub ||= this._dir.watchList(
-      list => { this._allSeries = list; this._renderSeriesList(); },
+      list => {
+        this._allSeries = list;
+        this._listFailed = false;
+        this._renderSeriesList();
+        // One of ours isn't listed: adding it at startup failed (offline, rules not published yet)
+        if (this._mySeries.some(m => !list.some(s => s.id === m.id))) {
+          this._dir.publish(this._mySeries).catch(e => console.warn('Series list not updated:', e));
+        }
+      },
       () => {
         this._allSeries = null;
-        document.getElementById('series-all').innerHTML = '<p class="text-muted text-small">Could not load the list of series.</p>';
+        this._listUnsub = null; // refused: try again the next time the page opens
+        this._listFailed = true;
+        this._renderSeriesList();
       });
     if (!this.series || this._peopleUnsub) return;
     this._peopleUnsub = this._dir.watchPeople(this.series.id,
@@ -832,24 +840,34 @@ class App {
     this._listUnsub = null;
   }
 
-  // Every series this user isn't in, with a button to ask to join
+  // Every series: the ones this user is in open, the rest have a button to ask to
+  // join. Their own come from _mySeries, so they show even if the list can't load.
   _renderSeriesList() {
-    const el = document.getElementById('series-all');
-    if (!this._allSeries) {
-      if (!navigator.onLine) el.innerHTML = '<p class="text-muted text-small">You\'re offline. The list needs a connection.</p>';
-      return;
-    }
-    const list = this._allSeries.filter(s => !this._mySeries.some(m => m.id === s.id));
-    el.innerHTML = list.map(s => `
+    const mine = this._mySeries;
+    const rows = [...mine, ...(this._allSeries || []).filter(s => !mine.some(m => m.id === s.id))]
+      .sort((a, b) => a.name.localeCompare(b.name));
+    const note = this._listFailed ? 'Could not load the list of series.'
+      : !this._allSeries ? (navigator.onLine ? 'Loading…' : "You're offline. The list needs a connection.")
+      : !rows.length ? 'No series yet.' : '';
+    document.getElementById('series-all').innerHTML = rows.map(s => {
+      const name = `<span class="series-row-name">${escHtml(s.name)}</span>`;
+      if (s.id === this.series?.id) return `
       <div class="series-row">
-        <span class="series-row-main">
-          <span class="series-row-name">${escHtml(s.name)}</span>
-          ${s.requested ? '<span class="series-row-sub">Request sent</span>' : ''}
-        </span>
+        <span class="series-row-main">${name}<span class="series-row-sub">Open now</span></span>
+      </div>`;
+      if (mine.some(m => m.id === s.id)) return `
+      <button class="series-row series-row-link" data-switch-series="${escHtml(s.id)}">
+        <span class="series-row-main">${name}<span class="series-row-sub">You're a member</span></span>
+        <span class="series-row-go">Open ${ICONS.chevronRight}</span>
+      </button>`;
+      return `
+      <div class="series-row">
+        <span class="series-row-main">${name}${s.requested ? '<span class="series-row-sub">Request sent</span>' : ''}</span>
         ${s.requested
           ? `<button class="btn btn-ghost btn-sm" data-unjoin-id="${escHtml(s.id)}" aria-label="Cancel request to join ${escHtml(s.name)}">Cancel</button>`
           : `<button class="btn btn-outline btn-sm" data-join-id="${escHtml(s.id)}" aria-label="Ask to join ${escHtml(s.name)}">Ask to join</button>`}
-      </div>`).join('') || `<p class="text-muted text-small">${this._mySeries.length ? 'No other series yet.' : 'No series yet.'}</p>`;
+      </div>`;
+    }).join('') + (note ? `<p class="text-muted text-small">${note}</p>` : '');
   }
 
   // The series a signed-out person asked to join: kept while they sign in (the
@@ -920,13 +938,6 @@ class App {
     const me = this._dir.user.uid;
     document.getElementById('series-title').textContent = this.series.name;
 
-    const others = this._mySeries.filter(s => s.id !== this.series.id);
-    document.getElementById('series-mine').innerHTML = others.map(s => `
-      <button class="series-row series-row-link" data-switch-series="${escHtml(s.id)}">
-        <span class="series-row-main"><span class="series-row-name">${escHtml(s.name)}</span></span>
-        <span class="series-row-go">Open ${ICONS.chevronRight}</span>
-      </button>`).join('');
-    document.getElementById('series-mine-section').classList.toggle('hidden', !others.length);
     document.getElementById('btn-series-delete').classList.toggle('hidden',
       this.series.createdBy !== me && !this.auth.isAdmin());
 

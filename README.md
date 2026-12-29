@@ -98,7 +98,7 @@ A series is a group with its own members, sessions, singers and funds. The app s
 
 - Tap the series name in the header to see members, add someone by their Google email, switch series or create one.
 - Any member can add or remove people. Someone who isn't in a series can only browse bhajans and see the list of series.
-- The same page lists every other series. **Ask to join** sends a request that any of its members can accept or decline.
+- The same page lists every series. **Ask to join** sends a request that any of its members can accept or decline.
 - Switching with a live session open sends it to **My Sessions** in its own series, still open for others.
 
 Backgrounded sessions expire automatically after 2 days if not resumed, and their Firebase nodes are cleaned up.
