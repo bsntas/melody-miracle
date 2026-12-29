@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261229.5">
+  <link rel="stylesheet" href="css/style.css?v=20261229.9">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -133,15 +133,15 @@
 
           <!-- Stats row -->
           <div class="stats-row" id="dash-stats">
-            <div class="stat-card stat-card-link" id="stat-sessions-card">
+            <div class="stat-card stat-card-link" id="stat-sessions-card" role="link" tabindex="0">
               <div class="stat-num" id="stat-sessions">0</div>
               <div class="stat-label">Sessions</div>
             </div>
-            <div class="stat-card stat-card-link" id="stat-bhajans-card">
+            <div class="stat-card stat-card-link" id="stat-bhajans-card" role="link" tabindex="0">
               <div class="stat-num" id="stat-bhajans-sung">0</div>
               <div class="stat-label">Bhajans Sung</div>
             </div>
-            <div class="stat-card stat-card-link" id="stat-singers-card">
+            <div class="stat-card stat-card-link" id="stat-singers-card" role="link" tabindex="0">
               <div class="stat-num" id="stat-singers">0</div>
               <div class="stat-label">Singers</div>
             </div>
@@ -448,7 +448,7 @@
   </div>
 
   <!-- Toast -->
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <!-- Install App Prompt -->
   <div id="install-prompt" class="install-prompt hidden" role="dialog" aria-label="Install Melody Miracle">
@@ -782,7 +782,7 @@
         <p class="form-hint" id="mnb-hint" style="margin-bottom:.75rem">If GitHub sync is enabled, this entry will be saved permanently to the catalog. Otherwise it is session-only.</p>
         <form id="new-bhajan-form">
           <div class="form-group">
-            <label class="form-label" for="mnb-title">Title <span style="color:var(--error,#dc2626)">*</span></label>
+            <label class="form-label" for="mnb-title">Title <span style="color:var(--red-text)">*</span></label>
             <input type="text" id="mnb-title" class="form-input" placeholder="e.g. Jai Ganesh" autocomplete="off">
           </div>
           <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
@@ -959,7 +959,7 @@
         <p class="modal-desc" id="mnopat-message"></p>
       </div>
       <div class="modal-footer">
-        <button class="btn btn-ghost" id="btn-mnopat-ok">Got it</button>
+        <button class="btn btn-ghost" id="btn-mnopat-ok">Continue</button>
         <button class="btn btn-primary" id="btn-mnopat-settings">Set up GitHub sync</button>
       </div>
     </div>
@@ -1106,7 +1106,7 @@
       <div class="modal-body">
         <input type="hidden" id="mfpay-edit-id">
         <div class="form-group">
-          <label class="form-label">House <span style="color:var(--error)">*</span></label>
+          <label class="form-label">House <span style="color:var(--red-text)">*</span></label>
           <select id="mfpay-household" class="form-input"></select>
         </div>
         <div class="form-group">
@@ -1116,11 +1116,11 @@
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
-            <label class="form-label">Amount (₹) <span style="color:var(--error)">*</span></label>
+            <label class="form-label">Amount (₹) <span style="color:var(--red-text)">*</span></label>
             <input type="number" id="mfpay-amount" class="form-input" placeholder="100" min="1" step="1">
           </div>
           <div class="form-group">
-            <label class="form-label">Receipt Date <span style="color:var(--error)">*</span></label>
+            <label class="form-label">Receipt Date <span style="color:var(--red-text)">*</span></label>
             <input type="date" id="mfpay-date" class="form-input">
           </div>
         </div>
@@ -1130,7 +1130,7 @@
           <div class="form-hint" id="mfpay-weeks-hint"></div>
         </div>
         <div class="form-group">
-          <label class="form-label">UTR / Transaction ID <span style="color:var(--error)">*</span></label>
+          <label class="form-label">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
           <input type="text" id="mfpay-txn" class="form-input" placeholder="e.g. UPI ref, cheque no., cash" autocomplete="off">
         </div>
         <div class="form-group">
@@ -1163,16 +1163,16 @@
           <input type="email" id="mfsub-email" class="form-input" readonly style="background:rgba(128,128,128,0.15);cursor:default" autocomplete="off">
         </div>
         <div class="form-group">
-          <label class="form-label">Paying for house <span style="color:var(--error)">*</span></label>
+          <label class="form-label">Paying for house <span style="color:var(--red-text)">*</span></label>
           <select id="mfsub-household" class="form-input"></select>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
-            <label class="form-label">Amount (₹) <span style="color:var(--error)">*</span></label>
+            <label class="form-label">Amount (₹) <span style="color:var(--red-text)">*</span></label>
             <input type="number" id="mfsub-amount" class="form-input" placeholder="100" min="1" step="1">
           </div>
           <div class="form-group">
-            <label class="form-label">Receipt Date <span style="color:var(--error)">*</span></label>
+            <label class="form-label">Receipt Date <span style="color:var(--red-text)">*</span></label>
             <input type="date" id="mfsub-date" class="form-input">
           </div>
         </div>
@@ -1182,7 +1182,7 @@
           <div class="form-hint" id="mfsub-weeks-hint"></div>
         </div>
         <div class="form-group">
-          <label class="form-label">UTR / Transaction ID <span style="color:var(--error)">*</span></label>
+          <label class="form-label">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
           <input type="text" id="mfsub-txn" class="form-input" placeholder="e.g. UPI ref, cheque no." autocomplete="off">
         </div>
         <div class="form-group">
@@ -1234,7 +1234,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261229.8"></script>
+  <script type="module" src="js/app.js?v=20261229.9"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

@@ -1,6 +1,6 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261229.8'; // Live session, funds and sync fixes
+const CACHE = 'melody-miracle-20261229.9'; // Keyboard access, contrast, tap targets, undo a removal
 
 // Bhajans and session history, kept across app updates so an update doesn't leave the
 // app without them until it is next online.
@@ -8,14 +8,14 @@ const DATA_CACHE = 'melody-miracle-data';
 const isData = url => url.pathname.endsWith('.json') && url.pathname.includes('/data/');
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261229.8'; // app.js (live edits merged, host handover, funds amounts by week)
-const V_GH         = '20261229.8'; // github-store.js (limited retries, files over 1 MB)
+const V_APP        = '20261229.9'; // app.js (dialogs and keyboard, undo a removal)
+const V_GH         = '20261229.9'; // github-store.js (deities by period)
 const V_SYNC       = '20261229.6'; // session-sync.js (missing ids)
-const V_CSS        = '20261229.5'; // style.css (singer aliases removed)
+const V_CSS        = '20261229.9'; // style.css (contrast, tap targets)
 const V_FUNDS_LIVE = '20261229.8'; // funds-live.js (amounts by week, receipts approved in one write)
 const V_AUTH       = '20261229.8'; // auth.js (profile that could not be read)
-const V_LIVE       = '20261229.8'; // live.js (edits merged, one host at a time)
-const V_CORE       = '20261229.8'; // store.js (fields edited in the app)
+const V_LIVE       = '20261229.9'; // live.js (no session found: said at once)
+const V_CORE       = '20261229.9'; // store.js (deities by period)
 const V_SERIES     = '20261229.4'; // series.js (roles, sync per series)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [

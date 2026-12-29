@@ -204,12 +204,8 @@ export class LiveSession {
 
       this._stateRef = ref(this._db, `${roomPath(code)}/state`);
 
-      // 30 s timeout. Firebase responds immediately with null when the path
-      // doesn't exist, so 30 s is generous (no MQTT handshake overhead).
-      const joinTimeout = setTimeout(() => {
-        this._cleanup();
-        reject(new Error(`Session "${code}" not found — check series and date`));
-      }, 30000);
+      const fail = msg => { clearTimeout(joinTimeout); this._cleanup(); reject(new Error(msg)); };
+      let joinTimeout = setTimeout(() => fail('Couldn\'t reach the session. Check your internet connection and try again.'), 30000);
 
       this._watchState(() => {
         clearTimeout(joinTimeout);
@@ -217,6 +213,10 @@ export class LiveSession {
         this._watchHost();
         this._announce();
         resolve();
+      }, () => {
+        // The server says there is no such room. Wait a moment, in case it is being opened now.
+        clearTimeout(joinTimeout);
+        joinTimeout = setTimeout(() => fail('No session is open for that date. Check the date, or ask the host to open it.'), 2000);
       });
     });
   }
@@ -388,13 +388,14 @@ export class LiveSession {
   // Everyone listens to the room's state. end() and leave() stop listening before
   // they write, so an ended or missing room means someone else closed it.
   // onFirst: called once, when the room's state first arrives.
-  _watchState(onFirst) {
+  _watchState(onFirst, onMissing) {
     let seen = false;
     this._unsubs.push(onValue(this._stateRef, snapshot => {
       let state = snapshot.val();
       if (state === null) {
         if (seen) this._closed(null);
-        return; // not there yet: join() waits for its timeout
+        else onMissing?.();
+        return;
       }
       if (!seen) {
         seen = true;

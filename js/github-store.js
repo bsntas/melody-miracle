@@ -12,7 +12,7 @@
 //     (session-sync.js) → retry
 
 import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.6';
-import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.8';
+import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.9';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -227,13 +227,15 @@ export class GitHubStore {
       .map(([name,count])=>({ name, count }));
   }
 
-  deityDistribution() {
+  deityDistribution(fromDate = null) {
     const counts = {};
-    for (const s of this._sessions)
+    for (const s of this._sessions) {
+      if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
         if (e.bhajan_deity)
           e.bhajan_deity.split(/[,/]/).map(d=>d.trim()).filter(Boolean)
             .forEach(d => { counts[d] = (counts[d]||0)+1; });
+    }
     return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,8)
       .map(([name,count])=>({ name, count }));
   }
