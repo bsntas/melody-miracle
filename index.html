@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261229.1">
+  <link rel="stylesheet" href="css/style.css?v=20261229.4">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -44,7 +44,7 @@
     <div id="loading-text" class="loading-text">Loading bhajans…</div>
   </div>
 
-  <!-- The gate: first-time setup, or the series check failed (_showGate) -->
+  <!-- The gate: the series check failed (_showGate) -->
   <div id="gate" class="gate hidden">
     <div class="gate-card">
       <span class="logo-om gate-logo" aria-hidden="true">
@@ -202,24 +202,29 @@
         <div class="view-content">
           <div class="page-header">
             <div>
-              <h2 class="page-title" id="series-title"></h2>
+              <div class="series-title-row">
+                <h2 class="page-title" id="series-title"></h2>
+                <button class="btn btn-ghost btn-icon admin-only" id="btn-series-rename" title="Rename series" aria-label="Rename series"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></button>
+              </div>
               <p class="page-subtitle member-only">Its sessions, singers and funds are kept apart from every other series.</p>
-              <p class="page-subtitle guest-only">A series is a group with its own sessions, singers and funds. Ask to join yours, and it opens here once a member adds you.</p>
+              <p class="page-subtitle guest-only">A series is a group with its own sessions, singers and funds. Ask to join yours, and it opens here once one of its admins adds you.</p>
             </div>
           </div>
 
           <div class="member-only">
+          <div class="admin-only">
           <div id="series-requests-section" class="hidden series-requests">
             <div class="section-header">
               <h3 class="section-title">Asking to join <span class="section-count" id="series-requests-count"></span></h3>
             </div>
             <div id="series-requests" class="series-rows"></div>
           </div>
+          </div>
 
           <div class="section-header">
             <h3 class="section-title">Members <span class="section-count" id="series-count"></span></h3>
           </div>
-          <form id="series-add-form" class="series-add" novalidate>
+          <form id="series-add-form" class="series-add admin-only" novalidate>
             <input type="email" id="series-add-email" class="form-input" placeholder="Add someone by Google email"
               aria-label="Google email of the person to add" autocomplete="off" autocapitalize="off" spellcheck="false">
             <button type="submit" class="btn btn-primary" id="btn-series-add">Add</button>
@@ -234,14 +239,14 @@
           <div id="series-all" class="series-rows"><p class="text-muted text-small">Loading…</p></div>
 
           <div class="guest-only signed-in-only series-email">
-            <p class="text-muted text-small">Or ask a member to add you with your email, <strong id="series-my-email"></strong></p>
+            <p class="text-muted text-small">Or ask an admin to add you with your email, <strong id="series-my-email"></strong></p>
             <button class="btn btn-outline btn-sm" id="btn-series-share">Share email</button>
           </div>
 
           <div class="series-foot member-only">
             <button class="btn btn-outline btn-sm" id="btn-new-series">+ New series</button>
             <button class="btn btn-ghost btn-sm" id="btn-series-leave">Leave series</button>
-            <button class="btn btn-ghost btn-sm series-danger hidden" id="btn-series-delete">Delete series</button>
+            <button class="btn btn-ghost btn-sm series-danger admin-only" id="btn-series-delete">Delete series</button>
           </div>
         </div>
       </div>
@@ -666,14 +671,9 @@
         <div class="divider" style="margin-top:1rem;margin-bottom:1rem"></div>
         <div class="settings-section-title" style="margin-bottom:0.5rem">
           GitHub Sync
-          <button class="btn btn-ghost btn-icon" id="btn-gh-info" title="How to create a token" aria-label="How to create a token" style="vertical-align:middle;margin-left:0.3rem;padding:0 0.25rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></button>
+          <button class="btn btn-ghost btn-icon app-admin-only" id="btn-gh-info" title="How to create a token" aria-label="How to create a token" style="vertical-align:middle;margin-left:0.3rem;padding:0 0.25rem"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg></button>
         </div>
         <div id="sync-status-banner" class="sync-banner hidden"></div>
-
-        <p class="settings-desc">
-          Save session history directly to your GitHub repo so it's never lost
-          and stays in sync across all your devices.
-        </p>
 
         <div class="settings-how hidden" id="settings-how">
           <div class="settings-step">
@@ -690,7 +690,7 @@
           </div>
         </div>
 
-        <div class="form-group" id="settings-pat-group" style="margin-top:1rem">
+        <div class="form-group app-admin-only" id="settings-pat-group" style="margin-top:1rem">
           <label class="form-label">Personal Access Token</label>
           <input type="password" id="settings-pat" class="form-input"
             placeholder="github_pat_…" autocomplete="off" spellcheck="false">
@@ -712,56 +712,17 @@
           </button>
         </div>
 
-        <div id="settings-clear-row" style="margin-top:1rem">
+        <div class="app-admin-only" id="settings-clear-row" style="margin-top:1rem">
           <button class="btn btn-ghost btn-sm" id="btn-clear-pat"
             style="color:var(--text-3);font-size:.78rem">Remove token and use local storage only</button>
         </div>
 
-        <!-- Shared-access banner: shown for whitelisted users who have no local PAT -->
-        <div id="settings-shared-banner" class="hidden" style="margin-top:.75rem"></div>
-
-        <!-- Refresh button: shown for non-admin signed-in users (waiting or connected) -->
-        <div id="settings-check-sync-row" class="hidden" style="margin-top:.35rem;text-align:right">
-          <button class="btn btn-ghost btn-sm" id="btn-check-sync"
-            style="color:var(--text-2);font-size:.78rem">↺ Refresh sync status</button>
-        </div>
-
-        <!-- Request-access row: shown for signed-in users who are not yet whitelisted -->
-        <div id="settings-request-row" class="hidden" style="margin-top:.75rem">
-          <p class="text-small text-muted" style="margin-bottom:.4rem">
-            GitHub sync is managed by the admin. Request access to enable automatic sync.
-          </p>
-          <button class="btn btn-outline btn-sm btn-block" id="btn-request-access">
-            Request GitHub sync access
-          </button>
-        </div>
-
-        <!-- Admin: share the local PAT to Firebase so whitelisted users can use it -->
-        <div id="settings-admin-share-row" class="hidden" style="margin-top:.4rem">
-          <button class="btn btn-ghost btn-sm" id="btn-share-pat"
-            style="color:var(--primary);font-size:.78rem">
-            Share this token with allowed users
-          </button>
-        </div>
-
-        <!-- Admin: access management (pending requests + granted users) -->
-        <div id="settings-access-mgmt" class="hidden">
+        <!-- App admin: which series sync (_loadSeriesSync) -->
+        <div class="app-admin-only">
           <div class="divider" style="margin-top:1.25rem"></div>
-          <div class="settings-section-title" style="margin-bottom:.5rem">
-            Access Management
-            <button class="btn btn-ghost btn-icon" id="btn-refresh-access" title="Refresh list"
-              style="vertical-align:middle;margin-left:.3rem;padding:0 .3rem;font-size:1rem">⟳</button>
-          </div>
-          <div id="settings-access-requests" class="hidden" style="margin-bottom:.75rem">
-            <p class="text-small" style="margin-bottom:.3rem;font-weight:600">Pending Requests</p>
-            <div id="settings-access-requests-list"></div>
-          </div>
-          <div id="settings-access-granted">
-            <p class="text-small" style="margin-bottom:.3rem;font-weight:600">Allowed Users</p>
-            <div id="settings-access-granted-list">
-              <p class="text-small text-muted">Loading…</p>
-            </div>
-          </div>
+          <div class="settings-section-title" style="margin-bottom:.5rem">Series that sync</div>
+          <p class="text-small text-muted">Admins of these series, and members they allow, get your token. It covers the whole repo, so turn this on only for series you trust.</p>
+          <div id="settings-sync-list"><p class="text-small text-muted">Loading…</p></div>
         </div>
 
         <div class="divider" style="margin-top:1.25rem"></div>
@@ -782,7 +743,22 @@
       </div>
       <div class="modal-footer member-only">
         <button class="btn btn-ghost" id="btn-settings-cancel">Cancel</button>
-        <button class="btn btn-primary" id="btn-settings-save">Save &amp; Connect</button>
+        <button class="btn btn-primary app-admin-only" id="btn-settings-save">Save &amp; Connect</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Manage a member (series admins): roles, removing -->
+  <div id="modal-member" class="modal-overlay hidden">
+    <div class="modal-box modal-sm">
+      <div class="modal-header">
+        <h3 class="modal-title" id="mmember-name"></h3>
+        <button class="modal-close" id="mmember-close" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+      </div>
+      <div class="modal-body">
+        <p class="text-small text-muted" id="mmember-email"></p>
+        <div id="mmember-roles"></div>
+        <button class="btn btn-ghost btn-sm series-danger" id="btn-mmember-remove">Remove from series</button>
       </div>
     </div>
   </div>
@@ -791,15 +767,15 @@
   <div id="modal-new-series" class="modal-overlay hidden">
     <div class="modal-box modal-sm">
       <div class="modal-header">
-        <h3 class="modal-title">New Series</h3>
+        <h3 class="modal-title" id="mnewseries-title">New Series</h3>
         <button class="modal-close" id="mnewseries-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       </div>
       <div class="modal-body">
         <div class="form-group">
           <label class="form-label">Series Name</label>
           <input type="text" id="mnewseries-name" class="form-input"
-            placeholder="e.g. Thursday Satsang" autocomplete="off">
-          <div class="form-hint">A separate space with its own members, sessions and funds. You'll be its first member.</div>
+            placeholder="e.g. Thursday Satsang" maxlength="60" autocomplete="off">
+          <div class="form-hint" id="mnewseries-hint"></div>
         </div>
       </div>
       <div class="modal-footer">
@@ -1243,11 +1219,6 @@
         <button class="modal-close" id="mfsettings-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       </div>
       <div class="modal-body">
-        <div class="form-group">
-          <label class="form-label">Cashier Email</label>
-          <input type="email" id="mfsettings-cashier" class="form-input" placeholder="cashier@example.com" autocomplete="off">
-          <div class="form-hint">The person who can record payments and approve member submissions.</div>
-        </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
             <label class="form-label">₹ per house per week</label>
@@ -1272,7 +1243,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261229.2"></script>
+  <script type="module" src="js/app.js?v=20261229.4"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

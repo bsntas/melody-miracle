@@ -5,54 +5,104 @@
     "melody-miracle": {
       "series": {
         "$sid": {
-          ".read":  "auth != null && (data.child('members/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
-          ".write": "auth != null && ((!data.exists() && newData.child('meta/createdBy').val() == auth.uid && newData.child('members/' + auth.uid).exists()) || (!newData.exists() && (data.child('meta/createdBy').val() == auth.uid || auth.token.email == 'basantanickal13@gmail.com')))",
+          ".read": "auth != null && (data.child('members/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+          ".write": "auth != null && ((!data.exists() && newData.child('meta/createdBy').val() == auth.uid && newData.child('members/' + auth.uid).exists() && newData.child('admins/' + auth.uid).exists()) || (!newData.exists() && (data.child('admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')))",
           "meta": {
-            ".validate": "newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 60"
+            "name": {
+              ".write": "auth != null && data.exists() && newData.exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60 && (!data.exists() || newData.val() == data.val() || newData.parent().child('file').exists())"
+            },
+            "file": {
+              ".write": "auth != null && !data.exists() && data.parent().child('name').exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+              ".validate": "newData.val() == data.val() || (!data.exists() && newData.val() == data.parent().child('name').val())"
+            },
+            ".validate": "newData.hasChildren(['name'])"
           },
           "members": {
             "$uid": {
-              ".read":  "auth != null && auth.uid == $uid",
-              ".write": "auth != null && (root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() || (auth.uid == $uid && auth.token.email != null && root.child('melody-miracle/invites/' + auth.token.email.toLowerCase().replace('.', ',') + '/' + $sid).exists()))"
+              ".read": "auth != null && auth.uid == $uid",
+              ".write": "auth != null && ((root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com') || (auth.uid == $uid && (data.exists() || (auth.token.email != null && root.child('melody-miracle/invites/' + auth.token.email.toLowerCase().replace('.', ',') + '/' + $sid).exists()))))"
             }
+          },
+          "admins": {
+            "$uid": {
+              ".write": "auth != null && ((root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com') || (auth.uid == $uid && (!newData.exists() || (!root.child('melody-miracle/series/' + $sid + '/admins').exists() && root.child('melody-miracle/series/' + $sid + '/meta/createdBy').val() == auth.uid))))",
+              ".validate": "newData.val() == true && newData.parent().parent().child('members/' + $uid).exists()"
+            }
+          },
+          "editors": {
+            "$uid": {
+              ".write": "auth != null && ((root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com') || (auth.uid == $uid && !newData.exists()))",
+              ".validate": "newData.val() == true && newData.parent().parent().child('members/' + $uid).exists()"
+            }
+          },
+          "sync": {
+            ".write": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
+            ".validate": "newData.val() == true && auth.token.email == 'basantanickal13@gmail.com'"
           },
           "invited": {
             "$key": {
-              ".write": "auth != null && (root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() || (!newData.exists() && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key))"
+              ".write": "auth != null && ((root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com') || (!newData.exists() && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key))"
             }
           },
           "requests": {
             "$uid": {
-              ".read":  "auth != null && auth.uid == $uid",
-              ".write": "auth != null && ((auth.uid == $uid && (!newData.exists() || (root.child('melody-miracle/series/' + $sid + '/meta').exists() && !root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()))) || (!newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()))",
+              ".read": "auth != null && auth.uid == $uid",
+              ".write": "auth != null && ((auth.uid == $uid && (!newData.exists() || (root.child('melody-miracle/series/' + $sid + '/meta').exists() && !root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()))) || (!newData.exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')))",
               ".validate": "newData.hasChildren(['email', 'requestedAt']) && newData.child('email').val() == auth.token.email && newData.child('requestedAt').isNumber()",
-              "name":  { ".validate": "newData.isString() && newData.val().length <= 80" },
-              "photo": { ".validate": "newData.isString() && newData.val().length <= 500" },
-              "email": { ".validate": true },
-              "requestedAt": { ".validate": true },
-              "$other": { ".validate": false }
+              "name": {
+                ".validate": "newData.isString() && newData.val().length <= 80"
+              },
+              "photo": {
+                ".validate": "newData.isString() && newData.val().length <= 500"
+              },
+              "email": {
+                ".validate": true
+              },
+              "requestedAt": {
+                ".validate": true
+              },
+              "$other": {
+                ".validate": false
+              }
             }
           },
           "funds": {
-            ".write": "auth != null && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() && (!data.child('settings/cashier').exists() || data.child('settings/cashier').val() == auth.token.email)",
+            ".write": "auth != null && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() && data.child('settings/cashier').val().toLowerCase() == auth.token.email.toLowerCase()",
+            "settings": {
+              "cashier": {
+                ".write": "auth != null && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+                ".validate": "newData.isString() && (newData.val() == data.val() || (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com'))"
+              }
+            },
             "pending": {
-              ".write": "auth != null && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()"
+              "$pid": {
+                ".write": "auth != null && !data.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()"
+              }
             }
           }
+        }
+      },
+      "series_pat": {
+        ".read": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
+        "$sid": {
+          ".read": "auth != null && root.child('melody-miracle/series/' + $sid + '/sync').val() == true && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || root.child('melody-miracle/series/' + $sid + '/editors/' + auth.uid).exists())",
+          ".write": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
+          ".validate": "newData.isString()"
         }
       },
       "series_index": {
         ".read": true,
         "$sid": {
-          ".write":    "auth != null && ((newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()) || (!newData.exists() && !root.child('melody-miracle/series/' + $sid).exists()))",
-          ".validate": "newData.isString() && newData.val() == root.child('melody-miracle/series/' + $sid + '/meta/name').val()"
+          ".write": "auth != null && ((newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()) || (!newData.exists() && !root.child('melody-miracle/series/' + $sid).exists()))",
+          ".validate": "newData.isString() && newData.val() == newData.parent().parent().child('series/' + $sid + '/meta/name').val()"
         }
       },
       "memberships": {
         "$uid": {
           ".read": "auth != null && auth.uid == $uid",
           "$sid": {
-            ".write":    "auth != null && (auth.uid == $uid || root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+            ".write": "auth != null && (auth.uid == $uid || (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com'))",
             ".validate": "newData.val() == true"
           }
         }
@@ -61,25 +111,32 @@
         "$key": {
           ".read": "auth != null && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key",
           "$sid": {
-            ".write": "auth != null && (root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists() || (!newData.exists() && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key))"
+            ".write": "auth != null && ((root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com') || (!newData.exists() && auth.token.email != null && auth.token.email.toLowerCase().replace('.', ',') == $key))"
           }
         }
       },
       "sessions": {
         "$roomCode": {
-          ".read":  "auth != null && $roomCode.matches(/^[a-z0-9][a-z0-9-]{0,60}-[0-9]{4}-[0-9]{2}-[0-9]{2}$/)",
+          ".read": "auth != null && $roomCode.matches(/^[a-z0-9][a-z0-9-]{0,60}-[0-9]{4}-[0-9]{2}-[0-9]{2}$/)",
           ".write": "auth != null && $roomCode.matches(/^[a-z0-9][a-z0-9-]{0,60}-[0-9]{4}-[0-9]{2}-[0-9]{2}$/)",
-          "state":     { ".validate": "newData.hasChildren(['phase'])" },
-          "observers": { "$uid": { ".validate": "newData.hasChildren(['joined']) && newData.child('joined').isNumber()" } }
+          "state": {
+            ".validate": "newData.hasChildren(['phase'])"
+          },
+          "observers": {
+            "$uid": {
+              ".validate": "newData.hasChildren(['joined']) && newData.child('joined').isNumber()"
+            }
+          }
         }
       },
       "users": {
-        ".read": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
         "$uid": {
-          ".read":  "auth != null && auth.uid === $uid",
+          ".read": "auth != null && auth.uid === $uid",
           ".write": "auth != null && auth.uid === $uid",
           "favourites": {
-            "$bhajanId": { ".validate": "newData.val() === true" }
+            "$bhajanId": {
+              ".validate": "newData.val() === true"
+            }
           },
           "profile": {
             ".validate": "newData.hasChildren(['singerName']) && newData.child('singerName').isString() && newData.child('singerName').val().length > 0 && newData.child('singerName').val().length <= 80"
@@ -88,27 +145,8 @@
       },
       "config": {
         "github_pat": {
-          ".read":  "auth != null && (auth.token.email == 'basantanickal13@gmail.com' || root.child('melody-miracle/config/allowed_uids/' + auth.uid).exists())",
-          ".write": "auth != null && auth.token.email == 'basantanickal13@gmail.com'"
-        },
-        "allowed_uids": {
           ".read": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
-          "$uid": {
-            ".read":  "auth != null && auth.uid == $uid",
-            ".write": "auth != null && auth.token.email == 'basantanickal13@gmail.com'"
-          }
-        }
-      },
-      "access_requests": {
-        ".read": "auth != null && auth.token.email == 'basantanickal13@gmail.com'",
-        "$uid": {
-          ".read":  "auth != null && auth.uid == $uid",
-          ".write": "auth != null && (auth.uid == $uid || auth.token.email == 'basantanickal13@gmail.com')"
-        }
-      },
-      "funds": {
-        "pending": {
-          ".read": "auth != null && auth.token.email == 'basantanickal13@gmail.com'"
+          ".write": "auth != null && auth.token.email == 'basantanickal13@gmail.com'"
         }
       }
     }

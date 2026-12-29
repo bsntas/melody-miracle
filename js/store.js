@@ -302,9 +302,10 @@ const STORAGE_KEY = 'bm-sessions-v2';
 const DRAFT_KEY   = 'bm-draft-session';
 
 // The series' history file in the repo. Its slug keeps word breaks as hyphens
-// ("weekend-bhajans-e-city-hsr"), unlike the series id, which has none.
-export function seriesPath(name) {
-  return `data/series/${name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
+// ("weekend-bhajans-e-city-hsr"), unlike the series id, which has none. A renamed
+// series keeps its file: series.file is the name it was created with.
+export function seriesPath(series) {
+  return `data/series/${(series.file || series.name).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}.json`;
 }
 
 export class SessionStore {
@@ -339,7 +340,7 @@ export class SessionStore {
     try {
       const abort = new AbortController();
       const timer = setTimeout(() => abort.abort(), 5000);
-      const res = await fetch(`./${seriesPath(this.series.name)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
+      const res = await fetch(`./${seriesPath(this.series)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
       clearTimeout(timer);
       if (!res.ok) return false;
       const remote = await res.json();

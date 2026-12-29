@@ -165,9 +165,11 @@ img { max-width: 100%; }
 body.is-guest .member-only, body.is-guest #sync-indicator,
 body:not(.is-guest) .guest-only,
 body.is-signed-out .signed-in-only,
-body:not(.is-signed-out) .signed-out-only { display: none !important; }
+body:not(.is-signed-out) .signed-out-only,
+body:not(.is-series-admin) .admin-only,
+body:not(.is-app-admin) .app-admin-only { display: none !important; }
 
-/* ─── Gate (first-time setup, or the series check failed) ─────────────────── */
+/* ─── Gate (the series check failed) ─────────────────────────────────────── */
 .gate {
   min-height: 100dvh; display: grid; place-items: center;
   padding: 1.5rem 1rem calc(1.5rem + var(--safe-bottom));
@@ -218,6 +220,17 @@ body:not(.is-signed-out) .signed-out-only { display: none !important; }
 .series-avatar { flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; }
 .series-avatar-invited { background: var(--surface-2); color: var(--text-2); }
 .series-you { font-size: 0.72rem; font-weight: 600; color: var(--saffron); margin-left: 0.25rem; }
+.series-title-row { display: flex; align-items: center; gap: 0.35rem; }
+.series-title-row .page-title { overflow-wrap: anywhere; }
+/* Roles: badges in the member list, switches in the Manage sheet */
+.series-role {
+  display: inline-block; margin-left: 0.25rem; padding: 0.05rem 0.45rem; border-radius: 999px;
+  background: var(--saffron-bg); color: var(--saffron); font-size: 0.68rem; font-weight: 650;
+}
+.role-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.7rem 0; border-bottom: 1px solid var(--border); cursor: pointer; }
+.role-row .series-row-sub { white-space: normal; }
+.role-check { flex-shrink: 0; width: 1.25rem; height: 1.25rem; accent-color: var(--saffron); }
+#btn-mmember-remove { margin-top: 1rem; color: var(--red); }
 .series-foot { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
 .series-foot .series-danger { color: var(--red); }
 .session-home-past { display: block; text-align: center; padding: 0.75rem 0 0.25rem; font-size: 0.85rem; font-weight: 600; }
@@ -3240,6 +3253,8 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   margin-left: 0.3rem;
 }
 
+.funds-no-cashier { margin-bottom: 0.75rem; }
+.funds-no-cashier a { color: inherit; text-decoration: underline; }
 .funds-cashier-info {
   font-size: 0.78rem;
   color: var(--text-3);

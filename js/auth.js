@@ -7,7 +7,7 @@ import {
   onAuthStateChanged,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
 import {
-  getDatabase, ref, get, set, remove, onValue,
+  getDatabase, ref, get, set,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
 
 const FIREBASE_CONFIG = {
@@ -22,7 +22,6 @@ const FIREBASE_CONFIG = {
 
 const PROFILE_BASE  = 'melody-miracle/users';
 const CONFIG_BASE   = 'melody-miracle/config';
-const REQUESTS_BASE = 'melody-miracle/access_requests';
 const ADMIN_EMAIL   = 'basantanickal13@gmail.com';
 
 function _getApp() {
@@ -69,7 +68,8 @@ export class AuthManager {
     return this._user?.email === ADMIN_EMAIL;
   }
 
-  // Fetch the shared GitHub PAT from Firebase (only succeeds if this user's UID is in allowed_uids).
+  // The app admin's GitHub PAT, on any device they sign in on. Everyone else gets
+  // it through their role in a series (SeriesDirectory.fetchPat).
   async fetchGithubPat() {
     if (!this._user) return null;
     try {
@@ -83,49 +83,5 @@ export class AuthManager {
   // Write the shared PAT to Firebase (admin only — enforced by Security Rules).
   async setRemotePat(pat) {
     await set(ref(this._db, `${CONFIG_BASE}/github_pat`), pat);
-  }
-
-  // Record an access request so the admin can see it and grant access.
-  async submitAccessRequest() {
-    if (!this._user) return;
-    await set(ref(this._db, `${REQUESTS_BASE}/${this._user.uid}`), {
-      email:       this._user.email,
-      displayName: this._user.displayName || '',
-      requestedAt: new Date().toISOString(),
-    });
-  }
-
-  // Admin: read all pending access requests.
-  async getAccessRequests() {
-    const snap = await get(ref(this._db, REQUESTS_BASE));
-    const val  = snap.val() || {};
-    return Object.entries(val).map(([uid, d]) => ({ uid, ...d }));
-  }
-
-  // Admin: read all currently allowed UIDs with their associated emails.
-  async getAllowedUids() {
-    const snap = await get(ref(this._db, `${CONFIG_BASE}/allowed_uids`));
-    const val  = snap.val() || {};
-    return Object.entries(val).map(([uid, email]) => ({ uid, email }));
-  }
-
-  // Admin: grant access to a UID, remove the corresponding request.
-  async grantAccess(uid, email) {
-    await set(ref(this._db, `${CONFIG_BASE}/allowed_uids/${uid}`), email);
-    await remove(ref(this._db, `${REQUESTS_BASE}/${uid}`)).catch(() => {});
-  }
-
-  // Admin: revoke access from a UID.
-  async revokeAccess(uid) {
-    await remove(ref(this._db, `${CONFIG_BASE}/allowed_uids/${uid}`));
-  }
-
-  // Watch for the moment a UID is added to allowed_uids and call callback once.
-  // Returns an unsubscribe function.
-  watchAccessGrant(uid, callback) {
-    const unsub = onValue(ref(this._db, `${CONFIG_BASE}/allowed_uids/${uid}`), snap => {
-      if (snap.exists()) callback();
-    });
-    return unsub;
   }
 }
