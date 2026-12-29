@@ -11,8 +11,8 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, scoped } from './session-sync.js?v=20261229.5';
-import { seriesPath } from './store.js?v=20261229.5';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.6';
+import { seriesPath } from './store.js?v=20261229.6';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -101,6 +101,7 @@ export class GitHubStore {
 
   all()  { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
   get(id) { return this._sessions.find(s => s.id === id) || null; }
+  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
 
   // local:true → write to localStorage only; caller must call commitNow() or
   // syncPending() when ready. migration:true → a data backfill, not a user's edit.
@@ -323,7 +324,7 @@ export class GitHubStore {
   }
 
   singerBhajanPitch(name, bhajanId) {
-    for (const s of [...this._sessions].reverse()) {
+    for (const s of this.all()) { // newest first: the pitch they last used
       const e = (s.bhajans||[]).find(e=>
         (e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_id===bhajanId);
       if (e?.pitch) return e.pitch;
@@ -418,7 +419,7 @@ export class GitHubStore {
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
     const content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g,'')))));
-    return { sessions: content, sha: data.sha };
+    return { sessions: withIds(content, this.series.id), sha: data.sha };
   }
 
   async _commitToGitHub(message = 'Update bhajan sessions') {
@@ -557,7 +558,7 @@ export class GitHubStore {
   // ── Cache ─────────────────────────────────────────────────────────────────────
 
   _loadCache() {
-    try { return JSON.parse(localStorage.getItem(scoped(CACHE_KEY))) || []; } catch { return []; }
+    try { return withIds(JSON.parse(localStorage.getItem(scoped(CACHE_KEY))) || [], this.series.id); } catch { return []; }
   }
 
   _saveCache() {

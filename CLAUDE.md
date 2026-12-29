@@ -62,7 +62,7 @@ currentBhajan, singers[], bhajans[]
 id, bhajan_id, bhajan_title, bhajan_deity, pitch, pitch_indian, pitch_western,
 singers[], notes, addedAt, autoAarti? (live only, see "Closing Aarati")
 ```
-History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session has no `id` at all.
+History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session was saved without an `id` (`withIds()` in session-sync.js gives it one on load, stored with the next upload).
 
 ## Routing
 
@@ -81,7 +81,7 @@ A series is a group that uses the app without seeing or affecting the others. Th
 - **GitHub sync by role** (`_syncByRole()`): one token covers the whole repo and anyone can create a series, so the app admin turns sync on per series (Settings → Series that sync), which copies the token to `series_pat/<id>` and sets `series/<id>/sync`. That series' admins and **editors** ("Can save sessions") then connect by themselves, and disconnect when the role goes. Only the app admin keeps a token in localStorage; saving a new one updates every copy.
 - **Members**: an admin can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they have the app open. Being removed (`watchRemoved()`) reloads them into another of their series, or as a guest. Anyone in a series can create another.
 - **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
-- **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo and live rooms are open to any signed-in user.
+- **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo (live rooms are for members only).
 - **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
 - **Funds** (`series/<id>/funds`): `FundsLive.save()` writes only the changed houses/payments. Funds need no GitHub access.
 
@@ -95,8 +95,7 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 
 22 deity values in catalog: Allah, Anjaneya, Ayyappa, Buddha, Devi, Ganesha, Gayathri, Guru, Hari, Jehovah, Jesus, Krishna, Narasimha, Narayana, Patriotic, Rama, Sai, Sarva Dharma, Shiva, Subrahmanya, Surya, Vittala.
 
-**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour. It looks for `subramanya`, which the catalog's `Subrahmanya` doesn't contain, so those bhajans get `other`.
-
+**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour. 
 **Deity CSS**: `.deity-pill.deity-<slug>` gives color-coded pills. Dark-mode overrides exist. Search `css/style.css` for `.deity-ganesha` to find the light and dark definitions, and the `.deity-fill-*` bar colours.
 
 **Ganesha first-bhajan convention**: If no Ganesha bhajan is in the session yet, a dashed placeholder shows at position 1. Enforced in `_sessionBhajansHTML()` and the add-bhajan flow.
@@ -119,7 +118,7 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 ## Firebase
 
 Project: `melody-miracle`, region: `asia-southeast1`.
-DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
+DB paths: `melody-miracle/series/<id>/{meta,members,admins,editors,sync,invited,requests,funds}`, `melody-miracle/series_pat/<id>`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/series/<id>/rooms/<roomCode>/{state,observers}` (live sessions, members only; `roomPath()` in live.js), `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`, `.../playlist`, `melody-miracle/config/github_pat` (app admin only).
 
 The config object is repeated in `auth.js`, `live.js`, `series.js`, `favourites.js` and `funds-live.js`; all share one app via `getApps()`. The SDK (10.12.0) is imported from `www.gstatic.com`, so the app doesn't start where that host is blocked: stub those URLs to test there. Only `auth.js` signs anyone in (Google popup).
 
@@ -161,7 +160,7 @@ The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every
 1. Local draft → `localStorage` (key: `bm-draft-session:<seriesId>`)
 2. Completed sessions → `localStorage` cache (key: `bm-sessions-v2:<seriesId>`) + `data/series/<slug>.json` committed to GitHub via `GitHubStore` (requires a PAT stored in localStorage)
    - Every `save()` records the session's pre-edit copy in `bm-pending-sessions` until a commit succeeds (`session-sync.js`); on load or a 409 the edits are merged onto the GitHub copy (per field and per bhajan entry, local wins a tie). Backfills pass `{ migration: true }` so they don't count as edits.
-   - Deletions made while synced wait in `bm-pending-deletes` until a commit succeeds. `bm-synced-ids` lists every id the device has seen on GitHub: a cached session that was seen there but is gone now was deleted elsewhere, so it is dropped rather than re-uploaded (unless it has unsent edits). Never re-`save()` sessions missing after a load — that resurrects them.
+   - Deletions made while synced wait in `bm-pending-deletes` until a commit succeeds. `bm-synced-ids` lists every id the device has seen on GitHub: a cached session that was seen there but is gone now was deleted elsewhere, so it is dropped rather than re-uploaded (unless it has unsent edits). Never re-`save()` sessions missing after a load — that resurrects them. Without sync, a session that is on GitHub can't be deleted (`isShared()`): it would come back with the next load.
    - Edits in the detail view are saved `{ local: true }` and uploaded by **Done**, **↑ Save** or leaving the page (`syncPending()`); any left over upload on the next load.
 3. Live sync → Firebase Realtime DB (host writes, observers read)
 
@@ -192,10 +191,10 @@ There are no tests, linter or CI. Serve the folder (`python3 -m http.server`) an
 ### Session identity
 `id` and `roomCode` are both set to `_roomCode(date)` → `<seriesId>-YYYY-MM-DD`. The series id is `seriesId(name)`: `name.toLowerCase().replace(/[^a-z0-9]/g,'')`. Same series + same date always produces the same ID; creating a duplicate is blocked with a redirect to the existing session.
 
-The check compares **ids, not dates**. Only sessions created under the current scheme have such an id: most of the first series' history uses older ones (`weekendbhaja-YYYY-MM-DD`, `s_…`), so a second session on one of those dates isn't blocked. Nor do id and date always agree: **Start** sets `date` to today and dates can be edited, but the id never changes. Read `date` for the date; never parse it from the id.
+Check for an existing session with `sessions.onDate(date)`, not only by id: most of the first series' history has older ids (`weekendbhaja-YYYY-MM-DD`, `s_…`). Nor do id and date always agree: **Start** sets `date` to today and dates can be edited, but the id never changes. Read `date` for the date; never parse it from the id.
 
 ### Multiple sessions per series
-- **Same series, same date**: blocked when the existing session has the current id format (see above).
+- **Same series, same date**: blocked, both when creating one and when changing a session's date (`onDate()`).
 - **Same series, different dates**: fully allowed — no limit. Each session gets its own Firebase node and its own row in the series' file.
 
 ### Session form date constraints
@@ -235,7 +234,8 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 
 ### Host vs observer
 - **Host**: set by calling `live.host()`. Has exclusive control over Start/End/Discard/Background buttons and wake-lock. Writes all state changes to Firebase.
-- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over; the previous host isn't told and stays host too. When one of the two ends the session, the claimer's screen closes but the original host's doesn't. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can call `claimHost()` to take over; the previous host isn't told and stays host too. When one of the two ends or discards the session, the other's screen closes (`_onEndedElsewhere()`): after an end, a device with GitHub sync also saves the session; after a discard, the original host keeps its draft. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- `end()` and `leave()` stop listening before they write, so an `ended` or missing room always means someone else did it. Keep that order.
 - Every edit writes the whole `state`, so when two people edit at once the last write wins.
 - Firebase rules do not enforce host/observer roles at the transport layer — gating is UI-only in app.js.
 

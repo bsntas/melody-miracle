@@ -101,7 +101,7 @@ Bhajans are grouped by deity and displayed with colour-coded pills:
 | Rama | `rama` | Green |
 | Krishna / Govinda | `krishna` | Violet |
 | Hanuman / Anjaneya | `hanuman` | Orange |
-| Murugan | `murugan` | Yellow (bhajans filed under "Subrahmanya" currently show as Muted) |
+| Murugan / Subrahmanya | `murugan` | Yellow |
 | Ayyappa | `ayyappa` | Light green |
 | Everything else | `other` | Muted |
 
@@ -113,7 +113,7 @@ Bhajans are grouped by deity and displayed with colour-coded pills:
 
 Each session has a deterministic ID from its series name and date (`series-slug-YYYY-MM-DD`). This means:
 
-- **Same series, same date** → blocked; the app redirects to the existing session. (Older sessions with a different ID format aren't caught.)
+- **Same series, same date** → blocked; the app redirects to the existing session.
 - **Same series, different dates** → fully allowed. Each date produces a separate session.
 
 You can set up sessions for future dates (next Sunday, next month) in advance. Only one session can be **actively in setup or playing** at a time per browser, but others can be backgrounded.
@@ -150,6 +150,6 @@ After changing any file in `js/` or `css/style.css`, bump the version strings in
 
 ## Firebase setup
 
-Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). Publish them again whenever the file changes: without them, series don't open and the series list doesn't load.
+Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). Publish them again whenever the file changes: without them, series don't open, live sessions don't start and the series list doesn't load.
 
 The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object in `js/auth.js`, `js/live.js`, `js/series.js`, `js/favourites.js` and `js/funds-live.js`, and update the Realtime Database paths accordingly.

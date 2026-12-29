@@ -1,4 +1,4 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, scoped } from './session-sync.js?v=20261229.5';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.6';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -326,7 +326,7 @@ export class SessionStore {
     if (!this.series) return [];
     try {
       const raw = localStorage.getItem(scoped(STORAGE_KEY));
-      return raw ? JSON.parse(raw) : [];
+      return raw ? withIds(JSON.parse(raw), this.series.id) : [];
     } catch {
       return [];
     }
@@ -343,8 +343,10 @@ export class SessionStore {
       const res = await fetch(`./${seriesPath(this.series)}`, { signal: abort.signal, ...(force ? { cache: 'no-store' } : {}) });
       clearTimeout(timer);
       if (!res.ok) return false;
-      const remote = await res.json();
-      if (!Array.isArray(remote) || !remote.length) return false;
+      const file = await res.json();
+      if (!Array.isArray(file) || !file.length) return false;
+      const remote = withIds(file, this.series.id);
+      this._sharedIds = new Set(remote.map(s => String(s.id)));
       // Remote (GitHub) wins on ID conflict, unless this device has edits GitHub
       // hasn't got; keep any local-only sessions too
       const kept = applyDeletes(remote, this._sessions);
@@ -370,6 +372,11 @@ export class SessionStore {
   all() { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
 
   get(id) { return this._sessions.find(s => s.id === id) || null; }
+
+  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
+
+  // On GitHub, so deleting it here alone wouldn't last: the next load brings it back
+  isShared(id) { return this._sharedIds ? this._sharedIds.has(String(id)) : wasSeen(id); }
 
   save(session, { migration = false } = {}) {
     const idx = this._sessions.findIndex(s => s.id === session.id);
@@ -598,7 +605,7 @@ export class SessionStore {
 
   // Return pitch a singer used for a specific bhajan
   singerBhajanPitch(singerName, bhajanId) {
-    for (const s of [...this._sessions].reverse()) {
+    for (const s of this.all()) { // newest first: the pitch they last used
       const e = (s.bhajans || []).find(e =>
         (e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.bhajan_id === bhajanId);
       if (e?.pitch) return e.pitch;
