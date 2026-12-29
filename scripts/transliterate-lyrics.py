@@ -24,6 +24,8 @@ import time
 import urllib.parse
 import urllib.request
 
+from catalog import save_catalog
+
 BHAJANS = 'bhajans'
 CATALOG = 'data/bhajans.json'
 DICT_DIR = os.path.join(os.path.dirname(__file__), 'translit')
@@ -286,8 +288,7 @@ def main(argv):
         b.pop('lyrics_script', None), b.pop('lyrics_native', None)
         if b['id'] in native:
             b['lyrics_script'], b['lyrics_native'] = native[b['id']]
-    with open(CATALOG, 'w', encoding='utf-8') as f:
-        json.dump(catalog, f, ensure_ascii=False, indent=2)
+    save_catalog(catalog, CATALOG)
     print(f'{len(native)} bhajans with native lyrics in {CATALOG}', file=sys.stderr)
 
 

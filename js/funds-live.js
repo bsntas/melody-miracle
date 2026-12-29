@@ -12,25 +12,10 @@
 // stored as a comma-separated string.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
-  getDatabase, ref, push, set, remove, update, onValue,
+  ref, push, set, remove, update, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-
-const FIREBASE_CONFIG = {
-  apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
-  authDomain:        'melody-miracle.firebaseapp.com',
-  databaseURL:       'https://melody-miracle-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId:         'melody-miracle',
-  storageBucket:     'melody-miracle.firebasestorage.app',
-  messagingSenderId: '26737059113',
-  appId:             '1:26737059113:web:dd9019a0ca7f9968be0338',
-};
-
-function _getDb() {
-  const app = getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG);
-  return getDatabase(app);
-}
+import { getDb } from './firebase.js?v=20261229.10';
 
 const _byId = list => Object.fromEntries((list || []).map(({ id, ...rest }) => [id, rest]));
 const _list = val => Object.entries(val || {}).map(([id, v]) => ({ ...v, id }));
@@ -70,7 +55,7 @@ export class FundsLive {
   // The promise resolves after the first one.
   listen(onChange) {
     return new Promise((resolve, reject) => {
-      this._unsub = onValue(ref(_getDb(), this._base), snap => {
+      this._unsub = onValue(ref(getDb(), this._base), snap => {
         const val = snap.val() || {};
         this._saved = encodeFunds(decodeFunds(val));
         onChange(decodeFunds(val), _list(val.pending));
@@ -95,19 +80,19 @@ export class FundsLive {
       }
     }
     if (receipt) changes[`pending/${receipt}`] = null; // approved: gone in the same write
-    if (Object.keys(changes).length) await update(ref(_getDb(), this._base), changes);
+    if (Object.keys(changes).length) await update(ref(getDb(), this._base), changes);
   }
 
   // Member submits a pending payment receipt.
   async submitPayment(data) {
-    const r = push(ref(_getDb(), `${this._base}/pending`));
+    const r = push(ref(getDb(), `${this._base}/pending`));
     await set(r, { ...data, id: r.key });
     return r.key;
   }
 
   // Remove a pending entry after approve or reject.
   async removePending(id) {
-    await remove(ref(_getDb(), `${this._base}/pending/${id}`));
+    await remove(ref(getDb(), `${this._base}/pending/${id}`));
   }
 
   destroy() {

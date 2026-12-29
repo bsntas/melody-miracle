@@ -11,15 +11,9 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.6';
-import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.9';
-
-function _localDate(d) {
-  const y = d.getFullYear();
-  const m = String(d.getMonth() + 1).padStart(2, '0');
-  const day = String(d.getDate()).padStart(2, '0');
-  return `${y}-${m}-${day}`;
-}
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.10';
+import { SessionBase } from './session-base.js?v=20261229.10';
+import { seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261229.10';
 
 const OWNER         = 'bsntas';
 const REPO          = 'melody-miracle';
@@ -30,14 +24,9 @@ const CACHE_KEY     = 'bm-sessions-v2';          // same key as SessionStore
 const PAT_KEY       = 'bm-github-pat';
 const SYNC_META_KEY = 'bm-sync-meta';
 
-export class GitHubStore {
-  // The app points this at the catalog (titleOf = id → current title), so
-  // stats show a retitled bhajan's new title rather than the one saved with the entry
-  _title(e) {
-    return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
-  }
-
+export class GitHubStore extends SessionBase {
   constructor(pat, series) {
+    super();
     this._pat          = pat;
     this.series        = series;                    // { id, name }
     this._path         = seriesPath(series);
@@ -100,10 +89,6 @@ export class GitHubStore {
 
   // ── CRUD ─────────────────────────────────────────────────────────────────────
 
-  all()  { return [...this._sessions].sort((a, b) => b.date.localeCompare(a.date)); }
-  get(id) { return this._sessions.find(s => s.id === id) || null; }
-  onDate(date) { return this._sessions.find(s => s.date === date) || null; }
-
   // local:true → write to localStorage only; caller must call commitNow() or
   // syncPending() when ready. migration:true → a data backfill, not a user's edit.
   save(session, { local = false, migration = false } = {}) {
@@ -159,259 +144,6 @@ export class GitHubStore {
     this.syncPending();
     const until = Date.now() + ms;
     while (this._busy && Date.now() < until) await new Promise(r => setTimeout(r, 100));
-  }
-
-  // Draft (session in progress) — local only, no commit needed
-  saveDraft(s)  { try { localStorage.setItem(scoped('bm-draft-session'), JSON.stringify(s)); } catch {} }
-  getDraft()    { try { return JSON.parse(localStorage.getItem(scoped('bm-draft-session'))); } catch { return null; } }
-  clearDraft()  { try { localStorage.removeItem(scoped('bm-draft-session')); } catch {} }
-
-  // ── Analytics (identical to SessionStore) ────────────────────────────────────
-
-  stats() {
-    const sessions      = this._sessions;
-    const total         = sessions.length;
-    const allBhajans    = sessions.flatMap(s => s.bhajans || []);
-    const totalBhajans  = allBhajans.length;
-    const singers       = new Set(sessions.flatMap(s => s.singers || []));
-    const now           = new Date();
-    const monthStart    = _localDate(new Date(now.getFullYear(), now.getMonth(), 1));
-    const thisMonth     = sessions.filter(s => s.date >= monthStart).length;
-    return { total, totalBhajans, singers: singers.size, thisMonth };
-  }
-
-  topBhajans(n = 10) {
-    const counts = {}; const titles = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || [])) {
-        counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-        titles[e.bhajan_id] = this._title(e);
-      }
-    return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,n)
-      .map(([id,count])=>({ id, title: titles[id], count }));
-  }
-
-  bhajanSungCounts() {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        if (e.bhajan_id) counts[e.bhajan_id] = (counts[e.bhajan_id] || 0) + 1;
-    return counts;
-  }
-
-  bhajanHistory(bhajanId) {
-    const rows = [];
-    for (const s of [...this._sessions].sort((a,b) => b.date.localeCompare(a.date))) {
-      for (const e of (s.bhajans || [])) {
-        if (e.bhajan_id === bhajanId) {
-          rows.push({
-            date: s.date,
-            sessionLabel: s.label || '',
-            singer: e.singers?.join(' · ') || e.singer || '',
-            pitch_indian: e.pitch_indian || '',
-            pitch_western: e.pitch_western || '',
-          });
-        }
-      }
-    }
-    return rows;
-  }
-
-  topSingers(n = 10) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        for (const name of (e.singers || (e.singer ? [e.singer] : [])))
-          counts[name] = (counts[name] || 0) + 1;
-    return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,n)
-      .map(([name,count])=>({ name, count }));
-  }
-
-  deityDistribution(fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || []))
-        if (e.bhajan_deity)
-          e.bhajan_deity.split(/[,/]/).map(d=>d.trim()).filter(Boolean)
-            .forEach(d => { counts[d] = (counts[d]||0)+1; });
-    }
-    return Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,8)
-      .map(([name,count])=>({ name, count }));
-  }
-
-  activityLast30Days() {
-    const days = {};
-    const now = new Date();
-    for (let i = 29; i >= 0; i--) {
-      const d = new Date(now); d.setDate(d.getDate()-i);
-      days[_localDate(d)] = 0;
-    }
-    for (const s of this._sessions)
-      if (days[s.date] !== undefined) days[s.date]++;
-    return Object.entries(days).map(([date,count])=>({ date, count }));
-  }
-
-  activityByWeek(n = 16) {
-    const now = new Date();
-    const dow = now.getDay(); // 0=Sun … 6=Sat
-    const thisMonday = new Date(now);
-    thisMonday.setDate(now.getDate() + (dow === 0 ? -6 : 1 - dow));
-    thisMonday.setHours(0, 0, 0, 0);
-
-    const fmt = d => d.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
-    const weeks = [];
-    for (let i = n - 1; i >= 0; i--) {
-      const monday = new Date(thisMonday);
-      monday.setDate(thisMonday.getDate() - i * 7);
-      const sunday = new Date(monday);
-      sunday.setDate(monday.getDate() + 6);
-      const startKey = _localDate(monday);
-      const endKey   = _localDate(sunday);
-      const month    = monday.toLocaleDateString('en-IN', { month: 'short' });
-      weeks.push({ startKey, endKey, label: fmt(monday), month, count: 0 });
-    }
-    for (const s of this._sessions) {
-      const w = weeks.find(w => s.date >= w.startKey && s.date <= w.endKey);
-      if (w) w.count += (s.bhajans || []).length;
-    }
-    return weeks;
-  }
-
-  activityByMonth(n = 12) {
-    const now = new Date();
-    const months = [];
-    for (let i = n - 1; i >= 0; i--) {
-      const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
-      const y = d.getFullYear(), mo = d.getMonth();
-      const startKey = `${y}-${String(mo + 1).padStart(2, '0')}-01`;
-      const endKey = _localDate(new Date(y, mo + 1, 0));
-      const label = d.toLocaleDateString('en-IN', { month: 'short', year: '2-digit' });
-      const month = d.toLocaleDateString('en-IN', { month: 'short' });
-      months.push({ startKey, endKey, label, month, count: 0 });
-    }
-    for (const s of this._sessions) {
-      const m = months.find(m => s.date >= m.startKey && s.date <= m.endKey);
-      if (m) m.count += (s.bhajans || []).length;
-    }
-    return months;
-  }
-
-  singerHistory(name) {
-    const hasSinger = e => (e.singers || (e.singer ? [e.singer] : [])).includes(name);
-    const sessions = this._sessions
-      .filter(s => (s.bhajans||[]).some(hasSinger))
-      .sort((a,b)=>b.date.localeCompare(a.date));
-    const bhajans = sessions.flatMap(s =>
-      (s.bhajans||[]).filter(hasSinger)
-        .map(e=>({ ...e, sessionDate: s.date, sessionLabel: s.label })));
-    const pitchCounts = {};
-    for (const e of bhajans) if (e.pitch) pitchCounts[e.pitch]=(pitchCounts[e.pitch]||0)+1;
-    const usualPitch = Object.entries(pitchCounts).sort((a,b)=>b[1]-a[1])[0]?.[0];
-    const bhajansById = {};
-    for (const e of bhajans) {
-      if (!bhajansById[e.bhajan_id])
-        bhajansById[e.bhajan_id]={ id:e.bhajan_id, title: this._title(e), count:0, lastPitch:e.pitch };
-      bhajansById[e.bhajan_id].count++;
-    }
-    return { sessions, bhajans, usualPitch, uniqueBhajans: Object.values(bhajansById).sort((a,b)=>b.count-a.count) };
-  }
-
-  singerUsualPitch(name) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans||[]))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.pitch)
-          counts[e.pitch]=(counts[e.pitch]||0)+1;
-    return Object.entries(counts).sort((a,b)=>b[1]-a[1])[0]?.[0]||null;
-  }
-
-  singerBhajanPitch(name, bhajanId) {
-    for (const s of this.all()) { // newest first: the pitch they last used
-      const e = (s.bhajans||[]).find(e=>
-        (e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_id===bhajanId);
-      if (e?.pitch) return e.pitch;
-    }
-    return null;
-  }
-
-  allSingerNames() {
-    const names = new Set();
-    for (const s of this._sessions)
-      (s.bhajans||[]).forEach(e =>
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(n => names.add(n)));
-    return [...names].sort();
-  }
-
-  allSingersWithStats(fromDate = null) {
-    const singers = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || []))
-        for (const name of (e.singers || (e.singer ? [e.singer] : []))) {
-          if (!singers[name]) singers[name] = { name, _sess: new Set(), bhajans: 0, deities: {}, pitches: {} };
-          singers[name]._sess.add(s.id);
-          singers[name].bhajans++;
-          if (e.bhajan_deity)
-            e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
-              .forEach(d => { singers[name].deities[d] = (singers[name].deities[d] || 0) + 1; });
-          if (e.pitch) singers[name].pitches[e.pitch] = (singers[name].pitches[e.pitch] || 0) + 1;
-        }
-    }
-    return Object.values(singers).map(s => ({
-      name: s.name, sessionCount: s._sess.size, bhajanCount: s.bhajans,
-      topDeity: Object.entries(s.deities).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-      deities: s.deities,
-      pitches: s.pitches,
-      usualPitch: Object.entries(s.pitches).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-    })).sort((a, b) => b.bhajanCount - a.bhajanCount);
-  }
-
-  singerDeityStats(name) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || []))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_deity)
-          e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
-            .forEach(d => { counts[d] = (counts[d] || 0) + 1; });
-    const total = Object.values(counts).reduce((a, b) => a + b, 0);
-    return Object.entries(counts).sort((a, b) => b[1] - a[1])
-      .map(([deity, count]) => ({ deity, count, pct: total ? Math.round(count / total * 100) : 0 }));
-  }
-
-  coSingers(name) {
-    const counts = {};
-    for (const s of this._sessions)
-      for (const e of (s.bhajans || [])) {
-        const names = e.singers || (e.singer ? [e.singer] : []);
-        if (names.includes(name)) names.forEach(n => { if (n !== name) counts[n] = (counts[n] || 0) + 1; });
-      }
-    return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 5)
-      .map(([name, count]) => ({ name, count }));
-  }
-
-  topBhajansFrom(n = 5, fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || [])) {
-        if (!e.bhajan_id) continue;
-        if (!counts[e.bhajan_id]) counts[e.bhajan_id] = { id: e.bhajan_id, title: this._title(e), count: 0 };
-        counts[e.bhajan_id].count++;
-      }
-    }
-    return Object.values(counts).sort((a, b) => b.count - a.count).slice(0, n);
-  }
-
-  topSingersFrom(n = 5, fromDate = null) {
-    const counts = {};
-    for (const s of this._sessions) {
-      if (fromDate && s.date < fromDate) continue;
-      for (const e of (s.bhajans || []))
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(name => { counts[name] = (counts[name] || 0) + 1; });
-    }
-    return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, n)
-      .map(([name, count]) => ({ name, count }));
   }
 
   // ── GitHub API ────────────────────────────────────────────────────────────────
@@ -515,7 +247,7 @@ export class GitHubStore {
 
       const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${BHAJANS_PATH}`, {
         message: `${message} [${new Date().toISOString().slice(0, 10)}]`,
-        content: btoa(unescape(encodeURIComponent(JSON.stringify(list, null, 2)))),
+        content: btoa(unescape(encodeURIComponent(catalogText(list)))),
         branch: BRANCH,
         sha,
       });

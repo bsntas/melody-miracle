@@ -34,6 +34,8 @@ from difflib import SequenceMatcher
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import lyrics_similarity, squash  # noqa: E402
 
+from catalog import save_catalog
+
 BHAJANS = 'bhajans'
 CATALOG = 'data/bhajans.json'
 CACHE = os.path.join('.youtube', 'descriptions')  # <video id>.json: {title, description}
@@ -237,8 +239,7 @@ def main():
             with open(path, 'w', encoding='utf-8') as f:
                 f.write(new)
             n_md += 1
-    with open(CATALOG, 'w', encoding='utf-8') as f:
-        json.dump(catalog, f, ensure_ascii=False, indent=2)
+    save_catalog(catalog, CATALOG)
     print(f'Updated {n_md} markdown files and {CATALOG}')
 
 

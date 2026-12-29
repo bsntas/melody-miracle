@@ -20,26 +20,12 @@
 //   melody-miracle/users/{uid}/playlist: { items: [bhajanId, …], updatedAt }
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
-  getDatabase, ref, set, remove, get, onValue,
+  ref, set, remove, get, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-
-const FIREBASE_CONFIG = {
-  apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
-  authDomain:        'melody-miracle.firebaseapp.com',
-  databaseURL:       'https://melody-miracle-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId:         'melody-miracle',
-  storageBucket:     'melody-miracle.firebasestorage.app',
-  messagingSenderId: '26737059113',
-  appId:             '1:26737059113:web:dd9019a0ca7f9968be0338',
-};
+import { getDb } from './firebase.js?v=20261229.10';
 
 const FAV_BASE = 'melody-miracle/users';
-
-function _getApp() {
-  return getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG);
-}
 
 export class FavouritesStore {
   constructor() {
@@ -51,7 +37,7 @@ export class FavouritesStore {
 
   async load(uid, onUpdate) {
     this._uid = uid;
-    this._db  = getDatabase(_getApp());
+    this._db  = getDb();
     const favRef = ref(this._db, `${FAV_BASE}/${uid}/favourites`);
 
     // One-time read so favourites are available immediately
@@ -110,7 +96,7 @@ export class PlaylistStore {
   async load(uid, onUpdate) {
     this.unload();
     this.uid  = uid;
-    this._ref = ref(getDatabase(_getApp()), `${FAV_BASE}/${uid}/playlist`);
+    this._ref = ref(getDb(), `${FAV_BASE}/${uid}/playlist`);
     const items = PlaylistStore._items((await get(this._ref)).val());
     this._unsub = onValue(this._ref, snap => onUpdate?.(PlaylistStore._items(snap.val())));
     return items;

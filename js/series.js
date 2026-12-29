@@ -33,20 +33,10 @@
 // series from before it existed get listed the next time a member opens the app.
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
-  getDatabase, ref, get, update, onValue,
+  ref, get, update, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-
-const FIREBASE_CONFIG = {
-  apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
-  authDomain:        'melody-miracle.firebaseapp.com',
-  databaseURL:       'https://melody-miracle-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId:         'melody-miracle',
-  storageBucket:     'melody-miracle.firebasestorage.app',
-  messagingSenderId: '26737059113',
-  appId:             '1:26737059113:web:dd9019a0ca7f9968be0338',
-};
+import { getDb } from './firebase.js?v=20261229.10';
 
 const ROOT = 'melody-miracle';
 
@@ -71,7 +61,7 @@ export class SeriesDirectory {
   // user: null when signed out, which only allows watchList()
   constructor(user) {
     this.user = user;
-    this._db  = getDatabase(getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG));
+    this._db  = getDb();
   }
 
   _ref(path = '') { return ref(this._db, path ? `${ROOT}/${path}` : ROOT); }

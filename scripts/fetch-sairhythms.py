@@ -21,6 +21,8 @@ import time
 import urllib.parse
 import urllib.request
 
+from catalog import save_catalog
+
 BASE = 'https://sairhythms.sathyasai.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
 DELAY = 1.0  # seconds between requests — be polite to the site
@@ -237,8 +239,7 @@ def merge_into_catalog(slugs, catalog='data/bhajans.json'):
             key = b['title'].lower()
             pos = next((i for i, x in enumerate(data) if x['title'].lower() > key), len(data))
             data.insert(pos, b)
-    with open(catalog, 'w', encoding='utf-8') as f:
-        json.dump(data, f, ensure_ascii=False, indent=2)
+    save_catalog(data, catalog)
     print(f'Merged {len(slugs)} into {catalog} ({len(data)} bhajans)')
 
 

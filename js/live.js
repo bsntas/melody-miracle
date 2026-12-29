@@ -32,44 +32,18 @@
 //     Under the series so the rules can keep rooms to its members.
 //     (no onDisconnect on observers — a backgrounded device must not reduce the count)
 //
-// ─── One-time Firebase setup ─────────────────────────────────────────────────
-// 1. Create a project at https://console.firebase.google.com
-// 2. Build → Realtime Database → Create Database (any region, start in locked mode)
-// 3. Go to the Rules tab and replace what's there with firebase-access-rules.json.
-// 4. Project Settings → General → Your apps → Add web app → copy values below.
-//    The API key is intentionally public; security is enforced by the DB rules above.
-//    Note: databaseURL uses a regional subdomain for non-US databases, e.g.
-//    https://<projectId>-default-rtdb.asia-southeast1.firebasedatabase.app
-// ─────────────────────────────────────────────────────────────────────────────
-const FIREBASE_CONFIG = {
-  apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
-  authDomain:        'melody-miracle.firebaseapp.com',
-  databaseURL:       'https://melody-miracle-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId:         'melody-miracle',
-  storageBucket:     'melody-miracle.firebasestorage.app',
-  messagingSenderId: '26737059113',
-  appId:             '1:26737059113:web:dd9019a0ca7f9968be0338',
-};
 // ─────────────────────────────────────────────────────────────────────────────
 
-import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
-  getDatabase, ref, set, push, remove, get,
+  ref, set, push, remove, get,
   onValue, onChildAdded, onChildRemoved, runTransaction,
   goOffline, goOnline,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { mergeSession } from './session-sync.js?v=20261229.6';
+import { getDb } from './firebase.js?v=20261229.10';
+import { mergeSession } from './session-sync.js?v=20261229.10';
 
 // roomCode is <seriesId>-YYYY-MM-DD (app.js _roomCode)
 const roomPath = code => `melody-miracle/series/${code.replace(/-\d{4}-\d{2}-\d{2}$/, '')}/rooms/${code}`;
-
-function _getDb() {
-  if (FIREBASE_CONFIG.apiKey.startsWith('REPLACE_')) {
-    throw new Error('Firebase not configured — fill in FIREBASE_CONFIG in js/live.js');
-  }
-  const app = getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG);
-  return getDatabase(app);
-}
 
 // The way Firebase keeps a value: sorted keys, nothing null or empty. Edits are
 // compared in this form, so a missing field and a null one count as the same.
@@ -144,7 +118,7 @@ export class LiveSession {
     this._pendingInit = true; // queue edits until the get/write resolves
 
     try {
-      this._db       = _getDb();
+      this._db       = getDb();
       const db       = this._db;
       const sessRef  = ref(db, roomPath(code));
       this._stateRef = ref(db, `${roomPath(code)}/state`);
@@ -196,7 +170,7 @@ export class LiveSession {
       this.isHost   = false;
 
       try {
-        this._db = _getDb();
+        this._db = getDb();
       } catch (e) {
         reject(new Error(e.message));
         return;
@@ -365,7 +339,7 @@ export class LiveSession {
   // ── Static: the room as it is now, or null ({ state, host, observers }) ───
   // Rejects when offline.
   static async peek(roomCode) {
-    return (await get(ref(_getDb(), roomPath(roomCode)))).val();
+    return (await get(ref(getDb(), roomPath(roomCode)))).val();
   }
 
   // ── Static: remove an orphaned Firebase session node ─────────────────────
@@ -375,8 +349,8 @@ export class LiveSession {
   static async cleanupOrphan(roomCode, uid) {
     if (!roomCode) return null;
     try {
-      const room = ref(_getDb(), roomPath(roomCode));
-      const host = (await get(ref(_getDb(), `${roomPath(roomCode)}/host`))).val();
+      const room = ref(getDb(), roomPath(roomCode));
+      const host = (await get(ref(getDb(), `${roomPath(roomCode)}/host`))).val();
       if (host?.uid && host.uid !== uid) return host;
       await remove(room);
     } catch { /* non-critical */ }
@@ -496,7 +470,7 @@ export class LiveSession {
 export async function listOpenSessions(roomCodes) {
   if (!roomCodes.length) return [];
   let db;
-  try { db = _getDb(); } catch { return []; }
+  try { db = getDb(); } catch { return []; }
 
   const results = await Promise.allSettled(
     roomCodes.map(async code => {

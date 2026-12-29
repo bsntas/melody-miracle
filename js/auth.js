@@ -1,4 +1,3 @@
-import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
   getAuth,
   GoogleAuthProvider,
@@ -7,32 +6,18 @@ import {
   onAuthStateChanged,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js';
 import {
-  getDatabase, ref, get, set,
+  ref, get, set,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-
-const FIREBASE_CONFIG = {
-  apiKey:            'AIzaSyB5ljPjYYHikxCZMFMa41oYHOHO41EeKso',
-  authDomain:        'melody-miracle.firebaseapp.com',
-  databaseURL:       'https://melody-miracle-default-rtdb.asia-southeast1.firebasedatabase.app',
-  projectId:         'melody-miracle',
-  storageBucket:     'melody-miracle.firebasestorage.app',
-  messagingSenderId: '26737059113',
-  appId:             '1:26737059113:web:dd9019a0ca7f9968be0338',
-};
+import { getApp, getDb } from './firebase.js?v=20261229.10';
 
 const PROFILE_BASE  = 'melody-miracle/users';
 const CONFIG_BASE   = 'melody-miracle/config';
 const ADMIN_EMAIL   = 'basantanickal13@gmail.com';
 
-function _getApp() {
-  return getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG);
-}
-
 export class AuthManager {
   constructor(onUserChange) {
-    const app  = _getApp();
-    this._auth = getAuth(app);
-    this._db   = getDatabase(app);
+    this._auth = getAuth(getApp());
+    this._db   = getDb();
     this._user = null;
     onAuthStateChanged(this._auth, user => {
       this._user = user;

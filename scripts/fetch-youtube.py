@@ -44,6 +44,8 @@ import urllib.request
 
 from bhajan_match import build_index, match, replace_section
 
+from catalog import save_catalog
+
 BHAJANS = 'bhajans'
 CATALOG = 'data/bhajans.json'
 UNMATCHED = '.youtube-unmatched.tsv'
@@ -267,8 +269,7 @@ def main():
             b['videos'] = matched[b['id']]
         else:
             b.pop('videos', None)
-    with open(CATALOG, 'w', encoding='utf-8') as f:
-        json.dump(catalog, f, ensure_ascii=False, indent=2)
+    save_catalog(catalog, CATALOG)
     print(f'Updated {changed} markdown files and {CATALOG}')
 
 

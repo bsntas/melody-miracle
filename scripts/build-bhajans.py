@@ -12,6 +12,8 @@ import re
 import json
 import sys
 
+from catalog import save_catalog
+
 
 # ## Audio section headings -> track type (see fetch-sairhythms.py); the last three
 # come from the ## Media Centre section (fetch-mediacentre.py)
@@ -221,8 +223,7 @@ def main():
     bhajans.sort(key=lambda b: b['title'].lower())
 
     output_path = 'data/bhajans.json'
-    with open(output_path, 'w', encoding='utf-8') as f:
-        json.dump(bhajans, f, ensure_ascii=False, separators=(',', ':'))
+    save_catalog(bhajans, output_path)
 
     size_kb = os.path.getsize(output_path) / 1024
     print(f'Generated {len(bhajans)} bhajans → {output_path} ({size_kb:.0f} KB)'
