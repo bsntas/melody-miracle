@@ -4,6 +4,7 @@ Open items from the app review of December 2026, most important first. Remove an
 
 ## To do by hand
 
+- [ ] Publish `firebase-access-rules.json` in the Firebase console again: it now checks submitted receipts.
 - [ ] Delete the unused `melody-miracle/sessions` data in the Firebase console.
 - [ ] Check that Google is the only sign-in method enabled in Firebase Authentication.
 - [ ] Try one live session with two phones (edit at the same time, then **Claim host**), and one bhajan edit (it should appear on GitHub).
@@ -11,7 +12,6 @@ Open items from the app review of December 2026, most important first. Remove an
 ## Security
 
 - [ ] Narrow what the shared GitHub token can reach. Preferred: move history and catalog to a separate data repo. **Needs a decision.**
-- [ ] Validate `funds/pending` entries in the Firebase rules.
 
 ## UI/UX
 

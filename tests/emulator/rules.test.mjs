@@ -53,3 +53,55 @@ test('live rooms and series', async t => {
   );
   await t.test('no writing to a deleted series room', () => assertFails(set(ref(m, R + '/state'), S)));
 });
+
+test('receipts waiting for the cashier', async t => {
+  const { env, stop } = await startDatabase();
+  t.after(stop);
+  const FUNDS = 'melody-miracle/series/abc/funds';
+  await env.withSecurityRulesDisabled(c =>
+    set(ref(c.database(), 'melody-miracle/series/abc'), {
+      meta: { name: 'ABC', createdBy: 'm' },
+      members: { m: { name: 'M' }, m2: { name: '2' } },
+      admins: { m: true },
+      funds: { settings: { cashier: 'm@x.com', rate: 100 }, households: { h1: { name: 'H1', since: '2026-01-03' } } },
+    }),
+  );
+  const db = u => env.authenticatedContext(u, { email: `${u}@x.com` }).database();
+  const cashier = db('m'), member = db('m2');
+  // What FundsLive.submitPayment() sends
+  const receipt = {
+    id: 'p1', household: 'h1', member: 'Two', memberEmail: 'm2@x.com', amount: 200, date: '2026-12-26', transactionId: 'UTR 1',
+    note: null, weeks: ['2026-12-19', '2026-12-26'], submittedAt: new Date().toISOString(), submittedBy: 'm2@x.com',
+  };
+  const send = (more, who = member, id = 'p1') => set(ref(who, `${FUNDS}/pending/${id}`), { ...receipt, id, ...more });
+
+  const refused = {
+    'in the name of someone else': { submittedBy: 'm@x.com' },
+    "with someone else's email": { memberEmail: 'm@x.com' },
+    "with another receipt's id": { id: 'p2' },
+    'for a house that is not there': { household: 'h9' },
+    'without an amount': { amount: null },
+    'with a negative amount': { amount: -5 },
+    'with text as the amount': { amount: '100' },
+    'with an enormous amount': { amount: 1e9 },
+    'without a transaction id': { transactionId: '' },
+    'with a very long note': { note: 'x'.repeat(501) },
+    'with a date that is no date': { date: 'soon' },
+    'with weeks that are no weeks': { weeks: 'all' },
+    'with a week that is no date': { weeks: ['x'] },
+    'with a time that is no time': { submittedAt: 'now' },
+    'with anything else in it': { approvedBy: 'm@x.com' },
+  };
+  for (const [name, more] of Object.entries(refused)) await t.test(`refused ${name}`, () => assertFails(send(more)));
+  await t.test('refused from an outsider', () => assertFails(send({ memberEmail: 'z@x.com', submittedBy: 'z@x.com' }, db('z'))));
+  await t.test('accepted as the app sends it', () => assertSucceeds(send({})));
+  await t.test('accepted with a note and no weeks', () => assertSucceeds(send({ note: 'Thanks', weeks: [] }, member, 'p2')));
+  await t.test('a sent receipt cannot be changed or taken back', async () => {
+    await assertFails(send({ amount: 300 }));
+    await assertFails(remove(ref(member, `${FUNDS}/pending/p1`)));
+  });
+  await t.test('the cashier approves one and rejects the other', async () => {
+    await assertSucceeds(update(ref(cashier, FUNDS), { 'payments/r_p1': { household: 'h1', amount: 200 }, 'pending/p1': null }));
+    await assertSucceeds(remove(ref(cashier, `${FUNDS}/pending/p2`)));
+  });
+});

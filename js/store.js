@@ -1,5 +1,5 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.10';
-import { SessionBase, localDate } from './session-base.js?v=20261229.10';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.11';
+import { SessionBase, localDate } from './session-base.js?v=20261229.11';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.

@@ -36,7 +36,7 @@
 import {
   ref, get, update, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getDb } from './firebase.js?v=20261229.10';
+import { getDb } from './firebase.js?v=20261229.11';
 
 const ROOT = 'melody-miracle';
 

@@ -11,9 +11,9 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.10';
-import { SessionBase } from './session-base.js?v=20261229.10';
-import { seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261229.10';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.11';
+import { SessionBase } from './session-base.js?v=20261229.11';
+import { seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261229.11';
 
 const OWNER         = 'bsntas';
 const REPO          = 'melody-miracle';
