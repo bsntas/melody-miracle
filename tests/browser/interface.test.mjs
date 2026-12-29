@@ -1,5 +1,5 @@
 // Keyboard, dialogs and messages
-import { check, click, focusOf, goTo, hostWith, idsAt, open, openModals, seed, SERIES_ID, useBrowser, wait } from './app.mjs';
+import { check, click, focusOf, goTo, hashOf, hostWith, idsAt, open, openModals, seed, SERIES_ID, useBrowser, wait } from './app.mjs';
 
 useBrowser();
 
@@ -259,4 +259,13 @@ check('Subrahmanya has its own colour', async () => {
     ...new Set(e.filter(x => /^Subrahmanya/.test(x.textContent.trim())).map(x => x.className)),
   ]);
   return { ok: c.length > 0 && c.every(x => /murugan/.test(x)), c };
+});
+
+check('a mistyped link opens the dashboard, and never breaks', async () => {
+  const p = await open();
+  await goTo(p, '#nowhere');
+  const at = [await hashOf(p), await p.$$eval('.view.active', all => all.map(v => v.id).join())];
+  await goTo(p, '#singer/%E0%A4%A');
+  await goTo(p, '#bhajan/%E0%A4%A');
+  return { ok: at.join() === '#dashboard,view-dashboard' && !p.errors.length, at, errors: p.errors };
 });

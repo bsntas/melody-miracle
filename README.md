@@ -25,7 +25,7 @@ Vanilla JS · No framework · No build step · ES modules · Firebase (Realtime 
 
 ## Getting started
 
-Open `index.html` in a browser (or serve the directory with any static server). No build step required.
+Serve the directory with any static server and open it there. No build step required. (Opening `index.html` as a file doesn't work: browsers block ES modules from `file://`.)
 
 ```
 npx serve .

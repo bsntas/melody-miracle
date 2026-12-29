@@ -8,6 +8,19 @@
 export const AARTI_ID = 'om-jai-jagadeesha-harey';
 export const _isAutoAarti = e => !!e.autoAarti || e.bhajan_id === 'mangala-aarati';
 
+// ─── Singers of a session's entries ────────────────────────────────────────────
+// Old entries have one `singer`
+export const entrySingers = e => e.singers || (e.singer ? [e.singer] : []);
+const _allSingers = bhajans => new Set((bhajans || []).flatMap(entrySingers));
+
+// A saved session with other entries, its own list of singers following them. Someone
+// listed there without an entry stays: old sessions have those.
+export function withBhajans(session, bhajans) {
+  const before = _allSingers(session.bhajans), now = _allSingers(bhajans);
+  const singers = [...new Set([...(session.singers || []).filter(n => !before.has(n) || now.has(n)), ...now])];
+  return { ...session, bhajans, singers };
+}
+
 // ─── Song types ────────────────────────────────────────────────────────────────
 // bhajan.type, from Sai Rhythms tags (scripts/build-bhajans.py song_type); missing = bhajan
 export const SONG_TYPES = {

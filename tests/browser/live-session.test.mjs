@@ -1,5 +1,5 @@
 // Hosting and joining a live session, and what others do to it meanwhile
-import { check, click, day, dbGet, dbSet, dialog, entry, goTo, host, hostWith, idsAt, open, ROOM as code, ROOMS, SERIES_ID, sessionText, stored, toast, TODAY, useBrowser, wait } from './app.mjs';
+import { acceptNoSync, check, click, day, dbGet, dbSet, dialog, entry, goTo, history, host, hostWith, idsAt, open, openModals, ROOM as code, ROOMS, SERIES_ID, sessionText, stored, toast, TODAY, useBrowser, wait } from './app.mjs';
 
 useBrowser();
 
@@ -501,4 +501,132 @@ check('bhajans are reordered with the arrow keys, and by dragging', async () => 
       && r.dragged === 'e1,e2,e3,e0',
     ...r, errors: p.errors,
   };
+});
+
+const askToEnd = async page => {
+  await click(page, '#btn-end-session');
+  await wait(page, 300);
+  await acceptNoSync(page);
+};
+const theirRoom = label => ({
+  state: { id: code, roomCode: code, label, date: TODAY, status: 'live', phase: 'setup', createdAt: 'x', bhajans: [entry('e0')] },
+  host: { id: 'zz', uid: 'u2', name: 'Ravi' },
+});
+
+check("joining someone else's session leaves this device's draft alone", async () => {
+  const p = await open();
+  await p.evaluate(([key, id, date]) => localStorage.setItem(key, JSON.stringify({
+    id, roomCode: id, label: 'My draft', date, status: 'live', phase: 'setup', bhajans: [{ id: 'x', bhajan_id: 'sai-shankara', bhajan_title: 'Sai Shankara' }],
+  })), [`bm-draft-session:${SERIES_ID}`, `${SERIES_ID}-${day(2)}`, day(2)]);
+  await dbSet(p, `${ROOMS}/${code}`, theirRoom('Theirs'));
+  await goTo(p, '#session');
+  await click(p, '.open-session-card');
+  await wait(p, 800);
+  await click(p, '#btn-live-back');
+  await wait(p);
+  const kept = (await draft(p))?.label;
+  // Hosting another one moves it to My Sessions, bhajans and all
+  await dbSet(p, `${ROOMS}/${code}`, null);
+  await p.evaluate(() => document.querySelector('[data-own-leave]').click());
+  await wait(p);
+  if (await p.isVisible('#btn-mconfirm-ok')) await click(p, '#btn-mconfirm-ok');
+  await wait(p);
+  await host(p);
+  if (await p.isVisible('#btn-mconfirm-ok')) {
+    await click(p, '#btn-mconfirm-ok');
+    await wait(p);
+    await click(p, '#btn-mform-submit');
+    await wait(p, 700);
+  }
+  const [entryKept] = (await stored(p, `mm-bg-sessions:${SERIES_ID}`)) || [];
+  return {
+    ok: kept === 'My draft' && (await draft(p))?.roomCode === code && entryKept?.label === 'My draft' && entryKept.snapshot?.bhajans.length === 1,
+    kept, entryKept, errors: p.errors,
+  };
+});
+
+check('a session closed or taken over while End is being confirmed is not ended', async () => {
+  const p = await open();
+  await hostWith(p, 2);
+  await askToEnd(p);
+  await dbSet(p, `${ROOMS}/${code}/host`, { id: 'zz', uid: 'u2', name: 'Ravi' });
+  await wait(p);
+  await click(p, '#btn-mconfirm-ok');
+  await wait(p);
+  const said = await toast(p), phase = await dbGet(p, `${ROOMS}/${code}/state/phase`);
+  const q = await open();
+  await hostWith(q, 2);
+  await askToEnd(q);
+  await dbSet(q, `${ROOMS}/${code}`, null);
+  await wait(q);
+  await click(q, '#btn-mconfirm-ok');
+  await wait(q);
+  const r = { said, phase, closed: await toast(q), draft: (await draft(q))?.bhajans.length, errors: [...p.errors, ...q.errors] };
+  return { ok: /Ravi is hosting/.test(said) && phase === 'setup' && /already closed/.test(r.closed) && r.draft === 2 && !r.errors.length, ...r };
+});
+
+check('a session started offline stays hosted here, and opens once connected', async () => {
+  const p = await open();
+  await p.evaluate(() => { window.__getFail = '/rooms/'; window.__fb.online = false; });
+  await host(p);
+  await goTo(p, '#browse');
+  await goTo(p, '#session');
+  const host1 = await p.isVisible('#btn-end-session'), room1 = await dbGet(p, `${ROOMS}/${code}`);
+  // An edit meanwhile
+  await click(p, '#btn-add-bhajan-live');
+  await wait(p, 300);
+  await p.evaluate(() => document.querySelector('#mab-search-results .bhajan-item').click());
+  await click(p, '#btn-mab-add');
+  await wait(p);
+  const drafted = (await draft(p))?.bhajans.length;
+  await p.evaluate(() => { window.__getFail = null; window.__fb.online = true; window.__fb.fire(); });
+  await wait(p, 1600);
+  const room = await dbGet(p, `${ROOMS}/${code}`);
+  return { ok: host1 && !room1 && drafted === 1 && room?.state?.bhajans.length === 1 && room.host.uid === 'u1' && !p.errors.length, host1, room1, drafted, room, errors: p.errors };
+});
+
+check('a session that was never started has no duration', async () => {
+  const p = await open();
+  await hostWith(p, 2);
+  await dbSet(p, `${ROOMS}/${code}/state/createdAt`, new Date(Date.now() - 3 * 864e5).toISOString());
+  await wait(p, 300);
+  await askToEnd(p);
+  await click(p, '#btn-mconfirm-ok');
+  await wait(p);
+  const saved = (await history(p)).find(s => s.date === TODAY);
+  return { ok: saved?.duration === null && !/Duration/.test(await sessionText(p)), saved };
+});
+
+check('playing: edit mode ends, bhajans open, the Aarati is not counted, the screen may sleep on leaving', async () => {
+  const p = await open();
+  await p.evaluate(() => {
+    window.__locks = 0;
+    Object.defineProperty(navigator, 'wakeLock', { configurable: true, value: {
+      request: async () => { window.__locks++; return { release: async () => { window.__locks--; } }; },
+    } });
+  });
+  const key = await hostWith(p, 0);
+  await dbSet(p, key, [entry('e0'), entry('e1', { bhajan_id: 'sai-shankara' })]);
+  await wait(p, 300);
+  await click(p, '#btn-live-edit-toggle');
+  await click(p, '#btn-start-playing');
+  await wait(p);
+  await dbSet(p, `${key}/2`, entry('a', { bhajan_id: 'mangala-aarati', autoAarti: true }));
+  await wait(p, 300);
+  const r = { held: await p.evaluate(() => window.__locks) };
+  r.title = await p.innerText('#session-content .section-title');
+  const opens = async selector => {
+    await click(p, selector);
+    await wait(p, 300);
+    const open = await openModals(p);
+    await click(p, '#mbhajan-close');
+    await wait(p, 300);
+    return open;
+  };
+  r.other = await opens('.session-bhajan-entry[data-entry-id="e1"]');
+  r.current = await opens('.session-entry-playing .entry-title');
+  await click(p, '#btn-live-back');
+  await wait(p);
+  r.after = await p.evaluate(() => window.__locks);
+  return { ok: r.held === 1 && r.after === 0 && r.other === 'modal-bhajan' && r.current === 'modal-bhajan' && /Sequence \(2\)/.test(r.title), ...r, errors: p.errors };
 });

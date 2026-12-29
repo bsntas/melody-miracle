@@ -51,5 +51,8 @@ test('the app opens offline', async () => {
   await page.reload();
   await page.waitForSelector('#app:not(.hidden)');
   await page.waitForSelector('#view-browse .bhajan-item');
+  // the same from a link with a query
+  await page.goto(`${page.url().split('#')[0]}?source=link`);
+  await page.waitForSelector('#view-browse .bhajan-item');
   assert.deepEqual(page.errors, []);
 });

@@ -26,6 +26,11 @@ async function tour(page, look) {
   for (const view of ['dashboard', 'browse', 'browse/listen', 'browse/watch', 'history', 'singers', 'singer/Isha', 'sung', 'funds', 'series', 'session']) {
     await goTo(page, `#${view}`);
     await look(view);
+    if (view === 'funds') {
+      await page.evaluate(() => [...document.querySelectorAll('#funds-content button')].find(b => b.textContent.trim() === 'Transactions').click());
+      await wait(page, 300);
+      await look('funds, transactions');
+    }
   }
   const saved = (await history(page)).find(s => s.id);
   await goTo(page, `#session-detail/${saved.id}`);

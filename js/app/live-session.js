@@ -1,12 +1,12 @@
 // The Session view: My Sessions, Open Sessions, and hosting or joining a live session.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.13';
-import { localDate } from '../session-base.js?v=20261229.13';
-import { GitHubStore } from '../github-store.js?v=20261229.13';
-import { LiveSession, listOpenSessions } from '../live.js?v=20261229.13';
-import { scoped } from '../session-sync.js?v=20261229.13';
-import { AARTI_ID, _isAutoAarti, KEY_BUTTON, ICONS } from './shared.js?v=20261229.13';
+import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.14';
+import { localDate } from '../session-base.js?v=20261229.14';
+import { GitHubStore } from '../github-store.js?v=20261229.14';
+import { LiveSession, listOpenSessions } from '../live.js?v=20261229.14';
+import { scoped } from '../session-sync.js?v=20261229.14';
+import { AARTI_ID, _isAutoAarti, entrySingers, KEY_BUTTON, ICONS } from './shared.js?v=20261229.14';
 
 export class LiveSessionPart {
   _bindSession() {
@@ -53,7 +53,8 @@ export class LiveSessionPart {
       const removeBtn = e.target.closest('.entry-action-btn[data-action="remove"]');
       if (removeBtn) { this._removeBhajanEntry(removeBtn.dataset.entryId); return; }
       if (this._liveEditMode) return;
-      const entry = e.target.closest('.session-bhajan-entry[data-entry-id]');
+      // (the one playing opens from its title only: it holds the lyrics and their switch)
+      const entry = e.target.closest('.session-bhajan-entry[data-entry-id], .session-entry-playing .entry-title');
       if (!entry) return;
       const st = this.liveState;
       if (!st) return;
@@ -349,6 +350,7 @@ export class LiveSessionPart {
     this._loadOpenSessions();
     // Keep the Open Sessions list fresh: re-probe Firebase every 30 s so a session
     // that starts after this page loaded still appears without a manual refresh.
+    clearInterval(this._openSessionsInterval);
     this._openSessionsInterval = setInterval(() => this._loadOpenSessions(), 30_000);
   }
 
@@ -404,7 +406,9 @@ export class LiveSessionPart {
     const isHost = this.live?.isHost;
     const phase = st.phase || 'setup';
     const isPlaying = phase === 'playing';
+    if (isPlaying) this._liveEditMode = false; // whoever started it, there is nothing to edit now
     const displayBhajans = st.bhajans || [];
+    const count = displayBhajans.filter(e => !_isAutoAarti(e)).length;
 
     const refocus = this._keepHandleFocus(el);
     el.innerHTML = `
@@ -417,7 +421,7 @@ export class LiveSessionPart {
 
         ${(() => {
           const deityTally = {};
-          for (const e of st.bhajans || []) {
+          for (const e of displayBhajans.filter(x => !_isAutoAarti(x))) {
             const d = e.bhajan_deity ? e.bhajan_deity.split(/[,/]/)[0].trim() : '';
             if (d) deityTally[d] = (deityTally[d] || 0) + 1;
           }
@@ -459,7 +463,7 @@ export class LiveSessionPart {
         </div>` : ''}
 
         <div class="section-header section-header-flush">
-          <h3 class="section-title">${isPlaying ? 'Sequence' : 'Bhajans'} (${displayBhajans.length})</h3>
+          <h3 class="section-title">${isPlaying ? 'Sequence' : 'Bhajans'} (${count})</h3>
           ${!isPlaying ? `<button class="btn btn-ghost btn-sm btn-icon-text" id="btn-live-edit-toggle">${this._liveEditMode ? `${ICONS.check} Done` : `${ICONS.pencil} Edit`}</button>` : ''}
         </div>
         <div class="session-bhajans-list" id="live-bhajans-list">
@@ -507,7 +511,7 @@ export class LiveSessionPart {
       });
     });
 
-    // Bhajan title / full-row click → handled by persistent delegated listener in _bindGlobal.
+    // Bhajan title / full-row click → handled by persistent delegated listener in _bindSessionContent().
 
     document.getElementById('btn-claim-host')?.addEventListener('click', async () => {
       this._claimHost();
@@ -535,7 +539,7 @@ export class LiveSessionPart {
       }
 
       // Drag-reorder and remove-button clicks are handled by persistent delegated
-      // listeners bound to #session-content in _bindGlobal(), so no per-element binding here.
+      // listeners bound to #session-content in _bindSessionContent(), so no per-element binding here.
 
       if (this._liveEditMode) {
         document.querySelectorAll('#live-bhajans-list .pitch-editable').forEach(pitchEl => {
@@ -625,7 +629,7 @@ export class LiveSessionPart {
             <span class="entry-num entry-num-playing">▶</span>
             <div class="entry-main">
               <div class="entry-title-row">
-                <span class="entry-title entry-title-link"${isEditMode ? '' : KEY_BUTTON} data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+                <span class="entry-title entry-title-link"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                 ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
               </div>
               ${e.notes ? `<div class="entry-meta"><em>${escHtml(e.notes)}</em></div>` : ''}
@@ -708,9 +712,7 @@ export class LiveSessionPart {
             'Move it to My Sessions before starting a new one?',
             'Move to My Sessions'
           )) return;
-          this._bgSessions = this._bgSessions.filter(s => s.roomCode !== draft.roomCode);
-          this._bgSessions.unshift({ roomCode: draft.roomCode, label: draft.label, series: draft.series, date: draft.date || todayISO(), isHost: true });
-          this._saveBgSessions();
+          this._parkDraft();
         }
       }
     }
@@ -864,6 +866,7 @@ export class LiveSessionPart {
     if (!sessionData.phase) sessionData.phase = 'setup';
 
     this.liveState = { ...sessionData };
+    this._parkDraft(code);
     this.sessions.saveDraft(this.liveState);
 
     location.hash = '#session';
@@ -881,7 +884,7 @@ export class LiveSessionPart {
 
     const saved = this.sessions.get(id || roomCode);
     if (saved) {
-      if (this.sessions.getDraft()?.roomCode === roomCode) this.sessions.clearDraft();
+      this._clearDraft(roomCode);
       this._dropBgSession(roomCode);
       this._toast('This session has ended and is in the history');
       location.hash = `#session-detail/${encodeURIComponent(saved.id)}`;
@@ -894,6 +897,21 @@ export class LiveSessionPart {
     return this._confirm(`"${label || 'This session'}" is closed`,
       'It was ended or discarded on another device. You can open it again from the copy on this device.',
       'Open again');
+  }
+
+  // The device keeps one draft. Before session `code` takes its place, the draft of
+  // another one moves to My Sessions.
+  _parkDraft(code = null) {
+    const draft = this.sessions.getDraft();
+    if (!draft?.roomCode || draft.roomCode === code) return;
+    this._bgSessions = this._bgSessions.filter(s => s.roomCode !== draft.roomCode);
+    this._bgSessions.unshift({ roomCode: draft.roomCode, label: draft.label, series: draft.series, date: draft.date || todayISO(), isHost: true, snapshot: draft });
+    this._saveBgSessions();
+    this.sessions.clearDraft();
+  }
+
+  _clearDraft(code) {
+    if (this.sessions.getDraft()?.roomCode === code) this.sessions.clearDraft();
   }
 
   _dropBgSession(roomCode) {
@@ -1026,7 +1044,7 @@ export class LiveSessionPart {
     if (host.uid === this.auth?.currentUser?.uid) this._toast('You are now hosting this session on another device', 'info');
     else this._toast(`${host.name || 'Someone else'} is now hosting this session`, 'info');
     this._releaseWakeLock();
-    if (this.sessions.getDraft()?.roomCode === this.live.roomCode) this.sessions.clearDraft();
+    this._clearDraft(this.live.roomCode);
     this._dropBgSession(this.live.roomCode);
     this._saveObserverBookmark(this.liveState);
     if (document.getElementById('view-session').classList.contains('active')) this._renderSession();
@@ -1038,13 +1056,8 @@ export class LiveSessionPart {
       `You will control Start, End and Discard. ${name || 'The current host'} becomes a co-editor.`, 'Become host')) return;
     if (this.live !== live || !live.isConnected) return;
     // This device keeps the session now. A draft of another one waits in My Sessions
-    const draft = this.sessions.getDraft();
     this._dropBgSession(live.roomCode);
-    if (draft?.roomCode && draft.roomCode !== live.roomCode) {
-      this._dropBgSession(draft.roomCode);
-      this._bgSessions.unshift({ roomCode: draft.roomCode, label: draft.label, series: draft.series, date: draft.date || todayISO(), isHost: true, snapshot: draft });
-      this._saveBgSessions();
-    }
+    this._parkDraft(live.roomCode);
     live.claimHost();
     this.sessions.saveDraft(this.liveState);
     this._renderSession();
@@ -1066,8 +1079,9 @@ export class LiveSessionPart {
       if (state.id && this.sessions instanceof GitHubStore && !this.sessions.get(state.id)) {
         this.sessions.save(this._finishedSession(state));
       }
-      if (this.sessions.getDraft()?.roomCode === code) this.sessions.clearDraft();
+      this._clearDraft(code);
     } else if (hosted && mine) {
+      this._parkDraft(code);
       this.sessions.saveDraft(mine); // discarded: whoever hosted it can still open it again
     }
     this._dropBgSession(code);
@@ -1085,13 +1099,17 @@ export class LiveSessionPart {
   }
 
   // ─── Wake Lock ────────────────────────────────────────────────────────────
-  // Prevents device sleep during play mode so timers/MQTT stay active.
+  // Prevents device sleep during play mode so the screen stays readable.
 
   async _acquireWakeLock() {
     if (!('wakeLock' in navigator)) return;
     this._releaseWakeLock(); // clear any previous lock first
+    const want = this._wakeLockWant = {};
     try {
-      this._wakeLock = await navigator.wakeLock.request('screen');
+      const lock = await navigator.wakeLock.request('screen');
+      // Released, or asked for again, while waiting: this one is no longer needed
+      if (this._wakeLockWant !== want) { lock.release().catch(() => {}); return; }
+      this._wakeLock = lock;
       // Re-acquire after tab becomes visible (browser releases the lock on hide)
       this._wakeLockVis = async () => {
         if (document.visibilityState === 'visible' && this.liveState?.phase === 'playing') {
@@ -1103,6 +1121,7 @@ export class LiveSessionPart {
   }
 
   _releaseWakeLock() {
+    this._wakeLockWant = null;
     if (this._wakeLockVis) {
       document.removeEventListener('visibilitychange', this._wakeLockVis);
       this._wakeLockVis = null;
@@ -1142,8 +1161,7 @@ export class LiveSessionPart {
       if (this.live !== live) return; // left meanwhile
       this._toast(err.message, 'error');
       this.live = null;
-      el.innerHTML = this._sessionHomeHTML(this.sessions.getDraft());
-      this._bindSessionHome(this.sessions.getDraft());
+      if (document.getElementById('view-session').classList.contains('active')) this._renderSession();
     }
   }
 
@@ -1207,13 +1225,22 @@ export class LiveSessionPart {
 
   async _confirmEndSession() {
     if (!await this._warnNoPat('This session')) return;
-    const bhCount = (this.liveState?.bhajans || []).length;
+    const live = this.live;
+    if (!live?.isHost) return this._toastNotHost();
+    const bhCount = (this.liveState?.bhajans || []).filter(e => !_isAutoAarti(e)).length;
     if (!await this._confirm(
       'End session?',
       `${bhCount} bhajan${bhCount !== 1 ? 's' : ''} will be saved to history.`,
       'End Session'
     )) return;
+    if (this.live !== live || !live.isHost) return this._toastNotHost();
     this._endSession();
+  }
+
+  // End or Discard was confirmed after someone else had taken over, or closed the session
+  _toastNotHost() {
+    const name = this.live?.hostInfo?.name || 'Someone else';
+    this._toast(this.live ? `${name} is hosting this session now` : 'This session is already closed', 'warn');
   }
 
   _backgroundSession({ silent = false } = {}) {
@@ -1225,6 +1252,7 @@ export class LiveSessionPart {
     // Snapshot the current state so Resume can seed the local view before Firebase replies.
     const snapshot = this.liveState ? { ...this.liveState } : null;
 
+    this._releaseWakeLock();
     this.live?.detach();
     this.live = null;
     this.liveState = null;
@@ -1239,8 +1267,9 @@ export class LiveSessionPart {
     }
     // Clear the draft so a stale localStorage entry doesn't trigger the
     // "was not ended" confirm when starting a new session. Resume rebuilds
-    // from Firebase via _resumeBgSession(), so the draft is not needed.
-    this.sessions.clearDraft();
+    // from Firebase via _resumeBgSession(), so the draft is not needed. (Leaving a
+    // session joined as a participant keeps the draft of this device's own.)
+    this._clearDraft(roomCode);
 
     document.getElementById('bnav-session-icon').classList.remove('is-live');
     if (!silent) {
@@ -1329,11 +1358,13 @@ export class LiveSessionPart {
   }
 
   async _discardSession() {
-    const label         = this.liveState?.label || 'this session';
+    const live  = this.live;
+    const label = this.liveState?.label || 'this session';
     if (!await this._confirm(`Discard "${label}"?`, 'Nothing will be saved.', 'Discard', { danger: true })) return;
+    if (this.live !== live || !live?.isHost) return this._toastNotHost();
 
     const discardedCode = this.liveState?.roomCode;
-    this.sessions.clearDraft();
+    this._clearDraft(discardedCode);
     this._releaseWakeLock();
     this.live?.leave();
     this.live = null;
@@ -1351,12 +1382,12 @@ export class LiveSessionPart {
 
   // A live session's state as it goes into history
   _finishedSession(state) {
-    const startTs  = state.startedAt || state.createdAt;
-    const started  = startTs ? new Date(startTs) : null;
+    // Never started: how long it took isn't known (it may have been prepared days ahead)
+    const started  = state.startedAt ? new Date(state.startedAt) : null;
     const duration = started ? Math.round((Date.now() - started.getTime()) / 1000) : null;
 
     const bhajans = (state.bhajans || []).filter(e => !_isAutoAarti(e));
-    const singers = [...new Set(bhajans.flatMap(e => e.singers || (e.singer ? [e.singer] : [])))];
+    const singers = [...new Set(bhajans.flatMap(entrySingers))];
 
     return {
       ...state,
@@ -1374,7 +1405,7 @@ export class LiveSessionPart {
 
     this.sessions.save(finalSession);
     this.sessions.commitNow?.('End bhajan session');
-    this.sessions.clearDraft();
+    this._clearDraft(endedCode);
 
     this._releaseWakeLock();
     this.live?.end(); // broadcasts 'ended' to observers before leaving

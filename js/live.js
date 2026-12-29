@@ -4,11 +4,10 @@
 // There is no host/observer distinction at the transport layer. All participants
 // read state via onValue() and write it directly. The "coordinator"
 // concept (who sees play controls, who saves the draft) is a UI-level decision
-// enforced in app.js, not here.
+// enforced in js/app/live-session.js, not here.
 //
 // Why equal ownership works with Firebase:
-//   Trystero/MQTT required one device to be the relay node — that was the host.
-//   Firebase is already the central store; no relay is needed. An edit is written as
+//   Firebase is the central store, so no device has to relay for the others. An edit is written as
 //   a transaction that merges it, per field and per bhajan entry, into what the room
 //   holds by then (mergeLiveState), so people can edit at the same time. Where two
 //   change the same field, the last one wins.
@@ -39,8 +38,8 @@ import {
   onValue, onChildAdded, onChildRemoved, runTransaction,
   goOffline, goOnline,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getDb } from './firebase.js?v=20261229.13';
-import { mergeSession } from './session-sync.js?v=20261229.13';
+import { getDb } from './firebase.js?v=20261229.14';
+import { mergeSession } from './session-sync.js?v=20261229.14';
 
 // roomCode is <seriesId>-YYYY-MM-DD (app.js _roomCode)
 const roomPath = code => `melody-miracle/series/${code.replace(/-\d{4}-\d{2}-\d{2}$/, '')}/rooms/${code}`;
@@ -123,10 +122,10 @@ export class LiveSession {
       const sessRef  = ref(db, roomPath(code));
       this._stateRef = ref(db, `${roomPath(code)}/state`);
 
+      this._watchConnection();
       const attachListeners = () => {
-        this._pendingInit = false;
         if (this._db !== db) return;
-        this._watchConnection();
+        this._pendingInit = false;
         this._watchState(); // coordinator also listens so participant edits update the UI
         this._watchHost();
         if (this.isHost) this._bindObserverListeners(); // participant count and details
@@ -136,9 +135,9 @@ export class LiveSession {
       // If one is found, adopt Firebase as the source of truth rather than
       // overwriting it — this preserves participant edits when the host
       // rejoins or resumes after a page reload.
-      get(sessRef)
+      const open = () => get(sessRef)
         .then(snap => {
-          if (this._db !== db) { this._pendingInit = false; return; }
+          if (this._db !== db) return;
           const room = snap.val();
           if (room?.state && room.state.phase !== 'ended') {
             if (room.host?.uid && room.host.uid !== this.me.uid) this._stepDown(room.host);
@@ -150,10 +149,17 @@ export class LiveSession {
           }
         })
         .catch(e => {
-          this._pendingInit = false;
-          this.onError?.(`Failed to start live session: ${e.message}`);
-          this._cleanup();
+          if (this._db !== db) return;
+          // Stay the host: edits wait in _pending (and in the draft) until the room opens
+          if (/permission/i.test(`${e.code} ${e.message}`)) {
+            this.onError?.('Others can\'t join this session: you don\'t have access to its series. It is kept on this device.');
+            return;
+          }
+          if (!this._openFailed) this.onError?.('You\'re offline. Others can join once you\'re connected.');
+          this._openFailed = true;
+          this._whenConnected(open);
         });
+      open();
 
     } catch (e) {
       this._pendingInit = false;
@@ -161,6 +167,17 @@ export class LiveSession {
     }
 
     return code;
+  }
+
+  // Calls fn a moment after the connection is up (again), unless this is closed by then
+  _whenConnected(fn) {
+    const db = this._db;
+    let waiting = true;
+    this._unsubs.push(onValue(ref(db, '.info/connected'), snap => {
+      if (!waiting || !snap.val()) return;
+      waiting = false;
+      setTimeout(() => { if (this._db === db) fn(); }, 1000);
+    }));
   }
 
   // ── Participant: join an existing session ─────────────────────────────────
@@ -300,6 +317,7 @@ export class LiveSession {
   // ── Coordinator: signal session ended, then clean up ──────────────────────
   end() {
     if (!this._stateRef) { this._cleanup(); return; }
+    if (this._pendingInit) { this._leaveUnopened(); return; }
 
     const stateRef   = this._stateRef;
     const sessRef    = ref(this._db, roomPath(this.roomCode));
@@ -314,8 +332,16 @@ export class LiveSession {
       .catch(() => {});
   }
 
+  // This device never got to see the room, so someone else may be hosting it by now
+  _leaveUnopened() {
+    const code = this.roomCode;
+    this._cleanup();
+    LiveSession.cleanupOrphan(code, this.me.uid);
+  }
+
   // ── Leave: voluntary exit for coordinator (discard) or participant ─────────
   leave() {
+    if (this._pendingInit) { this._leaveUnopened(); return; }
     const presenceRef = this._presenceRef;
     // Coordinator discarding: remove the session so participants know it's gone
     const sessRef = this.isHost && this._db && this.roomCode ? ref(this._db, roomPath(this.roomCode)) : null;

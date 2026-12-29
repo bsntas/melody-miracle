@@ -3096,13 +3096,12 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .funds-hi-actions {
   display: flex;
   gap: 0.1rem;
-  opacity: 0;
-  transition: opacity 0.15s;
 }
-
-.funds-history-item:hover .funds-hi-actions,
-.funds-history-item:focus-within .funds-hi-actions {
-  opacity: 1;
+/* Shown on hover, where there is a mouse to hover with */
+@media (hover: hover) {
+  .funds-hi-actions { opacity: 0; transition: opacity 0.15s; }
+  .funds-history-item:hover .funds-hi-actions,
+  .funds-history-item:focus-within .funds-hi-actions { opacity: 1; }
 }
 
 .funds-by-badge {
