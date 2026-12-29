@@ -34,7 +34,7 @@ js/favourites.js    Per-user favourites and Listen playlist in Firebase
 js/firebase.js      Firebase config and the one app: getApp(), getDb()
 sw.js               Service worker: cache-first shell (the data is kept by store.js)
 firebase-access-rules.json  All Realtime Database rules (published by hand in the console)
-css/style.css       All styles in one file (~3 400 lines, light + dark)
+css/style.css       All styles in one file (~3 300 lines, light + dark)
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts, and bump.mjs (the version)
 tests/              Unit, browser and emulator tests (see "Checking a change")
@@ -90,7 +90,7 @@ currentBhajan, singers[], bhajans[]
 id, bhajan_id, bhajan_title, bhajan_deity, pitch, pitch_indian, pitch_western,
 singers[], notes, addedAt, autoAarti? (live only, see "Closing Aarati")
 ```
-History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session was saved without an `id` (`withIds()` in session-sync.js gives it one on load, stored with the next upload).
+History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session was saved without an `id` (`withIds()` in session-sync.js gives it one on load, stored with the next upload). Read an entry's singers with `entrySingers(e)`, and change a saved session's entries with `withBhajans(session, bhajans)` (shared.js), which keeps `session.singers` right. `duration` is null for a session that was never started.
 
 ## Routing
 
@@ -287,6 +287,9 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 - **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can take over (`_claimHost()`, after a confirmation): `rooms/<code>/host` `{ id, uid, name }` names the one host, and a host that sees another id there becomes a participant and is told (`_onHostLost()`). Resuming a session someone else has taken over also joins as a participant. When the session is ended or discarded elsewhere, `_onEndedElsewhere()` closes the screen: a device that has hosted it (`live.hosted`) saves it if it has GitHub sync, or after a discard keeps a draft. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
 - `end()` and `leave()` stop listening before they write, so an `ended` or missing room always means someone else did it. Keep that order.
 - Both use one `LiveSession` made by `_newLive()`. `updateState(newState)` writes only what changed since the state last received, in a transaction that merges it into the room (`mergeLiveState()`), so simultaneous edits are kept; for the same field the last one wins. Build `newState` from the current `this.liveState`, not from a copy taken before an `await`.
+- A room that can't be opened (offline) leaves this device its host: edits wait in `_pending` and the draft, and `host()` tries again once connected.
+- The device keeps one draft. `_parkDraft(code)` moves another session's to My Sessions before it is replaced; clear it with `_clearDraft(code)`, which leaves another session's alone.
+- After an `await` (a confirmation above all), check that `this.live` is still the same and still the host.
 - A redraw waits while an entry is being edited or dragged (`_liveBusy()`).
 - Resuming checks the room first (`_canReopen()`): one that is gone isn't opened again without asking.
 - **Start** sets `date` to today, unless today already has another session (`_startDate()`).

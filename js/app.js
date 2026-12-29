@@ -1,26 +1,30 @@
 // The app: startup, routing, dialogs and toasts. Everything else is in js/app/, by area.
 
-import { BhajanStore } from './store.js?v=20261229.13';
-import { GitHubStore } from './github-store.js?v=20261229.13';
-import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261229.13';
-import { BROWSE_MODES, splitPitchCombined } from './app/shared.js?v=20261229.13';
-import { SeriesPart } from './app/series.js?v=20261229.13';
-import { SettingsPart } from './app/settings.js?v=20261229.13';
-import { AccountPart } from './app/account.js?v=20261229.13';
-import { DashboardPart } from './app/dashboard.js?v=20261229.13';
-import { BrowsePart } from './app/browse.js?v=20261229.13';
-import { PlayerPart } from './app/player.js?v=20261229.13';
-import { BhajanPart } from './app/bhajan.js?v=20261229.13';
-import { BhajanFormPart } from './app/bhajan-form.js?v=20261229.13';
-import { AddBhajanPart } from './app/add-bhajan.js?v=20261229.13';
-import { LiveSessionPart } from './app/live-session.js?v=20261229.13';
-import { HistoryPart } from './app/history.js?v=20261229.13';
-import { FundsPart } from './app/funds.js?v=20261229.13';
-import { ReorderPart } from './app/reorder.js?v=20261229.13';
-import { InstallPart } from './app/install.js?v=20261229.13';
+import { BhajanStore } from './store.js?v=20261229.14';
+import { GitHubStore } from './github-store.js?v=20261229.14';
+import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261229.14';
+import { BROWSE_MODES, _isAutoAarti, splitPitchCombined } from './app/shared.js?v=20261229.14';
+import { SeriesPart } from './app/series.js?v=20261229.14';
+import { SettingsPart } from './app/settings.js?v=20261229.14';
+import { AccountPart } from './app/account.js?v=20261229.14';
+import { DashboardPart } from './app/dashboard.js?v=20261229.14';
+import { BrowsePart } from './app/browse.js?v=20261229.14';
+import { PlayerPart } from './app/player.js?v=20261229.14';
+import { BhajanPart } from './app/bhajan.js?v=20261229.14';
+import { BhajanFormPart } from './app/bhajan-form.js?v=20261229.14';
+import { AddBhajanPart } from './app/add-bhajan.js?v=20261229.14';
+import { LiveSessionPart } from './app/live-session.js?v=20261229.14';
+import { HistoryPart } from './app/history.js?v=20261229.14';
+import { FundsPart } from './app/funds.js?v=20261229.14';
+import { ReorderPart } from './app/reorder.js?v=20261229.14';
+import { InstallPart } from './app/install.js?v=20261229.14';
 
 // What's open to someone who isn't in a series: signed out, or not added to one yet
 const GUEST_VIEWS = ['browse', 'series'];
+const VIEWS = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds', 'series'];
+
+// Part of a link; one that was cut short or mistyped isn't valid encoding
+const decode = part => { try { return decodeURIComponent(part); } catch { return part; } };
 
 class App {
   // Whichever session store is in use reads bhajan titles from the catalog
@@ -162,9 +166,9 @@ class App {
     this.sessions = store;
   }
 
-  // Pull bhajan edits straight from the repo while the app is open
-  // to redeploy: once after startup, then whenever the app comes back to the
-  // foreground (throttled so we stay well inside GitHub's API rate limit).
+  // Pull bhajan edits from the data repository while the app is open: once after
+  // startup, then whenever the app comes back to the foreground (throttled, to stay
+  // well inside GitHub's API rate limit).
   _initBhajanRefresh() {
     let last = 0;
     const refresh = async () => {
@@ -246,7 +250,7 @@ class App {
     }
     let pendingBhajan = null;
     if (location.hash.startsWith('#bhajan/')) {
-      const id = decodeURIComponent(location.hash.slice('#bhajan/'.length));
+      const id = decode(location.hash.slice('#bhajan/'.length));
       // Forward (or a reload) onto the modal's entry: it remembers the view behind
       if (this._bhajanHashBase == null && history.state?.bhajanBase) this._bhajanHashBase = history.state.bhajanBase;
       if (!this.bhajans.getById(id)) {
@@ -267,10 +271,13 @@ class App {
       if (!pendingBhajan) history.replaceState(null, '', `#${hash}`);
       else this._bhajanHashBase = `#${hash}`;
     }
-    const [view, param] = hash.split('/');
-
-    const views = ['dashboard', 'browse', 'session', 'history', 'singers', 'sung', 'singer', 'session-detail', 'funds', 'series'];
-    views.forEach(v => document.getElementById(`view-${v}`)?.classList.remove('active'));
+    let [view, param] = hash.split('/');
+    if (!VIEWS.includes(view)) {
+      // Mistyped, or from another version of the app
+      view = 'dashboard';
+      if (!pendingBhajan) history.replaceState(null, '', '#dashboard');
+    }
+    VIEWS.forEach(v => document.getElementById(`view-${v}`)?.classList.remove('active'));
 
     const viewEl = document.getElementById(`view-${view}`);
     if (viewEl) viewEl.classList.add('active');
@@ -299,8 +306,8 @@ class App {
       case 'history':       this._renderHistory(); break;
       case 'singers':       this._renderSingers(); break;
       case 'sung':          this._renderSung(); break;
-      case 'singer':        if (param) this._renderSinger(decodeURIComponent(param)); break;
-      case 'session-detail': if (param) this._renderSessionDetail(param); break;
+      case 'singer':        if (param) this._renderSinger(decode(param)); break;
+      case 'session-detail': if (param) this._renderSessionDetail(decode(param)); break;
       case 'funds':
         if (!this._fundsLoaded) this._loadFunds();
         else this._renderFunds();
@@ -521,7 +528,7 @@ class App {
         ? new Date(this.liveState.date + 'T00:00:00').toLocaleDateString('en-GB', { day: 'numeric', month: 'short' })
         : '';
       document.getElementById('global-live-text').textContent =
-        `Live: ${this.liveState.label || 'Bhajan Session'}${liveDate ? ' · ' + liveDate : ''} · ${(this.liveState.bhajans || []).length} bhajans`;
+        `Live: ${this.liveState.label || 'Bhajan Session'}${liveDate ? ' · ' + liveDate : ''} · ${(this.liveState.bhajans || []).filter(e => !_isAutoAarti(e)).length} bhajans`;
       ribbon.classList.remove('hidden');
       app?.classList.add('live-ribbon-active');
     } else {

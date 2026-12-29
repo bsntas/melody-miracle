@@ -1,7 +1,7 @@
 // Editing bhajans in the app, several devices at once, and keeping the catalog on the device
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { BHAJANS, check, click, goTo, open as openApp, seed, SERIES_ID, SESSIONS, toast, useBrowser, wait } from './app.mjs';
+import { acceptNoSync, BHAJANS, check, click, goTo, host, open as openApp, seed, SERIES_ID, SESSIONS, stored, toast, useBrowser, wait } from './app.mjs';
 
 useBrowser();
 
@@ -288,7 +288,7 @@ check('without sync an edit stays on the device', async () => {
   await set(p, { 'mnb-meaning': 'local' });
   await save(p, 800);
   const t = await toast(p);
-  return { ok: !gh.puts.length && !(await pend(p)).length && /session only/.test(t), t, errors: p.errors };
+  return { ok: !gh.puts.length && !(await pend(p)).length && /on this device for 3 days/.test(t), t, errors: p.errors };
 });
 
 check('opening a bhajan in the form and saving it changes nothing', async () => {
@@ -404,4 +404,53 @@ check('a token must reach the data, and nothing else', async () => {
   return {
     ok: said.good === 'ok' && /can't save/.test(said.old) && /change the app/.test(said.broad) && /Invalid/.test(said.bad), ...said,
   };
+});
+
+check('Add Bhajan: going back for another bhajan starts its pitch and notes afresh', async () => {
+  const p = await openApp();
+  await host(p);
+  await click(p, '#btn-add-bhajan-live');
+  await wait(p, 300);
+  const pick = async (words, id) => {
+    await p.fill('#mab-search', words);
+    await wait(p);
+    await click(p, `#mab-search-results [data-id="${id}"]`);
+  };
+  await pick('madhava mohana', 'madhava-mohana-harey-harey');
+  await click(p, '#btn-pitch-ladies');
+  await p.fill('#mab-notes', 'for the first');
+  const first = await p.inputValue('#mab-pitch');
+  await click(p, '#btn-mab-back');
+  await pick('madhava mohana', 'madhava-mohana-harey-harey');
+  const same = [await p.inputValue('#mab-pitch'), await p.inputValue('#mab-notes')];
+  await click(p, '#btn-mab-back');
+  await pick('raghava raghu', 'raghava-raghu-nandana');
+  const other = [await p.inputValue('#mab-pitch'), await p.inputValue('#mab-notes'), await p.$$eval('#modal-add-bhajan .pitch-sugg-active', a => a.length)];
+  // what the sheet offers for it when opened directly
+  await click(p, '#mab-close');
+  await goTo(p, '#bhajan/raghava-raghu-nandana');
+  await click(p, '#mbhajan-add-to-session');
+  await wait(p);
+  const fresh = await p.inputValue('#mab-pitch');
+  return { ok: same.join() === `${first},for the first` && other[0] === fresh && other[1] === '' && other[0] !== first, first, same, other, fresh };
+});
+
+check('a new bhajan titled in another script gets an id of its own', async () => {
+  const p = await openApp();
+  const add = async title => {
+    await goTo(p, '#browse');
+    await click(p, '#btn-new-bhajan');
+    await wait(p, 300);
+    await acceptNoSync(p);
+    await p.fill('#mnb-title', title);
+    await click(p, '#btn-mnb-submit');
+    await wait(p);
+    return toast(p);
+  };
+  await add('ॐ जय जगदीश हरे');
+  await add('ॐ नमः शिवाय');
+  await add('Sāī Títle');
+  const again = await add('ॐ जय जगदीश हरे');
+  const ids = Object.keys(await stored(p, 'mm-bhajan-overrides'));
+  return { ok: ids.length === 3 && ids.every(Boolean) && ids.includes('sai-title') && /already exists/.test(again), ids, again };
 });

@@ -333,3 +333,42 @@ check('a saved session is reordered with the arrow keys, and Cancel puts it back
   const back = await order();
   return { ok: one[2] === before[1] && two[3] === before[1] && one.length === before.length && back.join() === before.join(), before, one, two, back, errors: p.errors };
 });
+
+check("a saved session's singers follow its bhajans", async () => {
+  const p = await open();
+  const s = (await history(p))[0];
+  const at = async () => (await history(p)).find(x => x.id === s.id);
+  await goTo(p, `#session-detail/${s.id}`);
+  await click(p, '#btn-detail-edit-toggle');
+  await wait(p, 300);
+  await acceptNoSync(p);
+  const [a, b] = s.bhajans, name = e => e.singers?.[0] || e.singer;
+  await click(p, `#session-detail-content [data-action="remove"][data-entry-id="${a.id}"]`);
+  await wait(p, 300);
+  const removed = (await at()).singers;
+  await click(p, '.toast-action');
+  await wait(p, 300);
+  const back = (await at()).singers;
+  await click(p, `#session-detail-content .singer-editable[data-entry-id="${b.id}"]`);
+  await p.fill('.notes-inline-input', 'Zoya');
+  await p.keyboard.press('Enter');
+  await wait(p, 300);
+  const edited = (await at()).singers;
+  return {
+    ok: !removed.includes(name(a)) && back.includes(name(a)) && edited.includes('Zoya') && !edited.includes(name(b)) && edited.length === s.singers.length,
+    a: name(a), b: name(b), removed, back, edited,
+  };
+});
+
+check("without sync, a series with history on GitHub can't be deleted", async () => {
+  const p = await open();
+  await goTo(p, '#series');
+  await click(p, '#btn-series-delete');
+  await wait(p);
+  const refused = await toast(p), asked = await openModals(p);
+  await p.context().route('https://raw.githubusercontent.com/**', r => r.fulfill({ status: 404, headers: { 'access-control-allow-origin': '*' } }));
+  await click(p, '#btn-series-delete');
+  await wait(p);
+  const asks = await openModals(p);
+  return { ok: /history is on GitHub/.test(refused) && !asked && asks === 'modal-confirm', refused, asked, asks };
+});

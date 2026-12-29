@@ -1,5 +1,5 @@
-import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.13';
-import { SessionBase, localDate } from './session-base.js?v=20261229.13';
+import { trackEdit, forgetEdits, isPending, applyDeletes, wasSeen, withIds, scoped } from './session-sync.js?v=20261229.14';
+import { SessionBase, localDate } from './session-base.js?v=20261229.14';
 
 // ─── BhajanStore ─────────────────────────────────────────────────────────────
 // Loads and indexes the bhajans.json catalog; provides search + filter.
@@ -8,7 +8,7 @@ import { SessionBase, localDate } from './session-base.js?v=20261229.13';
 // devices, and must not be able to change the app
 export const DATA_REPO = 'bsntas/melody-miracle-data';
 // `at`: a commit, or main (which GitHub may answer from a copy up to 5 minutes old)
-const _rawUrl = (path, at = 'main') => `https://raw.githubusercontent.com/${DATA_REPO}/${at}/${path}`;
+export const rawUrl = (path, at = 'main') => `https://raw.githubusercontent.com/${DATA_REPO}/${at}/${path}`;
 
 const OVERRIDES_KEY = 'mm-bhajan-overrides';
 const OVERRIDE_TTL  = 3 * 24 * 60 * 60 * 1000;
@@ -194,7 +194,7 @@ export class BhajanStore {
   // A commit's address never changes its content, so it is never stale.
   async _download({ sha = null, time = null } = {}) {
     try {
-      const res = await fetch(_rawUrl('data/bhajans.json', sha || 'main'), { cache: sha ? 'no-store' : 'no-cache' });
+      const res = await fetch(rawUrl('data/bhajans.json', sha || 'main'), { cache: sha ? 'no-store' : 'no-cache' });
       if (!res.ok) return false;
       const text = await res.text();
       const list = JSON.parse(text);
@@ -528,7 +528,7 @@ export class SessionStore extends SessionBase {
       const path = seriesPath(this.series), { signal } = abort;
       let res = force ? await fetch(`https://api.github.com/repos/${DATA_REPO}/contents/${path}?ref=main`,
         { signal, cache: 'no-store', headers: { Accept: 'application/vnd.github.raw+json' } }).catch(() => null) : null;
-      if (!res?.ok) res = await fetch(_rawUrl(path), { signal, cache: 'no-cache' });
+      if (!res?.ok) res = await fetch(rawUrl(path), { signal, cache: 'no-cache' });
       clearTimeout(timer);
       this.loadFailed = !res.ok && res.status !== 404;
       if (!res.ok) return false;

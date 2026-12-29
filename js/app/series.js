@@ -1,11 +1,11 @@
 // Series: startup access, the series page, members and roles, requests, creating and switching.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { SessionStore, seriesPath, escHtml } from '../store.js?v=20261229.13';
-import { GitHubStore } from '../github-store.js?v=20261229.13';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from '../series.js?v=20261229.13';
-import { setSeriesScope, scoped } from '../session-sync.js?v=20261229.13';
-import { ICONS } from './shared.js?v=20261229.13';
+import { SessionStore, seriesPath, rawUrl, escHtml } from '../store.js?v=20261229.14';
+import { GitHubStore } from '../github-store.js?v=20261229.14';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from '../series.js?v=20261229.14';
+import { setSeriesScope, scoped } from '../session-sync.js?v=20261229.14';
+import { ICONS } from './shared.js?v=20261229.14';
 
 export class SeriesPart {
   // ─── Series ───────────────────────────────────────────────────────────────
@@ -685,8 +685,9 @@ export class SeriesPart {
     const synced = this.sessions instanceof GitHubStore;
     if (!synced) {
       // Without sync the history file, if there is one, can't be deleted from here
-      const res = await fetch(`./${seriesPath(this.series)}`, { cache: 'no-store' }).catch(() => null);
+      const res = await fetch(rawUrl(seriesPath(this.series)), { cache: 'no-store' }).catch(() => null);
       if (res?.status !== 404) {
+        if (!res?.ok) { this._toast('Could not check its history on GitHub. Try again when you are online', 'warn'); return; }
         this._toast('Its history is on GitHub. Ask the app admin to turn on sync first, so that is deleted too', 'warn');
         return;
       }

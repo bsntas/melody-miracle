@@ -1,11 +1,11 @@
 // New / Edit Bhajan and uploading catalog edits.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261229.13';
-import { GitHubStore } from '../github-store.js?v=20261229.13';
+import { escHtml, genId } from '../store.js?v=20261229.14';
+import { GitHubStore } from '../github-store.js?v=20261229.14';
 import {
   SONG_TYPES, TRACK_KINDS, PITCH_OPTIONS, LYRICS_SCRIPTS, pitchByIndian, pitchByCombined,
-} from './shared.js?v=20261229.13';
+} from './shared.js?v=20261229.14';
 
 export class BhajanFormPart {
   _bindBhajanForm() {
@@ -35,7 +35,7 @@ export class BhajanFormPart {
     document.getElementById('mnb-modal-title').textContent = 'New Bhajan';
     document.getElementById('btn-mnb-submit').textContent = 'Add Bhajan';
     document.getElementById('mnb-hint').textContent =
-      'If GitHub sync is enabled, this entry will be saved permanently. Otherwise it is session-only.';
+      'With GitHub sync, this is saved to the catalog for everyone. Without it, it stays on this device for 3 days.';
     this._mnbFill({});
     this._modalCleanup = this._modalCleanup || {};
     this._modalCleanup['modal-new-bhajan'] = () => { this._editBhajanId = null; };
@@ -196,6 +196,15 @@ export class BhajanFormPart {
     return out;
   }
 
+  // From the title. One not in Roman letters would leave little or nothing: a made-up id
+  _newBhajanId(title) {
+    const plain = title.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const slug = plain.toLowerCase().replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-');
+    const otherScript = /[^\p{Script=Latin}\P{L}]/u.test(title);
+    if (!otherScript && /[a-z0-9]/.test(slug)) return slug;
+    return this.bhajans.bhajans.find(b => b.title === title)?.id || genId('b');
+  }
+
   async _submitNewBhajanForm() {
     const title = document.getElementById('mnb-title').value.trim();
     if (!title) { this._toast('Title is required', 'error'); return; }
@@ -211,7 +220,7 @@ export class BhajanFormPart {
     if (isEdit) {
       id = this._editBhajanId;
     } else {
-      id = title.toLowerCase().replace(/[^a-z0-9\s-]/g, '').trim().replace(/\s+/g, '-');
+      id = this._newBhajanId(title);
       if (this.bhajans.getById(id)) {
         this._toast('A bhajan with a similar title already exists', 'warn');
         return;
@@ -290,7 +299,7 @@ export class BhajanFormPart {
       this._uploadBhajans();
     } else {
       this._toast(queued ? `"${title}" ${action} on this device. It uploads once connected to GitHub`
-        : `"${title}" ${action} (session only — no GitHub sync)`, 'success');
+        : `"${title}" ${action} on this device for 3 days (no GitHub sync)`, 'success');
     }
   }
 

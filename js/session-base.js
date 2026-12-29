@@ -2,7 +2,7 @@
 // What SessionStore (this device) and GitHubStore (synced) share: finding a session,
 // the draft, and the statistics. Each fills `_sessions` its own way.
 
-import { scoped } from './session-sync.js?v=20261229.13';
+import { scoped } from './session-sync.js?v=20261229.14';
 
 const DRAFT_KEY = 'bm-draft-session';
 

@@ -1,10 +1,10 @@
 // The Add Bhajan sheet, for the live session or a saved one.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, escHtml } from '../store.js?v=20261229.13';
+import { genId, escHtml } from '../store.js?v=20261229.14';
 import {
-  AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS,
-} from './shared.js?v=20261229.13';
+  AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS, withBhajans,
+} from './shared.js?v=20261229.14';
 
 export class AddBhajanPart {
   _bindAddBhajan() {
@@ -124,6 +124,7 @@ export class AddBhajanPart {
   async _openAddBhajanModal(preselect = null, sessionId = null) {
     this._mabSessionId = sessionId;
     this._mabSelected = preselect || null;
+    this._mabFilledFor = null;
     this._mabStep = preselect ? 2 : 1;
 
     document.getElementById('mab-search').value = '';
@@ -221,6 +222,13 @@ export class AddBhajanPart {
   _mabShowStep2(b) {
     this._mabSelected = b;
     this._mabGoStep(2);
+    if (this._mabFilledFor !== b.id) {
+      // What was filled in for a bhajan picked before this one isn't this one's
+      this._mabFilledFor = b.id;
+      this._setMabPitch('');
+      this._clearPitchSuggActive();
+      document.getElementById('mab-notes').value = '';
+    }
 
     document.getElementById('mab-selected-info').innerHTML = `
       <div class="mab-sel-title">${escHtml(b.title)}</div>
@@ -242,7 +250,7 @@ export class AddBhajanPart {
       if (isGanesha && sameCount > 0) {
         hintEl.innerHTML = `<div class="mab-hint mab-hint-warn">${ICONS.warning} ${sameCount} Ganesha bhajan${sameCount > 1 ? 's' : ''} already in session — add only if intentional</div>`;
       } else if (sameCount > 0) {
-        const label = deities.join(', ');
+        const label = escHtml(deities.join(', '));
         hintEl.innerHTML = `<div class="mab-hint mab-hint-info">${ICONS.info} ${sameCount} ${label} bhajan${sameCount > 1 ? 's' : ''} already in session</div>`;
       } else {
         hintEl.innerHTML = '';
@@ -383,9 +391,8 @@ export class AddBhajanPart {
     if (!session) { this._closeModal('modal-add-bhajan'); this._toast('This session is no longer here', 'warn'); return; }
     this._mabTakeTypedSinger();
     const bhajans = this._insertWithSequencing(session.bhajans || [], this._mabEntry(b), b);
-    const singers = [...new Set(bhajans.flatMap(e => e.singers || (e.singer ? [e.singer] : [])))];
     // In edit mode, Done uploads; outside it there's no Done, so upload shortly
-    this.sessions.save({ ...session, bhajans, singers }, { local: this._detailEditMode });
+    this.sessions.save(withBhajans(session, bhajans), { local: this._detailEditMode });
     this._closeModal('modal-add-bhajan');
     this._renderSessionDetail(id);
     this._toast(`Added: ${b.title}`, 'success');

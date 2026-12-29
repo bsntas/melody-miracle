@@ -1,7 +1,7 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // One version for the whole app: `npm run bump` sets it here and in every ?v=, so a
 // change to any file reaches everyone, and no file is ever loaded under two versions.
-const VERSION = '20261229.13';
+const VERSION = '20261229.14';
 const CACHE = `melody-miracle-${VERSION}`;
 
 // The bhajan catalog, which js/store.js keeps there itself: not this app's shell, so
@@ -88,6 +88,7 @@ self.addEventListener('fetch', e => {
   // Cross-origin requests (the data on GitHub, Firebase) go straight to the network
   if (new URL(e.request.url).origin !== self.location.origin) return;
   e.respondWith(
-    caches.match(e.request, { cacheName: CACHE }).then(cached => cached || fetch(e.request))
+    // A link to the app may carry a query (?source=…): it is the same page
+    caches.match(e.request, { cacheName: CACHE, ignoreSearch: e.request.mode === 'navigate' }).then(cached => cached || fetch(e.request))
   );
 });

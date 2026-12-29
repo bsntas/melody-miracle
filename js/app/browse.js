@@ -1,10 +1,10 @@
 // Browse: search, filters, the All / Listen / Watch lists, and Sung Bhajans.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261229.13';
+import { escHtml } from '../store.js?v=20261229.14';
 import {
   SONG_TYPES, MEDIA_KINDS, AUDIO_KINDS, BROWSE_MODES, BROWSE_PAGE, VIDEO_SOURCES, BROWSE_NOUNS, ICONS,
-} from './shared.js?v=20261229.13';
+} from './shared.js?v=20261229.14';
 
 export class BrowsePart {
   _bindBrowse() {

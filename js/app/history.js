@@ -1,11 +1,11 @@
 // History: the list, a saved session, and editing its entries in place.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261229.13';
-import { GitHubStore } from '../github-store.js?v=20261229.13';
+import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261229.14';
+import { GitHubStore } from '../github-store.js?v=20261229.14';
 import {
-  KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS,
-} from './shared.js?v=20261229.13';
+  KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS, withBhajans,
+} from './shared.js?v=20261229.14';
 
 export class HistoryPart {
   _bindHistory() {
@@ -285,11 +285,9 @@ export class HistoryPart {
       } else {
         const session = this.sessions.get(this._detailSessionId);
         if (!session) return;
-        const updated = {
-          ...session,
-          bhajans: session.bhajans.map(e =>
-            e.id === entryId ? { ...e, singers: newSingers.length ? newSingers : null } : e),
-        };
+        // `singer` is the old form of `singers`: it would show again if they are cleared
+        const updated = withBhajans(session, session.bhajans.map(e =>
+          e.id === entryId ? { ...e, singer: null, singers: newSingers.length ? newSingers : null } : e));
         this.sessions.save(updated, { local: true });
         this._renderSessionDetail(this._detailSessionId);
       }
@@ -466,12 +464,12 @@ export class HistoryPart {
           const list = s.bhajans || [];
           const entry = list.find(e => e.id === btn.dataset.entryId);
           if (!entry) return;
-          this.sessions.save({ ...s, bhajans: list.filter(e => e !== entry) }, { local: true });
+          this.sessions.save(withBhajans(s, list.filter(e => e !== entry)), { local: true });
           this._renderSessionDetail(id);
           this._toastRemoved(entry, () => {
             const now = this.sessions.get(id);
             if (!now) return false;
-            this.sessions.save({ ...now, bhajans: this._putBack(now.bhajans || [], entry, list) }, { local: true });
+            this.sessions.save(withBhajans(now, this._putBack(now.bhajans || [], entry, list)), { local: true });
             if (this._viewHash() === `#session-detail/${id}`) this._renderSessionDetail(id);
             else this.sessions.syncPending?.();
             return true;
