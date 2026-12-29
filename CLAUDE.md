@@ -12,7 +12,7 @@ Forgetting this means the service worker serves stale cached files and users won
 
 ## What this is
 
-A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Sign-in is required, and the app opens only for members of a series.
+A **vanilla JS PWA** for managing bhajan (devotional song) sessions. No framework, no build step — plain HTML5, CSS, and ES modules. Works offline via a service worker and syncs sessions to GitHub as JSON files, one per series. Anyone can browse bhajans; everything else opens only for members of a series.
 
 ## Architecture at a glance
 
@@ -21,7 +21,7 @@ index.html          Single-page shell; all views declared here as hidden divs
 js/app.js           Main controller (~4 400 lines) — routing, rendering, all UI logic
 js/store.js         BhajanStore (bhajans.json wrapper) + SessionStore (localStorage + fetch)
 js/github-store.js  One series' SessionStore on GitHub: commits data/series/<slug>.json (and the shared bhajan catalog) via PAT
-js/series.js        Series membership in Firebase: members, invites, creating, first-time setup
+js/series.js        Series membership in Firebase: members, invites, public series list, requests to join, creating, first-time setup
 js/funds-live.js    A series' funds in Firebase
 js/session-sync.js  Tracks session edits not yet on GitHub; three-way merge on conflict
 js/live.js          Firebase Realtime DB — live session sync between host and participants
@@ -66,8 +66,10 @@ Hash-based: `location.hash = '#view/param'`. All routing handled in `app.js` via
 
 A series is a group that uses the app without seeing or affecting the others. The app shows exactly one at a time (`this.series = { id, name, createdBy }`); there is no "All" view and no series picker in any form.
 
-- **Startup**: `_init()` → `_onAuthStateChange()` → signed out or in no series: the gate (`#gate`, `_showGate('signin' | 'waiting' | 'setup' | 'error')`); otherwise `_openSeries()` → `_start()` (the old init) → `_onSignedIn()`. The user's list is cached in `mm-my-series:<uid>` so the app opens at once and offline, then checked by `_refreshMySeries()`.
-- **Members** are equal: anyone can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they're waiting. Being removed (`watchRemoved()`) reloads to the gate. Any member can create a series; only its creator or the app admin can delete it.
+- **Startup**: `_init()` → `_onAuthStateChange()` → signed out or in no series: `_openGuest()`; otherwise `_openSeries()` → `_start()` (the old init) → `_onSignedIn()`. The gate (`#gate`, `_showGate('setup' | 'error')`) is only for first-time setup and a failed series check. The user's list is cached in `mm-my-series:<uid>` so the app opens at once and offline, then checked by `_refreshMySeries()`.
+- **Guests** (`_openGuest()`: signed out, or signed in but in no series; `this.series` is null, `this._guest` true): only `GUEST_VIEWS` (`#browse`, `#series`, bhajan permalinks) route; anything else is redirected in `_route()`. `body.is-guest` / `body.is-signed-out` drive the `.member-only`, `.guest-only`, `.signed-in-only`, `.signed-out-only` classes: put `.member-only` on any new UI that belongs to a series. The session store is `new SessionStore(null)`, always empty, so series data cached on the device isn't read. Signing in or being added reloads the page.
+- **Series list and requests**: `series_index/<id>` = name is publicly readable; members' apps fill it in (`_publish()`, from `mine()`). `#series` lists every series the user isn't in with **Ask to join**, which writes `series/<id>/requests/<uid>`; signed out, it asks for sign-in first and sends the request after the reload (`mm-join` in sessionStorage). Any member can **Add** (`accept()`) or **Decline** on `#series`; the count shows as a badge by the series name.
+- **Members** are equal: anyone can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they have the app open. Being removed (`watchRemoved()`) reloads them into another of their series, or as a guest. Any member can create a series; only its creator or the app admin can delete it.
 - **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
 - **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo and live rooms are open to any signed-in user.
 - **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`, `mm-singer-aliases`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
@@ -104,7 +106,7 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 ## Firebase
 
 Project: `melody-miracle`, region: `asia-southeast1`.
-DB paths: `melody-miracle/series/<id>/{meta,members,invited,funds}`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`.
+DB paths: `melody-miracle/series/<id>/{meta,members,invited,requests,funds}`, `melody-miracle/series_index/<id>`, `.../memberships/<uid>/<seriesId>`, `.../invites/<emailKey>/<seriesId>` (layout: `js/series.js`), `melody-miracle/sessions/<roomCode>/state`, `.../observers/`, `melody-miracle/users/<uid>/profile`, `.../favourites/<bhajanId>`.
 
 ## Pitch vocabulary
 

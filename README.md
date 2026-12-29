@@ -28,7 +28,7 @@ npx serve .
 python3 -m http.server
 ```
 
-The app opens after you sign in with Google and someone in a series has added you to it.
+Anyone can browse bhajans without signing in. Sessions, singers and funds open once you sign in with Google and a member of a series has added you, either by email or by accepting your request to join.
 
 To sync completed sessions to GitHub, enter a [GitHub PAT](https://github.com/settings/tokens) with `contents: write` scope in **Settings → GitHub Token**.
 
@@ -97,7 +97,8 @@ You can set up sessions for future dates (next Sunday, next month) in advance. O
 A series is a group with its own members, sessions, singers and funds. The app shows one at a time.
 
 - Tap the series name in the header to see members, add someone by their Google email, switch series or create one.
-- Any member can add or remove people. Someone who isn't in a series can't get past the sign-in screen.
+- Any member can add or remove people. Someone who isn't in a series can only browse bhajans and see the list of series.
+- The same page lists every other series. **Ask to join** sends a request that any of its members can accept or decline.
 - Switching with a live session open sends it to **My Sessions** in its own series, still open for others.
 
 Backgrounded sessions expire automatically after 2 days if not resumed, and their Firebase nodes are cleaned up.
@@ -122,6 +123,6 @@ After changing `js/app.js` or `css/style.css`, bump the version strings so the s
 
 ## Firebase setup
 
-Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). The app can't open without them.
+Publish `firebase-access-rules.json` as the Realtime Database rules (Firebase console → Realtime Database → Rules). Publish them again whenever the file changes: without them, series don't open and the series list doesn't load.
 
 The app uses the `melody-miracle` Firebase project (`asia-southeast1`). To run your own instance, replace the Firebase config object in `js/auth.js`, `js/live.js`, `js/series.js`, `js/favourites.js` and `js/funds-live.js`, and update the Realtime Database paths accordingly.

@@ -314,13 +314,15 @@ export class SessionStore {
     return this.titleOf?.(e.bhajan_id) || e.bhajan_title;
   }
 
-  // series: { id, name } — a store only ever holds one series' sessions
+  // series: { id, name } — a store only ever holds one series' sessions. null (no
+  // series open): stays empty and never touches what's saved on this device.
   constructor(series) {
     this.series = series;
     this._sessions = this._load();
   }
 
   _load() {
+    if (!this.series) return [];
     try {
       const raw = localStorage.getItem(scoped(STORAGE_KEY));
       return raw ? JSON.parse(raw) : [];
@@ -333,6 +335,7 @@ export class SessionStore {
   // Used by non-PAT users so they can see history saved by the PAT user.
   // Returns true if any new sessions were merged in.
   async load(force = false) {
+    if (!this.series) return false;
     try {
       const abort = new AbortController();
       const timer = setTimeout(() => abort.abort(), 5000);

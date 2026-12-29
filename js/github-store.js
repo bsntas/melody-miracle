@@ -12,7 +12,7 @@
 //     (session-sync.js) → retry
 
 import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, scoped } from './session-sync.js?v=20261222.5';
-import { seriesPath } from './store.js?v=20261222.5';
+import { seriesPath } from './store.js?v=20261229.1';
 
 function _localDate(d) {
   const y = d.getFullYear();

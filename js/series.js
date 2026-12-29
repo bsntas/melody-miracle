@@ -6,7 +6,9 @@
 //   series/<id>/meta               { name, createdBy, createdAt }
 //   series/<id>/members/<uid>      { name, email, photo, addedBy, addedAt }
 //   series/<id>/invited/<emailKey> { email, addedBy, addedAt }   added, not signed in yet
+//   series/<id>/requests/<uid>     { name, email, photo, requestedAt }   asked to join
 //   series/<id>/funds/…            see funds-live.js
+//   series_index/<id>              "name"  the public list of series, readable signed out
 //   memberships/<uid>/<id>         true    a user's own list of series
 //   invites/<emailKey>/<id>        { name }  picked up when that person signs in
 //
@@ -15,7 +17,11 @@
 //
 // Every member is equal: any of them can add or remove people. Adding goes by
 // Google email. It leaves an invite, which claimInvites() turns into a membership
-// when that person signs in (or at once, if they're waiting on the gate).
+// when that person signs in (or at once, if they have the app open). Someone who
+// asked to join (requests/) becomes a member as soon as any member accepts.
+//
+// series_index holds names only. Members' apps keep it up to date (_publish), so
+// series from before it existed get listed the next time a member opens the app.
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
@@ -54,6 +60,7 @@ export function isEmail(s) {
 }
 
 export class SeriesDirectory {
+  // user: null when signed out, which only allows watchList()
   constructor(user) {
     this.user = user;
     this._db  = getDatabase(getApps().length ? getApps()[0] : initializeApp(FIREBASE_CONFIG));
@@ -83,7 +90,17 @@ export class SeriesDirectory {
     if (gone.length) await update(this._ref(`memberships/${this.user.uid}`), Object.fromEntries(gone.map(id => [id, null])));
     const list = found.filter(Boolean).sort((a, b) => a.name.localeCompare(b.name));
     this._cache(list);
+    this._publish(list).catch(e => console.warn('Series list not updated:', e));
     return list;
+  }
+
+  // List this user's series in the public index, where missing
+  async _publish(list) {
+    if (!list.length) return;
+    const index = (await get(this._ref('series_index'))).val() || {};
+    for (const { id, name } of list) {
+      if (index[id] !== name) await update(this._ref('series_index'), { [id]: name });
+    }
   }
 
   _cache(list) {
@@ -111,6 +128,7 @@ export class SeriesDirectory {
         [`memberships/${this.user.uid}/${id}`]: true,
         [`invites/${key}/${id}`]: null,
       });
+      this.cancelRequest(id).catch(() => {}); // they had asked too
     }
   }
 
@@ -119,12 +137,15 @@ export class SeriesDirectory {
     return onValue(this._ref(`invites/${emailKey(this.user.email)}`), s => { if (s.exists()) onInvite(); }, () => {});
   }
 
-  // For someone in no series yet: calls back when they're invited to one, or made
-  // a member directly (setUpFirstSeries)
-  watchAccess(onAccess) {
+  // Calls back when this user is invited to a series, or made a member of one
+  // that isn't in known() (a request accepted, setUpFirstSeries)
+  watchAccess(onAccess, known = () => []) {
     const offs = [
       this.watchInvites(onAccess),
-      onValue(this._ref(`memberships/${this.user.uid}`), s => { if (s.exists()) onAccess(); }, () => {}),
+      onValue(this._ref(`memberships/${this.user.uid}`), s => {
+        const have = known();
+        if (Object.keys(s.val() || {}).some(id => !have.includes(id))) onAccess();
+      }, () => {}),
     ];
     return () => offs.forEach(off => off());
   }
@@ -132,6 +153,63 @@ export class SeriesDirectory {
   // Calls back once if this user is taken out of the series
   watchRemoved(id, onRemoved) {
     return onValue(this._ref(`series/${id}/members/${this.user.uid}`), s => { if (!s.exists()) onRemoved(); }, () => {});
+  }
+
+  // ── The list of all series, and asking to join one ──────────────────────────
+
+  // onList([{ id, name, requested }]), sorted by name. `requested`: this user has
+  // asked to join and nobody has answered yet.
+  watchList(onList, onError) {
+    let index = null;
+    const requested = {}, offs = {};
+    const emit = () => {
+      const ids = Object.keys(index);
+      if (this.user && ids.some(id => !(id in requested))) return; // still finding out
+      onList(ids.map(id => ({ id, name: index[id], requested: !!requested[id] }))
+        .sort((a, b) => a.name.localeCompare(b.name)));
+    };
+    const offIndex = onValue(this._ref('series_index'), s => {
+      index = s.val() || {};
+      if (this.user) {
+        for (const id of Object.keys(index)) {
+          offs[id] ||= onValue(this._ref(`series/${id}/requests/${this.user.uid}`),
+            r => { requested[id] = r.exists(); emit(); },
+            () => { requested[id] = false; emit(); });
+        }
+      }
+      emit();
+    }, onError);
+    return () => { offIndex(); Object.values(offs).forEach(off => off()); };
+  }
+
+  async request(id, name) {
+    const u = this.user;
+    await update(this._ref(`series/${id}/requests`), { [u.uid]: {
+      name: (name || u.displayName || '').slice(0, 80), email: u.email || '', photo: u.photoURL || '', requestedAt: Date.now(),
+    } });
+  }
+
+  // Take back this user's own request, or (for members) decline someone's
+  async cancelRequest(id, uid = this.user.uid) {
+    await update(this._ref(`series/${id}/requests`), { [uid]: null });
+  }
+
+  // For members: onRequests([{ uid, name, email, … }]), oldest first
+  watchRequests(id, onRequests) {
+    return onValue(this._ref(`series/${id}/requests`), s => onRequests(
+      Object.entries(s.val() || {}).map(([uid, r]) => ({ ...r, uid })).sort((a, b) => a.requestedAt - b.requestedAt),
+    ), () => {});
+  }
+
+  async accept(id, { uid, name, email, photo }) {
+    const key = emailKey(email);
+    await update(this._ref(), {
+      [`series/${id}/members/${uid}`]: { name: name || '', email, photo: photo || '', addedBy: this.user.uid, addedAt: Date.now() },
+      [`series/${id}/requests/${uid}`]: null,
+      [`series/${id}/invited/${key}`]: null,
+      [`memberships/${uid}/${id}`]: true,
+      [`invites/${key}/${id}`]: null,
+    });
   }
 
   // ── Members ─────────────────────────────────────────────────────────────────
@@ -192,6 +270,7 @@ export class SeriesDirectory {
     for (const key of Object.keys(invited)) changes[`invites/${key}/${id}`] = null;
     await update(this._ref(), changes);
     await update(this._ref('series'), { [id]: null });
+    await update(this._ref('series_index'), { [id]: null }).catch(e => console.warn('Series still listed:', e));
   }
 
   // ── One-time setup (app admin) ──────────────────────────────────────────────
