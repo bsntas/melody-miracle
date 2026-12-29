@@ -1,6 +1,6 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.8';
-import { GitHubStore } from './github-store.js?v=20261229.8';
-import { LiveSession, listOpenSessions } from './live.js?v=20261229.8';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.9';
+import { GitHubStore } from './github-store.js?v=20261229.9';
+import { LiveSession, listOpenSessions } from './live.js?v=20261229.9';
 import { AuthManager } from './auth.js?v=20261229.8';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261229.8';
@@ -48,6 +48,10 @@ const TRACK_KINDS = {
   main: 'Recording', golden: "Swami's Voice", mandir: 'Prasanthi Mandir', album: 'Album',
   instrumental: 'Instrumental', tutorial: 'Bhajan Tutor', karaoke: 'Karaoke',
 };
+
+// Makes an element that isn't a <button> or a link work from the keyboard: Tab reaches
+// it, Enter and Space click it (_setupDialogs)
+const KEY_BUTTON = ' role="button" tabindex="0"';
 const AUDIO_KINDS = Object.keys(MEDIA_KINDS).filter(k => MEDIA_KINDS[k].types);
 const BROWSE_MODES = ['all', 'listen', 'watch'];
 const BROWSE_PAGE = 30; // results per Browse page
@@ -430,7 +434,7 @@ class App {
 
     if (view !== 'browse') this._closeWatch();
 
-    // Stop the Live Now auto-refresh when leaving the session home.
+    // Stop the Open Sessions auto-refresh when leaving the session home.
     if (view !== 'session') clearInterval(this._openSessionsInterval);
 
 
@@ -467,12 +471,27 @@ class App {
 
   // ─── Toast ────────────────────────────────────────────────────────────────
 
-  _toast(msg, type = '') {
+  // `action` ({ label, run }) adds a button, and more time to use it
+  _toast(msg, type = '', action = null) {
     const t = document.getElementById('toast');
     t.textContent = msg;
+    if (action) {
+      const btn = document.createElement('button');
+      btn.className = 'toast-action';
+      btn.textContent = action.label;
+      btn.onclick = () => { this._hideToast(); action.run(); };
+      t.append(btn);
+    }
     t.className = `toast show ${type ? 'toast-' + type : ''}`;
     clearTimeout(this._toastTimer);
-    this._toastTimer = setTimeout(() => t.classList.remove('show'), 3200);
+    this._toastTimer = setTimeout(() => this._hideToast(), action ? 8000 : 3200);
+  }
+
+  _hideToast() {
+    clearTimeout(this._toastTimer);
+    const t = document.getElementById('toast');
+    t.classList.remove('show');
+    t.querySelector('.toast-action')?.remove(); // or Tab would still reach it
   }
 
   // ─── Series ───────────────────────────────────────────────────────────────
@@ -1443,6 +1462,7 @@ class App {
 
     // Onboarding modal
     this._bindOnboarding();
+    this._setupDialogs();
 
     // Persistent delegated listeners on the stable session container.
     // Per-element listeners attached during _renderLiveSession are lost whenever Firebase
@@ -1456,8 +1476,9 @@ class App {
         this.live?.reconnect();
         return;
       }
+      const removeBtn = e.target.closest('.entry-action-btn[data-action="remove"]');
+      if (removeBtn) { this._removeBhajanEntry(removeBtn.dataset.entryId); return; }
       if (this._liveEditMode) return;
-      if (e.target.closest('.entry-action-btn')) return;
       const entry = e.target.closest('.session-bhajan-entry[data-entry-id]');
       if (!entry) return;
       const st = this.liveState;
@@ -1720,6 +1741,71 @@ class App {
     this._saveBgSessions();
     this._renderSession();
     this._toast(`Left "${label}"`);
+  }
+
+  // Dialogs and keyboard, for every .modal-overlay however it is opened or closed:
+  // the open one takes focus, the page and any dialog under it are inert (so Tab stays
+  // inside), Escape presses its ✕ and focus goes back to where it was.
+  _setupDialogs() {
+    const app = document.getElementById('app');
+    const overlays = [...document.querySelectorAll('.modal-overlay')];
+    const stack = []; // open dialogs, the newest last: { el, from }
+    let lastOutside = null; // last thing focused before a dialog opened
+
+    overlays.forEach(el => {
+      const box = el.querySelector('.modal-box');
+      const title = el.querySelector('.modal-title');
+      title.id ||= `${el.id}-title`;
+      box.setAttribute('role', 'dialog');
+      box.setAttribute('aria-modal', 'true');
+      box.setAttribute('aria-labelledby', title.id);
+      box.tabIndex = -1;
+      const close = el.querySelector('.modal-close');
+      if (close && !close.hasAttribute('aria-label')) close.setAttribute('aria-label', 'Close');
+    });
+
+    const sync = () => {
+      let refocus = null;
+      overlays.forEach(el => {
+        const open = !el.classList.contains('hidden');
+        const at = stack.findIndex(d => d.el === el);
+        if (open && at < 0) {
+          const now = document.activeElement;
+          stack.push({ el, from: el.contains(now) || now === document.body ? lastOutside : now });
+        } else if (!open && at >= 0) {
+          const [d] = stack.splice(at, 1);
+          // Only if focus was in the dialog that closed
+          if (at === stack.length && (document.activeElement === document.body || el.contains(document.activeElement))) refocus = d.from;
+        }
+      });
+      const top = stack.at(-1)?.el;
+      app.inert = !!top;
+      overlays.forEach(el => { el.inert = !!top && el !== top && !el.classList.contains('hidden'); });
+      if (refocus?.isConnected && !refocus.closest('[inert]')) refocus.focus({ preventScroll: true });
+      // The box, not the first field: that would open the keyboard on phones
+      if (top && !top.contains(document.activeElement)) top.querySelector('.modal-box').focus({ preventScroll: true });
+      if (!top) lastOutside = null;
+    };
+    const watcher = new MutationObserver(sync);
+    overlays.forEach(el => watcher.observe(el, { attributes: true, attributeFilter: ['class'] }));
+    document.addEventListener('focusin', e => { if (!e.target.closest('.modal-overlay')) lastOutside = e.target; });
+    sync();
+
+    document.addEventListener('keydown', e => {
+      if (e.defaultPrevented || e.isComposing) return;
+      if (e.key === 'Escape') {
+        const top = stack.at(-1)?.el;
+        if (top) { e.preventDefault(); top.querySelector('.modal-close')?.click(); return; }
+        const menu = document.getElementById('auth-dropdown');
+        if (menu && !menu.classList.contains('hidden')) {
+          menu.classList.add('hidden');
+          document.getElementById('btn-auth')?.focus();
+        }
+      } else if ((e.key === 'Enter' || e.key === ' ') && e.target.matches?.('[role="button"][tabindex], [role="link"][tabindex]') && !e.target.matches('button, a')) {
+        e.preventDefault(); // no scrolling, and no key press in an editor this opens
+        if (!e.repeat) e.target.click();
+      }
+    });
   }
 
   _openModal(id) {
@@ -2032,6 +2118,7 @@ class App {
     // Period tabs — must bind before chart so fromDate is ready
     document.querySelectorAll('#dash-period-tabs .period-tab').forEach(btn => {
       btn.classList.toggle('active', btn.dataset.period === this._dashPeriod);
+      btn.setAttribute('aria-pressed', btn.dataset.period === this._dashPeriod);
       btn.onclick = () => { this._dashPeriod = btn.dataset.period; this._renderDashboard(); };
     });
 
@@ -2086,8 +2173,8 @@ class App {
           </li>`).join('')}</ul>`
       : '<p class="text-muted text-small">No data for this period</p>';
 
-    // Deity distribution
-    const deities = this.sessions.deityDistribution();
+    // Deity distribution (time-filtered)
+    const deities = this.sessions.deityDistribution(fromDate);
     const maxDeity = deities[0]?.count || 1;
     document.getElementById('dash-deities').innerHTML = deities.length
       ? `<ul class="rank-list">${deities.map((d) => `
@@ -2096,7 +2183,7 @@ class App {
             <div class="rank-bar-wrap"><div class="rank-bar deity-bar-accent deity-fill-${this._deitySlug(d.name)}" style="width:${(d.count / maxDeity) * 100}%"></div></div>
             <span class="rank-count">${d.count}</span>
           </li>`).join('')}</ul>`
-      : '<p class="text-muted text-small">No sessions yet</p>';
+      : '<p class="text-muted text-small">No data for this period</p>';
 
     // Recent sessions
     const recent = this.sessions.all().slice(0, 4);
@@ -2142,7 +2229,7 @@ class App {
       ${dateTile}
       <div class="session-card-body">
         <div class="session-card-header">
-          <div class="session-card-label">${escHtml(s.label || 'Bhajan Session')}</div>
+          <div class="session-card-label" role="link" tabindex="0">${escHtml(s.label || 'Bhajan Session')}</div>
           ${badge}
         </div>
         <span class="sr-only">${formatDate(s.date)}</span>
@@ -2827,11 +2914,11 @@ class App {
   _listenItemHTML(b) {
     const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
     const kinds = AUDIO_KINDS.filter(k => this._hasMedia(b, k));
-    return `<div class="bhajan-item listen-item" data-id="${b.id}">
+    return `<div class="bhajan-item listen-item" data-id="${escHtml(b.id)}">
       <button type="button" class="listen-play" data-id="${b.id}" aria-label="Play ${escHtml(b.title)}">
         <span class="listen-icon-play">${ICONS.play}</span><span class="listen-icon-pause">${ICONS.pause}</span>
       </button>
-      <div class="listen-body">
+      <div class="listen-body" role="button" tabindex="0">
         <div class="bhajan-item-header">
           <div class="bhajan-item-title">${escHtml(b.title)}</div>
           ${b.deity ? `<span class="deity-pill deity-${this._deitySlug(firstDeity)}" style="flex-shrink:0">${escHtml(b.deity)}</span>` : ''}
@@ -3471,7 +3558,7 @@ class App {
     const deityPill = b.deity
       ? `<span class="deity-pill deity-${deitySlug}" style="flex-shrink:0">${escHtml(b.deity)}</span>`
       : '';
-    return `<div class="bhajan-item" data-id="${b.id}">
+    return `<div class="bhajan-item" data-id="${escHtml(b.id)}" role="button" tabindex="0">
       <div class="bhajan-item-header">
         <div class="bhajan-item-title">${escHtml(b.title)}${isFav ? `<span class="bhajan-fav-mark">${ICONS.heartSm}</span>` : ''}</div>
         ${deityPill}
@@ -4618,7 +4705,7 @@ class App {
     );
 
     this._loadOpenSessions();
-    // Keep the Live Now list fresh: re-probe Firebase every 30 s so a session
+    // Keep the Open Sessions list fresh: re-probe Firebase every 30 s so a session
     // that starts after this page loaded still appears without a manual refresh.
     this._openSessionsInterval = setInterval(() => this._loadOpenSessions(), 30_000);
   }
@@ -4648,7 +4735,7 @@ class App {
       }
 
       el.innerHTML = joinable.map(({ code, state }) => `
-        <div class="open-session-card" data-code="${escHtml(code)}">
+        <div class="open-session-card" data-code="${escHtml(code)}" role="button" tabindex="0">
           <div class="open-session-info">
             <div class="open-session-label">${escHtml(state.label || code)}</div>
             <div class="open-session-meta">
@@ -4920,7 +5007,7 @@ class App {
             <span class="entry-num entry-num-playing">▶</span>
             <div class="entry-main">
               <div class="entry-title-row">
-                <span class="entry-title entry-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+                <span class="entry-title entry-title-link"${isEditMode ? '' : KEY_BUTTON} data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                 ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
               </div>
               ${e.notes ? `<div class="entry-meta"><em>${escHtml(e.notes)}</em></div>` : ''}
@@ -4948,24 +5035,25 @@ class App {
           <div class="entry-num">${displayNum}</div>
           <div class="entry-main">
             <div class="entry-title-row">
-              <span class="entry-title entry-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+              <span class="entry-title entry-title-link"${isEditMode ? '' : KEY_BUTTON} data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
               ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
             </div>
             ${(e.singers?.length || e.singer) ? `<div class="entry-singer-row">
-              <span class="entry-singer-chip${!isPlaying && isEditMode ? ' singer-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Edit singer' : ''}">${ICONS.person} ${escHtml(e.singers?.join(' · ') || e.singer)}</span>
-              ${!isPlaying && isEditMode ? `<span class="notes-editable entry-notes-inline" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>` : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
+              <span class="entry-singer-chip${!isPlaying && isEditMode ? ' singer-editable' : ''}"${!isPlaying && isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Edit singer' : ''}">${ICONS.person} ${escHtml(e.singers?.join(' · ') || e.singer)}</span>
+              ${!isPlaying && isEditMode ? `<span class="notes-editable entry-notes-inline"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>` : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
             </div>` : `<div class="entry-meta">
-              ${!isPlaying && isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Add singer">+ singer</span>` : ''}
-              ${!isPlaying && isEditMode ? `<span class="notes-editable" data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
+              ${!isPlaying && isEditMode ? `<span class="singer-editable singer-empty"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="live" title="Add singer">+ singer</span>` : ''}
+              ${!isPlaying && isEditMode ? `<span class="notes-editable"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="live" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
             </div>`}
             <div class="entry-pitch-row">
-              <span class="${!isPlaying && isEditMode ? 'pitch-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Tap to edit pitch' : ''}">
+              <span class="${!isPlaying && isEditMode ? 'pitch-editable' : ''}"${!isPlaying && isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="live" title="${!isPlaying && isEditMode ? 'Tap to edit pitch' : ''}">
                 ${e.pitch
                   ? `<span class="pitch-badge pitch-gents session-pitch-badge">${escHtml(pitchIndian)}${pitchWestern ? `<span class="pitch-sep"> •</span><span class="pitch-western-bold"> ${escHtml(pitchWestern)}</span>` : ''}${eScale ? `<span class="pitch-scale"> ${escHtml(eScale)}</span>` : ''}</span>`
                   : (!isPlaying && isEditMode ? `<span class="pitch-unset">+ pitch</span>` : '')}
               </span>
             </div>
           </div>
+          ${!isPlaying && isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${escHtml(e.id)}" aria-label="Remove ${escHtml(this._entryTitle(e))}">${ICONS.xSm}</button>` : ''}
         </div>
       </div>`;
     }).join('');
@@ -5765,21 +5853,42 @@ class App {
   // ─── Remove / set current bhajan ─────────────────────────────────────────
 
   _removeBhajanEntry(entryId) {
-    if (!entryId) { console.warn('[MM] delete: no entryId'); return; }
-    if (!this.liveState) { console.warn('[MM] delete: no liveState'); return; }
-    if (this.liveState.phase === 'playing') { console.warn('[MM] delete: phase is playing'); return; }
-    const bhajans = this.liveState.bhajans;
-    console.log('[MM] delete state:', { phase: this.liveState.phase, bhajansType: Array.isArray(bhajans) ? 'array' : typeof bhajans, count: Array.isArray(bhajans) ? bhajans.length : Object.keys(bhajans || {}).length, ids: Array.isArray(bhajans) ? bhajans.map(b => b.id) : Object.values(bhajans || {}).map(b => b.id), entryId });
-    const bhajansArr = Array.isArray(bhajans) ? bhajans : Object.values(bhajans || {});
-    if (!bhajansArr.some(e => e.id === entryId)) { console.warn('[MM] delete: entryId not found in bhajans'); return; }
-    const updated = {
-      ...this.liveState,
-      bhajans: bhajansArr.filter(e => e.id !== entryId),
-      currentBhajan: this.liveState.currentBhajan === entryId ? null : (this.liveState.currentBhajan ?? null),
-    };
-    console.log('[MM] delete: applying edit, new bhajans count:', updated.bhajans.length);
-    this._applyLiveEdit(updated, { type: 'remove-bhajan', entryId });
+    const st = this.liveState;
+    if (!entryId || !st || st.phase === 'playing') return;
+    const list = Array.isArray(st.bhajans) ? st.bhajans : Object.values(st.bhajans || {});
+    const entry = list.find(e => e.id === entryId);
+    if (!entry) return;
+    this._applyLiveEdit({
+      ...st,
+      bhajans: list.filter(e => e.id !== entryId),
+      currentBhajan: st.currentBhajan === entryId ? null : (st.currentBhajan ?? null),
+    }, { type: 'remove-bhajan', entryId });
     this._renderSession();
+    this._toastRemoved(entry, () => {
+      const now = this.liveState;
+      if (!now || now.roomCode !== st.roomCode || now.phase === 'playing') return false;
+      this._applyLiveEdit({ ...now, bhajans: this._putBack(now.bhajans || [], entry, list) }, { type: 'add-bhajan', entry });
+      this._renderSession();
+      return true;
+    });
+  }
+
+  // "Removed" with an Undo; `undo` returns false when it's too late for it
+  _toastRemoved(entry, undo) {
+    this._toast(`Removed "${this._entryTitle(entry)}"`, '', {
+      label: 'Undo',
+      run: () => { if (!undo()) this._toast('Couldn\'t undo: the session has moved on', 'warn'); },
+    });
+  }
+
+  // `list` with a removed entry back after the entry it followed in `before`.
+  // The list may have changed meanwhile, so go by neighbours, not by position.
+  _putBack(list, entry, before) {
+    if (list.some(e => e.id === entry.id)) return list;
+    const earlier = before.slice(0, before.findIndex(e => e.id === entry.id)).reverse();
+    const prev = earlier.find(p => list.some(e => e.id === p.id));
+    const at = prev ? list.findIndex(e => e.id === prev.id) + 1 : 0;
+    return [...list.slice(0, at), entry, ...list.slice(at)];
   }
 
 
@@ -5825,7 +5934,7 @@ class App {
     document.getElementById('bnav-session-icon').classList.remove('is-live');
     if (!silent) {
       this._renderSession();
-      this._toast(`"${label}" is open — others can add bhajans via Live Now`);
+      this._toast(`"${label}" is open — others can join from Open Sessions`);
     }
   }
 
@@ -5837,7 +5946,7 @@ class App {
 
   async _cleanupExpiredBgSessions() {
     if (!this._bgSessions.length) return;
-    // Keep sessions within the Live Now probe window (yesterday through +6 days).
+    // Keep sessions within the Open Sessions probe window (yesterday through +6 days).
     // Anything older than 2 days ago is outside the window and can never be
     // discovered or joined — remove its Firebase node to prevent orphans.
     const cutoffDate = new Date();
@@ -6350,22 +6459,22 @@ class App {
                   <div class="entry-num">${i + 1}</div>
                   <div class="entry-main">
                     <div class="entry-title-row">
-                      <span class="entry-title tl-title-link" data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
+                      <span class="entry-title tl-title-link"${KEY_BUTTON} data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
                       ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
                     </div>
                     ${hasSinger ? `
                       <div class="entry-singer-row">
-                        <span class="entry-singer-chip${isEditMode ? ' singer-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit singer' : ''}">${escHtml(e.singers?.join(' · ') || e.singer)}</span>
+                        <span class="entry-singer-chip${isEditMode ? ' singer-editable' : ''}"${isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit singer' : ''}">${escHtml(e.singers?.join(' · ') || e.singer)}</span>
                         ${isEditMode
-                          ? `<span class="notes-editable entry-notes-inline" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>`
+                          ? `<span class="notes-editable entry-notes-inline"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>`
                           : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
                       </div>` : `
                       <div class="entry-meta">
-                        ${isEditMode ? `<span class="singer-editable singer-empty" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Add singer">+ singer</span>` : ''}
-                        ${isEditMode ? `<span class="notes-editable" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
+                        ${isEditMode ? `<span class="singer-editable singer-empty"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Add singer">+ singer</span>` : ''}
+                        ${isEditMode ? `<span class="notes-editable"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
                       </div>`}
                     <div class="entry-pitch-row">
-                      <span class="${isEditMode ? 'pitch-editable' : ''}" data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit pitch' : ''}">
+                      <span class="${isEditMode ? 'pitch-editable' : ''}"${isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit pitch' : ''}">
                         ${e.pitch
                           ? `<span class="pitch-badge pitch-gents session-pitch-badge">${escHtml(pitchIndian)}${pitchWestern ? `<span class="pitch-sep"> •</span><span class="pitch-western-bold"> ${escHtml(pitchWestern)}</span>` : ''}${eScale ? `<span class="pitch-scale"> ${escHtml(eScale)}</span>` : ''}</span>`
                           : (isEditMode ? `<span class="pitch-unset">+ pitch</span>` : '')}
@@ -6526,9 +6635,19 @@ class App {
 
       document.querySelectorAll('#session-detail-content .entry-action-btn[data-action="remove"]').forEach(btn => {
         btn.addEventListener('click', () => {
-          const updated = { ...s, bhajans: (s.bhajans || []).filter(e => e.id !== btn.dataset.entryId) };
-          this.sessions.save(updated, { local: true });
+          const list = s.bhajans || [];
+          const entry = list.find(e => e.id === btn.dataset.entryId);
+          if (!entry) return;
+          this.sessions.save({ ...s, bhajans: list.filter(e => e !== entry) }, { local: true });
           this._renderSessionDetail(id);
+          this._toastRemoved(entry, () => {
+            const now = this.sessions.get(id);
+            if (!now) return false;
+            this.sessions.save({ ...now, bhajans: this._putBack(now.bhajans || [], entry, list) }, { local: true });
+            if (this._viewHash() === `#session-detail/${id}`) this._renderSessionDetail(id);
+            else this.sessions.syncPending?.();
+            return true;
+          });
         });
       });
 
@@ -6703,7 +6822,7 @@ class App {
       const initials = s.name.split(/\s+/).map(w => w[0] || '').slice(0, 2).join('').toUpperCase() || '?';
       const deitySlug = this._deitySlug(s.topDeity);
       const pitchShort = s.usualPitch ? (s.usualPitch.split(' / ')[1] || s.usualPitch.split(' ')[0]) : null;
-      return `<div class="singer-card" data-name="${escHtml(s.name)}">
+      return `<div class="singer-card" data-name="${escHtml(s.name)}" role="link" tabindex="0">
         <div class="singer-card-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,32%)">${initials}</div>
         <div class="singer-card-name">${escHtml(s.name)}</div>
         <div class="singer-card-stats">${s.sessionCount} session${s.sessionCount !== 1 ? 's' : ''} · ${s.bhajanCount} bhajans</div>
@@ -6799,7 +6918,7 @@ class App {
       ${uniqueBhajans.length
         ? `<div class="bhajan-list">
             ${uniqueBhajans.map(b => `
-              <div class="singer-bhajan-item" data-bhajan-id="${escHtml(b.id)}">
+              <div class="singer-bhajan-item" data-bhajan-id="${escHtml(b.id)}" role="button" tabindex="0">
                 <div class="bhajan-item-main">
                   <div class="bhajan-item-title">${escHtml(b.title || b.id)}${isNew(b.id) ? ' <span class="singer-new-tag">New</span>' : ''}</div>
                   ${b.lastPitch ? `<div class="bhajan-item-meta">Last key: ${escHtml(b.lastPitch.split(' / ')[1] || b.lastPitch)}</div>` : ''}
@@ -6830,9 +6949,9 @@ class App {
 
   // ─── Auth ─────────────────────────────────────────────────────────────────
 
-  // Shows a non-blocking info modal when an action is taken without a GitHub PAT.
-  // Resolves when dismissed so callers can `await` it before opening a form modal.
-  // Returns true if the action should proceed, false if the user chose to set up sync instead.
+  // Warns before an action that will stay on this device because GitHub sync is off.
+  // Resolves true to carry on (Continue), false if cancelled (✕, outside, Escape) or
+  // when the user goes to set up sync instead.
   _warnNoPat(actionLabel = 'This change') {
     if (this.sessions instanceof GitHubStore) return Promise.resolve(true);
     return new Promise(resolve => {
@@ -6849,8 +6968,8 @@ class App {
       };
 
       document.getElementById('btn-mnopat-ok').onclick = () => settle(true);
-      document.getElementById('mnopat-close').onclick  = () => settle(true);
-      modal.onclick = (e) => { if (e.target === modal) settle(true); };
+      document.getElementById('mnopat-close').onclick  = () => settle(false);
+      modal.onclick = (e) => { if (e.target === modal) settle(false); };
       document.getElementById('btn-mnopat-settings').onclick = () => {
         settle(false);
         this._openSettings();
@@ -6970,9 +7089,12 @@ class App {
   // Resolves true once signed in (_onAuthStateChange takes it from there)
   async _handleSignIn() {
     try {
+      // For the welcome in _onSignedIn(): opening the series may reload the page
+      try { sessionStorage.setItem('mm-signed-in', '1'); } catch {}
       await this.auth?.signIn();
       return true;
     } catch (e) {
+      try { sessionStorage.removeItem('mm-signed-in'); } catch {}
       if (e.code !== 'auth/popup-closed-by-user' && e.code !== 'auth/cancelled-popup-request') {
         this._toast('Sign-in failed. Please try again.', 'error');
       }
@@ -6992,7 +7114,10 @@ class App {
       await this.favourites.load(user.uid, () => this._syncFavUI());
       this._syncFavUI();
       const name = this._userProfile?.singerName || user.displayName || user.email;
-      if (!this._showNotice()) this._toast(`Welcome, ${name}!`, 'success');
+      // Only after signing in, not each time the app opens
+      let signedIn = false;
+      try { signedIn = !!sessionStorage.getItem('mm-signed-in'); sessionStorage.removeItem('mm-signed-in'); } catch {}
+      if (!this._showNotice() && signedIn) this._toast(`Welcome, ${name}!`, 'success');
     } catch (e) {
       console.warn('Favourites load failed:', e);
     }
@@ -7666,7 +7791,7 @@ class App {
           ${isCashier ? `
           <div class="funds-hi-actions">
             <button class="btn btn-ghost btn-icon btn-sm btn-funds-edit" data-id="${escHtml(p.id)}" title="Edit payment" aria-label="Edit payment">${ICONS.editSm}</button>
-            <button class="btn btn-ghost btn-icon btn-sm btn-funds-delete" data-id="${escHtml(p.id)}" title="Delete payment" aria-label="Delete payment" style="color:var(--error)">${ICONS.trash}</button>
+            <button class="btn btn-ghost btn-icon btn-sm btn-funds-delete" data-id="${escHtml(p.id)}" title="Delete payment" aria-label="Delete payment" style="color:var(--red-text)">${ICONS.trash}</button>
           </div>` : ''}
         </div>
       </div>`;
@@ -7855,7 +7980,7 @@ class App {
       <div class="funds-house-row" data-id="${escHtml(h.id || '')}">
         <div class="funds-house-top">
           <input type="text" class="form-input fh-name" placeholder="House name" value="${escHtml(h.name || '')}" autocomplete="off">
-          <button type="button" class="btn btn-ghost btn-icon btn-sm fh-remove" title="Remove house" aria-label="Remove house" style="color:var(--error)">${ICONS.trash}</button>
+          <button type="button" class="btn btn-ghost btn-icon btn-sm fh-remove" title="Remove house" aria-label="Remove house" style="color:var(--red-text)">${ICONS.trash}</button>
         </div>
         <div class="funds-house-dates">
           <label>From <input type="date" class="form-input fh-since" value="${escHtml(h.since || this._fundsData?.startWeek || '')}"></label>

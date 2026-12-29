@@ -633,9 +633,10 @@ export class SessionStore {
       .map(([name, count]) => ({ name, count }));
   }
 
-  deityDistribution() {
+  deityDistribution(fromDate = null) {
     const counts = {};
     for (const s of this._sessions) {
+      if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
         const deity = e.bhajan_deity;
         if (deity) {

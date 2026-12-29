@@ -176,15 +176,19 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 - **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
 - **Funds** (`_funds*` in app.js, `funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write.
 - **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`; skipping is remembered (`mm-name-skipped:<uid>`). It links an account to its history, by exact name.
-- **No sync** (`_warnNoPat()`): warns before a write that will stay on this device.
-- **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`.
+- **No sync** (`_warnNoPat()`): warns before a write that will stay on this device. Only **Continue** goes on; ✕, Escape and a tap outside cancel.
+- **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`. `_setupDialogs()` watches every overlay's `hidden` class and handles the rest: dialog role, focus in and back, `inert` on what is behind, and Escape, which clicks the modal's `.modal-close`. So every modal needs a `.modal-title` and a `.modal-close` that cancels.
+- **Keyboard**: use a real `<button>` or `<a>`. Where a row can't be one, add `KEY_BUTTON` (`role="button" tabindex="0"`; `role="link"` if it navigates): Enter and Space then click it. A row with links or buttons inside gets it on its title, not on the row.
+- **Toast** (`_toast(msg, type, { label, run })`): the optional action adds a button and stays 8 seconds. Removing a bhajan offers **Undo** this way (`_toastRemoved()`, `_putBack()`), in a live session and in a saved one.
+- **Colours**: for text use `--saffron-text`, `--gold-text`, `--red-text`, `--green-text`; under white text use `--saffron-fill` / `--gold-fill`. Plain `--saffron` and `--gold` are too light for either (borders, bars and icons only). All reach 4.5:1 in both themes.
+- **Tap targets**: about 44px. Small-looking controls get an invisible `::after` (the "Tap targets" list in `style.css`): add new ones there.
 - **Escaping**: views are built as HTML strings. Pass every value through `escHtml()`, ids and attributes included, above all anything from Firebase.
 - **Analytics**: `index.html` loads Google Analytics (gtag).
 
 ## Browser storage
 
 `localStorage`, per series (through `scoped()`, so `<key>:<seriesId>`): `bm-sessions-v2`, `bm-draft-session`, `bm-pending-sessions`, `bm-pending-deletes`, `bm-synced-ids`, `mm-bg-sessions`. Per user: `mm-series:<uid>`, `mm-my-series:<uid>`, `mm-name-skipped:<uid>`. Per device: `bm-github-pat`, `bm-sync-meta`, `mm-bhajan-overrides`, `mm-theme`, `mm-lyrics-script`, `mm-watch-autoplay`, `mm-install-dismissed`.
-`sessionStorage`: `mm-notice`, `mm-join`, `mm-playlist`, `mm-playlist-owner`.
+`sessionStorage`: `mm-notice`, `mm-join`, `mm-signed-in` (just signed in: show the welcome), `mm-playlist`, `mm-playlist-owner`.
 
 ## Checking a change
 
@@ -210,7 +214,7 @@ Check for an existing session with `sessions.onDate(date)`, not only by id: most
 `this.liveState` and `this.live` are singletons — only one session can be actively hosted at a time. Starting a new session while one is active automatically backgrounds the running session (with a confirmation prompt) before opening the new session form.
 
 ### Background sessions
-`_bgSessions` (localStorage key `mm-bg-sessions:<seriesId>`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Several can be backgrounded at once; each series has its own list. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Open Sessions list (Session view; "Live Now" in older comments) covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
+`_bgSessions` (localStorage key `mm-bg-sessions:<seriesId>`) is an array of `{roomCode, label, series, date, isHost, snapshot?}`. Several can be backgrounded at once; each series has its own list. They appear in the Session view's **My Sessions** section. Capped at 10 entries (oldest dropped on overflow). Sessions whose `date` is more than 2 days old (or have no date) are auto-expired and their Firebase nodes cleaned up (`_cleanupExpiredBgSessions()`). The Open Sessions list (Session view) covers yesterday through +6 days, so a backgrounded session stays discoverable by observers within that window.
 
 **Entry fields:**
 - `roomCode` — Firebase node key, used as the session identifier.

@@ -15,15 +15,7 @@ Open items from the app review of December 2026, most important first. Remove an
 
 ## UI/UX
 
-- [ ] Keyboard and screen readers: bhajan and session rows can't be reached by keyboard; modals have no dialog role, don't take focus and ignore Escape.
-- [ ] Contrast in light mode: `--text-3` is 2.5:1 and saffron on white 3.6:1 (aim for 4.5:1).
-- [ ] Many buttons are 24–31 px tall (aim for about 44 px).
-- [ ] Joining a date with no session takes 30 seconds to say "not found".
-- [ ] The "Welcome" message shows on every load.
-- [ ] Live edit: a bhajan can only be removed by swiping, with no undo.
-- [ ] The "Local only" warning: ✕ continues instead of cancelling.
-- [ ] The dashboard period tabs don't change Deity Distribution.
-- [ ] One message still says "Live Now"; the list is called "Open Sessions".
+- [ ] Keyboard: bhajans in a session can only be reordered by dragging.
 
 ## Technical debt
 
