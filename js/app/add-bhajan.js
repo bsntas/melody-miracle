@@ -1,10 +1,10 @@
 // The Add Bhajan sheet, for the live session or a saved one.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, escHtml } from '../store.js?v=20261229.12';
+import { genId, escHtml } from '../store.js?v=20261229.13';
 import {
   AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS,
-} from './shared.js?v=20261229.12';
+} from './shared.js?v=20261229.13';
 
 export class AddBhajanPart {
   _bindAddBhajan() {

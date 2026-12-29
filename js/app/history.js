@@ -1,11 +1,11 @@
 // History: the list, a saved session, and editing its entries in place.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261229.12';
-import { GitHubStore } from '../github-store.js?v=20261229.12';
+import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261229.13';
+import { GitHubStore } from '../github-store.js?v=20261229.13';
 import {
   KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS,
-} from './shared.js?v=20261229.12';
+} from './shared.js?v=20261229.13';
 
 export class HistoryPart {
   _bindHistory() {
@@ -330,6 +330,7 @@ export class HistoryPart {
         ${_extraSingers > 0 ? `<span class="sdh-avatar sdh-avatar-more" title="${escHtml(_singers.slice(_MAX_AVS).join(', '))}">+${_extraSingers}</span>` : ''}
       </div>` : '';
 
+    const refocus = this._keepHandleFocus(document.getElementById('session-detail-content'));
     document.getElementById('session-detail-content').innerHTML = `
       <div class="session-detail-header">
         <div class="sdh-top">
@@ -368,7 +369,7 @@ export class HistoryPart {
               return `
               <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${escHtml(e.id)}">
                 <div class="entry-content">
-                  ${isEditMode ? '<div class="drag-handle" title="Hold and drag to reorder">⠿</div>' : ''}
+                  ${isEditMode ? this._dragHandleHTML(escHtml(this._entryTitle(e))) : ''}
                   <div class="entry-num">${i + 1}</div>
                   <div class="entry-main">
                     <div class="entry-title-row">
@@ -404,6 +405,7 @@ export class HistoryPart {
           </div>`
         : `<div class="empty-state"><p class="text-muted">No bhajans in this session${canEdit ? '. Use "+ Bhajan" to add.' : '.'}</p></div>`}
     `;
+    refocus();
 
     // Bind singer avatar clicks
     document.querySelectorAll('#session-detail-content .sdh-avatar[data-singer]').forEach(el => {
@@ -458,93 +460,6 @@ export class HistoryPart {
         this._detailEditMode = false;
         this._renderSessionDetail(id);
       });
-
-      // Drag-to-reorder for session detail timeline
-      {
-        const dc = document.getElementById('session-detail-content');
-        if (dc) {
-          let dragSrc = null, dragOver = null;
-          const tlRows = () => [...dc.querySelectorAll('.session-bhajan-entry[data-entry-id]')];
-          const clearCls = () => tlRows().forEach(r => r.classList.remove('dragging', 'drag-over-above', 'drag-over-below'));
-
-          const onMove = (e) => {
-            if (!dragSrc) return;
-            e.preventDefault();
-            const others = tlRows().filter(r => r !== dragSrc);
-            let newOver = null;
-            for (const row of others) {
-              const { top, height } = row.getBoundingClientRect();
-              if (e.clientY < top + height / 2) { newOver = row; break; }
-            }
-            if (newOver !== dragOver) {
-              clearCls();
-              dragSrc.classList.add('dragging');
-              dragOver = newOver;
-              if (dragOver) dragOver.classList.add('drag-over-above');
-              else if (others.length) others[others.length - 1].classList.add('drag-over-below');
-            }
-          };
-
-          const endDrag = (commit) => {
-            document.removeEventListener('pointermove', onMove);
-            document.removeEventListener('pointerup', doCommit);
-            document.removeEventListener('pointercancel', doCancel);
-            if (!dragSrc) return;
-            const src = dragSrc, over = dragOver;
-            clearCls();
-            dragSrc = null; dragOver = null;
-            if (!commit) return;
-
-            const srcId = src.dataset.entryId;
-            const current = this.sessions.get(id);
-            if (!current) return;
-            const bhajans = current.bhajans || [];
-            const srcEntry = bhajans.find(b => b.id === srcId);
-            if (!srcEntry) return;
-
-            const without = bhajans.filter(b => b.id !== srcId);
-            let newBhajans;
-            if (!over) {
-              newBhajans = [...without, srcEntry];
-            } else {
-              const tIdx = without.findIndex(b => b.id === over.dataset.entryId);
-              newBhajans = tIdx < 0 ? [...without, srcEntry]
-                : [...without.slice(0, tIdx), srcEntry, ...without.slice(tIdx)];
-            }
-
-            // Guard: only a Ganesha bhajan can be first when one exists in the session
-            const srcDeity = srcEntry.bhajan_deity || '';
-            const srcIsGanesha = srcDeity.split(/[,/]/).map(d => d.trim()).some(d => d.toLowerCase() === 'ganesha');
-            const sessionHasGanesha = newBhajans.some(b => {
-              const d = b.bhajan_deity || '';
-              return d.split(/[,/]/).map(x => x.trim()).some(x => x.toLowerCase() === 'ganesha');
-            });
-            if (!srcIsGanesha && sessionHasGanesha && newBhajans[0]?.id === srcId) {
-              this._toast('Only a Ganesh bhajan can be first', 'warn');
-              return;
-            }
-
-            if (newBhajans.map(b => b.id).join() !== bhajans.map(b => b.id).join()) {
-              this.sessions.save({ ...current, bhajans: newBhajans }, { local: true });
-              this._renderSessionDetail(id);
-            }
-          };
-
-          const doCommit = () => endDrag(true);
-          const doCancel = () => endDrag(false);
-
-          dc.addEventListener('pointerdown', e => {
-            if (!e.target.closest('.drag-handle') || e.button > 0) return;
-            e.preventDefault();
-            dragSrc = e.target.closest('.session-bhajan-entry');
-            if (!dragSrc) return;
-            dragSrc.classList.add('dragging');
-            document.addEventListener('pointermove', onMove, { passive: false });
-            document.addEventListener('pointerup', doCommit);
-            document.addEventListener('pointercancel', doCancel);
-          }, { passive: false });
-        }
-      }
 
       document.querySelectorAll('#session-detail-content .entry-action-btn[data-action="remove"]').forEach(btn => {
         btn.addEventListener('click', () => {

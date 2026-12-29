@@ -1,12 +1,12 @@
 // The Session view: My Sessions, Open Sessions, and hosting or joining a live session.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.12';
-import { localDate } from '../session-base.js?v=20261229.12';
-import { GitHubStore } from '../github-store.js?v=20261229.12';
-import { LiveSession, listOpenSessions } from '../live.js?v=20261229.12';
-import { scoped } from '../session-sync.js?v=20261229.12';
-import { AARTI_ID, _isAutoAarti, KEY_BUTTON, ICONS } from './shared.js?v=20261229.12';
+import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.13';
+import { localDate } from '../session-base.js?v=20261229.13';
+import { GitHubStore } from '../github-store.js?v=20261229.13';
+import { LiveSession, listOpenSessions } from '../live.js?v=20261229.13';
+import { scoped } from '../session-sync.js?v=20261229.13';
+import { AARTI_ID, _isAutoAarti, KEY_BUTTON, ICONS } from './shared.js?v=20261229.13';
 
 export class LiveSessionPart {
   _bindSession() {
@@ -149,105 +149,25 @@ export class LiveSessionPart {
       }, { passive: true });
     }
 
-    // Persistent delegated drag-reorder for live session bhajans.
-    // Same rationale: per-element listeners on .drag-handle are destroyed on every
-    // Firebase re-render. Listening on #session-content (stable) + document (for
-    // pointermove/up/cancel once a drag starts) survives re-renders.
-    {
-      const sc = document.getElementById('session-content');
-      if (sc) {
-        let dragSrc = null, dragOver = null;
-
-        const liveRows = () => [
-          ...(document.getElementById('live-bhajans-list')
-            ?.querySelectorAll('.session-bhajan-entry[data-entry-id]') || []),
-        ];
-        const clearClasses = () =>
-          liveRows().forEach(r => r.classList.remove('dragging', 'drag-over-above', 'drag-over-below'));
-
-        const onMove = (e) => {
-          if (!dragSrc) return;
-          e.preventDefault();
-          const others = liveRows().filter(r => r !== dragSrc);
-          let newOver = null;
-          for (const row of others) {
-            const { top, height } = row.getBoundingClientRect();
-            if (e.clientY < top + height / 2) { newOver = row; break; }
-          }
-          if (newOver !== dragOver) {
-            clearClasses();
-            dragSrc.classList.add('dragging');
-            dragOver = newOver;
-            if (dragOver) dragOver.classList.add('drag-over-above');
-            else if (others.length) others[others.length - 1].classList.add('drag-over-below');
-          }
-        };
-
-        // A redraw put off while an entry was being edited (_onLiveStateChange)
-        sc.addEventListener('focusout', () => setTimeout(() => this._liveCatchUp(), 50));
-
-        const endDrag = (commit) => {
-          document.removeEventListener('pointermove', onMove);
-          document.removeEventListener('pointerup', doCommit);
-          document.removeEventListener('pointercancel', doCancel);
-          if (!dragSrc) return;
-          const src = dragSrc, over = dragOver;
-          clearClasses();
-          dragSrc = null; dragOver = null;
-          setTimeout(() => this._liveCatchUp(), 0);
-          if (!commit) return;
-
-          const srcId = src.dataset.entryId;
-          const bhajans = this.liveState?.bhajans || [];
-          const srcEntry = bhajans.find(b => b.id === srcId);
-          if (!srcEntry) return;
-
-          const without = bhajans.filter(b => b.id !== srcId);
-          let newBhajans;
-          if (!over) {
-            newBhajans = [...without, srcEntry];
-          } else {
-            const tIdx = without.findIndex(b => b.id === over.dataset.entryId);
-            newBhajans = tIdx < 0 ? [...without, srcEntry]
-              : [...without.slice(0, tIdx), srcEntry, ...without.slice(tIdx)];
-          }
-
-          // Only block non-Ganesha from position 0 when a Ganesha is already in the session.
-          // Without this guard, ANY reorder among non-Ganesha bhajans is blocked when no
-          // Ganesha has been added yet (since one of them would inevitably land at index 0).
-          const srcDeity = srcEntry.bhajan_deity || '';
-          const srcIsGanesha = srcDeity.split(/[,/]/).map(d => d.trim()).some(d => d.toLowerCase() === 'ganesha');
-          const sessionHasGanesha = newBhajans.some(b => {
-            const d = b.bhajan_deity || '';
-            return d.split(/[,/]/).map(x => x.trim()).some(x => x.toLowerCase() === 'ganesha');
-          });
-          if (!srcIsGanesha && sessionHasGanesha && newBhajans[0]?.id === srcId) {
-            this._toast('Only a Ganesh bhajan can be first', 'warn');
-            return;
-          }
-
-          if (newBhajans.map(b => b.id).join() !== bhajans.map(b => b.id).join()) {
-            const updated = { ...this.liveState, bhajans: newBhajans };
-            this._applyLiveEdit(updated, { type: 'reorder-full', order: newBhajans.map(b => b.id) });
-            this._renderSession();
-          }
-        };
-
-        const doCommit = () => endDrag(true);
-        const doCancel = () => endDrag(false);
-
-        sc.addEventListener('pointerdown', e => {
-          if (!e.target.closest('.drag-handle') || e.button > 0) return;
-          e.preventDefault();
-          dragSrc = e.target.closest('.session-bhajan-entry');
-          if (!dragSrc) return;
-          dragSrc.classList.add('dragging');
-          document.addEventListener('pointermove', onMove, { passive: false });
-          document.addEventListener('pointerup', doCommit);
-          document.addEventListener('pointercancel', doCancel);
-        }, { passive: false });
-      }
+    if (sessionContent) {
+      // A redraw put off while an entry was being edited (_onLiveStateChange)
+      sessionContent.addEventListener('focusout', () => setTimeout(() => this._liveCatchUp(), 50));
+      this._bindReorder(sessionContent, {
+        list: () => this.liveState?.bhajans || [],
+        save: bhajans => {
+          this._applyLiveEdit({ ...this.liveState, bhajans }, { type: 'reorder-full', order: bhajans.map(b => b.id) });
+          this._renderSession();
+        },
+        done: () => this._liveCatchUp(),
+      });
     }
+    this._bindReorder(document.getElementById('session-detail-content'), {
+      list: () => this.sessions.get(this._detailSessionId)?.bhajans || [],
+      save: bhajans => {
+        this.sessions.save({ ...this.sessions.get(this._detailSessionId), bhajans }, { local: true });
+        this._renderSessionDetail(this._detailSessionId);
+      },
+    });
   }
 
   // ─── Background sessions badge (bottom nav Session tab) ──────────────────
@@ -486,6 +406,7 @@ export class LiveSessionPart {
     const isPlaying = phase === 'playing';
     const displayBhajans = st.bhajans || [];
 
+    const refocus = this._keepHandleFocus(el);
     el.innerHTML = `
       <div class="live-session-view">
         <button class="session-offline-banner" aria-live="polite" title="Tap to retry connection">${ICONS.refresh} Reconnecting… · Tap to retry</button>
@@ -570,6 +491,7 @@ export class LiveSessionPart {
         <div class="playing-float-spacer"></div>`;
         })() : ''}
       </div>`;
+    refocus();
 
     // Singer avatar clicks (compact header strip)
     document.querySelectorAll('.singer-avatar-sm.clickable').forEach(av => {
@@ -727,7 +649,7 @@ export class LiveSessionPart {
       <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${escHtml(e.id)}">
         ${isEditMode ? `<div class="entry-delete-bg"><span class="entry-delete-icon">${ICONS.trash}</span></div>` : ''}
         <div class="entry-content">
-          ${!isPlaying && isEditMode ? `<div class="drag-handle" title="Hold and drag to reorder">⠿</div>` : ''}
+          ${!isPlaying && isEditMode ? this._dragHandleHTML(escHtml(this._entryTitle(e))) : ''}
           <div class="entry-num">${displayNum}</div>
           <div class="entry-main">
             <div class="entry-title-row">

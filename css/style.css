@@ -2160,6 +2160,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 /* ─── Drag-to-reorder handle ─────────────────────────────────────────────── */
 .drag-handle {
   cursor: grab; color: var(--text-3); font-size: 1.25rem; line-height: 1;
+  background: none; border: 0; border-radius: var(--radius-sm);
   padding: 0 8px; min-height: 2.75rem; display: flex; align-items: center; flex-shrink: 0;
   touch-action: none; -webkit-user-select: none; user-select: none;
 }

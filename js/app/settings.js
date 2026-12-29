@@ -1,9 +1,9 @@
 // Settings, the GitHub connection and what the app says about sync.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { SessionStore, escHtml } from '../store.js?v=20261229.12';
-import { GitHubStore } from '../github-store.js?v=20261229.12';
-import { ICONS } from './shared.js?v=20261229.12';
+import { SessionStore, escHtml } from '../store.js?v=20261229.13';
+import { GitHubStore } from '../github-store.js?v=20261229.13';
+import { ICONS } from './shared.js?v=20261229.13';
 
 export class SettingsPart {
   // ─── Global bindings ──────────────────────────────────────────────────────

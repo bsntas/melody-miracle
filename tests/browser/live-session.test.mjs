@@ -459,3 +459,46 @@ check('nothing from Firebase is ever run as HTML', async () => {
     errors: p.errors,
   };
 });
+
+check('bhajans are reordered with the arrow keys, and by dragging', async () => {
+  const p = await open();
+  const r = {};
+  const k = await hostWith(p);
+  await click(p, '#btn-live-edit-toggle');
+  await wait(p, 300);
+  const handle = id => `.session-bhajan-entry[data-entry-id="${id}"] .drag-handle`;
+  const focused = () => p.evaluate(() => document.activeElement.closest('.session-bhajan-entry')?.dataset.entryId);
+  const press = async key => { await p.keyboard.press(key); await wait(p, 300); return idsAt(p, k); };
+  await p.focus(handle('e1'));
+  r.down = await press('ArrowDown');
+  r.focus = await focused();
+  r.said = await p.textContent('#sr-status');
+  r.last = await press('ArrowDown');
+  r.end = await press('ArrowDown');
+  await press('ArrowUp');
+  await press('ArrowUp');
+  r.first = await press('ArrowUp');
+  r.focus2 = await focused();
+  // a Ganesha bhajan stays first
+  await p.evaluate(k => window.__fb.set(k, Object.values(window.__fb.get(k)).map((b, i) => i ? b : { ...b, bhajan_deity: 'Ganesha' })), k);
+  await wait(p, 300);
+  r.kept = await focused(); // someone else's change redraws the list
+  await p.focus(handle('e0'));
+  r.blocked = await press('ArrowUp');
+  r.why = await toast(p);
+  // dragging: e0 below the last one
+  const from = await (await p.$(handle('e0'))).boundingBox();
+  const to = await (await p.$('.session-bhajan-entry[data-entry-id="e3"]')).boundingBox();
+  await p.mouse.move(from.x + 5, from.y + 5);
+  await p.mouse.down();
+  await p.mouse.move(from.x + 5, to.y + to.height - 2, { steps: 6 });
+  await p.mouse.up();
+  await wait(p, 300);
+  r.dragged = await idsAt(p, k);
+  return {
+    ok: r.down === 'e0,e2,e1,e3' && r.focus === 'e1' && /position 4/.test(r.said) && r.last === 'e0,e2,e3,e1' && r.end === r.last
+      && r.first === 'e1,e0,e2,e3' && r.focus2 === 'e1' && r.kept === 'e1' && r.blocked === r.first && /Ganesh/.test(r.why)
+      && r.dragged === 'e1,e2,e3,e0',
+    ...r, errors: p.errors,
+  };
+});
