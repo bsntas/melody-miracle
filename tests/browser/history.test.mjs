@@ -311,3 +311,25 @@ check('adding a bhajan to a saved session leaves the live one alone', async () =
     open1, one: one.bhajans.length, two: two.bhajans.length, now, live, errors: p.errors,
   };
 });
+
+check('a saved session is reordered with the arrow keys, and Cancel puts it back', async () => {
+  const p = await open();
+  const { id, before } = (h => { const s = h.find(x => (x.bhajans || []).filter(b => !/ganesh/i.test(b.bhajan_deity)).length > 3); return { id: s.id, before: s.bhajans.map(b => b.id) }; })(await history(p));
+  const order = async () => (await history(p)).find(s => s.id === id).bhajans.map(b => b.id);
+  await goTo(p, `#session-detail/${id}`);
+  await click(p, '#btn-detail-edit-toggle');
+  await wait(p);
+  await acceptNoSync(p);
+  await wait(p);
+  await p.focus(`.session-bhajan-entry[data-entry-id="${before[1]}"] .drag-handle`);
+  await p.keyboard.press('ArrowDown');
+  await wait(p, 200);
+  const one = await order();
+  await p.keyboard.press('ArrowDown');
+  await wait(p, 200);
+  const two = await order();
+  await click(p, '#btn-detail-cancel');
+  await wait(p, 200);
+  const back = await order();
+  return { ok: one[2] === before[1] && two[3] === before[1] && one.length === before.length && back.join() === before.join(), before, one, two, back, errors: p.errors };
+});

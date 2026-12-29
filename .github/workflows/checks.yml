@@ -1,13 +1,12 @@
 name: Checks
 
-# Not for commits that only change data: the app makes those itself, for every saved
-# session or edited bhajan
+# Not for commits that only change text
 on:
   pull_request:
-    paths-ignore: ['data/**', 'bhajans/**', '**/*.md']
+    paths-ignore: ['bhajans/**', '**/*.md']
   push:
     branches: [main]
-    paths-ignore: ['data/**', 'bhajans/**', '**/*.md']
+    paths-ignore: ['bhajans/**', '**/*.md']
 
 permissions:
   contents: read

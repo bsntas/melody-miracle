@@ -45,8 +45,6 @@ docs/PENDING.md     Known issues and to-dos: check it before starting, tick off 
 
 `data/bhajans.json` (generated catalog of ~3 640 bhajans, ~10 MB, see "How to add a bhajan") and `data/series/<slug>.json` (session history, one file per series, the source of truth for the history view) are in **`bsntas/melody-miracle-data`** (`DATA_REPO`, store.js), not here. The token that saves them is on many devices, so it may reach only that repository: `GitHubStore.testPat()` refuses one that can write to this one. The data repository has to be public, because guests and members without sync read it with no token: from `raw.githubusercontent.com` (main can be 5 minutes old there) or GitHub's API (60 requests an hour per address without a token).
 
-Until the switch is finished (`docs/PENDING.md`), this repository still has a `data/` folder for devices on an old version. The app and the scripts don't use it.
-
 ## How app.js is split
 
 Each file in `js/app/` exports a class (`FundsPart`, …) whose methods `app.js` copies onto `App.prototype`. So `this` is the app in every file, any method can call any other, and a name can be used only once (starting the app fails otherwise). State is set up in `App`'s constructor, not as class fields. Constants and helpers used by several parts are in `js/app/shared.js`.
@@ -63,6 +61,7 @@ Each file in `js/app/` exports a class (`FundsPart`, …) whose methods `app.js`
 | `bhajan-form.js` | New / Edit Bhajan, uploading catalog edits |
 | `add-bhajan.js` | Add Bhajan sheet |
 | `live-session.js` | Session view: hosting, joining, background sessions |
+| `reorder.js` | reordering a session's bhajans, by dragging or with the arrow keys |
 | `history.js` | history list, saved session, editing in place |
 | `funds.js` | funds |
 | `install.js` | install prompt |
@@ -199,7 +198,7 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 ## Other features worth knowing
 
 - **Search** (`BhajanStore`, store.js): titles, deity, raga, lyrics and so on are indexed by a phonetic key (`_phon`) so spelling variants of a transliterated word match; `_FIELDS` sets each field's weight. Use it rather than writing another matcher. The Python scripts have their own (`bhajan_match.py`).
-- **Adding to a session** (`_insertWithSequencing()`): Ganesha bhajans go first, the rest by tempo, slow to fast; unknown tempo goes last. Order is free after that (drag to reorder).
+- **Adding to a session** (`_insertWithSequencing()`): Ganesha bhajans go first, the rest by tempo, slow to fast; unknown tempo goes last. Order is free after that: drag the handle, or focus it and press ↑ or ↓ (`_bindReorder()`, reorder.js, for live and saved sessions). Screen readers are told through `#sr-status`.
 - **The Add Bhajan sheet** (`_openAddBhajanModal(bhajan, sessionId)`) adds to the live session, or to the saved session whose id it is given (`_mabSessionId`). A saved one has no blocks: no singer, a duplicate or a second Ganesha bhajan are all fine there.
 - **Closing Aarati** (`AARTI_ID`, `_isAutoAarti()`): added as the last entry when play starts and removed before saving. Only the automatic copy is removed; one added on purpose stays.
 - **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
@@ -227,7 +226,7 @@ npm test                # version, lint, unit and browser tests (about 2 minutes
 npm run test:emulator   # rules and live sessions on Firebase's emulator (needs Java)
 ```
 
-Run part of it with `node --test --test-name-pattern="undo" tests/browser/`. GitHub Actions (`.github/workflows/checks.yml`) runs everything on pull requests and on `main`, except for commits that only change data.
+Run part of it with `node --test --test-name-pattern="undo" tests/browser/`. GitHub Actions (`.github/workflows/checks.yml`) runs everything on pull requests and on `main`, except for commits that only change text (`bhajans/`, `*.md`).
 
 - `tests/unit`: search, catalog and session merging, statistics, versions.
 - `tests/browser`: the app in Chromium at phone size, with a stand-in for Firebase (`firebase-stub.js`) and small made-up data (`tests/fixtures`). `app.mjs` has the helpers: `open()`, `goTo()`, `host()`, `dbSet()`. `layout.test.mjs` goes through every screen for contrast, tap targets and overflow: add new screens to its `tour()`.

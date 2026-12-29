@@ -1,7 +1,7 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // One version for the whole app: `npm run bump` sets it here and in every ?v=, so a
 // change to any file reaches everyone, and no file is ever loaded under two versions.
-const VERSION = '20261229.12';
+const VERSION = '20261229.13';
 const CACHE = `melody-miracle-${VERSION}`;
 
 // The bhajan catalog, which js/store.js keeps there itself: not this app's shell, so
@@ -30,6 +30,7 @@ const CODE = [
   'js/app/dashboard.js',
   'js/app/funds.js',
   'js/app/history.js',
+  'js/app/reorder.js',
   'js/app/install.js',
   'js/app/live-session.js',
   'js/app/player.js',
