@@ -2298,31 +2298,11 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   margin-right: 0.15em; letter-spacing: 0;
 }
 
-/* ─── Singer alias management (settings) ────────────────────────────────── */
+/* ─── Settings section titles ─────────────────────────────────────────────── */
 .settings-section-title {
   font-size: 0.78rem; font-weight: 700; color: var(--text-2);
   text-transform: uppercase; letter-spacing: .04em; margin: 0.75rem 0 0.4rem;
 }
-.alias-list { display: flex; flex-direction: column; gap: 0.15rem; margin-bottom: 0.5rem; }
-.alias-item {
-  display: flex; align-items: center; gap: 0.4rem;
-  font-size: 0.83rem; color: var(--text-2); padding: 0.2rem 0;
-}
-.alias-arrow { color: var(--text-3); font-size: 0.9em; }
-.alias-canonical { font-weight: 600; color: var(--text); }
-.alias-from-name { color: var(--text-2); }
-.alias-delete {
-  margin-left: auto; background: none; border: none; color: var(--text-3);
-  cursor: pointer; padding: 0 0.2rem; font-size: 1rem; line-height: 1;
-  opacity: 0.7;
-}
-.alias-delete:hover { color: var(--red, #ef4444); opacity: 1; }
-.alias-form {
-  display: flex; gap: 0.4rem; align-items: center; flex-wrap: wrap; margin-top: 0.25rem;
-}
-.alias-form .form-input { flex: 1; min-width: 90px; font-size: 0.83rem; }
-.alias-form-arrow { color: var(--text-3); font-size: 1.1rem; flex-shrink: 0; }
-.alias-empty { font-size: 0.8rem; color: var(--text-3); font-style: italic; }
 
 /* ─── Period tabs (dashboard insight filter) ─────────────────────────────── */
 .period-tabs {
@@ -2401,7 +2381,6 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 }
 .singer-header-info { flex: 1; min-width: 0; }
 .singer-info-name { font-size: 1.5rem; font-weight: 800; color: var(--text); line-height: 1.15; letter-spacing: -0.025em; }
-.singer-aliases { font-size: 0.78rem; color: var(--text-3); margin-top: 0.15rem; }
 .singer-stats-row { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.5rem; font-size: 0.85rem; color: var(--text-2); }
 .singer-stat-pill {
   font-size: 0.75rem; padding: 0.2rem 0.6rem; border-radius: 999px;

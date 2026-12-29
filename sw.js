@@ -1,16 +1,16 @@
 // ─── Melody Miracle Service Worker ───────────────────────────────────────────
 // Cache version — bump this string whenever assets change (same cadence as ?v= query strings).
-const CACHE = 'melody-miracle-20261229.4'; // Series roles: admins, one cashier; GitHub sync by role
+const CACHE = 'melody-miracle-20261229.5'; // Singer aliases removed
 
 // Per-file version strings — must match exactly what index.html and app.js request.
-const V_APP        = '20261229.4'; // app.js (series roles, sync by role)
-const V_GH         = '20261229.4'; // github-store.js (a renamed series keeps its file)
-const V_SYNC       = '20261222.5'; // session-sync.js (device storage kept per series)
-const V_CSS        = '20261229.4'; // style.css (role badges and switches)
+const V_APP        = '20261229.5'; // app.js (singer aliases removed)
+const V_GH         = '20261229.5'; // github-store.js (session-sync, store imports)
+const V_SYNC       = '20261229.5'; // session-sync.js (singer aliases removed)
+const V_CSS        = '20261229.5'; // style.css (singer aliases removed)
 const V_FUNDS_LIVE = '20261229.3'; // funds-live.js (cashier set by an admin)
 const V_AUTH       = '20261229.3'; // auth.js (per-person sync grants removed)
 const V_LIVE       = '20261222.5'; // live.js (setup notes point to the rules file)
-const V_CORE       = '20261229.4'; // store.js (a renamed series keeps its file)
+const V_CORE       = '20261229.5'; // store.js (session-sync import)
 const V_SERIES     = '20261229.4'; // series.js (roles, sync per series)
 const V_FAV        = '20261201.5'; // favourites.js (PlaylistStore: users/<uid>/playlist)
 const PRECACHE = [

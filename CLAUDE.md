@@ -74,7 +74,7 @@ A series is a group that uses the app without seeing or affecting the others. Th
 - **Members**: an admin can add a person by Google email or remove one, on `#series` (tap the series name in the header). Adding writes an invite that `claimInvites()` turns into a membership at that person's next sign-in, or live if they have the app open. Being removed (`watchRemoved()`) reloads them into another of their series, or as a guest. Anyone in a series can create another.
 - **Switching** (`_switchSeries()`) stores `mm-series:<uid>` and reloads the page; an active live session is backgrounded first.
 - **Separation is by design, not strict**: funds and members are protected by Firebase rules (`firebase-access-rules.json`, the full rule set: publish it in the console after editing), but history files are in the public repo and live rooms are open to any signed-in user.
-- **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`, `mm-singer-aliases`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
+- **Device storage**: per-series keys go through `scoped(key)` (`key:<seriesId>`, `session-sync.js`): sessions cache, draft, pending edits/deletes, `mm-bg-sessions`. `setSeriesScope()` must run before a store is created. The first series adopts the old unscoped keys.
 - **Funds** (`series/<id>/funds`): `FundsLive.save()` writes only the changed houses/payments. Funds need no GitHub access.
 
 ## Browse modes: All / Listen / Watch

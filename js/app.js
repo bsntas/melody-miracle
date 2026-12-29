@@ -1,11 +1,11 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.4';
-import { GitHubStore } from './github-store.js?v=20261229.4';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.5';
+import { GitHubStore } from './github-store.js?v=20261229.5';
 import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
 import { AuthManager } from './auth.js?v=20261229.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261229.3';
 import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.4';
-import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
+import { setSeriesScope, scoped } from './session-sync.js?v=20261229.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
 
@@ -230,7 +230,6 @@ class App {
     this._fundsMonth   = null;   // YYYY-MM filter (null = current month)
     this._fundsLive    = null;   // FundsLive instance
     this._fundsLoaded  = false;
-    this._singerAliases = {};    // { aliasName -> canonicalName }
     this._bgSessions    = [];    // backgrounded sessions: [{roomCode, label, series, date}]
     this._fundsTab     = 'weekly';  // 'weekly' | 'transactions'
     this._fundsPicker  = null;   // { prefix, editId, selected:Set<weekKey> } for the open pay/submit modal
@@ -368,77 +367,6 @@ class App {
   _hideLoading() {
     document.getElementById('loading-screen').style.display = 'none';
     document.getElementById('app').classList.remove('hidden');
-  }
-
-  // ─── Singer alias helpers ─────────────────────────────────────────────────
-
-  _canonName(name) {
-    return this._singerAliases[name] || name;
-  }
-
-  _allAliasesOf(canonName) {
-    const result = [canonName];
-    for (const [alias, canon] of Object.entries(this._singerAliases)) {
-      if (canon === canonName && !result.includes(alias)) result.push(alias);
-    }
-    return result;
-  }
-
-  _singerHistoryMerged(canonName) {
-    const names = this._allAliasesOf(canonName);
-    if (names.length === 1) return this.sessions.singerHistory(canonName);
-    const allSessionsMap = new Map();
-    const allBhajans = [];
-    for (const n of names) {
-      const { sessions, bhajans } = this.sessions.singerHistory(n);
-      for (const s of sessions) allSessionsMap.set(s.id, s);
-      allBhajans.push(...bhajans);
-    }
-    const sessions = [...allSessionsMap.values()].sort((a, b) => b.date.localeCompare(a.date));
-    const pitchCounts = {};
-    for (const e of allBhajans) {
-      if (e.pitch) pitchCounts[e.pitch] = (pitchCounts[e.pitch] || 0) + 1;
-    }
-    const usualPitch = Object.entries(pitchCounts).sort((a, b) => b[1] - a[1])[0]?.[0];
-    const bhajansById = {};
-    for (const e of allBhajans) {
-      if (!bhajansById[e.bhajan_id]) {
-        bhajansById[e.bhajan_id] = { id: e.bhajan_id, title: this._entryTitle(e), count: 0, lastPitch: e.pitch };
-      }
-      bhajansById[e.bhajan_id].count++;
-    }
-    const uniqueBhajans = Object.values(bhajansById).sort((a, b) => b.count - a.count);
-    return { sessions, bhajans: allBhajans, usualPitch, uniqueBhajans };
-  }
-
-  _saveAliases() {
-    localStorage.setItem(scoped('mm-singer-aliases'), JSON.stringify(this._singerAliases));
-  }
-
-  _addAlias(fromName, toName) {
-    if (!fromName || !toName || fromName === toName) return false;
-    // Prevent cycles: if toName is already an alias of fromName
-    if (this._canonName(toName) === fromName) return false;
-    this._singerAliases[fromName] = toName;
-    this._saveAliases();
-    return true;
-  }
-
-  _removeAlias(fromName) {
-    delete this._singerAliases[fromName];
-    this._saveAliases();
-  }
-
-  // Return singer names with aliases applied (canonical names only, merged counts)
-  _canonSingers(rawList) {
-    const merged = {};
-    for (const { name, count } of rawList) {
-      const canon = this._canonName(name);
-      merged[canon] = (merged[canon] || 0) + count;
-    }
-    return Object.entries(merged)
-      .sort((a, b) => b[1] - a[1])
-      .map(([name, count]) => ({ name, count }));
   }
 
   // ─── Routing ──────────────────────────────────────────────────────────────
@@ -638,7 +566,6 @@ class App {
     const { id } = this.series;
     setSeriesScope(id, { adopt: id === FIRST_SERIES.id ? FIRST_SERIES.name : null });
     const read = (key, empty) => { try { return JSON.parse(localStorage.getItem(scoped(key))) || empty; } catch { return empty; } };
-    this._singerAliases = read('mm-singer-aliases', {});
     this._bgSessions    = read('mm-bg-sessions', []);
     this.sessions = new SessionStore(this.series);
 
@@ -1838,17 +1765,6 @@ class App {
     });
     document.getElementById('btn-settings-save').addEventListener('click', () => this._savePatSettings());
     document.getElementById('btn-clear-pat').addEventListener('click', () => this._clearPat());
-    document.getElementById('btn-add-alias')?.addEventListener('click', () => {
-      const from = document.getElementById('alias-from').value.trim();
-      const to   = document.getElementById('alias-to').value.trim();
-      if (!from || !to) { this._toast('Enter both variant and canonical name', 'warn'); return; }
-      if (from === to) { this._toast('Names must be different', 'warn'); return; }
-      if (!this._addAlias(from, to)) { this._toast('Cannot add alias — would create a cycle', 'warn'); return; }
-      document.getElementById('alias-from').value = '';
-      document.getElementById('alias-to').value = '';
-      this._renderAliasList();
-      this._toast(`"${from}" will now count as "${to}"`, 'success');
-    });
     document.getElementById('btn-migrate')?.addEventListener('click', () => this._migrateLocalToGitHub());
     document.getElementById('btn-settings-toggle-pat').addEventListener('click', () => {
       const inp = document.getElementById('settings-pat');
@@ -1906,40 +1822,9 @@ class App {
     const localSessions = new SessionStore(this.series).all();
     migrateRow.classList.toggle('hidden', !(this.auth.isAdmin() && localSessions.length && !pat));
 
-    // Singer alias management
-    this._renderAliasList();
-    const allSingers = this.sessions.allSingerNames?.() || [];
-    const canonSingers = [...new Set(allSingers.map(n => this._canonName(n)))].sort();
-    const datalistOpts = singerNames => singerNames.map(n => `<option value="${escHtml(n)}">`).join('');
-    document.getElementById('alias-from-list').innerHTML = datalistOpts(allSingers);
-    document.getElementById('alias-to-list').innerHTML = datalistOpts(canonSingers);
-
     document.getElementById('settings-how')?.classList.add('hidden');
     this._refreshGithubSection();
     this._openModal('modal-settings');
-  }
-
-  _renderAliasList() {
-    const listEl = document.getElementById('settings-alias-list');
-    if (!listEl) return;
-    const entries = Object.entries(this._singerAliases);
-    if (!entries.length) {
-      listEl.innerHTML = '<div class="alias-empty">No aliases set</div>';
-      return;
-    }
-    listEl.innerHTML = entries.map(([from, to]) => `
-      <div class="alias-item" data-from="${escHtml(from)}">
-        <span class="alias-from-name">${escHtml(from)}</span>
-        <span class="alias-arrow">→</span>
-        <span class="alias-canonical">${escHtml(to)}</span>
-        <button class="alias-delete" data-from="${escHtml(from)}" title="Remove alias">×</button>
-      </div>`).join('');
-    listEl.querySelectorAll('.alias-delete').forEach(btn => {
-      btn.addEventListener('click', () => {
-        this._removeAlias(btn.dataset.from);
-        this._renderAliasList();
-      });
-    });
   }
 
   async _savePatSettings() {
@@ -2187,8 +2072,8 @@ class App {
           </li>`).join('')}</ul>`
       : '<p class="text-muted text-small">No data for this period</p>';
 
-    // Top singers (time-filtered, merge aliases into canonical names)
-    const singers = this._canonSingers(this.sessions.topSingersFrom(20, fromDate)).slice(0, 5);
+    // Top singers (time-filtered)
+    const singers = this.sessions.topSingersFrom(5, fromDate);
     const maxSinger = singers[0]?.count || 1;
     document.getElementById('dash-top-singers').innerHTML = singers.length
       ? `<ul class="rank-list">${singers.map((s, i) => `
@@ -2237,7 +2122,7 @@ class App {
       : '';
 
     const singerLinks = singers.slice(0, 3)
-      .map(n => `<a href="#singer/${encodeURIComponent(this._canonName(n))}" class="singer-link">${escHtml(n)}</a>`)
+      .map(n => `<a href="#singer/${encodeURIComponent(n)}" class="singer-link">${escHtml(n)}</a>`)
       .join(', ');
     const singerExtra = singers.length > 3 ? ` +${singers.length - 3}` : '';
 
@@ -2447,7 +2332,7 @@ class App {
     this._bhajanCounts = this.sessions.bhajanSungCounts();
 
     const mySingerName = this._userProfile?.singerName;
-    const singers = this._canonSingers(this.sessions.topSingersFrom(200)).map(s => s.name).sort();
+    const singers = this.sessions.topSingersFrom(200).map(s => s.name).sort();
 
     // Keep filter-sung hidden select populated (needed by _sungIdsForFilter for valid .value assignment)
     const sungEl = document.getElementById('filter-sung');
@@ -2749,14 +2634,10 @@ class App {
         for (const e of (s.bhajans || []))
           if (e.bhajan_id) ids.add(e.bhajan_id);
     } else {
-      // Specific canonical singer — include all alias names
-      const aliases = Object.entries(this._singerAliases)
-        .filter(([, canon]) => canon === value)
-        .map(([alias]) => alias);
-      const allNames = new Set([value, ...aliases]);
+      // One singer
       for (const s of this.sessions.all())
         for (const e of (s.bhajans || []))
-          if ((e.singers || (e.singer ? [e.singer] : [])).some(n => allNames.has(n)))
+          if ((e.singers || (e.singer ? [e.singer] : [])).includes(value))
             if (e.bhajan_id) ids.add(e.bhajan_id);
     }
     return ids;
@@ -5467,13 +5348,7 @@ class App {
     this._mabRenderSingerChips();
     const sessionSingers = new Set((this.liveState?.bhajans || []).flatMap(e => e.singers || (e.singer ? [e.singer] : [])));
     const allSingers = this.sessions.allSingerNames?.() || [];
-    // Deduplicate by canonical name, prefer canonical form in suggestions
-    const seenCanon = new Set();
-    const suggestions = [];
-    for (const n of [...sessionSingers, ...allSingers.filter(n => !sessionSingers.has(n))]) {
-      const canon = this._canonName(n);
-      if (!seenCanon.has(canon)) { seenCanon.add(canon); suggestions.push(canon); }
-    }
+    const suggestions = [...new Set([...sessionSingers, ...allSingers])];
     this._mabSuggestions = suggestions;
     document.getElementById('mab-singer-list').innerHTML =
       suggestions.map(s => `<option value="${escHtml(s)}">`).join('');
@@ -6671,31 +6546,7 @@ class App {
     const titleEl = document.querySelector('#view-singers .page-title');
     if (titleEl) titleEl.textContent = 'Singers';
 
-    const rawStats = this.sessions.allSingersWithStats();
-
-    // Merge aliases into canonical names
-    const canonMap = {};
-    for (const s of rawStats) {
-      const canon = this._canonName(s.name);
-      if (!canonMap[canon]) {
-        canonMap[canon] = { ...s, name: canon, _deityMerged: { ...s.deities }, _pitchMerged: { ...s.pitches } };
-      } else {
-        canonMap[canon].sessionCount += s.sessionCount;
-        canonMap[canon].bhajanCount += s.bhajanCount;
-        for (const [d, c] of Object.entries(s.deities)) {
-          canonMap[canon]._deityMerged[d] = (canonMap[canon]._deityMerged[d] || 0) + c;
-        }
-        for (const [p, c] of Object.entries(s.pitches || {})) {
-          canonMap[canon]._pitchMerged[p] = (canonMap[canon]._pitchMerged[p] || 0) + c;
-        }
-      }
-    }
-
-    const allSingers = Object.values(canonMap).map(s => ({
-      ...s,
-      topDeity: Object.entries(s._deityMerged).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-      usualPitch: Object.entries(s._pitchMerged).sort((a,b) => b[1]-a[1])[0]?.[0] || null,
-    })).sort((a, b) => b.bhajanCount - a.bhajanCount);
+    const allSingers = this.sessions.allSingersWithStats();
 
     document.getElementById('singers-count-badge').textContent = allSingers.length;
 
@@ -6727,35 +6578,12 @@ class App {
   }
 
   _renderSinger(name) {
-    // Resolve to canonical name and load merged history (including aliases)
-    const canonName = this._canonName(name);
-    const aliases = this._allAliasesOf(canonName).filter(n => n !== canonName);
-    const { sessions, bhajans, usualPitch, uniqueBhajans } = this._singerHistoryMerged(canonName);
+    const { sessions, bhajans, usualPitch, uniqueBhajans } = this.sessions.singerHistory(name);
+    const deityStats = this.sessions.singerDeityStats(name);
+    const coSingers  = this.sessions.coSingers(name);
 
-    // Deity stats (merge across all alias names)
-    const deityRaw = {};
-    for (const n of this._allAliasesOf(canonName)) {
-      for (const d of this.sessions.singerDeityStats(n)) {
-        deityRaw[d.deity] = (deityRaw[d.deity] || 0) + d.count;
-      }
-    }
-    const deityTotal = Object.values(deityRaw).reduce((a, b) => a + b, 0);
-    const deityStats = Object.entries(deityRaw).sort((a, b) => b[1] - a[1])
-      .map(([deity, count]) => ({ deity, count, pct: deityTotal ? Math.round(count / deityTotal * 100) : 0 }));
-
-    // Co-singers (merge across alias names)
-    const coRaw = {};
-    for (const n of this._allAliasesOf(canonName)) {
-      for (const c of this.sessions.coSingers(n)) {
-        const cc = this._canonName(c.name);
-        if (cc !== canonName) coRaw[cc] = (coRaw[cc] || 0) + c.count;
-      }
-    }
-    const coSingers = Object.entries(coRaw).sort((a, b) => b[1] - a[1]).slice(0, 6)
-      .map(([n, count]) => ({ name: n, count }));
-
-    const hue = this._singerHue(canonName);
-    const initials = canonName.split(/\s+/).map(w => w[0] || '').slice(0, 2).join('').toUpperCase() || '?';
+    const hue = this._singerHue(name);
+    const initials = name.split(/\s+/).map(w => w[0] || '').slice(0, 2).join('').toUpperCase() || '?';
     const pitchShort = usualPitch ? (usualPitch.split(' / ')[1] || usualPitch.split(' ')[0]) : null;
 
     // Variety: when each bhajan first entered the singer's repertoire. "New" =
@@ -6775,8 +6603,7 @@ class App {
       <div class="singer-header">
         <div class="singer-big-avatar" style="background:hsl(${hue},55%,88%);color:hsl(${hue},55%,30%)">${initials}</div>
         <div class="singer-header-info">
-          <div class="singer-info-name">${escHtml(canonName)}</div>
-          ${aliases.length ? `<div class="singer-aliases">Also: ${aliases.map(a => escHtml(a)).join(', ')}</div>` : ''}
+          <div class="singer-info-name">${escHtml(name)}</div>
           <div class="singer-stats-row">
             <span class="singer-stat-pill">${sessions.length} session${sessions.length !== 1 ? 's' : ''}</span>
             <span class="singer-stat-pill">${bhajans.length} sung</span>
@@ -6912,7 +6739,7 @@ class App {
   }
 
   _openOnboardingModal() {
-    const allSingers = this._canonSingers(this.sessions.topSingersFrom(200)).map(s => s.name).sort();
+    const allSingers = this.sessions.topSingersFrom(200).map(s => s.name).sort();
     const select = document.getElementById('onboard-singer-select');
     if (select) {
       select.innerHTML = `<option value="">— Pick from existing singers —</option>` +

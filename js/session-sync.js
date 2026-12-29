@@ -25,7 +25,7 @@ export function setSeriesScope(id, { adopt = null } = {}) {
   _scope = id;
   if (!adopt) return;
   try {
-    for (const key of ['bm-sessions-v2', 'bm-draft-session', PENDING_KEY, DELETED_KEY, SEEN_KEY, 'mm-bg-sessions', 'mm-singer-aliases']) {
+    for (const key of ['bm-sessions-v2', 'bm-draft-session', PENDING_KEY, DELETED_KEY, SEEN_KEY, 'mm-bg-sessions']) {
       const old = localStorage.getItem(key);
       if (old === null) continue;
       if (localStorage.getItem(scoped(key)) === null) localStorage.setItem(scoped(key), old);
