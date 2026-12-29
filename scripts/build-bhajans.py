@@ -2,8 +2,9 @@
 """Parse all bhajan markdown files and generate data/bhajans.json.
 
 Run scripts/add-pitch-scale.py afterwards: this leaves out the split pitch and
-scale fields it adds. Edits made in the app to a bhajan that has a markdown file
-are overwritten by the markdown.
+scale fields it adds. Fields edited in the app (listed in the bhajan's `edited`)
+keep the app's value over the markdown's; to go back to the markdown for some
+bhajans, name them: build-bhajans.py --markdown <id> [<id> ...]
 """
 
 import os
@@ -161,7 +162,26 @@ def parse_bhajan(filepath):
     }
 
 
+def keep_app_edits(built, current):
+    """Carry the fields edited in the app (js/store.js, applyBhajanEdits) over to a
+    bhajan built from markdown. A field the markdown has caught up with is let go.
+    Returns the fields where the two differ."""
+    kept = []
+    for field in current.get('edited') or []:
+        if field in built and (built[field] or None) == (current.get(field) or None):
+            continue
+        if field in current:
+            built[field] = current[field]
+        else:
+            built.pop(field, None)
+        kept.append(field)
+    if kept:
+        built['edited'] = kept
+    return kept
+
+
 def main():
+    use_markdown = set(sys.argv[2:]) if sys.argv[1:2] == ['--markdown'] else set()
     # Run from repo root
     bhajans_dir = 'bhajans'
     if not os.path.isdir(bhajans_dir):
@@ -187,8 +207,14 @@ def main():
     kept = []
     if os.path.exists('data/bhajans.json'):
         with open('data/bhajans.json', encoding='utf-8') as f:
-            built = {b['id'] for b in bhajans}
-            kept = [b for b in json.load(f) if b.get('id') and b['id'] not in built]
+            current = json.load(f)
+        built = {b['id'] for b in bhajans}
+        kept = [b for b in current if b.get('id') and b['id'] not in built]
+        by_id = {b.get('id'): b for b in current}
+        for b in bhajans:
+            fields = keep_app_edits(b, by_id.get(b['id'], {})) if b['id'] not in use_markdown else []
+            if fields:
+                print(f"Kept from the app: {b['id']}: {', '.join(fields)}")
         bhajans.extend(kept)
 
     # Sort by title (case-insensitive)

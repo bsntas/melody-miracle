@@ -1,9 +1,9 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.7';
-import { GitHubStore } from './github-store.js?v=20261229.7';
-import { LiveSession, listOpenSessions } from './live.js?v=20261229.6';
-import { AuthManager } from './auth.js?v=20261229.3';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.8';
+import { GitHubStore } from './github-store.js?v=20261229.8';
+import { LiveSession, listOpenSessions } from './live.js?v=20261229.8';
+import { AuthManager } from './auth.js?v=20261229.8';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
-import { FundsLive } from './funds-live.js?v=20261229.3';
+import { FundsLive } from './funds-live.js?v=20261229.8';
 import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.4';
 import { setSeriesScope, scoped } from './session-sync.js?v=20261229.6';
 
@@ -535,7 +535,7 @@ class App {
     this._showNotice();
     if (!user) return;
 
-    this._userProfile = await this.auth.loadProfile(user.uid);
+    this._userProfile = await this.auth.loadProfile(user.uid) || null;
     this._renderAuthButton(user);
     this._sendWantedRequest();
     this._loadAccountPlaylist(user.uid);
@@ -1181,7 +1181,8 @@ class App {
     try {
       await this.sessions.load(true);
       this._route();
-      this._toast('Data refreshed', 'success');
+      if (this.sessions.loadFailed) this._toast('Could not refresh. Showing what is saved on this device', 'warn');
+      else this._toast('Data refreshed', 'success');
     } catch {
       this._toast('Refresh failed', 'error');
     } finally {
@@ -1587,6 +1588,9 @@ class App {
           }
         };
 
+        // A redraw put off while an entry was being edited (_onLiveStateChange)
+        sc.addEventListener('focusout', () => setTimeout(() => this._liveCatchUp(), 50));
+
         const endDrag = (commit) => {
           document.removeEventListener('pointermove', onMove);
           document.removeEventListener('pointerup', doCommit);
@@ -1595,6 +1599,7 @@ class App {
           const src = dragSrc, over = dragOver;
           clearClasses();
           dragSrc = null; dragOver = null;
+          setTimeout(() => this._liveCatchUp(), 0);
           if (!commit) return;
 
           const srcId = src.dataset.entryId;
@@ -1879,7 +1884,8 @@ class App {
 
     document.getElementById('btn-settings-save').disabled = false;
     this._closeModal('modal-settings');
-    this._toast('Connected to GitHub — sessions synced!', 'success');
+    if (this.sessions.loadFailed) this._toast('Token saved, but sessions could not be synced yet', 'warn');
+    else this._toast('Connected to GitHub — sessions synced!', 'success');
     this._route(); // re-render current view with fresh data
   }
 
@@ -4664,6 +4670,7 @@ class App {
   }
 
   _renderLiveSession(el) {
+    this._liveRedraw = false;
     const st = this.liveState;
     const isHost = this.live?.isHost;
     const phase = st.phase || 'setup';
@@ -4773,8 +4780,7 @@ class App {
     // Bhajan title / full-row click → handled by persistent delegated listener in _bindGlobal.
 
     document.getElementById('btn-claim-host')?.addEventListener('click', async () => {
-        this.live.claimHost();
-      this._renderLiveSession(el);
+      this._claimHost();
     });
 
     document.getElementById('btn-observer-count')?.addEventListener('click', () => {
@@ -5109,7 +5115,9 @@ class App {
 
   // ─── Start Live Session ───────────────────────────────────────────────────
 
-  _startLiveSession(sessionData, { resuming = false } = {}) {
+  // A connection for a session, as its host or as a participant: that can change
+  // while it's open (Claim host).
+  _newLive() {
     // Detach any existing connection without destroying its Firebase node,
     // so a backgrounded session stays open for collaborators to add bhajans.
     if (this.live) { this.live.detach(); this.live = null; }
@@ -5118,25 +5126,41 @@ class App {
     // so the class can linger and show the banner immediately when the new session renders.
     document.getElementById('session-content')?.classList.remove('session-offline');
 
-    this.live = new LiveSession({
-      onStateChange: (state) => {
-        if (state.phase === 'ended') { this._onEndedElsewhere(state); return; }
+    const user = this.auth?.currentUser;
+    // While a past session borrows this.live (_openDetailAddBhajan), nothing here may
+    // touch it; it catches up from live.state afterwards
+    const mine = fn => (...args) => {
+      if (this.live === live) fn(...args);
+      else this._liveMissed.push(() => { if (this.live === live) fn(...args); });
+    };
+    this._liveMissed = [];
+    const live = new LiveSession({
+      me: {
+        uid:   user?.uid   || null,
+        email: user?.email || null,
+        name:  this._userProfile?.singerName || user?.displayName || null,
+      },
+      onStateChange: mine(state => {
         this.liveState = state;
         this._onLiveStateChange();
-      },
-      onRemoved: () => this._onEndedElsewhere(null),
-      onPeerChange: (count) => this._updateObserverCount(count),
-      onObserversChange: (observers) => {
+      }),
+      onEnded: mine((state, hosted) => this._onEndedElsewhere(state, hosted)),
+      onHostLost: mine(host => this._onHostLost(host)),
+      onPeerChange: count => this._updateObserverCount(count),
+      onObserversChange: observers => {
         this._liveObservers = observers;
         // Refresh the popover if it's open
         const body = document.getElementById('mobservers-body');
         if (body) this._renderObserverListBody(body);
       },
-      onConnectionChange: (isOnline) => this._handleConnectionChange(isOnline),
-      onError: (msg) => this._toast(msg, 'error'),
+      onConnectionChange: isOnline => this._handleConnectionChange(isOnline),
+      onError: msg => this._toast(msg, 'error'),
     });
+    return this.live = live;
+  }
 
-    const code = this.live.host(sessionData, sessionData.roomCode || null);
+  _startLiveSession(sessionData, { resuming = false } = {}) {
+    const code = this._newLive().host(sessionData, sessionData.roomCode || null);
     sessionData.roomCode = code;
     // Preserve a snapshot's phase when resuming; only default to 'setup' for new sessions.
     if (!sessionData.phase) sessionData.phase = 'setup';
@@ -5149,12 +5173,45 @@ class App {
     if (!resuming) this._toast('Session started! Add bhajans then tap ▶ Start.', 'success');
   }
 
-  _startPlaying() {
-    const bhajans = this.liveState?.bhajans || [];
-    if (!bhajans.length) {
+  // Can a session kept on this device be opened again? Its room may be gone: ended or
+  // discarded on another device. Then it's not started again without asking.
+  async _canReopen({ id, roomCode, label, date }) {
+    let room;
+    try { room = await LiveSession.peek(roomCode); }
+    catch { return true; } // offline: open this device's copy
+    if (room?.state && room.state.phase !== 'ended') return true;
+
+    const saved = this.sessions.get(id || roomCode);
+    if (saved) {
+      if (this.sessions.getDraft()?.roomCode === roomCode) this.sessions.clearDraft();
+      this._dropBgSession(roomCode);
+      this._toast('This session has ended and is in the history');
+      location.hash = `#session-detail/${encodeURIComponent(saved.id)}`;
+      return false;
+    }
+    if (date && this.sessions.onDate(date)) {
+      this._toast('There is already a session on this date in the history', 'warn');
+      return false;
+    }
+    return this._confirm(`"${label || 'This session'}" is closed`,
+      'It was ended or discarded on another device. You can open it again from the copy on this device.',
+      'Open again');
+  }
+
+  _dropBgSession(roomCode) {
+    this._bgSessions = this._bgSessions.filter(s => s.roomCode !== roomCode);
+    this._saveBgSessions();
+  }
+
+  async _startPlaying() {
+    if (!this.liveState?.bhajans?.length) {
       this._toast('Add at least one bhajan before starting', 'warn');
       return;
     }
+    const live = this.live, date = await this._startDate();
+    if (!date || this.live !== live || !live?.isHost || this.liveState?.phase === 'playing') return;
+    const bhajans = this.liveState.bhajans || [];
+    if (!bhajans.length) return;
     // Append the Aarati as the final navigable entry for play mode (stripped before save in _endSession/_exitPlay)
     const aarti = this.bhajans.getById(AARTI_ID);
     const hasAarti = bhajans.some(e => e.bhajan_id === AARTI_ID || _isAutoAarti(e));
@@ -5165,13 +5222,31 @@ class App {
       autoAarti: true,
     } : null;
     const newBhajans = aartiEntry ? [...bhajans, aartiEntry] : bhajans;
-    const today = _localDate(new Date());
-    const updated = { ...this.liveState, phase: 'playing', currentBhajan: newBhajans[0].id, startedAt: new Date().toISOString(), date: today, bhajans: newBhajans };
+    const updated = { ...this.liveState, phase: 'playing', currentBhajan: newBhajans[0].id, startedAt: new Date().toISOString(), date, bhajans: newBhajans };
     this.liveState = updated;
     this.live.updateState(updated);
     this.sessions.saveDraft(updated);
     this._acquireWakeLock();
     this._renderSession();
+  }
+
+  // The date a session gets when it starts: today, unless today has another session.
+  // Then it keeps the date it was planned for (null: cancelled).
+  async _startDate() {
+    const today = todayISO(), { date, id, roomCode, label } = this.liveState;
+    if (date === today || !date) return today;
+    const code = this._roomCode(today);
+    const other = this.sessions.onDate(today);
+    let taken = other && other.id !== id ? other.label || 'Another session' : null;
+    if (!taken && code !== roomCode) {
+      const wait = new Promise(r => setTimeout(r, 2000)); // don't hold up the start
+      const room = await Promise.race([LiveSession.peek(code), wait]).catch(() => null);
+      if (room?.state && room.state.phase !== 'ended') taken = room.state.label || 'Another session';
+    }
+    if (!taken) return today;
+    const ok = await this._confirm('Two sessions today?',
+      `"${taken}" is already on today's date. "${label || 'This session'}" will keep its planned date, ${formatDate(date)}.`, 'Start');
+    return ok ? date : null;
   }
 
   _nextBhajan() {
@@ -5211,6 +5286,7 @@ class App {
   }
 
   async _resumeDraftSession(draft) {
+    if (!await this._canReopen(draft)) return;
     const sessionData = { ...draft, status: 'live' };
     // Pass resuming:true so host() checks Firebase first and won't overwrite
     // participant edits. Phase and bhajans are delivered via onStateChange once
@@ -5223,8 +5299,8 @@ class App {
     this._updateLiveRibbon();
     // If session view is active, re-render live portion
     if (document.getElementById('view-session').classList.contains('active')) {
-      const el = document.getElementById('session-content');
-      if (this.liveState) this._renderLiveSession(el);
+      if (this._liveBusy()) this._liveRedraw = true; // someone else's edit: wait until ours is done
+      else this._renderLiveSession(document.getElementById('session-content'));
     }
     if (this.live?.isHost && this.liveState) {
       this.sessions.saveDraft(this.liveState);
@@ -5232,9 +5308,53 @@ class App {
     }
   }
 
-  // Someone else took over as host and ended the session (state: its last state)
-  // or discarded it (null). This device's own End and Discard don't come here.
-  _onEndedElsewhere(state) {
+  // Typing in an entry, picking its pitch or dragging it: a redraw would cut it short
+  _liveBusy() {
+    const el = document.getElementById('session-content');
+    const at = document.activeElement;
+    return !!el.querySelector('.session-bhajan-entry.dragging')
+      || (el.contains(at) && !!at.closest('.pitch-inline-dual, .notes-inline-input'));
+  }
+
+  // The redraw that waited for that, if any
+  _liveCatchUp() {
+    if (!this._liveRedraw || this._liveBusy()) return;
+    this._liveRedraw = false;
+    if (this.liveState && this.live && document.getElementById('view-session').classList.contains('active')) this._renderSession();
+  }
+
+  // Another device took over as host: this one carries on as a participant
+  _onHostLost(host) {
+    if (host.uid === this.auth?.currentUser?.uid) this._toast('You are now hosting this session on another device', 'info');
+    else this._toast(`${host.name || 'Someone else'} is now hosting this session`, 'info');
+    this._releaseWakeLock();
+    if (this.sessions.getDraft()?.roomCode === this.live.roomCode) this.sessions.clearDraft();
+    this._dropBgSession(this.live.roomCode);
+    this._saveObserverBookmark(this.liveState);
+    if (document.getElementById('view-session').classList.contains('active')) this._renderSession();
+  }
+
+  async _claimHost() {
+    const live = this.live, name = live?.hostInfo?.name;
+    if (!await this._confirm('Become the host?',
+      `You will control Start, End and Discard. ${name || 'The current host'} becomes a co-editor.`, 'Become host')) return;
+    if (this.live !== live || !live.isConnected) return;
+    // This device keeps the session now. A draft of another one waits in My Sessions
+    const draft = this.sessions.getDraft();
+    this._dropBgSession(live.roomCode);
+    if (draft?.roomCode && draft.roomCode !== live.roomCode) {
+      this._dropBgSession(draft.roomCode);
+      this._bgSessions.unshift({ roomCode: draft.roomCode, label: draft.label, series: draft.series, date: draft.date || todayISO(), isHost: true, snapshot: draft });
+      this._saveBgSessions();
+    }
+    live.claimHost();
+    this.sessions.saveDraft(this.liveState);
+    this._renderSession();
+  }
+
+  // Someone else ended the session (state: its last state) or discarded it (null).
+  // This device's own End and Discard don't come here. hosted: it was the host at some point
+  _onEndedElsewhere(state, hosted) {
     const mine = this.liveState;
     this._closeModal('modal-add-bhajan');
     this._releaseWakeLock();
@@ -5243,20 +5363,22 @@ class App {
     this._liveEditMode = false;
 
     const code = state?.roomCode || mine?.roomCode;
-    if (state) {
+    if (hosted && state) {
       // Whoever ended it may not have sync; this device keeps it for everyone if it can
       if (state.id && this.sessions instanceof GitHubStore && !this.sessions.get(state.id)) {
         this.sessions.save(this._finishedSession(state));
       }
-      this.sessions.clearDraft();
-    } // Discarded: the draft stays, so this host can still resume it
-    this._bgSessions = this._bgSessions.filter(s => s.roomCode !== code);
-    this._saveBgSessions();
+      if (this.sessions.getDraft()?.roomCode === code) this.sessions.clearDraft();
+    } else if (hosted && mine) {
+      this.sessions.saveDraft(mine); // discarded: whoever hosted it can still open it again
+    }
+    this._dropBgSession(code);
 
     document.getElementById('bnav-session-icon').classList.remove('is-live');
     this._updateLiveRibbon();
     if (document.getElementById('view-session').classList.contains('active')) this._renderSession();
-    this._toast(state ? 'The session was ended by another host.'
+    this._toast(!hosted ? (state ? 'The bhajan session has ended.' : 'The session was discarded by its host.')
+      : state ? 'The session was ended by another host.'
       : 'The session was discarded by another host. Your copy is in My Sessions.', 'info');
   }
 
@@ -5307,9 +5429,6 @@ class App {
   }
 
   async _joinSessionWithCode(code) {
-    // Detach any existing connection without destroying its Firebase node
-    if (this.live) { this.live.detach(); this.live = null; }
-
     const el = document.getElementById('session-content');
     el.innerHTML = `<div class="connecting-state">
       <div class="connecting-spinner"></div>
@@ -5317,42 +5436,13 @@ class App {
     </div>`;
     location.hash = '#session';
 
-    const _exitObserver = () => {
-      this.live = null;
-      this.liveState = null;
-      this._updateLiveRibbon();
-      el.innerHTML = this._sessionHomeHTML(this.sessions.getDraft());
-      this._bindSessionHome(this.sessions.getDraft());
-    };
-
-    this.live = new LiveSession({
-      onStateChange: (state) => {
-        if (state?.phase === 'ended') {
-          this._toast('The bhajan session has ended.', 'info');
-          _exitObserver();
-          return;
-        }
-        this.liveState = state;
-        this._updateLiveRibbon();
-        if (document.getElementById('view-session').classList.contains('active')) {
-          this._renderLiveSession(el);
-        }
-      },
-      onPeerChange: () => {},
-      onConnectionChange: (isOnline) => this._handleConnectionChange(isOnline),
-      onError: (msg) => this._toast(msg, 'error'),
-    });
-
+    const live = this._newLive();
+    this.liveState = null;
     try {
-      const user = this.auth?.currentUser;
-      await this.live.join(code, {
-        uid:   user?.uid     || null,
-        email: user?.email   || null,
-        name:  this._userProfile?.singerName || user?.displayName || null,
-      });
+      await live.join(code);
     } catch (err) {
+      if (this.live !== live) return; // left meanwhile
       this._toast(err.message, 'error');
-      this.live?.leave();
       this.live = null;
       el.innerHTML = this._sessionHomeHTML(this.sessions.getDraft());
       this._bindSessionHome(this.sessions.getDraft());
@@ -5613,6 +5703,7 @@ class App {
       )) {
         return;
       }
+      if (!this.liveState) return;
     }
 
     // Flush any name still typed but not yet chip-added
@@ -5643,7 +5734,9 @@ class App {
       addedAt:       Date.now(),
     };
 
-    const inserted = this._insertWithSequencing(existing, entry, b);
+    // The list as it is now: others may have changed it while the question above was open
+    const current  = (this.liveState.bhajans || []).filter(e => !_isAutoAarti(e));
+    const inserted = this._insertWithSequencing(current, entry, b);
     // Re-append Aarti at the end so it always stays last during play mode —
     // unless the Aarati itself was just added on purpose (no second copy)
     const newBhajans = aartiEntry && b.id !== AARTI_ID ? [...inserted, aartiEntry] : inserted;
@@ -5756,12 +5849,12 @@ class App {
     this._bgSessions = this._bgSessions.filter(s => s.date && s.date >= cutoff);
     this._saveBgSessions();
     // Only clean up Firebase nodes for host-owned sessions; observer entries don't own the node.
-    await Promise.allSettled(expired.filter(s => s.isHost !== false).map(s => LiveSession.cleanupOrphan(s.roomCode)));
+    await Promise.allSettled(expired.filter(s => s.isHost !== false).map(s => LiveSession.cleanupOrphan(s.roomCode, this.auth?.currentUser?.uid)));
   }
 
   async _resumeBgSession(roomCode) {
     const entry = this._bgSessions.find(s => s.roomCode === roomCode);
-    if (!entry) return;
+    if (!entry || !await this._canReopen({ id: entry.snapshot?.id, ...entry })) return;
     // Seed from the snapshot so the UI is populated immediately; Firebase then
     // overwrites with authoritative state once the connection is established.
     const sessionData = entry.snapshot ? { ...entry.snapshot } : {
@@ -5794,9 +5887,9 @@ class App {
     this._bgSessions = this._bgSessions.filter(s => s.roomCode !== roomCode);
     this._saveBgSessions();
     // Only the host owns the Firebase node; observers must never destroy it.
-    if (entry.isHost !== false) LiveSession.cleanupOrphan(roomCode).catch(() => {});
+    const host = entry.isHost !== false && await LiveSession.cleanupOrphan(roomCode, this.auth?.currentUser?.uid);
     this._renderSession();
-    this._toast(`"${label}" discarded`);
+    this._toast(host ? `Removed from your sessions. ${host.name || 'Someone else'} is hosting "${label}" now, so it stays open` : `"${label}" discarded`);
   }
 
   async _discardDraftFromHome(draft) {
@@ -5810,9 +5903,9 @@ class App {
     this.sessions.clearDraft();
     this._bgSessions = (this._bgSessions || []).filter(s => s.roomCode !== draft.roomCode);
     this._saveBgSessions();
-    LiveSession.cleanupOrphan(draft.roomCode).catch(() => {});
+    const host = await LiveSession.cleanupOrphan(draft.roomCode, this.auth?.currentUser?.uid);
     this._renderSession();
-    this._toast(`"${label}" discarded`);
+    this._toast(host ? `Removed from your sessions. ${host.name || 'Someone else'} is hosting "${label}" now, so it stays open` : `"${label}" discarded`);
   }
 
   async _discardSession() {
@@ -6511,9 +6604,10 @@ class App {
     // Restore on every close path via the _modalCleanup hook
     if (!this._modalCleanup) this._modalCleanup = {};
     this._modalCleanup['modal-add-bhajan'] = () => {
-      this.liveState = prevLive;
       this.live = prevLiveConn;
+      this.liveState = prevLiveConn?.state || prevLive; // others may have edited it meanwhile
       this._mabConfirmAdd = origConfirm;
+      for (const run of (this._liveMissed || []).splice(0)) run(); // e.g. it was ended
     };
 
     this._openAddBhajanModal();
@@ -6767,13 +6861,17 @@ class App {
   }
 
   _bindOnboarding() {
-    document.getElementById('monboard-close')?.addEventListener('click', () => this._closeModal('modal-onboarding'));
+    const skip = () => {
+      this._closeModal('modal-onboarding');
+      try { localStorage.setItem(`mm-name-skipped:${this.auth?.currentUser?.uid}`, '1'); } catch {}
+    };
+    document.getElementById('monboard-close')?.addEventListener('click', skip);
     document.getElementById('modal-onboarding')?.addEventListener('click', e => {
-      if (e.target === document.getElementById('modal-onboarding')) this._closeModal('modal-onboarding');
+      if (e.target === document.getElementById('modal-onboarding')) skip();
     });
     document.getElementById('btn-onboard-save')?.addEventListener('click', () => this._submitOnboarding());
     document.getElementById('btn-onboard-skip')?.addEventListener('click', () => {
-      this._closeModal('modal-onboarding');
+      skip();
       this._toast('You can set your singer name anytime from the account menu');
     });
     document.getElementById('onboard-singer-new')?.addEventListener('keydown', e => {
@@ -6884,9 +6982,11 @@ class App {
 
   // Profile, favourites and GitHub sync, once a series is open
   async _onSignedIn(user) {
-    this._userProfile = await this.auth.loadProfile(user.uid);
+    const profile = await this.auth.loadProfile(user.uid); // undefined: couldn't be read
+    this._userProfile = profile || null;
     this._renderAuthButton(user);
-    if (!this._userProfile?.singerName) this._openOnboardingModal();
+    // Asked once: skipping it counts as an answer (it's in the account menu)
+    if (profile !== undefined && !profile?.singerName && !localStorage.getItem(`mm-name-skipped:${user.uid}`)) this._openOnboardingModal();
     this._loadAccountPlaylist(user.uid);
     try {
       await this.favourites.load(user.uid, () => this._syncFavUI());
@@ -6970,7 +7070,8 @@ class App {
   //
   // Data model (Firebase, series/<id>/funds — see funds-live.js):
   //   cashier     email of the cashier
-  //   rate        ₹ per house per week (default 100)
+  //   rate        ₹ per house per week (default 100), as last set
+  //   rates       { weekKey: ₹ } the amount from that week on, once it has been changed
   //   startWeek   first week dues are collected (week key, see _fundsWeekKey)
   //   households  [{ id, name, members[], emails[], since, until }]  — cashier-managed roster;
   //               members[] are the payer names that belong to the house
@@ -6980,7 +7081,7 @@ class App {
   // A week (Mon–Sun, keyed by its Saturday — the usual session day) is due for
   // every active house only if a session was held that week. The current week
   // becomes due once its session is completed; future weeks can be paid ahead. A payment covers the weeks listed in
-  // `weeks[]`; any amount beyond weeks × rate is shown as unallocated credit.
+  // `weeks[]`; any amount beyond what those weeks cost is shown as unallocated credit.
 
   _isFundsCashier() {
     const email = this.auth?.currentUser?.email;
@@ -7002,8 +7103,33 @@ class App {
     return '₹' + Number(n).toLocaleString('en-IN');
   }
 
+  // ₹ per house for a week. Changing the amount leaves earlier weeks at theirs
+  _fundsRateFor(week) {
+    const rates = this._fundsData?.rates;
+    const from  = Object.keys(rates || {}).sort();
+    if (!from.length) return Number(this._fundsData?.rate) || 100;
+    return Number(rates[from.filter(w => w <= week).pop() || from[0]]) || 100;
+  }
+
+  // This week's
   _fundsRate() {
-    return Number(this._fundsData?.rate) || 100;
+    return this._fundsRateFor(this._fundsThisWeek());
+  }
+
+  _fundsCost(weeks) {
+    return [...(weeks || [])].reduce((sum, w) => sum + this._fundsRateFor(w), 0);
+  }
+
+  // Oldest unpaid weeks an amount pays for
+  _fundsWeeksFor(hhId, amount, excludePaymentId = null) {
+    const out = [];
+    let left = Number(amount) || 0;
+    const most = Math.min(520, Math.ceil(left)); // ₹1 a week at least
+    for (const w of this._fundsSuggestWeeks(hhId, most, excludePaymentId)) {
+      if ((left -= this._fundsRateFor(w)) < 0) break;
+      out.push(w);
+    }
+    return out;
   }
 
   // Saturday of the Mon–Sun week containing dateStr (YYYY-MM-DD).
@@ -7147,7 +7273,14 @@ class App {
       (data.payments || []).map(p => p.date).filter(Boolean).sort()[0] || todayISO());
     data.households = data.households || [];
     data.payments   = data.payments || [];
+    if (data === this._fundsData) { // again, on a redraw: start over from the stored weeks
+      for (const p of data.payments) {
+        const m = this._fundsMoved?.get(p.id);
+        if (m && String(p.weeks) === m.shown) p.weeks = m.was && [...m.was];
+      }
+    }
     this._fundsData = data;
+    const stored = new Map(data.payments.map(p => [p.id, p.weeks && [...p.weeks]]));
     for (const h of data.households) h.members = h.members || [h.name];
     for (const p of data.payments) {
       if (!p.household || !this._fundsHousehold(p.household)) {
@@ -7163,7 +7296,7 @@ class App {
     for (const p of data.payments) {
       if (!Array.isArray(p.weeks)) {
         p.weeks = [];
-        p.weeks = this._fundsSuggestWeeks(p.household, Math.floor(Number(p.amount || 0) / data.rate), p.id);
+        p.weeks = this._fundsWeeksFor(p.household, p.amount, p.id);
       }
     }
     // Shift weeks covered twice in a house, or past weeks with no session. Skipped
@@ -7175,12 +7308,18 @@ class App {
       const skipped = sessionWeeks.size && weeks.some(w => !this._fundsIsPayableWeek(w, sessionWeeks, thisWeek));
       if (skipped || new Set(weeks).size !== weeks.length) this._fundsResolveOverlaps(h.id, sessionWeeks);
     }
+    // Weeks moved just now are for display: this device's history may be behind, so
+    // _fundsSave() stores them as they were
+    this._fundsMoved = new Map();
+    for (const p of data.payments) {
+      const was = stored.get(p.id);
+      if (String(was) !== String(p.weeks)) this._fundsMoved.set(p.id, { was, shown: String(p.weeks) });
+    }
     return data;
   }
 
   // Per-house ledger used by the weekly grid.
   _fundsLedger() {
-    const rate = this._fundsRate();
     const sessionWeeks = this._fundsSessionWeeks();
     return this._fundsHouseholds().map(hh => {
       const due      = this._fundsDueWeeks(hh, sessionWeeks);
@@ -7188,10 +7327,10 @@ class App {
       const unpaid   = due.filter(w => !coverage.has(w));
       const payments = (this._fundsData.payments || []).filter(p => p.household === hh.id);
       const paidAmt  = payments.reduce((s, p) => s + Number(p.amount || 0), 0);
-      const allocAmt = payments.reduce((s, p) => s + (p.weeks || []).length * rate, 0);
+      const allocAmt = payments.reduce((s, p) => s + this._fundsCost(p.weeks), 0);
       const thisWeek = this._fundsThisWeek();
       const advance  = [...coverage.keys()].filter(w => w > thisWeek).length;
-      return { hh, due, coverage, unpaid, owes: unpaid.length * rate, credit: Math.max(0, paidAmt - allocAmt), advance };
+      return { hh, due, coverage, unpaid, owes: this._fundsCost(unpaid), credit: Math.max(0, paidAmt - allocAmt), advance };
     });
   }
 
@@ -7217,10 +7356,15 @@ class App {
     }
   }
 
-  // Saves this._fundsData; if that fails, puts back what's in the database
-  async _fundsSave() {
+  // Saves this._fundsData; if that fails, puts back what's in the database.
+  // receipt: id of the member's receipt this settles, removed in the same write
+  async _fundsSave({ receipt = null } = {}) {
     try {
-      await this._fundsLive.save(this._fundsData);
+      const payments = (this._fundsData.payments || []).map(p => {
+        const m = this._fundsMoved?.get(p.id);
+        return m && String(p.weeks) === m.shown ? { ...p, weeks: m.was } : p;
+      });
+      await this._fundsLive.save({ ...this._fundsData, payments }, { receipt });
     } catch (e) {
       this._fundsNormalize(this._fundsLive.current());
       this._renderFunds();
@@ -7504,7 +7648,7 @@ class App {
     const dateLabel = p.date
       ? new Date(p.date + 'T00:00:00').toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' })
       : (p.approvedAt ? new Date(p.approvedAt).toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' }) : '');
-    const unassigned = Number(p.amount || 0) - (p.weeks || []).length * this._fundsRate();
+    const unassigned = Number(p.amount || 0) - this._fundsCost(p.weeks);
     return `
       <div class="funds-history-item">
         <div class="funds-hi-body">
@@ -7556,10 +7700,10 @@ class App {
     sel.value = household || '';
     this._fundsPicker = { prefix, editId, selected: new Set(weeks || []) };
     if (!weeks && household && amount) {
-      this._fundsPicker.selected = new Set(this._fundsSuggestWeeks(household, Math.floor(amount / this._fundsRate()), editId));
+      this._fundsPicker.selected = new Set(this._fundsWeeksFor(household, amount, editId));
     }
     document.getElementById(`${prefix}-amount`).value =
-      amount != null ? amount : (weeks?.length ? weeks.length * this._fundsRate() : '');
+      amount != null ? amount : (weeks?.length ? this._fundsCost(weeks) : '');
     this._fundsPickerRender();
   }
 
@@ -7595,12 +7739,14 @@ class App {
       </button>`).join('')
       : '<div class="form-hint">No weeks available.</div>';
 
-    const rate   = this._fundsRate();
     const amount = parseFloat(document.getElementById(`${pk.prefix}-amount`).value) || 0;
     const n      = pk.selected.size;
-    const diff   = amount - n * rate;
+    const cost   = this._fundsCost(pk.selected);
+    const rates  = new Set([...pk.selected].map(w => this._fundsRateFor(w)));
+    if (!rates.size) rates.add(this._fundsRate());
+    const diff   = amount - cost;
     const unpaidPast = this._fundsDueWeeks(hh).filter(w => !covered.has(w) && !pk.selected.has(w)).length;
-    hint.innerHTML = `${n} week${n === 1 ? '' : 's'} × ${this._fundsFormatAmount(rate)} = ${this._fundsFormatAmount(n * rate)}`
+    hint.innerHTML = `${n} week${n === 1 ? '' : 's'}${rates.size === 1 ? ` × ${this._fundsFormatAmount([...rates][0])}` : ''} = ${this._fundsFormatAmount(cost)}`
       + (diff > 0 ? ` · <span class="funds-warn-text">${this._fundsFormatAmount(diff)} left unassigned</span>` : '')
       + (diff < 0 ? ` · <span class="funds-warn-text">amount is ${this._fundsFormatAmount(-diff)} short</span>` : '')
       + (unpaidPast ? ` · ${unpaidPast} other unpaid week${unpaidPast === 1 ? '' : 's'}` : '');
@@ -7612,9 +7758,9 @@ class App {
       if (!pk || pk.prefix !== prefix) return;
       const hhId   = document.getElementById(`${prefix}-household`).value;
       const amtEl  = document.getElementById(`${prefix}-amount`);
-      const n      = Math.max(1, Math.floor((parseFloat(amtEl.value) || 0) / this._fundsRate()));
-      pk.selected  = new Set(hhId ? this._fundsSuggestWeeks(hhId, n, pk.editId) : []);
-      if (!amtEl.value && pk.selected.size) amtEl.value = pk.selected.size * this._fundsRate();
+      const weeks  = hhId ? this._fundsWeeksFor(hhId, amtEl.value, pk.editId) : [];
+      pk.selected  = new Set(weeks.length || !hhId ? weeks : this._fundsSuggestWeeks(hhId, 1, pk.editId));
+      if (!amtEl.value && pk.selected.size) amtEl.value = this._fundsCost(pk.selected);
       if (prefix === 'mfpay') {
         const memberEl = document.getElementById('mfpay-member');
         const hh = this._fundsHousehold(hhId);
@@ -7628,9 +7774,9 @@ class App {
       if (!pk || pk.prefix !== prefix) return;
       const hhId = document.getElementById(`${prefix}-household`).value;
       const amt  = parseFloat(document.getElementById(`${prefix}-amount`).value) || 0;
-      const n    = Math.floor(amt / this._fundsRate());
+      const spare = amt - this._fundsCost(pk.selected);
       // Keep a hand-picked selection if it still matches the amount
-      if (hhId && n !== pk.selected.size) pk.selected = new Set(this._fundsSuggestWeeks(hhId, n, pk.editId));
+      if (hhId && (spare < 0 || spare >= this._fundsRate())) pk.selected = new Set(this._fundsWeeksFor(hhId, amt, pk.editId));
       this._fundsPickerRender();
     });
     document.getElementById(`${prefix}-weeks`)?.addEventListener('click', e => {
@@ -7639,7 +7785,7 @@ class App {
       if (!chip || !pk || pk.prefix !== prefix) return;
       const w = chip.dataset.week;
       if (pk.selected.has(w)) pk.selected.delete(w); else pk.selected.add(w);
-      document.getElementById(`${prefix}-amount`).value = pk.selected.size * this._fundsRate() || '';
+      document.getElementById(`${prefix}-amount`).value = this._fundsCost(pk.selected) || '';
       this._fundsPickerRender();
     });
   }
@@ -7697,6 +7843,8 @@ class App {
   _openFundsSettingsModal() {
     document.getElementById('mfsettings-rate').value    = this._fundsRate();
     document.getElementById('mfsettings-start').value   = this._fundsData?.startWeek || '';
+    document.getElementById('mfsettings-rate-from').value = todayISO();
+    document.getElementById('mfsettings-rate-from-row').classList.add('hidden');
     const box = document.getElementById('mfsettings-houses');
     box.innerHTML = this._fundsHouseholds().map(h => this._fundsHouseRowHTML(h)).join('');
     this._openModal('modal-funds-settings');
@@ -7743,7 +7891,10 @@ class App {
     if (!amount || amount <= 0) { this._toast('Enter a valid amount', 'error'); return; }
     if (!date) { this._toast('Receipt date is required', 'error'); return; }
     if (!txn) { this._toast('UTR / Transaction ID is required', 'error'); return; }
-    if (weeks.length * this._fundsRate() > amount) { this._toast('Amount does not cover the selected weeks', 'error'); return; }
+    // A payment made at an older amount keeps its weeks when something else is corrected
+    const was = editId && this._fundsData.payments.find(p => p.id === editId);
+    const same = was && String(was.weeks) === String(weeks) && Number(was.amount) === amount;
+    if (!same && this._fundsCost(weeks) > amount) { this._toast('Amount does not cover the selected weeks', 'error'); return; }
     const payer = member || this._fundsHousehold(hhId)?.name || '';
 
     const btn = document.getElementById('btn-mfpay-submit');
@@ -7832,7 +7983,7 @@ class App {
     if (!amount || amount <= 0) { this._toast('Enter a valid amount', 'error'); return; }
     if (!date) { this._toast('Receipt date is required', 'error'); return; }
     if (!txn) { this._toast('UTR / Transaction ID is required', 'error'); return; }
-    if (weeks.length * this._fundsRate() > amount) { this._toast('Amount does not cover the selected weeks', 'error'); return; }
+    if (this._fundsCost(weeks) > amount) { this._toast('Amount does not cover the selected weeks', 'error'); return; }
 
     const btn = document.getElementById('btn-mfsub-submit');
     if (btn) { btn.disabled = true; btn.textContent = 'Submitting…'; }
@@ -7867,6 +8018,14 @@ class App {
     const btn = document.querySelector(`.btn-funds-approve[data-id="${pendingId}"]`);
     if (btn) { btn.disabled = true; btn.textContent = 'Approving…'; }
 
+    // The payment's id comes from the receipt, so approving it twice can't record it twice
+    const paymentId = `r_${pendingId}`;
+    if (this._fundsData.payments.some(p => p.id === paymentId)) {
+      await this._fundsLive.removePending(pendingId).catch(() => {});
+      this._toast('This receipt was already approved');
+      return;
+    }
+
     // Resolve the house (older submissions only carry a name/email)
     let hh = this._fundsHousehold(item.household) || this._fundsFindHousehold(item.member, item.memberEmail);
     if (!hh) {
@@ -7878,17 +8037,18 @@ class App {
     // then top up oldest-first to what the amount pays for.
     const covered = this._fundsCoverage(hh.id);
     const weeks   = (item.weeks || []).filter(w => !covered.has(w));
-    const n       = Math.floor(Number(item.amount || 0) / this._fundsRate());
     if (!Array.isArray(item.weeks) || weeks.length < (item.weeks || []).length) {
-      for (const w of this._fundsSuggestWeeks(hh.id, n)) {
-        if (weeks.length >= n) break;
-        if (!weeks.includes(w)) weeks.push(w);
+      let left = Number(item.amount || 0) - this._fundsCost(weeks);
+      for (const w of this._fundsSuggestWeeks(hh.id, 520)) {
+        if (weeks.includes(w)) continue;
+        if ((left -= this._fundsRateFor(w)) < 0) break;
+        weeks.push(w);
       }
     }
 
     const user = this.auth?.currentUser;
     const payment = {
-      id:            genId(),
+      id:            paymentId,
       household:     hh.id,
       member:        item.member,
       memberEmail:   item.memberEmail || null,
@@ -7904,8 +8064,7 @@ class App {
     };
 
     try {
-      await this._fundsAddPayment(payment);
-      await this._fundsLive?.removePending(pendingId);
+      await this._fundsAddPayment(payment, { receipt: pendingId });
       this._toast('Payment approved and recorded', 'success');
     } catch (e) {
       this._toast('Error approving payment: ' + (e.message || ''), 'error');
@@ -7931,9 +8090,9 @@ class App {
     }
   }
 
-  async _fundsAddPayment(payment) {
+  async _fundsAddPayment(payment, { receipt = null } = {}) {
     this._fundsData.payments = [...(this._fundsData.payments || []), payment];
-    await this._fundsSave();
+    await this._fundsSave({ receipt });
     this._toast('Payment recorded', 'success');
     this._renderFunds();
   }
@@ -7941,7 +8100,10 @@ class App {
   async _fundsSaveSettings() {
     const rate  = parseInt(document.getElementById('mfsettings-rate').value, 10);
     const start = document.getElementById('mfsettings-start').value;
+    const newRate  = rate !== this._fundsRate();
+    const rateFrom = document.getElementById('mfsettings-rate-from').value;
     if (!rate || rate <= 0) { this._toast('Enter a valid weekly amount', 'error'); return; }
+    if (newRate && !rateFrom) { this._toast('Choose when the new weekly amount starts', 'error'); return; }
     if (!start) { this._toast('Collection start date is required', 'error'); return; }
     if (!this._fundsData) return;
 
@@ -8003,7 +8165,13 @@ class App {
       if (!ok) return;
     }
 
-    Object.assign(this._fundsData, { rate, startWeek: this._fundsWeekKey(start), households: mergedHouses });
+    if (newRate) {
+      const from  = this._fundsWeekKey(rateFrom);
+      const rates = { ...(this._fundsData.rates || { [this._fundsData.startWeek]: this._fundsRate() }) };
+      for (const w of Object.keys(rates)) if (w >= from) delete rates[w];
+      Object.assign(this._fundsData, { rate, rates: { ...rates, [from]: rate } });
+    }
+    Object.assign(this._fundsData, { startWeek: this._fundsWeekKey(start), households: mergedHouses });
     for (const p of this._fundsData.payments || []) if (reassign.has(p.household)) p.household = reassign.get(p.household);
     for (const id of new Set(reassign.values())) this._fundsResolveOverlaps(id);
 
@@ -8042,6 +8210,9 @@ class App {
       if (e.target === document.getElementById('modal-funds-settings')) this._closeModal('modal-funds-settings');
     });
     document.getElementById('btn-mfsettings-save')?.addEventListener('click', () => this._fundsSaveSettings());
+    // A new amount needs a starting week, so earlier weeks keep theirs
+    document.getElementById('mfsettings-rate')?.addEventListener('input', e =>
+      document.getElementById('mfsettings-rate-from-row').classList.toggle('hidden', Number(e.target.value) === this._fundsRate()));
     document.getElementById('btn-mfsettings-add-house')?.addEventListener('click', () => {
       const box = document.getElementById('mfsettings-houses');
       box.insertAdjacentHTML('beforeend', this._fundsHouseRowHTML());

@@ -12,7 +12,7 @@
 //     (session-sync.js) → retry
 
 import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261229.6';
-import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.7';
+import { seriesPath, applyBhajanEdits } from './store.js?v=20261229.8';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -55,6 +55,7 @@ export class GitHubStore {
 
   async load() {
     this._setSync('syncing');
+    this.loadFailed = false; // this load didn't reach GitHub: what's here may be old
     const abort = new AbortController();
     const timer = setTimeout(() => abort.abort(), 12000);
     try {
@@ -79,6 +80,7 @@ export class GitHubStore {
       return merged;
     } catch (err) {
       clearTimeout(timer);
+      this.loadFailed = err.status !== 404;
       if (err.name === 'AbortError') {
         this._setSync('error', 'Sync timed out — using local data');
         return this._sessions;
@@ -417,11 +419,17 @@ export class GitHubStore {
     if (res.status === 404) { const e = new Error('Not found'); e.status = 404; throw e; }
     if (!res.ok) throw new Error(`GitHub API error: ${res.status}`);
     const data = await res.json();
-    const content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g,'')))));
+    let content;
+    if (data.content) content = JSON.parse(decodeURIComponent(escape(atob(data.content.replace(/\n/g,'')))));
+    else { // over 1 MB: the Contents API leaves it out
+      const blob = await this._api('GET', `/repos/${OWNER}/${REPO}/git/blobs/${data.sha}`, null, signal, undefined, 'application/vnd.github.raw+json');
+      if (!blob.ok) throw new Error(`GitHub API error: ${blob.status}`);
+      content = await blob.json();
+    }
     return { sessions: withIds(content, this.series.id), sha: data.sha };
   }
 
-  async _commitToGitHub(message = 'Update bhajan sessions') {
+  async _commitToGitHub(message = 'Update bhajan sessions', attempt = 1) {
     // The series' name goes in the message, so the history shows whose change it was
     const json = JSON.stringify(this._sessions, null, 2);
     const content = btoa(unescape(encodeURIComponent(json)));
@@ -431,13 +439,15 @@ export class GitHubStore {
     const res = await this._api('PUT', `/repos/${OWNER}/${REPO}/contents/${this._path}`, body);
 
     // 422 without a SHA: the first load failed (e.g. offline), so we never got one
-    if (res.status === 409 || (res.status === 422 && !this._sha)) {
+    // Given up after a few tries: the edits stay pending and go with the next upload
+    if ((res.status === 409 || (res.status === 422 && !this._sha)) && attempt < 5) {
+      if (attempt > 1) await new Promise(r => setTimeout(r, attempt * 500 * (0.5 + Math.random())));
       // Conflict: another device committed first. Fetch latest, merge, retry.
       const { sessions: remote, sha } = await this._fetchFromGitHub();
       this._sha = sha;
       this._sessions = this._mergeSessions(remote, this._sessions);
       this._saveCache();
-      return this._commitToGitHub('Merge and update bhajan sessions');
+      return this._commitToGitHub('Merge and update bhajan sessions', attempt + 1);
     }
 
     if (!res.ok) {

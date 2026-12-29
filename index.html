@@ -1215,6 +1215,11 @@
             <input type="date" id="mfsettings-start" class="form-input">
           </div>
         </div>
+        <div class="form-group hidden" id="mfsettings-rate-from-row">
+          <label class="form-label" for="mfsettings-rate-from">New amount applies from the week of</label>
+          <input type="date" id="mfsettings-rate-from" class="form-input">
+          <div class="form-hint">Earlier weeks keep the amount they had.</div>
+        </div>
         <div class="form-group">
           <label class="form-label">Houses</label>
           <div class="form-hint" style="margin-bottom:.5rem">Each house owes every week from its "From" date (until its "Until" date, if set). Payer names and emails let receipts match their house automatically. Use "Merge into" to combine houses — their payments move across.</div>
@@ -1229,7 +1234,7 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261229.7"></script>
+  <script type="module" src="js/app.js?v=20261229.8"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;

@@ -38,10 +38,10 @@ const _list = val => Object.entries(val || {}).map(([id, v]) => ({ ...v, id }));
 // App shape → database shape
 export function encodeFunds(data) {
   if (!data) return {};
-  const { cashier = null, rate = null, startWeek = null, households, payments } = data;
+  const { cashier = null, rate = null, rates = null, startWeek = null, households, payments } = data;
   // Through JSON: Firebase refuses undefined values
   return JSON.parse(JSON.stringify({
-    settings: { cashier, rate, startWeek },
+    settings: { cashier, rate, rates, startWeek },
     households: _byId(households),
     payments: _byId((payments || []).map(p => ({ ...p, weeks: Array.isArray(p.weeks) ? p.weeks.join(',') : null }))),
   }));
@@ -84,7 +84,7 @@ export class FundsLive {
 
   // Writes only the houses, payments and settings that changed, so two people
   // saving at once don't undo each other.
-  async save(data) {
+  async save(data, { receipt = null } = {}) {
     const next = encodeFunds(data), prev = this._saved || {}, changes = {};
     const same = (a, b) => _stable(a) === _stable(b);
     if (!same(prev.settings, next.settings)) changes.settings = next.settings;
@@ -94,6 +94,7 @@ export class FundsLive {
         if (!same(prev[kind]?.[id] ?? null, now)) changes[`${kind}/${id}`] = now;
       }
     }
+    if (receipt) changes[`pending/${receipt}`] = null; // approved: gone in the same write
     if (Object.keys(changes).length) await update(ref(_getDb(), this._base), changes);
   }
 

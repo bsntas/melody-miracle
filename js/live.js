@@ -2,15 +2,19 @@
 // Firebase Realtime Database session sharing — equal-ownership model.
 //
 // There is no host/observer distinction at the transport layer. All participants
-// read state via onValue() and write it via set() directly. The "coordinator"
+// read state via onValue() and write it directly. The "coordinator"
 // concept (who sees play controls, who saves the draft) is a UI-level decision
 // enforced in app.js, not here.
 //
 // Why equal ownership works with Firebase:
 //   Trystero/MQTT required one device to be the relay node — that was the host.
-//   Firebase is already the central store; no relay is needed. Last-write-wins
-//   is the conflict strategy, which is acceptable for a small same-room group
-//   where concurrent conflicting edits are rare.
+//   Firebase is already the central store; no relay is needed. An edit is written as
+//   a transaction that merges it, per field and per bhajan entry, into what the room
+//   holds by then (mergeLiveState), so people can edit at the same time. Where two
+//   change the same field, the last one wins.
+//
+//   The room also holds `host` { id, uid, name }: who is coordinating. A coordinator
+//   that sees another id there steps down.
 //
 // Freeze / offline behaviour:
 //   Each participant tracks their own Firebase WebSocket state via /.info/connected.
@@ -23,6 +27,7 @@
 //
 // Data layout:
 //   melody-miracle/series/<seriesId>/rooms/<roomCode>/state       ← full session state
+//   melody-miracle/series/<seriesId>/rooms/<roomCode>/host        ← { id, uid, name, since }
 //   melody-miracle/series/<seriesId>/rooms/<roomCode>/observers/  ← { joined: ts } per participant
 //     Under the series so the rules can keep rooms to its members.
 //     (no onDisconnect on observers — a backgrounded device must not reduce the count)
@@ -50,9 +55,10 @@ const FIREBASE_CONFIG = {
 import { initializeApp, getApps } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js';
 import {
   getDatabase, ref, set, push, remove, get,
-  onValue, onChildAdded, onChildRemoved,
+  onValue, onChildAdded, onChildRemoved, runTransaction,
   goOffline, goOnline,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
+import { mergeSession } from './session-sync.js?v=20261229.6';
 
 // roomCode is <seriesId>-YYYY-MM-DD (app.js _roomCode)
 const roomPath = code => `melody-miracle/series/${code.replace(/-\d{4}-\d{2}-\d{2}$/, '')}/rooms/${code}`;
@@ -65,80 +71,108 @@ function _getDb() {
   return getDatabase(app);
 }
 
+// The way Firebase keeps a value: sorted keys, nothing null or empty. Edits are
+// compared in this form, so a missing field and a null one count as the same.
+function _canon(v) {
+  if (v === undefined || v === null || typeof v !== 'object') return v ?? null;
+  if (Array.isArray(v)) {
+    const list = v.map(_canon).filter(x => x !== null);
+    return list.length ? list : null;
+  }
+  const keys = Object.keys(v).sort().map(k => [k, _canon(v[k])]).filter(([, x]) => x !== null);
+  return keys.length ? Object.fromEntries(keys) : null;
+}
+
+function _canonState(state) {
+  const s = _canon(state) || {};
+  if (s.bhajans && !Array.isArray(s.bhajans)) s.bhajans = Object.values(s.bhajans);
+  return s;
+}
+
+// One person's edit (base → ours) on top of what the room holds now (theirs)
+export function mergeLiveState(base, theirs, ours) {
+  const [b, t, o] = [base, theirs, ours].map(_canonState);
+  const merged = mergeSession(b, t, o);
+  if (!t.singers && !o.singers) delete merged.singers; // filled in when the session is saved
+  // The automatic closing Aarati: once, and still last after others' additions
+  const last = [t, o].some(s => s.bhajans?.at(-1)?.autoAarti);
+  const autos = merged.bhajans.filter(e => e.autoAarti);
+  if (autos.length > 1 || (last && autos.length && !merged.bhajans.at(-1).autoAarti)) {
+    merged.bhajans = [...merged.bhajans.filter(e => !e.autoAarti), autos[0]];
+  }
+  return _canonState(merged);
+}
+
 export class LiveSession {
-  constructor({ onStateChange, onRemoved, onPeerChange, onObserversChange, onConnectionChange, onError }) {
+  // me: { uid, email, name } of this device's user
+  // onEnded(state, hosted): someone else ended (state) or discarded (null) the session;
+  //   hosted: this device has been its host
+  // onHostLost(host): another device ({ uid, name }) is the host now, this one isn't
+  constructor({ me, onStateChange, onEnded, onHostLost, onPeerChange, onObserversChange, onConnectionChange, onError }) {
+    this.me                 = me || {};
     this.onStateChange      = onStateChange;
-    this.onRemoved          = onRemoved || null; // host: the room was discarded by someone else
+    this.onEnded            = onEnded;
+    this.onHostLost         = onHostLost || null;
     this.onPeerChange       = onPeerChange;
     this.onObserversChange  = onObserversChange || null;
     this.onConnectionChange = onConnectionChange || null;
     this.onError            = onError;
 
     this.isHost       = false;  // true for session coordinator; only affects app.js UI
+    this.hosted       = false;  // has been the coordinator, even if someone took over
+    this.hostInfo     = null;   // { id, uid, name } of the current coordinator
     this.roomCode     = null;
     this.peerCount    = 0;      // live participant count (coordinator display)
+    this._id           = Math.random().toString(36).slice(2, 12); // this connection, as host
     this._observers   = new Map(); // key → { key, joined, email?, name? }
     this._db           = null;
     this._stateRef     = null;
     this._presenceRef  = null;   // this participant's own presence node
-    this._localState   = null;   // latest known state (used by end() for final write)
+    this._localState   = null;   // latest known state: what this device's next edit starts from
     this._unsubs       = [];     // listener cleanup functions
+    this._obsUnsubs    = [];     // the same, for the observer list (host only)
     this._pendingInit  = false;  // true while host() is resolving the initial get/write
-    this._pendingState = null;   // state queued during _pendingInit window
+    this._pending      = null;   // { base, state } edited during the _pendingInit window
   }
 
   // ── Coordinator: create and own the session ───────────────────────────────
   host(sessionState, code) {
     this.isHost       = true;
+    this.hosted       = true;
     this.roomCode     = code;
     this._localState  = { phase: 'setup', ...sessionState };
-    this._pendingInit = true; // block updateState until the get/write resolves
+    this._pendingInit = true; // queue edits until the get/write resolves
 
     try {
       this._db       = _getDb();
-      const sessRef  = ref(this._db, roomPath(code));
-      this._stateRef = ref(this._db, `${roomPath(code)}/state`);
-      const obsRef   = ref(this._db, `${roomPath(code)}/observers`);
+      const db       = this._db;
+      const sessRef  = ref(db, roomPath(code));
+      this._stateRef = ref(db, `${roomPath(code)}/state`);
 
       const attachListeners = () => {
-        if (!this._db) { this._pendingInit = false; return; }
         this._pendingInit = false;
+        if (this._db !== db) return;
         this._watchConnection();
-        // Flush any state changes queued during the _pendingInit window BEFORE attaching
-        // _watchState. Doing it first means the Firebase local cache already has the
-        // pending write applied, so the very first onValue echo delivers the updated
-        // state — no visible flash of the old state coming back.
-        if (this._pendingState) {
-          this._localState = { ...this._pendingState };
-          this._pendingState = null;
-          try {
-            set(this._stateRef, this._localState)
-              .catch(e => this.onError?.(`Could not save change — ${e.message || 'network error'}`));
-          } catch (e) {
-            this.onError?.(`Could not save change — ${e.message || 'network error'}`);
-          }
-        }
         this._watchState(); // coordinator also listens so participant edits update the UI
-
-        // Track participant count and details via presence nodes
-        this._bindObserverListeners(obsRef);
+        this._watchHost();
+        if (this.isHost) this._bindObserverListeners(); // participant count and details
       };
 
       // Check whether an active session already exists for this room code.
       // If one is found, adopt Firebase as the source of truth rather than
       // overwriting it — this preserves participant edits when the host
       // rejoins or resumes after a page reload.
-      get(this._stateRef)
+      get(sessRef)
         .then(snap => {
-          if (!this._db) { this._pendingInit = false; return; }
-          const existing = snap.val();
-          if (existing && existing.phase !== 'ended') {
-            // Active session found — use Firebase state, skip initial write
-            this._localState = { ...existing };
+          if (this._db !== db) { this._pendingInit = false; return; }
+          const room = snap.val();
+          if (room?.state && room.state.phase !== 'ended') {
+            if (room.host?.uid && room.host.uid !== this.me.uid) this._stepDown(room.host);
+            else this._writeHost();
             attachListeners();
           } else {
             // No active session — write fresh initial state then attach listeners
-            return set(sessRef, { state: this._localState }).then(attachListeners);
+            return set(sessRef, { state: this._localState, host: this._hostRecord() }).then(attachListeners);
           }
         })
         .catch(e => {
@@ -156,91 +190,93 @@ export class LiveSession {
   }
 
   // ── Participant: join an existing session ─────────────────────────────────
-  join(code, { uid, email, name } = {}) {
+  join(code) {
     return new Promise((resolve, reject) => {
       this.roomCode = code;
       this.isHost   = false;
 
-      let db;
       try {
-        db       = _getDb();
-        this._db = db;
+        this._db = _getDb();
       } catch (e) {
         reject(new Error(e.message));
         return;
       }
 
-      this._stateRef = ref(db, `${roomPath(code)}/state`);
-      const obsRef   = ref(db, `${roomPath(code)}/observers`);
-
-      let resolved = false;
-      let hasState  = false;
+      this._stateRef = ref(this._db, `${roomPath(code)}/state`);
 
       // 30 s timeout. Firebase responds immediately with null when the path
       // doesn't exist, so 30 s is generous (no MQTT handshake overhead).
       const joinTimeout = setTimeout(() => {
-        if (!resolved) {
-          this._cleanup();
-          reject(new Error(`Session "${code}" not found — check series and date`));
-        }
+        this._cleanup();
+        reject(new Error(`Session "${code}" not found — check series and date`));
       }, 30000);
 
-      this._watchState((state, isNull) => {
-        // Called on every state change, including null (session removed).
-
-        if (isNull) {
-          if (hasState) {
-            // Session node removed: coordinator called leave() (discard).
-            this.onStateChange({ phase: 'ended' });
-            this._cleanup();
-          }
-          // else: session not yet created — keep waiting for join timeout
-          return;
-        }
-
-        hasState = true;
-        if (!resolved) {
-          resolved = true;
-          clearTimeout(joinTimeout);
-          this._watchConnection();
-          // Register own presence so coordinator sees an accurate count and identity.
-          // Use the stable Firebase Auth UID as the key when available — set() on an
-          // existing key just updates the node without triggering onChildAdded, so the
-          // same person rejoining during a session doesn't produce a duplicate entry.
-          const presData = { joined: Date.now() };
-          if (email) presData.email = email;
-          if (name)  presData.name  = name;
-          let presRef;
-          if (uid) {
-            presRef = ref(db, `${roomPath(code)}/observers/${uid}`);
-            set(presRef, presData).catch(() => {});
-          } else {
-            presRef = push(obsRef, presData);
-          }
-          this._presenceRef = presRef;
-          resolve();
-        }
-
-        if (state.phase === 'ended') {
-          this.onStateChange(state);
-          this._cleanup();
-          return;
-        }
-
-        this.onStateChange(state);
+      this._watchState(() => {
+        clearTimeout(joinTimeout);
+        this._watchConnection();
+        this._watchHost();
+        this._announce();
+        resolve();
       });
     });
   }
 
   // ── Any participant: take over as coordinator ─────────────────────────────
+  // The previous one sees the new host record and becomes a participant.
   claimHost() {
+    if (!this._db) return;
     this.isHost = true;
+    this.hosted = true;
     if (this._presenceRef) {
       remove(this._presenceRef).catch(() => {});
       this._presenceRef = null;
     }
-    const obsRef = ref(this._db, `${roomPath(this.roomCode)}/observers`);
-    this._bindObserverListeners(obsRef);
+    this._writeHost();
+    this._bindObserverListeners();
+  }
+
+  _hostRecord() {
+    return { id: this._id, uid: this.me.uid || null, name: this.me.name || null, since: Date.now() };
+  }
+
+  _writeHost() {
+    this.hostInfo = this._hostRecord();
+    set(ref(this._db, `${roomPath(this.roomCode)}/host`), this.hostInfo)
+      .catch(e => this.onError?.(`Could not become the host — ${e.message || 'network error'}`));
+  }
+
+  _watchHost() {
+    this._unsubs.push(onValue(ref(this._db, `${roomPath(this.roomCode)}/host`), snap => {
+      const host = snap.val();
+      if (!host) return; // hosted by an older version of the app
+      this.hostInfo = host;
+      if (this.isHost && host.id !== this._id) this._stepDown(host);
+    }));
+  }
+
+  // Someone else is the host: carry on as a participant
+  _stepDown(host) {
+    this.isHost   = false;
+    this.hostInfo = host;
+    this._obsUnsubs.forEach(fn => fn());
+    this._obsUnsubs = [];
+    this._announce();
+    this.onHostLost?.(host);
+  }
+
+  // Register own presence so the coordinator sees an accurate count and identity.
+  // The Firebase Auth UID is the key: set() on an existing key just updates the node
+  // without triggering onChildAdded, so rejoining doesn't produce a duplicate entry.
+  _announce() {
+    const { uid, email, name } = this.me;
+    const data = { joined: Date.now(), ...(email ? { email } : {}), ...(name ? { name } : {}) };
+    const all  = `${roomPath(this.roomCode)}/observers`;
+    if (uid) {
+      this._presenceRef = ref(this._db, `${all}/${uid}`);
+      set(this._presenceRef, data).catch(() => {});
+    } else {
+      this._presenceRef = push(ref(this._db, all), data);
+    }
   }
 
   // ── Any participant: force a reconnect when stuck ────────────────────────
@@ -252,23 +288,38 @@ export class LiveSession {
     setTimeout(() => { if (this._db) goOnline(this._db); }, 300);
   }
 
-  // ── All participants: write state directly to Firebase ────────────────────
-  // Firebase's local-echo fires onValue synchronously, so all listeners
-  // (including the writer's own) receive the update immediately.
-  // Writes are dropped while _pendingInit is true (host() is mid-resolution).
+  // Latest state seen or written; an edit must be built from this
+  get state() { return this._localState; }
+
+  // ── All participants: save an edit ────────────────────────────────────────
+  // newState must be built from the state last given to onStateChange. Only what
+  // was changed in it is written, merged into what the room holds by then, so
+  // edits made at the same time by others are kept.
   updateState(newState) {
+    const base = this._localState;
+    this._localState = { ...newState };
     if (this._pendingInit) {
-      // Queue the update; attachListeners() will flush it once Firebase is ready.
-      this._pendingState = { ...newState };
+      // Written by _watchState() once the room's own state is known
+      this._pending = { base: this._pending?.base || base, state: this._localState };
       return;
     }
-    this._localState = { ...newState };
+    this._write(base, this._localState);
+  }
+
+  _write(base, ours) {
+    const stateRef = this._stateRef;
+    const failed = e => {
+      // Closing the session cancels edits still on their way; they are in what it wrote
+      if (this._stateRef === stateRef) this.onError?.(`Could not save change — ${e.message || 'network error'}`);
+    };
     try {
-      set(this._stateRef, this._localState).catch(e => {
-        this.onError?.(`Could not save change — ${e.message || 'network error'}`);
-      });
+      runTransaction(stateRef, now => {
+        if (now === null) return null;         // the room is gone: don't bring it back
+        if (now.phase === 'ended') return undefined;
+        return mergeLiveState(base, now, ours);
+      }).catch(failed);
     } catch (e) {
-      this.onError?.(`Could not save change — ${e.message || 'network error'}`);
+      failed(e);
     }
   }
 
@@ -301,7 +352,7 @@ export class LiveSession {
 
   // ── Detach: disconnect listeners without deleting the Firebase session node ──
   // Use this when backgrounding a session so it stays open for collaborators.
-  // Unlike leave(), the session remains discoverable in Live Now and retains
+  // Unlike leave(), the session remains discoverable in Open Sessions and retains
   // all bhajans added so far. The coordinator can rejoin later via host().
   detach() {
     if (this._presenceRef) {
@@ -311,42 +362,61 @@ export class LiveSession {
     this._cleanup();
   }
 
+  // ── Static: the room as it is now, or null ({ state, host, observers }) ───
+  // Rejects when offline.
+  static async peek(roomCode) {
+    return (await get(ref(_getDb(), roomPath(roomCode)))).val();
+  }
+
   // ── Static: remove an orphaned Firebase session node ─────────────────────
   // Call this when discarding a backgrounded session. Unlike leave(), this is
-  // invoked without a live connection — it opens a one-shot DB reference,
-  // removes the node, and exits. Non-critical: failures are silently swallowed.
-  static async cleanupOrphan(roomCode) {
-    if (!roomCode) return;
+  // invoked without a live connection. If someone else (not `uid`) has become its
+  // host, the session stays and their record is returned. Failures are swallowed.
+  static async cleanupOrphan(roomCode, uid) {
+    if (!roomCode) return null;
     try {
-      const db = _getDb();
-      await remove(ref(db, roomPath(roomCode)));
+      const room = ref(_getDb(), roomPath(roomCode));
+      const host = (await get(ref(_getDb(), `${roomPath(roomCode)}/host`))).val();
+      if (host?.uid && host.uid !== uid) return host;
+      await remove(room);
     } catch { /* non-critical */ }
+    return null;
   }
 
   // ─────────────────────────────────────────────────────────────────────────
 
-  // Attach onValue on stateRef. If a callback is provided it's used instead of
-  // this.onStateChange (allows join() to have its own setup logic inline).
-  _watchState(rawCallback) {
-    // end() and leave() stop listening before they write, so for the host an ended
-    // or missing room means someone else took over and closed it.
-    let hadState = false;
-    const cb = rawCallback || ((state, isNull) => {
-      if (isNull) {
-        if (hadState) { this._cleanup(); this.onRemoved?.(); }
-        return;
+  // Everyone listens to the room's state. end() and leave() stop listening before
+  // they write, so an ended or missing room means someone else closed it.
+  // onFirst: called once, when the room's state first arrives.
+  _watchState(onFirst) {
+    let seen = false;
+    this._unsubs.push(onValue(this._stateRef, snapshot => {
+      let state = snapshot.val();
+      if (state === null) {
+        if (seen) this._closed(null);
+        return; // not there yet: join() waits for its timeout
       }
-      hadState = true;
-      if (state.phase === 'ended') { this._cleanup(); this.onStateChange(state); return; }
+      if (!seen) {
+        seen = true;
+        onFirst?.();
+      }
+      if (state.phase === 'ended') { this._closed(state); return; }
+      if (this._pending) {
+        // Edits made before the room answered: show them at once, then save them
+        const { base, state: ours } = this._pending;
+        this._pending = null;
+        state = mergeLiveState(base, state, ours);
+        this._write(base, ours);
+      }
       this._localState = { ...state };
       this.onStateChange(state);
-    });
+    }));
+  }
 
-    const unsub = onValue(this._stateRef, (snapshot) => {
-      const state = snapshot.val();
-      cb(state, state === null);
-    });
-    this._unsubs.push(unsub);
+  _closed(state) {
+    const hosted = this.hosted;
+    this._cleanup();
+    this.onEnded(state, hosted);
   }
 
   // Track this device's own Firebase WebSocket connection.
@@ -361,7 +431,8 @@ export class LiveSession {
 
   // Attach onChildAdded / onChildRemoved on the observers ref.
   // Tracks count AND per-observer details; fires both onPeerChange and onObserversChange.
-  _bindObserverListeners(obsRef) {
+  _bindObserverListeners() {
+    const obsRef = ref(this._db, `${roomPath(this.roomCode)}/observers`);
     this.peerCount  = 0;
     this._observers = new Map();
 
@@ -395,17 +466,19 @@ export class LiveSession {
       this.onPeerChange(this.peerCount);
       this.onObserversChange?.(Array.from(this._observers.values()));
     });
-    this._unsubs.push(unsubOA, unsubOR);
+    this._obsUnsubs.push(unsubOA, unsubOR);
   }
 
   _cleanup() {
-    this._unsubs.forEach(fn => fn());
+    [...this._unsubs, ...this._obsUnsubs].forEach(fn => fn());
     this._unsubs      = [];
+    this._obsUnsubs   = [];
     this._db          = null;
     this._stateRef    = null;
     this._presenceRef = null;
     this._localState   = null;
-    this._pendingState = null;
+    this._pending      = null;
+    this.hostInfo      = null;
     this._observers   = new Map();
     this.roomCode      = null;
     this.isHost        = false;
