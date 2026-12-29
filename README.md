@@ -39,20 +39,21 @@ To sync completed sessions to GitHub, the app admin enters a [GitHub PAT](https:
 
 ## Adding bhajans
 
-1. Create or edit a Markdown file in `bhajans/` — see any existing file for the layout.
-2. Run both scripts, in this order:
+1. `git pull` here and in your checkout of [melody-miracle-data](https://github.com/bsntas/melody-miracle-data), which holds the catalog: the app saves there too.
+2. Create or edit a Markdown file in `bhajans/` — see any existing file for the layout.
+3. Run both scripts, in this order:
    ```
    python scripts/build-bhajans.py
    python scripts/add-pitch-scale.py
    ```
-   The scripts need a checkout of [melody-miracle-data](https://github.com/bsntas/melody-miracle-data), which holds the catalog, next to this one (or its path in `MELODY_DATA`). The first regenerates `data/bhajans.json` there; the second adds back the split pitches and scale, which the first leaves out.
-3. Commit the `.md` file here and the updated `data/bhajans.json` in `melody-miracle-data`.
+   The scripts expect that checkout next to this one (or its path in `MELODY_DATA`). The first regenerates `data/bhajans.json` there; the second adds back the split pitches and scale, which the first leaves out.
+4. Commit the `.md` file here and the updated `data/bhajans.json` in `melody-miracle-data`.
 
-Members whose app syncs to GitHub can also add and edit bhajans in the app. Edits by several people are merged, and wait on the device if GitHub can't be reached. That changes `data/bhajans.json` only, so copy edits of existing bhajans into their Markdown files before the next rebuild, or it undoes them.
+Members whose app syncs to GitHub can also add and edit bhajans in the app. Edits by several people are merged, and wait on the device if GitHub can't be reached. That changes `data/bhajans.json` only, not the Markdown. The scripts keep what was edited in the app, and list it as "Kept from the app".
 
 ### Data scripts
 
-Run from the repo root. Each script's header has the details.
+Run from the repo root, after a `git pull` in both repositories. Each script's header has the details.
 
 | Script | What it does |
 |---|---|

@@ -227,11 +227,14 @@ def merge_into_catalog(slugs, catalog=CATALOG):
     pitch = _load_script('add-pitch-scale')
     with open(catalog, encoding='utf-8') as f:
         data = json.load(f)
+    by_id = {x['id']: x for x in data}
     for slug in slugs:
         b = build.parse_bhajan(os.path.join('bhajans', slug + '.md'))
+        build.keep_app_edits(b, by_id.get(slug, {}))
         b['gents_pitch_indian'], b['gents_pitch_western'] = pitch.split_pitch(b['gents_pitch'])
         b['ladies_pitch_indian'], b['ladies_pitch_western'] = pitch.split_pitch(b['ladies_pitch'])
-        b['scale'] = pitch.get_scale(b['raga'])
+        if 'scale' not in b.get('edited', []):
+            b['scale'] = pitch.get_scale(b['raga'])
         idx = next((i for i, x in enumerate(data) if x['id'] == slug), None)
         if idx is not None:
             data[idx] = b
@@ -253,12 +256,14 @@ def main(argv):
         print(__doc__)
         return 1
     os.makedirs('bhajans', exist_ok=True)
+    with open(CATALOG, encoding='utf-8') as f:
+        known = {b['id'] for b in json.load(f)}  # some were added in the app, and have no markdown
     added, skipped, failed = [], [], []
     for i, arg in enumerate(argv):
         slug = slug_of(arg)
         bid = local_id(slug)
         path = os.path.join('bhajans', bid + '.md')
-        if os.path.exists(path) and not force:
+        if (bid in known or os.path.exists(path)) and not force:
             skipped.append(slug)
             continue
         if i:

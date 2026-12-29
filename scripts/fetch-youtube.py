@@ -44,7 +44,7 @@ import urllib.request
 
 from bhajan_match import build_index, match, replace_section
 
-from catalog import CATALOG, save_catalog
+from catalog import CATALOG, app_edits, put_back, save_catalog
 
 BHAJANS = 'bhajans'
 UNMATCHED = '.youtube-unmatched.tsv'
@@ -263,11 +263,17 @@ def main():
 
     changed = sum(write_markdown(b['id'], matched.get(b['id'], [])) for b in catalog
                   if os.path.exists(os.path.join(BHAJANS, b['id'] + '.md')))
+    edits = app_edits(catalog)
     for b in catalog:
-        if b['id'] in matched:
-            b['videos'] = matched[b['id']]
+        videos = matched.get(b['id'], [])
+        if not os.path.exists(os.path.join(BHAJANS, b['id'] + '.md')):
+            # Added in the app, maybe with a video this script wouldn't find
+            videos = videos + [v for v in b.get('videos') or [] if v['id'] not in SKIP | {x['id'] for x in videos}]
+        if videos:
+            b['videos'] = videos
         else:
             b.pop('videos', None)
+    put_back(catalog, edits)
     save_catalog(catalog, CATALOG)
     print(f'Updated {changed} markdown files and {CATALOG}')
 
