@@ -34,7 +34,7 @@ from difflib import SequenceMatcher
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import lyrics_similarity, squash  # noqa: E402
 
-from catalog import CATALOG, save_catalog
+from catalog import CATALOG, app_edits, put_back, save_catalog
 
 BHAJANS = 'bhajans'
 CACHE = os.path.join('.youtube', 'descriptions')  # <video id>.json: {title, description}
@@ -220,6 +220,7 @@ def main():
         return
 
     n_md = 0
+    edits = app_edits(catalog)
     for b_id, vid, title, parts in changed:
         entry = by_id[b_id]
         entry['title'], entry['lyrics'] = title, parts['lyrics']
@@ -227,7 +228,7 @@ def main():
             entry['meaning'] = parts['meaning']
         path = os.path.join(BHAJANS, b_id + '.md')
         if not os.path.exists(path):
-            continue  # a bhajan added in the app lives only in the catalog
+            continue  # added in the app: only what it has no text for yet is filled in
         with open(path, encoding='utf-8') as f:
             content = f.read()
         new = set_section(set_title(content, title), 'Lyrics', parts['lyrics'])
@@ -238,6 +239,7 @@ def main():
             with open(path, 'w', encoding='utf-8') as f:
                 f.write(new)
             n_md += 1
+    put_back(catalog, edits)
     save_catalog(catalog, CATALOG)
     print(f'Updated {n_md} markdown files and {CATALOG}')
 

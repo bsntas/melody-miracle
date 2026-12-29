@@ -157,7 +157,7 @@ The config is in `js/firebase.js`; every other module gets the database from its
 
 ## How to add a bhajan
 
-Edit a Markdown file in `bhajans/`, with a checkout of `melody-miracle-data` next to this one (or `MELODY_DATA` set to it), then run **both**, in this order, and commit in both repositories:
+Edit a Markdown file in `bhajans/`, with a checkout of `melody-miracle-data` next to this one (or `MELODY_DATA` set to it), then run **both**, in this order, and commit in both repositories (`git pull` both first: the app commits to the data repository too):
 
 ```
 python scripts/build-bhajans.py     # markdown → the catalog
@@ -166,7 +166,7 @@ python scripts/add-pitch-scale.py   # split pitches, scale
 
 The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild. The catalog is written one bhajan per line, by `save_catalog()` (`scripts/catalog.py`) and by the app (`catalogText()`, store.js): keep the two the same.
 
-**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) and, for the rest, the fields listed in the bhajan's `edited` (added by `applyBhajanEdits()`), and prints them. `build-bhajans.py --markdown <id> …` goes back to the markdown for those bhajans.
+**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) and, for the rest, the fields listed in the bhajan's `edited` (added by `applyBhajanEdits()`), and prints them. The other scripts keep them too (`app_edits()` / `put_back()`, `scripts/catalog.py`; a new script that writes the catalog must as well), so an edited `videos` field no longer gets new channel videos. `build-bhajans.py --markdown <id> …` goes back to the markdown for those bhajans.
 
 An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
 
@@ -228,7 +228,7 @@ npm run test:emulator   # rules and live sessions on Firebase's emulator (needs 
 
 Run part of it with `node --test --test-name-pattern="undo" tests/browser/`. GitHub Actions (`.github/workflows/checks.yml`) runs everything on pull requests and on `main`, except for commits that only change text (`bhajans/`, `*.md`).
 
-- `tests/unit`: search, catalog and session merging, statistics, versions.
+- `tests/unit`: search, catalog and session merging, statistics, versions, and the Python scripts keeping app edits (needs `python3`).
 - `tests/browser`: the app in Chromium at phone size, with a stand-in for Firebase (`firebase-stub.js`) and small made-up data (`tests/fixtures`). `app.mjs` has the helpers: `open()`, `goTo()`, `host()`, `dbSet()`. `layout.test.mjs` goes through every screen for contrast, tap targets and overflow: add new screens to its `tour()`.
 - `tests/emulator`: `firebase-access-rules.json` and `js/live.js` with several people at once.
 

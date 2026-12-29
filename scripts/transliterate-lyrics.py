@@ -243,10 +243,16 @@ def main(argv):
         lyrics = lyrics_of(content)
         if code and lyrics:
             songs[name[:-3]] = (code, lyrics, path, content)
+    by_hand = set()  # native lyrics typed in the app
     for b in catalog:
-        code = code_for(b.get('language')) or UNLABELLED.get(b['id'])
-        if b['id'] not in songs and code and b.get('lyrics') and not os.path.exists(os.path.join(BHAJANS, b['id'] + '.md')):
-            songs[b['id']] = (code, b['lyrics'], None, None)
+        edited = b.get('edited') or []
+        if 'lyrics_native' in edited:
+            by_hand.add(b['id'])
+        elif 'lyrics' in edited or 'language' in edited or not os.path.exists(os.path.join(BHAJANS, b['id'] + '.md')):
+            songs.pop(b['id'], None)
+            code = code_for(b.get('language')) or UNLABELLED.get(b['id'])
+            if code and WORD.search(b.get('lyrics') or ''):  # else it's in its own script already
+                songs[b['id']] = (code, b['lyrics'], None, None)
 
     for code in sorted({s[0] for s in songs.values()}):
         d = load_dict(code)
@@ -284,6 +290,8 @@ def main(argv):
     # Only the two native fields change in the catalog — it also holds edits
     # made in the app that a full build-bhajans.py run would undo
     for b in catalog:
+        if b['id'] in by_hand:
+            continue
         b.pop('lyrics_script', None), b.pop('lyrics_native', None)
         if b['id'] in native:
             b['lyrics_script'], b['lyrics_native'] = native[b['id']]

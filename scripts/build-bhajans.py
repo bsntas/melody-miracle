@@ -190,8 +190,6 @@ def main():
         print(f'Error: {bhajans_dir}/ not found. Run from repo root.', file=sys.stderr)
         sys.exit(1)
 
-    os.makedirs('data', exist_ok=True)
-
     files = sorted(f for f in os.listdir(bhajans_dir) if f.endswith('.md'))
     bhajans = []
     errors = []

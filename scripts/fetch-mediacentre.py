@@ -42,7 +42,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(__file__))
 from bhajan_match import build_index, lyrics_similarity, match, replace_section  # noqa: E402
 
-from catalog import CATALOG, save_catalog
+from catalog import CATALOG, app_edits, put_back, save_catalog
 
 SITE = 'https://www.sssmediacentre.org'
 UA = 'melody-miracle-bhajan-sync/1.0'
@@ -470,6 +470,7 @@ def refresh_catalog(catalog, ids):
     only the fields that changed (empty fields stay absent, as they were)."""
     build, pitch_split = _load_script('build-bhajans'), _load_script('add-pitch-scale')
     index = {b['id']: b for b in catalog}
+    edits = app_edits(catalog)
     for b_id in ids:
         fresh = build.parse_bhajan(os.path.join(BHAJANS, b_id + '.md'))
         for who in ('gents', 'ladies'):
@@ -481,6 +482,7 @@ def refresh_catalog(catalog, ids):
                 continue
             if entry.get(k) != v:
                 entry[k] = v
+    put_back(catalog, edits)
     save_catalog(catalog, CATALOG)
     print(f'Updated {len(ids)} entries in {CATALOG}')
 
