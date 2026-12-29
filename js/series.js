@@ -3,7 +3,8 @@
 // its members see its sessions, singers, stats and funds, and nothing else.
 //
 // Data layout (Firebase Realtime Database, under melody-miracle/):
-//   series/<id>/meta               { name, createdBy, createdAt }
+//   series/<id>/meta               { name, createdBy, createdAt, file? }   file: the name it was
+//                                  created with, once renamed (names its GitHub file)
 //   series/<id>/members/<uid>      { name, email, photo, addedBy, addedAt }
 //   series/<id>/admins/<uid>       true
 //   series/<id>/editors/<uid>      true    may save sessions to GitHub (admins may anyway)
@@ -121,7 +122,7 @@ export class SeriesDirectory {
     const me = (await get(this._ref(`series/${id}/members/${this.user.uid}`))).val();
     if (!me) return null; // removed since
     const meta = (await get(this._ref(`series/${id}/meta`))).val();
-    return meta && { id, name: meta.name, createdBy: meta.createdBy || null };
+    return meta && { id, name: meta.name, file: meta.file || null, createdBy: meta.createdBy || null };
   }
 
   async claimInvites() {
@@ -274,6 +275,23 @@ export class SeriesDirectory {
   }
 
   // ── Roles ───────────────────────────────────────────────────────────────────
+
+  // Its id and GitHub file stay as they were, so everything saved stays with it
+  async renameSeries(series, name) {
+    await update(this._ref(), {
+      [`series/${series.id}/meta/name`]: name,
+      ...(series.file ? {} : { [`series/${series.id}/meta/file`]: series.name }),
+      [`series_index/${series.id}`]: name,
+    });
+  }
+
+  // Calls back with { name, file } now and whenever the series is renamed
+  watchName(id, onName) {
+    return onValue(this._ref(`series/${id}/meta`), s => {
+      const m = s.val();
+      if (m?.name) onName({ name: m.name, file: m.file || null });
+    }, () => {});
+  }
 
   // onRoles({ admins: { uid: true }, editors: { uid: true }, sync, cashier })
   watchRoles(id, onRoles) {

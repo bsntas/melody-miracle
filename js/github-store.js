@@ -12,7 +12,7 @@
 //     (session-sync.js) → retry
 
 import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, scoped } from './session-sync.js?v=20261222.5';
-import { seriesPath } from './store.js?v=20261229.1';
+import { seriesPath } from './store.js?v=20261229.4';
 
 function _localDate(d) {
   const y = d.getFullYear();
@@ -40,7 +40,7 @@ export class GitHubStore {
   constructor(pat, series) {
     this._pat          = pat;
     this.series        = series;                    // { id, name }
-    this._path         = seriesPath(series.name);
+    this._path         = seriesPath(series);
     this._sessions     = this._loadCache();
     this._sha           = null;   // SHA of the series' file
     this._bhajansSha    = null;   // SHA of data/bhajans.json

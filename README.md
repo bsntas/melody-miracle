@@ -97,7 +97,7 @@ You can set up sessions for future dates (next Sunday, next month) in advance. O
 A series is a group with its own members, sessions, singers and funds. The app shows one at a time.
 
 - Tap the series name in the header to see members, add someone by their Google email, switch series or create one.
-- A series has **admins**, one **cashier** and **members**. Admins add and remove people and choose the other admins, the cashier and who can save sessions. The cashier records payments. Whoever creates a series is its first admin.
+- A series has **admins**, one **cashier** and **members**. Admins rename the series, add and remove people and choose the other admins, the cashier and who can save sessions. The cashier records payments. Whoever creates a series is its first admin.
 - Someone who isn't in a series can only browse bhajans and see the list of series.
 - The same page lists every series. **Ask to join** sends a request that any of its admins can accept or decline.
 - Switching with a live session open sends it to **My Sessions** in its own series, still open for others.

@@ -1,10 +1,10 @@
-import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.1';
-import { GitHubStore } from './github-store.js?v=20261229.1';
+import { BhajanStore, SessionStore, seriesPath, genId, formatDate, formatTime, todayISO, monthLabel, escHtml } from './store.js?v=20261229.4';
+import { GitHubStore } from './github-store.js?v=20261229.4';
 import { LiveSession, listOpenSessions } from './live.js?v=20261222.5';
 import { AuthManager } from './auth.js?v=20261229.3';
 import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261201.5';
 import { FundsLive } from './funds-live.js?v=20261229.3';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.3';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from './series.js?v=20261229.4';
 import { setSeriesScope, scoped } from './session-sync.js?v=20261222.5';
 
 console.log('[MM] app.js v20261128.2 loaded');
@@ -651,6 +651,7 @@ class App {
     });
     this._dir.watchAccess(() => { if (!this._leavingSeries) this._refreshMySeries(); }, () => this._mySeries.map(s => s.id));
     document.body.classList.toggle('is-app-admin', this.auth.isAdmin());
+    this._dir.watchName(id, meta => this._onSeriesName(meta));
     this._dir.watchRoles(id, roles => this._onRoles(roles));
     this._dir.watchRequests(id, requests => { this._requests = requests; this._renderRequestBadge(); this._renderSeriesPage(); });
     this._onSignedIn(user).then(() => this._sendWantedRequest());
@@ -820,6 +821,7 @@ class App {
 
   _bindSeriesPage() {
     document.getElementById('series-add-form').addEventListener('submit', e => { e.preventDefault(); this._addMember(); });
+    document.getElementById('btn-series-rename').addEventListener('click', () => this._openNewSeriesModal({ rename: true }));
     document.getElementById('btn-new-series').addEventListener('click', () => this._openNewSeriesModal());
     document.getElementById('btn-series-leave').addEventListener('click', () => this._leaveSeries());
     document.getElementById('btn-series-delete').addEventListener('click', () => this._deleteSeries());
@@ -1150,8 +1152,25 @@ class App {
     }
   }
 
-  _openNewSeriesModal() {
-    document.getElementById('mnewseries-name').value = '';
+  // The series was renamed, here or by another admin. The stores hold the same object.
+  _onSeriesName({ name, file }) {
+    if (name === this.series.name && file === (this.series.file || null)) return;
+    Object.assign(this.series, { name, file });
+    this._mySeries = this._mySeries.map(s => (s.id === this.series.id ? { ...s, name, file } : s));
+    this._dir._cache(this._mySeries);
+    this._renderSeriesName();
+    this._renderSeriesPage();
+  }
+
+  // One dialog for both: a new series, or a new name for this one (admins)
+  _openNewSeriesModal({ rename = false } = {}) {
+    this._renamingSeries = rename;
+    document.getElementById('mnewseries-title').textContent = rename ? 'Rename Series' : 'New Series';
+    document.getElementById('btn-mnewseries-create').textContent = rename ? 'Save' : 'Create';
+    document.getElementById('mnewseries-hint').textContent = rename
+      ? 'Everyone sees the new name. Sessions, members and funds stay as they are.'
+      : "A separate space with its own members, sessions and funds. You'll be its admin.";
+    document.getElementById('mnewseries-name').value = rename ? this.series.name : '';
     this._openModal('modal-new-series');
     setTimeout(() => document.getElementById('mnewseries-name').focus(), 100);
   }
@@ -1163,6 +1182,24 @@ class App {
     if (!id) { this._toast('Use at least one English letter or number in the name', 'error'); return; }
     const btn = document.getElementById('btn-mnewseries-create');
     btn.disabled = true;
+    // Two series mustn't look the same in the list; ids alone don't prevent it after a rename
+    const others = await this._inTime(this._dir.names()).catch(() => null);
+    if (!others) { btn.disabled = false; this._toast('Check your connection and try again', 'error'); return; }
+    if (others.some(s => !(this._renamingSeries && s.id === this.series.id) && seriesId(s.name) === id)) {
+      btn.disabled = false;
+      this._toast('That name is already taken. Try another', 'error');
+      return;
+    }
+    if (this._renamingSeries) {
+      try {
+        if (name !== this.series.name) await this._dir.renameSeries(this.series, name);
+        this._closeModal('modal-new-series');
+        this._toast('Series renamed', 'success');
+      } catch {
+        this._toast('Could not rename the series. Please try again', 'error');
+      } finally { btn.disabled = false; }
+      return;
+    }
     this._leavingSeries = true; // about to switch: not an "added to" to announce
     try {
       const series = await this._dir.create(name);
@@ -1183,7 +1220,7 @@ class App {
     const synced = this.sessions instanceof GitHubStore;
     if (!synced) {
       // Without sync the history file, if there is one, can't be deleted from here
-      const res = await fetch(`./${seriesPath(name)}`, { cache: 'no-store' }).catch(() => null);
+      const res = await fetch(`./${seriesPath(this.series)}`, { cache: 'no-store' }).catch(() => null);
       if (res?.status !== 404) {
         this._toast('Its history is on GitHub. Ask the app admin to turn on sync first, so that is deleted too', 'warn');
         return;

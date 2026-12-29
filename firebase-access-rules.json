@@ -8,7 +8,15 @@
           ".read": "auth != null && (data.child('members/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
           ".write": "auth != null && ((!data.exists() && newData.child('meta/createdBy').val() == auth.uid && newData.child('members/' + auth.uid).exists() && newData.child('admins/' + auth.uid).exists()) || (!newData.exists() && (data.child('admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')))",
           "meta": {
-            ".validate": "newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 60"
+            "name": {
+              ".write": "auth != null && data.exists() && newData.exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+              ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 60 && (!data.exists() || newData.val() == data.val() || newData.parent().child('file').exists())"
+            },
+            "file": {
+              ".write": "auth != null && !data.exists() && data.parent().child('name').exists() && (root.child('melody-miracle/series/' + $sid + '/admins/' + auth.uid).exists() || auth.token.email == 'basantanickal13@gmail.com')",
+              ".validate": "newData.val() == data.val() || (!data.exists() && newData.val() == data.parent().child('name').val())"
+            },
+            ".validate": "newData.hasChildren(['name'])"
           },
           "members": {
             "$uid": {
@@ -87,7 +95,7 @@
         ".read": true,
         "$sid": {
           ".write": "auth != null && ((newData.exists() && root.child('melody-miracle/series/' + $sid + '/members/' + auth.uid).exists()) || (!newData.exists() && !root.child('melody-miracle/series/' + $sid).exists()))",
-          ".validate": "newData.isString() && newData.val() == root.child('melody-miracle/series/' + $sid + '/meta/name').val()"
+          ".validate": "newData.isString() && newData.val() == newData.parent().parent().child('series/' + $sid + '/meta/name').val()"
         }
       },
       "memberships": {

@@ -220,6 +220,8 @@ body:not(.is-app-admin) .app-admin-only { display: none !important; }
 .series-avatar { flex-shrink: 0; width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 0.85rem; }
 .series-avatar-invited { background: var(--surface-2); color: var(--text-2); }
 .series-you { font-size: 0.72rem; font-weight: 600; color: var(--saffron); margin-left: 0.25rem; }
+.series-title-row { display: flex; align-items: center; gap: 0.35rem; }
+.series-title-row .page-title { overflow-wrap: anywhere; }
 /* Roles: badges in the member list, switches in the Manage sheet */
 .series-role {
   display: inline-block; margin-left: 0.25rem; padding: 0.05rem 0.45rem; border-radius: 999px;
