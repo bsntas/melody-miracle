@@ -36,6 +36,7 @@ data/series/        Session history, one file per series (source of truth for hi
 data/sessions.json, data/series.json   Unused leftovers from before series had members
 bhajans/            Markdown source files, one per bhajan
 scripts/            Python data-pipeline scripts
+docs/PENDING.md     Known issues and to-dos: check it before starting, tick off what you finish
 ```
 
 ## Key data models
@@ -95,7 +96,8 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 
 22 deity values in catalog: Allah, Anjaneya, Ayyappa, Buddha, Devi, Ganesha, Gayathri, Guru, Hari, Jehovah, Jesus, Krishna, Narasimha, Narayana, Patriotic, Rama, Sai, Sarva Dharma, Shiva, Subrahmanya, Surya, Vittala.
 
-**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour. 
+**`_deitySlug(deity)`** (app.js) — maps deity string → CSS slug (`ganesha`, `shiva`, `vishnu`, `devi`, `rama`, `krishna`, `hanuman`, `murugan`, `ayyappa`, `other`). First match wins, by substring, so a multi-deity string takes one colour.
+
 **Deity CSS**: `.deity-pill.deity-<slug>` gives color-coded pills. Dark-mode overrides exist. Search `css/style.css` for `.deity-ganesha` to find the light and dark definitions, and the `.deity-fill-*` bar colours.
 
 **Ganesha first-bhajan convention**: If no Ganesha bhajan is in the session yet, a dashed placeholder shows at position 1. Enforced in `_sessionBhajansHTML()` and the add-bhajan flow.
@@ -137,7 +139,7 @@ python scripts/add-pitch-scale.py   # split pitches, scale; restores the indente
 
 The first alone drops `*_pitch_indian`, `*_pitch_western` and `scale` from every bhajan and rewrites the file on one line. The fetch and transliterate scripts update both the markdown and the catalog themselves, so they need no rebuild.
 
-**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them). 
+**In-app edits** (New / Edit Bhajan → `GitHubStore.commitBhajans()`) change `data/bhajans.json` only, never the markdown. A rebuild keeps bhajans that have no markdown file (13 now) but overwrites in-app edits to any that do. Before rebuilding, copy such edits into the markdown (`git log -- data/bhajans.json` shows them).
 
 An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bhajan-overrides` with the bhajan as it was before (`base`), and `App._uploadBhajans()`, which uploads whatever is queued: after each edit, on connecting to GitHub, when back online or back in the app. `commitBhajans()` fetches the newest catalog and merges only the edited bhajans into it (`mergeBhajan()`, store.js: per field; tags, recordings and videos per item; ours wins the same field, with a notice), and starts over if someone else commits in between. Never upload this device's own copy of the catalog. A new bhajan whose id was taken meanwhile gets `-2`.
 
