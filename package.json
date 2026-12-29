@@ -8,8 +8,15 @@
     "check:version": "node scripts/bump.mjs --check",
     "lint": "eslint .",
     "test:unit": "node --test \"tests/unit/*.test.mjs\"",
-    "test:browser": "node --test --test-concurrency=2 \"tests/browser/*.test.mjs\"",
+    "test:browser": "node --test --test-concurrency=4 \"tests/browser/*.test.mjs\"",
     "test:emulator": "node --test --test-concurrency=1 \"tests/emulator/*.test.mjs\"",
     "test": "npm run check:version && npm run lint && npm run test:unit && npm run test:browser"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "6.0.0",
+    "eslint": "^10.17.0",
+    "firebase": "13.5.1",
+    "globals": "^17.15.1",
+    "playwright": "1.63.0"
   }
 }
