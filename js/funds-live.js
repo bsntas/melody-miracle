@@ -15,7 +15,7 @@
 import {
   ref, push, set, remove, update, onValue,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getDb } from './firebase.js?v=20261230.2';
+import { getDb } from './firebase.js?v=20261230.3';
 
 const _byId = list => Object.fromEntries((list || []).map(({ id, ...rest }) => [id, rest]));
 const _list = val => Object.entries(val || {}).map(([id, v]) => ({ ...v, id }));

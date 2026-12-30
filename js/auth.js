@@ -8,7 +8,7 @@ import {
 import {
   ref, get, set,
 } from 'https://www.gstatic.com/firebasejs/10.12.0/firebase-database.js';
-import { getApp, getDb } from './firebase.js?v=20261230.2';
+import { getApp, getDb } from './firebase.js?v=20261230.3';
 
 const PROFILE_BASE  = 'melody-miracle/users';
 const CONFIG_BASE   = 'melody-miracle/config';

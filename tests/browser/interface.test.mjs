@@ -296,3 +296,21 @@ check('dashboard: a most sung bhajan opens', async () => {
   const opened = [await openModals(p), await hashOf(p)];
   return { ok: opened[0] === 'modal-bhajan' && opened[1].startsWith('#bhajan/') && await bars() >= 12, name, opened };
 });
+
+check('the header stays at the top, and the playing bhajan is scrolled to just below it', async () => {
+  const p = await open();
+  await hostWith(p, 20);
+  await click(p, '#btn-start-playing');
+  await wait(p, 600);
+  for (let i = 0; i < 8; i++) { await click(p, '#btn-float-next'); await wait(p, 200); }
+  await wait(p, 1200);
+  const at = selector => p.evaluate(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.top, r.bottom]; }, selector);
+  const [scrolled, header, current] = [await p.evaluate(() => window.scrollY), await at('#app-header'), await at('.session-entry-current')];
+  await goTo(p, '#browse');
+  await p.evaluate(() => window.scrollTo(0, 400));
+  const ribbon = await at('.global-live-ribbon');
+  return {
+    ok: scrolled > 100 && header[0] === 0 && current[0] >= header[1] && current[0] < header[1] + 60 && ribbon[0] === header[1] && !p.errors.length,
+    scrolled, header, current, ribbon, errors: p.errors,
+  };
+});

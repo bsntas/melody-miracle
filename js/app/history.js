@@ -1,11 +1,11 @@
 // History: the list, a saved session, and editing its entries in place.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261230.2';
-import { GitHubStore } from '../github-store.js?v=20261230.2';
+import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261230.3';
+import { GitHubStore } from '../github-store.js?v=20261230.3';
 import {
   KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS, withBhajans, entrySingers, splitDeities,
-} from './shared.js?v=20261230.2';
+} from './shared.js?v=20261230.3';
 
 export class HistoryPart {
   _bindHistory() {

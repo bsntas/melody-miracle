@@ -1,23 +1,23 @@
 // The app: startup, routing, dialogs and toasts. Everything else is in js/app/, by area.
 
-import { BhajanStore } from './store.js?v=20261230.2';
-import { GitHubStore } from './github-store.js?v=20261230.2';
-import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261230.2';
-import { BROWSE_MODES, _isAutoAarti, entrySingers, splitPitchCombined } from './app/shared.js?v=20261230.2';
-import { SeriesPart } from './app/series.js?v=20261230.2';
-import { SettingsPart } from './app/settings.js?v=20261230.2';
-import { AccountPart } from './app/account.js?v=20261230.2';
-import { DashboardPart } from './app/dashboard.js?v=20261230.2';
-import { BrowsePart } from './app/browse.js?v=20261230.2';
-import { PlayerPart } from './app/player.js?v=20261230.2';
-import { BhajanPart } from './app/bhajan.js?v=20261230.2';
-import { BhajanFormPart } from './app/bhajan-form.js?v=20261230.2';
-import { AddBhajanPart } from './app/add-bhajan.js?v=20261230.2';
-import { LiveSessionPart } from './app/live-session.js?v=20261230.2';
-import { HistoryPart } from './app/history.js?v=20261230.2';
-import { FundsPart } from './app/funds.js?v=20261230.2';
-import { ReorderPart } from './app/reorder.js?v=20261230.2';
-import { InstallPart } from './app/install.js?v=20261230.2';
+import { BhajanStore } from './store.js?v=20261230.3';
+import { GitHubStore } from './github-store.js?v=20261230.3';
+import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261230.3';
+import { BROWSE_MODES, _isAutoAarti, entrySingers, splitPitchCombined } from './app/shared.js?v=20261230.3';
+import { SeriesPart } from './app/series.js?v=20261230.3';
+import { SettingsPart } from './app/settings.js?v=20261230.3';
+import { AccountPart } from './app/account.js?v=20261230.3';
+import { DashboardPart } from './app/dashboard.js?v=20261230.3';
+import { BrowsePart } from './app/browse.js?v=20261230.3';
+import { PlayerPart } from './app/player.js?v=20261230.3';
+import { BhajanPart } from './app/bhajan.js?v=20261230.3';
+import { BhajanFormPart } from './app/bhajan-form.js?v=20261230.3';
+import { AddBhajanPart } from './app/add-bhajan.js?v=20261230.3';
+import { LiveSessionPart } from './app/live-session.js?v=20261230.3';
+import { HistoryPart } from './app/history.js?v=20261230.3';
+import { FundsPart } from './app/funds.js?v=20261230.3';
+import { ReorderPart } from './app/reorder.js?v=20261230.3';
+import { InstallPart } from './app/install.js?v=20261230.3';
 
 // What's open to someone who isn't in a series: signed out, or not added to one yet
 const GUEST_VIEWS = ['browse', 'series'];

@@ -54,7 +54,9 @@
   --toast-fg:       #f5f5f4;
 }
 
-html { font-size: 16px; overflow-x: hidden; }
+/* Scrolling to something leaves it below the header, and the live ribbon */
+html { font-size: 16px; overflow-x: hidden; scroll-padding-top: calc(var(--header-h) + 0.5rem); }
+html:has(#app.live-ribbon-active) { scroll-padding-top: calc(var(--header-h) + 2.5rem); }
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   background: var(--cream);
@@ -62,6 +64,7 @@ body {
   line-height: 1.5;
   min-height: 100dvh;
   overflow-x: hidden;
+  overflow-x: clip; /* with hidden, the header would scroll away */
   -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
   -webkit-tap-highlight-color: transparent;
@@ -891,7 +894,6 @@ a.rank-name:hover { color: var(--saffron-text); }
 /* Watch's inline player: takes a card's place as a full-width row of the grid */
 .watch-stage {
   grid-column: 1 / -1; min-width: 0;
-  scroll-margin-top: calc(var(--header-h) + var(--ribbon-h) + 3.75rem);
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); box-shadow: var(--shadow-lg); overflow: hidden;
   animation: watch-stage-in .2s var(--ease);
