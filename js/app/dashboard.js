@@ -1,9 +1,9 @@
 // Dashboard and the singers directory: statistics from the session history.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, escHtml } from '../store.js?v=20261229.14';
-import { localDate } from '../session-base.js?v=20261229.14';
-import { ICONS } from './shared.js?v=20261229.14';
+import { formatDate, escHtml } from '../store.js?v=20261230.3';
+import { localDate } from '../session-base.js?v=20261230.3';
+import { ICONS } from './shared.js?v=20261230.3';
 
 export class DashboardPart {
   _bindSingers() {
@@ -48,10 +48,10 @@ export class DashboardPart {
 
     const fromDate = this._periodFromDate(this._dashPeriod);
 
-    // Activity chart — weekly for 3M/6M, monthly for 1Y/All Time
+    // Activity chart: weekly for 3M/6M, monthly for 1Y, monthly or yearly for All Time
     const isMonthly = this._dashPeriod === 'all' || this._dashPeriod === '1y';
-    const activity = isMonthly
-      ? this.sessions.activityByMonth(12)
+    const activity = this._dashPeriod === 'all' ? this.sessions.activityAll()
+      : isMonthly ? this.sessions.activityByMonth(12)
       : this.sessions.activityByWeek(this._dashPeriod === '6m' ? 26 : 13);
     const maxCount = Math.max(...activity.map(w => w.count), 1);
     const barsEl = document.getElementById('dash-activity-bars');
@@ -65,8 +65,8 @@ export class DashboardPart {
       </div>
       <div class="activity-bar-labels">
         ${activity.map((w, i) => {
-          const showLabel = isMonthly || i === 0 || activity[i - 1].month !== w.month;
-          return `<div class="activity-bar-label-col">${showLabel ? w.month : ''}</div>`;
+          const label = w.mark ?? (isMonthly || i === 0 || activity[i - 1].month !== w.month ? w.month : '');
+          return `<div class="activity-bar-label-col">${label}</div>`;
         }).join('')}
       </div>
     </div>`;
@@ -78,7 +78,9 @@ export class DashboardPart {
       ? `<ul class="rank-list">${top.map((b, i) => `
           <li class="rank-item">
             <span class="rank-num">${i + 1}</span>
-            <span class="rank-name" title="${escHtml(b.title)}">${escHtml(b.title)}</span>
+            ${this.bhajans.getById(b.id)
+              ? `<a href="#bhajan/${escHtml(encodeURIComponent(b.id))}" class="rank-name" title="${escHtml(b.title)}">${escHtml(b.title)}</a>`
+              : `<span class="rank-name" title="${escHtml(b.title)}">${escHtml(b.title)}</span>`}
             <div class="rank-bar-wrap"><div class="rank-bar" style="width:${(b.count / maxBhajan) * 100}%"></div></div>
             <span class="rank-count">${b.count}×</span>
           </li>`).join('')}</ul>`

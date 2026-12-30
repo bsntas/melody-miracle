@@ -54,7 +54,9 @@
   --toast-fg:       #f5f5f4;
 }
 
-html { font-size: 16px; overflow-x: hidden; }
+/* Scrolling to something leaves it below the header, and the live ribbon */
+html { font-size: 16px; overflow-x: hidden; scroll-padding-top: calc(var(--header-h) + 0.5rem); }
+html:has(#app.live-ribbon-active) { scroll-padding-top: calc(var(--header-h) + 2.5rem); }
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
   background: var(--cream);
@@ -62,6 +64,7 @@ body {
   line-height: 1.5;
   min-height: 100dvh;
   overflow-x: hidden;
+  overflow-x: clip; /* with hidden, the header would scroll away */
   -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
   -webkit-tap-highlight-color: transparent;
@@ -461,8 +464,8 @@ a.rank-name:hover { color: var(--saffron-text); }
 .activity-bar { width: 100%; background: var(--surface-2); border-radius: 4px 4px 2px 2px; min-height: 2px; transition: height .4s var(--ease); }
 .activity-bar.has-data { background: linear-gradient(180deg, #fb923c, var(--saffron)); }
 .activity-bar-col:last-child .activity-bar.has-data { background: linear-gradient(180deg, var(--saffron), var(--saffron-dark)); }
-.activity-bar-labels { display: flex; gap: 4px; overflow: hidden; margin-top: 2px; }
-.activity-bar-label-col { flex: 1; min-width: 0; overflow: hidden; font-size: 0.58rem; font-weight: 500; color: var(--text-3); text-align: center; line-height: 1; }
+.activity-bar-labels { display: flex; gap: 4px; margin-top: 2px; }
+.activity-bar-label-col { flex: 1; min-width: 0; white-space: nowrap; font-size: 0.58rem; font-weight: 500; color: var(--text-3); text-align: center; line-height: 1; }
 
 /* ─── Session Cards (recent/history) ────────────────────────────────────── */
 .session-card {
@@ -891,7 +894,6 @@ a.rank-name:hover { color: var(--saffron-text); }
 /* Watch's inline player: takes a card's place as a full-width row of the grid */
 .watch-stage {
   grid-column: 1 / -1; min-width: 0;
-  scroll-margin-top: calc(var(--header-h) + var(--ribbon-h) + 3.75rem);
   background: var(--surface); border: 1px solid var(--border);
   border-radius: var(--radius); box-shadow: var(--shadow-lg); overflow: hidden;
   animation: watch-stage-in .2s var(--ease);
@@ -1084,7 +1086,7 @@ body.has-mini-player { --mini-offset: 68px; }
 .pitch-editable::after, .notes-editable::after, .singer-editable::after { content: ''; position: absolute; inset: -0.35rem -0.2rem; }
 .pitch-editable:hover .pitch-badge { opacity: 0.75; }
 .pitch-unset { font-size: 0.72rem; color: var(--text-3); }
-.pitch-inline-select { font-size: .8rem; padding: .1rem .25rem; border: 1px solid var(--saffron); border-radius: var(--radius-sm); background: var(--surface); color: var(--text-1); max-width: 10rem; }
+.pitch-inline-select { font-size: .8rem; padding: .1rem .25rem; border: 1px solid var(--saffron); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); max-width: 10rem; }
 .pitch-dual { display: flex; gap: .5rem; }
 .pitch-dual-sel { flex: 1; min-width: 0; }
 .pitch-inline-dual { display: flex; gap: .3rem; }
@@ -2051,6 +2053,8 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 }
 .toast-action:focus-visible { outline-color: currentColor; outline-offset: -4px; }
 @media (min-width: 640px) { .toast { bottom: 1.5rem; } }
+/* Above the play controls */
+body:has(#view-session.active .playing-float-pill) .toast { bottom: calc(var(--bottom-nav-h) + var(--safe-bottom) + var(--mini-offset) + 4.6rem); }
 
 /* ─── Misc ───────────────────────────────────────────────────────────────── */
 .divider { height: 1px; background: var(--border); margin: 1rem 0; }
@@ -2922,7 +2926,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   font-weight: 600;
   min-width: 8.5rem;
   text-align: center;
-  color: var(--text-1);
+  color: var(--text);
 }
 
 .funds-header-actions {
@@ -2935,7 +2939,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .funds-month-stats {
   display: flex;
   align-items: center;
-  background: var(--card-bg);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: .6rem 1rem;
@@ -2994,11 +2998,11 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 }
 
 .funds-pending-card {
-  background: var(--card-bg);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 0.75rem;
   padding: 1rem 1.125rem;
-  border-left: 3px solid var(--warning, #f59e0b);
+  border-left: 3px solid var(--gold);
 }
 
 .funds-pc-row {
@@ -3011,7 +3015,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .funds-pc-member {
   font-weight: 600;
   font-size: 0.97rem;
-  color: var(--text-1);
+  color: var(--text);
 }
 
 .funds-pc-amount {
@@ -3053,7 +3057,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   align-items: center;
   gap: 0.75rem;
   padding: 0.75rem 1rem;
-  background: var(--card-bg);
+  background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 0.625rem;
 }
@@ -3066,7 +3070,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
 .funds-hi-member {
   font-weight: 500;
   font-size: 0.95rem;
-  color: var(--text-1);
+  color: var(--text);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -3109,7 +3113,7 @@ html:has(.modal-overlay:not(.hidden)) body { overflow: hidden; }
   font-size: 0.7rem;
   padding: 0.1rem 0.4rem;
   border-radius: 999px;
-  background: var(--bg-2);
+  background: var(--surface-2);
   color: var(--text-3);
   font-weight: 500;
   margin-left: 0.3rem;

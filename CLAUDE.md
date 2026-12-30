@@ -90,7 +90,7 @@ currentBhajan, singers[], bhajans[]
 id, bhajan_id, bhajan_title, bhajan_deity, pitch, pitch_indian, pitch_western,
 singers[], notes, addedAt, autoAarti? (live only, see "Closing Aarati")
 ```
-History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session was saved without an `id` (`withIds()` in session-sync.js gives it one on load, stored with the next upload). Read an entry's singers with `entrySingers(e)`, and change a saved session's entries with `withBhajans(session, bhajans)` (shared.js), which keeps `session.singers` right. `duration` is null for a session that was never started.
+History holds older shapes too: most fields can be missing, entries may have `singer` instead of `singers`, ids come in several formats (below), and one session was saved without an `id` (`withIds()` in session-sync.js gives it one on load, stored with the next upload). Read an entry's singers with `entrySingers(e)` and a deity string with `splitDeities()` (session-sync.js) or `isGanesha()` (shared.js), and change a saved session's entries with `withBhajans(session, bhajans)` (shared.js), which keeps `session.singers` right. `duration` is null for a session that was never started.
 
 ## Routing
 
@@ -208,6 +208,8 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 - **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`. `_setupDialogs()` watches every overlay's `hidden` class and handles the rest: dialog role, focus in and back, `inert` on what is behind, and Escape, which clicks the modal's `.modal-close`. So every modal needs a `.modal-title` and a `.modal-close` that cancels.
 - **Keyboard**: use a real `<button>` or `<a>`. Where a row can't be one, add `KEY_BUTTON` (`role="button" tabindex="0"`; `role="link"` if it navigates): Enter and Space then click it. A row with links or buttons inside gets it on its title, not on the row.
 - **Toast** (`_toast(msg, type, { label, run })`): the optional action adds a button and stays 8 seconds. Removing a bhajan offers **Undo** this way (`_toastRemoved()`, `_putBack()`), in a live session and in a saved one.
+- **New version**: the page reloads by itself when a new service worker takes over (end of `index.html`), but waits while `_busy()`: a modal open, a field focused, a live session or edit mode on screen, or something playing.
+- **Labels**: every `.form-label` has a `for`; above a group of controls it is a `<div>` that the `role="group"` names with `aria-labelledby`. The unit tests check this, and that CSS variables are defined.
 - **Colours**: for text use `--saffron-text`, `--gold-text`, `--red-text`, `--green-text`; under white text use `--saffron-fill` / `--gold-fill`. Plain `--saffron` and `--gold` are too light for either (borders, bars and icons only). All reach 4.5:1 in both themes.
 - **Tap targets**: about 44px. Small-looking controls get an invisible `::after` (the "Tap targets" list in `style.css`): add new ones there.
 - **Escaping**: views are built as HTML strings. Pass every value through `escHtml()`, ids and attributes included, above all anything from Firebase.
@@ -284,7 +286,7 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 
 ### Host vs observer
 - **Host**: set by calling `live.host()`. Has exclusive control over Start/End/Discard/Background buttons and wake-lock. Writes all state changes to Firebase.
-- **Observer**: set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can take over (`_claimHost()`, after a confirmation): `rooms/<code>/host` `{ id, uid, name }` names the one host, and a host that sees another id there becomes a participant and is told (`_onHostLost()`). Resuming a session someone else has taken over also joins as a participant. When the session is ended or discarded elsewhere, `_onEndedElsewhere()` closes the screen: a device that has hosted it (`live.hosted`) saves it if it has GitHub sync, or after a discard keeps a draft. Appears in My Sessions under a "Joined" badge (not "Observer") with **Rejoin** and **Leave** buttons.
+- **Observer** ("participant" everywhere in the interface): set by calling `live.join()`. Can add bhajans (setup phase only) and edit pitch/singers in edit mode. Can take over (`_claimHost()`, after a confirmation): `rooms/<code>/host` `{ id, uid, name }` names the one host, and a host that sees another id there becomes a participant and is told (`_onHostLost()`). Resuming a session someone else has taken over also joins as a participant. When the session is ended or discarded elsewhere, `_onEndedElsewhere()` closes the screen: a device that has hosted it (`live.hosted`) saves it if it has GitHub sync, or after a discard keeps a draft. Appears in My Sessions under a "Participant" badge with **Rejoin** and **Leave** buttons.
 - `end()` and `leave()` stop listening before they write, so an `ended` or missing room always means someone else did it. Keep that order.
 - Both use one `LiveSession` made by `_newLive()`. `updateState(newState)` writes only what changed since the state last received, in a transaction that merges it into the room (`mergeLiveState()`), so simultaneous edits are kept; for the same field the last one wins. Build `newState` from the current `this.liveState`, not from a copy taken before an `await`.
 - A room that can't be opened (offline) leaves this device its host: edits wait in `_pending` and the draft, and `host()` tries again once connected.
@@ -299,7 +301,7 @@ The series' file and localStorage cache only ever receive `status: 'completed'` 
 Three visually distinct card types in `_sessionHomeHTML()`:
 1. **Draft (not started)** — shows "Draft — not started" eyebrow, left accent bar via `.own-session-draft-card`. Buttons: Resume, Discard.
 2. **Host backgrounded** — shows "Host" badge, normal card. Buttons: Resume, Discard.
-3. **Observer bookmark** — shows "Joined" badge, left accent via `.own-session-observer-card`. Buttons: Rejoin, Leave.
+3. **Observer bookmark** — shows "Participant" badge, left accent via `.own-session-observer-card`. Buttons: Rejoin, Leave.
 
 ### Confirm dialog
 `_confirm(title, body, confirmLabel, { danger })` — styled `Promise<boolean>` dialog using `#modal-confirm`. Replaces all native `window.confirm()` calls. The cancel button, close (✕), and overlay backdrop all resolve `false`; OK resolves `true`. Danger variant uses `btn-danger` on the confirm button.

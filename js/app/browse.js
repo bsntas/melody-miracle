@@ -1,10 +1,11 @@
 // Browse: search, filters, the All / Listen / Watch lists, and Sung Bhajans.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261229.14';
+import { escHtml } from '../store.js?v=20261230.3';
 import {
   SONG_TYPES, MEDIA_KINDS, AUDIO_KINDS, BROWSE_MODES, BROWSE_PAGE, VIDEO_SOURCES, BROWSE_NOUNS, ICONS,
-} from './shared.js?v=20261229.14';
+  entrySingers, splitDeities,
+} from './shared.js?v=20261230.3';
 
 export class BrowsePart {
   _bindBrowse() {
@@ -449,7 +450,7 @@ export class BrowsePart {
       // One singer
       for (const s of this.sessions.all())
         for (const e of (s.bhajans || []))
-          if ((e.singers || (e.singer ? [e.singer] : [])).includes(value))
+          if (entrySingers(e).includes(value))
             if (e.bhajan_id) ids.add(e.bhajan_id);
     }
     return ids;
@@ -636,7 +637,7 @@ export class BrowsePart {
   }
 
   _listenItemHTML(b) {
-    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    const firstDeity = splitDeities(b.deity)[0] || '';
     const kinds = AUDIO_KINDS.filter(k => this._hasMedia(b, k));
     return `<div class="bhajan-item listen-item" data-id="${escHtml(b.id)}">
       <button type="button" class="listen-play" data-id="${b.id}" aria-label="Play ${escHtml(b.title)}">
@@ -657,7 +658,7 @@ export class BrowsePart {
 
   _watchCardHTML(b, i) {
     const videos = this._videosOf(b);
-    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    const firstDeity = splitDeities(b.deity)[0] || '';
     // `order` places the Watch player among the cards without moving it in the DOM
     return `<button type="button" class="watch-card" data-id="${b.id}" style="order:${i * 2}" aria-label="Watch ${escHtml(b.title)}">
       <span class="watch-thumb">
@@ -677,7 +678,7 @@ export class BrowsePart {
     const levelClass = b.level ? 'bhajan-tag-level-' + b.level.toLowerCase() : '';
     const sungCount  = this._bhajanCounts?.[b.id] || 0;
     const isFav = !!(this.auth?.currentUser && this.favourites?.isFavourite(b.id));
-    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    const firstDeity = splitDeities(b.deity)[0] || '';
     const deitySlug = this._deitySlug(firstDeity);
     const deityPill = b.deity
       ? `<span class="deity-pill deity-${deitySlug}" style="flex-shrink:0">${escHtml(b.deity)}</span>`

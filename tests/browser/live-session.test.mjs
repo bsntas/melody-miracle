@@ -630,3 +630,48 @@ check('playing: edit mode ends, bhajans open, the Aarati is not counted, the scr
   r.after = await p.evaluate(() => window.__locks);
   return { ok: r.held === 1 && r.after === 0 && r.other === 'modal-bhajan' && r.current === 'modal-bhajan' && /Sequence \(2\)/.test(r.title), ...r, errors: p.errors };
 });
+
+check('dragging near the edge scrolls the page, and tapping a handle moves nothing', async () => {
+  const p = await open();
+  const k = await hostWith(p, 20);
+  await click(p, '#btn-live-edit-toggle');
+  await wait(p, 300);
+  await p.evaluate(() => window.scrollTo(0, 0));
+  const before = await idsAt(p, k);
+  const handle = p.locator('.session-bhajan-entry[data-entry-id="e1"] .drag-handle');
+  await handle.click();
+  await wait(p, 300);
+  const tapped = await idsAt(p, k);
+  await p.evaluate(() => window.scrollTo(0, 0));
+  const at = await handle.boundingBox();
+  await p.mouse.move(at.x + 5, at.y + 5);
+  await p.mouse.down();
+  await p.mouse.move(at.x + 5, 770, { steps: 4 });
+  await wait(p, 2500); // held still
+  const scrolled = await p.evaluate(() => window.scrollY);
+  await p.mouse.up();
+  await wait(p, 300);
+  const down = await idsAt(p, k), still = await p.evaluate(() => window.scrollY);
+  const top = await p.locator('.session-bhajan-entry[data-entry-id="e1"] .drag-handle').boundingBox();
+  await p.mouse.move(top.x + 5, top.y + 5);
+  await p.mouse.down();
+  await p.mouse.move(top.x + 5, 10, { steps: 4 });
+  await wait(p, 2500);
+  const back = await p.evaluate(() => window.scrollY);
+  await p.mouse.up();
+  await wait(p, 300);
+  const up = await idsAt(p, k);
+  return {
+    ok: tapped === before && scrolled > 300 && down.split(',').indexOf('e1') > 11 && back < still - 300 && up.split(',').indexOf('e1') < 5 && !p.errors.length,
+    before, tapped, scrolled, down, still, back, up, errors: p.errors,
+  };
+});
+
+check('a message while playing leaves the play controls free', async () => {
+  const p = await open();
+  await hostWith(p, 2);
+  await click(p, '#btn-start-playing');
+  await wait(p, 600);
+  const [said, controls] = [await p.locator('#toast.show').boundingBox(), await p.locator('.playing-float-pill').boundingBox()];
+  return { ok: said.y + said.height <= controls.y, said, controls };
+});

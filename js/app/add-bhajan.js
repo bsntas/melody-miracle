@@ -1,10 +1,10 @@
 // The Add Bhajan sheet, for the live session or a saved one.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, escHtml } from '../store.js?v=20261229.14';
+import { genId, escHtml } from '../store.js?v=20261230.3';
 import {
-  AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS, withBhajans,
-} from './shared.js?v=20261229.14';
+  AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS, withBhajans, entrySingers, isGanesha, splitDeities,
+} from './shared.js?v=20261230.3';
 
 export class AddBhajanPart {
   _bindAddBhajan() {
@@ -85,12 +85,7 @@ export class AddBhajanPart {
   _insertWithSequencing(bhajans, newEntry, catalogBhajan) {
     const TEMPO_RANK = { 'Slow': 1, 'Medium Slow': 2, 'Medium, Slow': 2.5, 'Medium': 3, 'Medium Fast': 4, 'Fast': 5 };
 
-    const isGanesha = (entry) => {
-      const deity = entry.bhajan_deity || '';
-      return deity.split(/[,/]/).map(d => d.trim()).some(d => d.toLowerCase() === 'ganesha');
-    };
-
-    if (isGanesha(newEntry)) {
+    if (isGanesha(newEntry.bhajan_deity)) {
       return [newEntry, ...bhajans];
     }
 
@@ -105,7 +100,7 @@ export class AddBhajanPart {
     let insertAt = 0;
 
     for (let i = 0; i < result.length; i++) {
-      if (isGanesha(result[i])) {
+      if (isGanesha(result[i].bhajan_deity)) {
         insertAt = i + 1; // keep Ganesha before new entry
         continue;
       }
@@ -140,7 +135,7 @@ export class AddBhajanPart {
     // Populate singer autocomplete: session bhajan singers first, then all historical
     this._mabSingers = [];
     this._mabRenderSingerChips();
-    const sessionSingers = new Set(this._mabEntries().flatMap(e => e.singers || (e.singer ? [e.singer] : [])));
+    const sessionSingers = new Set(this._mabEntries().flatMap(entrySingers));
     const allSingers = this.sessions.allSingerNames?.() || [];
     const suggestions = [...new Set([...sessionSingers, ...allSingers])];
     this._mabSuggestions = suggestions;
@@ -240,14 +235,11 @@ export class AddBhajanPart {
     if (existing.some(e => e.bhajan_id === b.id)) {
       hintEl.innerHTML = `<div class="mab-hint mab-hint-error">${ICONS.xCircle} Already in this session</div>`;
     } else {
-      const deities = b.deity ? b.deity.split(/[,/]/).map(d => d.trim()).filter(Boolean) : [];
+      const deities = splitDeities(b.deity);
       const sameCount = deities.length ? existing.filter(e =>
-        e.bhajan_deity && deities.some(d =>
-          e.bhajan_deity.split(/[,/]/).map(x => x.trim()).includes(d)
-        )
+        splitDeities(e.bhajan_deity).some(d => deities.includes(d))
       ).length : 0;
-      const isGanesha = deities.some(d => d.toLowerCase() === 'ganesha');
-      if (isGanesha && sameCount > 0) {
+      if (isGanesha(b.deity) && sameCount > 0) {
         hintEl.innerHTML = `<div class="mab-hint mab-hint-warn">${ICONS.warning} ${sameCount} Ganesha bhajan${sameCount > 1 ? 's' : ''} already in session — add only if intentional</div>`;
       } else if (sameCount > 0) {
         const label = escHtml(deities.join(', '));
@@ -415,11 +407,8 @@ export class AddBhajanPart {
     }
 
     // Ganesha warning: confirm before adding a second+ Ganesha bhajan
-    const deities = b.deity ? b.deity.split(/[,/]/).map(d => d.trim()) : [];
-    if (deities.some(d => d.toLowerCase() === 'ganesha')) {
-      const ganeshCount = existing.filter(e =>
-        e.bhajan_deity && e.bhajan_deity.split(/[,/]/).map(x => x.trim()).some(d => d.toLowerCase() === 'ganesha')
-      ).length;
+    if (isGanesha(b.deity)) {
+      const ganeshCount = existing.filter(e => isGanesha(e.bhajan_deity)).length;
       if (ganeshCount > 0 && !await this._confirm(
         'Another Ganesha bhajan?',
         `There ${ganeshCount === 1 ? 'is' : 'are'} already ${ganeshCount} Ganesha bhajan${ganeshCount > 1 ? 's' : ''} in this session.`,

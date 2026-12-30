@@ -1,5 +1,7 @@
 // Constants and helpers used by more than one part of the app.
 
+import { entrySingers, splitDeities } from '../session-sync.js?v=20261230.3';
+
 // ─── Closing Aarati ────────────────────────────────────────────────────────────
 // Appended automatically as the last entry in play mode and stripped before the
 // session is saved. Only the auto-appended entry (flag) is stripped, so the same
@@ -9,8 +11,8 @@ export const AARTI_ID = 'om-jai-jagadeesha-harey';
 export const _isAutoAarti = e => !!e.autoAarti || e.bhajan_id === 'mangala-aarati';
 
 // ─── Singers of a session's entries ────────────────────────────────────────────
-// Old entries have one `singer`
-export const entrySingers = e => e.singers || (e.singer ? [e.singer] : []);
+export { entrySingers, splitDeities };
+export const isGanesha = deity => splitDeities(deity).some(d => d.toLowerCase() === 'ganesha');
 const _allSingers = bhajans => new Set((bhajans || []).flatMap(entrySingers));
 
 // A saved session with other entries, its own list of singers following them. Someone

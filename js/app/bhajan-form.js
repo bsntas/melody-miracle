@@ -1,11 +1,11 @@
 // New / Edit Bhajan and uploading catalog edits.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml, genId } from '../store.js?v=20261229.14';
-import { GitHubStore } from '../github-store.js?v=20261229.14';
+import { escHtml, genId } from '../store.js?v=20261230.3';
+import { GitHubStore } from '../github-store.js?v=20261230.3';
 import {
   SONG_TYPES, TRACK_KINDS, PITCH_OPTIONS, LYRICS_SCRIPTS, pitchByIndian, pitchByCombined,
-} from './shared.js?v=20261229.14';
+} from './shared.js?v=20261230.3';
 
 export class BhajanFormPart {
   _bindBhajanForm() {

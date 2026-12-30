@@ -1,12 +1,12 @@
 // The Session view: My Sessions, Open Sessions, and hosting or joining a live session.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261229.14';
-import { localDate } from '../session-base.js?v=20261229.14';
-import { GitHubStore } from '../github-store.js?v=20261229.14';
-import { LiveSession, listOpenSessions } from '../live.js?v=20261229.14';
-import { scoped } from '../session-sync.js?v=20261229.14';
-import { AARTI_ID, _isAutoAarti, entrySingers, KEY_BUTTON, ICONS } from './shared.js?v=20261229.14';
+import { genId, formatDate, todayISO, escHtml } from '../store.js?v=20261230.3';
+import { localDate } from '../session-base.js?v=20261230.3';
+import { GitHubStore } from '../github-store.js?v=20261230.3';
+import { LiveSession, listOpenSessions } from '../live.js?v=20261230.3';
+import { scoped } from '../session-sync.js?v=20261230.3';
+import { AARTI_ID, _isAutoAarti, entrySingers, isGanesha, splitDeities, KEY_BUTTON, ICONS } from './shared.js?v=20261230.3';
 
 export class LiveSessionPart {
   _bindSession() {
@@ -292,7 +292,7 @@ export class LiveSessionPart {
         <div class="own-session-card own-session-observer-card">
           <div class="own-session-top">
             <div class="open-session-label">${escHtml(s.label || s.roomCode)}</div>
-            <span class="session-role-badge session-role-observer">Joined</span>
+            <span class="session-role-badge session-role-observer">Participant</span>
           </div>
           <div class="own-session-bottom">
             <div class="open-session-meta">${dateStr}</div>
@@ -415,14 +415,14 @@ export class LiveSessionPart {
       <div class="live-session-view">
         <button class="session-offline-banner" aria-live="polite" title="Tap to retry connection">${ICONS.refresh} Reconnecting… · Tap to retry</button>
         ${!isHost ? `<div class="observer-meta">
-          <span class="observer-meta-role">${isPlaying ? `${ICONS.eye} Observer` : `${ICONS.editSm} Co-editor`}</span>
-          <button class="btn btn-sm btn-outline" id="btn-claim-host">Claim host</button>
+          <span class="observer-meta-role">${isPlaying ? ICONS.eye : ICONS.editSm} Participant</span>
+          <button class="btn btn-sm btn-outline" id="btn-claim-host">Become host</button>
         </div>` : ''}
 
         ${(() => {
           const deityTally = {};
           for (const e of displayBhajans.filter(x => !_isAutoAarti(x))) {
-            const d = e.bhajan_deity ? e.bhajan_deity.split(/[,/]/)[0].trim() : '';
+            const d = splitDeities(e.bhajan_deity)[0];
             if (d) deityTally[d] = (deityTally[d] || 0) + 1;
           }
           const deityPillsHTML = Object.entries(deityTally)
@@ -443,7 +443,7 @@ export class LiveSessionPart {
               <div class="live-session-date">${formatDate(st.date)}</div>
             </div>
             <div class="live-header-right">
-              ${isHost ? (() => { const n = this.live?.peerCount || 0; return `<button class="btn-observer-count" id="btn-observer-count" title="View observer list">${n} observer${n !== 1 ? 's' : ''}</button>`; })() : ''}
+              ${isHost ? (() => { const n = this.live?.peerCount || 0; return `<button class="btn-observer-count" id="btn-observer-count" title="See who has joined">${n} participant${n !== 1 ? 's' : ''}</button>`; })() : ''}
             </div>
           </div>
           ${deityPillsHTML ? `<div class="deity-summary-strip">${deityPillsHTML}</div>` : ''}
@@ -586,10 +586,7 @@ export class LiveSessionPart {
     const isPlaying = phase === 'playing';
     const currentId = this.liveState?.currentBhajan;
 
-    const hasGanesha = bhajans.some(e => {
-      const deity = e.bhajan_deity || '';
-      return deity.split(/[,/]/).map(d => d.trim()).some(d => d.toLowerCase() === 'ganesha');
-    });
+    const hasGanesha = bhajans.some(e => isGanesha(e.bhajan_deity));
     const showPlaceholder = !isPlaying && !hasGanesha;
 
     if (!bhajans.length) {
@@ -616,7 +613,7 @@ export class LiveSessionPart {
       const displayNum = i + 1 + indexOffset;
       const isCurrent = isPlaying && e.id === currentId;
       const eScale = this.bhajans.getById(e.bhajan_id)?.scale || '';
-      const eDeity = e.bhajan_deity ? e.bhajan_deity.split(/[,/]/)[0].trim() : '';
+      const eDeity = splitDeities(e.bhajan_deity)[0] || '';
       const eDeitySlug = this._deitySlug(eDeity);
 
       if (isCurrent) {
@@ -780,7 +777,7 @@ export class LiveSessionPart {
 
   _updateObserverCount(count) {
     const n     = count ?? this.live?.peerCount ?? 0;
-    const label = `${n} observer${n !== 1 ? 's' : ''}`;
+    const label = `${n} participant${n !== 1 ? 's' : ''}`;
     const btn   = document.getElementById('btn-observer-count');
     if (btn) btn.textContent = label;
   }
@@ -788,7 +785,7 @@ export class LiveSessionPart {
   _renderObserverListBody(body) {
     const observers = this._liveObservers;
     if (!observers.length) {
-      body.innerHTML = '<p class="observer-list-empty">No observers yet.</p>';
+      body.innerHTML = '<p class="observer-list-empty">No one has joined yet.</p>';
       return;
     }
     const now = Date.now();
@@ -813,7 +810,7 @@ export class LiveSessionPart {
     const n     = this._liveObservers.length;
     const title = document.getElementById('mobservers-title');
     const body  = document.getElementById('mobservers-body');
-    if (title) title.textContent = `Observers (${n})`;
+    if (title) title.textContent = `Participants (${n})`;
     if (body)  this._renderObserverListBody(body);
     this._openModal('modal-observers');
   }
@@ -821,7 +818,7 @@ export class LiveSessionPart {
   // ─── Start Live Session ───────────────────────────────────────────────────
 
   // A connection for a session, as its host or as a participant: that can change
-  // while it's open (Claim host).
+  // while it's open (Become host).
   _newLive() {
     // Detach any existing connection without destroying its Firebase node,
     // so a backgrounded session stays open for collaborators to add bhajans.
@@ -1053,7 +1050,7 @@ export class LiveSessionPart {
   async _claimHost() {
     const live = this.live, name = live?.hostInfo?.name;
     if (!await this._confirm('Become the host?',
-      `You will control Start, End and Discard. ${name || 'The current host'} becomes a co-editor.`, 'Become host')) return;
+      `You will control Start, End and Discard. ${name || 'The current host'} becomes a participant.`, 'Become host')) return;
     if (this.live !== live || !live.isConnected) return;
     // This device keeps the session now. A draft of another one waits in My Sessions
     this._dropBgSession(live.roomCode);

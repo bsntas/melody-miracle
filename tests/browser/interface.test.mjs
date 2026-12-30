@@ -269,3 +269,48 @@ check('a mistyped link opens the dashboard, and never breaks', async () => {
   await goTo(p, '#bhajan/%E0%A4%A');
   return { ok: at.join() === '#dashboard,view-dashboard' && !p.errors.length, at, errors: p.errors };
 });
+
+check('a new version waits until nothing is being filled in', async () => {
+  const p = await open();
+  await goTo(p, '#browse');
+  await click(p, '#btn-clear-filters');
+  await p.evaluate(() => {
+    window.__old = true;
+    navigator.serviceWorker.dispatchEvent(new MessageEvent('message', { data: { type: 'SW_UPDATED' } }));
+  });
+  await wait(p, 1500);
+  const waits = await p.evaluate(() => window.__old === true);
+  await click(p, '#mfilter-close');
+  await p.waitForFunction(() => !window.__old, null, { timeout: 5000 });
+  return { ok: waits };
+});
+
+check('dashboard: a most sung bhajan opens', async () => {
+  const p = await open();
+  await goTo(p, '#dashboard');
+  const bars = () => p.$$eval('#dash-activity-bars .activity-bar', all => all.length);
+  const top = '#dash-top-bhajans a.rank-name';
+  const name = await p.innerText(top);
+  await click(p, top);
+  await wait(p, 400);
+  const opened = [await openModals(p), await hashOf(p)];
+  return { ok: opened[0] === 'modal-bhajan' && opened[1].startsWith('#bhajan/') && await bars() >= 12, name, opened };
+});
+
+check('the header stays at the top, and the playing bhajan is scrolled to just below it', async () => {
+  const p = await open();
+  await hostWith(p, 20);
+  await click(p, '#btn-start-playing');
+  await wait(p, 600);
+  for (let i = 0; i < 8; i++) { await click(p, '#btn-float-next'); await wait(p, 200); }
+  await wait(p, 1200);
+  const at = selector => p.evaluate(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.top, r.bottom]; }, selector);
+  const [scrolled, header, current] = [await p.evaluate(() => window.scrollY), await at('#app-header'), await at('.session-entry-current')];
+  await goTo(p, '#browse');
+  await p.evaluate(() => window.scrollTo(0, 400));
+  const ribbon = await at('.global-live-ribbon');
+  return {
+    ok: scrolled > 100 && header[0] === 0 && current[0] >= header[1] && current[0] < header[1] + 60 && ribbon[0] === header[1] && !p.errors.length,
+    scrolled, header, current, ribbon, errors: p.errors,
+  };
+});

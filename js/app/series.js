@@ -1,11 +1,11 @@
 // Series: startup access, the series page, members and roles, requests, creating and switching.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { SessionStore, seriesPath, rawUrl, escHtml } from '../store.js?v=20261229.14';
-import { GitHubStore } from '../github-store.js?v=20261229.14';
-import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from '../series.js?v=20261229.14';
-import { setSeriesScope, scoped } from '../session-sync.js?v=20261229.14';
-import { ICONS } from './shared.js?v=20261229.14';
+import { SessionStore, seriesPath, rawUrl, escHtml } from '../store.js?v=20261230.3';
+import { GitHubStore } from '../github-store.js?v=20261230.3';
+import { SeriesDirectory, FIRST_SERIES, seriesId, isEmail } from '../series.js?v=20261230.3';
+import { setSeriesScope, scoped } from '../session-sync.js?v=20261230.3';
+import { ICONS } from './shared.js?v=20261230.3';
 
 export class SeriesPart {
   // ─── Series ───────────────────────────────────────────────────────────────

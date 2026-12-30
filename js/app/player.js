@@ -1,8 +1,8 @@
 // Playing media outside the bhajan sheet: the inline Watch player, the mini-player and the playlist.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261229.14';
-import { MEDIA_KINDS, AUDIO_KINDS, BROWSE_PAGE, ICONS } from './shared.js?v=20261229.14';
+import { escHtml } from '../store.js?v=20261230.3';
+import { MEDIA_KINDS, AUDIO_KINDS, BROWSE_PAGE, ICONS, splitDeities } from './shared.js?v=20261230.3';
 
 export class PlayerPart {
   // ─── Watch: inline player ─────────────────────────────────────────────────
@@ -75,7 +75,7 @@ export class PlayerPart {
 
   _renderWatchInfo(b, videos) {
     const w = this._watch;
-    const firstDeity = b.deity ? b.deity.split(/[,/]/)[0].trim() : '';
+    const firstDeity = splitDeities(b.deity)[0] || '';
     w.stage.querySelector('.watch-stage-info').innerHTML = `
       <div class="watch-stage-head">
         <div class="watch-stage-titles">

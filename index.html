@@ -16,7 +16,7 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="stylesheet" href="css/style.css?v=20261229.14">
+  <link rel="stylesheet" href="css/style.css?v=20261230.3">
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-FD52K2S0BB"></script>
   <script>
@@ -164,7 +164,7 @@
           </div>
           <div class="insights-grid">
             <div class="insight-card" id="insight-recent-sessions">
-              <div class="insight-card-title">Recent Activity</div>
+              <div class="insight-card-title">Activity</div>
               <div class="insight-sessions-bars" id="dash-activity-bars"></div>
             </div>
             <div class="insight-card" id="insight-top-bhajans">
@@ -505,11 +505,11 @@
       <div class="modal-body">
         <form id="session-form">
           <div class="form-group">
-            <label class="form-label">Date</label>
+            <label class="form-label" for="sf-date">Date</label>
             <input type="date" id="sf-date" class="form-input">
           </div>
           <div class="form-group" id="sf-time-group" style="display:none">
-            <label class="form-label">Start Time (optional)</label>
+            <label class="form-label" for="sf-start-time">Start Time (optional)</label>
             <input type="time" id="sf-start-time" class="form-input">
           </div>
           <div class="form-group" id="sf-backdated-note" style="display:none">
@@ -543,7 +543,7 @@
           <div class="mab-selected-bhajan" id="mab-selected-info"></div>
           <div id="mab-session-hint"></div>
           <div class="form-group">
-            <label class="form-label">Singer(s)</label>
+            <label class="form-label" for="mab-singer-select">Singer(s)</label>
             <select id="mab-singer-select" class="form-input">
               <option value="">Select singer…</option>
             </select>
@@ -555,7 +555,7 @@
             <div class="singers-hint">Pick from list or type a new name · Enter or , to confirm · tap chip to remove</div>
           </div>
           <div class="form-group">
-            <label class="form-label">Pitch</label>
+            <label class="form-label" for="mab-pitch-indian">Pitch</label>
             <div class="pitch-suggestions-wrap hidden" id="pitch-suggestions-wrap">
               <span class="pitch-sugg-label">Suggested — tap to use</span>
               <div class="pitch-row">
@@ -596,7 +596,7 @@
                   <option>7 Madhyam</option>
                 </optgroup>
               </select>
-              <select id="mab-pitch-western" class="form-input pitch-dual-sel">
+              <select id="mab-pitch-western" aria-label="Pitch, western" class="form-input pitch-dual-sel">
                 <option value="">Western…</option>
                 <option>C</option>
                 <option>C#</option>
@@ -616,7 +616,7 @@
             <div class="pitch-hint" id="mab-pitch-hint"></div>
           </div>
           <div class="form-group">
-            <label class="form-label">Notes (optional)</label>
+            <label class="form-label" for="mab-notes">Notes (optional)</label>
             <input type="text" id="mab-notes" class="form-input" placeholder="Any notes…">
           </div>
         </div>
@@ -638,7 +638,7 @@
       </div>
       <div class="modal-body">
         <div class="form-group">
-          <label class="form-label">Date</label>
+          <label class="form-label" for="mjoin-date">Date</label>
           <input type="date" id="mjoin-date" class="form-input">
         </div>
       </div>
@@ -692,7 +692,7 @@
         </div>
 
         <div class="form-group app-admin-only" id="settings-pat-group" style="margin-top:1rem">
-          <label class="form-label">Personal Access Token</label>
+          <label class="form-label" for="settings-pat">Personal Access Token</label>
           <input type="password" id="settings-pat" class="form-input"
             placeholder="github_pat_…" autocomplete="off" spellcheck="false">
           <button class="btn btn-ghost btn-sm" id="btn-settings-toggle-pat"
@@ -759,7 +759,7 @@
       </div>
       <div class="modal-body">
         <div class="form-group">
-          <label class="form-label">Series Name</label>
+          <label class="form-label" for="mnewseries-name">Series Name</label>
           <input type="text" id="mnewseries-name" class="form-input"
             placeholder="e.g. Thursday Satsang" maxlength="60" autocomplete="off">
           <div class="form-hint" id="mnewseries-hint"></div>
@@ -916,7 +916,7 @@
       <div class="modal-body">
         <p class="modal-desc">To participate in sessions, tell us what name you sing under. This links your account to your session history.</p>
         <div class="form-group">
-          <label class="form-label">Your singer name</label>
+          <label class="form-label" for="onboard-singer-select">Your singer name</label>
           <select id="onboard-singer-select" class="form-input">
             <option value="">— Pick from existing singers —</option>
           </select>
@@ -966,11 +966,11 @@
     </div>
   </div>
 
-  <!-- Observer List Modal — host taps observer count to see who is watching -->
+  <!-- Participant list: the host taps the participant count to see who has joined -->
   <div id="modal-observers" class="modal-overlay hidden">
     <div class="modal-box modal-sm">
       <div class="modal-header">
-        <h3 class="modal-title" id="mobservers-title">Observers</h3>
+        <h3 class="modal-title" id="mobservers-title">Participants</h3>
         <button class="modal-close" id="mobservers-close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
       </div>
       <div class="modal-body" id="mobservers-body"></div>
@@ -1107,35 +1107,35 @@
       <div class="modal-body">
         <input type="hidden" id="mfpay-edit-id">
         <div class="form-group">
-          <label class="form-label">House <span style="color:var(--red-text)">*</span></label>
+          <label class="form-label" for="mfpay-household">House <span style="color:var(--red-text)">*</span></label>
           <select id="mfpay-household" class="form-input"></select>
         </div>
         <div class="form-group">
-          <label class="form-label">Paid by</label>
+          <label class="form-label" for="mfpay-member">Paid by</label>
           <input type="text" id="mfpay-member" class="form-input" list="mfpay-member-list" placeholder="Defaults to the house name" autocomplete="off">
           <datalist id="mfpay-member-list"></datalist>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
-            <label class="form-label">Amount (₹) <span style="color:var(--red-text)">*</span></label>
+            <label class="form-label" for="mfpay-amount">Amount (₹) <span style="color:var(--red-text)">*</span></label>
             <input type="number" id="mfpay-amount" class="form-input" placeholder="100" min="1" step="1">
           </div>
           <div class="form-group">
-            <label class="form-label">Receipt Date <span style="color:var(--red-text)">*</span></label>
+            <label class="form-label" for="mfpay-date">Receipt Date <span style="color:var(--red-text)">*</span></label>
             <input type="date" id="mfpay-date" class="form-input">
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">Weeks covered</label>
-          <div class="funds-week-picker" id="mfpay-weeks"></div>
+          <div class="form-label" id="mfpay-weeks-label">Weeks covered</div>
+          <div class="funds-week-picker" id="mfpay-weeks" role="group" aria-labelledby="mfpay-weeks-label"></div>
           <div class="form-hint" id="mfpay-weeks-hint"></div>
         </div>
         <div class="form-group">
-          <label class="form-label">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
+          <label class="form-label" for="mfpay-txn">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
           <input type="text" id="mfpay-txn" class="form-input" placeholder="e.g. UPI ref, cheque no., cash" autocomplete="off">
         </div>
         <div class="form-group">
-          <label class="form-label">Notes (optional)</label>
+          <label class="form-label" for="mfpay-note">Notes (optional)</label>
           <input type="text" id="mfpay-note" class="form-input" placeholder="Any general notes" autocomplete="off">
         </div>
       </div>
@@ -1156,38 +1156,38 @@
       <div class="modal-body">
         <p class="modal-desc" style="margin-bottom:.75rem">Submit your payment details. The cashier will review and approve.</p>
         <div class="form-group">
-          <label class="form-label">Your Name</label>
+          <label class="form-label" for="mfsub-member">Your Name</label>
           <input type="text" id="mfsub-member" class="form-input" readonly style="background:rgba(128,128,128,0.15);cursor:default" autocomplete="off">
         </div>
         <div class="form-group">
-          <label class="form-label">Your Email</label>
+          <label class="form-label" for="mfsub-email">Your Email</label>
           <input type="email" id="mfsub-email" class="form-input" readonly style="background:rgba(128,128,128,0.15);cursor:default" autocomplete="off">
         </div>
         <div class="form-group">
-          <label class="form-label">Paying for house <span style="color:var(--red-text)">*</span></label>
+          <label class="form-label" for="mfsub-household">Paying for house <span style="color:var(--red-text)">*</span></label>
           <select id="mfsub-household" class="form-input"></select>
         </div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
-            <label class="form-label">Amount (₹) <span style="color:var(--red-text)">*</span></label>
+            <label class="form-label" for="mfsub-amount">Amount (₹) <span style="color:var(--red-text)">*</span></label>
             <input type="number" id="mfsub-amount" class="form-input" placeholder="100" min="1" max="1000000" step="1">
           </div>
           <div class="form-group">
-            <label class="form-label">Receipt Date <span style="color:var(--red-text)">*</span></label>
+            <label class="form-label" for="mfsub-date">Receipt Date <span style="color:var(--red-text)">*</span></label>
             <input type="date" id="mfsub-date" class="form-input">
           </div>
         </div>
         <div class="form-group">
-          <label class="form-label">Weeks covered</label>
-          <div class="funds-week-picker" id="mfsub-weeks"></div>
+          <div class="form-label" id="mfsub-weeks-label">Weeks covered</div>
+          <div class="funds-week-picker" id="mfsub-weeks" role="group" aria-labelledby="mfsub-weeks-label"></div>
           <div class="form-hint" id="mfsub-weeks-hint"></div>
         </div>
         <div class="form-group">
-          <label class="form-label">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
+          <label class="form-label" for="mfsub-txn">UTR / Transaction ID <span style="color:var(--red-text)">*</span></label>
           <input type="text" id="mfsub-txn" class="form-input" maxlength="100" placeholder="e.g. UPI ref, cheque no." autocomplete="off">
         </div>
         <div class="form-group">
-          <label class="form-label">Notes (optional)</label>
+          <label class="form-label" for="mfsub-note">Notes (optional)</label>
           <input type="text" id="mfsub-note" class="form-input" maxlength="500" placeholder="Any general notes" autocomplete="off">
         </div>
       </div>
@@ -1208,11 +1208,11 @@
       <div class="modal-body">
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:.75rem">
           <div class="form-group">
-            <label class="form-label">₹ per house per week</label>
+            <label class="form-label" for="mfsettings-rate">₹ per house per week</label>
             <input type="number" id="mfsettings-rate" class="form-input" min="1" step="1">
           </div>
           <div class="form-group">
-            <label class="form-label">Collection started</label>
+            <label class="form-label" for="mfsettings-start">Collection started</label>
             <input type="date" id="mfsettings-start" class="form-input">
           </div>
         </div>
@@ -1222,9 +1222,9 @@
           <div class="form-hint">Earlier weeks keep the amount they had.</div>
         </div>
         <div class="form-group">
-          <label class="form-label">Houses</label>
+          <div class="form-label" id="mfsettings-houses-label">Houses</div>
           <div class="form-hint" style="margin-bottom:.5rem">Each house owes every week from its "From" date (until its "Until" date, if set). Payer names and emails let receipts match their house automatically. Use "Merge into" to combine houses — their payments move across.</div>
-          <div id="mfsettings-houses" class="funds-house-list"></div>
+          <div id="mfsettings-houses" role="group" aria-labelledby="mfsettings-houses-label" class="funds-house-list"></div>
           <button type="button" class="btn btn-outline btn-sm" id="btn-mfsettings-add-house" style="margin-top:.5rem">+ Add house</button>
         </div>
       </div>
@@ -1235,11 +1235,21 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=20261229.14"></script>
+  <script type="module" src="js/app.js?v=20261230.3"></script>
   <script>
     if ('serviceWorker' in navigator) {
       let _swReloading = false;
-      const _reload = () => { if (!_swReloading) { _swReloading = true; window.location.reload(); } };
+      // Not in the middle of something: an open sheet or form, a field being typed in, a live
+      // session, a session being edited, or something playing. It reloads when that is over.
+      const _busy = () => document.querySelector('.modal-overlay:not(.hidden), .view.active .live-session-view, .view.active .drag-handle, .view.active iframe')
+        || document.activeElement?.matches('input, textarea, select')
+        || [...document.querySelectorAll('audio')].some(a => !a.paused);
+      const _reload = () => {
+        if (_swReloading) return;
+        _swReloading = true;
+        const go = () => { if (_busy()) setTimeout(go, 1000); else window.location.reload(); };
+        go();
+      };
       // Reload when a new SW takes control (controllerchange fires before the new SW's postMessage).
       navigator.serviceWorker.addEventListener('controllerchange', _reload);
       // Reload when the SW explicitly tells us it has updated (postMessage from activate event).

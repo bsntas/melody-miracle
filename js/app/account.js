@@ -1,9 +1,9 @@
 // Signing in, the account menu, the singer name and favourites.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261229.14';
-import { AuthManager } from '../auth.js?v=20261229.14';
-import { ICONS } from './shared.js?v=20261229.14';
+import { escHtml } from '../store.js?v=20261230.3';
+import { AuthManager } from '../auth.js?v=20261230.3';
+import { ICONS } from './shared.js?v=20261230.3';
 
 export class AccountPart {
   _bindOnboarding() {
