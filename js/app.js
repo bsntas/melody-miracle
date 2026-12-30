@@ -1,23 +1,27 @@
 // The app: startup, routing, dialogs and toasts. Everything else is in js/app/, by area.
 
-import { BhajanStore } from './store.js?v=20261230.3';
-import { GitHubStore } from './github-store.js?v=20261230.3';
-import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261230.3';
-import { BROWSE_MODES, _isAutoAarti, entrySingers, splitPitchCombined } from './app/shared.js?v=20261230.3';
-import { SeriesPart } from './app/series.js?v=20261230.3';
-import { SettingsPart } from './app/settings.js?v=20261230.3';
-import { AccountPart } from './app/account.js?v=20261230.3';
-import { DashboardPart } from './app/dashboard.js?v=20261230.3';
-import { BrowsePart } from './app/browse.js?v=20261230.3';
-import { PlayerPart } from './app/player.js?v=20261230.3';
-import { BhajanPart } from './app/bhajan.js?v=20261230.3';
-import { BhajanFormPart } from './app/bhajan-form.js?v=20261230.3';
-import { AddBhajanPart } from './app/add-bhajan.js?v=20261230.3';
-import { LiveSessionPart } from './app/live-session.js?v=20261230.3';
-import { HistoryPart } from './app/history.js?v=20261230.3';
-import { FundsPart } from './app/funds.js?v=20261230.3';
-import { ReorderPart } from './app/reorder.js?v=20261230.3';
-import { InstallPart } from './app/install.js?v=20261230.3';
+import { BhajanStore } from './store.js?v=20261230.4';
+import { GitHubStore } from './github-store.js?v=20261230.4';
+import { FavouritesStore, PlaylistStore } from './favourites.js?v=20261230.4';
+import { BROWSE_MODES, _isAutoAarti, entrySingers, splitPitchCombined } from './app/shared.js?v=20261230.4';
+import { SeriesPart } from './app/series.js?v=20261230.4';
+import { SettingsPart } from './app/settings.js?v=20261230.4';
+import { AccountPart } from './app/account.js?v=20261230.4';
+import { DashboardPart } from './app/dashboard.js?v=20261230.4';
+import { BrowsePart } from './app/browse.js?v=20261230.4';
+import { PlayerPart } from './app/player.js?v=20261230.4';
+import { BhajanPart } from './app/bhajan.js?v=20261230.4';
+import { BhajanFormPart } from './app/bhajan-form.js?v=20261230.4';
+import { AddBhajanPart } from './app/add-bhajan.js?v=20261230.4';
+import { LiveSessionPart } from './app/live-session.js?v=20261230.4';
+import { SessionHomePart } from './app/session-home.js?v=20261230.4';
+import { EntryPart } from './app/entry.js?v=20261230.4';
+import { HistoryPart } from './app/history.js?v=20261230.4';
+import { FundsPart } from './app/funds.js?v=20261230.4';
+import { FundsDuesPart } from './app/funds-dues.js?v=20261230.4';
+import { FundsFormsPart } from './app/funds-forms.js?v=20261230.4';
+import { ReorderPart } from './app/reorder.js?v=20261230.4';
+import { InstallPart } from './app/install.js?v=20261230.4';
 
 // What's open to someone who isn't in a series: signed out, or not added to one yet
 const GUEST_VIEWS = ['browse', 'series'];
@@ -542,7 +546,8 @@ class App {
 // so `this` and every method name are shared: a name can be used only once.
 const PARTS = [
   SeriesPart, SettingsPart, AccountPart, DashboardPart, BrowsePart, PlayerPart, BhajanPart,
-  BhajanFormPart, AddBhajanPart, LiveSessionPart, HistoryPart, FundsPart, ReorderPart, InstallPart,
+  BhajanFormPart, AddBhajanPart, LiveSessionPart, SessionHomePart, EntryPart, HistoryPart,
+  FundsPart, FundsDuesPart, FundsFormsPart, ReorderPart, InstallPart,
 ];
 for (const { prototype } of PARTS) {
   for (const name of Object.getOwnPropertyNames(prototype)) {

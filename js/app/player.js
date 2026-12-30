@@ -1,8 +1,8 @@
 // Playing media outside the bhajan sheet: the inline Watch player, the mini-player and the playlist.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { escHtml } from '../store.js?v=20261230.3';
-import { MEDIA_KINDS, AUDIO_KINDS, BROWSE_PAGE, ICONS, splitDeities } from './shared.js?v=20261230.3';
+import { escHtml } from '../store.js?v=20261230.4';
+import { MEDIA_KINDS, AUDIO_KINDS, BROWSE_PAGE, ICONS, splitDeities } from './shared.js?v=20261230.4';
 
 export class PlayerPart {
   // ─── Watch: inline player ─────────────────────────────────────────────────
