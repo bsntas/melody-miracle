@@ -60,10 +60,14 @@ Each file in `js/app/` exports a class (`FundsPart`, …) whose methods `app.js`
 | `bhajan.js` | bhajan detail sheet |
 | `bhajan-form.js` | New / Edit Bhajan, uploading catalog edits |
 | `add-bhajan.js` | Add Bhajan sheet |
-| `live-session.js` | Session view: hosting, joining, background sessions |
+| `session-home.js` | Session view with none open: My Sessions, Open Sessions, new session form, joining, background sessions, the draft |
+| `live-session.js` | the live session: hosting, playing, taking over, ending |
+| `entry.js` | one bhajan of a session, live or saved: its HTML, editing it in place, Undo |
 | `reorder.js` | reordering a session's bhajans, by dragging or with the arrow keys |
-| `history.js` | history list, saved session, editing in place |
-| `funds.js` | funds |
+| `history.js` | history list, saved session |
+| `funds.js` | funds view: weekly grid, transactions, loading and saving |
+| `funds-dues.js` | weeks, houses, what each owes and has paid |
+| `funds-forms.js` | recording payments, receipts, funds settings |
 | `install.js` | install prompt |
 
 ## Key data models
@@ -133,7 +137,8 @@ Deity is a first-class field. Every bhajan has a `deity` string (can be comma-se
 
 | Method | What it renders |
 |---|---|
-| `_sessionBhajansHTML(bhajans, isHost, phase, isEditMode)` | Bhajan list in the **live session** view |
+| `_sessionBhajansHTML(bhajans, phase, editing)` | Bhajan list in the **live session** view |
+| `_entryHTML(e, i, { mode, num, editing })` | One bhajan of a session, live or saved |
 | `_sessionHomeHTML()` | My Sessions section: draft card + host/observer bg-session cards |
 | `_renderSessionDetail(id)` | Completed session detail (timeline of bhajans) |
 | `_sessionCardHTML(session)` | Session cards on dashboard and history list |
@@ -202,7 +207,7 @@ An edit goes through `BhajanStore.recordLocalEdit()`, which queues it in `mm-bha
 - **The Add Bhajan sheet** (`_openAddBhajanModal(bhajan, sessionId)`) adds to the live session, or to the saved session whose id it is given (`_mabSessionId`). A saved one has no blocks: no singer, a duplicate or a second Ganesha bhajan are all fine there.
 - **Closing Aarati** (`AARTI_ID`, `_isAutoAarti()`): added as the last entry when play starts and removed before saving. Only the automatic copy is removed; one added on purpose stays.
 - **Playlist** (Listen): one per person. Signed in: `users/<uid>/playlist` (`PlaylistStore`); signed out: this tab only (`mm-playlist` in sessionStorage), carried over at sign-in.
-- **Funds** (`_funds*` in `js/app/funds.js`, `funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write. The rules check every field of a receipt: a new field, or a longer one, needs the rules changed (and published) first.
+- **Funds** (`_funds*` in `js/app/funds*.js`, and `js/funds-live.js`): each house owes a weekly amount (`_fundsRateFor(week)`: `rates` holds amounts by starting week once it has been changed, else `rate`; use `_fundsCost(weeks)`, never weeks × rate); weeks are keyed by their Saturday, and past weeks count only if a session was held. A payment lists the weeks it covers. `_fundsNormalize()` fills in and moves weeks using the session history on this device, for display only: `_fundsSave()` stores them as they were (`_fundsMoved`). Members submit receipts to `funds/pending`; approving one records the payment (id `r_<receipt id>`) and removes the receipt in one write. The rules check every field of a receipt: a new field, or a longer one, needs the rules changed (and published) first.
 - **Singer name**: asked for once after sign-in (`#modal-onboarding`), stored in `users/<uid>/profile`; skipping is remembered (`mm-name-skipped:<uid>`). It links an account to its history, by exact name.
 - **No sync** (`_warnNoPat()`): warns before a write that will stay on this device. Only **Continue** goes on; ✕, Escape and a tap outside cancel.
 - **Modals**: `_openModal()` / `_closeModal()` on `.modal-overlay` elements in `index.html`; confirmations through `_confirm()`. `_setupDialogs()` watches every overlay's `hidden` class and handles the rest: dialog role, focus in and back, `inert` on what is behind, and Escape, which clicks the modal's `.modal-close`. So every modal needs a `.modal-title` and a `.modal-close` that cancels.

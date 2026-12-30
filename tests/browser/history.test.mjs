@@ -372,3 +372,42 @@ check("without sync, a series with history on GitHub can't be deleted", async ()
   const asks = await openModals(p);
   return { ok: /history is on GitHub/.test(refused) && !asked && asks === 'modal-confirm', refused, asked, asks };
 });
+
+check("a bhajan's pitch, notes and singers are edited in place, live and saved", async () => {
+  const p = await open();
+  // Edits the entry `id` inside `box`, and presses Escape once: that changes nothing
+  const edit = async (box, id) => {
+    const at = kind => `${box} .${kind}-editable[data-entry-id="${id}"]`;
+    await click(p, at('notes'));
+    await p.fill('.notes-inline-input', 'never mind');
+    await p.keyboard.press('Escape');
+    await click(p, at('notes'));
+    await p.fill('.notes-inline-input', ' twice ');
+    await p.keyboard.press('Enter');
+    await wait(p, 300);
+    await click(p, at('singer'));
+    await p.fill('.notes-inline-input', 'Zoya, Ravi');
+    await p.keyboard.press('Enter');
+    await wait(p, 300);
+    await click(p, at('pitch'));
+    await p.locator('.pitch-inline-select').first().selectOption('2 Pancham');
+    await wait(p, 300);
+  };
+  const good = e => e.notes === 'twice' && e.singers.join() === 'Zoya,Ravi' && e.pitch_indian === '2 Pancham' && e.pitch_western === 'D' && e.pitch === '2 Pancham / D';
+  const key = await hostWith(p, 2);
+  await click(p, '#btn-live-edit-toggle');
+  await edit('#live-bhajans-list', 'e1');
+  const live = Object.values(await dbGet(p, key));
+  const s = (await history(p))[0], id = s.bhajans[1].id;
+  await goTo(p, `#session-detail/${s.id}`);
+  await click(p, '#btn-detail-edit-toggle');
+  await wait(p, 300);
+  await acceptNoSync(p);
+  await edit('#session-detail-content', id);
+  const saved = (await history(p)).find(x => x.id === s.id);
+  return {
+    ok: good(live[1]) && live[0].notes !== 'twice' && good(saved.bhajans[1]) && saved.singers.includes('Zoya')
+      && JSON.stringify(saved.bhajans[0]) === JSON.stringify(s.bhajans[0]) && !p.errors.length,
+    live, saved: saved.bhajans[1], singers: saved.singers, errors: p.errors,
+  };
+});

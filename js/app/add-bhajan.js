@@ -1,10 +1,10 @@
 // The Add Bhajan sheet, for the live session or a saved one.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { genId, escHtml } from '../store.js?v=20261230.3';
+import { genId, escHtml } from '../store.js?v=20261230.4';
 import {
   AARTI_ID, _isAutoAarti, pitchByIndian, pitchByCombined, pitchByWestern, splitPitchCombined, ICONS, withBhajans, entrySingers, isGanesha, splitDeities,
-} from './shared.js?v=20261230.3';
+} from './shared.js?v=20261230.4';
 
 export class AddBhajanPart {
   _bindAddBhajan() {
@@ -436,7 +436,7 @@ export class AddBhajanPart {
     const newBhajans = aartiEntry && b.id !== AARTI_ID ? [...inserted, aartiEntry] : inserted;
 
     const updated = { ...this.liveState, bhajans: newBhajans };
-    this._applyLiveEdit(updated, { type: 'add-bhajan', entry });
+    this._applyLiveEdit(updated);
     this._closeModal('modal-add-bhajan');
     this._renderSession();
     this._toast(`Added: ${b.title}`, 'success');

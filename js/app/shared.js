@@ -1,6 +1,6 @@
 // Constants and helpers used by more than one part of the app.
 
-import { entrySingers, splitDeities } from '../session-sync.js?v=20261230.3';
+import { entrySingers, splitDeities } from '../session-sync.js?v=20261230.4';
 
 // ─── Closing Aarati ────────────────────────────────────────────────────────────
 // Appended automatically as the last entry in play mode and stripped before the

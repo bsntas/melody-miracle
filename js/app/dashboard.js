@@ -1,9 +1,9 @@
 // Dashboard and the singers directory: statistics from the session history.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, escHtml } from '../store.js?v=20261230.3';
-import { localDate } from '../session-base.js?v=20261230.3';
-import { ICONS } from './shared.js?v=20261230.3';
+import { formatDate, escHtml } from '../store.js?v=20261230.4';
+import { localDate } from '../session-base.js?v=20261230.4';
+import { ICONS } from './shared.js?v=20261230.4';
 
 export class DashboardPart {
   _bindSingers() {

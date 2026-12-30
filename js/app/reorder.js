@@ -2,7 +2,7 @@
 // By dragging an entry's handle, or with the handle focused, the up and down arrows.
 // The same for a live session and a saved one.
 
-import { isGanesha } from './shared.js?v=20261230.3';
+import { isGanesha } from './shared.js?v=20261230.4';
 
 const EDGE = 80; // px from the top or bottom bar where dragging scrolls the page
 

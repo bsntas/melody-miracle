@@ -1,11 +1,9 @@
-// History: the list, a saved session, and editing its entries in place.
+// History: the list, and a saved session.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261230.3';
-import { GitHubStore } from '../github-store.js?v=20261230.3';
-import {
-  KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS, withBhajans, entrySingers, splitDeities,
-} from './shared.js?v=20261230.3';
+import { formatDate, todayISO, monthLabel, escHtml } from '../store.js?v=20261230.4';
+import { GitHubStore } from '../github-store.js?v=20261230.4';
+import { withBhajans, ICONS } from './shared.js?v=20261230.4';
 
 export class HistoryPart {
   _bindHistory() {
@@ -17,8 +15,6 @@ export class HistoryPart {
     });
     document.getElementById('btn-session-detail-back')?.addEventListener('click', () => { location.hash = '#history'; });
   }
-
-  // ─── Backdated Session ────────────────────────────────────────────────────
 
   // ─── History ──────────────────────────────────────────────────────────────
 
@@ -58,146 +54,6 @@ export class HistoryPart {
         location.hash = `#session-detail/${card.dataset.id}`;
       });
     });
-  }
-
-  // ─── Inline pitch edit ───────────────────────────────────────────────────
-
-  _pitchIndianOptionsHTML(current = '') {
-    const mk = (p) => `<option${p.indian === current ? ' selected' : ''}>${escHtml(p.indian)}</option>`;
-    const pancham = PITCH_OPTIONS.filter(p => p.series === 'Pancham').map(mk).join('');
-    const madhyam = PITCH_OPTIONS.filter(p => p.series === 'Madhyam').map(mk).join('');
-    return `<option value="">Indian…</option><optgroup label="Pancham">${pancham}</optgroup><optgroup label="Madhyam">${madhyam}</optgroup>`;
-  }
-
-  _pitchWesternOptionsHTML(current = '') {
-    const notes = ['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'];
-    return `<option value="">Western…</option>` +
-      notes.map(n => `<option${n === current ? ' selected' : ''}>${escHtml(n)}</option>`).join('');
-  }
-
-  _inlinePitchEdit(triggerEl, entryId, mode) {
-    const entries = mode === 'live'
-      ? (this.liveState?.bhajans || [])
-      : (this.sessions.get(this._detailSessionId)?.bhajans || []);
-    const entry = entries.find(e => e.id === entryId);
-    if (!entry) return;
-
-    const currentP = pitchByCombined(entry.pitch || '') || null;
-
-    const container = document.createElement('div');
-    container.className = 'pitch-inline-dual';
-
-    const indianSel = document.createElement('select');
-    indianSel.className = 'pitch-inline-select form-input';
-    indianSel.innerHTML = this._pitchIndianOptionsHTML(currentP?.indian || '');
-
-    const westernSel = document.createElement('select');
-    westernSel.className = 'pitch-inline-select form-input';
-    westernSel.innerHTML = this._pitchWesternOptionsHTML(currentP?.western || '');
-
-    container.append(indianSel, westernSel);
-    triggerEl.replaceWith(container);
-    indianSel.focus();
-
-    const save = () => {
-      const p = pitchByIndian(indianSel.value);
-      const newPitch   = p?.combined || null;
-      const newIndian  = p?.indian   || null;
-      const newWestern = p?.western  || null;
-      if (mode === 'live') {
-        const updated = {
-          ...this.liveState,
-          bhajans: (this.liveState.bhajans || []).map(e =>
-            e.id === entryId ? { ...e, pitch: newPitch, pitch_indian: newIndian, pitch_western: newWestern } : e),
-        };
-        this._applyLiveEdit(updated, { type: 'update-pitch', entryId, pitch: newPitch, pitch_indian: newIndian, pitch_western: newWestern });
-        this._renderSession();
-      } else {
-        const session = this.sessions.get(this._detailSessionId);
-        if (!session) return;
-        const updated = {
-          ...session,
-          bhajans: session.bhajans.map(e =>
-            e.id === entryId ? { ...e, pitch: newPitch, pitch_indian: newIndian, pitch_western: newWestern } : e),
-        };
-        this.sessions.save(updated, { local: true });
-        this._renderSessionDetail(this._detailSessionId);
-      }
-    };
-
-    // Indian → auto-set Western → save
-    indianSel.addEventListener('change', () => {
-      const p = pitchByIndian(indianSel.value);
-      westernSel.value = p?.western || '';
-      save();
-    });
-
-    // Western → keep current series → auto-set Indian → save
-    westernSel.addEventListener('change', () => {
-      const series = pitchByIndian(indianSel.value)?.series || 'Pancham';
-      const p = pitchByWestern(westernSel.value, series);
-      if (p) { indianSel.value = p.indian; save(); }
-    });
-
-    // Escape: cancel without saving
-    container.addEventListener('keydown', ev => {
-      if (ev.key === 'Escape') container.replaceWith(triggerEl);
-    });
-
-    // Blur away from the whole container: cancel
-    container.addEventListener('focusout', () => {
-      setTimeout(() => { if (!container.contains(document.activeElement)) container.replaceWith(triggerEl); }, 0);
-    });
-  }
-
-  // ─── Inline notes edit ────────────────────────────────────────────────────
-
-  _inlineNotesEdit(triggerEl, entryId, mode) {
-    const entries = mode === 'live'
-      ? (this.liveState?.bhajans || [])
-      : (this.sessions.get(this._detailSessionId)?.bhajans || []);
-    const entry = entries.find(e => e.id === entryId);
-    if (!entry) return;
-
-    const inp = document.createElement('input');
-    inp.type = 'text';
-    inp.className = 'notes-inline-input form-input';
-    inp.value = entry.notes || '';
-    inp.placeholder = 'Add notes…';
-
-    triggerEl.replaceWith(inp);
-    inp.focus();
-    inp.select();
-
-    const save = () => {
-      const newNotes = inp.value.trim() || null;
-      if (mode === 'live') {
-        const updated = {
-          ...this.liveState,
-          bhajans: (this.liveState.bhajans || []).map(e =>
-            e.id === entryId ? { ...e, notes: newNotes } : e),
-        };
-        this._applyLiveEdit(updated, { type: 'update-notes', entryId, notes: newNotes });
-        this._renderSession();
-      } else {
-        const session = this.sessions.get(this._detailSessionId);
-        if (!session) return;
-        const updated = {
-          ...session,
-          bhajans: session.bhajans.map(e =>
-            e.id === entryId ? { ...e, notes: newNotes } : e),
-        };
-        this.sessions.save(updated, { local: true });
-        this._renderSessionDetail(this._detailSessionId);
-      }
-    };
-
-    let done = false;
-    inp.addEventListener('keydown', ev => {
-      if (ev.key === 'Enter')  inp.blur(); // blur saves
-      if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
-    });
-    inp.addEventListener('blur', () => { if (!done) { done = true; save(); } });
   }
 
   // ─── Inline date edit ────────────────────────────────────────────────────
@@ -245,56 +101,6 @@ export class HistoryPart {
     inp.addEventListener('change', () => { if (!done && !typing) { done = true; save(); } });
     inp.addEventListener('keydown', ev => {
       typing = true;
-      if (ev.key === 'Enter')  inp.blur(); // blur saves
-      if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
-    });
-    inp.addEventListener('blur', () => { if (!done) { done = true; save(); } });
-  }
-
-  // ─── Inline singer edit ───────────────────────────────────────────────────
-
-  _inlineSingerEdit(triggerEl, entryId, mode) {
-    const entries = mode === 'live'
-      ? (this.liveState?.bhajans || [])
-      : (this.sessions.get(this._detailSessionId)?.bhajans || []);
-    const entry = entries.find(e => e.id === entryId);
-    if (!entry) return;
-
-    const currentSingers = entrySingers(entry);
-
-    const inp = document.createElement('input');
-    inp.type = 'text';
-    inp.className = 'notes-inline-input form-input';
-    inp.value = currentSingers.join(', ');
-    inp.placeholder = 'Singer(s), comma-separated…';
-
-    triggerEl.replaceWith(inp);
-    inp.focus();
-    inp.select();
-
-    const save = () => {
-      const newSingers = inp.value.split(',').map(s => s.trim()).filter(Boolean);
-      if (mode === 'live') {
-        const updated = {
-          ...this.liveState,
-          bhajans: (this.liveState.bhajans || []).map(e =>
-            e.id === entryId ? { ...e, singers: newSingers.length ? newSingers : null } : e),
-        };
-        this._applyLiveEdit(updated, { type: 'update-singers', entryId, singers: newSingers });
-        this._renderSession();
-      } else {
-        const session = this.sessions.get(this._detailSessionId);
-        if (!session) return;
-        // `singer` is the old form of `singers`: it would show again if they are cleared
-        const updated = withBhajans(session, session.bhajans.map(e =>
-          e.id === entryId ? { ...e, singer: null, singers: newSingers.length ? newSingers : null } : e));
-        this.sessions.save(updated, { local: true });
-        this._renderSessionDetail(this._detailSessionId);
-      }
-    };
-
-    let done = false;
-    inp.addEventListener('keydown', ev => {
       if (ev.key === 'Enter')  inp.blur(); // blur saves
       if (ev.key === 'Escape') { done = true; inp.replaceWith(triggerEl); }
     });
@@ -357,49 +163,7 @@ export class HistoryPart {
 
       ${(s.bhajans || []).length
         ? `<div class="session-bhajan-timeline">
-            ${(s.bhajans).map((e, i) => {
-              const eScale = this.bhajans.getById(e.bhajan_id)?.scale || '';
-              const eDeity = splitDeities(e.bhajan_deity)[0] || '';
-              const eDeitySlug = this._deitySlug(eDeity);
-              const pitchIndian  = e.pitch_indian  || e.pitch?.split(' / ')[0] || '';
-              const pitchWestern = e.pitch_western || e.pitch?.split(' / ')[1] || '';
-              const hasSinger = e.singers?.length || e.singer;
-              return `
-              <div class="session-bhajan-entry${!isEditMode ? ' entry-view-mode' : ''}" data-entry-id="${escHtml(e.id)}">
-                <div class="entry-content">
-                  ${isEditMode ? this._dragHandleHTML(escHtml(this._entryTitle(e))) : ''}
-                  <div class="entry-num">${i + 1}</div>
-                  <div class="entry-main">
-                    <div class="entry-title-row">
-                      <span class="entry-title tl-title-link"${KEY_BUTTON} data-bhajan-id="${escHtml(e.bhajan_id)}" data-entry-idx="${i}">${escHtml(this._entryTitle(e))}</span>
-                      ${eDeity ? `<span class="deity-pill deity-${eDeitySlug}">${escHtml(eDeity)}</span>` : ''}
-                    </div>
-                    ${hasSinger ? `
-                      <div class="entry-singer-row">
-                        <span class="entry-singer-chip${isEditMode ? ' singer-editable' : ''}"${isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit singer' : ''}">${escHtml(e.singers?.join(' · ') || e.singer)}</span>
-                        ${isEditMode
-                          ? `<span class="notes-editable entry-notes-inline"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '+ notes'}</span>`
-                          : (e.notes ? `<em class="entry-notes-inline">${escHtml(e.notes)}</em>` : '')}
-                      </div>` : `
-                      <div class="entry-meta">
-                        ${isEditMode ? `<span class="singer-editable singer-empty"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Add singer">+ singer</span>` : ''}
-                        ${isEditMode ? `<span class="notes-editable"${KEY_BUTTON} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="Edit notes">${e.notes ? `<em>${escHtml(e.notes)}</em>` : '<span class="pitch-unset">+ notes</span>'}</span>` : (e.notes ? `<em>${escHtml(e.notes)}</em>` : '')}
-                      </div>`}
-                    <div class="entry-pitch-row">
-                      <span class="${isEditMode ? 'pitch-editable' : ''}"${isEditMode ? KEY_BUTTON : ''} data-entry-id="${escHtml(e.id)}" data-mode="detail" title="${isEditMode ? 'Edit pitch' : ''}">
-                        ${e.pitch
-                          ? `<span class="pitch-badge pitch-gents session-pitch-badge">${escHtml(pitchIndian)}${pitchWestern ? `<span class="pitch-sep"> •</span><span class="pitch-western-bold"> ${escHtml(pitchWestern)}</span>` : ''}${eScale ? `<span class="pitch-scale"> ${escHtml(eScale)}</span>` : ''}</span>`
-                          : (isEditMode ? `<span class="pitch-unset">+ pitch</span>` : '')}
-                      </span>
-                    </div>
-                  </div>
-                  <div class="entry-actions">
-                    <span class="tl-time">${formatTime(e.addedAt)}</span>
-                    ${isEditMode ? `<button class="entry-action-btn" data-action="remove" data-entry-id="${escHtml(e.id)}" aria-label="Remove ${escHtml(this._entryTitle(e))}">${ICONS.xSm}</button>` : ''}
-                  </div>
-                </div>
-              </div>`;
-            }).join('')}
+            ${s.bhajans.map((e, i) => this._entryHTML(e, i, { mode: 'detail', num: i + 1, editing: isEditMode })).join('')}
           </div>`
         : `<div class="empty-state"><p class="text-muted">No bhajans in this session${canEdit ? '. Use "+ Bhajan" to add.' : '.'}</p></div>`}
     `;

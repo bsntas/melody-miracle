@@ -11,9 +11,9 @@
 //   - On conflict: fetch latest → merge by session ID, keeping unsent edits
 //     (session-sync.js) → retry
 
-import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261230.3';
-import { SessionBase } from './session-base.js?v=20261230.3';
-import { DATA_REPO, seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261230.3';
+import { trackEdit, trackDeletes, markCommitted, mergeWithRemote, hasPending, isPending, withIds, scoped } from './session-sync.js?v=20261230.4';
+import { SessionBase } from './session-base.js?v=20261230.4';
+import { DATA_REPO, seriesPath, applyBhajanEdits, catalogText } from './store.js?v=20261230.4';
 
 const APP_REPO      = 'bsntas/melody-miracle';   // the code: no token may reach it
 const BRANCH        = 'main';
