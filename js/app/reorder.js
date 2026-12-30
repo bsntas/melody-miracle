@@ -2,7 +2,9 @@
 // By dragging an entry's handle, or with the handle focused, the up and down arrows.
 // The same for a live session and a saved one.
 
-const _isGanesha = e => (e.bhajan_deity || '').split(/[,/]/).some(d => d.trim().toLowerCase() === 'ganesha');
+import { isGanesha } from './shared.js?v=20261230.2';
+
+const EDGE = 80; // px from the top or bottom bar where dragging scrolls the page
 
 export class ReorderPart {
   _dragHandleHTML(title) {
@@ -12,7 +14,7 @@ export class ReorderPart {
   // Listens on `box`, which stays while its content is redrawn, so bind it once.
   // list(): the entries now; save(entries): store the new order and redraw; done(): a drag ended.
   _bindReorder(box, { list, save, done }) {
-    let src = null, over = null;
+    let src = null, over = null, y = null, frame = 0; // y: where the pointer is, once it moved
     const rows = () => [...box.querySelectorAll('.session-bhajan-entry[data-entry-id]')];
     const clear = () => rows().forEach(r => r.classList.remove('dragging', 'drag-over-above', 'drag-over-below'));
 
@@ -25,7 +27,7 @@ export class ReorderPart {
       next.splice(at < 0 ? next.length : at, 0, entry);
       if (next.every((e, i) => e === now[i])) return false;
       // Without a Ganesha bhajan in the session, any may be first
-      if (next[0] === entry && !_isGanesha(entry) && next.some(_isGanesha)) {
+      if (next[0] === entry && !isGanesha(entry.bhajan_deity) && next.some(e => isGanesha(e.bhajan_deity))) {
         this._toast('Only a Ganesh bhajan can be first', 'warn');
         return false;
       }
@@ -36,10 +38,28 @@ export class ReorderPart {
     const onMove = e => {
       if (!src) return;
       e.preventDefault();
+      y = e.clientY;
+      aim();
+      frame ||= requestAnimationFrame(scroll);
+    };
+    // Near the top or bottom of the screen the page scrolls along, faster towards the edge
+    const scroll = () => {
+      frame = 0;
+      if (!src) return;
+      const above = Math.max(0, document.getElementById('app-header').getBoundingClientRect().bottom) + EDGE - y;
+      const nav = document.getElementById('bottom-nav').getBoundingClientRect(); // empty on wide screens
+      const below = y - ((nav.height ? nav.top : window.innerHeight) - EDGE);
+      const by = above > 0 ? -above : below > 0 ? below : 0;
+      if (!by) return;
+      window.scrollBy(0, Math.max(-14, Math.min(14, by / 5)));
+      aim();
+      frame = requestAnimationFrame(scroll);
+    };
+    const aim = () => {
       const others = rows().filter(r => r !== src);
       const newOver = others.find(r => {
         const { top, height } = r.getBoundingClientRect();
-        return e.clientY < top + height / 2;
+        return y < top + height / 2;
       }) || null;
       if (newOver === over) return;
       clear();
@@ -53,11 +73,13 @@ export class ReorderPart {
       document.removeEventListener('pointerup', drop);
       document.removeEventListener('pointercancel', cancel);
       if (!src) return;
-      const id = src.dataset.entryId, beforeId = over?.dataset.entryId;
+      const id = src.dataset.entryId, beforeId = over?.dataset.entryId, moved = y !== null;
+      cancelAnimationFrame(frame);
       clear();
-      src = over = null;
+      src = over = y = null;
+      frame = 0;
       if (done) setTimeout(done, 0);
-      if (commit) move(id, beforeId);
+      if (commit && moved) move(id, beforeId);
     };
     const drop = () => end(true);
     const cancel = () => end(false);

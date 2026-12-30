@@ -12,6 +12,10 @@
 // that was seen there but is gone now was deleted elsewhere; one never seen there
 // just hasn't been uploaded. The list only grows, so another tab can't forget an id.
 
+// Reading an entry of a session. Old ones have one `singer`; several deities are "A, B" or "A/B".
+export const entrySingers = e => e.singers || (e.singer ? [e.singer] : []);
+export const splitDeities = deity => (deity || '').split(/[,/]/).map(d => d.trim()).filter(Boolean);
+
 // Everything a series keeps on this device sits under keys ending in its id, so
 // two series never mix: see setSeriesScope() and scoped().
 
@@ -193,7 +197,7 @@ export function mergeSession(base, remote, local) {
   else if (_same(b, r) || ![b, r, l].every(_hasUniqueIds)) merged.bhajans = l;
   else {
     merged.bhajans = _mergeEntries(b, r, l);
-    merged.singers = [...new Set(merged.bhajans.flatMap(e => e.singers || (e.singer ? [e.singer] : [])))];
+    merged.singers = [...new Set(merged.bhajans.flatMap(entrySingers))];
   }
   return merged;
 }

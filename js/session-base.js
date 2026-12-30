@@ -2,7 +2,7 @@
 // What SessionStore (this device) and GitHubStore (synced) share: finding a session,
 // the draft, and the statistics. Each fills `_sessions` its own way.
 
-import { scoped } from './session-sync.js?v=20261229.14';
+import { entrySingers, scoped, splitDeities } from './session-sync.js?v=20261230.2';
 
 const DRAFT_KEY = 'bm-draft-session';
 
@@ -95,12 +95,7 @@ export class SessionBase {
     for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || [])) {
-        const deity = e.bhajan_deity;
-        if (deity) {
-          deity.split(/[,/]/).map(d => d.trim()).filter(Boolean).forEach(d => {
-            counts[d] = (counts[d] || 0) + 1;
-          });
-        }
+        for (const d of splitDeities(e.bhajan_deity)) counts[d] = (counts[d] || 0) + 1;
       }
     }
     return Object.entries(counts)
@@ -158,8 +153,32 @@ export class SessionBase {
     return months;
   }
 
+  // Everything: the last 12 months, or back to the first session. By year once that is
+  // over two years. `mark` is the label under a bar where there is no room for each.
+  activityAll() {
+    const first = this._sessions.map(s => s.date).filter(d => /^\d{4}-\d\d/.test(d)).sort()[0];
+    const now = new Date();
+    const from = first ? Number(first.slice(0, 4)) : now.getFullYear();
+    const n = first ? (now.getFullYear() - from) * 12 + now.getMonth() + 2 - Number(first.slice(5, 7)) : 0;
+    if (n <= 12) return this.activityByMonth(12);
+    if (n <= 24) {
+      return this.activityByMonth(n).map((m, i, all) => {
+        const january = x => x?.startKey.slice(5, 7) === '01';
+        const show = january(m) || (i === 0 && !january(all[1]) && !january(all[2]));
+        return { ...m, mark: show ? m.startKey.slice(0, 4) : '' };
+      });
+    }
+    const years = [];
+    for (let y = from; y <= now.getFullYear(); y++) years.push({ label: `${y}`, mark: `${y}`, count: 0 });
+    for (const s of this._sessions) {
+      const y = years[Number(s.date?.slice(0, 4)) - from];
+      if (y) y.count += (s.bhajans || []).length;
+    }
+    return years;
+  }
+
   singerHistory(name) {
-    const hasSinger = e => (e.singers || (e.singer ? [e.singer] : [])).includes(name);
+    const hasSinger = e => entrySingers(e).includes(name);
     const sessions = this._sessions
       .filter(s => (s.bhajans || []).some(hasSinger))
       .sort((a, b) => b.date.localeCompare(a.date));
@@ -193,7 +212,7 @@ export class SessionBase {
     const counts = {};
     for (const s of this._sessions)
       for (const e of (s.bhajans || []))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.pitch)
+        if (entrySingers(e).includes(singerName) && e.pitch)
           counts[e.pitch] = (counts[e.pitch] || 0) + 1;
     return Object.entries(counts).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
   }
@@ -202,7 +221,7 @@ export class SessionBase {
   singerBhajanPitch(singerName, bhajanId) {
     for (const s of this.all()) { // newest first: the pitch they last used
       const e = (s.bhajans || []).find(e =>
-        (e.singers || (e.singer ? [e.singer] : [])).includes(singerName) && e.bhajan_id === bhajanId);
+        entrySingers(e).includes(singerName) && e.bhajan_id === bhajanId);
       if (e?.pitch) return e.pitch;
     }
     return null;
@@ -212,7 +231,7 @@ export class SessionBase {
     const names = new Set();
     for (const s of this._sessions)
       (s.bhajans || []).forEach(e =>
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(n => names.add(n)));
+        entrySingers(e).forEach(n => names.add(n)));
     return [...names].sort();
   }
 
@@ -221,12 +240,12 @@ export class SessionBase {
     for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
-        for (const name of (e.singers || (e.singer ? [e.singer] : []))) {
+        for (const name of entrySingers(e)) {
           if (!singers[name]) singers[name] = { name, _sess: new Set(), bhajans: 0, deities: {}, pitches: {} };
           singers[name]._sess.add(s.id);
           singers[name].bhajans++;
           if (e.bhajan_deity)
-            e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
+            splitDeities(e.bhajan_deity)
               .forEach(d => { singers[name].deities[d] = (singers[name].deities[d] || 0) + 1; });
           if (e.pitch) singers[name].pitches[e.pitch] = (singers[name].pitches[e.pitch] || 0) + 1;
         }
@@ -244,8 +263,8 @@ export class SessionBase {
     const counts = {};
     for (const s of this._sessions)
       for (const e of (s.bhajans || []))
-        if ((e.singers || (e.singer ? [e.singer] : [])).includes(name) && e.bhajan_deity)
-          e.bhajan_deity.split(/[,/]/).map(d => d.trim()).filter(Boolean)
+        if (entrySingers(e).includes(name) && e.bhajan_deity)
+          splitDeities(e.bhajan_deity)
             .forEach(d => { counts[d] = (counts[d] || 0) + 1; });
     const total = Object.values(counts).reduce((a, b) => a + b, 0);
     return Object.entries(counts).sort((a, b) => b[1] - a[1])
@@ -256,7 +275,7 @@ export class SessionBase {
     const counts = {};
     for (const s of this._sessions)
       for (const e of (s.bhajans || [])) {
-        const names = e.singers || (e.singer ? [e.singer] : []);
+        const names = entrySingers(e);
         if (names.includes(name)) names.forEach(n => { if (n !== name) counts[n] = (counts[n] || 0) + 1; });
       }
     return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 5)
@@ -281,7 +300,7 @@ export class SessionBase {
     for (const s of this._sessions) {
       if (fromDate && s.date < fromDate) continue;
       for (const e of (s.bhajans || []))
-        (e.singers || (e.singer ? [e.singer] : [])).forEach(name => { counts[name] = (counts[name] || 0) + 1; });
+        entrySingers(e).forEach(name => { counts[name] = (counts[name] || 0) + 1; });
     }
     return Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, n)
       .map(([name, count]) => ({ name, count }));

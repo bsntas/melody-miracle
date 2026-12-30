@@ -94,3 +94,24 @@ test('statistics read every shape of session in the history', () => {
   for (const name of store.allSingerNames()) assert.ok(store.singerHistory(name), name);
   assert.ok(store.allSingersWithStats().length && store.topBhajansFrom().length && store.topSingersFrom().length);
 });
+
+test('activity since the first session: 12 months at least, then months, then years', () => {
+  const store = new SessionBase();
+  const now = new Date();
+  const ago = months => localDate(new Date(now.getFullYear(), now.getMonth() - months, 5));
+  const of = (...dates) => {
+    store._sessions = dates.map((date, i) => ({ id: `s${i}`, date, bhajans: [{}, {}] }));
+    return store.activityAll();
+  };
+  const total = list => list.reduce((n, x) => n + x.count, 0);
+  assert.equal(of().length, 12);
+  assert.equal(of(ago(3)).length, 12);
+  const months = of(ago(17), ago(0));
+  assert.equal(months.length, 18);
+  assert.equal(total(months), 4);
+  assert.ok(months.some(m => m.mark === `${now.getFullYear()}`));
+  const years = of(ago(60), ago(1), ago(0));
+  assert.equal(years.length, 6);
+  assert.equal(total(years), 6);
+  assert.equal(years.at(-1).label, `${now.getFullYear()}`);
+});

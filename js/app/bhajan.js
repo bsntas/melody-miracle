@@ -1,8 +1,8 @@
 // The bhajan detail sheet: lyrics, recordings, videos, sources.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, escHtml } from '../store.js?v=20261229.14';
-import { SONG_TYPES, TRACK_KINDS, LYRICS_SCRIPTS, ICONS } from './shared.js?v=20261229.14';
+import { formatDate, escHtml } from '../store.js?v=20261230.2';
+import { SONG_TYPES, TRACK_KINDS, LYRICS_SCRIPTS, ICONS } from './shared.js?v=20261230.2';
 
 export class BhajanPart {
   _bindBhajanModal() {

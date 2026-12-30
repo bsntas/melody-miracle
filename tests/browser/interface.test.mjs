@@ -269,3 +269,30 @@ check('a mistyped link opens the dashboard, and never breaks', async () => {
   await goTo(p, '#bhajan/%E0%A4%A');
   return { ok: at.join() === '#dashboard,view-dashboard' && !p.errors.length, at, errors: p.errors };
 });
+
+check('a new version waits until nothing is being filled in', async () => {
+  const p = await open();
+  await goTo(p, '#browse');
+  await click(p, '#btn-clear-filters');
+  await p.evaluate(() => {
+    window.__old = true;
+    navigator.serviceWorker.dispatchEvent(new MessageEvent('message', { data: { type: 'SW_UPDATED' } }));
+  });
+  await wait(p, 1500);
+  const waits = await p.evaluate(() => window.__old === true);
+  await click(p, '#mfilter-close');
+  await p.waitForFunction(() => !window.__old, null, { timeout: 5000 });
+  return { ok: waits };
+});
+
+check('dashboard: a most sung bhajan opens', async () => {
+  const p = await open();
+  await goTo(p, '#dashboard');
+  const bars = () => p.$$eval('#dash-activity-bars .activity-bar', all => all.length);
+  const top = '#dash-top-bhajans a.rank-name';
+  const name = await p.innerText(top);
+  await click(p, top);
+  await wait(p, 400);
+  const opened = [await openModals(p), await hashOf(p)];
+  return { ok: opened[0] === 'modal-bhajan' && opened[1].startsWith('#bhajan/') && await bars() >= 12, name, opened };
+});

@@ -1,11 +1,11 @@
 // History: the list, a saved session, and editing its entries in place.
 // Part of App (js/app.js): `this` is the app, shared with every other part.
 
-import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261229.14';
-import { GitHubStore } from '../github-store.js?v=20261229.14';
+import { formatDate, formatTime, todayISO, monthLabel, escHtml } from '../store.js?v=20261230.2';
+import { GitHubStore } from '../github-store.js?v=20261230.2';
 import {
-  KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS, withBhajans,
-} from './shared.js?v=20261229.14';
+  KEY_BUTTON, PITCH_OPTIONS, pitchByIndian, pitchByCombined, pitchByWestern, ICONS, withBhajans, entrySingers, splitDeities,
+} from './shared.js?v=20261230.2';
 
 export class HistoryPart {
   _bindHistory() {
@@ -260,7 +260,7 @@ export class HistoryPart {
     const entry = entries.find(e => e.id === entryId);
     if (!entry) return;
 
-    const currentSingers = entry.singers || (entry.singer ? [entry.singer] : []);
+    const currentSingers = entrySingers(entry);
 
     const inp = document.createElement('input');
     inp.type = 'text';
@@ -359,7 +359,7 @@ export class HistoryPart {
         ? `<div class="session-bhajan-timeline">
             ${(s.bhajans).map((e, i) => {
               const eScale = this.bhajans.getById(e.bhajan_id)?.scale || '';
-              const eDeity = e.bhajan_deity ? e.bhajan_deity.split(/[,/]/)[0].trim() : '';
+              const eDeity = splitDeities(e.bhajan_deity)[0] || '';
               const eDeitySlug = this._deitySlug(eDeity);
               const pitchIndian  = e.pitch_indian  || e.pitch?.split(' / ')[0] || '';
               const pitchWestern = e.pitch_western || e.pitch?.split(' / ')[1] || '';
